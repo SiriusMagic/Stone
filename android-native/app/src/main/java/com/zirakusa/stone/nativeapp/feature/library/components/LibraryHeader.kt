@@ -1,11 +1,13 @@
 package com.zirakusa.stone.nativeapp.feature.library.components
 
 import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
@@ -25,13 +27,16 @@ import kotlinx.coroutines.launch
  */
 @Composable fun LibraryHeader(onSettings: () -> Unit, onPenguinClick: () -> Unit = {},
     quickActions: List<QuickActionDefinition> = emptyList(), activeQuickActionIds: Set<String> = emptySet(),
-    onQuickTools: () -> Unit = {}) {
+    onQuickTools: () -> Unit = {}, compact: Boolean = false) {
+    // "Encoger la cabecera": while the list scrolls down the bar gets shorter and the mascot smaller.
+    val avatar by animateDpAsState(if (compact) 32.dp else 44.dp, tween(180), label = "header-avatar")
+    val vertical by animateDpAsState(if (compact) 2.dp else 8.dp, tween(180), label = "header-padding")
     val penguinMotion = remember { Animatable(0f) }
     val scope = rememberCoroutineScope()
-    Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 12.dp, top = 8.dp, bottom = 8.dp),
+    Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 12.dp, top = vertical, bottom = vertical),
         verticalAlignment = Alignment.CenterVertically) {
         StoneAvatar(
-            Modifier.size(44.dp).clip(RoundedCornerShape(12.dp)).clickable {
+            Modifier.size(avatar).clip(RoundedCornerShape(12.dp)).clickable {
                 onPenguinClick()
                 scope.launch {
                     penguinMotion.snapTo(0f)

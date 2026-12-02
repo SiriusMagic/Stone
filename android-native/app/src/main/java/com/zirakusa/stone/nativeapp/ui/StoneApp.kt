@@ -21,6 +21,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.res.stringResource
@@ -97,6 +98,8 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
         onVideoScale = { videoScale = VideoScale.fromKey(it); settingsStore.setVideoScale(videoScale.key) })
     val volumeUi by StonePlaybackService.volumeUi.collectAsStateWithLifecycle()
     var playerOpen by rememberSaveable { mutableStateOf(false) }
+    // Set by the mini player so the full player grows out of its cover (see zoomFromMiniCover).
+    var zoomFromMini by remember { mutableStateOf(false) }
     var recommendationsOpen by rememberSaveable { mutableStateOf(false) }
     var audioOnlyId by rememberSaveable { mutableStateOf<String?>(null) }
     var lastVideoPreviewId by rememberSaveable { mutableStateOf(settingsStore.lastVideoPreviewId()) }
@@ -249,7 +252,8 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                 else R.string.playback_connect_failed), color = MaterialTheme.colorScheme.error)
             if (layout.fullPlayer) PlayerScreen(player, currentSong, playback,
                 { playerOpen = false }, library::delete, { library.refresh() },
-                state.playlists, library::createPlaylist, library::addToPlaylist, Modifier.weight(1f),
+                state.playlists, library::createPlaylist, library::addToPlaylist,
+                Modifier.weight(1f).zoomFromMiniCover(zoomFromMini) { zoomFromMini = false },
                 onArtist = {
                     artistDestination = player.artist
                     playerOpen = false
@@ -369,7 +373,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             Box(miniContainerModifier) {
                 MiniPlayer(
                     state = player,
-                    open = { playerOpen = true },
+                    open = { zoomFromMini = true; playerOpen = true },
                     toggle = playback::toggle,
                     song = currentSong,
                     previous = playback::previous,
@@ -465,4 +469,24 @@ private fun cyclePlayMode(context: android.content.Context, state: com.zirakusa.
         else -> { playback.setShuffle(false); playback.setRepeat(androidx.media3.common.Player.REPEAT_MODE_ONE); R.string.play_mode_one }
     }
     android.widget.Toast.makeText(context, label, android.widget.Toast.LENGTH_SHORT).show()
+}
+
+/**
+ * "Zoom desde el icono": the full player grows out of the mini player's cover (bottom left) in a
+ * quarter of a second. Only the opening animates; closing is immediate, so Android's back gesture
+ * and its own preview are never fighting an animation.
+ */
+@Composable private fun Modifier.zoomFromMiniCover(active: Boolean, done: () -> Unit): Modifier {
+    val progress = remember { androidx.compose.animation.core.Animatable(if (active) 0f else 1f) }
+    LaunchedEffect(Unit) {
+        if (progress.value < 1f) progress.animateTo(1f, androidx.compose.animation.core.tween(240,
+            easing = androidx.compose.animation.core.FastOutSlowInEasing))
+        done()
+    }
+    return graphicsLayer {
+        val t = progress.value
+        scaleX = .82f + .18f * t; scaleY = .82f + .18f * t
+        alpha = (t * 1.6f).coerceAtMost(1f)
+        transformOrigin = androidx.compose.ui.graphics.TransformOrigin(.12f, .96f)
+    }
 }

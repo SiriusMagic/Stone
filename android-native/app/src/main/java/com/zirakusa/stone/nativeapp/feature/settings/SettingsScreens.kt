@@ -2,6 +2,13 @@ package com.zirakusa.stone.nativeapp.feature.settings
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.clickable
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -60,11 +67,20 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
         containerColor = StonePalette.Surface,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true,
             confirmValueChange = { it != SheetValue.Hidden || page == null }),
-        properties = ModalBottomSheetProperties(shouldDismissOnBackPress = page == null)) {
+        properties = ModalBottomSheetProperties(shouldDismissOnBackPress = page == null),
+        // No swipe-down close: dragging only scrolls. Android's back gesture closes (or goes up a page).
+        sheetGesturesEnabled = false, dragHandle = null) {
         BackHandler(enabled = page != null, onBack = { onPage(if (page in legalPages) "about" else null) })
         ImmersiveWindowEffect()
-        Column(Modifier.fillMaxHeight().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp)) {
-            if (page == null) {
+        // "Push": a sub-page slides in from the right over the menu; going back slides it out.
+        AnimatedContent(page, transitionSpec = {
+            val forward = settingsDepth(targetState) > settingsDepth(initialState)
+            val enter = slideInHorizontally(tween(PUSH_MS)) { if (forward) it / 3 else -it / 3 } + fadeIn(tween(PUSH_MS))
+            val exit = slideOutHorizontally(tween(PUSH_MS)) { if (forward) -it / 3 else it / 3 } + fadeOut(tween(PUSH_MS / 2))
+            enter togetherWith exit
+        }, label = "settings-push") { shown ->
+        Column(Modifier.fillMaxHeight().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 20.dp)) {
+            if (shown == null) {
                 Text(stringResource(R.string.settings), fontSize = 27.sp, fontWeight = FontWeight.Black)
                 OutlinedTextField(value = settingsQuery, onValueChange = { settingsQuery = it.take(60) },
                     modifier = Modifier.fillMaxWidth().padding(top = 14.dp), singleLine = true,
@@ -146,11 +162,11 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                 }
             } else {
                 Row(Modifier.fillMaxWidth().padding(bottom = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = { onPage(if (page in legalPages) "about" else null) }) {
+                    IconButton(onClick = { onPage(if (shown in legalPages) "about" else null) }) {
                         Icon(Icons.Default.ArrowBack, stringResource(R.string.back)) }
-                    Text(pageTitle(page), fontSize = 24.sp, fontWeight = FontWeight.Black)
+                    Text(pageTitle(shown), fontSize = 24.sp, fontWeight = FontWeight.Black)
                 }
-                when (page) {
+                when (shown) {
                     "language" -> languages.forEach { item ->
                         SettingsChoiceText(item.label, language == item.code) { onLanguage(item.code) }
                     }
@@ -181,14 +197,19 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                     "hardware-acceleration" -> HardwareAccelerationDetail(playback)
                     "feedback" -> FeedbackDetail(shakeToReport, onShakeToReportChange)
                     "about" -> AboutDetail { onPage(it) }
-                    "privacy", "terms", "licenses" -> LegalDocument(page)
+                    "privacy", "terms", "licenses" -> LegalDocument(shown)
                     "sleep" -> SleepDetail(playback, onClose = { onPage(null) })
                     "system-diagnostics", "audio-diagnostics" -> SystemDiagnosticsDetail(playback)
                 }
             }
         }
+        }
     }
 }
+
+/** Menu 0, a page 1, a page opened from another page 2: decides the push direction. */
+private fun settingsDepth(page: String?) = when (page) { null -> 0; in legalPages, "audio-mode", "hardware-acceleration" -> 2; else -> 1 }
+private const val PUSH_MS = 220
 
 /** Pages opened from "Sobre Stone"; back returns there instead of the settings root. */
 private val legalPages = setOf("privacy", "terms", "licenses")

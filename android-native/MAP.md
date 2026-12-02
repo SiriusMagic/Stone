@@ -108,7 +108,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (276) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (289) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (13) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (48) Single source of truth for home shortcuts.
@@ -122,13 +122,13 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LayoutSelector.kt` (68) Order of the single layout button:
 - `LibraryContent.kt` (240) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (23)
-- `LibraryHeader.kt` (50) Only three things on top:
+- `LibraryHeader.kt` (55) Only three things on top:
 - `LibraryLayoutFrame.kt` (28) One content call site keeps the library alive when its surrounding layout changes.
 - `LibrarySearch.kt` (44)
 - `LibrarySelection.kt` (87) "N seleccionado" header with back and select-all, shown after a long press.
 - `LibrarySheets.kt` (59)
 - `LibrarySongRow.kt` (83) Songs sit straight on the background;
-- `LibraryTabs.kt` (62) Videos holds every video;
+- `LibraryTabs.kt` (66) Videos holds every video;
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
 - `PlaylistLibrary.kt` (117)
 - `QuickToolsSheet.kt` (78) The header's wave button:
@@ -206,7 +206,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (187)
-- `SettingsScreens.kt` (244) Languages Stone ships complete translations for (names in their own language).
+- `SettingsScreens.kt` (265) Languages Stone ships complete translations for (names in their own language).
 - `SettingsShortcutsDetail.kt` (180) A tap moves once;
 - `SystemDiagnosticsDetail.kt` (226)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
@@ -225,14 +225,15 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookColorEditor.kt` (58) Mixer for the free accent colour:
 - `LookColorPalette.kt` (51) Touch palette:
 - `LookPreview.kt` (69) Live preview at the top of Personalizado:
-- `LookSettings.kt` (184) Ajustes › Temas y personalización:
+- `LookSettings.kt` (188) Ajustes › Temas y personalización:
 - `LookSettingsParts.kt` (96) Small building blocks shared by the Personalizado screens.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
 - `StonePlaybackService.kt` (497) Sole owner of playback;
-- `StoneWidgetProvider.kt` (109) Home-screen player (4×2):
+- `StoneWidgetProvider.kt` (131) Home-screen player (4×2):
+- `WidgetLook.kt` (47) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
 ## app/playback/audio
 - `AndroidVolumeMapper.kt` (33) Conversion between Android's discrete STREAM_MUSIC levels and Stone's native 0..100% display.
@@ -255,7 +256,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (161) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (469) Mini player button:
+- `StoneApp.kt` (493) Mini player button:
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
@@ -269,7 +270,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VolumeOverlay.kt` (110) Compact volume card.
 
 ## app/ui/theme
-- `LauncherIcon.kt` (70) Stone's mascots.
+- `LauncherIcon.kt` (73) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
 - `StoneLook.kt` (140) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
 - `StoneTheme.kt` (107) Depth by tone:

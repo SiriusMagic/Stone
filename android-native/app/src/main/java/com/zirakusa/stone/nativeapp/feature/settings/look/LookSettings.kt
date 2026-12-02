@@ -14,6 +14,7 @@ import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -48,6 +49,9 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 @Composable internal fun LookSettings(store: StoneSettingsStore?, theme: String, onTheme: (String) -> Unit) {
     fun persist() { store?.let(StoneLook::save) }
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    // The home-screen widget wears the accent and the mascot: redraw it once on leaving.
+    val context = LocalContext.current
+    DisposableEffect(Unit) { onDispose { com.zirakusa.stone.nativeapp.playback.StoneWidgetProvider.refresh(context) } }
     Text(stringResource(R.string.custom_intro), color = StonePalette.Muted, fontSize = 13.sp,
         modifier = Modifier.padding(bottom = 10.dp))
     LookPreview()
