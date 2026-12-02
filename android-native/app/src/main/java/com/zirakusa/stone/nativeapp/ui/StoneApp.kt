@@ -403,6 +403,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             state = player,
             song = optionsTarget,
             onClose = closeMiniOptions,
+            minWidth = maxOf(300f, layout.playerWidthDp + 16f).dp,
             onSelect = { selected ->
                 val target = playerSheets.optionsSong ?: currentSong
                 closeMiniOptions()

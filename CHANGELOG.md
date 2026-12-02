@@ -1,3 +1,13 @@
+# Stone Kotlin 1.7.35
+
+- **Horizontal, menú de opciones sólido**: el panel derecho (Agregar a la lista, Compartir, Velocidad…) tapa ahora todo
+  el reproductor acoplado, con fondo opaco y un velo más oscuro; ya no asoma la barra de tiempo por su lado.
+- **Pestañas sin letras cortadas**: más margen y los bordes se desvanecen donde hay más pestañas.
+- **Riel izquierdo unificado**: iconos de contorno y el activo como píldora dorada con icono oscuro, igual que las
+  pestañas y Herramientas rápidas.
+- **Portada más grande y con sombra** en el panel de reproducción: favorito y ⋮ pasan a las esquinas y el título va en
+  una línea.
+
 # Stone Kotlin 1.7.34
 
 - **Ajustes ya no se cierra al deslizar hacia abajo**: arrastrar solo desplaza la lista. Para salir, el gesto de

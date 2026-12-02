@@ -6,6 +6,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ApplicationProvider
 import com.github.takahirom.roborazzi.captureRoboImage
 import com.zirakusa.stone.core.LandscapeLayoutMode
@@ -126,5 +127,25 @@ class LandscapeScreenTest {
             event = events::add) }
         compose.onNodeWithContentDescription(label(R.string.open_video)).performClick()
         assertEquals(listOf("open"), events)
+    }
+
+    /** The right-hand options panel hides what is behind it: no timeline or player showing through. */
+    @Test fun optionsPanelIsSolid() {
+        compose.setContent {
+            androidx.compose.foundation.layout.Box {
+                LandscapeTestContent()
+                val player = homeLayout(891f, true, false, false, LandscapeLayoutMode.ALWAYS).playerWidthDp
+                com.zirakusa.stone.nativeapp.ui.theme.StoneTheme {
+                    com.zirakusa.stone.nativeapp.feature.player.MiniPlayerOptionsPanel(landscapePlayback,
+                        landscapeSongs.first(), {}, onSelect = {}, minWidth = (player + 16f).dp)
+                }
+            }
+        }
+        compose.waitForIdle()
+        compose.onRoot().captureRoboImage("build/screenshots/stone-landscape-options.png")
+        // The panel covers the whole docked player: none of its timeline is left in view.
+        val panel = compose.onNodeWithTag("options-panel").fetchSemanticsNode().boundsInRoot
+        val player = compose.onNodeWithTag("home-player").fetchSemanticsNode().boundsInRoot
+        assertTrue("panel ${panel.left} must cover player ${player.left}", panel.left <= player.left)
     }
 }
