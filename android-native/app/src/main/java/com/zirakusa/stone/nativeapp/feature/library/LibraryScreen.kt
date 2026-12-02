@@ -77,7 +77,7 @@ private val legacyDefinitions = listOf(
     layout: HomeLayout = HomeLayout(false),
     landscapeLayoutMode: LandscapeLayoutMode = LandscapeLayoutMode.ALWAYS,
     onLandscapeLayoutChange: (LandscapeLayoutMode) -> Unit = {},
-    onHome: () -> Unit = {}, onEqualizer: () -> Unit = {},
+    onHome: () -> Unit = {},
     playerContent: @Composable (Boolean, Boolean) -> Unit = { _, _ -> },
     videoScale: VideoScale = VideoScale.AUTO,
     onVideoScaleChange: (VideoScale) -> Unit = {},
@@ -191,20 +191,16 @@ private val legacyDefinitions = listOf(
         if (collection != null) collection = null else query = ""
     }
     LibraryLayoutFrame(layout, modifier, sidebar = {
-        HomeNavigationRail(
-            // The rail has its own equalizer entry.
-            (if (settingsStore == null) legacyDefinitions.filter { shortcuts[it.id] != false } else quickActions)
-                .filterNot { it.id == "equalizer" },
-            highlightedQuickActionIds + if (playbackState?.equalizerEnabled == true) setOf("equalizer") else emptySet(),
+        HomeNavigationRail(headerTools, highlightedQuickActionIds,
             expanded = layout.sidebarWidthDp >= 160f,
             onHome = { tab = LibraryTab.Songs; collection = null; query = ""; onHome() },
-            onAction = dispatchQuickAction, onEqualizer = onEqualizer,
+            onQuickTools = { quickToolsOpen = true },
             onSettings = { onOpenSettings(); onSettingsSheetVisible(true) })
     }, player = { showPanel -> playerContent(showPanel, tab.isVideo) }) {
         val fixedChrome = Modifier.fillMaxWidth().zIndex(1f).background(StonePalette.Background)
         if (layout.sidebar) Box(fixedChrome) {
             LandscapeLibraryHeading(tab, songs.count { !it.isVideo }, state.scanning,
-                onFolder, { tab = LibraryTab.Folders; collection = null })
+                onFolder, { tab = LibraryTab.Folders; collection = null }, onSort = { sheet = "sort" })
         } else Box(fixedChrome) {
             LibraryHeader(onSettings = { onOpenSettings(); onSettingsSheetVisible(true) },
                 quickActions = headerTools, activeQuickActionIds = highlightedQuickActionIds,

@@ -4,12 +4,10 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Settings
-import androidx.compose.material.icons.outlined.Tune
+import androidx.compose.material.icons.outlined.GraphicEq
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -28,9 +26,13 @@ import com.zirakusa.stone.nativeapp.ui.components.StoneAvatar
 import com.zirakusa.stone.nativeapp.feature.library.QuickActionDefinition
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
-@Composable fun HomeNavigationRail(actions: List<QuickActionDefinition>, activeIds: Set<String>,
-    expanded: Boolean, onHome: () -> Unit, onAction: (String) -> Unit,
-    onEqualizer: () -> Unit, onSettings: () -> Unit) {
+/**
+ * Landscape rail, as clean as the portrait header: the mascot (home), the quick tools button —
+ * it wears the active sound mode's icon (the moon for Dormilón) and opens "Herramientas rápidas"
+ * with battery, balance, timer… — and Ajustes. Sort lives above the list, the equalizer in ⋮.
+ */
+@Composable fun HomeNavigationRail(tools: List<QuickActionDefinition>, activeIds: Set<String>,
+    expanded: Boolean, onHome: () -> Unit, onQuickTools: () -> Unit, onSettings: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(horizontal = 6.dp),
         horizontalAlignment = Alignment.CenterHorizontally) {
         val homeLabel = stringResource(R.string.home)
@@ -40,13 +42,13 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             StoneAvatar(Modifier.size(44.dp).clip(RoundedCornerShape(12.dp)))
             if (expanded) Text(homeLabel, Modifier.padding(start = 8.dp), maxLines = 1)
         }
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
-            actions.forEach { action ->
-                RailAction(action.icon, action.label, expanded, action.id in activeIds) { onAction(action.id) }
-            }
-            RailAction(Icons.Outlined.Tune, stringResource(R.string.equalizer), expanded,
-                "equalizer" in activeIds, onClick = onEqualizer)
+        if (tools.isNotEmpty()) {
+            val activeMode = tools.firstOrNull { it.id.startsWith("audio_mode_") && it.id in activeIds }
+            RailAction(activeMode?.icon ?: Icons.Outlined.GraphicEq,
+                stringResource(R.string.quick_tools) + (activeMode?.let { ": ${it.label}" } ?: ""), expanded,
+                active = activeMode != null, onClick = onQuickTools)
         }
+        Spacer(Modifier.weight(1f))
         RailAction(Icons.Outlined.Settings, stringResource(R.string.settings), expanded,
             onClick = onSettings)
     }

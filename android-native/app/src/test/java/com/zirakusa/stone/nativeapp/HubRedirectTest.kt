@@ -1,16 +1,5 @@
 package com.zirakusa.stone.nativeapp
 
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Surface
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.unit.dp
-import androidx.test.espresso.Espresso.onView
-import androidx.test.espresso.matcher.ViewMatchers.isRoot
-import com.github.takahirom.roborazzi.captureRoboImage
 import com.zirakusa.stone.nativeapp.automation.ApiMode
 import com.zirakusa.stone.nativeapp.automation.HubLink
 import com.zirakusa.stone.nativeapp.automation.auth.AccessMode
@@ -20,31 +9,27 @@ import com.zirakusa.stone.nativeapp.automation.auth.TokenKind
 import com.zirakusa.stone.nativeapp.automation.server.McpServer
 import com.zirakusa.stone.nativeapp.data.persistence.SecretBox
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
-import com.zirakusa.stone.nativeapp.feature.settings.McpByArka
-import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
-import com.zirakusa.stone.nativeapp.ui.theme.StoneTheme
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
-import org.robolectric.annotation.GraphicsMode
 
-/** Arka runs Stone's Modo MCP: the public link on and off, the status, Lucía's tools on the phone, and the Ajustes page. */
+/**
+ * Stone's own switches (Ajustes › Modo MCP) and Arka's channel together: Arka's «Activar MCP» turns «Redireccionar a
+ * Hub» on and off, «status» reports every switch, and Lucía's tools on the phone need «Permitir MCP local».
+ */
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [34], qualifiers = "es-w411dp-h2400dp-xhdpi")
-@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = [34])
 class HubRedirectTest {
-    @get:Rule val compose = createComposeRule()
-
     @After fun reset() {
-        if (ApiMode.remote) ApiMode.turnRemote(false)
+        if (ApiMode.hubRedirect) ApiMode.redirectToHub(false)
+        ApiMode.allowLocalMcp(false)
         McpServer.stop(); ApiMode.relayUrl = ""; ApiTokens.replaceForTests(emptyList())
     }
 
@@ -56,53 +41,42 @@ class HubRedirectTest {
         assertEquals(TokenKind.LLM, ApiToken.parse("""[{"id":"x","secret":"s","mode":"write"}]""").single().kind)
     }
 
-    /** Only the old hub token survives an update (the hub's link keeps working); the user's own tokens go. */
-    @Test fun onlyTheHubTokenIsKept() {
+    /** Coming from 1.7.30–1.7.35 (only Arka's token was kept): that token stays the hub's, so its link keeps working. */
+    @Test fun arkasTokenIsStillTheHubToken() {
         val store = StoneSettingsStore(RuntimeEnvironment.getApplication())
         val hub = ApiToken("h", "Gateway Hub", "stn_" + "h".repeat(40), AccessMode.FULL, 1, kind = TokenKind.REDIRECT)
-        val own = ApiToken("o", "Claude", "stn_" + "o".repeat(40), AccessMode.READ, 1, kind = TokenKind.LLM)
-        store.setLook("api.tokens", SecretBox.seal(ApiToken.serialize(listOf(own, hub))))
-        ApiTokens.load(store)
-        assertEquals(listOf(hub.secret), ApiTokens.tokens.map { it.secret })
-        assertEquals(hub.secret, ApiTokens.arka().secret)
+        store.setLook("api.tokens", SecretBox.seal(ApiToken.serialize(listOf(hub))))
+        ApiTokens.load(store, "Principal")
+        assertEquals(hub.secret, ApiTokens.redirectToken().secret)
     }
 
-    @Test fun arkaTurnsThePublicLinkOnAndOff() {
+    @Test fun arkaTurnsTheRedirectOnAndOff() {
         ApiMode.relayUrl = "https://stone-relay.example.workers.dev"
-        assertFalse(ApiMode.remote); assertTrue(ApiTokens.served().isEmpty())
+        assertFalse(ApiMode.hubRedirect)
         assertEquals("NOT_SAME_DEVELOPER", HubLink.connect(false).getString(HubLink.KEY_ERROR))
         assertEquals("REDIRECT_OFF", HubLink.answer(true).getString(HubLink.KEY_ERROR))
         val answer = HubLink.connect(true)
-        assertTrue(ApiMode.remote); assertEquals(ApiMode.hubLink(), answer.getString(HubLink.KEY_LINK))
-        val arka = ApiTokens.arka()
-        assertEquals(AccessMode.FULL, arka.mode); assertEquals(listOf(arka), ApiTokens.served())
-        assertTrue(ApiMode.hubLink().endsWith("?token=${arka.secret}"))
+        assertTrue(ApiMode.hubRedirect); assertEquals(ApiMode.hubLink(), answer.getString(HubLink.KEY_LINK))
+        val hub = ApiTokens.redirectToken()
+        assertEquals(listOf(hub), ApiTokens.served(true))
+        assertTrue(ApiMode.hubLink().endsWith("?token=${hub.secret}"))
         assertTrue(HubLink.status(true).getBoolean("remote"))
         assertEquals("NOT_SAME_DEVELOPER", HubLink.disconnect(false).getString(HubLink.KEY_ERROR))
         assertFalse(HubLink.disconnect(true).getBoolean("remote"))
-        assertFalse(ApiMode.remote); assertTrue(ApiTokens.served().isEmpty())
+        assertFalse(ApiMode.hubRedirect)
         assertNull(HubLink.status(true).getString(HubLink.KEY_ERROR))
     }
 
-    /** Lucía runs Stone's tools on the phone, with or without the public link. */
-    @Test fun luciaRunsStoneTools() {
+    /** Lucía runs Stone's tools on the phone only with «Permitir MCP local» on. */
+    @Test fun luciaNeedsPermitirMcpLocal() {
         val list = """{"jsonrpc":"2.0","id":3,"method":"tools/list"}"""
         assertEquals("NOT_SAME_DEVELOPER", HubLink.tool(false, list).getString(HubLink.KEY_ERROR))
+        assertEquals("LOCAL_MCP_OFF", HubLink.tool(true, list).getString(HubLink.KEY_ERROR))
+        ApiMode.allowLocalMcp(true)
+        assertTrue(HubLink.status(true).getBoolean("localMcp"))
         assertEquals("BAD_REQUEST", HubLink.tool(true, "").getString(HubLink.KEY_ERROR))
         val answer = org.json.JSONObject(HubLink.tool(true, list).getString("response")!!)
         assertEquals(3, answer.getInt("id"))
         assertTrue(answer.getJSONObject("result").getJSONArray("tools").toString().contains("player_set_shuffle"))
-    }
-
-    @Test fun settingsOnlyPointToArka() {
-        compose.setContent { StoneTheme { Surface(color = StonePalette.Surface) {
-            Column(Modifier.padding(16.dp)) { McpByArka() }
-        } } }
-        compose.waitForIdle()
-        compose.onNodeWithText("Abrir Arka").assertExists()
-        compose.onNodeWithText("Apagado").assertExists()
-        assertTrue(compose.onAllNodesWithText("Crear token").fetchSemanticsNodes().isEmpty())
-        assertTrue(compose.onAllNodesWithText("Analítica").fetchSemanticsNodes().isEmpty())
-        onView(isRoot()).captureRoboImage("build/screenshots/stone-api-by-arka.png")
     }
 }

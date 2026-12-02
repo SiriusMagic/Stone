@@ -176,7 +176,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                     "custom", "theme" -> LookSettings(store, theme, onTheme)
                     "notifications" -> NotificationSettings(store)
                     "audio-levels" -> AudioLevelSettings(store, playback)
-                    "api-mode" -> McpByArka()
+                    "api-mode" -> com.zirakusa.stone.nativeapp.feature.settings.api.ApiModeSettings()
                     "widgets" -> WidgetSettings()
                     "immersive" -> ImmersiveSettingsDetail(immersiveEnabled, onImmersiveEnabledChange)
                     "playback" -> {
