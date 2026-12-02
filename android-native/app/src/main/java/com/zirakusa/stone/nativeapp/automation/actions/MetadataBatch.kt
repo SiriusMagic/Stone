@@ -82,12 +82,14 @@ internal object MetadataBatch {
         var limited: RateLimitedException? = null
         val results = withContext(Dispatchers.IO) {
             val done = mutableListOf<JSONObject>()
-            for (item in items) {
+            for ((index, item) in items.withIndex()) {
+                if (!dryRun) StoneAutomation.reportProgress(BatchProgress(tool, index, items.size))
                 try { done += runItem(item, dryRun, locked, preview, work, batch) }
                 catch (stop: RateLimitedException) { limited = stop; break }
             }
             done
         }
+        StoneAutomation.reportProgress(null)
         if (!dryRun && results.any { it.getBoolean("ok") }) host().refreshLibrary()
         return summary(results, dryRun, batch, started).apply {
             limited?.let { stop ->

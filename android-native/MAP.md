@@ -7,20 +7,21 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `MainActivity.kt` (117) Volume keys drive Stone's own overlay;
 
 ## app/automation
-- `ApiMode.kt` (98) Stone's Modo MCP, run by Arka (same developer, through [HubLinkProvider]):
-- `HubLink.kt` (80) How Arka runs Stone's Modo MCP.
+- `ApiMode.kt` (128) User switches for the MCP server (Ajustes › Modo MCP).
+- `HubLink.kt` (83) How Arka (Gateway Hub) reaches Stone's Modo MCP.
+- `LocalMcp.kt` (65) The phone-only MCP channel.
 
 ## app/automation/actions
 - `AutomationHost.kt` (71) What the running app offers to automation.
-- `MetadataBatch.kt` (125) One item of a batch:
+- `MetadataBatch.kt` (127) One item of a batch:
 - `MetadataEdits.kt` (177) Tag, lyrics and cover edits made by agents.
 - `StoneAction.kt` (85) How dangerous an action is;
 - `StoneActions.kt` (129) Catalogue of Stone actions, grouped by domain:
 - `StoneAgentActions.kt` (48) Tools that help agents help themselves:
-- `StoneAutomation.kt` (175) A CRITICAL action waiting for the user's answer on screen.
+- `StoneAutomation.kt` (185) A CRITICAL action waiting for the user's answer on screen.
 - `StoneBulkActions.kt` (81) Many songs at once:
 - `StoneGuide.kt` (95) Discovery help for agents:
-- `StoneJobs.kt` (125) Background batches for agents.
+- `StoneJobs.kt` (127) Background batches for agents.
 - `StoneLibraryEditActions.kt` (161) Bulk tools:
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (218) Queue, equalizer, video and library-view actions (added in 1.6.7).
@@ -29,11 +30,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
 
 ## app/automation/activity
-- `ActivityLog.kt` (71) Keeps the agents' activity on the phone, so the last calls and their errors are still there after Stone is closed and an agent can read them with ston
+- `ActivityLog.kt` (71) Keeps Ajustes › Modo MCP › Actividad on the phone, so the last calls and their errors are still there after Stone is closed and an agent can read them
+- `RequestStats.kt` (91) Requests per minute for Ajustes › Modo MCP › Analítica:
 
 ## app/automation/auth
-- `AccessMode.kt` (76) What a token lets an agent do.
-- `ApiTokens.kt` (65) The one token Stone serves:
+- `AccessMode.kt` (75) What a token lets an agent do.
+- `ApiTokens.kt` (120) Access tokens of Ajustes › Modo MCP › Seguridad.
 - `AuthContext.kt` (22) Who is making the request being executed:
 - `AuthThrottle.kt` (29) Slows down token guessing:
 
@@ -44,7 +46,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/automation/server
 - `McpHttp.kt` (119) One parsed HTTP/1.1 request;
-- `McpServer.kt` (353) Model Context Protocol server exposing [StoneAutomation] actions as tools.
+- `McpServer.kt` (365) Model Context Protocol server exposing [StoneAutomation] actions as tools.
 - `ServerMetrics.kt` (87) What the MCP server and the relay link actually do, since Stone started, to measure before optimising:
 
 ## app/data/library
@@ -108,7 +110,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (289) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (285) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (13) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (48) Single source of truth for home shortcuts.
@@ -117,8 +119,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AlbumCard.kt` (57)
 - `ArtistCard.kt` (54)
 - `GenreCards.kt` (44) Card colours;
-- `HomeNavigationRail.kt` (72)
-- `LandscapeLibraryHeading.kt` (39)
+- `HomeNavigationRail.kt` (74) Landscape rail, as clean as the portrait header:
+- `LandscapeLibraryHeading.kt` (35)
 - `LayoutSelector.kt` (68) Order of the single layout button:
 - `LibraryContent.kt` (240) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (23)
@@ -201,7 +203,6 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AudioLevelSettings.kt` (115) The «in range» green of the loudness readings.
 - `LegalScreens.kt` (59) Where "Calificarnos" sends people until Stone is on Google Play.
 - `LibraryScanSettings.kt` (62) Whole-device scanning (MediaStore + permission) and automatic rescans on open.
-- `McpByArka.kt` (52) Ajustes › Modo MCP:
 - `NotificationSettings.kt` (109) Ajustes › Notificaciones, in one place:
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
@@ -212,6 +213,16 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
 - `VideoControlSettings.kt` (80)
 - `WidgetSettings.kt` (61) Ajustes › Widgets:
+
+## app/feature/settings/api
+- `ApiActivityTab.kt` (92) Actividad tab:
+- `ApiAnalytics.kt` (144) Time windows:
+- `ApiGeneralTab.kt` (69) General:
+- `ApiHubCard.kt` (55) Package of the Gateway Hub app (same developer);
+- `ApiModeSettings.kt` (69) Ajustes › Modo MCP:
+- `ApiModeShared.kt` (132) Tabs of Ajustes › Modo MCP:
+- `ApiTokenEditor.kt` (206) Create ([token] null) or configure a token, in this order:
+- `ApiTokenRow.kt` (75) Compact token card:
 
 ## app/feature/settings/feedback
 - `CrashReportCard.kt` (41) Ajustes › Diagnóstico:
@@ -256,7 +267,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (161) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (494) Mini player button:
+- `StoneApp.kt` (493) Mini player button:
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.

@@ -1,3 +1,15 @@
+# Stone Kotlin 1.7.36
+
+- **Vuelve Ajustes › Modo MCP (agentes de IA)**, como en 1.7.29: pestañas General y Analítica, **Activar MCP**,
+  **Permitir MCP local**, **Redireccionar a Hub**, **Crear token** con sus permisos, caducidad y herramientas, y la lista
+  de tokens (pausar, revocar, configurar). Con los colores actuales de Stone.
+- **Sigue funcionando con Arka**: su «Activar MCP» enciende o apaga «Redireccionar a Hub» (el token y el enlace del hub
+  no cambian). Para que Lucía use las herramientas de Stone en el teléfono hay que tener encendido
+  **Permitir MCP local** (o la redirección).
+- **Horizontal más limpio**: el riel izquierdo deja solo la mascota, el botón de herramientas (luna u onda según el modo
+  activo, abre Herramientas rápidas) y Ajustes. Ordenar pasa junto a las carpetas, arriba de la lista; el ecualizador
+  sigue en ⋮.
+
 # Stone Kotlin 1.7.35
 
 - **Horizontal, menú de opciones sólido**: el panel derecho (Agregar a la lista, Compartir, Velocidad…) tapa ahora todo

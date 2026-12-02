@@ -329,7 +329,6 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                     settingsStore.setImmersiveEnabled(it)
                 },
                 onHome = { playerOpen = false },
-                onEqualizer = { playerSheets.tool = PlayerTool.Equalizer },
                 playerContent = { showPanel, videoTab ->
                     LibraryPlaybackPane(showPanel, player, currentSong, playback, playerSheets,
                         onOpen = if (landscapeMode == LandscapeLayoutMode.LIBRARY_ONLY ||

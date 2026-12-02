@@ -9,11 +9,12 @@ import android.os.Bundle
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 
 /**
- * How Arka runs Stone's Modo MCP. Two locks, both required: Android lets only apps signed with Stone's key call
- * [HubLinkProvider] (signature permission), and the caller's signature is checked again here. «link» gives the hub link
- * (only with the public link on), «connect» / «disconnect» turn it on or off (Arka's «Activar MCP», the user's tap there is
- * the consent), «status» says how it is, and «tool» runs one JSON-RPC request on the phone for Lucía (Arka's «Permitir MCP
- * local» decides whether she asks). The link never leaves the phone except to the hub.
+ * How Arka (Gateway Hub) reaches Stone's Modo MCP. Locks, all required: Android lets only apps signed with Stone's key
+ * call [HubLinkProvider] (signature permission), the caller's signature is checked again here, and Stone's own switches
+ * in Ajustes › Modo MCP decide. «link» gives the hub link (only with «Redireccionar a Hub» on), «connect» / «disconnect»
+ * turn «Redireccionar a Hub» on or off (Arka's «Activar MCP»; the user's tap there is the consent), «status» says how it is,
+ * and «tool» runs one JSON-RPC request on the phone for Lucía, only with «Permitir MCP local» (or the redirect) on.
+ * The link never leaves the phone except to the hub.
  */
 object HubLink {
     const val METHOD = "link"
@@ -23,25 +24,27 @@ object HubLink {
 
     fun answer(sameDeveloper: Boolean): Bundle = when {
         !sameDeveloper -> error("NOT_SAME_DEVELOPER", "Solo apps firmadas por el mismo desarrollador que Stone.")
-        !ApiMode.remote -> error("REDIRECT_OFF", "Activa el Modo MCP de Stone en Arka › MCP.")
+        !ApiMode.hubRedirect -> error("REDIRECT_OFF", "Activa «Redireccionar a Hub» en Stone › Ajustes › Modo MCP o en Arka › MCP.")
         !ApiMode.relayAvailable -> error("NO_RELAY", "Esta versión de Stone no tiene enlace público (relay).")
         else -> Bundle().apply { putString(KEY_LINK, ApiMode.hubLink()) }
     }
 
     fun connect(sameDeveloper: Boolean): Bundle {
-        if (sameDeveloper && !ApiMode.remote) ApiMode.turnRemote(true)
+        if (sameDeveloper && !ApiMode.hubRedirect) ApiMode.redirectToHub(true)
         return answer(sameDeveloper)
     }
 
     fun disconnect(sameDeveloper: Boolean): Bundle =
-        if (!sameDeveloper) answer(false) else { if (ApiMode.remote) ApiMode.turnRemote(false); status(true) }
+        if (!sameDeveloper) answer(false) else { if (ApiMode.hubRedirect) ApiMode.redirectToHub(false); status(true) }
 
     fun status(sameDeveloper: Boolean): Bundle = if (!sameDeveloper) answer(false) else Bundle().apply {
-        putBoolean("remote", ApiMode.remote); putString("state", ApiMode.relayState.name)
+        putBoolean("remote", ApiMode.hubRedirect); putBoolean("enabled", ApiMode.enabled)
+        putBoolean("localMcp", ApiMode.localMcp); putString("state", ApiMode.relayState.name)
     }
 
     fun tool(sameDeveloper: Boolean, request: String?): Bundle = when {
         !sameDeveloper -> answer(false)
+        !ApiMode.localMcp && !ApiMode.hubRedirect -> error("LOCAL_MCP_OFF", "Activa «Permitir MCP local» en Stone › Ajustes › Modo MCP.")
         request.isNullOrBlank() -> error("BAD_REQUEST", "Falta la petición.")
         else -> com.zirakusa.stone.nativeapp.automation.server.McpServer.local(request)?.let { r -> Bundle().apply { putString("response", r) } }
             ?: error("NOT_READY", "Stone aún no está lista.")

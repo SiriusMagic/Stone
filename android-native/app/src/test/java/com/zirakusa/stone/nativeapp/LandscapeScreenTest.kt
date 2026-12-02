@@ -49,14 +49,20 @@ class LandscapeScreenTest {
         listOf(R.string.pause to "toggle", R.string.previous to "previous", R.string.next to "next",
             R.string.shuffle to "shuffle", R.string.repeat to "repeat", R.string.favorite to "favorite",
             R.string.more_options to "options", R.string.lyrics to "lyrics", R.string.queue to "queue",
-            R.string.open_player to "open", R.string.choose_folder to "folder", R.string.settings to "settings"
+            R.string.open_player to "open", R.string.settings to "settings"
         ).forEach { (id, event) ->
             events.clear()
             compose.onNodeWithContentDescription(label(id)).performClick()
             assertEquals(listOf(event), events)
         }
-        compose.onNodeWithContentDescription(label(R.string.equalizer)).performScrollTo().performClick()
-        assertEquals("equalizer", events.last())
+        // Folders share one button, as in portrait.
+        events.clear()
+        compose.onNodeWithContentDescription(label(R.string.folders)).performClick()
+        compose.onNodeWithText(label(R.string.choose_folder)).performClick()
+        assertEquals(listOf("folder"), events)
+        // The rail no longer repeats the equalizer (it is in ⋮) nor sort (it is above the list).
+        compose.onNodeWithContentDescription(label(R.string.equalizer)).assertDoesNotExist()
+        compose.onAllNodesWithContentDescription(label(R.string.sort)).assertCountEquals(1)
     }
 
     @Test @Config(qualifiers = "es-rES-w640dp-h360dp-land-xhdpi")
@@ -70,7 +76,7 @@ class LandscapeScreenTest {
         compose.setContent { LandscapeTestContent() }
         checkThreeZones("stone-landscape-tablet")
         compose.onNodeWithText(label(R.string.home)).assertIsDisplayed()
-        compose.onNodeWithText(label(R.string.equalizer)).assertIsDisplayed()
+        compose.onNodeWithText(label(R.string.settings)).assertIsDisplayed()
     }
 
     @Test @Config(qualifiers = "es-rES-w560dp-h320dp-land-xhdpi")
@@ -108,17 +114,19 @@ class LandscapeScreenTest {
         compose.onRoot().captureRoboImage("build/screenshots/stone-landscape-empty.png")
     }
 
-    @Test fun customizedRailRespectsVisibilityAndOrder() {
+    /** Like portrait: mascot, the quick tools button and Ajustes; the modes live in its sheet. */
+    @Test fun railKeepsOnlyMascotQuickToolsAndSettings() {
         val store = StoneSettingsStore(context)
         store.setShortcutProfile("custom")
         store.setShortcutOrder(listOf("sort", "audio_mode_battery"))
         compose.setContent { LandscapeTestContent(store = store) }
+        val rail = compose.onNodeWithTag("home-sidebar")
+        rail.onChildren().assertAll(hasAnyDescendant(hasContentDescription(label(R.string.sort))).not())
+        compose.onNodeWithContentDescription("Ahorro de batería").assertDoesNotExist()
         compose.onNodeWithContentDescription(label(R.string.sleep_timer)).assertDoesNotExist()
-        val sort = compose.onNodeWithContentDescription(label(R.string.sort)).fetchSemanticsNode().boundsInRoot
-        compose.onNodeWithContentDescription(label(R.string.search_toggle)).assertDoesNotExist()
-        val battery = compose.onNodeWithContentDescription("Ahorro de batería").fetchSemanticsNode().boundsInRoot
-        assertTrue(sort.top < battery.top)
-        compose.onNodeWithContentDescription(label(R.string.equalizer)).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithContentDescription(label(R.string.quick_tools), substring = true).performClick()
+        compose.onNodeWithText("Ahorro de batería").assertIsDisplayed()
+        compose.onNodeWithText("Ordenar").assertDoesNotExist()
     }
 
     @Test fun videoCoverOffersOpeningTheDedicatedVideoPlayer() {
