@@ -117,16 +117,19 @@ class LandscapeScreenTest {
     /** Like portrait: mascot, the quick tools button and Ajustes; the modes live in its sheet. */
     @Test fun railKeepsOnlyMascotQuickToolsAndSettings() {
         val store = StoneSettingsStore(context)
-        store.setShortcutProfile("custom")
-        store.setShortcutOrder(listOf("sort", "audio_mode_battery"))
         compose.setContent { LandscapeTestContent(store = store) }
         val rail = compose.onNodeWithTag("home-sidebar")
         rail.onChildren().assertAll(hasAnyDescendant(hasContentDescription(label(R.string.sort))).not())
         compose.onNodeWithContentDescription("Ahorro de batería").assertDoesNotExist()
         compose.onNodeWithContentDescription(label(R.string.sleep_timer)).assertDoesNotExist()
         compose.onNodeWithContentDescription(label(R.string.quick_tools), substring = true).performClick()
-        compose.onNodeWithText("Ahorro de batería").assertIsDisplayed()
-        compose.onNodeWithText("Ordenar").assertDoesNotExist()
+        // The four sound modes, and nothing else: Diagnóstico, Temporizador and Modo MCP live in Ajustes.
+        listOf("Ahorro de batería", "Balanceado", "Cine", "Dormilón").forEach {
+            compose.onNodeWithText(it).assertExists()
+        }
+        listOf("Ordenar", "Diagnóstico de rendimiento", "Temporizador", "Modo MCP").forEach {
+            compose.onNodeWithText(it).assertDoesNotExist()
+        }
     }
 
     @Test fun videoCoverOffersOpeningTheDedicatedVideoPlayer() {

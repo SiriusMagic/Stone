@@ -247,7 +247,6 @@
     <string name="audio_mode_balanced_info">Équilibre entre consommation, stabilité et qualité.</string>
     <string name="audio_mode_hifi_info">Qualité avant tout et accélération complète si l\'appareil le permet.</string>
     <string name="quick_action_activated">%1$s activé</string>
-    <string name="quick_action_confirmed">Raccourci exécuté : %1$s</string>
     <string name="about_stone">À propos de Stone</string>
     <string name="feedback_title">Avis et suggestions</string>
     <string name="feedback_report_bug">Signaler un bug</string>
@@ -301,8 +300,6 @@
     <string name="audio_output_intro">Consultez la sortie qu\'Android utilise actuellement. La sélection avancée dépend du système et de l\'appareil connecté.</string>
     <string name="audio_output_current">Sortie actuelle</string>
     <string name="audio_output_open_settings">Ouvrir les paramètres son du système</string>
-    <string name="settings_home_shortcuts">Icônes d\'accueil</string>
-    <string name="home_shortcut_hint">Choisissez les raccourcis affichés dans la barre principale.</string>
     <string name="restore_defaults">Rétablir la configuration par défaut</string>
     <string name="playlist_cover_title">Pochette de la playlist</string>
     <string name="playlist_cover_message">Choisissez une pochette personnalisée ou revenez à la mosaïque automatique.</string>
@@ -477,11 +474,6 @@
     <string name="custom_font_style">Style de police</string>
     <string name="custom_font_roman">Romain</string>
     <string name="custom_font_italic">Italique</string>
-    <string name="widgets_title">Widgets</string>
-    <string name="widget_intro">Ajoute un widget à l\'écran d\'accueil pour contrôler la musique sans ouvrir Stone.</string>
-    <string name="widget_player_name">Lecteur de musique</string>
-    <string name="widget_add">Ajouter</string>
-    <string name="widget_manual">Ton lanceur ne peut pas l\'ajouter d\'ici : appui long sur l\'écran d\'accueil › Widgets › Stone.</string>
     <string name="widget_idle">Touche pour ouvrir Stone</string>
     <string name="widget_description">Contrôle la musique depuis l\'écran d\'accueil</string>
     <string name="recommendations_title">Recommandé pour toi</string>

@@ -247,7 +247,6 @@
     <string name="audio_mode_balanced_info">Ausgewogen zwischen Verbrauch, Stabilität und Qualität.</string>
     <string name="audio_mode_hifi_info">Qualität zuerst und volle Beschleunigung, wenn das Gerät es erlaubt.</string>
     <string name="quick_action_activated">%1$s aktiviert</string>
-    <string name="quick_action_confirmed">Verknüpfung ausgeführt: %1$s</string>
     <string name="about_stone">Über Stone</string>
     <string name="feedback_title">Feedback und Vorschläge</string>
     <string name="feedback_report_bug">Fehler melden</string>
@@ -301,8 +300,6 @@
     <string name="audio_output_intro">Sieh nach, welche Ausgabe Android gerade nutzt. Die erweiterte Auswahl hängt vom System und vom verbundenen Gerät ab.</string>
     <string name="audio_output_current">Aktuelle Ausgabe</string>
     <string name="audio_output_open_settings">Toneinstellungen des Systems öffnen</string>
-    <string name="settings_home_shortcuts">Startsymbole</string>
-    <string name="home_shortcut_hint">Wähle, welche Verknüpfungen in der Hauptleiste erscheinen.</string>
     <string name="restore_defaults">Standardeinstellungen wiederherstellen</string>
     <string name="playlist_cover_title">Playlist-Cover</string>
     <string name="playlist_cover_message">Wähle ein eigenes Cover oder kehre zum automatischen Cover-Mosaik zurück.</string>
@@ -477,11 +474,6 @@
     <string name="custom_font_style">Schriftstil</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Kursiv</string>
-    <string name="widgets_title">Widgets</string>
-    <string name="widget_intro">Füge ein Widget zum Startbildschirm hinzu, um Musik ohne Öffnen von Stone zu steuern.</string>
-    <string name="widget_player_name">Musikplayer</string>
-    <string name="widget_add">Hinzufügen</string>
-    <string name="widget_manual">Dein Launcher kann es nicht von hier hinzufügen: Startbildschirm lang drücken › Widgets › Stone.</string>
     <string name="widget_idle">Tippen, um Stone zu öffnen</string>
     <string name="widget_description">Musik vom Startbildschirm steuern</string>
     <string name="recommendations_title">Empfehlungen für dich</string>

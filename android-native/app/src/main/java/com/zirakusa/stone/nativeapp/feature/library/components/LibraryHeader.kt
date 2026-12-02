@@ -23,7 +23,7 @@ import kotlinx.coroutines.launch
 
 /**
  * Only three things on top: the mascot, the quick tools button (it shows the active sound mode) and
- * Ajustes. Battery, balance, night and the other shortcuts live in "Herramientas rápidas".
+ * Ajustes. The sound modes (battery, balance, cine, night) live in "Herramientas rápidas".
  */
 @Composable fun LibraryHeader(onSettings: () -> Unit, onPenguinClick: () -> Unit = {},
     quickActions: List<QuickActionDefinition> = emptyList(), activeQuickActionIds: Set<String> = emptySet(),

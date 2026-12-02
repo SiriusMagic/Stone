@@ -59,8 +59,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
     immersiveEnabled: Boolean = true,
     onImmersiveEnabledChange: (Boolean) -> Unit = {},
     shakeToReport: Boolean = true,
-    onShakeToReportChange: (Boolean) -> Unit = {},
-    onShortcutChange: (String, Boolean) -> Unit = { _, _ -> }) {
+    onShakeToReportChange: (Boolean) -> Unit = {}) {
     var settingsQuery by rememberSaveable { mutableStateOf("") }
     // In a sub-page the back gesture returns to the settings menu; on the menu it closes the sheet.
     ModalBottomSheet(onDismissRequest = { if (page != null) onPage(if (page in legalPages) "about" else null) else onClose() },
@@ -120,10 +119,6 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                             { onPage("custom") }),
                         SettingsMenuItem(Icons.Default.Fullscreen, stringResource(R.string.immersive_screen), "",
                             "personalización apariencia pantalla inmersiva barras sistema reproductor biblioteca", { onPage("immersive") }),
-                        SettingsMenuItem(Icons.Default.Widgets, stringResource(R.string.widgets_title), "",
-                            "personalización widget pantalla principal escritorio inicio reproductor", { onPage("widgets") }),
-                        SettingsMenuItem(Icons.Default.Apps, stringResource(R.string.settings_home_shortcuts), "",
-                            "personalización inicio iconos accesos rápidos barra", { onPage("shortcuts") }),
                         SettingsMenuItem(Icons.Default.Language, stringResource(R.string.settings_language),
                             languages.find { it.code == language }?.label.orEmpty(), "personalización idioma lenguaje", { onPage("language") })
                     )),
@@ -170,14 +165,12 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                     "language" -> languages.forEach { item ->
                         SettingsChoiceText(item.label, language == item.code) { onLanguage(item.code) }
                     }
-                    "shortcuts" -> HomeShortcutDetail(store, onShortcutChange)
                     "library-scan" -> LibraryScanSettings(store)
                     // Temas y personalización: preview and three tabs; the theme lives in "Apariencia".
                     "custom", "theme" -> LookSettings(store, theme, onTheme)
                     "notifications" -> NotificationSettings(store)
                     "audio-levels" -> AudioLevelSettings(store, playback)
                     "api-mode" -> com.zirakusa.stone.nativeapp.feature.settings.api.ApiModeSettings()
-                    "widgets" -> WidgetSettings()
                     "immersive" -> ImmersiveSettingsDetail(immersiveEnabled, onImmersiveEnabledChange)
                     "playback" -> {
                         PlaybackDetail(store, playback, { onPage("audio-mode") },
@@ -225,12 +218,10 @@ private val legalPages = setOf("privacy", "terms", "licenses")
 @Composable private fun pageTitle(page: String) = stringResource(when (page) {
     "theme", "custom" -> R.string.personalization_title; "language" -> R.string.settings_language
     "notifications" -> R.string.settings_section_notifications
-    "shortcuts" -> R.string.settings_home_shortcuts
     "immersive" -> R.string.immersive_screen
     "library-scan" -> R.string.device_scan
     "audio-levels" -> R.string.audio_levels_title
     "api-mode" -> R.string.api_title
-    "widgets" -> R.string.widgets_title
     "playback" -> R.string.settings_playback; "audio-mode" -> R.string.audio_mode
     "video", "video-controls" -> R.string.video_settings
     "hardware-acceleration" -> R.string.hardware_acceleration

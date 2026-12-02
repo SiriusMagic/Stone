@@ -130,7 +130,6 @@
     <string name="audio_mode_battery_info">Reduces processor work and suspends audio effects while active to prioritize battery life.</string><string name="audio_mode_balanced_info">Balance between power, stability and quality.</string>
     <string name="audio_mode_hifi_info">Priority quality and full acceleration when supported by the device.</string>
     <string name="quick_action_activated">%1$s activated</string>
-    <string name="quick_action_confirmed">Shortcut executed: %1$s</string>
     <string name="theme_gray">Gray</string><string name="theme_light">Light</string>
     <string name="theme_midnight">Midnight</string>
     <string name="theme_amoled">AMOLED black</string>
@@ -138,8 +137,6 @@
     <string name="gapless">Gapless playback</string><string name="gapless_hint">Joins songs with no silence between them and skips the silence recorded at the start and end of each file.</string>
     <string name="crossfade">Crossfade</string><string name="crossfade_hint">Fades the volume out at the end of each song and back in as the next one starts.</string>
     <string name="notify_new_files">New file notifications</string>
-    <string name="settings_home_shortcuts">Home shortcuts</string>
-    <string name="home_shortcut_hint">Choose which shortcuts appear in the main toolbar.</string>
     <string name="analyze_audio">Analyze audio</string>
     <string name="compare_original">Compare original</string>
     <string name="eq_electronic">Electronic</string><string name="eq_heavy_metal">Heavy metal</string>
@@ -379,11 +376,6 @@
     <string name="custom_font_style">Letter style</string>
     <string name="custom_font_roman">Roman</string>
     <string name="custom_font_italic">Italic</string>
-    <string name="widgets_title">Widgets</string>
-    <string name="widget_intro">Add a widget to your home screen to control music without opening Stone.</string>
-    <string name="widget_player_name">Music player</string>
-    <string name="widget_add">Add</string>
-    <string name="widget_manual">Your launcher cannot add it from here: long-press the home screen › Widgets › Stone.</string>
     <string name="widget_idle">Tap to open Stone</string>
     <string name="widget_description">Control music from the home screen</string>
     <string name="recommendations_title">Recommended for you</string>

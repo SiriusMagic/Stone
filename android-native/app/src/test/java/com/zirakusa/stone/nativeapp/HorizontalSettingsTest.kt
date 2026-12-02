@@ -17,18 +17,13 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class HorizontalSettingsTest {
-    @Test fun horizontalPreferenceSurvivesReopeningTheStoreWithoutChangingShortcuts() {
+    @Test fun horizontalPreferenceSurvivesReopeningTheStore() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val store = StoneSettingsStore(context)
         assertEquals(LandscapeLayoutMode.ALWAYS, store.read().landscapeLayoutMode)
-        store.setShortcutProfile("custom")
-        store.setShortcutVisible("sort", false)
         store.setLandscapeLayoutMode(LandscapeLayoutMode.LIBRARY_ONLY)
         val reopened = StoneSettingsStore(context)
         assertEquals(LandscapeLayoutMode.LIBRARY_ONLY, reopened.read().landscapeLayoutMode)
-        assertFalse(reopened.shortcutVisible("sort"))
-        assertEquals("custom", reopened.shortcutProfile())
-        store.setShortcutVisible("sort", true)
     }
 
     @Test fun videoControlsKeepTheirOrderAndVisibilityAfterReopeningTheStore() {
