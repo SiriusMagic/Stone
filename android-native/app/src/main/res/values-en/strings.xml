@@ -57,7 +57,7 @@
     <string name="remove_from_playlist">Remove from playlist</string><string name="add_to_playlist_title">Add to playlist</string>
     <string name="no_playlists">Create a playlist first</string>
     <string name="recently_deleted">Recently deleted</string><string name="restore">Restore</string>
-    <string name="recently_deleted_hint">Restore a song or remove it from the device for good.</string>
+    <string name="recently_deleted_hint">Restore or permanently delete from the device.</string>
     <string name="trash_empty">The trash is empty.</string>
     <string name="empty_trash">Empty</string>
     <string name="delete_forever">Delete forever</string>

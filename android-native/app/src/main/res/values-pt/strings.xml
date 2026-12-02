@@ -140,7 +140,7 @@
     <string name="no_playlists">Crie uma playlist primeiro</string>
     <string name="recently_deleted">Excluídas recentemente</string>
     <string name="restore">Restaurar</string>
-    <string name="recently_deleted_hint">Restaure uma música ou apague-a do aparelho para sempre.</string>
+    <string name="recently_deleted_hint">Restaure ou apague permanentemente do aparelho.</string>
     <string name="trash_empty">A lixeira está vazia.</string>
     <string name="empty_trash">Esvaziar</string>
     <string name="delete_forever">Excluir para sempre</string>

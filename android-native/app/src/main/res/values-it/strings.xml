@@ -140,7 +140,7 @@
     <string name="no_playlists">Crea prima una playlist</string>
     <string name="recently_deleted">Eliminati di recente</string>
     <string name="restore">Ripristina</string>
-    <string name="recently_deleted_hint">Ripristina un brano o cancellalo per sempre dal dispositivo.</string>
+    <string name="recently_deleted_hint">Ripristina o elimina definitivamente dal dispositivo.</string>
     <string name="trash_empty">Il cestino è vuoto.</string>
     <string name="empty_trash">Svuota</string>
     <string name="delete_forever">Elimina per sempre</string>

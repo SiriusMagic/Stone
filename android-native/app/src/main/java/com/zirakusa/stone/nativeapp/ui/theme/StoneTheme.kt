@@ -22,6 +22,10 @@ object StonePalette {
     var Yellow by mutableStateOf(Color(0xFFF5C518))
     /** Text and icons drawn on top of the accent. */
     val OnAccent = Color(0xFF0A0A0E)
+    /** Destructive actions ("Vaciar", "Eliminar para siempre"): soft red text and pills. */
+    val Danger = Color(0xFFEF4444)
+    /** Filled destructive button; darker so white text keeps its contrast. */
+    val DangerStrong = Color(0xFFDC2626)
     /** Text and icon colours chosen in Personalizado. */
     var Text by mutableStateOf(Color.White)
     var IconTint by mutableStateOf(Color.White)
