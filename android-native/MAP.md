@@ -132,7 +132,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
 - `PlaylistLibrary.kt` (117)
 - `QuickToolsSheet.kt` (78) The header's wave button:
-- `RecentlyDeletedSheet.kt` (116) Trash:
+- `RecentlyDeletedSheet.kt` (172) Trash:
 - `SongGridCard.kt` (41) Song card of the "Grande" layout:
 
 ## app/feature/library/video
@@ -269,7 +269,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LauncherIcon.kt` (70) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
 - `StoneLook.kt` (140) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
-- `StoneTheme.kt` (103) Depth by tone:
+- `StoneTheme.kt` (107) Depth by tone:
 
 ## core/
 - `HomeLayout.kt` (39) Pure window policy:

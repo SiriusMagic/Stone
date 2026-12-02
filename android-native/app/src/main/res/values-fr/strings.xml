@@ -140,7 +140,7 @@
     <string name="no_playlists">Créez d\'abord une playlist</string>
     <string name="recently_deleted">Supprimées récemment</string>
     <string name="restore">Restaurer</string>
-    <string name="recently_deleted_hint">Restaurez une chanson ou effacez-la définitivement de l\'appareil.</string>
+    <string name="recently_deleted_hint">Restaurez ou effacez définitivement de l\'appareil.</string>
     <string name="trash_empty">La corbeille est vide.</string>
     <string name="empty_trash">Vider</string>
     <string name="delete_forever">Supprimer définitivement</string>

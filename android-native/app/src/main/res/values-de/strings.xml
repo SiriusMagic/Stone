@@ -140,7 +140,7 @@
     <string name="no_playlists">Erstelle zuerst eine Playlist</string>
     <string name="recently_deleted">Zuletzt gelöscht</string>
     <string name="restore">Wiederherstellen</string>
-    <string name="recently_deleted_hint">Stelle einen Song wieder her oder lösche ihn endgültig vom Gerät.</string>
+    <string name="recently_deleted_hint">Wiederherstellen oder endgültig vom Gerät löschen.</string>
     <string name="trash_empty">Der Papierkorb ist leer.</string>
     <string name="empty_trash">Leeren</string>
     <string name="delete_forever">Endgültig löschen</string>

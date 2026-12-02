@@ -1,3 +1,15 @@
+# Stone Kotlin 1.7.32
+
+- **Papelera sin diálogos colgados**: mientras un archivo se borra, su fila muestra un círculo de progreso y no se puede
+  volver a eliminar (ni «Vaciar»). La canción sale de la lista y aparece «La papelera está vacía» solo cuando el
+  archivo ya no está en el teléfono. Si la canción deja la papelera con el aviso abierto, el aviso se cierra solo.
+- Si Android no deja borrar el archivo (permiso de carpeta, o cancelas su propio aviso), la canción se queda en la
+  papelera y Stone lo avisa, en vez de darla por eliminada.
+- **Papelera más clara**: subtítulo más corto («Restaura o borra permanentemente del dispositivo»), «Vaciar» como píldora
+  roja suave, botones redondos con fondo y separados (mantén pulsado para ver su nombre), y cada fila muestra artista,
+  duración y tamaño del archivo.
+- En «¿Eliminar para siempre?», «Cancelar» queda neutro y «Eliminar para siempre» es un botón rojo.
+
 # Stone Kotlin 1.7.31
 
 - **Un solo color de acento**: el dorado del pingüino. Se va el azul eléctrico: la pestaña activa, la vista elegida, la
