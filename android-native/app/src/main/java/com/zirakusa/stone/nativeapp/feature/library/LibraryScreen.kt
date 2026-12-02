@@ -3,16 +3,25 @@ package com.zirakusa.stone.nativeapp.feature.library
 import android.net.Uri
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.*
+import androidx.compose.material.icons.automirrored.outlined.Sort
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
+import androidx.compose.ui.input.nestedscroll.NestedScrollSource
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.zIndex
@@ -40,7 +49,7 @@ private val defaultVisibleHomeShortcutKeys = homeShortcutKeys.toSet() + QuickAct
 private val allQuickActionIds = homeShortcutKeys + QuickActionRegistry.preferredIds +
     QuickActionRegistry.operational.map { it.id }.filterNot { it in homeShortcutKeys || it in QuickActionRegistry.preferredIds }
 private val legacyDefinitions = listOf(
-    QuickActionDefinition("sort", "Ordenar", "Ordenar biblioteca", Icons.Default.Sort, true)
+    QuickActionDefinition("sort", "Ordenar", "Ordenar biblioteca", Icons.AutoMirrored.Outlined.Sort, true)
 )
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -83,7 +92,9 @@ private val legacyDefinitions = listOf(
     var sheet by rememberSaveable { mutableStateOf<String?>(null) }
     var sort by LibraryViewState::sort
     var descending by LibraryViewState::descending
-    var moreQuickActions by rememberSaveable { mutableStateOf(false) }
+    var quickToolsOpen by rememberSaveable { mutableStateOf(false) }
+    var searchCollapsed by rememberSaveable { mutableStateOf(false) }
+    val collapseSearch = rememberCollapseOnScroll { searchCollapsed = it }
     var feedbackQuickActionId by remember { mutableStateOf<String?>(null) }
     var shortcutRevision by remember { mutableIntStateOf(0) }
     val contentState = rememberSaveableStateHolder()
@@ -105,6 +116,8 @@ private val legacyDefinitions = listOf(
         } else ordered
         profileOrdered.mapNotNull { id -> definitions.find { it.id == id }?.takeIf { shortcuts[id] == true } }
     }
+    // Sort has its own button above the list; the header sheet keeps the rest.
+    val headerTools = remember(quickActions) { quickActions.filterNot { it.id == "sort" } }
     LaunchedEffect(artistDestination) {
         artistDestination?.takeIf { it.isNotBlank() }?.let { artist ->
             tab = LibraryTab.Artists
@@ -167,7 +180,7 @@ private val legacyDefinitions = listOf(
                 onOpenSettings(); onSettingsPage("system-diagnostics"); onSettingsSheetVisible(true)
             }
         }
-        moreQuickActions = false
+        quickToolsOpen = false
     }
     val songs = rememberLibrarySongs(state, query, sort, descending)
     BackHandler(enabled = collection != null || query.isNotEmpty()) {
@@ -189,31 +202,29 @@ private val legacyDefinitions = listOf(
             LandscapeLibraryHeading(tab, songs.count { !it.isVideo }, state.scanning,
                 onFolder, { tab = LibraryTab.Folders; collection = null })
         } else Box(fixedChrome) {
-            LibraryHeader(state.scanning, {}, onFolder, { sheet = "sort" }, {
-                    onOpenSettings(); onSettingsSheetVisible(true)
-                },
-                showSearch = false, showFolder = false,
-                showSort = shortcuts["sort"] != false, showEqualizer = false,
-                quickActions = quickActions,
-                onQuickAction = dispatchQuickAction, onMoreQuickActions = { moreQuickActions = true },
-                activeQuickActionIds = highlightedQuickActionIds)
+            LibraryHeader(onSettings = { onOpenSettings(); onSettingsSheetVisible(true) },
+                quickActions = headerTools, activeQuickActionIds = highlightedQuickActionIds,
+                onQuickTools = { quickToolsOpen = true })
         }
-        // Search is always on screen, so the header no longer carries a magnifier.
-        Box(fixedChrome) { LibrarySearch(query) { query = it } }
+        // Search sits under the header and folds away while scrolling down, back on scrolling up.
+        AnimatedVisibility(!searchCollapsed || query.isNotEmpty(), fixedChrome,
+            enter = expandVertically() + fadeIn(), exit = shrinkVertically() + fadeOut()) {
+            LibrarySearch(query) { query = it }
+        }
         Box(fixedChrome) { LibraryTabs(tab, landscape = layout.sidebar) { tab = it; collection = null } }
         if (state.scanning) Box(fixedChrome) { LinearProgressIndicator(Modifier.fillMaxWidth()) }
         if (state.failed) Box(fixedChrome) {
             Text(stringResource(R.string.scan_failed), Modifier.padding(horizontal = 16.dp),
                 color = MaterialTheme.colorScheme.error)
         }
-        Box(Modifier.weight(1f).fillMaxWidth().clipToBounds().zIndex(0f)) {
+        Box(Modifier.weight(1f).fillMaxWidth().clipToBounds().zIndex(0f).nestedScroll(collapseSearch)) {
         contentState.SaveableStateProvider("${tab.name}:${collection.orEmpty()}") {
         LibraryContent(state, songs, tab, collection, { collection = it }, query.isNotEmpty(),
             canPlay, currentId, onPlay, onFolder, Modifier.fillMaxSize(), onCreatePlaylist,
             onRemoveFromPlaylist, onDelete, onAudioOnly, onOpenFolders = {
                 tab = LibraryTab.Folders
                 collection = null
-            }, compact = layout.sidebar,
+            }, compact = layout.sidebar, onSort = { sheet = "sort" },
             onVideoOptions = onVideoOptions,
             videoLibraryLayout = videoLibraryLayout,
             onVideoLibraryLayoutChange = onVideoLibraryLayoutChange,
@@ -239,14 +250,25 @@ private val legacyDefinitions = listOf(
         shortcuts = shortcuts + (key to visible)
         shortcutRevision++
     }
-    if (moreQuickActions) ModalBottomSheet(onDismissRequest = { moreQuickActions = false }) {
-        com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect()
-        Column(Modifier.fillMaxWidth().padding(20.dp)) {
-            Text(stringResource(R.string.more_options), style = MaterialTheme.typography.titleLarge)
-            quickActions.drop(8).forEach { action ->
-                TextButton(onClick = { dispatchQuickAction(action.id) }, modifier = Modifier.fillMaxWidth()) {
-                    Icon(action.icon, action.label); Spacer(Modifier.width(14.dp)); Text(action.label, Modifier.weight(1f))
+    if (quickToolsOpen) QuickToolsSheet(headerTools, highlightedQuickActionIds, dispatchQuickAction) {
+        quickToolsOpen = false
+    }
+}
+
+/**
+ * Folds the search bar while the list moves down and brings it back when it moves up (or is pulled
+ * at the top). Only real scrolling counts, so a short list never hides it.
+ */
+@Composable private fun rememberCollapseOnScroll(onCollapse: (Boolean) -> Unit): NestedScrollConnection {
+    val update by rememberUpdatedState(onCollapse)
+    return remember {
+        object : NestedScrollConnection {
+            override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
+                when {
+                    consumed.y < -6f -> update(true)
+                    consumed.y > 6f || available.y > 6f -> update(false)
                 }
+                return Offset.Zero
             }
         }
     }

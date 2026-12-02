@@ -83,7 +83,6 @@
     <string name="set_ringtone">Als Klingelton festlegen</string>
     <string name="sleep_timer">Sleep-Timer</string>
     <string name="sleep_timer_active">Timer aktiv</string>
-        <string name="floating_window">Schwebendes Fenster</string>
     <string name="delete">Löschen</string>
     <string name="manage">Verwalten</string>
     <string name="delete_album">Album löschen</string>
@@ -530,7 +529,6 @@
     <string name="video_subtitles">Untertitel</string>
     <string name="video_size">Größe</string>
     <string name="video_background_play">Wiedergabe im Hintergrund</string>
-    <string name="video_floating_window">Schwebendes Fenster</string>
     <string name="video_night_mode">Nachtmodus</string>
     <string name="video_brightness">Helligkeit</string>
     <string name="video_volume">Lautstärke</string>
@@ -551,4 +549,5 @@
     <string name="api_by_arka">Arka steuert den MCP-Modus von Stone und der ganzen Familie: einschalten, lokal für Lucía erlauben und Tokens für deine Agenten (Claude, ChatGPT…) erstellen.</string>
     <string name="api_no_arka">Installiere Arka, um den MCP-Modus einzuschalten.</string>
     <string name="api_open_arka">Arka öffnen</string>
+    <string name="quick_tools">Schnellwerkzeuge</string>
 </resources>

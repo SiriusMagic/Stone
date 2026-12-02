@@ -32,7 +32,7 @@ internal val landscapePlayback = PlaybackState(ready = true, playing = true,
 
 @Composable internal fun LandscapeTestContent(
     layout: HomeLayout = homeLayout(LocalConfiguration.current.screenWidthDp.toFloat(), true,
-        false, false, false, LandscapeLayoutMode.ALWAYS),
+        false, false, LandscapeLayoutMode.ALWAYS),
     songs: List<Song> = landscapeSongs, event: (String) -> Unit = {},
     store: StoneSettingsStore? = null, inset: Int = 0,
 ) {

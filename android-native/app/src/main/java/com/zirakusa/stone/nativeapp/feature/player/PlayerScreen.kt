@@ -53,7 +53,6 @@ import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerSheetsState
 import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerTool
 import com.zirakusa.stone.nativeapp.feature.player.sheets.rememberPlayerSheetsState
 import com.zirakusa.stone.nativeapp.feature.player.video.FullscreenVideoPlayer
-import com.zirakusa.stone.nativeapp.feature.player.video.PictureInPictureVideoPlayer
 import com.zirakusa.stone.nativeapp.feature.player.video.PortraitVideoPlayer
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoControlSettings
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
@@ -66,7 +65,6 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
     onMetadataChanged: () -> Unit, playlists: List<StonePlaylist>,
     onCreatePlaylist: (String) -> Unit, onAddToPlaylist: (String, Song) -> Unit,
     modifier: Modifier = Modifier, onArtist: () -> Unit = {}, onRecommendations: () -> Unit = {},
-    isPictureInPicture: Boolean = false,
     onAudioOnly: (Song) -> Unit = {},
     sheets: PlayerSheetsState = rememberPlayerSheetsState(),
     videoScale: VideoScale = VideoScale.AUTO,
@@ -93,10 +91,6 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
     }
     val animatedBackground by animateColorAsState(dynamicBackground, animationSpec = tween(350),
         label = "player-background")
-    if (isPictureInPicture && song?.isVideo == true) {
-        PictureInPictureVideoPlayer(playback, videoScale)
-        return
-    }
     val progress = rememberPlayerProgress(state, playback)
     val audioControls = rememberPlaybackControls(song?.id.orEmpty())
     val audioSwipeModifier = if (song?.isVideo != true) Modifier.pointerInput(song?.id) {

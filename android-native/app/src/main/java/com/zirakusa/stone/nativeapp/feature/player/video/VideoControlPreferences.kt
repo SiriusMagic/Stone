@@ -5,7 +5,6 @@ import androidx.compose.material.icons.filled.ClosedCaption
 import androidx.compose.material.icons.filled.Crop
 import androidx.compose.material.icons.filled.Forward10
 import androidx.compose.material.icons.filled.Headphones
-import androidx.compose.material.icons.filled.PictureInPictureAlt
 import androidx.compose.material.icons.filled.QueueMusic
 import androidx.compose.material.icons.filled.Repeat
 import androidx.compose.material.icons.filled.Replay10
@@ -27,7 +26,6 @@ enum class VideoControlId(val key: String) {
     Forward("forward"),
     Repeat("repeat"),
     Subtitles("subtitles"),
-    FloatingWindow("pip"),
     Mute("mute")
 }
 
@@ -47,7 +45,6 @@ object VideoControlRegistry {
         VideoControlDefinition(VideoControlId.Forward, Icons.Default.Forward10, R.string.video_forward_10),
         VideoControlDefinition(VideoControlId.Repeat, Icons.Default.Repeat, R.string.play_mode),
         VideoControlDefinition(VideoControlId.Subtitles, Icons.Default.ClosedCaption, R.string.subtitles),
-        VideoControlDefinition(VideoControlId.FloatingWindow, Icons.Default.PictureInPictureAlt, R.string.floating_window),
         VideoControlDefinition(VideoControlId.Mute, Icons.Default.VolumeOff, R.string.video_mute),
     )
 

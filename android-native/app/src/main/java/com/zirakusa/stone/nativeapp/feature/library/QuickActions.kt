@@ -1,7 +1,13 @@
 package com.zirakusa.stone.nativeapp.feature.library
 
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.*
+import androidx.compose.material.icons.outlined.Balance
+import androidx.compose.material.icons.outlined.BatterySaver
+import androidx.compose.material.icons.outlined.Bedtime
+import androidx.compose.material.icons.outlined.GraphicEq
+import androidx.compose.material.icons.outlined.Hub
+import androidx.compose.material.icons.outlined.Memory
+import androidx.compose.material.icons.outlined.Timer
 import androidx.compose.ui.graphics.vector.ImageVector
 
 data class QuickActionDefinition(val id: String, val label: String, val description: String,
@@ -26,16 +32,16 @@ object QuickActionRegistry {
 
     val definitions = listOf(
         QuickActionDefinition("audio_mode_battery", "Ahorro de batería",
-            "Menor consumo y efectos reducidos", Icons.Default.BatteryFull, true),
+            "Menor consumo y efectos reducidos", Icons.Outlined.BatterySaver, true),
         QuickActionDefinition("audio_mode_balanced", "Balanceado",
-            "Ruta automática y equilibrio de calidad", Icons.Default.Balance, true),
+            "Ruta automática y equilibrio de calidad", Icons.Outlined.Balance, true),
         QuickActionDefinition("audio_mode_hifi", "Cine",
-            "Calidad prioritaria y aceleración completa", Icons.Default.GraphicEq, true),
+            "Calidad prioritaria y aceleración completa", Icons.Outlined.GraphicEq, true),
         QuickActionDefinition("audio_mode_sleepy", "Dormilón",
-            "Volumen máximo al 10 % para dormir", Icons.Default.Bedtime, true),
-        QuickActionDefinition("diagnostics", "Diagnóstico de rendimiento", "CPU, RAM y audio", Icons.Default.Memory, true),
-        QuickActionDefinition("sleep_timer", "Temporizador", "Pausa la música al dormir", Icons.Default.Timer, true),
-        QuickActionDefinition("api_mode", "Modo MCP", "Conecta un asistente de IA", Icons.Default.Hub, true),
+            "Volumen máximo al 10 % para dormir", Icons.Outlined.Bedtime, true),
+        QuickActionDefinition("diagnostics", "Diagnóstico de rendimiento", "CPU, RAM y audio", Icons.Outlined.Memory, true),
+        QuickActionDefinition("sleep_timer", "Temporizador", "Pausa la música al dormir", Icons.Outlined.Timer, true),
+        QuickActionDefinition("api_mode", "Modo MCP", "Conecta un asistente de IA", Icons.Outlined.Hub, true),
     )
     val operational = definitions.filter { it.available && it.id in available }
 }

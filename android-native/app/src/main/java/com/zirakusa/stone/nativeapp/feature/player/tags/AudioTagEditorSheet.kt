@@ -130,8 +130,8 @@ import java.io.ByteArrayOutputStream
         }
         Row(Modifier.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             FilledTonalButton(onClick = { picker.launch("image/*") }, enabled = supported) {
-                Icon(Icons.Default.Edit, null, tint = StonePalette.Blue, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.tags_change), color = StonePalette.Blue)
+                Icon(Icons.Default.Edit, null, tint = StonePalette.Yellow, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.tags_change), color = StonePalette.Yellow)
             }
             OutlinedButton(onClick = { tags = tags.copy(cover = null, removeCover = true); preview = null }, enabled = supported) {
                 Icon(Icons.Default.HideImage, stringResource(R.string.video_metadata_remove_cover))

@@ -36,9 +36,9 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                     IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back)) }
                     Text(stringResource(title), Modifier.weight(1f), fontSize = 21.sp, fontWeight = FontWeight.Bold)
                     Button(onClick = onSave, enabled = canSave && !busy, colors = ButtonDefaults.buttonColors(
-                        containerColor = StonePalette.Blue, contentColor = Color.White)) { Text(stringResource(R.string.save)) }
+                        containerColor = StonePalette.Yellow, contentColor = StonePalette.OnAccent)) { Text(stringResource(R.string.save)) }
                 }
-                if (busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = StonePalette.Blue)
+                if (busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = StonePalette.Yellow)
                 Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
                     .padding(start = 24.dp, end = 24.dp, bottom = 32.dp),
                     content = content)
@@ -55,8 +55,8 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     TextField(value, onChange, Modifier.fillMaxWidth(), singleLine = singleLine,
         placeholder = placeholder?.let { { Text(stringResource(it), color = StonePalette.Hint) } },
         colors = TextFieldDefaults.colors(focusedContainerColor = Color.Transparent,
-            unfocusedContainerColor = Color.Transparent, focusedIndicatorColor = StonePalette.Blue,
-            unfocusedIndicatorColor = StonePalette.Border, cursorColor = StonePalette.Blue))
+            unfocusedContainerColor = Color.Transparent, focusedIndicatorColor = StonePalette.Yellow,
+            unfocusedIndicatorColor = StonePalette.Border, cursorColor = StonePalette.Yellow))
 }
 
 /** Read-only information row (duration, size, path). */
@@ -79,7 +79,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                 Text(stringResource(R.string.tags_suggestion_name, title))
                 if (artist.isNotBlank()) Text(stringResource(R.string.tags_suggestion_artist, artist), Modifier.padding(top = 4.dp))
             }
-            TextButton(onClick = onReplace) { Text(stringResource(R.string.tags_replace), color = StonePalette.Blue, fontSize = 16.sp) }
+            TextButton(onClick = onReplace) { Text(stringResource(R.string.tags_replace), color = StonePalette.Yellow, fontSize = 16.sp) }
         }
     }
 }

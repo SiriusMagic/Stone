@@ -13,7 +13,6 @@ import com.zirakusa.stone.nativeapp.feature.player.lyrics.LyricsSheet
 import com.zirakusa.stone.nativeapp.feature.player.rememberSongTint
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoOptionsSheet
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
-import com.zirakusa.stone.nativeapp.feature.player.video.enterVideoPictureInPicture
 
 /** Shared by the full player and the home dock; only the visible presentation owns this host. */
 @Composable internal fun PlayerSheetsHost(sheets: PlayerSheetsState, state: PlaybackState,
@@ -80,10 +79,6 @@ internal fun selectPlayerTool(context: Context, sheets: PlayerSheetsState, selec
         PlayerTool.Share -> {
             song?.let { runCatching { SongActions.share(context, it.uri, it.title) }
                 .onFailure { error -> Toast.makeText(context, error.message, Toast.LENGTH_LONG).show() } }
-            sheets.actionSong = null
-        }
-        PlayerTool.FloatingWindow -> {
-            enterVideoPictureInPicture(context, playback.player())
             sheets.actionSong = null
         }
         else -> sheets.tool = selected

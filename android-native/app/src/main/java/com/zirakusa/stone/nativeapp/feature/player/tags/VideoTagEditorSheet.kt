@@ -98,7 +98,7 @@ import java.util.Locale
                 bitmap != null -> Image(bitmap.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
                 else -> StoneArtwork(song.artworkSource, song.modifiedMs, Modifier.fillMaxSize())
             }
-            Icon(Icons.Default.Edit, stringResource(R.string.tags_change), tint = StonePalette.Blue,
+            Icon(Icons.Default.Edit, stringResource(R.string.tags_change), tint = StonePalette.Yellow,
                 modifier = Modifier.align(Alignment.BottomEnd).padding(10.dp).size(22.dp))
         }
         Row(Modifier.padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -121,9 +121,9 @@ import java.util.Locale
         UnderlineField(R.string.tags_name, draft.title) { draft = draft.copy(title = it) }
         Row(Modifier.fillMaxWidth().padding(top = 18.dp).clickable { details = !details },
             verticalAlignment = Alignment.CenterVertically) {
-            Text(stringResource(R.string.video_more_details), Modifier.weight(1f), color = StonePalette.Blue,
+            Text(stringResource(R.string.video_more_details), Modifier.weight(1f), color = StonePalette.Yellow,
                 fontWeight = FontWeight.Bold)
-            Icon(if (details) Icons.Default.ExpandLess else Icons.Default.ExpandMore, null, tint = StonePalette.Blue)
+            Icon(if (details) Icons.Default.ExpandLess else Icons.Default.ExpandMore, null, tint = StonePalette.Yellow)
         }
         if (details) {
             UnderlineField(R.string.video_metadata_author, draft.author) { draft = draft.copy(author = it) }

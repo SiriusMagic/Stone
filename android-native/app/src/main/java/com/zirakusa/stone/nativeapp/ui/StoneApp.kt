@@ -56,7 +56,6 @@ import com.zirakusa.stone.nativeapp.ui.system.ShakeDetector
 import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
 
 @Composable fun StoneApp(library: LibraryViewModel = viewModel(), playback: PlaybackViewModel = viewModel(),
-    isPictureInPicture: Boolean = false,
     windowOrientation: Int = Configuration.ORIENTATION_UNDEFINED) {
     val context = LocalContext.current
     val systemBarsController = (context as? MainActivity)?.immersiveSystemBars
@@ -211,11 +210,11 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
     val landscape = maxWidth > maxHeight || windowOrientation == Configuration.ORIENTATION_LANDSCAPE ||
         (windowOrientation == Configuration.ORIENTATION_UNDEFINED && configurationLandscape)
     val layout = homeLayout(maxWidth.value, landscape, playerOpen, currentSong?.isVideo == true,
-        isPictureInPicture, landscapeMode)
+        landscapeMode)
     // One global setting controls the Activity, library, players, settings and
     // every registered Compose window. It must not depend on the current tab
     // or player layout.
-    val immersiveRequest = immersiveEnabled && !isPictureInPicture
+    val immersiveRequest = immersiveEnabled
     LaunchedEffect(systemBarsController, immersiveRequest) {
         systemBarsController?.setImmersiveEnabled(immersiveRequest)
     }
@@ -254,7 +253,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                 onArtist = {
                     artistDestination = player.artist
                     playerOpen = false
-                }, onRecommendations = { recommendationsOpen = true }, isPictureInPicture = isPictureInPicture, onAudioOnly = { song ->
+                }, onRecommendations = { recommendationsOpen = true }, onAudioOnly = { song ->
                     audioOnlyId = song.id
                     playback.play(song.copy(isVideo = false), state.songs)
                     playerOpen = true

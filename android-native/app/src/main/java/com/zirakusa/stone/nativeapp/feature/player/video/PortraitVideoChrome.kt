@@ -90,9 +90,6 @@ import com.zirakusa.stone.nativeapp.feature.player.findActivity
                     }
                     Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically) {
-                        IconButton(onClick = { enterVideoPictureInPicture(context, playback.player()) }) {
-                            Icon(Icons.Default.PictureInPictureAlt, stringResource(R.string.video_floating_window), tint = Color.White)
-                        }
                         IconButton(onClick = playback::previous) { Icon(Icons.Default.SkipPrevious, stringResource(R.string.previous), Modifier.size(34.dp), tint = Color.White) }
                         IconButton(onClick = playback::toggle, Modifier.size(68.dp).border(3.dp, Color.White, CircleShape)) {
                             Icon(if (state.playing) Icons.Default.Pause else Icons.Default.PlayArrow,

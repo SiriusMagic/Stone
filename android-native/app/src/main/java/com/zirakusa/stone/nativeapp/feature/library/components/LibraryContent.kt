@@ -10,6 +10,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
+import androidx.compose.material.icons.outlined.CreateNewFolder
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -35,7 +36,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
     modifier: Modifier = Modifier, onCreatePlaylist: (String) -> Unit = {},
     onRemoveFromPlaylist: (String, Song) -> Unit = { _, _ -> },
     onDelete: (Song) -> Unit = {}, onAudioOnly: (Song) -> Unit = {},
-    onOpenFolders: () -> Unit = {}, compact: Boolean = false,
+    onOpenFolders: () -> Unit = {}, compact: Boolean = false, onSort: (() -> Unit)? = null,
     onVideoOptions: (Song) -> Unit = {},
     videoLibraryLayout: VideoLibraryLayout = VideoLibraryLayout.GRID,
     onVideoLibraryLayoutChange: (VideoLibraryLayout) -> Unit = {},
@@ -82,12 +83,9 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                     verticalAlignment = Alignment.CenterVertically) {
                     Text(pluralStringResource(R.plurals.song_count, visible.size, visible.size), Modifier.weight(1f),
                         color = StonePalette.SongSubtitle, fontSize = 15.sp)
-                    IconButton(onClick = onFolder, enabled = !state.scanning) {
-                        Icon(Icons.Default.CreateNewFolder, stringResource(R.string.choose_folder))
-                    }
-                    IconButton(onClick = onOpenFolders) {
-                        Icon(Icons.Default.Folder, stringResource(R.string.folders))
-                    }
+                    // Three thumb-sized actions: folders (add / browse), sort, and the layout toggle.
+                    FolderMenuButton(state.scanning, onFolder, onOpenFolders)
+                    if (onSort != null) StoneIconButton(StoneGlyph.Sort, stringResource(R.string.sort), onSort)
                     LayoutSelector(songLayout, { StoneLook.chooseSongLayout(it.key) })
                 }
             }
@@ -99,7 +97,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                     Text(pluralStringResource(R.plurals.folder_count, folderCount, folderCount), Modifier.weight(1f),
                         color = StonePalette.SongSubtitle, fontSize = 15.sp)
                     IconButton(onClick = onFolder, enabled = !state.scanning) {
-                        Icon(Icons.Default.CreateNewFolder, stringResource(R.string.choose_folder))
+                        Icon(Icons.Outlined.CreateNewFolder, stringResource(R.string.choose_folder))
                     }
                 }
             }
@@ -183,7 +181,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                     selectedIds = if (song.id in selectedIds) selectedIds - song.id else selectedIds + song.id
                 }, verticalAlignment = Alignment.CenterVertically) {
                     RadioButton(song.id in selectedIds, null,
-                        colors = RadioButtonDefaults.colors(selectedColor = StonePalette.Blue))
+                        colors = RadioButtonDefaults.colors(selectedColor = StonePalette.Yellow))
                     Box(Modifier.weight(1f)) {
                         LibrarySongRow(song, song.id == currentId, false, compact = dense,
                             trailing = if (selectedIds.size == 1 && song.id in selectedIds) {

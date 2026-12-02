@@ -10,6 +10,9 @@ import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.material3.Text
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.CreateNewFolder
+import androidx.compose.material.icons.outlined.Folder
+import androidx.compose.material.icons.outlined.VideoLibrary
 import androidx.compose.material.icons.filled.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -57,12 +60,12 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHeader
                     videos.size, videos.size), Modifier.weight(1f),
                 color = StonePalette.SongSubtitle, fontSize = 15.sp)
             IconButton(onClick = onFolder, enabled = !state.scanning) {
-                Icon(Icons.Default.CreateNewFolder, stringResource(R.string.choose_video_folder))
+                Icon(Icons.Outlined.CreateNewFolder, stringResource(R.string.choose_video_folder))
             }
             IconButton(onClick = {
                 folderBrowser = !folderBrowser
                 if (!folderBrowser) selectedFolder = null
-            }) { Icon(if (folderBrowser) Icons.Default.VideoLibrary else Icons.Default.Folder,
+            }) { Icon(if (folderBrowser) Icons.Outlined.VideoLibrary else Icons.Outlined.Folder,
                 stringResource(R.string.video_folders)) }
             if (!compact && selectedFolder == null) LayoutSelector(videoLibraryLayout, onVideoLibraryLayoutChange,
                 Modifier.testTag("video-layout-toggle"))

@@ -4,7 +4,7 @@ Generado por `tools/update_map.py`. Lee este mapa, abre solo el archivo que nece
 si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/
-- `MainActivity.kt` (138) Volume keys drive Stone's own overlay;
+- `MainActivity.kt` (117) Volume keys drive Stone's own overlay;
 
 ## app/automation
 - `ApiMode.kt` (98) Stone's Modo MCP, run by Arka (same developer, through [HubLinkProvider]):
@@ -108,10 +108,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (254)
+- `LibraryScreen.kt` (276) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (13) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
-- `QuickActions.kt` (42) Single source of truth for home shortcuts.
+- `QuickActions.kt` (48) Single source of truth for home shortcuts.
 
 ## app/feature/library/components
 - `AlbumCard.kt` (57)
@@ -119,24 +119,25 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `GenreCards.kt` (44) Card colours;
 - `HomeNavigationRail.kt` (71)
 - `LandscapeLibraryHeading.kt` (39)
-- `LayoutSelector.kt` (53) Compact / list / "Grande" switch, icons only;
-- `LibraryContent.kt` (242) Callbacks used by long-press selection in the library lists.
+- `LayoutSelector.kt` (68) Order of the single layout button:
+- `LibraryContent.kt` (240) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (23)
-- `LibraryHeader.kt` (97)
+- `LibraryHeader.kt` (50) Only three things on top:
 - `LibraryLayoutFrame.kt` (28) One content call site keeps the library alive when its surrounding layout changes.
 - `LibrarySearch.kt` (44)
 - `LibrarySelection.kt` (87) "N seleccionado" header with back and select-all, shown after a long press.
 - `LibrarySheets.kt` (59)
-- `LibrarySongRow.kt` (72)
+- `LibrarySongRow.kt` (83) Songs sit straight on the background;
 - `LibraryTabs.kt` (62) Videos holds every video;
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
 - `PlaylistLibrary.kt` (117)
+- `QuickToolsSheet.kt` (78) The header's wave button:
 - `RecentlyDeletedSheet.kt` (116) Trash:
 - `SongGridCard.kt` (41) Song card of the "Grande" layout:
 
 ## app/feature/library/video
 - `VideoGridCard.kt` (223) Round check used on selected cards.
-- `VideoLibraryContent.kt` (126)
+- `VideoLibraryContent.kt` (129)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
@@ -149,11 +150,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LandscapePlayerPanel.kt` (81)
 - `LandscapeVinylPlayer.kt` (194) One full turn of the record moves the song this far (like scratching a real vinyl).
 - `LibraryPlaybackPane.kt` (79)
-- `MiniPlayer.kt` (135)
+- `MiniPlayer.kt` (148)
 - `MiniPlayerOptionsPanel.kt` (65) Right-side options panel used only by the horizontal mini player.
 - `PlayerArtwork.kt` (57) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerProgress.kt` (72)
-- `PlayerScreen.kt` (269) Horizontal swipe changes tracks;
+- `PlayerScreen.kt` (263) Horizontal swipe changes tracks;
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
 ## app/feature/player/lyrics
@@ -167,10 +168,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlayerLyricChip.kt` (89) Compact lyric window under the player controls:
 
 ## app/feature/player/sheets
-- `PlayerSheetsHost.kt` (92) Shared by the full player and the home dock;
+- `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
 - `PlayerSheetsState.kt` (37) Item whose shared options menu is open;
-- `PlayerToolsSheets.kt` (399) Song currently played as audio only;
-- `QueueSheet.kt` (243) Outlined "LETRAS" label in front of the subtitle of songs that have lyrics.
+- `PlayerToolsSheets.kt` (392) Song currently played as audio only;
+- `QueueSheet.kt` (240) The library's small "LETRAS" badge, in front of the subtitle of songs that have lyrics.
 - `RecommendationsSheet.kt` (80) Songs to play after [current]:
 - `SleepTimerSheet.kt` (134) Preset durations offered in the sheet (0 = off).
 
@@ -182,14 +183,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoTagEditorSheet.kt` (157) "Editar información de video":
 
 ## app/feature/player/video
-- `LandscapeVideoChrome.kt` (173) Which right-hand panel is open over the landscape video.
+- `LandscapeVideoChrome.kt` (170) Which right-hand panel is open over the landscape video.
 - `LandscapeVideoPreviewPanel.kt` (312) Video-specific preview used by the horizontal library layout.
-- `PortraitVideoChrome.kt` (121) Portrait video controls:
-- `VideoControlPreferences.kt` (83) Secondary actions that can be shown below a video preview or player.
-- `VideoControlRow.kt` (114) Renders the user-configurable secondary video actions in their saved order.
+- `PortraitVideoChrome.kt` (118) Portrait video controls:
+- `VideoControlPreferences.kt` (80) Secondary actions that can be shown below a video preview or player.
+- `VideoControlRow.kt` (113) Renders the user-configurable secondary video actions in their saved order.
 - `VideoGestures.kt` (222) Handles vertical brightness/volume adjustments and horizontal track changes.
-- `VideoOptionsSheet.kt` (200) Video ⋮ menu.
-- `VideoPlayers.kt` (129) Controls stay visible;
+- `VideoOptionsSheet.kt` (199) Video ⋮ menu.
+- `VideoPlayers.kt` (89) Controls stay visible;
 - `VideoPreferences.kt` (67) How the video is fitted inside its available bounds.
 - `VideoSidePanels.kt` (145) ⋮ menu of the landscape video:
 - `VideoTimeline.kt` (142) A bounded, YouTube-like preview strip.
@@ -251,13 +252,13 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (161) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (470) Mini player button:
+- `StoneApp.kt` (469) Mini player button:
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
-- `StoneArtwork.kt` (28)
+- `StoneArtwork.kt` (44) [seed] picks the placeholder's colours (usually the title), so each song keeps its own.
 - `StoneAvatar.kt` (17) The chosen mascot (same as the home-screen icon), or the image the user picked in Personalizado.
-- `StoneIcon.kt` (53)
+- `StoneIcon.kt` (63) Stone's own icons, all from one family (Material Outlined:
 
 ## app/ui/system
 - `ImmersiveSystemBarsController.kt` (416) The single owner of system-bar visibility for Stone's Activity and Compose dialog windows.
@@ -268,7 +269,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LauncherIcon.kt` (70) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
 - `StoneLook.kt` (140) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
-- `StoneTheme.kt` (105) Accent ("dorado" by default);
+- `StoneTheme.kt` (103) Depth by tone:
 
 ## core/
 - `HomeLayout.kt` (39) Pure window policy:
