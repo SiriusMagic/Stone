@@ -182,7 +182,6 @@
     <string name="diagnostics_running">Diagnostics running</string>
     <string name="diagnostics_summary">Diagnostic summary</string>
     <string name="export_diagnostics">Export diagnostics</string>
-    <string name="floating_window">Floating window</string>
     <string name="low_memory">Low memory</string>
     <string name="low_memory_threshold">Low-memory threshold</string>
     <string name="native_heap">Native heap</string>
@@ -432,7 +431,6 @@
     <string name="video_subtitles">Subtitles</string>
     <string name="video_size">Size</string>
     <string name="video_background_play">Background playback</string>
-    <string name="video_floating_window">Floating window</string>
     <string name="video_night_mode">Night mode</string>
     <string name="video_brightness">Brightness</string>
     <string name="video_volume">Volume</string>
@@ -453,4 +451,5 @@
     <string name="api_by_arka">Arka controls the MCP mode of Stone and the whole family: turning it on, allowing it locally for Lucía and creating tokens for your agents (Claude, ChatGPT…).</string>
     <string name="api_no_arka">Install Arka to turn MCP mode on.</string>
     <string name="api_open_arka">Open Arka</string>
+    <string name="quick_tools">Quick tools</string>
 </resources>

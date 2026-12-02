@@ -134,9 +134,6 @@ internal enum class VideoPanel { None, Menu, List }
                         TextButton(onClick = { onTool(PlayerTool.Speed) }) {
                             Text(speedText(state.speed), color = Color.White, fontWeight = FontWeight.Black, fontSize = 18.sp)
                         }
-                        IconButton(onClick = { enterVideoPictureInPicture(context, player) }) {
-                            Icon(Icons.Default.PictureInPictureAlt, stringResource(R.string.video_floating_window), tint = Color.White)
-                        }
                     }
                 }
             }

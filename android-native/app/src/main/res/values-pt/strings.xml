@@ -83,7 +83,6 @@
     <string name="set_ringtone">Definir como toque</string>
     <string name="sleep_timer">Timer para dormir</string>
     <string name="sleep_timer_active">Timer ativo</string>
-        <string name="floating_window">Janela flutuante</string>
     <string name="delete">Excluir</string>
     <string name="manage">Gerenciar</string>
     <string name="delete_album">Excluir álbum</string>
@@ -530,7 +529,6 @@
     <string name="video_subtitles">Legendas</string>
     <string name="video_size">Tamanho</string>
     <string name="video_background_play">Reprodução em segundo plano</string>
-    <string name="video_floating_window">Janela flutuante</string>
     <string name="video_night_mode">Modo noturno</string>
     <string name="video_brightness">Brilho</string>
     <string name="video_volume">Volume</string>
@@ -551,4 +549,5 @@
     <string name="api_by_arka">O Arka controla o modo MCP do Stone e de toda a família: ativá-lo, permiti-lo localmente para a Lucía e criar tokens para seus agentes (Claude, ChatGPT…).</string>
     <string name="api_no_arka">Instale o Arka para ativar o modo MCP.</string>
     <string name="api_open_arka">Abrir o Arka</string>
+    <string name="quick_tools">Ferramentas rápidas</string>
 </resources>

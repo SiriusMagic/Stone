@@ -83,7 +83,7 @@ class LandscapeScreenTest {
     }
 
     @Test fun smallLandscapeVideoKeepsTheGridAndMiniPlayerPolicy() {
-        val layout = homeLayout(560f, true, false, true, false, LandscapeLayoutMode.ALWAYS)
+        val layout = homeLayout(560f, true, false, true, LandscapeLayoutMode.ALWAYS)
         assertTrue(layout.sidebar)
         assertTrue(layout.showMiniPlayer)
         assertFalse(layout.dockedPlayer)
@@ -92,7 +92,7 @@ class LandscapeScreenTest {
     @Test fun fontScalingAndSideInsetsKeepControlsWithinBounds() {
         compose.setContent {
             CompositionLocalProvider(LocalDensity provides Density(LocalDensity.current.density, 1.5f)) {
-                LandscapeTestContent(layout = homeLayout(795f, true, false, false, false,
+                LandscapeTestContent(layout = homeLayout(795f, true, false, false,
                     LandscapeLayoutMode.ALWAYS), inset = 48)
             }
         }

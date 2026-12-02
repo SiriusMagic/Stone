@@ -51,7 +51,9 @@ class LibraryScreenTest {
         compose.onNodeWithContentDescription(text(R.string.search)).assertExists()
         compose.onNodeWithText(text(R.string.no_songs)).assertIsDisplayed()
         onView(isRoot()).captureRoboImage("build/screenshots/stone-home-empty.png")
-        compose.onNodeWithContentDescription(text(R.string.choose_folder)).performClick()
+        // "Agregar carpeta" and "Carpetas" share one folder button.
+        compose.onNodeWithContentDescription(text(R.string.folders)).performClick()
+        compose.onNodeWithText(text(R.string.choose_folder)).performClick()
         assertEquals(1, folderRequests)
     }
 
@@ -203,5 +205,52 @@ class LibraryScreenTest {
         } } }
         compose.onNodeWithContentDescription(text(R.string.settings)).assertIsDisplayed().performClick()
         assertEquals(1, settingsRequests)
+    }
+
+    @Test fun headerKeepsOnlyMascotToolsAndSettings() {
+        val store = com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore(
+            ApplicationProvider.getApplicationContext())
+        compose.setContent { StoneTheme { Surface(color = StonePalette.Background) {
+            LibraryScreen(LibraryState(), true, {}, { _, _ -> }, Modifier.fillMaxSize(), settingsStore = store)
+        } } }
+        // Battery, balance, night… are no longer loose icons in the header.
+        compose.onNodeWithContentDescription("Ahorro de batería").assertDoesNotExist()
+        compose.onRoot().captureRoboImage("build/screenshots/stone-home-header.png")
+        compose.onNodeWithContentDescription(text(R.string.quick_tools), substring = true).performClick()
+        compose.onNodeWithText(text(R.string.quick_tools)).assertIsDisplayed()
+        compose.onNodeWithText("Ahorro de batería").assertIsDisplayed()
+        compose.onNodeWithText("Balanceado").assertIsDisplayed()
+        // Sort moved next to the list, so the sheet does not repeat it.
+        compose.onNodeWithText("Ordenar").assertDoesNotExist()
+    }
+
+    @Test fun oneButtonCyclesTheSongLayouts() {
+        val look = com.zirakusa.stone.nativeapp.ui.theme.StoneLook
+        look.chooseSongLayout("list")
+        val songs = listOf(Song("content://fixture/1", "After Dark", "Mr.Kitty", "Time", "Music", 1000, 1, 1))
+        compose.setContent { StoneTheme { Surface(color = StonePalette.Background) {
+            LibraryScreen(LibraryState(songs, hasFolder = true), true, {}, { _, _ -> }, Modifier.fillMaxSize())
+        } } }
+        compose.onNodeWithContentDescription(text(R.string.layout_compact_action)).performClick()
+        assertEquals("compact", look.songLayout)
+        compose.onNodeWithContentDescription(text(R.string.video_layout_grid)).performClick()
+        assertEquals("grid", look.songLayout)
+        compose.onNodeWithContentDescription(text(R.string.video_layout_list)).performClick()
+        assertEquals("list", look.songLayout)
+    }
+
+    @Test fun miniPlayerNamesTheArtistInsteadOfTapToPlay() {
+        val song = Song("content://fixture/1", "After Dark", "Mr.Kitty", "Time", "Music", 1000, 1, 1)
+        val player = PlaybackState(ready = true, title = song.title, artist = song.artist,
+            queue = listOf(QueueEntry(song.id, song.title, song.artist)), index = 0, currentId = song.id)
+        compose.setContent { StoneTheme { MiniPlayer(player, {}, {}, song = song) } }
+        compose.onNodeWithText("Mr.Kitty").assertIsDisplayed()
+        compose.onNodeWithText(text(R.string.tap_to_play)).assertDoesNotExist()
+    }
+
+    @Test fun coverlessSongsKeepTheirOwnPlaceholderColours() {
+        val placeholder = com.zirakusa.stone.nativeapp.ui.components.placeholderColors("20261123_233543")
+        assertEquals(placeholder, com.zirakusa.stone.nativeapp.ui.components.placeholderColors("20261123_233543"))
+        org.junit.Assert.assertNotEquals(placeholder, com.zirakusa.stone.nativeapp.ui.components.placeholderColors("After Dark"))
     }
 }

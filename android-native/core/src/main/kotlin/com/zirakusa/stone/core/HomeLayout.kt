@@ -20,9 +20,9 @@ data class HomeLayout(
 
 /** Pure window policy: changing layouts never sends commands to the playback service. */
 fun homeLayout(widthDp: Float, landscape: Boolean, playerOpen: Boolean,
-    video: Boolean, pictureInPicture: Boolean, mode: LandscapeLayoutMode): HomeLayout {
-    if (pictureInPicture || (playerOpen &&
-        (!landscape || widthDp < 600f || video || mode == LandscapeLayoutMode.LIBRARY_ONLY))) {
+    video: Boolean, mode: LandscapeLayoutMode): HomeLayout {
+    if (playerOpen &&
+        (!landscape || widthDp < 600f || video || mode == LandscapeLayoutMode.LIBRARY_ONLY)) {
         return HomeLayout(fullPlayer = true)
     }
     if (!landscape) return HomeLayout(fullPlayer = false, showMiniPlayer = true)

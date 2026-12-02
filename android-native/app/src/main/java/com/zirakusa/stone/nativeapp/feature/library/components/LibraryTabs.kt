@@ -10,7 +10,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected as selectedSemantics
@@ -38,8 +37,9 @@ enum class LibraryTab(val label: Int) {
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         LibraryTab.entries.forEach { tab ->
             val active = tab == selected
-            val color = if (active) { if (landscape) StonePalette.Yellow else StonePalette.Blue } else StonePalette.Chip
-            val activeText = if (landscape) StonePalette.Background else Color.White
+            // The active tab wears the one accent, like every other active control.
+            val color = if (active) StonePalette.Yellow else StonePalette.Chip
+            val activeText = StonePalette.OnAccent
             Row(Modifier.height(36.dp).widthIn(min = 78.dp).clip(CircleShape).background(color)
                 .border(1.dp, if (active) color else StonePalette.Border, CircleShape)
                 .selectable(active, role = Role.Tab, onClick = { onSelect(tab) })

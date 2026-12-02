@@ -85,7 +85,6 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                         .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, !subtitlesOff).build()
                     subtitleRevision++
                 } }
-                VideoControlId.FloatingWindow -> player?.let { { enterVideoPictureInPicture(context, it) } }
                 VideoControlId.Mute -> playback?.let { {
                     if (muted) StonePlaybackService.setVolumePercent(volumeBeforeMute.takeIf { it > 0 } ?: 30)
                     else { volumeBeforeMute = state?.volumePercent ?: 0; StonePlaybackService.setVolumePercent(0) }

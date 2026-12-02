@@ -41,7 +41,6 @@ import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.nativeapp.data.library.artwork.ArtworkLoader
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex
-import androidx.compose.foundation.border
 import com.zirakusa.stone.nativeapp.R
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
@@ -86,7 +85,7 @@ private val QueueBrown = Color(0xFF5A3436)
                     Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
                         Text(current.title, maxLines = 1, overflow = TextOverflow.Ellipsis, fontWeight = FontWeight.Bold)
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            if (LyricsIndex.has(current.id)) LyricsBadge(subInk)
+                            if (LyricsIndex.has(current.id)) LyricsBadge()
                             Text(subtitle(current), maxLines = 1, overflow = TextOverflow.Ellipsis, color = subInk, fontSize = 13.sp)
                         }
                     }
@@ -139,7 +138,7 @@ private val QueueBrown = Color(0xFF5A3436)
                             Text(item.title, maxLines = 1, overflow = TextOverflow.Ellipsis,
                                 fontWeight = FontWeight.Bold)
                             Row(verticalAlignment = Alignment.CenterVertically) {
-                                if (LyricsIndex.has(item.id)) LyricsBadge(subInk)
+                                if (LyricsIndex.has(item.id)) LyricsBadge()
                                 Text(subtitle(item), maxLines = 1, overflow = TextOverflow.Ellipsis,
                                     color = subInk, fontSize = 13.sp)
                             }
@@ -207,11 +206,9 @@ private val QueueBrown = Color(0xFF5A3436)
     }
 }
 
-/** Outlined "LETRAS" label in front of the subtitle of songs that have lyrics. */
-@Composable private fun LyricsBadge(color: Color) {
-    Text(stringResource(R.string.lyrics_badge), Modifier.padding(end = 8.dp).border(1.dp, color, RoundedCornerShape(14.dp))
-        .padding(horizontal = 7.dp, vertical = 1.dp), color = color, fontSize = 10.sp, fontWeight = FontWeight.ExtraBold)
-}
+/** The library's small "LETRAS" badge, in front of the subtitle of songs that have lyrics. */
+@Composable private fun LyricsBadge() =
+    com.zirakusa.stone.nativeapp.feature.library.components.LyricsBadge(Modifier.padding(end = 8.dp))
 
 private fun subtitle(item: com.zirakusa.stone.nativeapp.playback.control.QueueEntry) =
     listOf(item.artist, item.album).filter { it.isNotBlank() }.joinToString(" - ")

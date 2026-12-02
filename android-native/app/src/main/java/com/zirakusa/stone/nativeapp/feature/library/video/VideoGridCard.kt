@@ -214,9 +214,9 @@ fun VideoListRow(song: Song, selected: Boolean = false, play: () -> Unit,
 /** Round check used on selected cards. */
 @Composable internal fun SelectionCheck(checked: Boolean, modifier: Modifier = Modifier) {
     Box(modifier.size(28.dp).clip(androidx.compose.foundation.shape.CircleShape)
-        .background(if (checked) StonePalette.Blue else Color(0x66000000))
-        .border(2.dp, if (checked) StonePalette.Blue else Color(0xCCFFFFFF), androidx.compose.foundation.shape.CircleShape),
+        .background(if (checked) StonePalette.Yellow else Color(0x66000000))
+        .border(2.dp, if (checked) StonePalette.Yellow else Color(0xCCFFFFFF), androidx.compose.foundation.shape.CircleShape),
         contentAlignment = Alignment.Center) {
-        if (checked) Icon(Icons.Default.Check, null, tint = Color.White, modifier = Modifier.size(18.dp))
+        if (checked) Icon(Icons.Default.Check, null, tint = StonePalette.OnAccent, modifier = Modifier.size(18.dp))
     }
 }

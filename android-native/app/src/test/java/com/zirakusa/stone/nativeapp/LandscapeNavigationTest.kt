@@ -35,7 +35,7 @@ class LandscapeNavigationTest {
                 LibraryScreen(LibraryState(landscapeSongs, hasFolder = true), true, {},
                     { _, _ -> playbackCommands++ }, layout = homeLayout(
                         if (landscape.value) 891f else 411f, landscape.value, false, false,
-                        false, LandscapeLayoutMode.ALWAYS))
+                        LandscapeLayoutMode.ALWAYS))
             } }
         }
         compose.onNodeWithContentDescription(label(R.string.search)).performTextInput("Song")

@@ -8,32 +8,34 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 
 object StonePalette {
-    var Background by mutableStateOf(Color(0xFF0A0A0E))
-    var Surface by mutableStateOf(Color(0xFF15151B))
-    /** Accent ("dorado" by default); follows Personalizado > color de acento. */
+    /** Depth by tone: background < Surface (cards) < Border (edges, pressed states). */
+    var Background by mutableStateOf(Color(0xFF0B0B0D))
+    var Surface by mutableStateOf(Color(0xFF1C1C21))
+    /**
+     * The one accent ("dorado" by default, the mascot's headphones); follows Personalizado > color de
+     * acento. Active tabs, active icons, selection and progress all use it: there is no second accent.
+     */
     var Yellow by mutableStateOf(Color(0xFFF5C518))
+    /** Text and icons drawn on top of the accent. */
+    val OnAccent = Color(0xFF0A0A0E)
     /** Text and icon colours chosen in Personalizado. */
     var Text by mutableStateOf(Color.White)
     var IconTint by mutableStateOf(Color.White)
-    val Blue = Color(0xFF339CFF)
-    var Chip by mutableStateOf(Color(0xFF15151B))
-    var Border by mutableStateOf(Color(0xFF22222B))
+    var Chip by mutableStateOf(Color(0xFF1C1C21))
+    var Border by mutableStateOf(Color(0xFF282830))
     val Secondary = Color(0xFFA0A0A5)
     val Muted = Color(0xFF8B8B92)
     val Hint = Color(0xFF6B6B72)
     val EmptyIcon = Color(0xFF2A2A35)
     val Purple = Color(0xFF3A2674)
     val Cover = Color(0xFF1C1A24)
-    val PlayingCover = Color(0xFF244AA8)
     val SongSubtitle = Color(0xFFAEA7B8)
-    var MiniBackground by mutableStateOf(Color(0xF2443100))
-    var MiniBorder by mutableStateOf(Color(0x6BF5C518))
-    var MiniSubtitle by mutableStateOf(Color(0xFFE8C35D))
+    /** Small "LETRAS" badge: translucent, no outline. */
+    val Badge = Color(0x1FFFFFFF)
     /** Accent used by the background glow; follows the theme. */
     var Glow by mutableStateOf(Color(0xFFF5C518))
     /** Whether the app backdrop draws grain and glow. AMOLED keeps pure black pixels. */
@@ -43,7 +45,7 @@ object StonePalette {
 /** Visual themes. Keys are persisted; keep them stable. */
 enum class StoneThemeSpec(val key: String, val background: Color, val surface: Color, val chip: Color,
     val border: Color, val glow: Color, val textured: Boolean) {
-    DARK("dark", Color(0xFF0A0A0E), Color(0xFF15151B), Color(0xFF15151B), Color(0xFF22222B), Color(0xFF8E9AB8), true),
+    DARK("dark", Color(0xFF0B0B0D), Color(0xFF1C1C21), Color(0xFF1C1C21), Color(0xFF282830), Color(0xFF8E9AB8), true),
     GRAY("gray", Color(0xFF24242A), Color(0xFF303038), Color(0xFF2C2C33), Color(0xFF3A3A44), Color(0xFFB8BCC8), true),
     MIDNIGHT("midnight", Color(0xFF070B16), Color(0xFF111A2E), Color(0xFF0F1729), Color(0xFF1E2A44), Color(0xFF339CFF), true),
     AMOLED("amoled", Color(0xFF000000), Color(0xFF0C0C0F), Color(0xFF0C0C0F), Color(0xFF1A1A20), Color(0xFFF5C518), false),
@@ -73,14 +75,10 @@ enum class StoneThemeSpec(val key: String, val background: Color, val surface: C
     StonePalette.Yellow = accent
     StonePalette.Text = StoneLook.textInk.resolve(accent)
     StonePalette.IconTint = StoneLook.iconInk.resolve(accent)
-    // Mini player colours are derived from the accent so they follow every colour choice.
-    StonePalette.MiniBackground = accent.copy(alpha = .22f).compositeOver(spec.background).copy(alpha = .95f)
-    StonePalette.MiniBorder = accent.copy(alpha = .42f)
-    StonePalette.MiniSubtitle = accent.copy(alpha = .9f)
     val density = LocalDensity.current
     CompositionLocalProvider(LocalDensity provides Density(density.density, density.fontScale * StoneLook.fontScale)) {
         MaterialTheme(colorScheme = darkColorScheme(
-            primary = accent, onPrimary = Color(0xFF0A0A0E),
+            primary = accent, onPrimary = StonePalette.OnAccent,
             background = spec.background, surface = spec.surface,
             surfaceContainerLow = spec.chip, surfaceContainer = spec.surface,
             surfaceContainerHigh = spec.surface, outline = spec.border, outlineVariant = spec.border,

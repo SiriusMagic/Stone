@@ -1,3 +1,23 @@
+# Stone Kotlin 1.7.31
+
+- **Un solo color de acento**: el dorado del pingüino. Se va el azul eléctrico: la pestaña activa, la vista elegida, la
+  selección y los botones de los editores de etiquetas usan el mismo dorado (o el color que elijas en Personalizado).
+- **Fondos con profundidad**: negro #0B0B0D de fondo, gris carbón #1C1C21 en tarjetas y #282830 en bordes (tema Oscuro).
+- **Cabecera limpia**: arriba solo el pingüino, el botón de onda y Ajustes. Batería, Balanceado, Cine, Dormilón,
+  temporizador y el resto pasan a **Herramientas rápidas** (toca la onda); la onda lleva el icono del modo activo en
+  dorado. Se siguen eligiendo en Ajustes › Atajos.
+- **Iconos de una sola familia** (contorno, mismo grosor) en toda la app. La fuente de iconos anterior se retira.
+- **El buscador se pliega** al bajar por la lista y vuelve al subir.
+- **Lista más ligera**: filas más bajas y sin tarjeta; solo la canción que suena tiene fondo, con el **color de su
+  carátula** en degradado. La insignia **LETRAS** es pequeña, translúcida y va junto al título, así los artistas quedan
+  alineados. Las canciones sin carátula muestran un degradado propio en lugar de un cuadro gris.
+- **Mini‑reproductor flotante**: separado de los bordes, esquinas redondeadas, sombra, color de la carátula, una línea
+  de progreso de 2 px abajo y el **artista** en lugar de «Toca para reproducir». El botón de reproducir va en dorado.
+- **Sub‑barra con 3 botones** en lugar de 5: Carpetas (agregar o ver), Ordenar y un único botón que alterna Grande,
+  lista y compacta. Videos también usa el botón único de vista.
+- Se retira la **ventana flotante** (imagen en imagen) de los videos.
+- App más ligera: 4,49 MB → 4,28 MB.
+
 # Stone Kotlin 1.7.30
 
 - **El Modo MCP lo controla Arka**: se quita la pantalla «Modo MCP» de Stone (Activar MCP, Permitir MCP local,

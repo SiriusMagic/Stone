@@ -9,7 +9,6 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnostics
@@ -20,7 +19,6 @@ import java.util.Locale
 @SuppressLint("RestrictedApi")
 class MainActivity : ComponentActivity() {
     internal val immersiveSystemBars by lazy { ImmersiveSystemBarsController(this) }
-    private var pictureInPicture by mutableStateOf(false)
     private var windowOrientation by mutableIntStateOf(Configuration.ORIENTATION_UNDEFINED)
 
     /** Volume keys drive Stone's own overlay; consuming them keeps Android's panel hidden. */
@@ -56,16 +54,12 @@ class MainActivity : ComponentActivity() {
             StoneSettingsStore(applicationContext).read().immersiveEnabled
         }.getOrDefault(true)
         immersiveSystemBars.attach(immersiveEnabled)
-        pictureInPicture = isInPictureInPictureMode
         windowOrientation = resources.configuration.orientation
         AudioDiagnostics.log(this, "MainActivity.onCreate", state = StonePlaybackService.diagnosticState(),
             includeSystemEffects = true)
         com.zirakusa.stone.nativeapp.playback.ExternalOpen.handle(this, intent)
         setContent {
-            com.zirakusa.stone.nativeapp.ui.StoneApp(
-                isPictureInPicture = pictureInPicture,
-                windowOrientation = windowOrientation
-            )
+            com.zirakusa.stone.nativeapp.ui.StoneApp(windowOrientation = windowOrientation)
         }
     }
 
@@ -90,16 +84,6 @@ class MainActivity : ComponentActivity() {
         immersiveSystemBars.onWindowFocusChanged(hasFocus)
         AudioDiagnostics.log(this, "MainActivity.onWindowFocusChanged($hasFocus)",
             state = StonePlaybackService.diagnosticState())
-        if (hasFocus && android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
-            val bounds = window.decorView
-            val rect = android.graphics.Rect(0, 0, bounds.width, bounds.height)
-            setPictureInPictureParams(
-                android.app.PictureInPictureParams.Builder()
-                    .setAutoEnterEnabled(true)
-                    .setSourceRectHint(rect)
-                    .build()
-            )
-        }
     }
 
     override fun onResume() {
@@ -129,9 +113,4 @@ class MainActivity : ComponentActivity() {
         super.onDestroy()
     }
 
-    override fun onPictureInPictureModeChanged(isInPictureInPictureMode: Boolean,
-        newConfig: Configuration) {
-        super.onPictureInPictureModeChanged(isInPictureInPictureMode, newConfig)
-        pictureInPicture = isInPictureInPictureMode
-    }
 }

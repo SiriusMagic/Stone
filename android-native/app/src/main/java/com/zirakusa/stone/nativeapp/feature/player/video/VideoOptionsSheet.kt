@@ -99,7 +99,6 @@ private val PanelColor = Color(0xFF0E0D12)
             }
             HorizontalDivider(color = StonePalette.Border)
         }
-        item { OptionRow(Icons.Default.PictureInPictureAlt, stringResource(R.string.floating_window)) { onSelect(PlayerTool.FloatingWindow) } }
         if (videoScale != null) item {
             OptionRow(Icons.Default.AspectRatio, stringResource(R.string.video_scale_toggle), scaleLabel(videoScale)) {
                 onVideoScaleChange(videoScale.next())

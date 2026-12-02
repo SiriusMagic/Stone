@@ -64,8 +64,7 @@ import com.zirakusa.stone.nativeapp.feature.player.tags.VideoTagEditorSheet
 /** Song currently played as audio only; mirrored from StoneApp for the options menu. */
 internal object AudioOnlySelection { var id by mutableStateOf<String?>(null) }
 
-enum class PlayerTool { Tags, Equalizer, Playlist, Share, Speed, Ringtone, Sleep,
-    FloatingWindow, Delete }
+enum class PlayerTool { Tags, Equalizer, Playlist, Share, Speed, Ringtone, Sleep, Delete }
 
 private data class ToolRow(val icon: androidx.compose.ui.graphics.vector.ImageVector, val label: Int,
     val tool: PlayerTool)
@@ -117,12 +116,6 @@ internal data class PlayerOptionExtra(val icon: androidx.compose.ui.graphics.vec
         add(ToolRow(Icons.Default.Timer, R.string.sleep_timer, PlayerTool.Sleep))
         add(ToolRow(Icons.Default.Delete, R.string.delete, PlayerTool.Delete))
     }
-    // A video playing in "audio only" mode has no picture, so a floating window makes no sense.
-    val videoRows = if (song?.isVideo == true && song.id == state.currentId &&
-        song.id != AudioOnlySelection.id) listOf(
-        ToolRow(Icons.Default.PictureInPictureAlt, R.string.floating_window, PlayerTool.FloatingWindow)
-    ) else emptyList()
-    val visibleRows = rows.take(8) + videoRows + rows.drop(8)
     LazyColumn(modifier.padding(horizontal = 28.dp), contentPadding = PaddingValues(bottom = 32.dp)) {
         item {
             Row(Modifier.fillMaxWidth().padding(bottom = 12.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -137,7 +130,7 @@ internal data class PlayerOptionExtra(val icon: androidx.compose.ui.graphics.vec
                 }
             }
         }
-        items(visibleRows) { row ->
+        items(rows) { row ->
             // Groups like the reference: playlist/share | tools | delete.
             if (row.tool == PlayerTool.Speed || row.tool == PlayerTool.Delete)
                 HorizontalDivider(Modifier.padding(vertical = 6.dp), color = Color(0x22FFFFFF))
