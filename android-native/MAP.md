@@ -152,20 +152,22 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibraryPlaybackPane.kt` (79)
 - `MiniPlayer.kt` (148)
 - `MiniPlayerOptionsPanel.kt` (65) Right-side options panel used only by the horizontal mini player.
-- `PlayerArtwork.kt` (57) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
-- `PlayerProgress.kt` (72)
-- `PlayerScreen.kt` (263) Horizontal swipe changes tracks;
+- `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
+- `PlayerBackdrop.kt` (65) Two colours of a cover:
+- `PlayerProgress.kt` (103)
+- `PlayerScreen.kt` (228) Horizontal swipe changes tracks;
+- `PlayerTransport.kt` (68) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
 ## app/feature/player/lyrics
-- `LyricPhrase.kt` (45) One phrase on a single line, left aligned.
+- `LyricPhrase.kt` (45) One phrase on a single line, left aligned (or centred, in the player's glass pill).
 - `LyricsAutoSearch.kt` (67) "Buscar automáticamente":
 - `LyricsClock.kt` (91) The song's lyrics:
 - `LyricsFileSync.kt` (45) Copies saved lyrics into the song file itself (MP3 USLT, FLAC LYRICS, M4A ©lyr), so they travel with the file when it is shared or opened in another p
 - `LyricsSearchBrowser.kt` (118) Search engines offered as chips;
 - `LyricsSheet.kt` (227)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
-- `PlayerLyricChip.kt` (89) Compact lyric window under the player controls:
+- `PlayerLyricChip.kt` (87) Compact lyric window under the player controls:
 
 ## app/feature/player/sheets
 - `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
@@ -204,7 +206,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (187)
-- `SettingsScreens.kt` (248) Languages Stone ships complete translations for (names in their own language).
+- `SettingsScreens.kt` (244) Languages Stone ships complete translations for (names in their own language).
 - `SettingsShortcutsDetail.kt` (180) A tap moves once;
 - `SystemDiagnosticsDetail.kt` (226)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
@@ -218,13 +220,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ReportScreenshot.kt` (58) Captures what the user is looking at when they ask to report a problem, so they don't have to take a screenshot and attach it from the gallery.
 
 ## app/feature/settings/look
-- `LookArtworkShape.kt` (55) Title and hint of each player artwork shape, in the order shown in Ajustes.
+- `LookArtworkShape.kt` (64) The three shapes offered;
 - `LookBackgroundEditor.kt` (67) Background photo options:
 - `LookColorEditor.kt` (58) Mixer for the free accent colour:
 - `LookColorPalette.kt` (51) Touch palette:
-- `LookSettings.kt` (120) Ajustes › Personalizado:
-- `LookSettingsParts.kt` (92) Small building blocks shared by the Personalizado screens.
-- `ThemeExtras.kt` (50) Top of "Temas y personalización":
+- `LookPreview.kt` (69) Live preview at the top of Personalizado:
+- `LookSettings.kt` (184) Ajustes › Temas y personalización:
+- `LookSettingsParts.kt` (96) Small building blocks shared by the Personalizado screens.
+- `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):

@@ -16,6 +16,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -27,7 +28,8 @@ import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
  * Cover in the portrait player, in the shape chosen in Ajustes › Personalizado: square, round,
  * or round and turning like a record while the song plays (it stops where it is on pause).
  */
-@Composable internal fun PlayerArtwork(song: Song, shape: String, playing: Boolean, modifier: Modifier) {
+@Composable internal fun PlayerArtwork(song: Song, shape: String, playing: Boolean, modifier: Modifier,
+    glow: Color? = null) {
     val round = shape == "round" || shape == "round_spin"
     val angle = remember(song.id) { Animatable(0f) }
     LaunchedEffect(playing, shape, song.id) {
@@ -37,8 +39,12 @@ import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
             angle.animateTo(start + 360f, tween(20_000, easing = LinearEasing))
         } else if (shape != "round_spin") angle.snapTo(0f)
     }
-    if (!round) return StoneArtwork(song.artworkSource, song.modifiedMs, modifier.clip(RoundedCornerShape(28.dp)))
-    Box(modifier.graphicsLayer { rotationZ = angle.value }.clip(CircleShape).border(2.dp, Color.White.copy(alpha = .12f), CircleShape),
+    // A soft shadow tinted with the cover lifts it off the background.
+    val outline = if (round) CircleShape else RoundedCornerShape(28.dp)
+    val lifted = if (glow == null) modifier else modifier.shadow(28.dp, outline,
+        ambientColor = glow.copy(alpha = 1f), spotColor = Color.Black)
+    if (!round) return StoneArtwork(song.artworkSource, song.modifiedMs, lifted.clip(outline), seed = song.title)
+    Box(lifted.graphicsLayer { rotationZ = angle.value }.clip(CircleShape).border(2.dp, Color.White.copy(alpha = .12f), CircleShape),
         contentAlignment = Alignment.Center) {
         StoneArtwork(song.artworkSource, song.modifiedMs, Modifier.fillMaxSize())
         // Small centre hole so the round cover reads as a record.

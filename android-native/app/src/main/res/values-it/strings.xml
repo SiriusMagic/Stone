@@ -286,10 +286,10 @@
     <string name="terms_service">Termini di servizio</string>
     <string name="open_source_licenses">Licenze open source</string>
     <string name="copyright_stone">© 2026 Stone.</string>
-    <string name="theme_dark">Nero</string>
+    <string name="theme_dark">Carbone</string>
     <string name="theme_gray">Grigio</string>
     <string name="theme_midnight">Mezzanotte</string>
-    <string name="theme_amoled">AMOLED (nero puro, risparmia batteria)</string>
+    <string name="theme_amoled">Nero AMOLED</string>
     <string name="theme_light">Chiaro</string>
     <string name="play_with_others">Riproduci insieme ad altre app</string>
     <string name="play_with_others_hint">Permette di mescolare l\'audio di Stone con altre app.</string>
@@ -454,8 +454,6 @@
     <string name="lyrics_auto_plain">testo</string>
     <string name="lyrics_auto_match">Corrispondenza: %1$d%%</string>
     <string name="lyrics_browser_select_hint">Tocca Copia: Stone trova il testo e lo apre nell\'editor. Altrimenti selezionalo nella pagina.</string>
-    <string name="custom_palette">Tavolozza colori</string>
-    <string name="custom_palette_hint">Tocca o trascina per scegliere qualsiasi colore.</string>
     <string name="custom_background_wallpaper">Sfondo</string>
     <string name="custom_background_focus">Focus</string>
     <string name="custom_background_opacity">Opacità: %1$d%%</string>
@@ -470,8 +468,6 @@
     <string name="playlist_no_songs_yet">Ancora nessun brano</string>
     <string name="artwork_shape">Forma della copertina</string>
     <string name="artwork_round">Rotonda</string>
-    <string name="artwork_round_spin_hint">Ruota durante la riproduzione</string>
-    <string name="artwork_round_still_hint">Non ruota</string>
     <string name="artwork_square">Quadrata</string>
     <string name="artwork_fullscreen">Schermo intero</string>
     <string name="artwork_fullscreen_hint">La copertina riempie tutto il lettore, dietro i comandi</string>
@@ -550,4 +546,12 @@
     <string name="api_no_arka">Installa Arka per attivare la modalità MCP.</string>
     <string name="api_open_arka">Apri Arka</string>
     <string name="quick_tools">Strumenti rapidi</string>
+    <string name="mode_on">Attivo</string>
+    <string name="mode_off">Disattivo</string>
+    <string name="look_tab_appearance">Aspetto</string>
+    <string name="look_tab_player">Lettore</string>
+    <string name="look_tab_identity">Identità</string>
+    <string name="artwork_spin">Ruota durante la riproduzione</string>
+    <string name="look_preview">Anteprima</string>
+    <string name="look_preview_song">Brano di esempio</string>
 </resources>

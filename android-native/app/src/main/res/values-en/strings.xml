@@ -93,7 +93,7 @@
     <string name="video_scale_fill">Stretch (FILL, may distort)</string>
     <string name="video_scale_toggle">Change framing</string>
     <string name="settings_section_system">System</string>
-    <string name="theme_dark">Black</string>
+    <string name="theme_dark">Charcoal</string>
     <string name="about_stone">About Stone</string>
     <string name="feedback_title">Opinions and suggestions</string>
     <string name="feedback_report_bug">Report a bug</string>
@@ -133,7 +133,7 @@
     <string name="quick_action_confirmed">Shortcut executed: %1$s</string>
     <string name="theme_gray">Gray</string><string name="theme_light">Light</string>
     <string name="theme_midnight">Midnight</string>
-    <string name="theme_amoled">AMOLED (pure black, saves battery)</string>
+    <string name="theme_amoled">AMOLED black</string>
     <string name="play_with_others">Play alongside other apps</string><string name="play_with_others_hint">Let Stone audio mix with audio from other apps.</string>
     <string name="gapless">Gapless playback</string><string name="gapless_hint">Joins songs with no silence between them and skips the silence recorded at the start and end of each file.</string>
     <string name="crossfade">Crossfade</string><string name="crossfade_hint">Fades the volume out at the end of each song and back in as the next one starts.</string>
@@ -356,8 +356,6 @@
     <string name="lyrics_auto_plain">plain text</string>
     <string name="lyrics_auto_match">Match: %1$d%%</string>
     <string name="lyrics_browser_select_hint">Tap Copy: Stone finds the lyrics and opens them in the editor. If it cannot, select them on the page.</string>
-    <string name="custom_palette">Colour palette</string>
-    <string name="custom_palette_hint">Tap or drag to choose any accent colour.</string>
     <string name="custom_background_wallpaper">Wallpaper</string>
     <string name="custom_background_focus">Focus</string>
     <string name="custom_background_opacity">Opacity: %1$d%%</string>
@@ -372,8 +370,6 @@
     <string name="playlist_no_songs_yet">No songs yet</string>
     <string name="artwork_shape">Cover shape</string>
     <string name="artwork_round">Round</string>
-    <string name="artwork_round_spin_hint">Turns while playing</string>
-    <string name="artwork_round_still_hint">Does not turn</string>
     <string name="artwork_square">Square</string>
     <string name="artwork_fullscreen">Full screen</string>
     <string name="artwork_fullscreen_hint">The cover fills the whole player, behind the controls</string>
@@ -452,4 +448,12 @@
     <string name="api_no_arka">Install Arka to turn MCP mode on.</string>
     <string name="api_open_arka">Open Arka</string>
     <string name="quick_tools">Quick tools</string>
+    <string name="mode_on">On</string>
+    <string name="mode_off">Off</string>
+    <string name="look_tab_appearance">Appearance</string>
+    <string name="look_tab_player">Player</string>
+    <string name="look_tab_identity">Identity</string>
+    <string name="artwork_spin">Spin while playing</string>
+    <string name="look_preview">Preview</string>
+    <string name="look_preview_song">Sample song</string>
 </resources>

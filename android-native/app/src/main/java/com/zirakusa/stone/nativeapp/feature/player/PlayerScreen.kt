@@ -11,13 +11,10 @@ import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.animateColorAsState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.runtime.produceState
-import androidx.compose.animation.core.tween
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -38,13 +35,10 @@ import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
-import com.zirakusa.stone.nativeapp.data.library.artwork.ArtworkLoader
 import com.zirakusa.stone.nativeapp.data.library.user.StonePlaylist
 import com.zirakusa.stone.nativeapp.ui.theme.StoneLook
 import com.zirakusa.stone.nativeapp.ui.components.SleepTimerIndicator
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import kotlin.math.abs
 import com.zirakusa.stone.nativeapp.feature.player.lyrics.CurrentLyricChip
 import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerOptionExtra
@@ -56,7 +50,6 @@ import com.zirakusa.stone.nativeapp.feature.player.video.FullscreenVideoPlayer
 import com.zirakusa.stone.nativeapp.feature.player.video.PortraitVideoPlayer
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoControlSettings
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
-import com.zirakusa.stone.nativeapp.feature.player.video.coverBackgroundColor
 import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControls
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -76,28 +69,16 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
     DisposableEffect(Unit) {
         onDispose { context.findActivity()?.requestedOrientation = android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED }
     }
-    val dynamicBackground by produceState(
-        Color(0xFF0D0C11), song?.id, song?.artworkSource, song?.modifiedMs, song?.isVideo
-    ) {
-        value = withContext(Dispatchers.IO) {
-            val current = song ?: return@withContext Color(0xFF0D0C11)
-            val artwork = ArtworkLoader.load(context.applicationContext,
-                current.artworkSource, current.modifiedMs)
-                ?: if (current.isVideo) ArtworkLoader.loadVideoFrame(
-                    context.applicationContext, current.uri, current.modifiedMs
-                ).bitmap else null
-            artwork?.let(::coverBackgroundColor) ?: Color(0xFF0D0C11)
-        }
-    }
-    val animatedBackground by animateColorAsState(dynamicBackground, animationSpec = tween(350),
-        label = "player-background")
+    // Two colours of the cover (top and horizon) melting into black: the player's atmosphere.
+    val coverColors = rememberCoverColors(song)
+    val animatedBackground = coverColors.top
     val progress = rememberPlayerProgress(state, playback)
     val audioControls = rememberPlaybackControls(song?.id.orEmpty())
     val audioSwipeModifier = if (song?.isVideo != true) Modifier.pointerInput(song?.id) {
         detectTrackSwipe(playback::previous, playback::next, onUpFromBottom = { sheets.lyricsVisible = true },
             onUpFromMiddle = onRecommendations)
     } else Modifier
-    BoxWithConstraints(modifier.fillMaxSize().background(animatedBackground).then(audioSwipeModifier)) {
+    BoxWithConstraints(modifier.fillMaxSize().background(coverColors.backdrop()).then(audioSwipeModifier)) {
     // Decide by the window, not this box: while the player animates closed the box becomes
     // wide and short, which used to flash the landscape vinyl inside the mini player.
     val window = androidx.compose.ui.platform.LocalWindowInfo.current.containerSize
@@ -132,16 +113,13 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
             IconButton(onClick = back, Modifier.align(Alignment.CenterStart)) {
                 Icon(Icons.Default.KeyboardArrowDown, stringResource(R.string.close_player), Modifier.size(36.dp))
             }
-            Column(Modifier.align(Alignment.Center).fillMaxWidth().padding(horizontal = 52.dp),
-                horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(stringResource(R.string.player_now), color = Color(0xFF8A848F), fontSize = 12.sp,
-                    letterSpacing = 1.5.sp)
-                Text(state.artist.uppercase(), fontWeight = FontWeight.Bold, maxLines = 1,
-                    overflow = TextOverflow.Ellipsis, fontSize = 14.sp)
-                if (state.sleepMinutes > 0) SleepTimerIndicator(state.sleepMinutes,
-                    Modifier.height(30.dp), endAtMillis = state.sleepEndAtMs,
-                    onClick = { sheets.tool = PlayerTool.Sleep })
-            }
+            // One quiet line, centred on the same axis as the close arrow; the artist is under the title.
+            Text(stringResource(R.string.player_now), Modifier.align(Alignment.Center),
+                color = Color.White.copy(alpha = .6f), fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
+                letterSpacing = 1.5.sp, maxLines = 1)
+            if (state.sleepMinutes > 0) SleepTimerIndicator(state.sleepMinutes,
+                Modifier.align(Alignment.CenterEnd).height(30.dp), endAtMillis = state.sleepEndAtMs,
+                onClick = { sheets.tool = PlayerTool.Sleep })
         }
         if (song?.isVideo == true) Box(Modifier.weight(1f).fillMaxWidth()) {
             AndroidView(factory = { context ->
@@ -154,14 +132,14 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
             .pointerInput(song.id) { detectTapGestures { audioControls.show() } })
         else if (song != null) PlayerArtwork(song, artworkShape, state.playing,
             Modifier.weight(1f).aspectRatio(1f).fillMaxWidth()
-                .pointerInput(song.id) { detectTapGestures { audioControls.show() } })
+                .pointerInput(song.id) { detectTapGestures { audioControls.show() } }, glow = coverColors.top)
         else Box(Modifier.weight(1f).aspectRatio(1f).fillMaxWidth()
             .pointerInput(Unit) { detectTapGestures { audioControls.show() } })
         Row(Modifier.fillMaxWidth().padding(top = 24.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Text(state.title, fontSize = 25.sp, fontWeight = FontWeight.Black, maxLines = 1,
-                    overflow = TextOverflow.Ellipsis, color = PlayerCream)
-                Text(state.artist, color = Color(0xFF8A848F), fontSize = 15.sp,
+                Text(state.title, fontSize = 23.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                    letterSpacing = (-.5).sp, overflow = TextOverflow.Ellipsis, color = Color.White)
+                Text(state.artist, color = Color.White.copy(alpha = .65f), fontSize = 15.sp,
                     modifier = Modifier.padding(top = 5.dp).clickable(
                         enabled = state.artist.isNotBlank(), onClick = onArtist), maxLines = 1)
             }
@@ -176,19 +154,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
         AnimatedVisibility(audioControls.visible) {
             Column(Modifier.fillMaxWidth()) {
                 PlayerProgress(progress, playback)
-                Row(Modifier.fillMaxWidth().height(104.dp), horizontalArrangement = Arrangement.SpaceEvenly,
-                    verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(playback::previous, Modifier.size(78.dp)) {
-                        Icon(Icons.Default.FastRewind, stringResource(R.string.previous), Modifier.size(64.dp), tint = PlayerCream)
-                    }
-                    IconButton(playback::toggle, Modifier.size(78.dp)) {
-                        Icon(if (state.playing) Icons.Default.Pause else Icons.Default.PlayArrow,
-                            stringResource(if (state.playing) R.string.pause else R.string.play), Modifier.size(72.dp), tint = PlayerCream)
-                    }
-                    IconButton(playback::next, Modifier.size(78.dp)) {
-                        Icon(Icons.Default.FastForward, stringResource(R.string.next), Modifier.size(64.dp), tint = PlayerCream)
-                    }
-                }
+                PlayerTransport(state, playback)
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween) {
                     IconButton(onClick = { sheets.tool = PlayerTool.Equalizer }) {
@@ -259,4 +225,3 @@ private suspend fun PointerInputScope.detectTrackSwipe(onPrevious: () -> Unit, o
     }
 }
 
-private val PlayerCream = Color(0xFFF1E3CC)

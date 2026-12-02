@@ -28,7 +28,6 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.core.LandscapeLayoutMode
 import com.zirakusa.stone.nativeapp.feature.settings.feedback.FeedbackDetail
 import com.zirakusa.stone.nativeapp.feature.settings.look.LookSettings
-import com.zirakusa.stone.nativeapp.feature.settings.look.ThemeGrid
 
 private data class Language(val code: String, val label: String)
 
@@ -157,11 +156,8 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                     }
                     "shortcuts" -> HomeShortcutDetail(store, onShortcutChange)
                     "library-scan" -> LibraryScanSettings(store)
-                    // Temas y personalización in one page: the theme first, then every Personalizado option.
-                    "custom", "theme" -> {
-                        ThemeGrid(theme, onTheme)
-                        LookSettings(store)
-                    }
+                    // Temas y personalización: preview and three tabs; the theme lives in "Apariencia".
+                    "custom", "theme" -> LookSettings(store, theme, onTheme)
                     "notifications" -> NotificationSettings(store)
                     "audio-levels" -> AudioLevelSettings(store, playback)
                     "api-mode" -> McpByArka()

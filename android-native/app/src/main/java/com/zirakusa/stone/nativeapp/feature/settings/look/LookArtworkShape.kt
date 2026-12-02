@@ -3,6 +3,7 @@ package com.zirakusa.stone.nativeapp.feature.settings.look
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Switch
 import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
@@ -18,24 +19,32 @@ import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.ui.theme.StoneLook
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
-/** Title and hint of each player artwork shape, in the order shown in Ajustes. */
-internal val artworkShapeLabels = mapOf(
-    "round_spin" to (R.string.artwork_round to R.string.artwork_round_spin_hint),
+/** The three shapes offered; "round_spin" and "round" are one shape with a spin switch. */
+private val shapeChoices = listOf(
     "square" to (R.string.artwork_square to null),
-    "round" to (R.string.artwork_round to R.string.artwork_round_still_hint),
+    "round" to (R.string.artwork_round to null),
     "fullscreen" to (R.string.artwork_fullscreen to R.string.artwork_fullscreen_hint))
 
-/** "Forma de portada" in Personalizado: how the cover looks in the player. */
+/** "Forma de portada" in Personalizado: the shapes together, and "Girar al reproducir" under Redonda. */
 @Composable internal fun LookArtworkShape(persist: () -> Unit) {
-    StoneLook.ARTWORK_SHAPES.forEach { key ->
-        val (title, hint) = artworkShapeLabels.getValue(key)
-        Row(Modifier.fillMaxWidth().clickable { StoneLook.artworkShape = key; persist() }.padding(vertical = 6.dp),
+    val current = StoneLook.artworkShape
+    val round = current == "round" || current == "round_spin"
+    shapeChoices.forEach { (key, labels) ->
+        val (title, hint) = labels
+        val selected = if (key == "round") round else current == key
+        fun choose() { StoneLook.artworkShape = if (key == "round") (if (round) current else "round_spin") else key; persist() }
+        Row(Modifier.fillMaxWidth().clickable(onClick = ::choose).padding(vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(stringResource(title), fontSize = 16.sp)
                 hint?.let { Text(stringResource(it), color = StonePalette.Muted, fontSize = 13.sp) }
             }
-            RadioButton(StoneLook.artworkShape == key, { StoneLook.artworkShape = key; persist() })
+            RadioButton(selected, ::choose)
+        }
+        if (key == "round" && round) Row(Modifier.fillMaxWidth().padding(start = 16.dp, bottom = 4.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.artwork_spin), Modifier.weight(1f), color = StonePalette.Secondary, fontSize = 14.sp)
+            Switch(current == "round_spin", { spin -> StoneLook.artworkShape = if (spin) "round_spin" else "round"; persist() })
         }
     }
 }

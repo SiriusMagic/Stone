@@ -20,6 +20,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.nativeapp.R
@@ -36,9 +37,10 @@ import kotlin.math.roundToInt
 /** Horizontal row of colour circles; [content] draws something inside a swatch (icon preview). */
 @Composable internal fun Swatches(colors: List<Pair<Color, Int>>, selected: Int,
     content: (@Composable (Int) -> Unit)? = null, onSelect: (Int) -> Unit) {
-    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(end = 16.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         colors.forEachIndexed { index, (color, label) ->
-            Column(Modifier.width(64.dp).clickable { onSelect(index) }, horizontalAlignment = Alignment.CenterHorizontally) {
+            Column(Modifier.width(72.dp).clickable { onSelect(index) }, horizontalAlignment = Alignment.CenterHorizontally) {
                 Box(Modifier.size(40.dp).clip(CircleShape).background(color)
                     .border(2.dp, if (index == selected) Color.White else StonePalette.Border, CircleShape),
                     contentAlignment = Alignment.Center) {
@@ -46,7 +48,9 @@ import kotlin.math.roundToInt
                     else if (index == selected) Icon(Icons.Default.Check, null,
                         tint = if (color.luminanceIsLight()) Color.Black else Color.White)
                 }
-                Text(stringResource(label), fontSize = 11.sp, maxLines = 1, modifier = Modifier.padding(top = 4.dp),
+                // Two short lines rather than a cut label ("Igual que el acento").
+                Text(stringResource(label), fontSize = 11.sp, lineHeight = 13.sp, maxLines = 2,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp),
                     color = if (index == selected) StonePalette.Text else StonePalette.Secondary)
             }
         }

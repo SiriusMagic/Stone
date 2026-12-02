@@ -286,10 +286,10 @@
     <string name="terms_service">Termos de serviço</string>
     <string name="open_source_licenses">Licenças de código aberto</string>
     <string name="copyright_stone">© 2026 Stone.</string>
-    <string name="theme_dark">Preto</string>
+    <string name="theme_dark">Carvão</string>
     <string name="theme_gray">Cinza</string>
     <string name="theme_midnight">Meia-noite</string>
-    <string name="theme_amoled">AMOLED (preto puro, economiza bateria)</string>
+    <string name="theme_amoled">Preto AMOLED</string>
     <string name="theme_light">Claro</string>
     <string name="play_with_others">Tocar junto com outros apps</string>
     <string name="play_with_others_hint">Permite misturar o áudio do Stone com outros apps.</string>
@@ -454,8 +454,6 @@
     <string name="lyrics_auto_plain">texto</string>
     <string name="lyrics_auto_match">Correspondência: %1$d%%</string>
     <string name="lyrics_browser_select_hint">Toque em Copiar: o Stone encontra a letra e abre no editor. Se não, selecione-a na página.</string>
-    <string name="custom_palette">Paleta de cores</string>
-    <string name="custom_palette_hint">Toque ou arraste para escolher qualquer cor.</string>
     <string name="custom_background_wallpaper">Papel de parede</string>
     <string name="custom_background_focus">Foco</string>
     <string name="custom_background_opacity">Opacidade: %1$d%%</string>
@@ -470,8 +468,6 @@
     <string name="playlist_no_songs_yet">Sem músicas ainda</string>
     <string name="artwork_shape">Forma da capa</string>
     <string name="artwork_round">Redonda</string>
-    <string name="artwork_round_spin_hint">Gira enquanto toca</string>
-    <string name="artwork_round_still_hint">Sem girar</string>
     <string name="artwork_square">Quadrada</string>
     <string name="artwork_fullscreen">Tela cheia</string>
     <string name="artwork_fullscreen_hint">A capa ocupa todo o player, atrás dos controles</string>
@@ -550,4 +546,12 @@
     <string name="api_no_arka">Instale o Arka para ativar o modo MCP.</string>
     <string name="api_open_arka">Abrir o Arka</string>
     <string name="quick_tools">Ferramentas rápidas</string>
+    <string name="mode_on">Ativado</string>
+    <string name="mode_off">Desativado</string>
+    <string name="look_tab_appearance">Aparência</string>
+    <string name="look_tab_player">Player</string>
+    <string name="look_tab_identity">Identidade</string>
+    <string name="artwork_spin">Girar ao reproduzir</string>
+    <string name="look_preview">Pré-visualização</string>
+    <string name="look_preview_song">Música de exemplo</string>
 </resources>
