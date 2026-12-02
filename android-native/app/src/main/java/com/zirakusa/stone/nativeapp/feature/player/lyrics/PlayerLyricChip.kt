@@ -5,8 +5,7 @@ import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ChatBubbleOutline
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -15,6 +14,8 @@ import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.zirakusa.stone.core.LyricCursor
 import com.zirakusa.stone.core.LyricLine
@@ -22,7 +23,6 @@ import com.zirakusa.stone.core.LyricTimeline
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
-import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import kotlin.math.abs
 
 private val LyricEasing = CubicBezierEasing(.22f, 1f, .36f, 1f)
@@ -37,21 +37,18 @@ private const val LyricSlideMs = 650
     modifier: Modifier = Modifier, refreshKey: Any? = null) {
     val document = rememberLyricsDocument(song, refreshKey)
     val timeline = remember(document) { LyricTimeline(document) }
-    Surface(onClick = onClick, modifier = modifier.height(56.dp),
-        shape = RoundedCornerShape(28.dp), color = Color(0xFF242633)) {
-        Row(Modifier.fillMaxSize().padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Icon(Icons.Default.ChatBubbleOutline, stringResource(R.string.lyrics),
-                tint = StonePalette.Secondary, modifier = Modifier.size(18.dp))
-            Box(Modifier.weight(1f).fillMaxHeight().padding(start = 10.dp).clipToBounds(),
-                contentAlignment = Alignment.CenterStart) {
-                if (timeline.isTimed) {
-                    val cursor by rememberLyricCursor(playback, timeline)
-                    LyricStrip(song?.id, timeline.lines, cursor)
-                } else {
-                    // No timing to follow: show the start of plain lyrics, or just the label.
-                    LyricPhrase(document.plain.firstOrNull() ?: stringResource(R.string.lyrics),
-                        muted = true, Modifier.fillMaxWidth())
-                }
+    // Frosted glass over the cover's colours; the phrase alone, centred, so long lines fit.
+    val label = stringResource(R.string.lyrics)
+    Surface(onClick = onClick, modifier = modifier.height(52.dp).semantics { contentDescription = label },
+        shape = RoundedCornerShape(26.dp), color = Color.White.copy(alpha = .09f),
+        border = BorderStroke(1.dp, Color.White.copy(alpha = .08f))) {
+        Box(Modifier.fillMaxSize().padding(horizontal = 18.dp).clipToBounds(), contentAlignment = Alignment.Center) {
+            if (timeline.isTimed) {
+                val cursor by rememberLyricCursor(playback, timeline)
+                LyricStrip(song?.id, timeline.lines, cursor, centered = true)
+            } else {
+                // No timing to follow: show the start of plain lyrics, or just the label.
+                LyricPhrase(document.plain.firstOrNull() ?: label, muted = true, Modifier.fillMaxWidth(), centered = true)
             }
         }
     }
@@ -62,7 +59,8 @@ private const val LyricSlideMs = 650
  * position, so the slide never recomposes and stays smooth on slower phones. A new song gets a
  * new position (no animation carried over); seeks further than one line jump without sliding.
  */
-@Composable internal fun LyricStrip(songId: String?, lines: List<LyricLine>, cursor: LyricCursor) {
+@Composable internal fun LyricStrip(songId: String?, lines: List<LyricLine>, cursor: LyricCursor,
+    centered: Boolean = false) {
     val reduced = rememberReducedMotion()
     val target = cursor.line
     val position = remember(songId, lines) { Animatable(target.toFloat()) }
@@ -79,10 +77,10 @@ private const val LyricSlideMs = 650
             val distance = index - position.value
             translationY = distance * size.height
             alpha = (1f - abs(distance)).coerceIn(0f, 1f)
-        }, contentAlignment = Alignment.CenterStart) {
+        }, contentAlignment = if (centered) Alignment.Center else Alignment.CenterStart) {
             LyricPhrase(text, muted = line == null || line.text.isBlank(), Modifier.fillMaxWidth(),
                 words = if (index == target) line?.words.orEmpty() else emptyList(),
-                activeWord = if (index == target) cursor.word else -1)
+                activeWord = if (index == target) cursor.word else -1, centered = centered)
         }
     }
 }

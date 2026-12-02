@@ -2,6 +2,9 @@ package com.zirakusa.stone.nativeapp
 
 import androidx.compose.material3.Surface
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.onRoot
+import com.github.takahirom.roborazzi.captureRoboImage
 import androidx.test.core.app.ApplicationProvider
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.feature.player.MiniPlayer
@@ -20,8 +23,10 @@ import org.robolectric.annotation.Config
 /** Draws the portrait music player and the mini player while a song plays (every cover shape). */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34], qualifiers = "es-w411dp-h891dp-xhdpi")
+@org.robolectric.annotation.GraphicsMode(org.robolectric.annotation.GraphicsMode.Mode.NATIVE)
 class PortraitPlayerCrashTest {
     @get:Rule val compose = createComposeRule()
+    private fun text(id: Int) = ApplicationProvider.getApplicationContext<android.content.Context>().getString(id)
     private val song = Song("content://fixture/a.mp3", "Metamorphosis", "Interworld", "Album", "Music", 142_000, 1, 1)
     private val state = PlaybackState(ready = true, title = song.title, artist = song.artist, playing = true,
         queue = listOf(QueueEntry(song.id, song.title, song.artist)), index = 0, currentId = song.id)
@@ -50,6 +55,11 @@ class PortraitPlayerCrashTest {
                 onCreatePlaylist = {}, onAddToPlaylist = { _, _ -> })
             MiniPlayer(state, {}, {}, song = song, onPlayMode = {}, progress = { .3f })
         } } }
+        repeat(10) { compose.mainClock.advanceTimeBy(100) }
+        compose.onRoot().captureRoboImage("build/screenshots/stone-player.png")
+        // Play is the big accent button; shuffle and repeat sit at the ends of the same row.
+        for (label in listOf(R.string.pause, R.string.previous, R.string.next, R.string.shuffle, R.string.repeat))
+            compose.onAllNodesWithContentDescription(text(label))[0].assertExists()
         for (shape in StoneLook.ARTWORK_SHAPES) {
             StoneLook.artworkShape = shape
             repeat(30) { compose.mainClock.advanceTimeBy(100) }

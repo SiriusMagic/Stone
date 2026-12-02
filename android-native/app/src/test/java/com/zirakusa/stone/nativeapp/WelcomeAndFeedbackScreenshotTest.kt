@@ -6,6 +6,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.unit.dp
 import androidx.test.espresso.Espresso.onView
@@ -66,5 +67,29 @@ class WelcomeAndFeedbackScreenshotTest {
             }
         } } }
         onView(isRoot()).captureRoboImage("build/screenshots/stone-mascots-layout.png")
+    }
+
+    /** Temas y personalización: live preview, three tabs, and "Girar al reproducir" under Redonda. */
+    @Test fun personalizationHasPreviewTabsAndSpinSwitch() {
+        val look = com.zirakusa.stone.nativeapp.ui.theme.StoneLook
+        fun text(id: Int) = androidx.test.core.app.ApplicationProvider
+            .getApplicationContext<android.content.Context>().getString(id)
+        look.artworkShape = "square"
+        compose.setContent { StoneTheme { Surface(color = StonePalette.Surface) {
+            Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp)) {
+                com.zirakusa.stone.nativeapp.feature.settings.look.LookSettings(null, "dark") {}
+            }
+        } } }
+        onView(isRoot()).captureRoboImage("build/screenshots/stone-personalization.png")
+        compose.onNodeWithTag("look-preview").assertIsDisplayed()
+        compose.onNodeWithText(text(R.string.theme_amoled)).assertExists()
+        compose.onNodeWithText(text(R.string.look_tab_player)).performClick()
+        compose.onNodeWithText(text(R.string.artwork_spin)).assertDoesNotExist()
+        compose.onNodeWithText(text(R.string.artwork_round)).performClick()
+        org.junit.Assert.assertEquals("round_spin", look.artworkShape)
+        compose.onNodeWithText(text(R.string.artwork_spin)).assertIsDisplayed()
+        compose.onNodeWithText(text(R.string.look_tab_identity)).performClick()
+        compose.onNodeWithText(text(R.string.custom_shortcut)).assertExists()
+        look.artworkShape = "square"
     }
 }

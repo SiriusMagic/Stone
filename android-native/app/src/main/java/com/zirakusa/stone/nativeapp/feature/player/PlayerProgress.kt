@@ -1,10 +1,21 @@
 package com.zirakusa.stone.nativeapp.feature.player
 
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsDraggedAsState
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -16,6 +27,7 @@ import androidx.media3.common.Player
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
+import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 
@@ -46,6 +58,7 @@ import kotlinx.coroutines.isActive
     return progress
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable fun PlayerProgress(progress: Pair<Long, Long>, playback: PlaybackViewModel,
     onVerticalDrag: ((Float) -> Unit)? = null) {
     var dragging by remember { mutableStateOf<Float?>(null) }
@@ -56,16 +69,34 @@ import kotlinx.coroutines.isActive
             onVerticalDrag(dragAmount)
         }
     }
+    val interaction = remember { MutableInteractionSource() }
+    val pressed by interaction.collectIsDraggedAsState()
+    val touched by interaction.collectIsPressedAsState()
+    // Thin rounded track with a 4 dp gap around a soft round thumb that grows while it is held.
+    val thumb by animateDpAsState(if (pressed || touched || dragging != null) 20.dp else 14.dp, label = "seek-thumb")
+    val colors = SliderDefaults.colors(thumbColor = StonePalette.Yellow, activeTrackColor = StonePalette.Yellow,
+        inactiveTrackColor = Color.White.copy(alpha = .18f), disabledInactiveTrackColor = Color.White.copy(alpha = .1f))
     Slider(value = dragging ?: progress.first.toFloat().coerceAtMost(progress.second.toFloat()),
         onValueChange = { dragging = it }, valueRange = 0f..progress.second.toFloat().coerceAtLeast(1f),
         enabled = progress.second > 0,
         onValueChangeFinished = {
             dragging?.let { playback.seek(it.toLong()) }
             dragging = null
-        }, modifier = verticalGesture.semantics { contentDescription = label })
+        }, modifier = verticalGesture.semantics { contentDescription = label },
+        colors = colors, interactionSource = interaction,
+        thumb = {
+            Box(Modifier.size(28.dp), contentAlignment = Alignment.Center) {
+                Box(Modifier.size(thumb).shadow(2.dp, CircleShape).background(StonePalette.Yellow, CircleShape))
+            }
+        },
+        track = { sliderState ->
+            SliderDefaults.Track(sliderState, Modifier.height(5.dp), colors = colors, thumbTrackGapSize = 4.dp)
+        })
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-        Text(duration(progress.first)); Text(duration(progress.second))
+        val time = Color.White.copy(alpha = .6f)
+        Text(duration(progress.first), color = time, fontSize = 12.sp)
+        Text(duration(progress.second), color = time, fontSize = 12.sp)
     }
 }
 
-fun duration(ms: Long): String = "%d:%02d".format(ms / 60000, (ms / 1000) % 60)
+fun duration(ms: Long): String = "%d:%02d".format(java.util.Locale.ROOT, ms / 60000, (ms / 1000) % 60)

@@ -1,3 +1,24 @@
+# Stone Kotlin 1.7.33
+
+- **Sin ventana flotante (PiP)**: al salir del reproductor con el gesto de inicio o de regresar, Stone se cierra limpia;
+  ya no queda una ventana pegada en una esquina. (Se quitó en 1.7.31; ahora una prueba impide que vuelva.)
+- **Reproductor con atmósfera**: el fondo es un degradado con dos colores de la carátula (arriba y abajo) que se funde
+  a negro, y la portada tiene una sombra suave.
+- **Controles nuevos**: Play/Pausa en un círculo dorado grande; anterior y siguiente con |◀ ▶|, más pequeños; **Aleatorio**
+  y **Repetir** a los lados (tenues hasta que se activan; Repetir alterna entre todo, una y apagado).
+- **Barra de progreso fina** y redondeada, con un hueco limpio y un punto que crece al tocarlo.
+- **Píldora de letras de cristal**: translúcida, sin icono, con la frase centrada en blanco. Tocarla o deslizar hacia
+  arriba desde ella abre la letra completa.
+- Cabecera más sutil («REPRODUCIENDO AHORA» al 60 %, alineado con la flecha) y título más grande.
+- **Temas y personalización ordenado** en una vista previa en vivo y tres pestañas: Apariencia, Reproductor e Identidad.
+  - Temas: **Negro AMOLED**, **Carbón** (antes «Negro»), Gris y Medianoche primero; los nombres ya no se cortan y
+    asoma la siguiente tarjeta.
+  - Un solo bloque de color de acento: los colores rápidos y «Mío» (rueda de color) abre la paleta y el mezclador.
+  - «Igual que el acento» se lee completo. Forma de portada: Cuadrada, Redonda (con el interruptor **Girar al
+    reproducir**) o Pantalla completa.
+  - Nombre de la app y «Crear acceso directo» juntos en una tarjeta, con la nota de Android en letra pequeña.
+    «Restablecer personalización» queda discreto al final.
+
 # Stone Kotlin 1.7.32
 
 - **Papelera sin diálogos colgados**: mientras un archivo se borra, su fila muestra un círculo de progreso y no se puede

@@ -20,13 +20,13 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 private val LyricInk = Color(0xFFD8E5E3)
 
 /**
- * One phrase on a single line, left aligned. Long phrases first shrink a little (never below a
+ * One phrase on a single line, left aligned (or centred, in the player's glass pill). Long phrases first shrink a little (never below a
  * readable size) and only then end in "…", so the window never changes height. With word
  * timings, words already sung are bright and the rest stay dim.
  */
 @Composable internal fun LyricPhrase(text: String, muted: Boolean, modifier: Modifier = Modifier,
-    words: List<LyricWord> = emptyList(), activeWord: Int = -1) {
-    val ink = if (muted) StonePalette.Secondary else LyricInk
+    words: List<LyricWord> = emptyList(), activeWord: Int = -1, centered: Boolean = false) {
+    val ink = if (muted) StonePalette.Secondary else if (centered) Color.White else LyricInk
     val content = remember(text, words, activeWord, ink) {
         buildAnnotatedString {
             if (words.isEmpty()) append(text)
@@ -39,6 +39,6 @@ private val LyricInk = Color(0xFFD8E5E3)
     }
     BasicText(content, modifier, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis,
         style = TextStyle(color = ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold,
-            textAlign = TextAlign.Start, lineHeight = 18.sp),
+            textAlign = if (centered) TextAlign.Center else TextAlign.Start, lineHeight = 18.sp),
         autoSize = TextAutoSize.StepBased(minFontSize = 11.sp, maxFontSize = 14.sp, stepSize = .5.sp))
 }

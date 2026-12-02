@@ -249,10 +249,10 @@
     <string name="privacy_policy">Política de privacidad</string>
     <string name="terms_service">Términos de servicio</string><string name="open_source_licenses">Licencias de código abierto</string>
     <string name="copyright_stone">© 2026 Stone.</string>
-    <string name="theme_dark">Negro</string>
+    <string name="theme_dark">Carbón</string>
     <string name="theme_gray">Gris</string>
     <string name="theme_midnight">Medianoche</string>
-    <string name="theme_amoled">AMOLED (negro puro, ahorra batería)</string>
+    <string name="theme_amoled">Negro AMOLED</string>
     <string name="theme_light">Claro</string>
     <string name="play_with_others">Reproduce junto con otras aplicaciones</string>
     <string name="play_with_others_hint">Permite mezclar el audio de Stone con otras aplicaciones.</string>
@@ -419,8 +419,6 @@
     <string name="lyrics_auto_plain">texto</string>
     <string name="lyrics_auto_match">Coincidencia: %1$d%%</string>
     <string name="lyrics_browser_select_hint">Pulsa Copiar: Stone detecta la letra y la lleva al editor. Si no la encuentra, selecciónala en la página.</string>
-    <string name="custom_palette">Paleta de colores</string>
-    <string name="custom_palette_hint">Toca o desliza para elegir cualquier color de acento.</string>
     <string name="custom_background_wallpaper">Fondo de pantalla</string>
     <string name="custom_background_focus">Foco</string>
     <string name="custom_background_opacity">Opacidad: %1$d%%</string>
@@ -435,8 +433,6 @@
     <string name="playlist_no_songs_yet">Sin canciones aún</string>
     <string name="artwork_shape">Forma de portada</string>
     <string name="artwork_round">Forma redonda</string>
-    <string name="artwork_round_spin_hint">Gira mientras suena</string>
-    <string name="artwork_round_still_hint">Sin girar</string>
     <string name="artwork_square">Forma cuadrada</string>
     <string name="artwork_fullscreen">Pantalla completa</string>
     <string name="artwork_fullscreen_hint">La portada ocupa todo el reproductor, detrás de los controles</string>
@@ -515,4 +511,12 @@
     <string name="api_no_arka">Instala Arka para activar el Modo MCP.</string>
     <string name="api_open_arka">Abrir Arka</string>
     <string name="quick_tools">Herramientas rápidas</string>
+    <string name="mode_on">Activado</string>
+    <string name="mode_off">Desactivado</string>
+    <string name="look_tab_appearance">Apariencia</string>
+    <string name="look_tab_player">Reproductor</string>
+    <string name="look_tab_identity">Identidad</string>
+    <string name="artwork_spin">Girar al reproducir</string>
+    <string name="look_preview">Vista previa</string>
+    <string name="look_preview_song">Canción de ejemplo</string>
 </resources>

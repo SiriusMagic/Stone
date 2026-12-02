@@ -286,10 +286,10 @@
     <string name="terms_service">Conditions d\'utilisation</string>
     <string name="open_source_licenses">Licences open source</string>
     <string name="copyright_stone">© 2026 Stone.</string>
-    <string name="theme_dark">Noir</string>
+    <string name="theme_dark">Charbon</string>
     <string name="theme_gray">Gris</string>
     <string name="theme_midnight">Minuit</string>
-    <string name="theme_amoled">AMOLED (noir pur, économise la batterie)</string>
+    <string name="theme_amoled">Noir AMOLED</string>
     <string name="theme_light">Clair</string>
     <string name="play_with_others">Lire en même temps que d\'autres applis</string>
     <string name="play_with_others_hint">Permet de mélanger l\'audio de Stone avec d\'autres applications.</string>
@@ -454,8 +454,6 @@
     <string name="lyrics_auto_plain">texte</string>
     <string name="lyrics_auto_match">Correspondance : %1$d%%</string>
     <string name="lyrics_browser_select_hint">Touche Copier : Stone trouve les paroles et les ouvre dans l\'éditeur. Sinon, sélectionne-les sur la page.</string>
-    <string name="custom_palette">Palette de couleurs</string>
-    <string name="custom_palette_hint">Touche ou glisse pour choisir n\'importe quelle couleur.</string>
     <string name="custom_background_wallpaper">Fond d\'écran</string>
     <string name="custom_background_focus">Focus</string>
     <string name="custom_background_opacity">Opacité : %1$d%%</string>
@@ -470,8 +468,6 @@
     <string name="playlist_no_songs_yet">Pas encore de chansons</string>
     <string name="artwork_shape">Forme de la pochette</string>
     <string name="artwork_round">Ronde</string>
-    <string name="artwork_round_spin_hint">Tourne pendant la lecture</string>
-    <string name="artwork_round_still_hint">Ne tourne pas</string>
     <string name="artwork_square">Carrée</string>
     <string name="artwork_fullscreen">Plein écran</string>
     <string name="artwork_fullscreen_hint">La pochette remplit tout le lecteur, derrière les commandes</string>
@@ -550,4 +546,12 @@
     <string name="api_no_arka">Installez Arka pour activer le mode MCP.</string>
     <string name="api_open_arka">Ouvrir Arka</string>
     <string name="quick_tools">Outils rapides</string>
+    <string name="mode_on">Activé</string>
+    <string name="mode_off">Désactivé</string>
+    <string name="look_tab_appearance">Apparence</string>
+    <string name="look_tab_player">Lecteur</string>
+    <string name="look_tab_identity">Identité</string>
+    <string name="artwork_spin">Tourner pendant la lecture</string>
+    <string name="look_preview">Aperçu</string>
+    <string name="look_preview_song">Chanson d\'exemple</string>
 </resources>
