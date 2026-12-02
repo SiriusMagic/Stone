@@ -7,12 +7,14 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.widget.RemoteViews
-import androidx.core.graphics.scale
 import androidx.media3.common.Player
 import com.zirakusa.stone.nativeapp.MainActivity
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.artwork.ArtworkLoader
 import com.zirakusa.stone.nativeapp.data.persistence.PlaybackDataStore
+import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
+import com.zirakusa.stone.nativeapp.feature.player.coverColors
+import com.zirakusa.stone.nativeapp.ui.theme.LauncherIcon
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -20,8 +22,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 /**
- * Home-screen player (4×2): cover, title, artist and previous / play-pause / next / favourite.
- * Buttons act on the running playback service; with nothing loaded, play opens Stone.
+ * Home-screen player (4×2): cover, title, artist and previous / play-pause / next / favourite, on a
+ * dark glass card tinted by the cover, with the chosen mascot in the corner. Buttons act on the
+ * running playback service; with nothing loaded only play shows, and it opens Stone.
  */
 class StoneWidgetProvider : AppWidgetProvider() {
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) = refresh(context)
@@ -59,25 +62,44 @@ class StoneWidgetProvider : AppWidgetProvider() {
             val player = StonePlaybackService.currentPlayer()
             val item = player?.currentMediaItem
             scope.launch {
-                val cover = item?.let { media ->
+                val idle = WidgetLook.idle(player != null, player?.mediaItemCount ?: 0) || item == null
+                val current = item?.takeUnless { idle }
+                val artwork = current?.let { media ->
                     val source = media.mediaMetadata.artworkUri?.toString() ?: media.localConfiguration?.uri?.toString()
                     source?.let { withContext(Dispatchers.IO) {
-                        runCatching { ArtworkLoader.load(app, it, 0L)?.let { bitmap ->
-                            val side = 256
-                            if (bitmap.width > side || bitmap.height > side) bitmap.scale(side, side * bitmap.height / bitmap.width.coerceAtLeast(1))
-                            else bitmap
-                        } }.getOrNull()
+                        runCatching { ArtworkLoader.load(app, it, 0L) }.getOrNull()
                     } }
                 }
-                val favorite = item?.mediaId?.let { PlaybackDataStore(app).isFavorite(it) } == true
+                val (cover, tone) = withContext(Dispatchers.Default) {
+                    artwork?.let { runCatching { WidgetLook.roundedCover(it) to coverColors(it).top }.getOrNull() } ?: (null to null)
+                }
+                val store = runCatching { StoneSettingsStore(app) }.getOrNull()
+                val accent = WidgetLook.accent(store?.look("accent", "gold") ?: "gold", store?.look("customAccent", "").orEmpty())
+                val mascot = runCatching { LauncherIcon.enabled(app) }.getOrDefault(LauncherIcon.PENGUIN)
+                val favorite = current?.mediaId?.let { PlaybackDataStore(app).isFavorite(it) } == true
                 val views = RemoteViews(app.packageName, R.layout.widget_player).apply {
-                    setTextViewText(R.id.widget_title, item?.mediaMetadata?.title ?: app.getString(R.string.app_name))
-                    setTextViewText(R.id.widget_artist, item?.mediaMetadata?.artist ?: app.getString(R.string.widget_idle))
+                    // Dark glass card, tinted by the cover; 1 dp border from the layout.
+                    setInt(R.id.widget_bg, "setColorFilter", WidgetLook.card(tone))
+                    setInt(R.id.widget_bg, "setImageAlpha", WidgetLook.CARD_ALPHA)
+                    setImageViewResource(R.id.widget_mascot, mascot.drawable)
+                    setTextViewText(R.id.widget_title, current?.mediaMetadata?.title ?: app.getString(R.string.app_name))
+                    setTextViewText(R.id.widget_artist, if (current == null) app.getString(R.string.widget_idle)
+                        else current.mediaMetadata.artist ?: "")
                     if (cover != null) setImageViewBitmap(R.id.widget_cover, cover)
                     else setImageViewResource(R.id.widget_cover, R.drawable.ic_stat_new_media)
-                    setImageViewResource(R.id.widget_play, if (player?.isPlaying == true) R.drawable.ic_widget_pause else R.drawable.ic_widget_play)
+                    // Play/pause in a circle of Stone's accent, icon in dark ink.
+                    setInt(R.id.widget_play_circle, "setColorFilter", accent)
+                    setInt(R.id.widget_play, "setColorFilter", WidgetLook.OnAccent)
+                    val playing = !idle && player?.isPlaying == true
+                    setImageViewResource(R.id.widget_play, if (playing) R.drawable.ic_widget_pause else R.drawable.ic_widget_play)
+                    setContentDescription(R.id.widget_play, app.getString(if (playing) R.string.pause else R.string.play))
+                    // Idle: one play button that opens Stone; nothing that would do nothing.
+                    val controls = if (idle) android.view.View.GONE else android.view.View.VISIBLE
+                    setViewVisibility(R.id.widget_prev, controls)
+                    setViewVisibility(R.id.widget_next, controls)
+                    setViewVisibility(R.id.widget_favorite, controls)
                     setImageViewResource(R.id.widget_favorite, if (favorite) R.drawable.ic_widget_heart_on else R.drawable.ic_widget_heart)
-                    setOnClickPendingIntent(R.id.widget_play, action(app, ACTION_PLAY, 1))
+                    setOnClickPendingIntent(R.id.widget_play, if (idle) openIntent(app) else action(app, ACTION_PLAY, 1))
                     setOnClickPendingIntent(R.id.widget_next, action(app, ACTION_NEXT, 2))
                     setOnClickPendingIntent(R.id.widget_prev, action(app, ACTION_PREVIOUS, 3))
                     setOnClickPendingIntent(R.id.widget_favorite, action(app, ACTION_FAVORITE, 4))

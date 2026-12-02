@@ -1,3 +1,20 @@
+# Stone Kotlin 1.7.34
+
+- **Ajustes ya no se cierra al deslizar hacia abajo**: arrastrar solo desplaza la lista. Para salir, el gesto de
+  retroceso de Android: en una subpantalla vuelve al menú y en el menú cierra Ajustes.
+- **Animaciones cortas**:
+  - **Zoom desde el icono**: al tocar el mini‑reproductor, «Reproduciendo ahora» crece desde su portada (0,24 s).
+  - **Empuje** en las subpantallas de Ajustes (Temas y personalización, Modo MCP…): entran desde la derecha y salen
+    al volver.
+  - **Cambio de pestaña** en Canciones, Playlists, Carpetas…: la nueva entra desde su lado.
+  - **Cabecera que encoge** al bajar por la lista (junto con el buscador que se pliega).
+  - Cerrar el reproductor sigue siendo inmediato, para no chocar con el gesto de retroceso.
+- **Widget renovado** (misma estructura: portada, título, artista y los 4 controles):
+  - Contenido centrado, sin el hueco vacío de abajo.
+  - Play/Pausa en un círculo del color de acento (dorado de fábrica) y portada con esquinas de 16 dp.
+  - Fondo oscuro translúcido teñido con el color de la portada, borde sutil y la mascota elegida arriba a la derecha.
+  - Sin nada sonando: solo «Toca para abrir Stone» y el botón de play, que abre Stone; sin botones que no hagan nada.
+
 # Stone Kotlin 1.7.33
 
 - **Sin ventana flotante (PiP)**: al salir del reproductor con el gesto de inicio o de regresar, Stone se cierra limpia;

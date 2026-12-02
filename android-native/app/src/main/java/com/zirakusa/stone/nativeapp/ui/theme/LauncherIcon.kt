@@ -30,6 +30,9 @@ enum class LauncherIcon(val key: String, val alias: String, val drawable: Int, v
 
         fun from(key: String) = entries.firstOrNull { it.key == key } ?: PENGUIN
 
+        /** The enabled mascot without changing anything (for the widget, which may run without the UI). */
+        fun enabled(context: Context): LauncherIcon = entries.firstOrNull { it.isEnabled(context) } ?: PENGUIN
+
         /**
          * Reads which alias is enabled. If none is (for example after updating from a build that
          * had other icons), the penguin is enabled again so Stone never loses its launcher entry.

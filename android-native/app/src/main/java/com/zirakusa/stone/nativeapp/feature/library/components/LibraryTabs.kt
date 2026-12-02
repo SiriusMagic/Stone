@@ -1,5 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.library.components
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.selection.selectable
@@ -7,6 +9,7 @@ import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -38,7 +41,8 @@ enum class LibraryTab(val label: Int) {
         LibraryTab.entries.forEach { tab ->
             val active = tab == selected
             // The active tab wears the one accent, like every other active control.
-            val color = if (active) StonePalette.Yellow else StonePalette.Chip
+            val color by animateColorAsState(if (active) StonePalette.Yellow else StonePalette.Chip, tween(160),
+                label = "tab-fill")
             val activeText = StonePalette.OnAccent
             Row(Modifier.height(36.dp).widthIn(min = 78.dp).clip(CircleShape).background(color)
                 .border(1.dp, if (active) color else StonePalette.Border, CircleShape)

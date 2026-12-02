@@ -3,7 +3,11 @@ package com.zirakusa.stone.nativeapp.feature.library
 import android.net.Uri
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -204,7 +208,7 @@ private val legacyDefinitions = listOf(
         } else Box(fixedChrome) {
             LibraryHeader(onSettings = { onOpenSettings(); onSettingsSheetVisible(true) },
                 quickActions = headerTools, activeQuickActionIds = highlightedQuickActionIds,
-                onQuickTools = { quickToolsOpen = true })
+                onQuickTools = { quickToolsOpen = true }, compact = searchCollapsed && query.isEmpty())
         }
         // Search sits under the header and folds away while scrolling down, back on scrolling up.
         AnimatedVisibility(!searchCollapsed || query.isNotEmpty(), fixedChrome,
@@ -218,8 +222,14 @@ private val legacyDefinitions = listOf(
                 color = MaterialTheme.colorScheme.error)
         }
         Box(Modifier.weight(1f).fillMaxWidth().clipToBounds().zIndex(0f).nestedScroll(collapseSearch)) {
-        contentState.SaveableStateProvider("${tab.name}:${collection.orEmpty()}") {
-        LibraryContent(state, songs, tab, collection, { collection = it }, query.isNotEmpty(),
+        // "Cambio de pestaña": the new tab slides in a little from its side while the old one fades.
+        AnimatedContent(tab, transitionSpec = {
+            val direction = if (targetState.ordinal > initialState.ordinal) 1 else -1
+            (slideInHorizontally(tween(TAB_MS)) { direction * it / 10 } + fadeIn(tween(TAB_MS))) togetherWith
+                fadeOut(tween(TAB_MS / 2))
+        }, label = "library-tab") { shownTab ->
+        contentState.SaveableStateProvider("${shownTab.name}:${collection.orEmpty()}") {
+        LibraryContent(state, songs, shownTab, collection, { collection = it }, query.isNotEmpty(),
             canPlay, currentId, onPlay, onFolder, Modifier.fillMaxSize(), onCreatePlaylist,
             onRemoveFromPlaylist, onDelete, onAudioOnly, onOpenFolders = {
                 tab = LibraryTab.Folders
@@ -231,6 +241,7 @@ private val legacyDefinitions = listOf(
             onSetPlaylistCover = onSetPlaylistCover,
             onRestorePlaylistCover = onRestorePlaylistCover,
             selectionActions = selectionActions)
+        }
         }
         }
     }
@@ -254,6 +265,8 @@ private val legacyDefinitions = listOf(
         quickToolsOpen = false
     }
 }
+
+private const val TAB_MS = 200
 
 /**
  * Folds the search bar while the list moves down and brings it back when it moves up (or is pulled
