@@ -29,7 +29,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 /**
  * Landscape rail, as clean as the portrait header: the mascot (home), the quick tools button —
  * it wears the active sound mode's icon (the moon for Dormilón) and opens "Herramientas rápidas"
- * with battery, balance, timer… — and Ajustes. Sort lives above the list, the equalizer in ⋮.
+ * with the four sound modes — and Ajustes. Sort lives above the list, the equalizer in ⋮.
  */
 @Composable fun HomeNavigationRail(tools: List<QuickActionDefinition>, activeIds: Set<String>,
     expanded: Boolean, onHome: () -> Unit, onQuickTools: () -> Unit, onSettings: () -> Unit) {

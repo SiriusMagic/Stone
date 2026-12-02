@@ -83,25 +83,6 @@ class StoneSettingsStore(context: Context) {
     /** Personalizado values (colours, sizes, images, name, custom audio level). */
     fun look(key: String, fallback: String) = db.setting("look.$key", fallback)
     fun setLook(key: String, value: String) = db.setSetting("look.$key", value)
-    fun shortcutVisible(key: String, fallback: Boolean = true) =
-        db.setting("home.shortcut.$key", fallback.toString()).toBoolean()
-    fun setShortcutVisible(key: String, value: Boolean) =
-        db.setSetting("home.shortcut.$key", value.toString())
-    fun customShortcutVisible(key: String, fallback: Boolean = true) =
-        db.setting("home.shortcut.custom.$key", fallback.toString()).toBoolean()
-    fun setCustomShortcutVisible(key: String, value: Boolean) =
-        db.setSetting("home.shortcut.custom.$key", value.toString())
-    fun shortcutOrder(defaults: List<String>): List<String> {
-        val saved = runCatching { JSONArray(db.setting("home.shortcut.order", "[]")).let { array ->
-            List(array.length()) { array.getString(it) }
-        } }.getOrDefault(emptyList())
-        return (saved + defaults).distinct().filter { it in defaults }
-    }
-    fun setShortcutOrder(order: List<String>) = db.setSetting("home.shortcut.order", JSONArray(order.distinct()).toString())
-    fun shortcutProfile() = db.setting("home.shortcut.profile", "custom")
-        .takeIf { it in setOf("minimal", "basic", "audiophile", "custom") } ?: "custom"
-    fun setShortcutProfile(profile: String) = db.setSetting("home.shortcut.profile",
-        profile.takeIf { it in setOf("minimal", "basic", "audiophile", "custom") } ?: "custom")
     fun setCrossfadeSeconds(value: Int) = db.setSetting("crossfadeSeconds", value.coerceIn(0, 12).toString())
     fun setSleepMinutes(value: Int) = db.setSetting("sleepMinutes", value.coerceAtLeast(0).toString())
     fun setAudioMode(value: String) = db.setSetting("audioMode",

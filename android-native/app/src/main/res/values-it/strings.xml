@@ -247,7 +247,6 @@
     <string name="audio_mode_balanced_info">Equilibrio tra consumo, stabilità e qualità.</string>
     <string name="audio_mode_hifi_info">Qualità prima di tutto e accelerazione completa quando il dispositivo lo consente.</string>
     <string name="quick_action_activated">%1$s attivato</string>
-    <string name="quick_action_confirmed">Scorciatoia eseguita: %1$s</string>
     <string name="about_stone">Informazioni su Stone</string>
     <string name="feedback_title">Opinioni e suggerimenti</string>
     <string name="feedback_report_bug">Segnala un errore</string>
@@ -301,8 +300,6 @@
     <string name="audio_output_intro">Controlla l\'uscita che Android sta usando ora. La selezione avanzata dipende dal sistema e dal dispositivo collegato.</string>
     <string name="audio_output_current">Uscita attuale</string>
     <string name="audio_output_open_settings">Apri impostazioni audio di sistema</string>
-    <string name="settings_home_shortcuts">Icone della home</string>
-    <string name="home_shortcut_hint">Scegli quali scorciatoie compaiono nella barra principale.</string>
     <string name="restore_defaults">Ripristina configurazione predefinita</string>
     <string name="playlist_cover_title">Copertina della playlist</string>
     <string name="playlist_cover_message">Scegli una copertina personalizzata o torna al mosaico automatico.</string>
@@ -477,11 +474,6 @@
     <string name="custom_font_style">Stile del carattere</string>
     <string name="custom_font_roman">Tondo</string>
     <string name="custom_font_italic">Corsivo</string>
-    <string name="widgets_title">Widget</string>
-    <string name="widget_intro">Aggiungi un widget alla schermata Home per controllare la musica senza aprire Stone.</string>
-    <string name="widget_player_name">Lettore musicale</string>
-    <string name="widget_add">Aggiungi</string>
-    <string name="widget_manual">Il launcher non può aggiungerlo da qui: tieni premuta la Home › Widget › Stone.</string>
     <string name="widget_idle">Tocca per aprire Stone</string>
     <string name="widget_description">Controlla la musica dalla schermata Home</string>
     <string name="recommendations_title">Consigliati per te</string>

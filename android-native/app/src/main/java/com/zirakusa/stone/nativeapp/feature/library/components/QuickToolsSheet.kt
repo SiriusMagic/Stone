@@ -40,7 +40,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     }
 }
 
-/** "Herramientas rápidas": the shortcuts chosen in Ajustes › Atajos, with their real state. */
+/** "Herramientas rápidas": the four sound modes, with the active one highlighted. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable internal fun QuickToolsSheet(actions: List<QuickActionDefinition>, activeIds: Set<String>,
     onAction: (String) -> Unit, onDismiss: () -> Unit) {

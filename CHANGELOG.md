@@ -1,3 +1,12 @@
+# Stone Kotlin 1.7.37
+
+- **Herramientas rápidas solo con los modos de sonido**: Ahorro de batería, Balanceado, Cine y Dormilón. Diagnóstico de
+  rendimiento, Temporizador y Modo MCP salen de ahí y siguen en Ajustes (Sistema y Reproducción).
+- **Adiós a Ajustes › Iconos de inicio**: Herramientas rápidas ya no se configura; muestra siempre los cuatro modos, con
+  el activo resaltado.
+- **Adiós a Ajustes › Widgets**: el widget del reproductor sigue existiendo; se añade como cualquier widget, manteniendo
+  pulsado el escritorio › Widgets › Stone.
+
 # Stone Kotlin 1.7.36
 
 - **Vuelve Ajustes › Modo MCP (agentes de IA)**, como en 1.7.29: pestañas General y Analítica, **Activar MCP**,

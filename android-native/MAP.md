@@ -106,14 +106,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
 - `SecretBox.kt` (53) Encrypts API secrets (agent tokens, the relay key) before they are stored, with an AES-GCM key that lives in the Android Keystore and never leaves it.
 - `StoneDatabase.kt` (91) Versioned source of truth for user-created Stone data.
-- `StoneSettings.kt` (147) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (128) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (285) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (241) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (13) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
-- `QuickActions.kt` (48) Single source of truth for home shortcuts.
+- `QuickActions.kt` (29) "Herramientas rápidas":
 
 ## app/feature/library/components
 - `AlbumCard.kt` (57)
@@ -204,15 +204,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LegalScreens.kt` (59) Where "Calificarnos" sends people until Stone is on Google Play.
 - `LibraryScanSettings.kt` (62) Whole-device scanning (MediaStore + permission) and automatic rescans on open.
 - `NotificationSettings.kt` (109) Ajustes › Notificaciones, in one place:
+- `ReorderButton.kt` (72) A tap moves once;
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (187)
-- `SettingsScreens.kt` (265) Languages Stone ships complete translations for (names in their own language).
-- `SettingsShortcutsDetail.kt` (180) A tap moves once;
+- `SettingsScreens.kt` (256) Languages Stone ships complete translations for (names in their own language).
 - `SystemDiagnosticsDetail.kt` (226)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
 - `VideoControlSettings.kt` (80)
-- `WidgetSettings.kt` (61) Ajustes › Widgets:
 
 ## app/feature/settings/api
 - `ApiActivityTab.kt` (92) Actividad tab:

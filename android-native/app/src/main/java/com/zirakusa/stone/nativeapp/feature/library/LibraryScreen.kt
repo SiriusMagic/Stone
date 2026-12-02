@@ -15,8 +15,6 @@ import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.Sort
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
@@ -47,14 +45,6 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.delay
-
-private val homeShortcutKeys = listOf("sort")
-private val defaultVisibleHomeShortcutKeys = homeShortcutKeys.toSet() + QuickActionRegistry.defaultVisibleIds
-private val allQuickActionIds = homeShortcutKeys + QuickActionRegistry.preferredIds +
-    QuickActionRegistry.operational.map { it.id }.filterNot { it in homeShortcutKeys || it in QuickActionRegistry.preferredIds }
-private val legacyDefinitions = listOf(
-    QuickActionDefinition("sort", "Ordenar", "Ordenar biblioteca", Icons.AutoMirrored.Outlined.Sort, true)
-)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable fun LibraryScreen(state: LibraryState, canPlay: Boolean, onFolder: () -> Unit,
@@ -100,28 +90,11 @@ private val legacyDefinitions = listOf(
     var searchCollapsed by rememberSaveable { mutableStateOf(false) }
     val collapseSearch = rememberCollapseOnScroll { searchCollapsed = it }
     var feedbackQuickActionId by remember { mutableStateOf<String?>(null) }
-    var shortcutRevision by remember { mutableIntStateOf(0) }
     val contentState = rememberSaveableStateHolder()
     val context = LocalContext.current
     val stoneResources = androidx.compose.ui.platform.LocalResources.current
-    var shortcuts by remember(settingsStore) { mutableStateOf(allQuickActionIds.associateWith {
-        val profile = settingsStore?.shortcutProfile() ?: "custom"
-        if (it in QuickActionRegistry.pinnedIds && profile != "custom") true
-        else settingsStore?.shortcutVisible(it, it in defaultVisibleHomeShortcutKeys)
-            ?: (it in homeShortcutKeys)
-    }) }
-    val quickActions = remember(shortcuts, settingsStore, shortcutRevision) {
-        if (settingsStore == null) return@remember emptyList()
-        val definitions = legacyDefinitions + QuickActionRegistry.operational
-        val ordered = settingsStore.shortcutOrder(allQuickActionIds)
-        val profile = settingsStore.shortcutProfile()
-        val profileOrdered = if (profile != "custom") {
-            QuickActionRegistry.pinnedIds + ordered.filterNot { it in QuickActionRegistry.pinnedIds }
-        } else ordered
-        profileOrdered.mapNotNull { id -> definitions.find { it.id == id }?.takeIf { shortcuts[id] == true } }
-    }
-    // Sort has its own button above the list; the header sheet keeps the rest.
-    val headerTools = remember(quickActions) { quickActions.filterNot { it.id == "sort" } }
+    // "Herramientas rápidas" always offers the four sound modes; sort has its own button above the list.
+    val headerTools = if (settingsStore == null) emptyList() else QuickActionRegistry.definitions
     LaunchedEffect(artistDestination) {
         artistDestination?.takeIf { it.isNotBlank() }?.let { artist ->
             tab = LibraryTab.Artists
@@ -137,9 +110,7 @@ private val legacyDefinitions = listOf(
             AudioMode.HIFI -> "audio_mode_hifi"
             AudioMode.SLEEPY -> "audio_mode_sleepy"
             AudioMode.CUSTOM, null -> null
-        },
-        "equalizer".takeIf { playbackState?.equalizerEnabled == true },
-        "sleep_timer".takeIf { (playbackState?.sleepEndAtMs ?: 0L) > 0L }
+        }
     )
     LaunchedEffect(feedbackQuickActionId) {
         val id = feedbackQuickActionId ?: return@LaunchedEffect
@@ -149,15 +120,9 @@ private val legacyDefinitions = listOf(
     val highlightedQuickActionIds = if (feedbackQuickActionId == null) activeQuickActionIds
     else activeQuickActionIds + feedbackQuickActionId!!
     fun showQuickActionConfirmation(id: String) {
-        val label = (legacyDefinitions + QuickActionRegistry.definitions)
-            .firstOrNull { it.id == id }?.label ?: id
-        val modeAction = id.startsWith("audio_mode_")
-        val message = if (modeAction) {
-            stoneResources.getString(R.string.quick_action_activated, label)
-        } else {
-            stoneResources.getString(R.string.quick_action_confirmed, label)
-        }
-        Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
+        val label = QuickActionRegistry.definitions.firstOrNull { it.id == id }?.label ?: id
+        Toast.makeText(context, stoneResources.getString(R.string.quick_action_activated, label),
+            Toast.LENGTH_SHORT).show()
     }
     val dispatchQuickAction: (String) -> Unit = { id ->
         // Every shortcut gets immediate visual feedback. Stateful modes remain highlighted by
@@ -165,9 +130,6 @@ private val legacyDefinitions = listOf(
         feedbackQuickActionId = id
         showQuickActionConfirmation(id)
         when (id) {
-            "sort" -> sheet = "sort"
-            "sleep_timer" -> { onOpenSettings(); onSettingsPage("sleep"); onSettingsSheetVisible(true) }
-            "api_mode" -> { onOpenSettings(); onSettingsPage("api-mode"); onSettingsSheetVisible(true) }
             "audio_mode_battery" -> {
                 playbackViewModel?.setPlaybackProfile(AudioMode.BATTERY, HardwareAcceleration.ADAPTIVE)
             }
@@ -179,9 +141,6 @@ private val legacyDefinitions = listOf(
             }
             "audio_mode_sleepy" -> {
                 playbackViewModel?.setPlaybackProfile(AudioMode.SLEEPY, HardwareAcceleration.ADAPTIVE)
-            }
-            "diagnostics" -> {
-                onOpenSettings(); onSettingsPage("system-diagnostics"); onSettingsSheetVisible(true)
             }
         }
         quickToolsOpen = false
@@ -253,10 +212,7 @@ private val legacyDefinitions = listOf(
         immersiveEnabled = immersiveEnabled,
         onImmersiveEnabledChange = onImmersiveEnabledChange,
         shakeToReport = shakeToReport,
-        onShakeToReportChange = onShakeToReportChange) { key, visible ->
-        shortcuts = shortcuts + (key to visible)
-        shortcutRevision++
-    }
+        onShakeToReportChange = onShakeToReportChange)
     if (quickToolsOpen) QuickToolsSheet(headerTools, highlightedQuickActionIds, dispatchQuickAction) {
         quickToolsOpen = false
     }

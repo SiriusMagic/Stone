@@ -215,7 +215,6 @@
     <string name="audio_mode_balanced_info">Equilibrio entre consumo, estabilidad y calidad.</string>
     <string name="audio_mode_hifi_info">Calidad prioritaria y aceleración completa cuando el dispositivo lo permite.</string>
     <string name="quick_action_activated">%1$s activado</string>
-    <string name="quick_action_confirmed">Acceso ejecutado: %1$s</string>
     
     <string name="about_stone">Sobre Stone</string>
     <string name="feedback_title">Opiniones y sugerencias</string>
@@ -265,8 +264,6 @@
     <string name="audio_output_intro">Consulta la salida que Android está usando actualmente. La selección avanzada depende del sistema y del dispositivo conectado.</string>
     <string name="audio_output_current">Salida actual</string>
     <string name="audio_output_open_settings">Abrir ajustes de sonido del sistema</string>
-    <string name="settings_home_shortcuts">Iconos de inicio</string>
-    <string name="home_shortcut_hint">Elige qué accesos rápidos aparecen en la barra principal.</string>
     <string name="restore_defaults">Restaurar configuración predeterminada</string>
     <string name="playlist_cover_title">Portada de la playlist</string>
     <string name="playlist_cover_message">Elige una portada personalizada o vuelve al mosaico automático de carátulas.</string>
@@ -442,11 +439,6 @@
     <string name="custom_font_style">Tipo de letra</string>
     <string name="custom_font_roman">Romana</string>
     <string name="custom_font_italic">Cursiva</string>
-    <string name="widgets_title">Widgets</string>
-    <string name="widget_intro">Añade un widget a tu pantalla principal para controlar la música sin abrir Stone.</string>
-    <string name="widget_player_name">Reproductor de música</string>
-    <string name="widget_add">Agregar</string>
-    <string name="widget_manual">Tu pantalla de inicio no permite añadirlo desde aquí: mantén pulsado el escritorio › Widgets › Stone.</string>
     <string name="widget_idle">Toca para abrir Stone</string>
     <string name="widget_description">Controla la música desde la pantalla de inicio</string>
     <string name="recommendations_title">Recomendaciones para ti</string>
