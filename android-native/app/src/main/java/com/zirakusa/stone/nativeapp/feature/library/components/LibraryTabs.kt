@@ -13,6 +13,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.BlendMode
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.CompositingStrategy
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected as selectedSemantics
@@ -35,8 +42,10 @@ enum class LibraryTab(val label: Int) {
 }
 
 @Composable fun LibraryTabs(selected: LibraryTab, landscape: Boolean = false, onSelect: (LibraryTab) -> Unit) {
+    val scroll = rememberScrollState()
+    // Edges fade where more tabs wait, so no chip ends in a hard cut through its letters.
     Row(Modifier.padding(top = if (landscape) 0.dp else 6.dp).height(if (landscape) 48.dp else 56.dp).fillMaxWidth()
-        .horizontalScroll(rememberScrollState()).selectableGroup().padding(horizontal = if (landscape) 8.dp else 16.dp),
+        .fadingEdges(scroll).horizontalScroll(scroll).selectableGroup().padding(horizontal = 16.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         LibraryTab.entries.forEach { tab ->
             val active = tab == selected
@@ -63,3 +72,14 @@ enum class LibraryTab(val label: Int) {
         }
     }
 }
+
+/** Fades the start/end of a horizontal scroller when there is more content beyond that edge. */
+private fun Modifier.fadingEdges(scroll: ScrollState, width: Dp = 28.dp) =
+    graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
+        drawContent()
+        val f = (width.toPx() / size.width).coerceIn(0f, .5f)
+        val start = if (scroll.value > 0) Color.Transparent else Color.Black
+        val end = if (scroll.value < scroll.maxValue) Color.Transparent else Color.Black
+        drawRect(Brush.horizontalGradient(0f to start, f to Color.Black, 1f - f to Color.Black, 1f to end),
+            blendMode = BlendMode.DstIn)
+    }

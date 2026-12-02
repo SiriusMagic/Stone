@@ -13,6 +13,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -44,16 +46,12 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             val wide = maxWidth >= 280.dp
             Column(Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 4.dp),
                 horizontalAlignment = Alignment.CenterHorizontally) {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    IconToggleButton(state.favorite, { actions.favorite() }, enabled = state.ready) {
-                        Icon(if (state.favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                            stringResource(R.string.favorite), tint = if (state.favorite) StonePalette.Yellow else StonePalette.Secondary)
-                    }
-                    IconButton(onClick = actions.options) { Icon(Icons.Default.MoreVert, stringResource(R.string.more_options)) }
-                }
                 BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-                val textHeight = (72 * LocalDensity.current.fontScale + 20).dp
-                val artworkSize = minOf(maxWidth, (maxHeight - textHeight).coerceAtLeast(40.dp), 240.dp)
+                // Favourite and ⋮ sit in the top corners, beside the cover rather than above it,
+                // so the cover gets that height. One title line leaves it even more room.
+                val textHeight = (44 * LocalDensity.current.fontScale + 18).dp
+                val artworkSize = minOf(maxWidth - 104.dp, (maxHeight - textHeight - 16.dp).coerceAtLeast(40.dp), 280.dp)
+                    .coerceAtLeast(40.dp)
                 Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
                     horizontalAlignment = Alignment.CenterHorizontally) {
                     val openLabel = stringResource(if (song?.isVideo == true) R.string.open_video else R.string.open_player)
@@ -61,15 +59,26 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                         Modifier.clickable(onClickLabel = openLabel, role = Role.Button, onClick = open)
                             .semantics { contentDescription = openLabel }
                     } ?: Modifier
-                    Box(Modifier.size(artworkSize).clip(RoundedCornerShape(16.dp)).then(openModifier),
+                    val coverShape = RoundedCornerShape(18.dp)
+                    // Padding leaves room for the shadow inside the scrolling column.
+                    Box(Modifier.padding(top = 10.dp, bottom = 6.dp).size(artworkSize)
+                        .shadow(18.dp, coverShape, spotColor = Color.Black, ambientColor = Color.Black)
+                        .clip(coverShape).then(openModifier),
                         contentAlignment = Alignment.Center) {
-                        StoneArtwork(song?.artworkSource, song?.modifiedMs ?: 0, Modifier.fillMaxSize())
+                        StoneArtwork(song?.artworkSource, song?.modifiedMs ?: 0, Modifier.fillMaxSize(), seed = song?.title)
                         if (song?.isVideo == true) Icon(Icons.Default.PlayCircle, null, Modifier.size(40.dp), tint = StonePalette.Yellow)
                     }
-                    Text(state.title, Modifier.padding(top = 8.dp).testTag("compact-player-title"), fontWeight = FontWeight.Bold,
-                        textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                    Text(state.artist, Modifier.padding(top = 4.dp, bottom = 8.dp).testTag("compact-player-artist"), color = StonePalette.Secondary,
+                    Text(state.title, Modifier.padding(top = 6.dp).testTag("compact-player-title"), fontWeight = FontWeight.Bold,
+                        textAlign = TextAlign.Center, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(state.artist, Modifier.padding(top = 2.dp, bottom = 4.dp).testTag("compact-player-artist"), color = StonePalette.Secondary,
                         style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                IconToggleButton(state.favorite, { actions.favorite() }, Modifier.align(Alignment.TopStart), enabled = state.ready) {
+                    Icon(if (state.favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
+                        stringResource(R.string.favorite), tint = if (state.favorite) StonePalette.Yellow else StonePalette.Secondary)
+                }
+                IconButton(onClick = actions.options, Modifier.align(Alignment.TopEnd)) {
+                    Icon(Icons.Default.MoreVert, stringResource(R.string.more_options))
                 }
                 }
                 CompactPlayerTimeline(progress, actions.seek)

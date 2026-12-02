@@ -8,8 +8,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.outlined.Tune
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -44,25 +44,26 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             actions.forEach { action ->
                 RailAction(action.icon, action.label, expanded, action.id in activeIds) { onAction(action.id) }
             }
-            RailAction(Icons.Default.Tune, stringResource(R.string.equalizer), expanded,
+            RailAction(Icons.Outlined.Tune, stringResource(R.string.equalizer), expanded,
                 "equalizer" in activeIds, onClick = onEqualizer)
         }
-        RailAction(Icons.Default.Settings, stringResource(R.string.settings), expanded,
+        RailAction(Icons.Outlined.Settings, stringResource(R.string.settings), expanded,
             onClick = onSettings)
     }
 }
 
 @Composable private fun RailAction(icon: ImageVector, label: String, expanded: Boolean,
     active: Boolean = false, enabled: Boolean = true, onClick: () -> Unit) {
-    Row(Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(RoundedCornerShape(14.dp))
-        .background(if (active) StonePalette.Yellow.copy(alpha = .14f) else StonePalette.Background)
+    // Same active style as the tabs and quick tools: a solid accent pill with a dark icon.
+    Row(Modifier.fillMaxWidth().heightIn(min = 48.dp).padding(vertical = 2.dp).clip(RoundedCornerShape(14.dp))
+        .background(if (active) StonePalette.Yellow else StonePalette.Background)
         .clickable(enabled = enabled, onClick = onClick)
         .semantics(mergeDescendants = true) {
             role = Role.Button; contentDescription = label; selected = active
         }.padding(horizontal = if (expanded) 10.dp else 0.dp, vertical = 8.dp),
         horizontalArrangement = if (expanded) Arrangement.Start else Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically) {
-        val color = if (!enabled) StonePalette.Muted else if (active) StonePalette.Yellow else StonePalette.Secondary
+        val color = if (!enabled) StonePalette.Muted else if (active) StonePalette.OnAccent else StonePalette.Secondary
         Icon(icon, null, Modifier.size(24.dp), tint = color)
         if (expanded) Text(label, Modifier.weight(1f).padding(start = 10.dp), color = color,
             fontSize = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)

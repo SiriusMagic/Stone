@@ -117,7 +117,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AlbumCard.kt` (57)
 - `ArtistCard.kt` (54)
 - `GenreCards.kt` (44) Card colours;
-- `HomeNavigationRail.kt` (71)
+- `HomeNavigationRail.kt` (72)
 - `LandscapeLibraryHeading.kt` (39)
 - `LayoutSelector.kt` (68) Order of the single layout button:
 - `LibraryContent.kt` (240) Callbacks used by long-press selection in the library lists.
@@ -128,7 +128,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibrarySelection.kt` (87) "N seleccionado" header with back and select-all, shown after a long press.
 - `LibrarySheets.kt` (59)
 - `LibrarySongRow.kt` (83) Songs sit straight on the background;
-- `LibraryTabs.kt` (66) Videos holds every video;
+- `LibraryTabs.kt` (86) Videos holds every video;
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
 - `PlaylistLibrary.kt` (117)
 - `QuickToolsSheet.kt` (78) The header's wave button:
@@ -147,11 +147,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/player
 - `ActivityLookup.kt` (13) The Activity behind a Compose context (rotation, brightness, picture-in-picture).
 - `CompactPlayerControls.kt` (88)
-- `LandscapePlayerPanel.kt` (81)
+- `LandscapePlayerPanel.kt` (90)
 - `LandscapeVinylPlayer.kt` (194) One full turn of the record moves the song this far (like scratching a real vinyl).
 - `LibraryPlaybackPane.kt` (79)
 - `MiniPlayer.kt` (148)
-- `MiniPlayerOptionsPanel.kt` (65) Right-side options panel used only by the horizontal mini player.
+- `MiniPlayerOptionsPanel.kt` (71) Right-side options panel used only by the horizontal mini player.
 - `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
 - `PlayerProgress.kt` (103)
@@ -233,7 +233,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
 - `StonePlaybackService.kt` (497) Sole owner of playback;
 - `StoneWidgetProvider.kt` (131) Home-screen player (4×2):
-- `WidgetLook.kt` (47) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
+- `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
 ## app/playback/audio
 - `AndroidVolumeMapper.kt` (33) Conversion between Android's discrete STREAM_MUSIC levels and Stone's native 0..100% display.
@@ -256,7 +256,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (161) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (493) Mini player button:
+- `StoneApp.kt` (494) Mini player button:
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
