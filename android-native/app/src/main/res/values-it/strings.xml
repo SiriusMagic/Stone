@@ -629,4 +629,8 @@
     <string name="api_token_link_label_hub">Token (link per l\'hub)</string>
     <string name="api_local_mcp">Consenti MCP locale</string>
     <string name="api_local_mcp_hint">Lucía può consultare la libreria e il lettore Stone su questo telefono.</string>
+    <string name="genre_sort_name">Nome (A–Z)</string>
+    <string name="genre_sort_name_reverse">Nome (Z–A)</string>
+    <string name="genre_sort_most">Più brani prima</string>
+    <string name="genre_sort_least">Meno brani prima</string>
 </resources>

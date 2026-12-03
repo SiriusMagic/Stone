@@ -531,4 +531,8 @@
     <string name="api_token_link_label_hub">Token (link for the hub)</string>
     <string name="api_local_mcp">Allow local MCP</string>
     <string name="api_local_mcp_hint">Lucía can read the Stone library and player on this phone.</string>
+    <string name="genre_sort_name">Name (A–Z)</string>
+    <string name="genre_sort_name_reverse">Name (Z–A)</string>
+    <string name="genre_sort_most">Most songs first</string>
+    <string name="genre_sort_least">Fewest songs first</string>
 </resources>

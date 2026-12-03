@@ -1,3 +1,9 @@
+# Sin publicar
+
+- **Géneros: ordenar por cuántas canciones tienen.** El botón junto a «N géneros» ofrece Nombre (A–Z o Z–A), Más
+  canciones primero y Menos canciones primero. «Desconocido», «Unknown» y similares se juntan con «Sin género», que va
+  siempre al final: no es un género. Reglas puras en `core/GenreOrder.kt`, con pruebas.
+
 # Stone Kotlin 1.7.37
 
 - **Herramientas rápidas solo con los modos de sonido**: Ahorro de batería, Balanceado, Cine y Dormilón. Diagnóstico de
