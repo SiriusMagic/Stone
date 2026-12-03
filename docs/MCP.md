@@ -213,3 +213,9 @@ Arka usa el canal con firma de Stone (`content://…hublink`, solo apps firmadas
 los tres interruptores (`remote`, `enabled`, `localMcp`) y el estado del relay, y `tool` ejecuta una herramienta para
 Lucía en el teléfono, solo con **Permitir MCP local** (o la redirección) encendido. Todo se ve y se cambia también en
 **Stone › Ajustes › Modo MCP**.
+
+**Solo Hub:** con **Redireccionar a Hub** encendido, el puerto 8765 (127.0.0.1) solo responde a lo que llega por el
+relay (el hub); una llamada directa de otra app del teléfono recibe 403, aunque traiga un token válido. **Historial de
+accesos:** cada petición (por el relay o directa) y cada llamada al canal queda anotada: cuándo, desde dónde, la
+respuesta y la herramienta, nunca el token ni los argumentos (las últimas 200, en el teléfono, fuera de copias). Arka
+lo lee con `access_log` y lo muestra en **MCP › Puertos**.

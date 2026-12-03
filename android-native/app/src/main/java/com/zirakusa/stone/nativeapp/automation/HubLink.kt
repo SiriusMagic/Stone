@@ -6,6 +6,7 @@ import android.content.pm.PackageManager
 import android.database.Cursor
 import android.net.Uri
 import android.os.Bundle
+import com.zirakusa.stone.nativeapp.automation.server.AccessLog
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 
 /**
@@ -55,7 +56,7 @@ object HubLink {
 
 /** content://<applicationId>.hublink: only the methods of [HubLink]. Nothing else is exposed. */
 class HubLinkProvider : ContentProvider() {
-    override fun onCreate() = true
+    override fun onCreate(): Boolean { context?.let(AccessLog::init); return true }
 
     override fun call(method: String, arg: String?, extras: Bundle?): Bundle? {
         if (method !in METHODS) return null
@@ -63,11 +64,14 @@ class HubLinkProvider : ContentProvider() {
         val caller = callingPackage
         val same = caller != null && context.packageManager.checkSignatures(context.packageName, caller) == PackageManager.SIGNATURE_MATCH
         if (same && !ApiMode.loaded) ApiMode.load(StoneSettingsStore(context.applicationContext), context.applicationContext)
+        if (!same) AccessLog.add("phone", caller ?: "?", 403, method)
+        else if (method == "tool") AccessLog.add("phone", caller, 200, AccessLog.what(extras?.getString("request")))
         return when (method) {
             "connect" -> HubLink.connect(same)
             "disconnect" -> HubLink.disconnect(same)
             "status" -> HubLink.status(same)
             "tool" -> HubLink.tool(same, extras?.getString("request"))
+            "access_log" -> if (same) Bundle().apply { putString("log", AccessLog.json()) } else HubLink.answer(false)
             else -> HubLink.answer(same)
         }
     }
@@ -78,5 +82,5 @@ class HubLinkProvider : ContentProvider() {
     override fun delete(uri: Uri, s: String?, a: Array<out String>?) = 0
     override fun update(uri: Uri, v: ContentValues?, s: String?, a: Array<out String>?) = 0
 
-    private companion object { val METHODS = setOf(HubLink.METHOD, "connect", "disconnect", "status", "tool") }
+    private companion object { val METHODS = setOf(HubLink.METHOD, "connect", "disconnect", "status", "tool", "access_log") }
 }

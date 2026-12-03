@@ -1,8 +1,12 @@
-# Sin publicar
+# Stone Kotlin 1.7.38
 
 - **Géneros: ordenar por cuántas canciones tienen.** El botón junto a «N géneros» ofrece Nombre (A–Z o Z–A), Más
   canciones primero y Menos canciones primero. «Desconocido», «Unknown» y similares se juntan con «Sin género», que va
   siempre al final: no es un género. Reglas puras en `core/GenreOrder.kt`, con pruebas.
+- **«Solo Hub»:** con «Redireccionar a Hub» encendido, el Modo MCP solo responde al hub (por el relay). Otra app del
+  teléfono que llame directo al puerto 8765 recibe «no permitido», aunque tenga un token.
+- **Historial de accesos del Modo MCP:** quién intentó usar Stone (dirección, respuesta y herramienta; nunca el token
+  ni los argumentos), las últimas 200, solo en el teléfono. Se ve en Arka › MCP › Puertos, con aviso si alguien insiste.
 
 # Stone Kotlin 1.7.37
 

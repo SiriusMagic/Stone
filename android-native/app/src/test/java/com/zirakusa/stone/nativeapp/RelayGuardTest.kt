@@ -6,6 +6,7 @@ import com.zirakusa.stone.nativeapp.automation.auth.AccessMode
 import com.zirakusa.stone.nativeapp.automation.auth.ApiToken
 import com.zirakusa.stone.nativeapp.automation.auth.AuthThrottle
 import com.zirakusa.stone.nativeapp.automation.actions.AutomationHost
+import com.zirakusa.stone.nativeapp.automation.server.AccessLog
 import com.zirakusa.stone.nativeapp.automation.server.McpServer
 import com.zirakusa.stone.nativeapp.automation.relay.ReconnectPolicy
 import com.zirakusa.stone.nativeapp.automation.relay.RelayGuard
@@ -21,6 +22,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import java.util.concurrent.CompletableFuture
@@ -56,7 +58,7 @@ class RelayGuardTest {
         assertTrue(McpServer.start(listOf(token)))
     }
 
-    @After fun stop() { McpServer.stop(); StoneAutomation.host = null; AuthThrottle.reset(); RelayGuard.clearForTests() }
+    @After fun stop() { McpServer.stop(); McpServer.hubOnly = false; StoneAutomation.host = null; AuthThrottle.reset(); RelayGuard.clearForTests() }
 
     /** A request as RelayClient sends it ([relayKey] null = an app on the phone pretending to be the relay). */
     private fun send(secret: String?, body: String, client: String? = null, relayKey: String? = RelayGuard.key,
@@ -96,6 +98,29 @@ class RelayGuardTest {
             extra = "X-Forwarded-For: 10.0.0.$i\r\n") }
         assertTrue(send("wrong", ping, client = "192.0.2.99", relayKey = null).startsWith("HTTP/1.1 429"))
         assertTrue(send(token.secret, ping, relayKey = null).startsWith("HTTP/1.1 200"))
+    }
+
+    @Test fun withRedirectToHubOnlyTheRelayMayUseThePortAndEveryCallIsWrittenDown() {
+        AccessLog.init(RuntimeEnvironment.getApplication()); AccessLog.clear()
+        McpServer.hubOnly = true
+        // An app on the phone, even with the right token (or a fake relay key), is turned away…
+        assertTrue(send(token.secret, ping, relayKey = null).startsWith("HTTP/1.1 403"))
+        assertTrue(send(token.secret, ping, relayKey = "fake").startsWith("HTTP/1.1 403"))
+        assertEquals(0, toggles)
+        // …the hub, through the relay, is served, and a stranger on the internet is told the token is wrong.
+        assertTrue(send(token.secret, tool("player_play"), client = "198.51.100.7").startsWith("HTTP/1.1 200"))
+        assertTrue(send("wrong", ping, client = "203.0.113.5").startsWith("HTTP/1.1 401"))
+        val log = JSONObject(AccessLog.json()).getJSONArray("log")
+        assertEquals(4, log.length())
+        assertEquals(listOf(401, 200, 403, 403), (0 until 4).map { log.getJSONObject(it).getInt("status") })
+        assertEquals("203.0.113.5", log.getJSONObject(0).getString("from"))
+        assertEquals("tools/call player_play", log.getJSONObject(1).getString("what"))
+        assertEquals("phone", log.getJSONObject(3).getString("via")); assertEquals("local", log.getJSONObject(3).getString("from"))
+        assertFalse(AccessLog.json().contains(token.secret))
+        // Off again: the phone may use its own tokens as before.
+        McpServer.hubOnly = false
+        assertTrue(send(token.secret, ping, relayKey = null).startsWith("HTTP/1.1 200"))
+        AccessLog.clear()
     }
 
     @Test fun workThatWaitedPastTheRelayDeadlineIsNotRun() {
