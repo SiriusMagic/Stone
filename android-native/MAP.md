@@ -112,17 +112,18 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibraryOrdering.kt` (35)
 - `LibraryScreen.kt` (241) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
-- `LibraryViewState.kt` (13) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
+- `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (29) "Herramientas rápidas":
 
 ## app/feature/library/components
 - `AlbumCard.kt` (57)
 - `ArtistCard.kt` (54)
 - `GenreCards.kt` (44) Card colours;
+- `GenreSort.kt` (43) The orders of «Géneros»:
 - `HomeNavigationRail.kt` (74) Landscape rail, as clean as the portrait header:
 - `LandscapeLibraryHeading.kt` (35)
 - `LayoutSelector.kt` (68) Order of the single layout button:
-- `LibraryContent.kt` (240) Callbacks used by long-press selection in the library lists.
+- `LibraryContent.kt` (246) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (23)
 - `LibraryHeader.kt` (55) Only three things on top:
 - `LibraryLayoutFrame.kt` (28) One content call site keeps the library alive when its surrounding layout changes.
@@ -286,6 +287,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneTheme.kt` (107) Depth by tone:
 
 ## core/
+- `GenreOrder.kt` (37) The «Géneros» grid:
 - `HomeLayout.kt` (39) Pure window policy:
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);

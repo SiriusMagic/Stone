@@ -19,7 +19,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.zirakusa.stone.core.GenreOrder
 import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.nativeapp.feature.library.LibraryViewState
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.feature.library.LibraryState
 import com.zirakusa.stone.nativeapp.ui.components.*
@@ -54,7 +56,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
         LibraryTab.Folders -> { song -> song.folder }
         LibraryTab.Artists -> { song -> song.artist }
         LibraryTab.Albums -> { song -> song.album }
-        LibraryTab.Genres -> { song -> song.genre.trim().ifBlank { noGenre } }
+        LibraryTab.Genres -> { song -> GenreOrder.of(song.genre, noGenre) }
         else -> { _ -> "" }
     }
     val grouped = tab in listOf(LibraryTab.Folders, LibraryTab.Artists, LibraryTab.Albums, LibraryTab.Genres)
@@ -120,10 +122,14 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                 else LibraryEmptyState(videos = tab.isVideo)
             }
             if (tab == LibraryTab.Genres && collection == null && !managing) {
-                val genres = mediaSongs.groupBy(groupKey).toList().sortedBy { (name, _) -> if (name == noGenre) "\uFFFF" else name.lowercase() }
+                val genres = GenreOrder.sort(mediaSongs.groupBy(groupKey).toList(), LibraryViewState.genreBy,
+                    LibraryViewState.genreDescending, noGenre)
                 item {
-                    Text(pluralStringResource(R.plurals.genre_count, genres.size, genres.size),
-                        Modifier.padding(horizontal = 4.dp, vertical = 6.dp), color = StonePalette.SongSubtitle, fontSize = 15.sp)
+                    Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Text(pluralStringResource(R.plurals.genre_count, genres.size, genres.size),
+                            Modifier.weight(1f).padding(vertical = 6.dp), color = StonePalette.SongSubtitle, fontSize = 15.sp)
+                        GenreSortButton()
+                    }
                 }
                 items(genres.chunked(2), key = { it.first().first }) { pair ->
                     Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {

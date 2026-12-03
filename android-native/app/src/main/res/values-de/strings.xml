@@ -629,4 +629,8 @@
     <string name="api_token_link_label_hub">Token (Link für den Hub)</string>
     <string name="api_local_mcp">Lokales MCP erlauben</string>
     <string name="api_local_mcp_hint">Lucía kann die Stone-Mediathek und die Wiedergabe auf diesem Gerät abfragen.</string>
+    <string name="genre_sort_name">Name (A–Z)</string>
+    <string name="genre_sort_name_reverse">Name (Z–A)</string>
+    <string name="genre_sort_most">Meiste Titel zuerst</string>
+    <string name="genre_sort_least">Wenigste Titel zuerst</string>
 </resources>

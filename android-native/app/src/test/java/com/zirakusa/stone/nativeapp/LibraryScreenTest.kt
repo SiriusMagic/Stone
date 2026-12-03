@@ -57,6 +57,33 @@ class LibraryScreenTest {
         assertEquals(1, folderRequests)
     }
 
+    /** «Géneros»: by name, or most / fewest songs first; «Desconocido» joins «Sin género», always last. */
+    @Test fun genresSortByHowManySongsTheyHave() {
+        fun song(n: Int, genre: String) = Song("content://fixture/$n", "Tema $n", "Stone", "Álbum", "Music", 180_000, 1, 1, genre = genre)
+        val songs = listOf(song(1, "Rock"), song(2, "Salsa"), song(3, "Salsa"), song(4, "Salsa"), song(5, "Desconocido"),
+            song(6, ""), song(7, "Unknown"), song(8, "Bachata"), song(9, "Bachata"))
+        compose.setContent { StoneTheme { Surface(color = StonePalette.Background) {
+            LibraryScreen(LibraryState(songs, hasFolder = true), true, {}, { _, _ -> }, Modifier.fillMaxSize())
+        } } }
+        compose.onNodeWithText(text(R.string.genres)).performScrollTo().performClick()
+        val none = text(R.string.genre_unknown)
+        fun order() = listOf("Bachata", "Rock", "Salsa", none).sortedBy { name ->
+            compose.onNodeWithText(name).fetchSemanticsNode().boundsInRoot.let { it.top * 10_000 + it.left }
+        }
+        compose.onNodeWithText("Desconocido").assertDoesNotExist()
+        assertEquals(listOf("Bachata", "Rock", "Salsa", none), order())
+        compose.onNodeWithContentDescription(text(R.string.sort)).performClick()
+        compose.onNodeWithText(text(R.string.genre_sort_most)).performClick()
+        assertEquals(listOf("Salsa", "Bachata", "Rock", none), order())               // «Sin género» has 3 but stays last
+        onView(isRoot()).captureRoboImage("build/screenshots/stone-genres-most.png")
+        compose.onNodeWithContentDescription(text(R.string.sort)).performClick()
+        compose.onNodeWithText(text(R.string.genre_sort_least)).performClick()
+        assertEquals(listOf("Rock", "Bachata", "Salsa", none), order())
+        compose.onNodeWithContentDescription(text(R.string.sort)).performClick()
+        compose.onNodeWithText(text(R.string.genre_sort_name)).performClick()
+        assertEquals(listOf("Bachata", "Rock", "Salsa", none), order())
+    }
+
     @Test fun videosCanChooseAnotherFolderEvenWhenLibraryAlreadyHasOne() {
         var folderRequests = 0
         compose.setContent { StoneTheme { Surface(color = StonePalette.Background) {
