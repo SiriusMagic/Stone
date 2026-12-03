@@ -60,6 +60,9 @@ object McpServer {
 
     val running: Boolean get() = socket?.isClosed == false
 
+    /** «Redireccionar a Hub»: only the relay (the hub) may use the port; direct calls from this phone get 403. */
+    @Volatile var hubOnly = false
+
     /** Single-token start (tests, older callers): that token gets "Lectura y escritura". */
     fun start(token: String, port: Int = DEFAULT_PORT): Boolean =
         start(listOf(ApiToken("main", "Principal", token, AccessMode.WRITE, 0)), port)
@@ -119,6 +122,8 @@ object McpServer {
         McpHttp.lastStatus.remove()
         try { route(client, request, relay) } finally {
             currentRelay.remove()
+            if (request.path != "/health") AccessLog.add(if (relay != null) "relay" else "phone", relay?.client ?: "local",
+                McpHttp.lastStatus.get() ?: 0, AccessLog.what(request.body))
             ServerMetrics.request(request.method, request.path, McpHttp.lastStatus.get() ?: 0,
                 System.currentTimeMillis() - (relay?.receivedAt ?: started), relay != null, relay?.let { started - it.receivedAt })
         }
@@ -132,6 +137,13 @@ object McpServer {
         // Availability check without the token: says nothing about the library or the user.
         if (path == "/health") return McpHttp.respond(out, 200, JSONObject().put("status", "ok").put("server", "Stone")
             .put("version", BuildConfig.VERSION_NAME).put("mcpPath", PATH).put("tokenRequired", true))
+        // With «Redireccionar a Hub» the port is the hub's alone: a call that did not come through the relay (another app
+        // on this phone, even with a valid token) is turned away and written down in the access log.
+        if (hubOnly && relay == null) {
+            ServerMetrics.event("hubOnlyRefused")
+            return McpHttp.respond(out, 403, error(null, -32001,
+                "Stone: «Redireccionar a Hub» is on, so only Gateway Hub (through the relay) may use Stone."))
+        }
         val session = request.query["sessionId"]?.takeIf { streams.containsKey(it) }
         // Waited too long in the queue: the relay has given up (504), so running it now would only
         // do the work behind the agent's back. Nothing is executed.

@@ -81,6 +81,7 @@ object ApiMode {
         for (old in listOf("api.lan", "api.urlToken", "api.port")) if (store.look(old, "").isNotEmpty()) store.setLook(old, "")
         ApiTokens.load(store, "Principal")
         ActivityLog.attach(store)
+        context?.let(com.zirakusa.stone.nativeapp.automation.server.AccessLog::init)
         RequestStats.attach(store)
         device = store.look("api.device", "").ifBlank { newToken(10).also { store.setLook("api.device", it) } }
         // Stored encrypted with a Keystore key; values from older versions are re-sealed here.
@@ -102,6 +103,7 @@ object ApiMode {
         access.permits(action.risk) // tools are allowed per token (ApiToken.disabledTools)
 
     private fun apply() {
+        McpServer.hubOnly = hubRedirect
         running = if (active) McpServer.start(ApiTokens.served(hubRedirect), port) else { McpServer.stop(); false }
         if (active && running && relayAvailable) {
             if (relay == null) relay = RelayClient(relayUrl, device, relaySecret, { port }, connectivity) { relayState = it }.also { it.start() }
