@@ -8,7 +8,7 @@
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- «Redireccionar a Hub» / Arka's channel and «Permitir MCP local»: only apps signed with the same key get this permission. -->
+    <!-- Arka's IPC channel (FAMILIA.md §3): only apps signed with the same key get this permission. -->
     <!-- The family's orders between apps (FAMILIA.md §10): only apps signed with the same key. -->
     <permission android:name="com.zirakusa.family.permission.ACT" android:protectionLevel="signature"
         android:label="@string/act_permission" />
@@ -46,7 +46,6 @@
                 <data android:scheme="content" android:mimeType="audio/*" />
             </intent-filter>
             <meta-data android:name="com.zirakusa.gatewayhub.module" android:value="music_" />
-            <meta-data android:name="com.zirakusa.gatewayhub.local_mcp" android:value="${applicationId}.localmcp" />
             <meta-data android:name="com.zirakusa.gatewayhub.link" android:value="${applicationId}.hublink" />
         </activity>
         <!-- Home-screen mascots (Personalizado › Mascota). Exactly one alias is enabled.
@@ -94,11 +93,8 @@
             android:foregroundServiceType="mediaPlayback">
             <intent-filter><action android:name="androidx.media3.session.MediaSessionService" /></intent-filter>
         </service>
-        <!-- Arka's channel: see automation/HubLink.kt (signature permission + own check + Stone's switches). -->
-        <provider android:name=".automation.HubLinkProvider" android:authorities="${applicationId}.hublink"
-            android:exported="true" android:permission="com.zirakusa.gatewayhub.permission.LINK" />
-        <!-- «Permitir MCP local»: Lucía reads the library and the player on the phone (automation/LocalMcp.kt). -->
-        <provider android:name=".automation.LocalMcpProvider" android:authorities="${applicationId}.localmcp"
+        <!-- Arka's channel, IPC only (FAMILIA.md §3): see automation/ipc (signature permission, Arka's package, the switch, HMAC). -->
+        <provider android:name=".automation.ipc.HubLinkProvider" android:authorities="${applicationId}.hublink"
             android:exported="true" android:permission="com.zirakusa.gatewayhub.permission.LINK" />
         <provider android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider" android:exported="false"

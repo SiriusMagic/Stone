@@ -1,10 +1,10 @@
 # Stone
 
-Reproductor de música y video para Android (Kotlin + Jetpack Compose + Media3) con servidor MCP dentro del
-teléfono y un relay en Cloudflare para tener un enlace público.
+Reproductor de música y video para Android (Kotlin + Jetpack Compose + Media3). Sus herramientas MCP llegan a Arka
+(Gateway Hub) solo por IPC nativo firmado: sin servidor, relay ni tokens.
 
 - **`android-native/`**: la app. [Guía de compilación](android-native/README.md).
-- **`relay/`**: enlace público `https://…/d/<teléfono>/mcp` (Cloudflare Worker).
+- **`relay/`**: relay de Cloudflare que aún usan otras apps de la familia (Stone ya no); se borra al migrar la última.
 - **`docs/`**: guía del MCP y planes vigentes.
 - APK: `android-native/Stone-<versión>-optimized.apk`.
 

@@ -9,7 +9,7 @@ import com.zirakusa.stone.nativeapp.automation.actions.RecordStatus
 import com.zirakusa.stone.nativeapp.automation.actions.StoneAutomation
 
 /**
- * Keeps Ajustes › Modo MCP › Actividad on the phone, so the last calls and their errors are still
+ * Keeps the tool calls on the phone, so the last calls and their errors are still
  * there after Stone is closed and an agent can read them with stone_activity. Failures are saved
  * at once; successful calls at most every few seconds.
  */
@@ -19,7 +19,10 @@ internal object ActivityLog {
     private var store: StoneSettingsStore? = null
     private var lastSaved = 0L
 
-    fun attach(store: StoneSettingsStore) {
+    /** From the IPC provider, which may run before the app's screen: loads the saved history once. */
+    @Synchronized fun attachOnce(store: StoneSettingsStore) { if (this.store == null) attach(store) }
+
+    @Synchronized fun attach(store: StoneSettingsStore) {
         this.store = store
         StoneAutomation.loadHistory(parse(store.look(KEY, "[]")))
     }
