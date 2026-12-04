@@ -46,16 +46,6 @@ Gradle 8.14.3
 └── Kotlin Gradle Plugin 2.3.21 (+ plugin de Compose 2.3.21) ⚠ ver "Pendiente"
 ```
 
-## Relay (`relay/`)
-
-```text
-stone-relay
-└── wrangler 4.162.0 (solo para publicar y probar en local; NO se sube a Cloudflare)
-    └── miniflare, esbuild, workerd, sharp/libvips (LGPL, solo en el ordenador) …
-```
-
-El Worker publicado (`relay/src/index.js`) **no tiene ninguna dependencia**: solo usa las APIs de Cloudflare.
-
 ## Cambios de esta revisión
 
 | Paquete | Antes | Ahora | Motivo |

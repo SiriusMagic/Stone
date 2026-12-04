@@ -14,9 +14,6 @@ Stone/
 ├── README.md · CHANGELOG.md
 ├── docs/                           # Documentación, planes y migración a Kotlin
 │
-├── relay/                          # Relay de Cloudflare que aún usan las apps de la familia sin migrar
-│                                   # (Stone ya no): se borra cuando la última pase a IPC
-│
 └── android-native/                 # App Android
     ├── core/                       # 🧠 Lógica pura compartida, sin Android (letras, Song, diseño, HubSession)
     │
