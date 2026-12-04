@@ -19,7 +19,6 @@ import androidx.compose.ui.unit.dp
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import androidx.compose.ui.zIndex
 import com.zirakusa.stone.core.Song
-import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerOptionExtra
 import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerOptionsContent
