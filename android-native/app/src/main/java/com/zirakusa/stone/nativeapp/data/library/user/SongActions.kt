@@ -9,7 +9,6 @@ import android.media.MediaExtractor
 import android.media.MediaFormat
 import android.media.MediaMuxer
 import android.media.RingtoneManager
-import android.net.Uri
 import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore

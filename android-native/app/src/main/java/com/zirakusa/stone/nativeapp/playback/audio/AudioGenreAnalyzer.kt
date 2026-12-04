@@ -2,7 +2,6 @@ package com.zirakusa.stone.nativeapp.playback.audio
 
 import android.content.Context
 import android.media.MediaMetadataRetriever
-import android.net.Uri
 import androidx.core.net.toUri
 
 data class AudioAnalysis(val genre: String?, val bitrate: String?, val durationMs: Long)
