@@ -7,7 +7,7 @@ description: Builds and publishes a new Stone Kotlin APK (android-native/) with 
 
 Stone's installable build is the R8-optimized `preview` variant of `android-native/app`. A release
 means: bump the version, prove the build is healthy, produce the APK, record it, and hand it over.
-The user installs it on top of the previous one, so the signature and the relay link must not change.
+The user installs it on top of the previous one, so the signature must not change.
 
 ## 1. Bump the version
 
@@ -41,8 +41,8 @@ From `android-native/`:
 - Signature unchanged — otherwise the phone will not update over the old install:
   `$(ls /opt/android-sdk/build-tools/*/apksigner | tail -1) verify --print-certs <apk>` must print
   the same SHA-256 as the previous `android-native/Stone-*-optimized.apk`.
-- The relay URL is inside (`unzip -p <apk> 'classes*.dex' | strings | grep -c stone-relay` > 0);
-  it comes from `stoneRelayUrl` in `android-native/gradle.properties`.
+- No relay is inside: `unzip -p <apk> 'classes*.dex' | strings | grep -c stone-relay` must be 0. Stone talks only
+  to Arka, by signed IPC (`FAMILIA.md` §3); it has no relay, port or public link.
 
 ## 4. Record the release
 
