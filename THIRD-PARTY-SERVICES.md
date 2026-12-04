@@ -1,8 +1,8 @@
 # Servicios de terceros que usa Stone
 
 Stone funciona **sin cuenta y sin servidor propio**: tu música está en el teléfono. Solo sale a
-internet cuando tú (o un agente con tu token) pides letras, etiquetas o una portada, o cuando
-activas el Modo API con enlace público. Todo va por HTTPS. Ninguno de estos servicios recibe tus
+internet cuando tú (o un agente con tu token) pides letras, etiquetas o una portada. No tiene
+enlace público, relay ni puerto: las herramientas solo llegan a Arka en el teléfono, por IPC firmado. Todo va por HTTPS. Ninguno de estos servicios recibe tus
 tokens ni tu biblioteca: solo lo que se busca (título y artista).
 
 | Servicio | Para qué | Qué se envía | Cuándo | Clave | Dónde en el código |
@@ -49,11 +49,9 @@ Stone respeta los límites de cada servicio: espera entre peticiones y, si algun
   condiciones de uso pueden cambiar: revísalas antes de una publicación comercial.
 - Uso razonable: poner la portada correcta en **tu** copia de la canción.
 
-## Cloudflare (relay)
+## Sin Cloudflare ni relay
 
-- Stone usa el plan gratuito de Workers y Durable Objects.
-- El relay **no guarda** peticiones, letras ni tokens: solo el hash del secreto de cada teléfono.
-- Con el límite de 120 peticiones por minuto, un desconocido no puede agotar el plan gratuito.
+- Desde 1.8.0 (Stone) y 0.8.0 (Stone Video) no hay relay: nada de la app pasa por Cloudflare.
 
 ## Licencias del código que usa Stone
 

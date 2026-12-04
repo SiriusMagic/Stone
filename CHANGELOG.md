@@ -1,3 +1,8 @@
+# Stone Kotlin 1.8.2
+
+- Se quita del APK la biblioteca OkHttp, que solo servía al relay (ya no existe): menos código y nada que pueda
+  conectar con Cloudflare. Stone sigue hablando solo con Arka, por IPC firmado.
+
 # Stone Kotlin 1.8.1
 
 - Privacidad y términos ya explican la conexión IPC con Gateway Hub (antes hablaban del Modo MCP, tokens y relay).

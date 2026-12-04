@@ -11,8 +11,8 @@ android {
         applicationId = "com.zirakusa.stone.kotlin.preview"
         minSdk = 26
         targetSdk = 35
-        versionCode = 74
-        versionName = "1.8.1"
+        versionCode = 75
+        versionName = "1.8.2"
     }
     buildFeatures {
         compose = true
@@ -65,8 +65,6 @@ dependencies {
     implementation("androidx.media3:media3-session:1.6.1")
     implementation("androidx.media3:media3-ui:1.6.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
-    // WebSocket to the Stone relay (fixed public link for the MCP server).
-    implementation("com.squareup.okhttp3:okhttp:5.3.2")
     constraints {
         // Media3 brings Guava 33.3.1, affected by GHSA-xxph-c9ww-hj94 (CVE-2026-102554); 33.7.2 is the fixed release.
         implementation("com.google.guava:guava:33.7.2-android") { because("GHSA-xxph-c9ww-hj94") }
