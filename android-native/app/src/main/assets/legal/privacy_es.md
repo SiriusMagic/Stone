@@ -13,7 +13,7 @@ Stone es un reproductor de música y video que funciona en tu dispositivo. Esta 
 - Tus listas, favoritos, historial de reproducción reciente y número de reproducciones.
 - Tus ajustes: tema, idioma, ecualizador, temporizador, accesos de inicio, colores, foto de fondo y similares.
 - Las letras que guardes o importes.
-- Del Modo MCP: los tokens de acceso (nombre, modo y fecha de último uso), el registro de actividad de la sesión y copias de seguridad de las etiquetas, letras y portadas que un asistente cambie, para poder deshacerlas.
+- De la conexión con Arka (Gateway Hub): el registro de actividad de las últimas llamadas (hora, herramienta, resultado; nunca argumentos ni respuestas) y copias de seguridad de las etiquetas, letras y portadas que un asistente cambie, para poder deshacerlas.
 Estos datos se guardan en el almacenamiento privado de la aplicación y se borran al desinstalarla o al borrar sus datos desde los ajustes de Android.
 
 ## Permisos de Android
@@ -23,10 +23,10 @@ Estos datos se guardan en el almacenamiento privado de la aplicación y se borra
 - Modificar ajustes del sistema: solo si eliges poner una canción como tono de llamada.
 - Acceso a todos los archivos (opcional, solo si lo concedes en Android): para que las ediciones de etiquetas no pidan permiso archivo por archivo. Stone no lo usa para leer otros tipos de archivo.
 - Internet: solo para las funciones descritas abajo.
-Stone edita o elimina archivos únicamente cuando tú lo pides o cuando un asistente al que diste un token con permiso de escritura lo solicita.
+Stone edita o elimina archivos únicamente cuando tú lo pides o cuando lo pide el asistente de Arka con la conexión IPC encendida; las acciones críticas, como borrar una lista, piden tu confirmación en el teléfono.
 
 ## Funciones que usan internet
-- Modo MCP (apagado por defecto). Si lo activas, Stone abre un servidor en tu teléfono para que los asistentes de IA a los que des un token puedan consultar o controlar Stone según el modo de ese token. Con el enlace público, las solicitudes pasan por el relevo de Stone, alojado en Cloudflare. El relevo reenvía las solicitudes y respuestas mientras están en tránsito y no guarda su contenido; conserva un identificador aleatorio del dispositivo y un resumen cifrado (hash) de su clave. Cloudflare, como proveedor de infraestructura, puede procesar datos técnicos como la dirección IP. Cada asistente recibe lo que solicite (por ejemplo títulos, artistas, etiquetas, letras y estado de reproducción) y lo trata según su propia política de privacidad. Puedes cambiar el modo, revocar un token o apagar el Modo MCP en cualquier momento.
+- Conexión IPC con Gateway Hub (apagada por defecto). Si la enciendes, solo Arka (Gateway Hub), del mismo desarrollador y con la misma firma, puede consultar o controlar Stone, a través del sistema de comunicación interno de Android: sin servidor, puerto, relevo ni tokens. Cada llamada va firmada y caduca en un minuto. Lo que Arka haga con esos datos (por ejemplo, enviarlos al modelo de IA que tú elijas en Arka) se rige por la política de Arka. Puedes apagar la conexión en cualquier momento.
 - Portadas desde una URL: si un asistente pide usar una imagen de internet como portada, Stone la descarga desde esa dirección.
 - Buscar letras automáticamente: Stone envía a lrclib.net el título, el artista, el álbum y la duración de la canción para encontrar su letra. LRCLIB es un servicio de terceros con su propia política.
 - Navegador de letras: abre dentro de Stone un buscador o sitio de letras (Google, Letras.com, Genius o Musixmatch) con el título y el artista. Esos sitios pueden guardar cookies en el navegador interno y aplican sus propias políticas.
@@ -42,7 +42,7 @@ Stone no está dirigida a menores de 13 años y no recopilamos a sabiendas datos
 Como no guardamos tus datos en nuestros servidores, tú los controlas desde el dispositivo: puedes editarlos o borrarlos en la aplicación o eliminando los datos de la app. Para cualquier solicitud o duda, usa el canal de contacto.
 
 ## Seguridad
-Cada token del Modo MCP tiene su propio modo: Solo lectura, Lectura y escritura (las acciones críticas, como borrar una lista, piden tu confirmación) o Acceso completo (nada pide confirmación). Usa Acceso completo solo con asistentes de confianza. Quien tenga un enlace puede actuar con el modo de su token: no lo publiques y revócalo si se filtra. Ningún sistema es totalmente seguro.
+La conexión IPC solo acepta a Arka firmada por el mismo desarrollador, y cada petición lleva una firma HMAC-SHA256 de una sesión que vive solo en memoria. Ningún sistema es totalmente seguro: apaga la conexión si no la usas.
 
 ## Cambios
 Si esta política cambia, publicaremos la nueva versión en la aplicación con su fecha de vigencia.

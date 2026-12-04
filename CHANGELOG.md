@@ -1,3 +1,7 @@
+# Sin publicar
+
+- Privacidad y términos ya explican la conexión IPC con Gateway Hub (antes hablaban del Modo MCP, tokens y relay).
+
 # Stone Kotlin 1.8.0
 
 - **Conexión IPC con Gateway Hub** sustituye al Modo MCP: Stone ya **no abre el puerto 8765 ni tiene enlace público,
