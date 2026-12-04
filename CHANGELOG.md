@@ -1,6 +1,7 @@
-# Sin publicar
+# Stone Kotlin 1.8.1
 
 - Privacidad y términos ya explican la conexión IPC con Gateway Hub (antes hablaban del Modo MCP, tokens y relay).
+- Toda la familia usa ya IPC: se borra del repositorio el relay de Cloudflare (`relay/`), que ninguna app usa.
 
 # Stone Kotlin 1.8.0
 

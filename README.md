@@ -4,7 +4,6 @@ Reproductor de música y video para Android (Kotlin + Jetpack Compose + Media3).
 (Gateway Hub) solo por IPC nativo firmado: sin servidor, relay ni tokens.
 
 - **`android-native/`**: la app. [Guía de compilación](android-native/README.md).
-- **`relay/`**: relay de Cloudflare que aún usan otras apps de la familia (Stone ya no); se borra al migrar la última.
 - **`docs/`**: guía del MCP y planes vigentes.
 - APK: `android-native/Stone-<versión>-optimized.apk`.
 
