@@ -1,6 +1,5 @@
 package com.zirakusa.stone.nativeapp
 
-import com.zirakusa.stone.nativeapp.data.persistence.SecretBox
 import com.zirakusa.stone.nativeapp.playback.audio.GenreEqualizer
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -31,8 +30,4 @@ class GenreEqualizerTest {
         assertNull(preset(null)); assertNull(preset("")); assertNull(preset("Podcast")); assertNull(preset("(12)"))
     }
 
-    @Test fun plainValuesFromOlderVersionsAreReadAsTheyAre() {
-        assertEquals("[{\"id\":\"a\"}]", SecretBox.open("[{\"id\":\"a\"}]"))
-        assertEquals("", SecretBox.open("ks1:broken:data"))
-    }
 }

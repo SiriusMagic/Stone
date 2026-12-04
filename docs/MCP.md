@@ -1,50 +1,14 @@
-# Stone — guía de conexión para agentes (MCP)
+# Stone — herramientas MCP para agentes
 
-Stone expone un servidor **Model Context Protocol** en el teléfono (Ajustes › Modo MCP). Este
-documento es para pegárselo a un agente de IA que no logre conectarse.
+Las herramientas de Stone solo llegan a **Arka (Gateway Hub)**, por **IPC nativo de Android firmado** (`FAMILIA.md` §3
+del repo de Inicio). Stone no abre puertos ni tiene enlace público, relay ni tokens: un agente externo (Claude, ChatGPT…)
+entra por Arka, y Arka reparte cada llamada a Stone por IPC.
 
-## Enlace
+## Conectar
 
-`https://<relevo>/d/<dispositivo>/mcp?token=<TOKEN>` (botón "Copiar enlace" en Stone).
-El token también se acepta como `Authorization: Bearer <TOKEN>` o `X-Api-Key: <TOKEN>`.
-Stone debe estar abierto en el teléfono con el Modo MCP activado.
-
-## Tres formas de usarlo
-
-| Cliente | Cómo |
-| --- | --- |
-| Cliente MCP (Claude, ChatGPT, Claude Code…) | `POST` JSON-RPC 2.0 al enlace. Métodos: `initialize`, `tools/list`, `tools/call`. Cabeceras `Content-Type: application/json` y `Accept: application/json, text/event-stream`. |
-| Cliente MCP antiguo (SSE) | `GET …/sse?token=…` y `POST` al endpoint que anuncia. |
-| Agente que solo puede hacer GET | `GET …/tools?token=…` lista las herramientas; `GET …/call/NOMBRE?token=…&param=valor` ejecuta una. |
-
-Un `GET` normal al enlace devuelve una guía en JSON con la lista de herramientas. Solo un `GET`
-con `Accept: text/event-stream` recibe `405`, que es lo que el protocolo indica cuando el
-servidor no ofrece flujo propio: **no es un fallo**, hay que usar `POST`.
-
-`GET …/health` no necesita token y solo dice si Stone está en marcha y su versión.
-
-## Ejemplos
-
-```bash
-LINK="https://<relevo>/d/<dispositivo>"; TOKEN="<TOKEN>"
-
-# ¿Está vivo?
-curl "$LINK/health"
-
-# MCP: listar herramientas
-curl -X POST "$LINK/mcp" -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
-  -H "Accept: application/json, text/event-stream" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
-
-# MCP: mover una barra del ecualizador
-curl -X POST "$LINK/mcp" -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"equalizer_set_band","arguments":{"band":0,"value":6}}}'
-
-# Sin MCP: solo GET
-curl "$LINK/call/player_state?token=$TOKEN"
-curl "$LINK/call/library_search?token=$TOKEN&query=alan%20walker&limit=5"
-curl "$LINK/call/video_set_brightness?token=$TOKEN&percent=60"
-```
+1. En **Stone › Ajustes › Conexión IPC con Gateway Hub**, enciende el interruptor (o actívalo desde Arka).
+2. Abre Stone para que la biblioteca y el reproductor estén listos (sin pantalla, las acciones responden `STONE_CLOSED`).
+3. Arka habla JSON-RPC 2.0 con `content://<paquete>.hublink`: `initialize`, `tools/list`, `tools/call`.
 
 ## Flujo recomendado
 
@@ -90,10 +54,9 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
 - **library / playlist (extra)**: `library_set_favorite`, `playlist_rename`, `playlist_delete`.
 - **metadata (lotes)**: `search_lyrics`, `fetch_lyrics`, `suggest_tags`, `suggest_tags_many`, `rename`,
   `prepare_write`, `history`, `undo`.
-- **stone**: `help`, `troubleshoot` (diccionario de soluciones), `activity` (tus últimas llamadas y errores;
-  cada token ve solo las suyas), `metrics` (contadores del servidor y del enlace, sin secretos),
-  `job_status`, `job_resume`, `job_cancel` (trabajos en segundo plano; cada trabajo pertenece al token que lo
-  inició, los demás no lo ven, y se detiene si ese token se revoca, pausa o caduca).
+- **stone**: `help`, `troubleshoot` (diccionario de soluciones), `activity` (tus últimas llamadas y errores),
+  `job_status`, `job_resume`, `job_cancel` (trabajos en segundo plano; cada trabajo pertenece a quien lo inició y se
+  detiene si se apaga la Conexión IPC).
 
 El nombre MCP es `categoria_accion`, por ejemplo `equalizer_set_band`.
 
@@ -101,36 +64,17 @@ El nombre MCP es `categoria_accion`, por ejemplo `equalizer_set_band`.
 
 | Respuesta | Significado | Qué hacer |
 | --- | --- | --- |
-| HTTP 401 "missing token" | No llegó el token | Añadir `?token=` o `Authorization: Bearer`. |
-| HTTP 401 "wrong or revoked token" | El enlace cambió | Copiar el enlace de nuevo en Stone. |
-| HTTP 503 del relevo | Stone no está abierto o el Modo MCP está apagado | Abrir Stone. |
-| HTTP 504 del relevo | El teléfono no respondió a tiempo | Reintentar; revisar la conexión del teléfono. |
+| `IPC_OFF` | El interruptor de Stone está apagado | Encenderlo en Stone o en Arka. |
+| `NOT_SAME_DEVELOPER` | Quien llama no es Arka con la misma firma | Solo Arka puede usar el canal. |
+| `NO_SESSION`, `STALE`, `REPLAY`, `BAD_MAC` | Firma de la petición no válida | Arka abre otra sesión y repite una vez. |
 | JSON-RPC `-32602` | Herramienta desconocida | `tools/list` o `stone_help`. |
 | Resultado con `isError: true` | Parámetro inválido o acción rechazada | Leer el texto y corregir. |
-| Fallo de DNS o de red en el agente | El entorno del agente no puede salir a internet | No es un problema de Stone: usar un cliente con acceso a red. |
 
-## Permisos y tokens
+## Permisos
 
-Stone › Ajustes › Modo MCP › Seguridad. Cada token tiene su propio enlace (se ve y se copia en su
-fila): da uno distinto a cada agente; varios pueden trabajar a la vez y revocar uno no afecta a los
-demás. `stone_activity token=Nombre` filtra las llamadas de un agente. Cada token tiene un modo:
-
-| Modo | Qué puede hacer | Qué pide aprobación |
-| --- | --- | --- |
-| Solo lectura | Consultas (`*_get`, `library_search`, `player_state`…) | Nada |
-| Lectura y escritura | Todo | Solo lo crítico (`playlist_delete`) |
-| Acceso completo | Todo | Nada |
-
-Cada token tiene sus propias herramientas (Configurar token › Herramientas autorizadas): las apagadas
-no aparecen en `tools/list` y se rechazan con `TOOL_DISABLED`. Un token puede pausarse (se rechaza hasta
-reanudarlo, con el mismo enlace) o revocarse (para siempre, previa confirmación).
-Las ediciones de etiquetas, letras y portadas guardan copia: `metadata_history` las lista y
-`metadata_undo` (por `backupId`, `batchId` o la última) las revierte.
-
-Seguridad: los tokens se guardan cifrados (Android Keystore). Se acepta el token en el enlace (`?token=`,
-necesario para ChatGPT) o en `Authorization: Bearer TOKEN`. En SSE cada `POST /messages` debe llevar el token de la sesión; revocar o rotar un token cierra sus
-sesiones. Tras 20 tokens erróneos en un minuto, ese origen recibe HTTP 429 durante un minuto. El acceso por la red local
-(Wi-Fi, HTTP sin cifrar) ya no se ofrece: solo este teléfono y el enlace cifrado del relay.
+Arka llama con **lectura y escritura**: puede usarlo todo y solo lo crítico (`playlist_delete`) pide aprobación en el
+teléfono (hasta 60 s). Qué puede pedir cada IA lo decide Arka. Las ediciones de etiquetas, letras y portadas guardan
+copia: `metadata_history` las lista y `metadata_undo` (por `backupId`, `batchId` o la última) las revierte.
 
 Android exige su propio permiso para editar archivos de la biblioteca del teléfono. Stone lo pide
 una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de pedirlo.
@@ -163,59 +107,18 @@ una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de ped
 ## Códigos de error
 
 `structuredContent.error.code` (y `[CODE]` al inicio del texto): `UNKNOWN_TOOL`, `INVALID_PARAM`,
-`NOT_FOUND`, `READ_ONLY_TOKEN`, `TOOL_DISABLED`, `USER_DENIED`, `ANDROID_CONSENT`,
+`NOT_FOUND`, `READ_ONLY_TOKEN`, `USER_DENIED`, `ANDROID_CONSENT`,
 `UNSUPPORTED_FORMAT`, `STONE_CLOSED`, `LYRICS_NOT_FOUND`, `LOW_CONFIDENCE`, `RATE_LIMITED`, `NETWORK`,
 `SKIPPED`, `ACTION_FAILED`. Avisos: `TITLE_HAS_EXTRAS` (con `suggestedTitle`). Muchos incluyen `hint` y
 `solution: "stone_troubleshoot code=…"` con cómo resolverlo.
 
 ## Seguridad
 
-- Los tokens nuevos tienen la forma `stn_` + 43 caracteres (256 bits aleatorios); los antiguos siguen
-  valiendo hasta que los rotes. Al crear uno puedes darle caducidad (7, 30 o 90 días).
-- Tras 20 tokens incorrectos en un minuto desde el mismo origen, el servidor responde `429` durante un
-  minuto (cabecera `Retry-After: 60`). Un token correcto de otro cliente no se ve afectado.
-- Las respuestas llevan `Cache-Control: no-store`, `X-Content-Type-Options: nosniff` y
-  `Referrer-Policy: no-referrer`; las peticiones están limitadas a 64 cabeceras y 1 MB de cuerpo.
-
-Quien tenga el enlace controla la reproducción. No lo pegues en sitios públicos; si se filtra,
-pulsa "Cambiar enlace" en Stone para revocarlo. Usa un token por agente y revoca el que ya no uses.
-
-## Varios agentes a la vez (aislamiento y reintentos)
-
-- Cada petición se ejecuta con la autorización de **su** token (modo y herramientas), guardada en la propia
-  petición: lo que haga otro agente al mismo tiempo no la afecta.
-- Tokens erróneos: se cuentan por origen. A través del relay el origen es la dirección que Cloudflare da del
-  cliente (`CF-Connecting-IP`); `X-Forwarded-For` y similares se ignoran. Un token válido nunca queda
-  bloqueado por los errores de otro.
-- Si una petición esperó más de 60 s en el teléfono, Stone responde **503 con `Retry-After: 10`** y
-  **no la ejecuta** ("Nothing was changed"); reenvíala.
-- Si la cola del teléfono está llena (64 en espera), el relay responde 503 "busy" sin ejecutar nada.
-- Si un cambio terminó después del 504 del relay y el mismo token lo repite igual (misma herramienta y
-  argumentos) en 10 min, Stone devuelve el primer resultado con `"replayed": true` en vez de hacerlo dos veces.
-  Las lecturas nunca se repiten de memoria.
-- El teléfono deja de reconectar si el relay responde 400/401/403/404/426 (no cambiará solo); ante fallos
-  de red espera 2, 4, 8… hasta 5 min y reintenta al recuperar la red.
-
-## MCP local con Lucía
-
-En **Stone › Ajustes › Modo MCP**, activa **Permitir MCP local** para que Lucía consulte la biblioteca
-y el estado de reproducción de este teléfono. El ajuste funciona con el relay apagado. Abre Stone
-antes de usar las consultas para que la biblioteca y el reproductor estén disponibles.
-
-El permiso se comprueba en cada llamada y requiere que Stone y Gateway Hub estén firmados con
-la misma clave. El canal local ofrece **library_search** y **player_state**. El permiso se puede
-desactivar en la misma pantalla.
-
-## Arka (Gateway Hub)
-
-Arka usa el canal con firma de Stone (`content://…hublink`, solo apps firmadas con la misma clave):
-`connect` / `disconnect` encienden o apagan **Redireccionar a Hub** (el «Activar MCP» de Arka), `status` devuelve
-los tres interruptores (`remote`, `enabled`, `localMcp`) y el estado del relay, y `tool` ejecuta una herramienta para
-Lucía en el teléfono, solo con **Permitir MCP local** (o la redirección) encendido. Todo se ve y se cambia también en
-**Stone › Ajustes › Modo MCP**.
-
-**Solo Hub:** con **Redireccionar a Hub** encendido, el puerto 8765 (127.0.0.1) solo responde a lo que llega por el
-relay (el hub); una llamada directa de otra app del teléfono recibe 403, aunque traiga un token válido. **Historial de
-accesos:** cada petición (por el relay o directa) y cada llamada al canal queda anotada: cuándo, desde dónde, la
-respuesta y la herramienta, nunca el token ni los argumentos (las últimas 200, en el teléfono, fuera de copias). Arka
-lo lee con `access_log` y lo muestra en **MCP › Puertos**.
+- **Cerraduras del canal, todas necesarias:** permiso de firma `com.zirakusa.gatewayhub.permission.LINK`; quien llama es
+  el paquete oficial de Arka con la misma firma; el interruptor de Stone (apagado de fábrica); y, desde que Arka abre
+  sesión (`handshake`, clave aleatoria de 32 bytes solo en memoria), cada `tool` lleva `nonce`, `at` y `mac`
+  (HMAC-SHA256) y la respuesta vuelve firmada. Más de 60 s → `STALE`; nonce repetido → `REPLAY`.
+- **Historial** (`access_log`, también en Ajustes): cuándo, quién, 200/401/403, «tools/call nombre» y ms. Nunca
+  argumentos ni respuestas; las últimas 200, en el teléfono, fuera de copias. Arka lo muestra en **MCP › Puertos**.
+- Cada llamada se ejecuta con su propia autorización (`AuthContext` en su corrutina); los trabajos en segundo plano son
+  de quien los creó y se detienen si se apaga la conexión.

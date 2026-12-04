@@ -1,3 +1,18 @@
+# Stone Kotlin 1.8.0
+
+- **Conexión IPC con Gateway Hub** sustituye al Modo MCP: Stone ya **no abre el puerto 8765 ni tiene enlace público,
+  relay ni tokens**. Sus herramientas solo llegan a **Arka** por IPC nativo de Android: permiso de firma, comprobación
+  de que quien llama es el paquete oficial de Arka y, desde que Arka abre sesión, cada petición y respuesta firmadas
+  (HMAC-SHA256 con una clave por sesión que vive solo en memoria).
+- En **Ajustes › Sistema › Conexión IPC con Gateway Hub**: un único interruptor (apagado de fábrica; Arka puede
+  encenderlo con tu toque allí), el indicador de seguridad, «Ir al Hub» y la actividad reciente.
+- Arka llama con lectura y escritura; borrar una lista sigue pidiendo tu «sí» en el teléfono. Apagar la conexión detiene
+  los trabajos en segundo plano.
+- Se van la pantalla de tokens, la analítica por token, «Permitir MCP local», «Redireccionar a Hub» y la herramienta
+  `stone_metrics` (medía el servidor y el relay). Las demás herramientas no cambian.
+- Los enlaces de Modo MCP que hubieras pegado en Claude o ChatGPT dejan de funcionar: ahora se entra por Arka.
+- **Más ligera:** el APK pasa de 4,38 MB a 4,16 MB.
+
 # Stone Kotlin 1.7.38
 
 - **Géneros: ordenar por cuántas canciones tienen.** El botón junto a «N géneros» ofrece Nombre (A–Z o Z–A), Más

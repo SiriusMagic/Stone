@@ -27,17 +27,15 @@ app/…/nativeapp/
 │   ├── audio/           Volumen, ecualizador, género
 │   └── diagnostics/
 ├── data/
-│   ├── persistence/     Base de datos, ajustes, cifrado de secretos
+│   ├── persistence/     Base de datos y ajustes
 │   └── library/
 │       ├── NotificationAlarmReceiver.kt                    ⚠ componente de Android
 │       ├── scan/ · user/ · tags/ · lyrics/ · artwork/ · web/ · notifications/
-└── automation/          Modo MCP (MCP)
-    ├── ApiMode.kt       Fachada que usa la interfaz
-    ├── auth/            Tokens, permisos, límite de intentos
-    ├── server/          Servidor HTTP/MCP en 127.0.0.1
-    ├── relay/           Enlace público cifrado (ver ../relay)
+└── automation/          Herramientas MCP, solo para Arka por IPC firmado (FAMILIA.md §3)
+    ├── ipc/             HubIpc (interruptor, firma, historial), StoneMcp (JSON-RPC), HubLinkProvider
+    ├── auth/            Permisos (lectura / escritura / total) y AuthContext por llamada
     ├── actions/         Herramientas que ven los agentes
-    └── activity/        Registro y estadísticas
+    └── activity/        Registro de llamadas (stone_activity)
 ```
 
 ## Reglas

@@ -11,12 +11,8 @@ android {
         applicationId = "com.zirakusa.stone.kotlin.preview"
         minSdk = 26
         targetSdk = 35
-        versionCode = 72
-        versionName = "1.7.38"
-        // Public relay that gives each phone a fixed HTTPS link (see ../relay). Empty = local only.
-        // Set it with -PstoneRelayUrl=https://… or stoneRelayUrl in gradle.properties.
-        val relayUrl = (project.findProperty("stoneRelayUrl") as String?).orEmpty().trimEnd('/')
-        buildConfigField("String", "RELAY_URL", "\"$relayUrl\"")
+        versionCode = 73
+        versionName = "1.8.0"
     }
     buildFeatures {
         compose = true
