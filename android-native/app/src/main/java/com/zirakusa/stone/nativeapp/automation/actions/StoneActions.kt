@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.automation.actions
 
 import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.core.VoicePlay
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -23,6 +24,43 @@ internal object StoneActions {
             .put("maxVolumePercent", playback.audioMode.maxVolumePercent).put("audioMode", playback.audioMode.key)
             .put("queueSize", playback.queue.size).put("shuffle", playback.shuffle)
             .put("sleepMinutes", playback.sleepMinutes).put("sleepEndAtMs", playback.sleepEndAtMs)
+    }
+
+    private fun step(code: String) = JSONObject().put("code", code)
+
+    /** [VoicePlay.byTitle] picks the song; this applies volume and equalizer and plays it, one step code each. */
+    private fun playByTitle(args: JSONObject): JSONObject {
+        val title = args.optString("titulo").trim()
+        if (title.isEmpty() || title.length > 200) throw ActionException("titulo is required (1-200 characters)")
+        val host = host()
+        val steps = JSONObject()
+        val answer = JSONObject().put("steps", steps)
+        when (val pick = VoicePlay.byTitle(host.songs, title, args.optString("idPista").takeIf { it.isNotBlank() })) {
+            VoicePlay.Pick.NotFound -> {
+                steps.put("search", step("TRACK_NOT_FOUND"))
+                return answer.put("status", "failed").put("matches", JSONArray())
+            }
+            is VoicePlay.Pick.Ambiguous -> {
+                steps.put("search", step("AMBIGUOUS_TITLE"))
+                return answer.put("status", "ambiguous").put("matches", JSONArray(pick.matches.map { it.json() }))
+            }
+            is VoicePlay.Pick.Found -> {
+                steps.put("search", step("OK"))
+                if (args.has("volumen")) {
+                    val requested = args.optInt("volumen", -1)
+                    val max = host.playback.audioMode.maxVolumePercent
+                    steps.put("volume", if (requested in 0..max) { host.setVolume(requested); step("OK").put("requested", requested).put("actual", requested) }
+                        else step("VOLUME_REJECTED").put("requested", requested).put("actual", host.playback.volumePercent))
+                }
+                if (args.has("ecualizador")) steps.put("equalizer", runCatching { host.setEqualizerEnabled(args.optBoolean("ecualizador")) }
+                    .fold({ step("OK") }, { step("EQUALIZER_REJECTED") }))
+                val target = pick.song
+                val played = runCatching { host.play(target, host.songs.filter { it.isVideo == target.isVideo }) }.isSuccess
+                steps.put("play", step(if (played) "OK" else "PLAYBACK_FAILED"))
+                val partial = listOf("volume", "equalizer").any { steps.optJSONObject(it)?.optString("code").let { c -> c != null && c != "OK" } }
+                return answer.put("status", if (!played) "failed" else if (partial) "partial" else "playing").put("track", target.json())
+            }
+        }
     }
 
     fun all(): List<StoneAction> = listOf(
@@ -57,6 +95,18 @@ internal object StoneActions {
             listOf(ActionParam("songId", "string", "Id returned by library_search.", true))) { args ->
             val target = song(args.getString("songId"))
             host().play(target, host().songs.filter { it.isVideo == target.isVideo }); ok("Playing ${target.title}")
+        },
+        StoneAction("player.play_by_title", "Play a song by its title in one step (Lucía's «pon New Americana»): finds it " +
+            "(accents and case ignored, songs before videos), plays it and optionally sets volume and equalizer. Several " +
+            "songs with that title: status 'ambiguous' with 'matches'; call again with idPista. Answer: status " +
+            "(playing, partial, ambiguous, failed), track and steps {search, play, volume, equalizer} each with a code.",
+            ActionRisk.REVERSIBLE, listOf(
+                ActionParam("titulo", "string", "Title as the person said it.", true),
+                ActionParam("idPista", "string", "Id from 'matches' when the person chose one."),
+                ActionParam("volumen", "integer", "Volume percent to set before playing (optional)."),
+                ActionParam("ecualizador", "boolean", "Turn the equalizer on or off (optional)."),
+                ActionParam("segundoPlano", "boolean", "Keep Stone in the background (Stone never comes to the front for this)."))) { args ->
+            playByTitle(args)
         },
         StoneAction("player.queue_next", "Insert a song right after the current one.", ActionRisk.REVERSIBLE,
             listOf(ActionParam("songId", "string", "Id returned by library_search.", true))) { args ->

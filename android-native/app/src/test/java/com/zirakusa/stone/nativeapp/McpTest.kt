@@ -45,6 +45,8 @@ class McpTest {
     private var sleepMinutes = 0
     private var launcherIcon = "penguin"
     private var liked = setOf<String>()
+    private var played: String? = null
+    private var volume = -1
 
     @Before fun start() {
         HubIpc.load(RuntimeEnvironment.getApplication()); HubIpc.enable(false)
@@ -61,8 +63,8 @@ class McpTest {
             override fun previous() = Unit
             override fun seek(positionMs: Long) = Unit
             override fun setSpeed(speed: Float) = Unit
-            override fun setVolume(percent: Int) = Unit
-            override fun play(song: Song, queue: List<Song>) = Unit
+            override fun setVolume(percent: Int) { volume = percent }
+            override fun play(song: Song, queue: List<Song>) { played = song.title }
             override fun playNext(songs: List<Song>) = Unit
             override fun setAudioMode(mode: AudioMode) = Unit
             override fun createPlaylist(name: String) { playlistsCreated = playlistsCreated + name }
@@ -132,6 +134,30 @@ class McpTest {
         assertEquals(1, toggles)
         tool("playlist_create", JSONObject().put("name", "Rock"))
         assertEquals(listOf("Rock"), playlistsCreated)
+    }
+
+    /** Lucía's «pon Skyfall» (Arka › StoneOrder): one call finds, sets the volume and plays. */
+    @Test fun playByTitleForLucia() {
+        assertTrue("player_play_by_title" in rpc("tools/list").getJSONObject("result").getJSONArray("tools").let { t ->
+            (0 until t.length()).map { t.getJSONObject(it).getString("name") } })
+        val ok = tool("player_play_by_title", JSONObject().put("titulo", "skyfall").put("volumen", 40).put("segundoPlano", true))
+        assertFalse(ok.getBoolean("isError"))
+        val answer = ok.getJSONObject("structuredContent")
+        assertEquals("playing", answer.getString("status")); assertEquals("Skyfall", answer.getJSONObject("track").getString("title"))
+        assertEquals("OK", answer.getJSONObject("steps").getJSONObject("play").getString("code"))
+        assertEquals(40, answer.getJSONObject("steps").getJSONObject("volume").getInt("actual"))
+        assertEquals("Skyfall", played); assertEquals(40, volume)
+        // Too loud for the audio mode: plays anyway and says so.
+        val loud = tool("player_play_by_title", JSONObject().put("titulo", "After Dark").put("volumen", 900)).getJSONObject("structuredContent")
+        assertEquals("partial", loud.getString("status")); assertEquals("VOLUME_REJECTED", loud.getJSONObject("steps").getJSONObject("volume").getString("code"))
+        // Not found: nothing plays.
+        played = null
+        val none = tool("player_play_by_title", JSONObject().put("titulo", "Metallica")).getJSONObject("structuredContent")
+        assertEquals("failed", none.getString("status")); assertEquals("TRACK_NOT_FOUND", none.getJSONObject("steps").getJSONObject("search").getString("code"))
+        assertNull(played)
+        // Bad arguments.
+        assertEquals("INVALID_PARAM", code(tool("player_play_by_title")))
+        assertTrue(tool("player_play_by_title", JSONObject().put("titulo", "  ")).getBoolean("isError"))
     }
 
     @Test fun badArgumentsAreToolErrorsWithACode() {

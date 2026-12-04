@@ -1,3 +1,10 @@
+# Stone Kotlin 1.8.3
+
+- «Pon New Americana» en Arka vuelve a funcionar: Stone tiene ahora la herramienta `player_play_by_title`, que busca la
+  canción por su título (sin importar tildes ni mayúsculas, canciones antes que videos), ajusta volumen y ecualizador si
+  se piden, y la reproduce. Si hay varias con el mismo título, Arka te pide elegir. Antes Arka llamaba a una herramienta
+  que Stone no tenía y respondía «Actualiza Stone».
+
 # Stone Kotlin 1.8.2
 
 - Se quita del APK la biblioteca OkHttp, que solo servía al relay (ya no existe): menos código y nada que pueda

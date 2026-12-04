@@ -16,6 +16,10 @@ entra por Arka, y Arka reparte cada llamada a Stone por IPC.
 2. `library_search` para obtener los `id` de canciones.
 3. `player_play_song`, `player_queue_next`, `playlist_add_songs`… con esos `id`.
 4. `player_state` para confirmar.
+
+Atajo para Lucía («pon New Americana»): `player_play_by_title` con `titulo` (y opcionales `volumen`, `ecualizador`,
+`segundoPlano`) busca, ajusta y reproduce en una llamada. Si hay varias con ese título responde `status=ambiguous` con
+`matches`; se vuelve a llamar con `idPista`. Códigos: `TRACK_NOT_FOUND`, `AMBIGUOUS_TITLE`, `VOLUME_REJECTED`, `PLAYBACK_FAILED`.
 5. Si una herramienta falla: `stone_troubleshoot code=CODIGO` explica la causa y los pasos;
    `stone_activity onlyErrors=true` muestra los últimos fallos (se guardan aunque Stone se cierre).
 

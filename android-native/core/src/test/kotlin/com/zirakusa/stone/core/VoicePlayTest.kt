@@ -39,4 +39,23 @@ class VoicePlayTest {
         assertFalse(mix.map { it.id }.toSet().size < mix.size)                             // no repeats
         assertTrue(VoicePlay.daily(emptyList(), emptyMap(), emptySet(), day).isEmpty())
     }
+
+    @Test fun byTitlePicksTheNamedSong() {
+        val lib = listOf(song(1, "Toxicity", "New Americana"), song(2, "Halsey", "New Americana (Remix)"),
+            song(3, "Halsey", "Ghost"), song(4, "Halsey", "Ghost", video = true), song(5, "Uno", "Hola"), song(6, "Dos", "Hola"),
+            song(7, "Soda Stereo", "Música ligera"))
+        fun found(p: VoicePlay.Pick) = (p as VoicePlay.Pick.Found).song.id
+        assertEquals(lib[0].id, found(VoicePlay.byTitle(lib, "new americana")))           // exact beats «starts with»
+        assertEquals(lib[0].id, found(VoicePlay.byTitle(lib, "  NEW AMÉRICANA! ")))       // case, accents, punctuation
+        assertEquals(lib[2].id, found(VoicePlay.byTitle(lib, "ghost")))                   // the song, not its video
+        assertEquals(lib[6].id, found(VoicePlay.byTitle(lib, "musica ligera")))
+        assertEquals(lib[1].id, found(VoicePlay.byTitle(lib, "remix")))                   // contained
+        assertEquals(lib[6].id, found(VoicePlay.byTitle(lib, "soda stereo")))             // no title: the artist
+        val both = VoicePlay.byTitle(lib, "hola") as VoicePlay.Pick.Ambiguous             // same title, two artists
+        assertEquals(listOf("Uno", "Dos"), both.matches.map { it.artist })
+        assertEquals(lib[5].id, found(VoicePlay.byTitle(lib, "hola", id = lib[5].id)))    // the person chose
+        assertEquals(VoicePlay.Pick.NotFound, VoicePlay.byTitle(lib, "metallica"))
+        assertEquals(VoicePlay.Pick.NotFound, VoicePlay.byTitle(lib, " ! "))
+        assertEquals(VoicePlay.Pick.NotFound, VoicePlay.byTitle(lib, "hola", id = "nope"))
+    }
 }
