@@ -12,13 +12,13 @@ Stone is offered free of charge. Its code is published under the Apache License 
 You are responsible for the files you play, edit or share with Stone and for having the necessary rights or permissions. Do not use Stone to infringe copyright or any other law.
 
 ## 4. Features that modify files
-The tag editor, cover changes, lyrics and file deletion act on your original files when you ask, or when an assistant with a write token asks. Stone keeps a copy of the tags, lyrics and covers an assistant changes so they can be undone, but that copy is limited and some changes (such as deleting files) cannot be undone. Keep backups of anything you care about.
+The tag editor, cover changes, lyrics and file deletion act on your original files when you ask, or when Arka's assistant asks with the IPC connection on. Stone keeps a copy of the tags, lyrics and covers an assistant changes so they can be undone, but that copy is limited and some changes (such as deleting files) cannot be undone. Keep backups of anything you care about.
 
 ## 5. Volume and hearing
 Stone can amplify sound above 100%. Listening at high volume for long periods can damage your hearing and your speakers or headphones. You choose the level and assume that risk.
 
-## 6. MCP mode
-MCP mode lets the AI assistants you give a token read or control Stone. You choose each token's mode (Read only, Read and write or Full access) and which tools they may use, and you are responsible for what they do with the permissions you granted and for whom you share your links with. Third-party assistants are governed by their own terms. The relay behind the public link is provided without any availability guarantee and may change or stop working.
+## 6. IPC connection with Gateway Hub
+The IPC connection lets Arka (Gateway Hub), from the same developer, read or control Stone from the phone itself. You decide whether it is on, and critical actions ask for your confirmation. Arka and the AI models you choose in it are governed by their own terms.
 
 ## 7. Third-party services
 Stone may use or open third-party services and sites (lrclib.net, search engines and lyrics sites, GitHub, AI assistants). We do not control them and are not responsible for them. Lyrics and other content you get from those services belong to their owners: use them only for your personal enjoyment and under each site's conditions.
