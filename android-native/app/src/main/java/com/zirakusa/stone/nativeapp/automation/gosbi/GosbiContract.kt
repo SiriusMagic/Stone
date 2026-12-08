@@ -9,7 +9,7 @@ object GosbiContract {
 
     fun dir(): File = File(
         Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),
-        "gosbi/$APP"
+        "model/gosbi/$APP"
     )
 
     fun library(): File = File(dir(), "library.json")
