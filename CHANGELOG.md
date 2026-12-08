@@ -1,3 +1,13 @@
+# Stone Kotlin 1.8.3
+
+- **Gosbi:** Stone ahora escribe su biblioteca de música en `Descargas/gosbi/stone/library.json`
+  (título, artista, álbum, carpeta, duración, género, si tiene letra, si es vídeo) después de cada
+  escaneo. Arka puede leer ese archivo sin abrir Stone.
+- Stone también escucha `command.json` en esa carpeta mientras la app está abierta: acepta órdenes
+  de reproducción por id de canción o por texto de búsqueda (`play`), pausa/reanuda (`toggle`),
+  siguiente y anterior. Cada orden ejecutada queda anotada en `command.done.json` para evitar
+  repetirla.
+
 # Stone Kotlin 1.8.2
 
 - Se quita del APK la biblioteca OkHttp, que solo servía al relay (ya no existe): menos código y nada que pueda
