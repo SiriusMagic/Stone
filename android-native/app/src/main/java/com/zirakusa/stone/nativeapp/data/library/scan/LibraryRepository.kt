@@ -14,6 +14,7 @@ import kotlinx.coroutines.withContext
 import com.zirakusa.stone.nativeapp.data.library.tags.VideoMetadataStore
 import com.zirakusa.stone.nativeapp.data.library.user.SongDispositionStore
 import com.zirakusa.stone.nativeapp.data.library.user.SongFileDeleter
+import com.zirakusa.stone.nativeapp.automation.gosbi.GosbiWriter
 
 data class CachedLibrary(val songs: List<Song>, val deletedSongs: List<Song>)
 
@@ -82,6 +83,7 @@ class LibraryRepository(context: Context) {
                 (merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id }
             }
             success = true
+            GosbiWriter.write(songs)
             entries(songs)
         } finally { policy.finish(success, SystemClock.elapsedRealtime()) }
     }
