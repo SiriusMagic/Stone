@@ -4,6 +4,13 @@
   canción por su título (sin importar tildes ni mayúsculas, canciones antes que videos), ajusta volumen y ecualizador si
   se piden, y la reproduce. Si hay varias con el mismo título, Arka te pide elegir. Antes Arka llamaba a una herramienta
   que Stone no tenía y respondía «Actualiza Stone».
+- **Gosbi:** Stone ahora escribe su biblioteca de música en `Descargas/model/gosbi/stone/library.json`
+  (título, artista, álbum, carpeta, duración, género, si tiene letra, si es vídeo) después de cada
+  escaneo. Arka puede leer ese archivo sin abrir Stone.
+- Stone también escucha `command.json` en esa carpeta mientras la app está abierta: acepta órdenes
+  de reproducción por id de canción o por texto de búsqueda (`play`), pausa/reanuda (`toggle`),
+  siguiente y anterior. Cada orden ejecutada queda anotada en `command.done.json` para evitar
+  repetirla.
 
 # Stone Kotlin 1.8.2
 

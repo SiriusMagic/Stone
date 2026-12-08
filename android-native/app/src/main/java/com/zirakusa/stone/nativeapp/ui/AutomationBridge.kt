@@ -24,6 +24,7 @@ import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.automation.actions.AutomationHost
 import com.zirakusa.stone.nativeapp.automation.actions.StoneAutomation
+import com.zirakusa.stone.nativeapp.automation.gosbi.GosbiWatcher
 import com.zirakusa.stone.nativeapp.feature.library.LibraryState
 import com.zirakusa.stone.nativeapp.feature.library.LibraryViewModel
 import com.zirakusa.stone.nativeapp.feature.library.LibraryViewState
@@ -127,7 +128,11 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
             }
         }
         StoneAutomation.host = host
-        onDispose { if (StoneAutomation.host === host) StoneAutomation.host = null }
+        val gosbiWatcher = GosbiWatcher(host).also { it.start() }
+        onDispose {
+            gosbiWatcher.stop()
+            if (StoneAutomation.host === host) StoneAutomation.host = null
+        }
     }
     // Android's own dialog for MediaStore files, asked once per batch of agent edits.
     val writeRequest by StoneAutomation.writeRequest.collectAsState()
