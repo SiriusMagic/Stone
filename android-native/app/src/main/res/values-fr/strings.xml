@@ -556,4 +556,43 @@
     <string name="hub_ipc_no_arka">Installez Arka (Gateway Hub) pour connecter Stone.</string>
     <string name="hub_ipc_status_on">Connecté par IPC</string>
     <string name="hub_ipc_status_off">Désactivée</string>
+
+    <!-- Motor: carpeta de destino y conversión -->
+    <string name="motor_folder">Dossier de destination</string>
+    <string name="motor_channel">Conversion vers le moteur</string>
+    <string name="motor_converting_count">Titre %1$d sur %2$d</string>
+    <string name="motor_pause">Pause</string>
+    <string name="motor_indexing">Indexation…</string>
+    <string name="motor_loading_title">Votre musique passe dans le moteur</string>
+    <string name="motor_keep_using">Continuer à utiliser Stone</string>
+    <string name="motor_done_title">Votre musique est dans le moteur !</string>
+    <string name="motor_failed_title">La conversion s’est arrêtée</string>
+    <string name="motor_done_summary">Convertis : %1$d · Avec problèmes : %2$d</string>
+    <string name="motor_done_button">Terminé</string>
+    <string name="motor_setup_title">Choisissez où vivra votre musique</string>
+    <string name="motor_setup_hint">Stone convertira vos titres dans son propre format (.mpt4) dans le dossier choisi. Vos fichiers d’origine ne sont jamais modifiés.</string>
+    <string name="motor_pick_folder">Choisir le dossier de destination</string>
+    <string name="motor_start">Commencer</string>
+    <string name="motor_quality_cinema">Cinéma</string>
+    <string name="motor_quality_cinema_hint">Sans perte : identique à l’original</string>
+    <string name="motor_quality_balanced">Équilibrée</string>
+    <string name="motor_quality_balanced_hint">Plus léger, presque pareil à l’oreille</string>
+    <string name="motor_quality_eco">Éco</string>
+    <string name="motor_quality_eco_hint">Mono : le plus léger et économe</string>
+    <string name="motor_settings_hint">Ici vit votre musique convertie par le moteur de Stone. Les nouveaux titres sont convertis à l’ouverture.</string>
+    <string name="motor_no_folder">Non choisi</string>
+    <string name="motor_change_folder">Changer de dossier</string>
+    <string name="motor_quality">Qualité</string>
+    <string name="motor_quality_change_hint">S’applique aux titres convertis à partir de maintenant.</string>
+    <string name="motor_convert_pending">Convertir ce qui manque</string>
+    <string-array name="motor_phrases">
+        <item>On accorde les cordes…</item>
+        <item>Le disque passe dans le moteur…</item>
+        <item>On compte les croches…</item>
+        <item>On dépoussière les vinyles…</item>
+        <item>On réveille le bassiste…</item>
+        <item>On range les partitions…</item>
+        <item>On chauffe les enceintes…</item>
+        <item>On polit chaque note…</item>
+    </string-array>
 </resources>

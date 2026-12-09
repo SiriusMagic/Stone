@@ -165,6 +165,18 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
     var onboardingDone by rememberSaveable {
         mutableStateOf(settingsStore.onboardingDone() || settingsStore.mediaPermissionAsked())
     }
+    // Motor (obligatorio): elegir carpeta de destino y convertir la música. Lo nuevo se convierte solo al abrir.
+    val motorState by com.zirakusa.stone.nativeapp.data.library.convert.LibraryConverter.state.collectAsStateWithLifecycle()
+    var motorFolder by remember { mutableStateOf(settingsStore.motorFolder()) }
+    var motorPendingFolder by rememberSaveable { mutableStateOf("") }
+    var motorQuality by rememberSaveable { mutableIntStateOf(settingsStore.motorQuality()) }
+    var motorWatching by rememberSaveable { mutableStateOf(false) }
+    val motorPicker = com.zirakusa.stone.nativeapp.feature.motor.rememberMotorFolderPicker(context, null) { motorPendingFolder = it }
+    LaunchedEffect(motorFolder, state.songs) {
+        if (com.zirakusa.stone.nativeapp.motor.MotorNative.available && !motorState.running &&
+            com.zirakusa.stone.core.MotorSync.shouldConvert(motorFolder, state.songs, settingsStore.motorSignature()))
+            com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context)
+    }
     val owner = LocalLifecycleOwner.current
     DisposableEffect(owner, library) {
         val observer = LifecycleEventObserver { _, event ->
@@ -456,6 +468,18 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             settingsStore.setOnboardingDone()
             onboardingDone = true
         }
+        else if (com.zirakusa.stone.nativeapp.motor.MotorNative.available && (motorFolder.isEmpty() || motorWatching))
+            com.zirakusa.stone.nativeapp.feature.motor.MotorScreen(motorPendingFolder.ifEmpty { motorFolder }, motorQuality,
+                remember(state.songs) { state.songs.sumOf { if (it.isVideo) 0L else it.durationMs } }, motorState,
+                onPickFolder = { motorPicker.launch(null) },
+                onQuality = { motorQuality = it },
+                onStart = {
+                    settingsStore.setMotorFolder(motorPendingFolder)
+                    settingsStore.setMotorQuality(motorQuality)
+                    motorWatching = true
+                    motorFolder = motorPendingFolder
+                },
+                onHide = { motorWatching = false })
     } } } }
 }
 

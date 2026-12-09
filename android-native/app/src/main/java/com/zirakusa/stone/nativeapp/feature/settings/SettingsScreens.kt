@@ -60,7 +60,9 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
     immersiveEnabled: Boolean = true,
     onImmersiveEnabledChange: (Boolean) -> Unit = {},
     shakeToReport: Boolean = true,
-    onShakeToReportChange: (Boolean) -> Unit = {}) {
+    onShakeToReportChange: (Boolean) -> Unit = {},
+    /** Duración total de la música, para calcular cuánto ocupará en el motor. */
+    audioDurationMs: Long = 0) {
     var settingsQuery by rememberSaveable { mutableStateOf("") }
     // In a sub-page the back gesture returns to the settings menu; on the menu it closes the sheet.
     ModalBottomSheet(onDismissRequest = { if (page != null) onPage(if (page in legalPages) "about" else null) else onClose() },
@@ -95,6 +97,9 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                     SettingsMenuSection(R.string.settings_section_library, listOf(
                         SettingsMenuItem(Icons.Default.TravelExplore, stringResource(R.string.device_scan), "",
                             "biblioteca escanear automáticamente dispositivo permiso archivos música buscar", { onPage("library-scan") }),
+                        SettingsMenuItem(Icons.Default.FolderSpecial, stringResource(R.string.motor_folder),
+                            store?.motorFolder()?.takeIf { it.isNotEmpty() }?.let { com.zirakusa.stone.nativeapp.feature.motor.folderLabel(it) }.orEmpty(),
+                            "biblioteca carpeta destino motor convertir conversión mpt4 calidad cine eco rust", { onPage("motor") }),
                         SettingsMenuItem(Icons.Default.Delete, stringResource(R.string.recently_deleted), "",
                             "biblioteca papelera eliminados restaurar", { onClose(); onLibrarySheet("deleted") })
                     )),
@@ -168,6 +173,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                         SettingsChoiceText(item.label, language == item.code) { onLanguage(item.code) }
                     }
                     "library-scan" -> LibraryScanSettings(store)
+                    "motor" -> com.zirakusa.stone.nativeapp.feature.motor.MotorSettings(store, audioDurationMs)
                     // Temas y personalización: preview and three tabs; the theme lives in "Apariencia".
                     "custom", "theme" -> LookSettings(store, theme, onTheme)
                     "notifications" -> NotificationSettings(store)
@@ -222,6 +228,7 @@ private val legalPages = setOf("privacy", "terms", "licenses")
     "notifications" -> R.string.settings_section_notifications
     "immersive" -> R.string.immersive_screen
     "library-scan" -> R.string.device_scan
+    "motor" -> R.string.motor_folder
     "audio-levels" -> R.string.audio_levels_title
     "hub-ipc" -> R.string.hub_ipc_title
     "playback" -> R.string.settings_playback; "audio-mode" -> R.string.audio_mode

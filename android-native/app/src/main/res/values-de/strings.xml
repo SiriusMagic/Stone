@@ -556,4 +556,43 @@
     <string name="hub_ipc_no_arka">Installiere Arka (Gateway Hub), um Stone zu verbinden.</string>
     <string name="hub_ipc_status_on">Über IPC verbunden</string>
     <string name="hub_ipc_status_off">Aus</string>
+
+    <!-- Motor: carpeta de destino y conversión -->
+    <string name="motor_folder">Zielordner</string>
+    <string name="motor_channel">Umwandlung für die Engine</string>
+    <string name="motor_converting_count">Titel %1$d von %2$d</string>
+    <string name="motor_pause">Pausieren</string>
+    <string name="motor_indexing">Indexiere…</string>
+    <string name="motor_loading_title">Deine Musik läuft durch die Engine</string>
+    <string name="motor_keep_using">Stone weiter nutzen</string>
+    <string name="motor_done_title">Deine Musik ist in der Engine!</string>
+    <string name="motor_failed_title">Die Umwandlung wurde angehalten</string>
+    <string name="motor_done_summary">Umgewandelt: %1$d · Mit Problemen: %2$d</string>
+    <string name="motor_done_button">Fertig</string>
+    <string name="motor_setup_title">Wähle, wo deine Musik wohnen soll</string>
+    <string name="motor_setup_hint">Stone wandelt deine Titel in sein eigenes Format (.mpt4) im gewählten Ordner um. Deine Originaldateien bleiben unberührt.</string>
+    <string name="motor_pick_folder">Zielordner wählen</string>
+    <string name="motor_start">Starten</string>
+    <string name="motor_quality_cinema">Kino</string>
+    <string name="motor_quality_cinema_hint">Verlustfrei: klingt wie das Original</string>
+    <string name="motor_quality_balanced">Ausgewogen</string>
+    <string name="motor_quality_balanced_hint">Kleiner und kaum zu unterscheiden</string>
+    <string name="motor_quality_eco">Eco</string>
+    <string name="motor_quality_eco_hint">Mono: am kleinsten und sparsamsten</string>
+    <string name="motor_settings_hint">Hier liegt deine von Stones Engine umgewandelte Musik. Neue Titel werden beim Öffnen umgewandelt.</string>
+    <string name="motor_no_folder">Nicht gewählt</string>
+    <string name="motor_change_folder">Ordner ändern</string>
+    <string name="motor_quality">Qualität</string>
+    <string name="motor_quality_change_hint">Gilt für Titel, die ab jetzt umgewandelt werden.</string>
+    <string name="motor_convert_pending">Fehlende umwandeln</string>
+    <string-array name="motor_phrases">
+        <item>Die Saiten werden gestimmt…</item>
+        <item>Die Platte läuft durch die Engine…</item>
+        <item>Achtelnoten werden gezählt…</item>
+        <item>Die Vinyls werden abgestaubt…</item>
+        <item>Der Bassist wird geweckt…</item>
+        <item>Die Noten werden sortiert…</item>
+        <item>Die Lautsprecher werden warm…</item>
+        <item>Jede Note wird poliert…</item>
+    </string-array>
 </resources>

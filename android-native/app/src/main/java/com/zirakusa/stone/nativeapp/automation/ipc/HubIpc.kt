@@ -30,8 +30,11 @@ object HubIpc {
     var enabled by mutableStateOf(false); private set
     private var prefs: SharedPreferences? = null
     val session = HubSession()
+    /** Contexto de la app para las herramientas que leen ajustes (motor); existe desde que se abre Stone. */
+    var appContext: Context? = null; private set
 
     fun load(context: Context) {
+        appContext = context.applicationContext
         if (prefs != null) return
         prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).also {
             enabled = it.getBoolean("enabled", false)

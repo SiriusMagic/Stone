@@ -2,6 +2,9 @@
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <!-- Conversión de la biblioteca al motor (Android 15+: procesamiento de medios; antes, sincronización). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
     <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
@@ -88,6 +91,8 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity-alias>
+        <service android:name=".data.library.convert.ConversionService" android:exported="false"
+            android:foregroundServiceType="dataSync|mediaProcessing" />
         <service android:name=".playback.StonePlaybackService" android:exported="true"
             android:permission="android.permission.BIND_MEDIA_SESSION"
             android:foregroundServiceType="mediaPlayback">

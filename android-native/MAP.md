@@ -11,7 +11,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `MetadataBatch.kt` (127) One item of a batch:
 - `MetadataEdits.kt` (177) Tag, lyrics and cover edits made by agents.
 - `StoneAction.kt` (85) How dangerous an action is;
-- `StoneActions.kt` (129) Catalogue of Stone actions, grouped by domain:
+- `StoneActions.kt` (179) Catalogue of Stone actions, grouped by domain:
 - `StoneAgentActions.kt` (41) Tools that help agents help themselves:
 - `StoneAutomation.kt` (156) A CRITICAL action waiting for the user's answer on screen.
 - `StoneBulkActions.kt` (81) Many songs at once:
@@ -21,6 +21,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (218) Queue, equalizer, video and library-view actions (added in 1.6.7).
 - `StoneMetadataActions.kt` (143) Tags, lyrics and covers of songs and videos:
+- `StoneMotorActions.kt` (51) El motor Rust:
 - `StoneSettingsActions.kt` (118) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
 
@@ -31,8 +32,13 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AccessMode.kt` (17) What a caller may do (Arka has WRITE).
 - `AuthContext.kt` (22) Who is making the request being executed:
 
+## app/automation/gosbi
+- `GosbiContract.kt` (19) Paths for the shared Gosbi folder of Stone.
+- `GosbiWatcher.kt` (77) Watches Downloads/gosbi/stone/ for command.json written by the hub.
+- `GosbiWriter.kt` (33) Writes the music library to Downloads/gosbi/stone/library.json atomically.
+
 ## app/automation/ipc
-- `HubIpc.kt` (171) Copy of `familia` › hub (Inicio repo), the same in every app of the family;
+- `HubIpc.kt` (174) Copy of `familia` › hub (Inicio repo), the same in every app of the family;
 - `StoneMcp.kt` (101) Stone's tools for Arka (Gateway Hub):
 
 ## app/data/library
@@ -41,6 +47,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/data/library/artwork
 - `ArtworkLoader.kt` (180) Only visible artwork is loaded.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
+
+## app/data/library/convert
+- `ConversionService.kt` (105) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
+- `LibraryConverter.kt` (133) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
+- `SafFolder.kt` (67) Una carpeta elegida con el selector de Android.
 
 ## app/data/library/lyrics
 - `EmbeddedLyricsReader.kt` (91) Lyrics embedded in the file:
@@ -59,7 +70,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `FolderScanner.kt` (77) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (62) Disposable index only;
-- `LibraryRepository.kt` (111) Whole-device scanning is on and Android granted the media permission.
+- `LibraryRepository.kt` (113) Whole-device scanning is on and Android granted the media permission.
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 
@@ -91,11 +102,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookImages.kt` (42) Private copies of images chosen in Personalizado (background, avatar, shortcut icon).
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
 - `StoneDatabase.kt` (91) Versioned source of truth for user-created Stone data.
-- `StoneSettings.kt` (128) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (137) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (241) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (242) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (29) "Herramientas rápidas":
@@ -128,6 +139,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoLibraryContent.kt` (129)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
+
+## app/feature/motor
+- `MotorLoading.kt` (113) La pantalla de carga:
+- `MotorScreen.kt` (137) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
+- `MotorSettings.kt` (67) Ajustes › Carpeta de destino:
 
 ## app/feature/onboarding
 - `OnboardingScreen.kt` (91) First launch, drawn over the app so the library underneath is already loading:
@@ -195,7 +211,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (187)
-- `SettingsScreens.kt` (258) Languages Stone ships complete translations for (names in their own language).
+- `SettingsScreens.kt` (265) Languages Stone ships complete translations for (names in their own language).
 - `SystemDiagnosticsDetail.kt` (226)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
 - `VideoControlSettings.kt` (80)
@@ -215,6 +231,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookSettings.kt` (188) Ajustes › Temas y personalización:
 - `LookSettingsParts.kt` (96) Small building blocks shared by the Personalizado screens.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
+
+## app/motor
+- `MotorNative.kt` (33) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
@@ -242,8 +261,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PerformanceDiagnostics.kt` (88) /proc exposes this count without allocating a stack trace for every thread.
 
 ## app/ui
-- `AutomationBridge.kt` (161) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (494) Mini player button:
+- `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
+- `StoneApp.kt` (518) Mini player button:
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
@@ -268,6 +287,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `HubSession.kt` (62) The signed IPC session with Arka (FAMILIA.md §3).
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
+- `MotorSpace.kt` (23) Cuánto ocupará la biblioteca convertida al motor (`.mpt4`), para avisar antes de empezar.
+- `MotorSync.kt` (20) Cuándo hace falta volver a pasar la biblioteca por el motor.
 - `RefreshPolicy.kt` (21) Event-triggered only.
 - `Song.kt` (28) Optional artwork extracted from a Stone package.
-- `VoicePlay.kt` (49) What to play when an assistant asks:
+- `VoicePlay.kt` (82) What to play when an assistant asks:

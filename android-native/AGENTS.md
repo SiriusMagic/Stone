@@ -10,6 +10,8 @@
 - Texto visible en `res/values/strings.xml`; colores compartidos en `ui/theme`.
 - Servicio único de reproducción. No iniciar escaneos desde un temporizador periódico.
 - Conservar el índice anterior si un escaneo falla o se cancela.
-- Pruebas: `./gradlew :core:test :app:testDebugUnitTest :app:assemblePreview :app:lintDebug`.
+- Pruebas: `./gradlew :core:test :app:testDebugUnitTest :app:assemblePreview :app:lintDebug` (incluye `cargo test`
+  del núcleo Rust `motor/`; plan y requisitos en `docs/MOTOR-RUST.md`).
+- Lo que pueda ser Rust va en `motor/`; Kotlin solo abre archivos (permisos) y pinta.
 - Comparar las capturas de `app/build/screenshots/` con Stone antes de entregar cambios del inicio.
 - Documentar funciones pendientes; no sustituir la app original por una prueba incompleta.

@@ -1,0 +1,132 @@
+package com.zirakusa.stone.nativeapp.data.library.convert
+
+import android.content.Context
+import android.net.Uri
+import android.provider.DocumentsContract
+import android.provider.OpenableColumns
+import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.nativeapp.motor.MotorNative
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.isActive
+import org.json.JSONArray
+import org.json.JSONObject
+
+/** Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP. */
+data class ConversionState(
+    val phase: Phase = Phase.IDLE,
+    val done: Int = 0,
+    val total: Int = 0,
+    val failed: Int = 0,
+    val title: String = "",
+    /** Avance de la canción actual, de 0 a 1. */
+    val songProgress: Float = 0f,
+    /** Canciones que ya tiene el índice de la carpeta de destino. */
+    val converted: Int = 0,
+    val error: String = "",
+) {
+    enum class Phase { IDLE, INDEXING, CONVERTING, FINISHED, FAILED }
+
+    val running get() = phase == Phase.INDEXING || phase == Phase.CONVERTING
+    /** Avance total, de 0 a 1. */
+    val progress get() = if (total == 0) 0f else ((done + songProgress) / total).coerceIn(0f, 1f)
+}
+
+/**
+ * Convierte la biblioteca a `.mpt4` en la carpeta de destino que eligió la persona. Kotlin solo abre archivos
+ * (permisos de Android); leer, convertir y llevar el índice es Rust ([MotorNative]).
+ * Los originales nunca se tocan. Cada archivo se escribe como `.part` y se renombra al terminar.
+ */
+class LibraryConverter(private val context: Context) {
+    private val resolver get() = context.contentResolver
+
+    suspend fun run(tree: Uri, quality: Int, songs: List<Song>) {
+        if (!MotorNative.available) { publish(ConversionState(ConversionState.Phase.FAILED, error = "motor")); return }
+        cancelRequested = false
+        publish(ConversionState(ConversionState.Phase.INDEXING))
+        val root = SafFolder(resolver, tree, DocumentsContract.buildDocumentUriUsingTree(tree,
+            DocumentsContract.getTreeDocumentId(tree)))
+        val handle = MotorNative.catalogOpen(root.readText(CATALOG).orEmpty())
+        try {
+            val sources = songs.filter { !it.isVideo }.mapNotNull { song -> sourceOf(song)?.let { it to song } }
+            val bySource = sources.associate { (source, song) -> source.getString("id") to song }
+            val pending = JSONArray(MotorNative.catalogPending(handle, JSONArray(sources.map { it.first }).toString()))
+            var state = ConversionState(ConversionState.Phase.CONVERTING, total = pending.length(),
+                converted = JSONObject(MotorNative.catalogJson(handle)).optJSONObject("entries")?.length() ?: 0)
+            publish(state)
+            val covers = root.childFolder(COVERS)
+            for (i in 0 until pending.length()) {
+                if (cancelRequested || !currentCoroutineContext().isActive) break
+                val source = pending.getJSONObject(i)
+                val song = bySource[source.getString("id")] ?: continue
+                state = state.copy(title = song.title, songProgress = 0f)
+                publish(state)
+                val saved = convertOne(root, covers, handle, source, song, quality) { part ->
+                    publish(state.copy(songProgress = part))
+                }
+                state = if (saved >= 0) state.copy(done = state.done + 1, converted = saved)
+                    else state.copy(done = state.done + 1, failed = state.failed + 1)
+                publish(state)
+                if (saved >= 0 && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
+            }
+            root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
+            publish(state.copy(phase = ConversionState.Phase.FINISHED, title = "", songProgress = 0f))
+        } catch (e: Exception) {
+            publish(_state.value.copy(phase = ConversionState.Phase.FAILED, error = e.message.orEmpty()))
+        } finally {
+            MotorNative.catalogClose(handle)
+        }
+    }
+
+    /** Convierte una canción; devuelve cuántas tiene ya el índice, o -1 si falló. */
+    private fun convertOne(root: SafFolder, covers: SafFolder?, handle: Long, source: JSONObject, song: Song,
+        quality: Int, onPart: (Float) -> Unit): Int {
+        val file = MotorNative.catalogFileName(handle, source.toString(), song.title, song.artist)
+        if (file.isEmpty()) return -1
+        val part = root.createPart(file) ?: return -1
+        var cover: ByteArray? = null
+        val result = runCatching {
+            val input = resolver.openFileDescriptor(Uri.parse(source.getString("id")), "r") ?: error("sin original")
+            val output = resolver.openFileDescriptor(part, "rwt") ?: run { input.close(); error("sin destino") }
+            val listener = object : MotorNative.Listener {
+                override fun onProgress(ms: Long): Boolean {
+                    if (song.durationMs > 0) onPart((ms.toFloat() / song.durationMs).coerceIn(0f, 1f))
+                    return !cancelRequested
+                }
+                override fun onCover(bytes: ByteArray) { cover = bytes }
+            }
+            JSONObject(MotorNative.convert(input.detachFd(), source.getString("name").substringAfterLast('.', ""),
+                output.detachFd(), quality, listener))
+        }.getOrElse { JSONObject().put("ok", false).put("error", it.message.orEmpty()) }
+        if (!result.optBoolean("ok") || !root.commitPart(part, file)) { root.discard(part); return -1 }
+        val coverName = cover?.let { bytes ->
+            val name = file.removeSuffix(".mpt4") + ".jpg"
+            covers?.let { runCatching { it.writeBytes(name, bytes); name }.getOrNull() }
+        }.orEmpty()
+        return MotorNative.catalogPut(handle, source.toString(), file, coverName, result.getJSONObject("info").toString())
+    }
+
+    /** Nombre, tamaño y fecha del original: lo que el índice compara para saber si cambió. */
+    private fun sourceOf(song: Song): JSONObject? = runCatching {
+        resolver.query(Uri.parse(song.uri), arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+            if (!c.moveToFirst()) return@use null
+            JSONObject().put("id", song.uri).put("name", c.getString(0).orEmpty())
+                .put("size", song.size).put("modified", song.modifiedMs)
+        }
+    }.getOrNull()
+
+    companion object {
+        const val CATALOG = "stone-biblioteca.json"
+        private const val COVERS = ".portadas"
+        private const val SAVE_EVERY = 10
+
+        private val _state = MutableStateFlow(ConversionState())
+        val state: StateFlow<ConversionState> = _state.asStateFlow()
+        @Volatile private var cancelRequested = false
+
+        fun cancel() { cancelRequested = true }
+        internal fun publish(value: ConversionState) { _state.value = value }
+    }
+}

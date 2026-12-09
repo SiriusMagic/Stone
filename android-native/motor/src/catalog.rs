@@ -1,0 +1,167 @@
+//! Índice de la biblioteca convertida: qué archivo original corresponde a cada `.mpt4`, sus etiquetas y su duración.
+//! Vive como `stone-biblioteca.json` en la carpeta de destino, así que la biblioteca viaja con la carpeta.
+//! Los originales nunca se tocan: si uno cambia (tamaño o fecha), se vuelve a convertir.
+
+use std::collections::{BTreeMap, HashSet};
+
+use crate::convert::Converted;
+
+/// Nombre del índice dentro de la carpeta de destino.
+pub const CATALOG_FILE: &str = "stone-biblioteca.json";
+const VERSION: u32 = 1;
+
+/// Un archivo original encontrado en el teléfono.
+#[derive(Debug, Clone, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+pub struct SourceFile {
+    /// Identificador estable del original (su `content://`).
+    pub id: String,
+    pub name: String,
+    pub size: u64,
+    pub modified: u64,
+}
+
+/// Una canción ya convertida.
+#[derive(Debug, Clone, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+pub struct Entry {
+    pub source: SourceFile,
+    /// Nombre del `.mpt4` dentro de la carpeta de destino.
+    pub file: String,
+    /// Nombre de la portada junto al `.mpt4`, si la había.
+    #[serde(default)]
+    pub cover: Option<String>,
+    pub info: Converted,
+}
+
+/// El índice completo.
+#[derive(Debug, Clone, Default, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+pub struct Catalog {
+    pub version: u32,
+    /// Clave: `source.id`.
+    pub entries: BTreeMap<String, Entry>,
+}
+
+impl Catalog {
+    /// Lee el índice; uno dañado o de otra versión se trata como vacío (se reconvierte lo necesario).
+    pub fn from_json(text: &str) -> Catalog {
+        serde_json::from_str::<Catalog>(text)
+            .ok()
+            .filter(|c| c.version == VERSION)
+            .unwrap_or_default()
+    }
+
+    pub fn to_json(&self) -> String {
+        let mut copy = self.clone();
+        copy.version = VERSION;
+        serde_json::to_string(&copy).unwrap_or_else(|_| "{}".into())
+    }
+
+    /// Originales que faltan por convertir (nuevos o cambiados), en el orden recibido.
+    pub fn pending<'a>(&self, sources: &'a [SourceFile]) -> Vec<&'a SourceFile> {
+        sources
+            .iter()
+            .filter(|s| is_audio(&s.name))
+            .filter(|s| match self.entries.get(&s.id) {
+                Some(e) => e.source.size != s.size || e.source.modified != s.modified,
+                None => true,
+            })
+            .collect()
+    }
+
+    /// Nombre libre para el `.mpt4` de una canción: «Artista - Título.mpt4», sin caracteres prohibidos.
+    /// Una canción que se reconvierte conserva su nombre.
+    pub fn file_name_for(&self, source: &SourceFile, title: &str, artist: &str) -> String {
+        if let Some(e) = self.entries.get(&source.id) {
+            return e.file.clone();
+        }
+        let base_title = if title.trim().is_empty() { stem(&source.name) } else { title.trim().to_string() };
+        let base = if artist.trim().is_empty() { base_title } else { format!("{} - {}", artist.trim(), base_title) };
+        let base = clean(&base);
+        let taken: HashSet<String> = self.entries.values().map(|e| e.file.to_lowercase()).collect();
+        let mut name = format!("{base}.mpt4");
+        let mut n = 2;
+        while taken.contains(&name.to_lowercase()) {
+            name = format!("{base} ({n}).mpt4");
+            n += 1;
+        }
+        name
+    }
+
+    pub fn put(&mut self, entry: Entry) {
+        self.entries.insert(entry.source.id.clone(), entry);
+    }
+}
+
+/// ¿Stone sabe convertir este archivo?
+pub fn is_audio(name: &str) -> bool {
+    let ext = name.rsplit_once('.').map(|(_, e)| e.to_ascii_lowercase()).unwrap_or_default();
+    crate::source::AUDIO_EXTENSIONS.contains(&ext.as_str())
+}
+
+fn stem(name: &str) -> String {
+    name.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| name.to_string())
+}
+
+/// Quita lo que los sistemas de archivos no aceptan y limita la longitud.
+fn clean(name: &str) -> String {
+    let cleaned: String = name
+        .chars()
+        .map(|c| if "/\\:*?\"<>|".contains(c) || c.is_control() { '_' } else { c })
+        .collect();
+    let trimmed = cleaned.trim().trim_matches('.').trim();
+    let short: String = trimmed.chars().take(120).collect();
+    if short.is_empty() { "Canción".into() } else { short }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::source::Tags;
+
+    fn src(id: &str, name: &str, size: u64) -> SourceFile {
+        SourceFile { id: id.into(), name: name.into(), size, modified: 7 }
+    }
+
+    fn entry(s: SourceFile, file: &str) -> Entry {
+        Entry {
+            source: s,
+            file: file.into(),
+            cover: None,
+            info: Converted { tags: Tags::default(), sample_rate: 44_100, channels: 2, quality: 0, frames: 1, duration_ms: 0, bytes: 20 },
+        }
+    }
+
+    #[test]
+    fn pending_skips_converted_and_non_audio() {
+        let mut c = Catalog::default();
+        c.put(entry(src("a", "a.mp3", 10), "a.mpt4"));
+        let sources = vec![src("a", "a.mp3", 10), src("b", "b.flac", 5), src("c", "nota.txt", 1), src("d", "v.mp4", 1)];
+        let ids: Vec<_> = c.pending(&sources).iter().map(|s| s.id.as_str()).collect();
+        assert_eq!(ids, ["b"]);
+        // Si el original cambia, se vuelve a convertir.
+        let changed = vec![src("a", "a.mp3", 11)];
+        assert_eq!(c.pending(&changed).len(), 1);
+    }
+
+    #[test]
+    fn names_are_clean_unique_and_stable() {
+        let mut c = Catalog::default();
+        let s1 = src("1", "x.mp3", 1);
+        assert_eq!(c.file_name_for(&s1, "Hola/Adiós?", "Ana"), "Ana - Hola_Adiós_.mpt4");
+        c.put(entry(s1.clone(), "Ana - Hola_Adiós_.mpt4"));
+        assert_eq!(c.file_name_for(&src("2", "y.mp3", 1), "Hola/Adiós?", "ana"), "ana - Hola_Adiós_ (2).mpt4");
+        assert_eq!(c.file_name_for(&s1, "Otro", "Otra"), "Ana - Hola_Adiós_.mpt4");
+        assert_eq!(c.file_name_for(&src("3", "mi tema.m4a", 1), " ", ""), "mi tema.mpt4");
+        assert_eq!(c.file_name_for(&src("4", "...", 1), "", ""), "Canción.mpt4");
+    }
+
+    #[test]
+    fn json_roundtrip_and_damaged_file() {
+        let mut c = Catalog::default();
+        c.put(entry(src("a", "a.mp3", 10), "a.mpt4"));
+        let back = Catalog::from_json(&c.to_json());
+        assert_eq!(back.entries, c.entries);
+        assert_eq!(back.version, 1);
+        assert!(Catalog::from_json("{roto").entries.is_empty());
+        assert!(Catalog::from_json(r#"{"version":99,"entries":{}}"#).entries.is_empty());
+    }
+}

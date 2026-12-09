@@ -15,11 +15,14 @@ Stone/
 ├── docs/                           # Documentación, planes y migración a Kotlin
 │
 └── android-native/                 # App Android
+    ├── motor/                      # 🦀 Núcleo Rust sin recolector de basura: leer audio, convertir a .mpt4,
+    │                               #    índice (docs/MOTOR-RUST.md). Gradle lo compila a libstone_motor.so
     ├── core/                       # 🧠 Lógica pura compartida, sin Android (letras, Song, diseño, HubSession)
     │
     └── app/src/
         ├── main/java/…/nativeapp/
         │   ├── MainActivity.kt
+        │   ├── motor/              # Puente fino con el núcleo Rust (MotorNative, JNI)
         │   │
         │   ├── playback/           # 🎵 Motor de audio (lo usan la interfaz y el MCP)
         │   │   ├── StonePlaybackService.kt · StoneWidgetProvider.kt
@@ -35,6 +38,7 @@ Stone/
         │   │       ├── tags/       # Etiquetas MP3/FLAC/MP4
         │   │       ├── lyrics/     # Letras (archivo, LRCLIB, índice)
         │   │       ├── artwork/    # Portadas
+        │   │       ├── convert/    # Conversión al motor: conversor, carpeta de destino (SAF), servicio
         │   │       ├── web/        # Ritmo de peticiones a internet
         │   │       └── notifications/
         │   │
@@ -48,6 +52,7 @@ Stone/
         │   ├── feature/            # 🧩 Funciones visibles, una carpeta cada una
         │   │   ├── library/        # Biblioteca (components/, video/)
         │   │   ├── player/         # Reproductor (lyrics/, sheets/, tags/, video/)
+        │   │   ├── motor/          # Carpeta de destino, calidad y la pantalla de carga de la conversión
         │   │   ├── settings/       # Ajustes (look/, feedback/, HubIpcSettings: Conexión IPC con Gateway Hub)
         │   │   └── onboarding/
         │   │

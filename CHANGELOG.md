@@ -1,3 +1,17 @@
+# Sin publicar
+
+- **Motor de Stone en Rust (fase 1 de 4, `docs/MOTOR-RUST.md`).** Nuevo núcleo `android-native/motor/` sin recolector
+  de basura: lee MP3, AAC/M4A, FLAC, OGG y WAV y los convierte al formato del motor (`.mpt4`, códec MPT4.5) con sus
+  etiquetas y portada.
+- **Carpeta de destino:** tras la bienvenida, Stone pide dónde guardar tu música convertida y en qué calidad (Cine sin
+  pérdida, Equilibrada o Eco), con lo que ocupará. Luego, una pantalla de carga con un disco que gira, barras que bailan
+  y frases graciosas; «Seguir usando Stone» la oculta y la conversión sigue con una notificación (Pausar).
+  Tus archivos originales nunca se tocan. Las canciones nuevas se convierten solas al abrir Stone.
+- **Ajustes › Biblioteca › Carpeta de destino**, entre «Escanear todo el dispositivo» y «Eliminado recientemente»:
+  cambiar carpeta o calidad, ver el progreso y «Convertir lo que falta».
+- MCP: `library_motor_status`, `library_motor_convert` y `library_motor_pause`.
+- Todavía reproduce Media3; se va en las fases 2 (audio) y 3 (video).
+
 # Stone Kotlin 1.8.3
 
 - «Pon New Americana» en Arka vuelve a funcionar: Stone tiene ahora la herramienta `player_play_by_title`, que busca la

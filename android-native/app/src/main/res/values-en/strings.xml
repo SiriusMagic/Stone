@@ -458,4 +458,43 @@
     <string name="hub_ipc_no_arka">Install Arka (Gateway Hub) to connect Stone.</string>
     <string name="hub_ipc_status_on">Connected over IPC</string>
     <string name="hub_ipc_status_off">Off</string>
+
+    <!-- Motor: carpeta de destino y conversión -->
+    <string name="motor_folder">Destination folder</string>
+    <string name="motor_channel">Engine conversion</string>
+    <string name="motor_converting_count">Song %1$d of %2$d</string>
+    <string name="motor_pause">Pause</string>
+    <string name="motor_indexing">Indexing…</string>
+    <string name="motor_loading_title">Running your music through the engine</string>
+    <string name="motor_keep_using">Keep using Stone</string>
+    <string name="motor_done_title">Your music is in the engine!</string>
+    <string name="motor_failed_title">The conversion stopped</string>
+    <string name="motor_done_summary">Converted: %1$d · With problems: %2$d</string>
+    <string name="motor_done_button">Done</string>
+    <string name="motor_setup_title">Choose where your music will live</string>
+    <string name="motor_setup_hint">Stone will convert your songs to its own format (.mpt4) in the folder you choose. Your original files are never touched.</string>
+    <string name="motor_pick_folder">Choose destination folder</string>
+    <string name="motor_start">Start</string>
+    <string name="motor_quality_cinema">Cinema</string>
+    <string name="motor_quality_cinema_hint">Lossless: sounds exactly like the original</string>
+    <string name="motor_quality_balanced">Balanced</string>
+    <string name="motor_quality_balanced_hint">Smaller and hard to tell apart</string>
+    <string name="motor_quality_eco">Eco</string>
+    <string name="motor_quality_eco_hint">Mono: the smallest and lightest</string>
+    <string name="motor_settings_hint">Your music converted by Stone\'s engine lives here. New songs are converted when you open the app.</string>
+    <string name="motor_no_folder">Not chosen</string>
+    <string name="motor_change_folder">Change folder</string>
+    <string name="motor_quality">Quality</string>
+    <string name="motor_quality_change_hint">Applies to songs converted from now on.</string>
+    <string name="motor_convert_pending">Convert what\'s missing</string>
+    <string-array name="motor_phrases">
+        <item>Tuning the strings…</item>
+        <item>Spinning the record through the engine…</item>
+        <item>Counting quavers…</item>
+        <item>Dusting off the vinyl…</item>
+        <item>Waking up the bassist…</item>
+        <item>Sorting the sheet music…</item>
+        <item>Warming up the speakers…</item>
+        <item>Polishing every note…</item>
+    </string-array>
 </resources>

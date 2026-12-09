@@ -556,4 +556,43 @@
     <string name="hub_ipc_no_arka">Installa Arka (Gateway Hub) per collegare Stone.</string>
     <string name="hub_ipc_status_on">Connesso tramite IPC</string>
     <string name="hub_ipc_status_off">Disattivata</string>
+
+    <!-- Motor: carpeta de destino y conversión -->
+    <string name="motor_folder">Cartella di destinazione</string>
+    <string name="motor_channel">Conversione al motore</string>
+    <string name="motor_converting_count">Brano %1$d di %2$d</string>
+    <string name="motor_pause">Pausa</string>
+    <string name="motor_indexing">Indicizzazione…</string>
+    <string name="motor_loading_title">La tua musica passa nel motore</string>
+    <string name="motor_keep_using">Continua a usare Stone</string>
+    <string name="motor_done_title">La tua musica è nel motore!</string>
+    <string name="motor_failed_title">La conversione si è fermata</string>
+    <string name="motor_done_summary">Convertiti: %1$d · Con problemi: %2$d</string>
+    <string name="motor_done_button">Fatto</string>
+    <string name="motor_setup_title">Scegli dove vivrà la tua musica</string>
+    <string name="motor_setup_hint">Stone convertirà i tuoi brani nel suo formato (.mpt4) nella cartella che scegli. I file originali non vengono toccati.</string>
+    <string name="motor_pick_folder">Scegli la cartella di destinazione</string>
+    <string name="motor_start">Inizia</string>
+    <string name="motor_quality_cinema">Cinema</string>
+    <string name="motor_quality_cinema_hint">Senza perdita: identico all’originale</string>
+    <string name="motor_quality_balanced">Bilanciata</string>
+    <string name="motor_quality_balanced_hint">Occupa meno e quasi non si nota</string>
+    <string name="motor_quality_eco">Eco</string>
+    <string name="motor_quality_eco_hint">Mono: la più leggera e parsimoniosa</string>
+    <string name="motor_settings_hint">Qui vive la tua musica convertita dal motore di Stone. I nuovi brani si convertono all’apertura.</string>
+    <string name="motor_no_folder">Non scelta</string>
+    <string name="motor_change_folder">Cambia cartella</string>
+    <string name="motor_quality">Qualità</string>
+    <string name="motor_quality_change_hint">Vale per i brani convertiti da ora in poi.</string>
+    <string name="motor_convert_pending">Converti ciò che manca</string>
+    <string-array name="motor_phrases">
+        <item>Accordiamo le corde…</item>
+        <item>Il disco passa nel motore…</item>
+        <item>Contiamo le crome…</item>
+        <item>Spolveriamo i vinili…</item>
+        <item>Svegliamo il bassista…</item>
+        <item>Riordiniamo gli spartiti…</item>
+        <item>Scaldiamo le casse…</item>
+        <item>Lucidiamo ogni nota…</item>
+    </string-array>
 </resources>

@@ -95,6 +95,15 @@ class StoneSettingsStore(context: Context) {
         value.takeIf { it in setOf("grid", "list", "compact") } ?: "grid")
     fun setDeviceScan(value: Boolean) = db.setSetting("deviceScan", value.toString())
     fun setAutoRescan(value: Boolean) = db.setSetting("autoRescan", value.toString())
+    /** Carpeta de destino del motor (`content://` de un árbol SAF), o vacío si aún no se eligió. */
+    fun motorFolder() = db.setting("motorFolder", "")
+    fun setMotorFolder(uri: String) = db.setSetting("motorFolder", uri)
+    /** Calidad de conversión: 0 Cine (sin pérdida), 1 Equilibrada, 2 Eco. */
+    fun motorQuality() = db.setting("motorQuality", "0").toIntOrNull()?.coerceIn(0, 2) ?: 0
+    fun setMotorQuality(value: Int) = db.setSetting("motorQuality", value.coerceIn(0, 2).toString())
+    /** Huella de la biblioteca en la última conversión completa (`MotorSync.signature`). */
+    fun motorSignature() = db.setting("motorSignature", "")
+    fun setMotorSignature(value: String) = db.setSetting("motorSignature", value)
     /** True once Stone asked for the media permission on first launch. */
     fun onboardingDone() = db.setting("onboardingDone", "false").toBoolean()
     fun setOnboardingDone() = db.setSetting("onboardingDone", "true")

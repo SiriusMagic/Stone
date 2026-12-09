@@ -160,6 +160,21 @@ class McpTest {
         assertTrue(tool("player_play_by_title", JSONObject().put("titulo", "  ")).getBoolean("isError"))
     }
 
+    /** El motor Rust: lista, una llamada correcta, argumentos malos y «no encontrado» (sin carpeta de destino). */
+    @Test fun motorTools() {
+        val names = rpc("tools/list").getJSONObject("result").getJSONArray("tools")
+            .let { t -> (0 until t.length()).map { t.getJSONObject(it).getString("name") } }
+        assertTrue(names.containsAll(listOf("library_motor_status", "library_motor_convert", "library_motor_pause")))
+        val status = tool("library_motor_status")
+        assertFalse(status.getBoolean("isError"))
+        val body = status.getJSONObject("structuredContent")
+        assertEquals("idle", body.getString("phase")); assertEquals("cinema", body.getString("quality"))
+        assertTrue(body.isNull("folder"))
+        assertEquals("INVALID_PARAM", code(tool("library_motor_status", JSONObject().put("bogus", 1))))
+        assertEquals("NOT_FOUND", code(tool("library_motor_convert")))
+        assertEquals("Nothing was converting", tool("library_motor_pause").getJSONObject("structuredContent").getString("message"))
+    }
+
     @Test fun badArgumentsAreToolErrorsWithACode() {
         assertTrue(tool("player_set_speed", JSONObject().put("speed", 9)).getBoolean("isError"))
         assertEquals("INVALID_PARAM", code(tool("player_seek")))

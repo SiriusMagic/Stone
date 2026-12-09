@@ -13,7 +13,11 @@ android {
         targetSdk = 35
         versionCode = 76
         versionName = "1.8.3"
+        // Solo las arquitecturas para las que se compila el núcleo Rust (motor/).
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
+    ndkVersion = "29.0.13113456"
+    sourceSets["main"].jniLibs.srcDir(layout.buildDirectory.dir("motor/jniLibs"))
     buildFeatures {
         compose = true
         buildConfig = true
@@ -42,7 +46,7 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "false")
         }
         create("preview") {
@@ -77,3 +81,27 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21) } }
+
+// Núcleo Rust (android-native/motor): `cargo ndk` deja libstone_motor.so en build/motor/jniLibs/<abi>/.
+// Necesita `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android` y `cargo install cargo-ndk`.
+val motorDir = rootProject.file("motor")
+val motorOut = layout.buildDirectory.dir("motor/jniLibs")
+val buildMotor by tasks.registering(Exec::class) {
+    description = "Compila el núcleo Rust para Android."
+    workingDir = motorDir
+    inputs.dir(motorDir.resolve("src")); inputs.files(motorDir.resolve("Cargo.toml"), motorDir.resolve("Cargo.lock"))
+    outputs.dir(motorOut)
+    doFirst { environment("ANDROID_NDK_HOME", android.ndkDirectory.absolutePath) }
+    commandLine("cargo", "ndk", "-t", "arm64-v8a", "-t", "armeabi-v7a", "-t", "x86_64", "-P", "26",
+        "-o", motorOut.get().asFile.absolutePath, "build", "--release", "--locked")
+    // cargo-ndk copia también la .so del crate del códec; Stone solo carga libstone_motor.so.
+    doLast { motorOut.get().asFile.walk().filter { it.isFile && it.name != "libstone_motor.so" }.forEach { it.delete() } }
+}
+val testMotor by tasks.registering(Exec::class) {
+    description = "Pruebas del núcleo Rust."
+    workingDir = motorDir
+    commandLine("cargo", "test", "--release", "--locked")
+}
+tasks.named("preBuild") { dependsOn(buildMotor) }
+tasks.matching { it.name == "testDebugUnitTest" }.configureEach { dependsOn(testMotor) }
+
