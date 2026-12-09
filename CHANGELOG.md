@@ -1,4 +1,4 @@
-# Sin publicar
+# Stone Kotlin 1.8.6
 
 - **Video en el motor de Stone (fase 3).** Los videos MP4, MOV y 3GP ya los lee el motor en Rust y los decodifica el
   hardware del teléfono, pintando directo en pantalla, con la imagen sincronizada con lo que se oye (también con
