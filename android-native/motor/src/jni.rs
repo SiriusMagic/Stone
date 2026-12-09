@@ -209,6 +209,8 @@ struct Player {
     engine: Arc<Engine>,
     output: Output,
     decoder: Option<std::thread::JoinHandle<()>>,
+    /// Video de la canción actual (fase 3), si es un video.
+    video: Option<crate::video::Video>,
 }
 
 fn player<'a>(handle: jlong) -> Option<&'a mut Player> {
@@ -233,7 +235,7 @@ fn open_pcm(env: &mut JNIEnv, fd: jint, kind: jint, extension: &JString) -> Opti
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerCreate(_: JNIEnv, _: JClass) -> jlong {
     let engine = Engine::new();
     let decoder = Some(engine.spawn_decoder());
-    Box::into_raw(Box::new(Player { engine, output: Output::new(), decoder })) as jlong
+    Box::into_raw(Box::new(Player { engine, output: Output::new(), decoder, video: None })) as jlong
 }
 
 #[no_mangle]
@@ -243,6 +245,7 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
     }
     // SAFETY: ver `player`; tras esto Kotlin olvida el número.
     let mut p = unsafe { Box::from_raw(handle as *mut Player) };
+    p.video = None;
     p.output.close();
     p.engine.shutdown();
     if let Some(t) = p.decoder.take() {
@@ -257,8 +260,76 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 ) -> jboolean {
     let Some(p) = player(handle) else { return JNI_FALSE };
     let Some(pcm) = open_pcm(&mut env, fd, kind, &extension) else { return JNI_FALSE };
+    p.video = None; // otra canción: el video anterior se apaga (Kotlin abre el nuevo con playerVideoOpen)
     p.engine.load(id, pcm, start_ms.max(0) as u64);
     JNI_TRUE
+}
+
+/// Carga `durationMs` de silencio como canción `id`: el reloj de un video sin sonido.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerLoadSilence(
+    _: JNIEnv, _: JClass, handle: jlong, id: jlong, duration_ms: jlong, start_ms: jlong,
+) -> jboolean {
+    let Some(p) = player(handle) else { return JNI_FALSE };
+    p.video = None;
+    p.engine.load(id, Box::new(crate::player::Silence::new(duration_ms.max(1) as u64)), start_ms.max(0) as u64);
+    JNI_TRUE
+}
+
+/// Qué es este video y si el motor puede ponerlo: JSON `{"ok":true,"mime","width","height","rotation",
+/// "durationMs","hasAudio"}` (ancho y alto ya girados) o `{"ok":false,"error":"…"}`.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_videoProbe(mut env: JNIEnv, _: JClass, fd: jint) -> jstring {
+    let Some(mut f) = file(fd) else { return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#) };
+    let json = crate::guard(serde_json::json!({ "ok": false, "error": "MP4 dañado" }), || match crate::mp4::probe(&mut f) {
+        Ok(info) if !crate::video::can_decode(info.video.mime) => serde_json::json!({
+            "ok": false, "error": format!("este teléfono no decodifica {}", info.video.mime)
+        }),
+        Ok(info) => {
+            let (w, h) = info.video.display_size();
+            serde_json::json!({
+                "ok": true, "mime": info.video.mime, "width": w, "height": h, "rotation": info.video.rotation,
+                "durationMs": info.duration_ms, "hasAudio": info.has_audio
+            })
+        }
+        Err(e) => serde_json::json!({ "ok": false, "error": e.to_string() }),
+    });
+    to_java(&mut env, &json.to_string())
+}
+
+/// Abre el video de la canción `id` (ya cargada con `playerLoad`/`playerLoadSilence`) desde `startMs`.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerVideoOpen(
+    _: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, start_ms: jlong,
+) -> jboolean {
+    let Some(p) = player(handle) else { return JNI_FALSE };
+    let Some(mut f) = file(fd) else { return JNI_FALSE };
+    let Some(info) = crate::guard(None, || crate::mp4::probe(&mut f).ok()) else { return JNI_FALSE };
+    p.video = Some(crate::video::Video::start(f, info, Arc::clone(&p.engine), id, start_ms.max(0) as u64));
+    JNI_TRUE
+}
+
+/// Superficie donde pintar el video (`android.view.Surface`), o null si la pantalla se fue.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerVideoSurface(
+    env: JNIEnv, _: JClass, handle: jlong, surface: JObject,
+) {
+    let Some(p) = player(handle) else { return };
+    let Some(video) = p.video.as_ref() else { return };
+    let window = if surface.is_null() {
+        None
+    } else {
+        // SAFETY: `surface` es un android.view.Surface vivo durante esta llamada; ANativeWindow toma su referencia.
+        unsafe { ndk::native_window::NativeWindow::from_surface(env.get_raw() as *mut _, surface.as_raw() as _) }
+    };
+    video.set_surface(window);
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerVideoClose(_: JNIEnv, _: JClass, handle: jlong) {
+    if let Some(p) = player(handle) {
+        p.video = None;
+    }
 }
 
 /// La que sonará después, sin silencio entre ambas si comparten formato.
@@ -301,6 +372,9 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerSeek(_: JNIEnv, _: JClass, handle: jlong, ms: jlong) {
     if let Some(p) = player(handle) {
         p.engine.seek(ms.max(0) as u64);
+        if let Some(v) = p.video.as_ref() {
+            v.seek(ms.max(0) as u64);
+        }
     }
 }
 
@@ -314,6 +388,7 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerStop(_: JNIEnv, _: JClass, handle: jlong) {
     if let Some(p) = player(handle) {
+        p.video = None;
         p.engine.stop();
         p.output.pause();
     }
@@ -327,6 +402,7 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
     let s = p.engine.snapshot();
     if s.playing {
         let _ = p.output.start(&p.engine);
+        p.output.measure_latency(&p.engine);
     }
     let values = [s.track, s.position_ms as jlong, s.duration_ms as jlong, s.playing as jlong, s.buffering as jlong,
         s.ended as jlong, s.advanced as jlong];

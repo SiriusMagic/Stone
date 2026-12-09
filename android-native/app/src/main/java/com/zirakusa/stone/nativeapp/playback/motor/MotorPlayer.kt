@@ -4,6 +4,7 @@ import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
+import android.view.Surface
 import androidx.annotation.OptIn
 import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
@@ -11,6 +12,7 @@ import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.SimpleBasePlayer
+import androidx.media3.common.VideoSize
 import androidx.media3.common.util.UnstableApi
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
@@ -22,9 +24,10 @@ import java.util.concurrent.ScheduledFuture
 import java.util.concurrent.TimeUnit
 
 /**
- * El reproductor de música de Stone: la sesión de Android y la interfaz lo ven como cualquier `Player`, pero el
- * sonido lo decodifica, procesa y entrega el motor Rust ([MotorNative]); ExoPlayer ya no toca la música.
- * Las colas de video siguen en ExoPlayer hasta la fase 3 (`docs/MOTOR-RUST.md`).
+ * El reproductor de Stone: la sesión de Android y la interfaz lo ven como cualquier `Player`, pero el sonido lo
+ * decodifica, procesa y entrega el motor Rust ([MotorNative]); ExoPlayer ya no toca la música.
+ * Video (fase 3): los MP4 los lee Rust y los decodifica el hardware del teléfono, sincronizados con el sonido.
+ * Si un video no se puede (otro contenedor, códec o sonido), [onUnsupported] lo pasa al reproductor anterior.
  *
  * Hilos: el estado de la cola vive en el hilo principal; todas las llamadas a Rust van por un único hilo propio
  * ([worker]), que también pregunta el estado del motor cada [POLL_MS].
@@ -67,6 +70,16 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
     private var pendingPositionMs = 0L
     private var pending = false
     private var autoTransition = false
+    /** Tamaño del video que suena (ya girado); desconocido si es música. */
+    private var videoSize = VideoSize.UNKNOWN
+    /** Superficie donde pinta el video (la manda la pantalla por la sesión). */
+    private var surface: Surface? = null
+
+    /**
+     * Un video que el motor no puede poner: el servicio pasa la cola al reproductor anterior, desde el mismo punto.
+     * Recibe la cola, el índice, la posición, si sonaba y el motivo.
+     */
+    var onUnsupported: ((List<MediaItem>, Int, Long, Boolean, String) -> Unit)? = null
 
     init {
         worker.execute { handle = MotorNative.playerCreate(); MotorEffects.apply(handle) }
@@ -74,7 +87,7 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
     }
 
     private val commands = Player.Commands.Builder().addAllCommands().removeAll(
-        Player.COMMAND_SET_SPEED_AND_PITCH, Player.COMMAND_SET_VIDEO_SURFACE, Player.COMMAND_SET_TRACK_SELECTION_PARAMETERS,
+        Player.COMMAND_SET_SPEED_AND_PITCH, Player.COMMAND_SET_TRACK_SELECTION_PARAMETERS,
         Player.COMMAND_SET_DEVICE_VOLUME, Player.COMMAND_SET_DEVICE_VOLUME_WITH_FLAGS,
         Player.COMMAND_ADJUST_DEVICE_VOLUME, Player.COMMAND_ADJUST_DEVICE_VOLUME_WITH_FLAGS,
         Player.COMMAND_SET_AUDIO_ATTRIBUTES, Player.COMMAND_GET_TEXT, Player.COMMAND_SET_PLAYLIST_METADATA,
@@ -98,6 +111,7 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
             .setCurrentMediaItemIndex(if (items.isEmpty()) C.INDEX_UNSET else index)
             .setContentPositionMs { position(known) }
             .setPlayerError(error)
+            .setVideoSize(videoSize)
         if (autoTransition) {
             autoTransition = false
             builder.setPositionDiscontinuity(Player.DISCONTINUITY_REASON_AUTO_TRANSITION, 0)
@@ -157,6 +171,21 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
         if (MotorEffects.player === this) MotorEffects.player = null
         worker.execute { MotorNative.playerRelease(handle); handle = 0 }
         worker.shutdown()
+        return Futures.immediateVoidFuture()
+    }
+
+    override fun handleSetVideoOutput(videoOutput: Any): ListenableFuture<*> {
+        surface = MotorVideo.surfaceOf(videoOutput)
+        val s = surface
+        worker.execute { MotorNative.playerVideoSurface(handle, s) }
+        return Futures.immediateVoidFuture()
+    }
+
+    override fun handleClearVideoOutput(videoOutput: Any?): ListenableFuture<*> {
+        if (videoOutput == null || MotorVideo.surfaceOf(videoOutput) == surface) {
+            surface = null
+            worker.execute { MotorNative.playerVideoSurface(handle, null) }
+        }
         return Futures.immediateVoidFuture()
     }
 
@@ -252,20 +281,51 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
         val done = SettableFuture.create<Unit>()
         val uri = item.media.localConfiguration?.uri?.toString() ?: item.media.mediaId
         val play = playWhenReady
+        val video = MotorRouting.isVideo(item.media)
+        val screen = surface
         worker.execute {
-            val source = library.open(uri)
-            val ok = source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, source.extension, startMs)
+            var size = VideoSize.UNKNOWN
+            var problem = ""
+            val ok = if (video) {
+                val probe = library.original(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it)) }
+                    ?: MotorVideo.Probe(false, error = "no se pudo abrir")
+                problem = probe.error
+                probe.ok && run {
+                    val audio = if (probe.hasAudio) library.original(uri)?.let {
+                        MotorNative.playerLoad(handle, id, it, MotorNative.KIND_ORIGINAL, "mp4", startMs) } == true
+                        else MotorNative.playerLoadSilence(handle, id, probe.durationMs, startMs)
+                    if (!audio) problem = "el sonido de este video no lo lee el motor"
+                    audio && library.original(uri)?.let { MotorNative.playerVideoOpen(handle, id, it, startMs) } == true
+                }.also { opened ->
+                    if (opened) { size = VideoSize(probe.width, probe.height); screen?.let { MotorNative.playerVideoSurface(handle, it) } }
+                }
+            } else {
+                val source = library.open(uri)
+                source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, source.extension, startMs)
+            }
             if (ok) { prepareNextOnWorker(); if (play) MotorNative.playerPlay(handle) }
             main.post {
                 if (loaded === item) {
+                    videoSize = size
                     if (ok) { playbackState = Player.STATE_READY; error = null; startPolling() }
-                    else fail("No se pudo abrir «${item.media.mediaMetadata.title ?: uri}»")
+                    else if (video && onUnsupported != null) handOver(startMs, play, problem)
+                    else fail("No se pudo abrir «${item.media.mediaMetadata.title ?: uri}»" +
+                        if (problem.isNotEmpty()) ": $problem" else "")
                     invalidateState()
                 }
                 done.set(Unit)
             }
         }
         return done
+    }
+
+    /** Pasa la cola al reproductor anterior (video que el motor no puede poner), desde el mismo punto. */
+    private fun handOver(positionMs: Long, play: Boolean, reason: String) {
+        val queue = items.map { it.media }
+        val at = index
+        stopEngine()
+        items = emptyList(); index = 0; playbackState = Player.STATE_IDLE; videoSize = VideoSize.UNKNOWN
+        onUnsupported?.invoke(queue, at, positionMs, play, reason)
     }
 
     /** Siguiente según repetir y aleatorio (hilo principal). */
@@ -285,6 +345,8 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
         val (id, uri) = mainSync {
             if (tracks[nextId] !== loaded) tracks.remove(nextId)
             val next = nextIndex()?.let { items[it] } ?: return@mainSync null
+            // Videos: sin encadenar en el motor; cada uno abre su propio decodificador al llegar.
+            if (MotorRouting.isVideo(next.media) || loaded?.let { MotorRouting.isVideo(it.media) } == true) return@mainSync null
             val id = ++counter
             tracks[id] = next
             nextId = id

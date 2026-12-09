@@ -44,6 +44,27 @@ impl Output {
     pub fn close(&mut self) {
         self.stream = None;
     }
+
+    /// Mide cuánto tarda en oírse lo entregado (marcas de tiempo de AAudio) y se lo dice al motor, para que el
+    /// video espere al sonido (con Bluetooth, cientos de milisegundos).
+    pub fn measure_latency(&self, engine: &Engine) {
+        let Some(s) = &self.stream else { return };
+        let Ok(ts) = s.timestamp(ndk::audio::Clockid::Monotonic) else { return };
+        let rate = s.sample_rate().max(1) as i64;
+        // SAFETY: clock_gettime solo escribe en `now`.
+        let mut now = libc::timespec { tv_sec: 0, tv_nsec: 0 };
+        if unsafe { libc::clock_gettime(libc::CLOCK_MONOTONIC, &mut now) } != 0 {
+            return;
+        }
+        // En ARM de 32 bits son i32; en 64 bits, i64: la conversión hace falta solo en unos.
+        #[allow(clippy::useless_conversion)]
+        let now_ns = i64::from(now.tv_sec) * 1_000_000_000 + i64::from(now.tv_nsec);
+        let presented_now = ts.frame_position + (now_ns - ts.time_nanoseconds).max(0) * rate / 1_000_000_000;
+        let pending = s.frames_written() - presented_now;
+        if pending >= 0 {
+            engine.set_latency_us(pending * 1_000_000 / rate);
+        }
+    }
 }
 
 fn open(engine: &Arc<Engine>, (rate, channels): (u32, u8), lost: Arc<AtomicBool>) -> Result<AudioStream, String> {

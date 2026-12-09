@@ -1,5 +1,10 @@
 # Sin publicar
 
+- **Video en el motor de Stone (fase 3).** Los videos MP4, MOV y 3GP ya los lee el motor en Rust y los decodifica el
+  hardware del teléfono, pintando directo en pantalla, con la imagen sincronizada con lo que se oye (también con
+  auriculares Bluetooth, midiendo su retraso). Los videos girados del móvil se ven derechos. MKV, WebM y AVI, o un
+  MP4 que el motor no pueda abrir, siguen con el reproductor anterior sin cortar.
+- **Arreglado:** las canciones M4A con el índice al final del archivo no se podían leer ni convertir con el motor.
 - **La conversión siempre a la vista.** Fuera de la pantalla de carga aparece arriba una tarjeta con barra de progreso:
   «Convirtiendo 12 de 340 · 3 %» y la canción de ahora, con un icono que gira solo mientras de verdad avanza. Si no
   avanza en 90 s lo dice («Sin avance desde hace…»), y también si está en pausa («Continuar») o si se detuvo, con el

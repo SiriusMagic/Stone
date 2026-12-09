@@ -8,7 +8,7 @@
 
 use std::collections::VecDeque;
 use std::fs::File;
-use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicI64, Ordering};
 use std::sync::{Arc, Condvar, Mutex};
 
 use crate::convert::Mpt4Reader;
@@ -49,6 +49,36 @@ impl Pcm for Original {
     // Un fallo dentro de symphonia (archivo dañado) termina la canción en vez de cerrar Stone.
     fn next(&mut self) -> Option<Vec<i16>> { crate::guard(None, || self.0.next_chunk().ok().flatten().map(|c| c.to_vec())) }
     fn seek(&mut self, ms: u64) -> u64 { crate::guard(0, || self.0.seek_ms(ms).unwrap_or(0)) }
+}
+
+/// Silencio de una duración dada: el reloj de un video sin sonido.
+pub struct Silence {
+    rate: u32,
+    total: u64,
+    pos: u64,
+}
+
+impl Silence {
+    pub fn new(duration_ms: u64) -> Silence {
+        let rate = 48_000;
+        Silence { rate, total: duration_ms * rate as u64 / 1000, pos: 0 }
+    }
+}
+
+impl Pcm for Silence {
+    fn sample_rate(&self) -> u32 { self.rate }
+    fn channels(&self) -> u8 { 2 }
+    fn duration_ms(&self) -> u64 { self.total * 1000 / self.rate as u64 }
+    fn next(&mut self) -> Option<Vec<i16>> {
+        let n = 4096.min(self.total - self.pos);
+        if n == 0 { return None; }
+        self.pos += n;
+        Some(vec![0; n as usize * 2])
+    }
+    fn seek(&mut self, ms: u64) -> u64 {
+        self.pos = (ms * self.rate as u64 / 1000).min(self.total);
+        self.pos * 1000 / self.rate as u64
+    }
 }
 
 /// Lo que Kotlin necesita saber del reproductor.
@@ -107,6 +137,26 @@ pub struct Engine {
     decoders: Mutex<Decoders>,
     wake: Condvar,
     quit: AtomicBool,
+    clock: Clock,
+}
+
+/// Reloj del sonido para el video, sin cerrojos: el hilo de AAudio lo escribe y el del video lo lee.
+struct Clock {
+    epoch: std::time::Instant,
+    /// Canción que suena y su posición (µs) al terminar la última entrega a AAudio.
+    track: AtomicI64,
+    position_us: AtomicI64,
+    /// Instante (ns desde `epoch`) de esa entrega, y si el sonido avanza.
+    at_ns: AtomicI64,
+    running: AtomicBool,
+    /// Retraso de la salida (µs): lo entregado tarda esto en oírse (Bluetooth: cientos de ms).
+    latency_us: AtomicI64,
+}
+
+impl Clock {
+    fn now_ns(&self) -> i64 {
+        self.epoch.elapsed().as_nanos() as i64
+    }
 }
 
 impl Engine {
@@ -127,7 +177,54 @@ impl Engine {
             decoders: Mutex::new(Decoders { current: None, next: None, next_started: false }),
             wake: Condvar::new(),
             quit: AtomicBool::new(false),
+            clock: Clock {
+                epoch: std::time::Instant::now(),
+                track: AtomicI64::new(-1),
+                position_us: AtomicI64::new(0),
+                at_ns: AtomicI64::new(0),
+                running: AtomicBool::new(false),
+                latency_us: AtomicI64::new(0),
+            },
         })
+    }
+
+    /// Lo que se oye ahora de la canción `track`, en µs; `None` si suena otra (o nada). Lo usa el video.
+    pub fn clock_us(&self, track: i64) -> Option<i64> {
+        let c = &self.clock;
+        if c.track.load(Ordering::Acquire) != track {
+            return None;
+        }
+        let pos = c.position_us.load(Ordering::Acquire);
+        if !c.running.load(Ordering::Acquire) {
+            return Some(pos);
+        }
+        // Entre dos entregas el sonido sigue avanzando (como mucho un cuarto de segundo sin noticias).
+        let since = ((c.now_ns() - c.at_ns.load(Ordering::Acquire)) / 1000).clamp(0, 250_000);
+        Some((pos + since - c.latency_us.load(Ordering::Acquire)).max(0))
+    }
+
+    /// Retraso medido de la salida de sonido (lo calcula `output` con las marcas de tiempo de AAudio).
+    pub fn set_latency_us(&self, us: i64) {
+        self.clock.latency_us.store(us.clamp(0, 1_000_000), Ordering::Release);
+    }
+
+    /// Nanosegundos del reloj del motor (el mismo que usa [`Engine::clock_us`]).
+    pub fn now_ns(&self) -> i64 {
+        self.clock.now_ns()
+    }
+
+    fn publish_clock(&self, i: &Inner, played: bool) {
+        let c = &self.clock;
+        match i.segments.front() {
+            Some(s) => {
+                let us = (s.start_frame + s.played_frames) as i64 * 1_000_000 / i.rate.max(1) as i64;
+                c.track.store(s.id, Ordering::Release);
+                c.position_us.store(us, Ordering::Release);
+            }
+            None => c.track.store(-1, Ordering::Release),
+        }
+        c.at_ns.store(c.now_ns(), Ordering::Release);
+        c.running.store(played && i.playing, Ordering::Release);
     }
 
     /// Carga una canción y la deja lista desde `start_ms` (sin empezar a sonar). Devuelve su formato:
@@ -154,6 +251,7 @@ impl Engine {
         i.fx.set_rate(rate);
         i.ended = false;
         i.gain = 0.0;
+        self.publish_clock(&i, false);
         drop(i);
         drop(d);
         self.wake.notify_all();
@@ -223,6 +321,7 @@ impl Engine {
         i.segments.push_back(Segment { id, start_frame: at * rate / 1000, played_frames: 0, queued: 0, decoded_all: false, duration_ms });
         i.ended = false;
         i.gain = 0.0;
+        self.publish_clock(&i, false);
         drop(i);
         drop(d);
         self.wake.notify_all();
@@ -364,6 +463,7 @@ impl Engine {
         }
         out[written * ch..].fill(0);
         i.fx.process(&mut out[..written * ch], ch);
+        self.publish_clock(&i, written > 0);
         drop(i);
         if advanced || written > 0 {
             self.wake.notify_all();
@@ -541,5 +641,33 @@ mod tests {
         assert_eq!(&out[2 * 300..2 * 400], &pcm[2 * 300..2 * 400]);
         play_frames(&e, 1); // la salida vuelve a pedir y ve que no queda nada
         assert!(e.snapshot().ended);
+    }
+
+    #[test]
+    fn clock_follows_what_is_heard_for_the_video() {
+        let e = Engine::new();
+        e.load(4, fake(3000, 100), 1000);
+        assert_eq!(e.clock_us(4), Some(1_000_000), "tras cargar, el reloj está donde empieza");
+        assert_eq!(e.clock_us(5), None, "otra canción: el video espera");
+        e.seek(2000);
+        assert_eq!(e.clock_us(4), Some(2_000_000), "un salto en pausa mueve el reloj");
+        fill(&e);
+        e.play();
+        play_frames(&e, 500);
+        let heard = e.clock_us(4).unwrap();
+        assert!((2_500_000..2_760_000).contains(&heard), "{heard}");
+        e.set_latency_us(200_000);
+        let later = e.clock_us(4).unwrap();
+        assert!(later < heard, "con retraso de salida, el video espera a que se oiga");
+    }
+
+    #[test]
+    fn silence_is_a_clock_for_videos_without_sound() {
+        let mut s = Silence::new(1000);
+        assert_eq!((s.sample_rate(), s.channels(), s.duration_ms()), (48_000, 2, 1000));
+        let mut frames = 0;
+        while let Some(c) = s.next() { assert!(c.iter().all(|x| *x == 0)); frames += c.len() / 2; }
+        assert_eq!(frames, 48_000);
+        assert_eq!(s.seek(500), 500);
     }
 }

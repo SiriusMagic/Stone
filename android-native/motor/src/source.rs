@@ -69,7 +69,11 @@ fn map_err(e: SymError) -> SourceError {
 
 /// Abre un archivo. `extension` es una pista (sin punto); el contenido manda.
 pub fn open<R: Read + Seek + Send + Sync + 'static>(input: R, extension: &str) -> Result<Opened, SourceError> {
-    let mss = MediaSourceStream::new(Box::new(SeekableSource(input)), Default::default());
+    let mut input = input;
+    // El tamaño hace falta para MP4/M4A con el índice (`moov`) al final: sin él symphonia no puede saltar hasta allí.
+    let len = input.seek(std::io::SeekFrom::End(0)).ok();
+    input.seek(std::io::SeekFrom::Start(0)).map_err(|e| SourceError::Io(e.to_string()))?;
+    let mss = MediaSourceStream::new(Box::new(SeekableSource(input, len)), Default::default());
     let mut hint = Hint::new();
     if !extension.is_empty() {
         hint.with_extension(&extension.to_ascii_lowercase());
@@ -183,7 +187,7 @@ fn read_revision(rev: &MetadataRevision, tags: &mut Tags, cover: &mut Option<Vec
 }
 
 /// Adaptador para que symphonia lea de un archivo (o descriptor de Android) con búsqueda.
-struct SeekableSource<R>(R);
+struct SeekableSource<R>(R, Option<u64>);
 
 impl<R: Read> Read for SeekableSource<R> {
     fn read(&mut self, buf: &mut [u8]) -> std::io::Result<usize> {
@@ -202,6 +206,6 @@ impl<R: Read + Seek + Send + Sync> symphonia::core::io::MediaSource for Seekable
         true
     }
     fn byte_len(&self) -> Option<u64> {
-        None
+        self.1
     }
 }

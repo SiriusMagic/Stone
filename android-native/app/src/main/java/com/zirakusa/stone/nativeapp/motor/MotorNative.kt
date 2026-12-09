@@ -33,6 +33,17 @@ object MotorNative {
     @JvmStatic external fun catalogCompressible(handle: Long, quality: Int): String
     /** Anota la nueva calidad de una canción recomprimida; `false` si no está en el índice. */
     @JvmStatic external fun catalogRecompressed(handle: Long, source: String, quality: Int, channels: Int, bytes: Long): Boolean
+    // ── Video (fase 3): MP4 leído en Rust, decodificado por el hardware del teléfono, pintado en la superficie ──
+    /** `{"ok":true,"mime","width","height","rotation","durationMs","hasAudio"}` o `{"ok":false,"error"}`. */
+    @JvmStatic external fun videoProbe(fd: Int): String
+    /** Silencio de [durationMs] como canción [id]: el reloj de un video sin sonido. */
+    @JvmStatic external fun playerLoadSilence(handle: Long, id: Long, durationMs: Long, startMs: Long): Boolean
+    /** Video de la canción [id] ya cargada, desde [startMs]. */
+    @JvmStatic external fun playerVideoOpen(handle: Long, id: Long, fd: Int, startMs: Long): Boolean
+    /** Superficie donde pintar (`null`: ninguna; el sonido sigue). */
+    @JvmStatic external fun playerVideoSurface(handle: Long, surface: android.view.Surface?)
+    @JvmStatic external fun playerVideoClose(handle: Long)
+
     /** Vuelve a codificar un `.mpt4` en [quality]; mismo JSON que [convert] con `info` = `{quality,channels,bytes}`. */
     @JvmStatic external fun recompress(inFd: Int, outFd: Int, quality: Int, listener: Listener): String
 

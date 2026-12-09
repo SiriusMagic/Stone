@@ -11,6 +11,7 @@
 pub mod catalog;
 pub mod convert;
 pub mod dsp;
+pub mod mp4;
 pub mod player;
 pub mod source;
 
@@ -18,6 +19,8 @@ pub mod source;
 mod jni;
 #[cfg(target_os = "android")]
 mod output;
+#[cfg(target_os = "android")]
+mod video;
 
 /// Ejecuta `f` y, si falla por dentro (un archivo dañado que rompe al lector), devuelve `fallback` en vez de cerrar
 /// la app: el motor vive dentro del proceso de Stone.

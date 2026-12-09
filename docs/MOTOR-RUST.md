@@ -50,8 +50,22 @@ listo, ese será el formato de máxima calidad.
    ExoPlayer). `MotorLibrary` abre el `.mpt4` convertido o, si aún no existe, el original.
    Falta: velocidad, crossfade y modo Eco en Rust, y sustituir la sesión de Media3 por `android.media.session`.
    **Al terminar se quita Media3 del audio.**
-3. **Video en el motor.** Demultiplexar MP4/MKV en Rust, decodificar con `AMediaCodec`, pintar en `ANativeWindow`,
-   sincronizar con el reloj de audio de la fase 2. **Aquí desaparece Media3 del todo** (`media3-*` fuera de Gradle).
+3. **En curso — Video en el motor.** Hecho (paso 1, MP4 y familia: MP4, MOV, M4V, 3GP):
+   - `motor/src/mp4.rs`: lector MP4 propio, sin dependencias (pistas, tabla de muestras, listas de edición, giro de
+     `tkhd`, `avcC`/`hvcC`/`esds`, paso a Annex-B). Probado contra `ffprobe` con videos de `motor/tests/data`.
+     Códecs: H.264, H.265, VP9, AV1, MPEG-4 parte 2 y H.263 (lo que el teléfono sepa decodificar).
+   - `motor/src/video.rs`: un hilo por video; AMediaCodec decodifica y pinta directo en la superficie
+     (`ANativeWindow`, con `rotation-degrees`). Cada fotograma se muestra cuando el sonido que se oye llega a su
+     instante (`Engine::clock_us`, sin cerrojos), y el retraso real de la salida se mide con las marcas de tiempo
+     de AAudio (`Output::measure_latency`, importante con Bluetooth). Los atrasados se descartan.
+   - El sonido del video lo lee symphonia (AAC); sin pista de sonido, el reloj es silencio (`Silence`).
+   - Kotlin: `MotorPlayer` recibe la superficie por la sesión (`handleSetVideoOutput`) e informa el tamaño;
+     `MotorVideo` decide qué intenta el motor; `MotorRouting` manda al motor las colas de video MP4. Si un video
+     no se puede (MP4 fragmentado, códec sin decodificador, sonido AC3/Opus…), `onUnsupported` lo pasa a ExoPlayer
+     desde el mismo punto.
+   Falta: MKV/WebM (EBML en Rust), velocidad, subtítulos y elegir pista; luego la sesión con
+   `android.media.session`. **Al terminar desaparece Media3 del todo** (`media3-*` fuera de Gradle).
+   Sin herramienta MCP nueva: es el mismo «reproducir» de siempre (las herramientas de reproducción ya lo cubren).
 4. **Lo demás a Rust.** Búsqueda, etiquetas, letras y base de datos de la biblioteca.
 
 ## Compilar

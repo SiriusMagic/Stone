@@ -417,13 +417,22 @@ class StonePlaybackService : MediaSessionService() {
         if (diagnosticBoostDisabled) volumeBoost?.disableForDiagnostics()
         val openApp = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        motor = if (MotorNative.available) MotorPlayer(this).also {
-            it.addListener(StoneWidgetProvider.listener(applicationContext))
+        motor = if (MotorNative.available) MotorPlayer(this).also { engine ->
+            engine.addListener(StoneWidgetProvider.listener(applicationContext))
+            // Un video que el motor no puede poner sigue en ExoPlayer, desde el mismo punto y sin cortar.
+            engine.onUnsupported = { queue, index, positionMs, play, reason ->
+                logAudio("service.motor-handover($reason)", player = player)
+                session?.player = player
+                player.setMediaItems(queue, index, positionMs)
+                player.prepare()
+                player.playWhenReady = play
+                applyPlayerVolume()
+            }
         } else null
-        val routing = MotorRouting(player, { motor }) { chosen ->
+        val routing = MotorRouting(player, { motor }, { chosen ->
             applyPlayerVolume()
             logAudio("service.player-switched(${if (chosen === motor) "motor" else "exoplayer"})", player = chosen)
-        }
+        }, mimeOf = { item -> item.localConfiguration?.uri?.let { runCatching { contentResolver.getType(it) }.getOrNull() } })
         session = MediaSession.Builder(this, player).setSessionActivity(openApp).setCallback(routing).build()
         registerAudioDiagnostics()
         logAudio("service.media-session-created", includeSystemEffects = true, player = player)

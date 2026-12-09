@@ -20,7 +20,10 @@ serde_json = "1"
 [target.'cfg(target_os = "android")'.dependencies]
 jni = { version = "0.21", default-features = false }
 # Salida de sonido nativa (AAudio, Android 8+).
-ndk = { version = "0.9", default-features = false, features = ["audio", "api-level-26"] }
+# Video (fase 3): decodificadores de hardware (AMediaCodec) que pintan directo en la superficie (ANativeWindow).
+ndk = { version = "0.9", default-features = false, features = ["audio", "media", "nativewindow", "api-level-26"] }
+# Reloj CLOCK_MONOTONIC para comparar con las marcas de tiempo de AAudio (sincronizar video y sonido).
+libc = "0.2"
 
 [profile.release]
 opt-level = 3

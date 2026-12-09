@@ -40,6 +40,10 @@ class MotorLibrary(context: Context) {
         return Opened(fd.detachFd(), MotorNative.KIND_ORIGINAL, name.substringAfterLast('.', ""))
     }
 
+    /** Descriptor (`detachFd`) del archivo original, para el video: pasa a ser del motor. */
+    fun original(source: String): Int? =
+        runCatching { resolver.openFileDescriptor(source.toUri(), "r") }.getOrNull()?.detachFd()
+
     private fun refresh() {
         val folder = StoneSettingsStore(appContext).motorFolder()
         val state = LibraryConverter.state.value

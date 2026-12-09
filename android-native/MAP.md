@@ -51,7 +51,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/data/library/convert
 - `ConversionService.kt` (138) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
 - `LibraryConverter.kt` (223) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
-- `MotorLibrary.kt` (65) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
+- `MotorLibrary.kt` (69) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
 ## app/data/library/lyrics
@@ -235,11 +235,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (62) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (73) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
-- `StonePlaybackService.kt` (513) Sole owner of playback;
+- `StonePlaybackService.kt` (522) Sole owner of playback;
 - `StoneWidgetProvider.kt` (131) Home-screen player (4×2):
 - `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
@@ -265,8 +265,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/playback/motor
 - `MotorEffects.kt` (33) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que ExoPlayer hacía solo y ahora hace Stone:
-- `MotorPlayer.kt` (373) El reproductor de música de Stone:
-- `MotorRouting.kt` (60) Chooses the player for each new queue:
+- `MotorPlayer.kt` (435) El reproductor de Stone:
+- `MotorRouting.kt` (65) Chooses the player for each new queue:
+- `MotorVideo.kt` (43) Lo que [MotorPlayer] necesita para el video (fase 3):
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
