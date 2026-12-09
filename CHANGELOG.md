@@ -1,5 +1,10 @@
-# Sin publicar
+# Stone Kotlin 1.8.5
 
+- **Arreglado: Stone se cerraba al pulsar «Empezar» tras elegir la carpeta de destino, y luego no dejaba entrar.**
+  Un archivo de música dañado o un error al leer la carpeta cerraban toda la app, y al abrirla la conversión volvía a
+  empezar por la misma canción. Ahora el motor atrapa esos fallos (la canción cuenta como «con problemas» y sigue
+  sonando desde el original), la carpeta se lee dentro de la protección, y si Stone se cerrara igualmente en mitad de
+  una canción, esa se salta la próxima vez en vez de cerrarse otra vez.
 - **La música ya suena con el motor de Stone en Rust (fase 2).** Sale directo por AAudio, sin Media3: lee la versión
   convertida (`.mpt4`) y, si aún no está, el archivo original. Pasa a la siguiente canción sin silencio cuando tienen
   el mismo formato. El ecualizador y el refuerzo de volumen funcionan dentro del motor. Se pausa al quitar los

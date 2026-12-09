@@ -35,8 +35,8 @@ impl Pcm for Mpt4Reader<File> {
     fn sample_rate(&self) -> u32 { self.header.sample_rate }
     fn channels(&self) -> u8 { self.header.channels }
     fn duration_ms(&self) -> u64 { Mpt4Reader::duration_ms(self) }
-    fn next(&mut self) -> Option<Vec<i16>> { self.next_block().ok().flatten() }
-    fn seek(&mut self, ms: u64) -> u64 { self.seek_ms(ms) }
+    fn next(&mut self) -> Option<Vec<i16>> { crate::guard(None, || self.next_block().ok().flatten()) }
+    fn seek(&mut self, ms: u64) -> u64 { crate::guard(0, || self.seek_ms(ms)) }
 }
 
 /// Un original aún sin convertir (MP3, FLAC…), leído con symphonia.
@@ -46,8 +46,9 @@ impl Pcm for Original {
     fn sample_rate(&self) -> u32 { self.0.sample_rate }
     fn channels(&self) -> u8 { self.0.channels }
     fn duration_ms(&self) -> u64 { self.0.duration_ms.unwrap_or(0) }
-    fn next(&mut self) -> Option<Vec<i16>> { self.0.next_chunk().ok().flatten().map(|c| c.to_vec()) }
-    fn seek(&mut self, ms: u64) -> u64 { self.0.seek_ms(ms).unwrap_or(0) }
+    // Un fallo dentro de symphonia (archivo dañado) termina la canción en vez de cerrar Stone.
+    fn next(&mut self) -> Option<Vec<i16>> { crate::guard(None, || self.0.next_chunk().ok().flatten().map(|c| c.to_vec())) }
+    fn seek(&mut self, ms: u64) -> u64 { crate::guard(0, || self.0.seek_ms(ms).unwrap_or(0)) }
 }
 
 /// Lo que Kotlin necesita saber del reproductor.

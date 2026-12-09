@@ -111,10 +111,12 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_conve
     };
     let mut output = std::io::BufWriter::with_capacity(256 * 1024, output);
     let mut cover = None;
-    let result = convert::convert(input, &extension, &mut output, quality.clamp(0, 2) as u8, &mut cover, |ms| {
-        env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
-            .and_then(|v| v.z())
-            .unwrap_or(false)
+    let result = crate::guard(Err(convert::ConvertError::Read("el archivo está dañado".into())), || {
+        convert::convert(input, &extension, &mut output, quality.clamp(0, 2) as u8, &mut cover, |ms| {
+            env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
+                .and_then(|v| v.z())
+                .unwrap_or(false)
+        })
     });
     if let Some(bytes) = cover {
         if let Ok(array) = env.byte_array_from_slice(&bytes) {
@@ -173,10 +175,12 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_recom
     };
     let input = std::io::BufReader::with_capacity(256 * 1024, input);
     let mut output = std::io::BufWriter::with_capacity(256 * 1024, output);
-    let result = convert::recompress(input, &mut output, quality.clamp(0, 2) as u8, |ms| {
-        env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
-            .and_then(|v| v.z())
-            .unwrap_or(false)
+    let result = crate::guard(Err(convert::ConvertError::Read("el archivo está dañado".into())), || {
+        convert::recompress(input, &mut output, quality.clamp(0, 2) as u8, |ms| {
+            env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
+                .and_then(|v| v.z())
+                .unwrap_or(false)
+        })
     });
     if env.exception_check().unwrap_or(false) {
         let _ = env.exception_clear();
@@ -215,12 +219,14 @@ fn player<'a>(handle: jlong) -> Option<&'a mut Player> {
 /// `kind` 0 = `.mpt4` convertido, 1 = original sin convertir (MP3, FLAC…).
 fn open_pcm(env: &mut JNIEnv, fd: jint, kind: jint, extension: &JString) -> Option<Box<dyn Pcm>> {
     let file = file(fd)?;
-    if kind == 0 {
-        crate::convert::Mpt4Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
-    } else {
-        let ext = from_java(env, extension);
-        crate::source::open(file, &ext).ok().map(|o| Box::new(Original(o)) as Box<dyn Pcm>)
-    }
+    let ext = if kind == 0 { String::new() } else { from_java(env, extension) };
+    crate::guard(None, move || {
+        if kind == 0 {
+            crate::convert::Mpt4Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
+        } else {
+            crate::source::open(file, &ext).ok().map(|o| Box::new(Original(o)) as Box<dyn Pcm>)
+        }
+    })
 }
 
 #[no_mangle]

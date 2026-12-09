@@ -19,6 +19,7 @@ import com.zirakusa.stone.nativeapp.MainActivity
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.scan.LibraryRepository
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
+import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -32,14 +33,22 @@ import kotlinx.coroutines.launch
  * Android 15+ lo trata como «procesamiento de medios»; antes, como «sincronización de datos».
  */
 class ConversionService : Service() {
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    // Un error en la conversión nunca cierra Stone: se anota y el servicio se detiene.
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO + CoroutineExceptionHandler { _, e ->
+        LibraryConverter.publish(LibraryConverter.state.value.copy(phase = ConversionState.Phase.FAILED,
+            error = e.message.orEmpty()))
+        stopSelf()
+    })
     private var work: Job? = null
 
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         if (intent?.action == ACTION_CANCEL) { LibraryConverter.cancel(); return START_NOT_STICKY }
-        startForegroundCompat(notification(LibraryConverter.state.value))
+        // Android puede negar el primer plano (p. ej. desde segundo plano): entonces no se convierte ahora.
+        if (runCatching { startForegroundCompat(notification(LibraryConverter.state.value)) }.isFailure) {
+            stopSelf(); return START_NOT_STICKY
+        }
         if (work?.isActive == true) return START_NOT_STICKY
         val store = StoneSettingsStore(applicationContext)
         val folder = store.motorFolder().takeIf { it.isNotEmpty() } ?: run { stopSelf(); return START_NOT_STICKY }
@@ -95,8 +104,9 @@ class ConversionService : Service() {
         private const val ACTION_CANCEL = "com.zirakusa.stone.motor.CANCEL"
 
         /** Empieza (o continúa) la conversión de lo que falte. */
-        fun start(context: Context) =
-            ContextCompat.startForegroundService(context, Intent(context, ConversionService::class.java))
+        fun start(context: Context) {
+            runCatching { ContextCompat.startForegroundService(context, Intent(context, ConversionService::class.java)) }
+        }
 
         fun pause(context: Context) {
             if (LibraryConverter.state.value.running) context.startService(

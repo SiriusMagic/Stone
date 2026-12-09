@@ -60,7 +60,9 @@ fn open(engine: &Arc<Engine>, (rate, channels): (u32, u8), lost: Arc<AtomicBool>
         .data_callback(Box::new(move |_stream, data, frames| {
             // SAFETY: AAudio entrega un búfer de `frames` fotogramas I16 con `ch` canales, válido durante la llamada.
             let out = unsafe { std::slice::from_raw_parts_mut(data as *mut i16, frames as usize * ch) };
-            render.render(out);
+            if crate::guard(true, || { render.render(out); false }) {
+                out.fill(0);
+            }
             AudioCallbackResult::Continue
         }))
         .error_callback(Box::new(move |_stream, _error| lost.store(true, Ordering::Release)))

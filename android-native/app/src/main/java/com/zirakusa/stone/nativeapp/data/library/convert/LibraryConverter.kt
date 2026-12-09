@@ -5,7 +5,9 @@ import android.net.Uri
 import androidx.core.net.toUri
 import android.provider.DocumentsContract
 import android.provider.OpenableColumns
+import com.zirakusa.stone.core.MotorSkips
 import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -50,11 +52,18 @@ class LibraryConverter(private val context: Context) {
         if (!MotorNative.available) { publish(ConversionState(ConversionState.Phase.FAILED, error = "motor")); return }
         cancelRequested = false
         publish(ConversionState(ConversionState.Phase.INDEXING))
-        val root = SafFolder(resolver, tree, DocumentsContract.buildDocumentUriUsingTree(tree,
-            DocumentsContract.getTreeDocumentId(tree)))
-        val handle = MotorNative.catalogOpen(root.readText(CATALOG).orEmpty())
+        // Si Stone se cerró en mitad de una canción, esa se salta para no cerrarse otra vez (MotorSkips).
+        val settings = StoneSettingsStore(context)
+        val skipped = MotorSkips.recover(settings.motorInProgress(), settings.motorSkipped())
+        settings.setMotorSkipped(skipped); settings.setMotorInProgress("")
+        val skip = MotorSkips.decode(skipped)
+        var handle = 0L
         try {
-            val sources = songs.filter { !it.isVideo }.mapNotNull { song -> sourceOf(song)?.let { it to song } }
+            val root = SafFolder(resolver, tree, DocumentsContract.buildDocumentUriUsingTree(tree,
+                DocumentsContract.getTreeDocumentId(tree)))
+            handle = MotorNative.catalogOpen(root.readText(CATALOG).orEmpty())
+            val sources = songs.filter { !it.isVideo && it.uri !in skip }
+                .mapNotNull { song -> sourceOf(song)?.let { it to song } }
             val bySource = sources.associate { (source, song) -> source.getString("id") to song }
             val pending = JSONArray(MotorNative.catalogPending(handle, JSONArray(sources.map { it.first }).toString()))
             var state = ConversionState(ConversionState.Phase.CONVERTING, total = pending.length(),
@@ -67,21 +76,25 @@ class LibraryConverter(private val context: Context) {
                 val song = bySource[source.getString("id")] ?: continue
                 state = state.copy(title = song.title, songProgress = 0f)
                 publish(state)
+                settings.setMotorInProgress(song.uri)
                 val saved = convertOne(root, covers, handle, source, song, MAX_QUALITY) { part ->
                     publish(state.copy(songProgress = part))
                 }
+                settings.setMotorInProgress("")
                 state = if (saved >= 0) state.copy(done = state.done + 1, converted = saved)
                     else state.copy(done = state.done + 1, failed = state.failed + 1)
                 publish(state)
                 if (saved >= 0 && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
             }
             root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
-            if (quality > MAX_QUALITY && !cancelRequested) state = compress(root, handle, quality, state)
+            if (quality > MAX_QUALITY && !cancelRequested) state = compress(root, handle, quality, state, settings, skip)
             publish(state.copy(phase = ConversionState.Phase.FINISHED, title = "", songProgress = 0f))
-        } catch (e: Exception) {
+        } catch (e: Throwable) {
+            // Nunca cerrar Stone por la conversión: se queda en «La conversión se detuvo».
             publish(_state.value.copy(phase = ConversionState.Phase.FAILED, error = e.message.orEmpty()))
         } finally {
-            MotorNative.catalogClose(handle)
+            settings.setMotorInProgress("")
+            if (handle != 0L) runCatching { MotorNative.catalogClose(handle) }
         }
     }
 
@@ -114,8 +127,10 @@ class LibraryConverter(private val context: Context) {
     }
 
     /** Baja a [quality] cada `.mpt4` guardado con más calidad. Devuelve el estado final (con sus fallos sumados). */
-    private suspend fun compress(root: SafFolder, handle: Long, quality: Int, before: ConversionState): ConversionState {
-        val list = JSONArray(MotorNative.catalogCompressible(handle, quality))
+    private suspend fun compress(root: SafFolder, handle: Long, quality: Int, before: ConversionState,
+        settings: StoneSettingsStore, skip: Set<String>): ConversionState {
+        val all = JSONArray(MotorNative.catalogCompressible(handle, quality))
+        val list = JSONArray((0 until all.length()).map { all.getJSONObject(it) }.filter { it.getString("source") !in skip })
         if (list.length() == 0) return before
         var state = before.copy(phase = ConversionState.Phase.COMPRESSING, done = 0, total = list.length(), title = "",
             songProgress = 0f)
@@ -126,7 +141,9 @@ class LibraryConverter(private val context: Context) {
             val file = entry.getString("file")
             state = state.copy(title = file.removeSuffix(".mpt4"), songProgress = 0f)
             publish(state)
+            settings.setMotorInProgress(entry.getString("source"))
             val ok = compressOne(root, handle, entry, quality) { part -> publish(state.copy(songProgress = part)) }
+            settings.setMotorInProgress("")
             state = state.copy(done = state.done + 1, failed = state.failed + if (ok) 0 else 1)
             publish(state)
             if (ok && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())

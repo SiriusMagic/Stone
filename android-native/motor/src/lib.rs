@@ -18,3 +18,21 @@ pub mod source;
 mod jni;
 #[cfg(target_os = "android")]
 mod output;
+
+/// Ejecuta `f` y, si falla por dentro (un archivo dañado que rompe al lector), devuelve `fallback` en vez de cerrar
+/// la app: el motor vive dentro del proceso de Stone.
+pub fn guard<T>(fallback: T, f: impl FnOnce() -> T) -> T {
+    std::panic::catch_unwind(std::panic::AssertUnwindSafe(f)).unwrap_or(fallback)
+}
+
+#[cfg(test)]
+mod guard_tests {
+    #[test]
+    fn guard_catches_a_failure_instead_of_closing() {
+        let prev = std::panic::take_hook();
+        std::panic::set_hook(Box::new(|_| {}));
+        assert_eq!(super::guard(7, || -> i32 { panic!("archivo dañado") }), 7);
+        std::panic::set_hook(prev);
+        assert_eq!(super::guard(7, || 1), 1);
+    }
+}

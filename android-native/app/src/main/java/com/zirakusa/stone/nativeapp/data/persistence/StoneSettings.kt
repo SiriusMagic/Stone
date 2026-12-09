@@ -104,6 +104,12 @@ class StoneSettingsStore(context: Context) {
     /** Huella de la biblioteca en la última conversión completa (`MotorSync.signature`). */
     fun motorSignature() = db.setting("motorSignature", "")
     fun setMotorSignature(value: String) = db.setSetting("motorSignature", value)
+    /** Fuente que el motor está convirtiendo ahora (`MotorSkips`); vacío si terminó bien. */
+    fun motorInProgress() = db.setting("motorInProgress", "")
+    fun setMotorInProgress(source: String) = db.setSetting("motorInProgress", source)
+    /** Fuentes que cerraron Stone al convertirse: no se reintentan (suenan desde el original). */
+    fun motorSkipped() = db.setting("motorSkipped", "")
+    fun setMotorSkipped(value: String) = db.setSetting("motorSkipped", value)
     /** True once Stone asked for the media permission on first launch. */
     fun onboardingDone() = db.setting("onboardingDone", "false").toBoolean()
     fun setOnboardingDone() = db.setSetting("onboardingDone", "true")

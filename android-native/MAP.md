@@ -49,8 +49,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConversionService.kt` (107) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
-- `LibraryConverter.kt` (187) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
+- `ConversionService.kt` (117) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
+- `LibraryConverter.kt` (204) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
 - `MotorLibrary.kt` (65) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
@@ -103,7 +103,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookImages.kt` (42) Private copies of images chosen in Personalizado (background, avatar, shortcut icon).
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
 - `StoneDatabase.kt` (91) Versioned source of truth for user-created Stone data.
-- `StoneSettings.kt` (137) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (143) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
@@ -294,6 +294,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `HubSession.kt` (62) The signed IPC session with Arka (FAMILIA.md §3).
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
+- `MotorSkips.kt` (17) Seguro contra cierres en bucle:
 - `MotorSpace.kt` (23) Cuánto ocupará la biblioteca convertida al motor (`.mpt4`), para avisar antes de empezar.
 - `MotorSync.kt` (20) Cuándo hace falta volver a pasar la biblioteca por el motor.
 - `RefreshPolicy.kt` (21) Event-triggered only.

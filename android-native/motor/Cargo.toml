@@ -27,4 +27,5 @@ opt-level = 3
 lto = true
 codegen-units = 1
 strip = true
-panic = "abort"
+# "unwind": un archivo dañado que haga fallar al lector se atrapa (`lib::guard`) en vez de cerrar Stone.
+panic = "unwind"
