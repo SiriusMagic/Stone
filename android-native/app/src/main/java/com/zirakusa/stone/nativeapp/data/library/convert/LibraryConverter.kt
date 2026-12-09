@@ -6,6 +6,7 @@ import androidx.core.net.toUri
 import android.provider.DocumentsContract
 import android.provider.OpenableColumns
 import com.zirakusa.stone.core.MotorSkips
+import com.zirakusa.stone.core.MotorStatus
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.motor.MotorNative
@@ -29,9 +30,15 @@ data class ConversionState(
     /** Canciones que ya tiene el índice de la carpeta de destino. */
     val converted: Int = 0,
     val error: String = "",
+    /** Últimas canciones que fallaron, con su motivo (lo que dice el motor). */
+    val problems: List<Problem> = emptyList(),
+    /** Reloj monótono (ms) del último avance publicado: si no cambia, la conversión no avanza. */
+    val updatedAt: Long = 0,
 ) {
-    /** COMPRESSING: el motor baja a la calidad elegida lo que se guardó en Cine. */
-    enum class Phase { IDLE, INDEXING, CONVERTING, COMPRESSING, FINISHED, FAILED }
+    data class Problem(val title: String, val reason: String)
+
+    /** COMPRESSING: el motor baja a la calidad elegida lo que se guardó en Cine. PAUSED: la persona la pausó. */
+    enum class Phase { IDLE, INDEXING, CONVERTING, COMPRESSING, PAUSED, FINISHED, FAILED }
 
     val running get() = phase == Phase.INDEXING || phase == Phase.CONVERTING || phase == Phase.COMPRESSING
     /** Avance total, de 0 a 1. */
@@ -82,28 +89,38 @@ class LibraryConverter(private val context: Context) {
                 }
                 settings.setMotorInProgress("")
                 state = if (saved >= 0) state.copy(done = state.done + 1, converted = saved)
-                    else state.copy(done = state.done + 1, failed = state.failed + 1)
+                    else state.failedOn(song.title, lastError)
                 publish(state)
                 if (saved >= 0 && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
             }
             root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
             if (quality > MAX_QUALITY && !cancelRequested) state = compress(root, handle, quality, state, settings, skip)
-            publish(state.copy(phase = ConversionState.Phase.FINISHED, title = "", songProgress = 0f))
+            val end = if (cancelRequested) ConversionState.Phase.PAUSED else ConversionState.Phase.FINISHED
+            publish(state.copy(phase = end, title = "", songProgress = 0f))
         } catch (e: Throwable) {
-            // Nunca cerrar Stone por la conversión: se queda en «La conversión se detuvo».
-            publish(_state.value.copy(phase = ConversionState.Phase.FAILED, error = e.message.orEmpty()))
+            // Nunca cerrar Stone por la conversión: se queda en «La conversión se detuvo» con el motivo.
+            publish(_state.value.copy(phase = ConversionState.Phase.FAILED,
+                error = e.message?.takeIf { it.isNotBlank() } ?: e.javaClass.simpleName))
         } finally {
             settings.setMotorInProgress("")
             if (handle != 0L) runCatching { MotorNative.catalogClose(handle) }
         }
     }
 
-    /** Convierte una canción; devuelve cuántas tiene ya el índice, o -1 si falló. */
+    /** Motivo del último fallo de [convertOne] / [compressOne], para mostrarlo. */
+    private var lastError = ""
+
+    private fun ConversionState.failedOn(title: String, reason: String) = copy(done = done + 1, failed = failed + 1,
+        problems = MotorStatus.keepLast(problems, ConversionState.Problem(title, reason)))
+
+    private fun fail(reason: String): Int { lastError = reason; return -1 }
+
+    /** Convierte una canción; devuelve cuántas tiene ya el índice, o -1 si falló (motivo en [lastError]). */
     private fun convertOne(root: SafFolder, covers: SafFolder?, handle: Long, source: JSONObject, song: Song,
         quality: Int, onPart: (Float) -> Unit): Int {
         val file = MotorNative.catalogFileName(handle, source.toString(), song.title, song.artist)
-        if (file.isEmpty()) return -1
-        val part = root.createPart(file) ?: return -1
+        if (file.isEmpty()) return fail("sin nombre de archivo")
+        val part = root.createPart(file) ?: return fail("no se pudo crear el archivo en la carpeta de destino")
         var cover: ByteArray? = null
         val result = runCatching {
             val input = resolver.openFileDescriptor(source.getString("id").toUri(), "r") ?: error("sin original")
@@ -118,7 +135,8 @@ class LibraryConverter(private val context: Context) {
             JSONObject(MotorNative.convert(input.detachFd(), source.getString("name").substringAfterLast('.', ""),
                 output.detachFd(), quality, listener))
         }.getOrElse { JSONObject().put("ok", false).put("error", it.message.orEmpty()) }
-        if (!result.optBoolean("ok") || !root.commitPart(part, file)) { root.discard(part); return -1 }
+        if (!result.optBoolean("ok")) { root.discard(part); return fail(result.optString("error")) }
+        if (!root.commitPart(part, file)) { root.discard(part); return fail("no se pudo guardar en la carpeta de destino") }
         val coverName = cover?.let { bytes ->
             val name = file.removeSuffix(".mpt4") + ".jpg"
             covers?.let { runCatching { it.writeBytes(name, bytes); name }.getOrNull() }
@@ -144,20 +162,20 @@ class LibraryConverter(private val context: Context) {
             settings.setMotorInProgress(entry.getString("source"))
             val ok = compressOne(root, handle, entry, quality) { part -> publish(state.copy(songProgress = part)) }
             settings.setMotorInProgress("")
-            state = state.copy(done = state.done + 1, failed = state.failed + if (ok) 0 else 1)
+            state = if (ok) state.copy(done = state.done + 1) else state.failedOn(state.title, lastError)
             publish(state)
             if (ok && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
         }
         root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
         // Al terminar, el contador vuelve a ser el de la conversión: así «Listo» y la firma cuentan lo convertido.
-        // Lo que quedó sin comprimir (pausa) cuenta como pendiente: así se retoma en la siguiente pasada.
-        return before.copy(failed = state.failed + (state.total - state.done))
+        // Una pausa deja la fase en PAUSED (sin firma), así que lo que falta se retoma en la siguiente pasada.
+        return before.copy(failed = state.failed, problems = state.problems)
     }
 
     private fun compressOne(root: SafFolder, handle: Long, entry: JSONObject, quality: Int, onPart: (Float) -> Unit): Boolean {
         val file = entry.getString("file")
-        val current = root.uri(file) ?: return false
-        val part = root.createPart(file) ?: return false
+        val current = root.uri(file) ?: run { lastError = "falta el .mpt4 en la carpeta"; return false }
+        val part = root.createPart(file) ?: run { lastError = "no se pudo crear el archivo en la carpeta de destino"; return false }
         val durationMs = entry.optLong("duration_ms")
         val result = runCatching {
             val input = resolver.openFileDescriptor(current, "r") ?: error("sin .mpt4")
@@ -171,7 +189,8 @@ class LibraryConverter(private val context: Context) {
             }
             JSONObject(MotorNative.recompress(input.detachFd(), output.detachFd(), quality, listener))
         }.getOrElse { JSONObject().put("ok", false).put("error", it.message.orEmpty()) }
-        if (!result.optBoolean("ok") || !root.commitPart(part, file)) { root.discard(part); return false }
+        if (!result.optBoolean("ok")) { root.discard(part); lastError = result.optString("error"); return false }
+        if (!root.commitPart(part, file)) { root.discard(part); lastError = "no se pudo guardar en la carpeta de destino"; return false }
         val info = result.getJSONObject("info")
         return MotorNative.catalogRecompressed(handle, entry.getString("source"), info.getInt("quality"),
             info.getInt("channels"), info.getLong("bytes"))
@@ -198,6 +217,6 @@ class LibraryConverter(private val context: Context) {
         @Volatile private var cancelRequested = false
 
         fun cancel() { cancelRequested = true }
-        internal fun publish(value: ConversionState) { _state.value = value }
+        internal fun publish(value: ConversionState) { _state.value = value.copy(updatedAt = System.nanoTime() / 1_000_000) }
     }
 }

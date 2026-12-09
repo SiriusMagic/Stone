@@ -1,3 +1,12 @@
+# Sin publicar
+
+- **La conversión siempre a la vista.** Fuera de la pantalla de carga aparece arriba una tarjeta con barra de progreso:
+  «Convirtiendo 12 de 340 · 3 %» y la canción de ahora, con un icono que gira solo mientras de verdad avanza. Si no
+  avanza en 90 s lo dice («Sin avance desde hace…»), y también si está en pausa («Continuar») o si se detuvo, con el
+  motivo («Reintentar»). Al terminar con fallos: «Con problemas: N» y la lista de canciones con su motivo en Ajustes ›
+  Carpeta de destino. Si se detiene con Stone cerrado, queda una notificación con el motivo.
+- MCP: `library_motor_status` añade `status` (working, stalled, paused, failed, problems), `error` y `problems`.
+
 # Stone Kotlin 1.8.5
 
 - **Arreglado: Stone se cerraba al pulsar «Empezar» tras elegir la carpeta de destino, y luego no dejaba entrar.**

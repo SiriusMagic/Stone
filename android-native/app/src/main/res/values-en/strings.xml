@@ -488,6 +488,19 @@
     <string name="motor_quality">Quality</string>
     <string name="motor_quality_change_hint">Everything is stored in Cinema first; the engine compresses what is already converted to the chosen quality. Raising the quality only affects new songs.</string>
     <string name="motor_convert_pending">Convert what\'s missing</string>
+    <string name="motor_status_working">Converting %1$d of %2$d · %3$d %%</string>
+    <string name="motor_status_compressing">Compressing %1$d of %2$d · %3$d %%</string>
+    <string name="motor_status_stalled">No progress for %1$d s: it may be a very long song. If it stays like this, pause and continue.</string>
+    <string name="motor_status_paused">Conversion paused</string>
+    <string name="motor_status_failed">The conversion stopped</string>
+    <string name="motor_status_problems">With problems: %1$d</string>
+    <string name="motor_status_now">Now: %1$s</string>
+    <string name="motor_retry">Retry</string>
+    <string name="motor_resume">Continue</string>
+    <string name="motor_hide">Hide</string>
+    <string name="motor_problems_title">Songs with problems</string>
+    <string name="motor_error_reason">Reason: %1$s</string>
+    <string name="motor_error_unknown">Unknown reason</string>
     <string-array name="motor_phrases">
         <item>Tuning the strings…</item>
         <item>Spinning the record through the engine…</item>

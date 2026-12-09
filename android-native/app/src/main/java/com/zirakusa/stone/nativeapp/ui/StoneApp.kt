@@ -171,6 +171,8 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
     var motorPendingFolder by rememberSaveable { mutableStateOf("") }
     var motorQuality by rememberSaveable { mutableIntStateOf(settingsStore.motorQuality()) }
     var motorWatching by rememberSaveable { mutableStateOf(false) }
+    /** La persona cerró la barra de estado del motor para esta fase; vuelve a salir cuando la fase cambia. */
+    var motorBarHiddenFor by remember { mutableStateOf<com.zirakusa.stone.nativeapp.data.library.convert.ConversionState.Phase?>(null) }
     val motorPicker = com.zirakusa.stone.nativeapp.feature.motor.rememberMotorFolderPicker(context, null) { motorPendingFolder = it }
     LaunchedEffect(motorFolder, state.songs) {
         if (com.zirakusa.stone.nativeapp.motor.MotorNative.available && !motorState.running &&
@@ -461,6 +463,18 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             }
             VolumeOverlay(volumeUi, onDismiss = { StonePlaybackService.hideVolumeOverlay(volumeUi.revision) })
         }
+        // Conversión al motor siempre visible fuera de su pantalla: barra de progreso, pausa o error con su motivo.
+        val motorKind = com.zirakusa.stone.nativeapp.feature.motor.rememberMotorKind(motorState)
+        if (onboardingDone && motorFolder.isNotEmpty() && !motorWatching && motorBarHiddenFor != motorState.phase)
+            com.zirakusa.stone.nativeapp.feature.motor.MotorStatusCard(motorState, motorKind,
+                Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(horizontal = 12.dp, vertical = 6.dp),
+                onOpen = {
+                    if (motorState.running) motorWatching = true
+                    else { settingsPage = "motor"; settingsVisible = true }
+                },
+                onPause = { com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.pause(context) },
+                onRetry = { motorBarHiddenFor = null; com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context) },
+                onHide = { motorBarHiddenFor = motorState.phase })
         if (!onboardingDone) com.zirakusa.stone.nativeapp.feature.onboarding.OnboardingScreen(language,
             onLanguage = { language = it; settingsStore.setLanguage(it); (context as? Activity)?.recreate() }) {
             settingsStore.setLanguage(language)

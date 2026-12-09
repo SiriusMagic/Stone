@@ -21,7 +21,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (218) Queue, equalizer, video and library-view actions (added in 1.6.7).
 - `StoneMetadataActions.kt` (143) Tags, lyrics and covers of songs and videos:
-- `StoneMotorActions.kt` (51) El motor Rust:
+- `StoneMotorActions.kt` (57) El motor Rust:
 - `StoneSettingsActions.kt` (118) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
 
@@ -49,8 +49,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConversionService.kt` (117) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
-- `LibraryConverter.kt` (204) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
+- `ConversionService.kt` (138) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
+- `LibraryConverter.kt` (223) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
 - `MotorLibrary.kt` (65) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
@@ -143,8 +143,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/motor
 - `MotorLoading.kt` (114) La pantalla de carga:
-- `MotorScreen.kt` (138) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
-- `MotorSettings.kt` (67) Ajustes › Carpeta de destino:
+- `MotorScreen.kt` (144) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
+- `MotorSettings.kt` (62) Ajustes › Carpeta de destino:
+- `MotorStatusBar.kt` (146) Estado de la conversión ahora:
 
 ## app/feature/onboarding
 - `OnboardingScreen.kt` (91) First launch, drawn over the app so the library underneath is already loading:
@@ -269,7 +270,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (518) Mini player button:
+- `StoneApp.kt` (532) La persona cerró la barra de estado del motor para esta fase;
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
@@ -296,6 +297,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
 - `MotorSkips.kt` (17) Seguro contra cierres en bucle:
 - `MotorSpace.kt` (23) Cuánto ocupará la biblioteca convertida al motor (`.mpt4`), para avisar antes de empezar.
+- `MotorStatus.kt` (32) Qué decirle a la persona sobre la conversión al motor, para que siempre sepa si de verdad avanza, si está en pausa o si algo falló.
 - `MotorSync.kt` (20) Cuándo hace falta volver a pasar la biblioteca por el motor.
 - `RefreshPolicy.kt` (21) Event-triggered only.
 - `Song.kt` (28) Optional artwork extracted from a Stone package.

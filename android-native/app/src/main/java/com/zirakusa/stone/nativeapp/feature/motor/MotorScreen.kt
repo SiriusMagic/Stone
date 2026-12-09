@@ -66,10 +66,16 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                 OutlinedButton(onClick = onHide, Modifier.fillMaxWidth().padding(vertical = 20.dp).height(54.dp),
                     shape = RoundedCornerShape(30.dp)) { Text(stringResource(R.string.motor_keep_using)) }
             }
-            state.phase == ConversionState.Phase.FINISHED || state.phase == ConversionState.Phase.FAILED -> {
+            state.phase == ConversionState.Phase.FINISHED || state.phase == ConversionState.Phase.FAILED ||
+                state.phase == ConversionState.Phase.PAUSED -> {
                 Title(if (state.phase == ConversionState.Phase.FINISHED) R.string.motor_done_title else R.string.motor_failed_title)
                 Text(stringResource(R.string.motor_done_summary, state.converted, state.failed), Modifier.padding(top = 12.dp),
                     color = StonePalette.Muted, fontSize = 16.sp, textAlign = TextAlign.Center)
+                val context = androidx.compose.ui.platform.LocalContext.current
+                MotorStatusCard(state, rememberMotorKind(state), Modifier.padding(top = 16.dp),
+                    onPause = { com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.pause(context) },
+                    onRetry = { com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context) })
+                MotorProblems(state, Modifier.padding(top = 16.dp))
                 Button(onClick = onHide, Modifier.fillMaxWidth().padding(vertical = 24.dp).height(58.dp),
                     shape = RoundedCornerShape(30.dp)) { Text(stringResource(R.string.motor_done_button), fontSize = 19.sp) }
             }

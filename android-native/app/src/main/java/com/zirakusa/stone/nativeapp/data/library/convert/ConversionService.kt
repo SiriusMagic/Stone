@@ -66,12 +66,33 @@ class ConversionService : Service() {
             }
             updates.cancel()
             ServiceCompat.stopForeground(this@ConversionService, ServiceCompat.STOP_FOREGROUND_REMOVE)
+            outcome(LibraryConverter.state.value)
             stopSelf()
         }
         return START_NOT_STICKY
     }
 
     override fun onDestroy() { LibraryConverter.cancel(); scope.cancel(); super.onDestroy() }
+
+    /** Al terminar con un error o con canciones que fallaron, lo deja dicho en una notificación (se puede quitar). */
+    private fun outcome(state: ConversionState) {
+        val text = when {
+            state.phase == ConversionState.Phase.FAILED -> getString(R.string.motor_status_failed) + ": " +
+                state.error.ifBlank { getString(R.string.motor_error_unknown) }
+            state.phase == ConversionState.Phase.FINISHED && state.failed > 0 ->
+                getString(R.string.motor_status_problems, state.failed) +
+                    (state.problems.lastOrNull()?.let { " · ${it.title}: ${it.reason}" } ?: "")
+            else -> return
+        }
+        val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java)
+            .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE)
+        runCatching {
+            getSystemService(NotificationManager::class.java)?.notify(ID + 1, NotificationCompat.Builder(this, CHANNEL)
+                .setSmallIcon(R.drawable.ic_stat_new_media).setContentTitle(getString(R.string.motor_folder))
+                .setContentText(text).setStyle(NotificationCompat.BigTextStyle().bigText(text))
+                .setContentIntent(open).setAutoCancel(true).build())
+        }
+    }
 
     private fun startForegroundCompat(notification: android.app.Notification) {
         val type = if (Build.VERSION.SDK_INT >= 35) ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROCESSING

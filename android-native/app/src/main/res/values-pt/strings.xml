@@ -586,6 +586,19 @@
     <string name="motor_quality">Qualidade</string>
     <string name="motor_quality_change_hint">Tudo é guardado primeiro em Cinema; o motor comprime o que já foi convertido para a qualidade escolhida. Aumentar a qualidade só afeta o que for novo.</string>
     <string name="motor_convert_pending">Converter o que falta</string>
+    <string name="motor_status_working">Convertendo %1$d de %2$d · %3$d %%</string>
+    <string name="motor_status_compressing">Comprimindo %1$d de %2$d · %3$d %%</string>
+    <string name="motor_status_stalled">Sem avanço há %1$d s: pode ser uma música muito longa. Se continuar assim, pause e continue.</string>
+    <string name="motor_status_paused">Conversão em pausa</string>
+    <string name="motor_status_failed">A conversão parou</string>
+    <string name="motor_status_problems">Com problemas: %1$d</string>
+    <string name="motor_status_now">Agora: %1$s</string>
+    <string name="motor_retry">Tentar de novo</string>
+    <string name="motor_resume">Continuar</string>
+    <string name="motor_hide">Ocultar</string>
+    <string name="motor_problems_title">Músicas com problemas</string>
+    <string name="motor_error_reason">Motivo: %1$s</string>
+    <string name="motor_error_unknown">Motivo desconhecido</string>
     <string-array name="motor_phrases">
         <item>Afinando as cordas…</item>
         <item>Passando o disco pelo motor…</item>

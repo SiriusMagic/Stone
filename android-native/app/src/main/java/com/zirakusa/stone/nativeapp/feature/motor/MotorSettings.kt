@@ -3,7 +3,6 @@ package com.zirakusa.stone.nativeapp.feature.motor
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -48,19 +47,15 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
         fontWeight = FontWeight.Bold)
     Text(stringResource(R.string.motor_quality_change_hint), color = StonePalette.Muted, fontSize = 13.sp)
     QualityChoice(quality, audioDurationMs, { quality = it; store?.setMotorQuality(it); ConversionService.start(context) }, Modifier.padding(top = 8.dp))
-    if (state.running) {
-        Text(stringResource(R.string.motor_converting_count, state.done, state.total), Modifier.padding(top = 18.dp),
-            color = StonePalette.Text)
-        LinearProgressIndicator(progress = { state.progress }, Modifier.fillMaxWidth().padding(top = 6.dp),
-            color = StonePalette.Yellow)
-        OutlinedButton(onClick = { ConversionService.pause(context) }, Modifier.fillMaxWidth().padding(top = 8.dp)) {
-            Text(stringResource(R.string.motor_pause))
-        }
-    } else if (folder.isNotEmpty()) {
+    // Siempre a la vista: si avanza de verdad, si está en pausa o si falló, y por qué.
+    MotorStatusCard(state, rememberMotorKind(state), Modifier.padding(top = 18.dp),
+        onPause = { ConversionService.pause(context) }, onRetry = { ConversionService.start(context) })
+    if (!state.running && folder.isNotEmpty()) {
         if (state.converted > 0) Text(stringResource(R.string.motor_done_summary, state.converted, state.failed),
             Modifier.padding(top = 18.dp), color = StonePalette.Muted)
         Button(onClick = { ConversionService.start(context) }, Modifier.fillMaxWidth().padding(top = 8.dp)) {
             Text(stringResource(R.string.motor_convert_pending))
         }
     }
+    MotorProblems(state, Modifier.padding(top = 18.dp))
 }

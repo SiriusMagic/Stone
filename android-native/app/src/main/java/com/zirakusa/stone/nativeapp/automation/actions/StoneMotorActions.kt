@@ -6,6 +6,7 @@ import com.zirakusa.stone.nativeapp.data.library.convert.LibraryConverter
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.feature.motor.folderLabel
 import com.zirakusa.stone.nativeapp.motor.MotorNative
+import com.zirakusa.stone.core.MotorStatus
 import org.json.JSONObject
 
 /**
@@ -29,7 +30,12 @@ internal object StoneMotorActions {
                 .put("quality", qualities[store.motorQuality()])
                 .put("phase", state.phase.name.lowercase()).put("done", state.done).put("total", state.total)
                 .put("failed", state.failed).put("converted", state.converted)
-                .put("progressPercent", (state.progress * 100).toInt()).put("current", state.title)
+                .put("progressPercent", MotorStatus.percent(state.progress)).put("current", state.title)
+                .put("status", MotorStatus.of(state.phase.name, state.failed,
+                    if (state.updatedAt == 0L) 0 else System.nanoTime() / 1_000_000 - state.updatedAt).name.lowercase())
+                .put("error", state.error.ifEmpty { JSONObject.NULL })
+                .put("problems", org.json.JSONArray(state.problems.map {
+                    JSONObject().put("title", it.title).put("reason", it.reason) }))
         },
         StoneAction("library.motor_convert", "Convert to the engine every song that is not converted yet " +
             "(new or changed). Runs in the background; follow it with library_motor_status.", ActionRisk.REVERSIBLE) {
