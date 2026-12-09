@@ -133,3 +133,143 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_conve
     }
     to_java(&mut env, &json)
 }
+
+// ── Reproductor ────────────────────────────────────────────────────────────────────────────────────────────
+
+use std::sync::Arc;
+
+use jni::sys::{jboolean, jfloat, jlongArray, JNI_FALSE, JNI_TRUE};
+
+use crate::output::Output;
+use crate::player::{Engine, Original, Pcm};
+
+/// Lo que Kotlin sostiene con un número: el motor, su salida y su hilo de decodificación.
+struct Player {
+    engine: Arc<Engine>,
+    output: Output,
+    decoder: Option<std::thread::JoinHandle<()>>,
+}
+
+fn player<'a>(handle: jlong) -> Option<&'a mut Player> {
+    // SAFETY: `handle` sale de `playerCreate`; Kotlin lo usa desde un solo hilo hasta `playerRelease`.
+    (handle != 0).then(|| unsafe { &mut *(handle as *mut Player) })
+}
+
+/// `kind` 0 = `.mpt4` convertido, 1 = original sin convertir (MP3, FLAC…).
+fn open_pcm(env: &mut JNIEnv, fd: jint, kind: jint, extension: &JString) -> Option<Box<dyn Pcm>> {
+    let file = file(fd)?;
+    if kind == 0 {
+        crate::convert::Mpt4Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
+    } else {
+        let ext = from_java(env, extension);
+        crate::source::open(file, &ext).ok().map(|o| Box::new(Original(o)) as Box<dyn Pcm>)
+    }
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerCreate(_: JNIEnv, _: JClass) -> jlong {
+    let engine = Engine::new();
+    let decoder = Some(engine.spawn_decoder());
+    Box::into_raw(Box::new(Player { engine, output: Output::new(), decoder })) as jlong
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerRelease(_: JNIEnv, _: JClass, handle: jlong) {
+    if handle == 0 {
+        return;
+    }
+    // SAFETY: ver `player`; tras esto Kotlin olvida el número.
+    let mut p = unsafe { Box::from_raw(handle as *mut Player) };
+    p.output.close();
+    p.engine.shutdown();
+    if let Some(t) = p.decoder.take() {
+        let _ = t.join();
+    }
+}
+
+/// Carga una canción desde `startMs`, sin empezar a sonar. Devuelve false si no se pudo abrir.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerLoad(
+    mut env: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, kind: jint, extension: JString, start_ms: jlong,
+) -> jboolean {
+    let Some(p) = player(handle) else { return JNI_FALSE };
+    let Some(pcm) = open_pcm(&mut env, fd, kind, &extension) else { return JNI_FALSE };
+    p.engine.load(id, pcm, start_ms.max(0) as u64);
+    JNI_TRUE
+}
+
+/// La que sonará después, sin silencio entre ambas si comparten formato.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerSetNext(
+    mut env: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, kind: jint, extension: JString,
+) -> jboolean {
+    let Some(p) = player(handle) else { return JNI_FALSE };
+    let Some(pcm) = open_pcm(&mut env, fd, kind, &extension) else { return JNI_FALSE };
+    p.engine.set_next(id, pcm);
+    JNI_TRUE
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerClearNext(_: JNIEnv, _: JClass, handle: jlong) {
+    if let Some(p) = player(handle) {
+        p.engine.clear_next();
+    }
+}
+
+/// Empieza a sonar. Devuelve false si Android no dejó abrir la salida de sonido.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerPlay(_: JNIEnv, _: JClass, handle: jlong) -> jboolean {
+    let Some(p) = player(handle) else { return JNI_FALSE };
+    p.engine.play();
+    if p.output.start(&p.engine).is_ok() { JNI_TRUE } else { JNI_FALSE }
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerPause(_: JNIEnv, _: JClass, handle: jlong) {
+    if let Some(p) = player(handle) {
+        p.engine.pause();
+        // Deja terminar el fundido (~6 ms) antes de parar el flujo.
+        std::thread::sleep(std::time::Duration::from_millis(20));
+        p.output.pause();
+    }
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerSeek(_: JNIEnv, _: JClass, handle: jlong, ms: jlong) {
+    if let Some(p) = player(handle) {
+        p.engine.seek(ms.max(0) as u64);
+    }
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerVolume(_: JNIEnv, _: JClass, handle: jlong, volume: jfloat) {
+    if let Some(p) = player(handle) {
+        p.engine.set_volume(volume);
+    }
+}
+
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerStop(_: JNIEnv, _: JClass, handle: jlong) {
+    if let Some(p) = player(handle) {
+        p.engine.stop();
+        p.output.pause();
+    }
+}
+
+/// `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]` (booleanos como 0/1).
+/// Si la salida de sonido se perdió (auriculares, Bluetooth) mientras sonaba, la vuelve a abrir aquí.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerState(env: JNIEnv, _: JClass, handle: jlong) -> jlongArray {
+    let Some(p) = player(handle) else { return std::ptr::null_mut() };
+    let s = p.engine.snapshot();
+    if s.playing {
+        let _ = p.output.start(&p.engine);
+    }
+    let values = [s.track, s.position_ms as jlong, s.duration_ms as jlong, s.playing as jlong, s.buffering as jlong,
+        s.ended as jlong, s.advanced as jlong];
+    let Ok(array) = env.new_long_array(values.len() as i32) else { return std::ptr::null_mut() };
+    if env.set_long_array_region(&array, 0, &values).is_err() {
+        return std::ptr::null_mut();
+    }
+    array.into_raw()
+}

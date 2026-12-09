@@ -191,7 +191,7 @@ impl<R: Read + Seek> Mpt4Reader<R> {
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use super::*;
     use std::io::Cursor;
 

@@ -1,0 +1,529 @@
+//! Reproductor del motor: decodifica en su hilo, guarda un colchón de PCM y lo entrega a la salida de sonido
+//! (AAudio en Android) sin bloquearla nunca.
+//!
+//! - Sin cortes entre canciones: la siguiente se decodifica detrás de la actual si comparte formato.
+//! - Pausa, reanudar y volumen con un fundido corto, para que no suene un «clic».
+//! - La salida pide sonido con [`Engine::render`]; si el candado está ocupado entrega silencio y no espera.
+//! - Kotlin pregunta el estado con [`Engine::snapshot`] (posición, canción, si terminó).
+
+use std::collections::VecDeque;
+use std::fs::File;
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::{Arc, Condvar, Mutex};
+
+use crate::convert::Mpt4Reader;
+use crate::source::Opened;
+
+/// Segundos de sonido que se mantienen decodificados por delante.
+const AHEAD_SECONDS: usize = 2;
+/// Fotogramas que tarda un fundido (~6 ms a 44,1 kHz).
+const RAMP_FRAMES: usize = 256;
+
+/// Algo que entrega PCM intercalado de 16 bits.
+pub trait Pcm: Send {
+    fn sample_rate(&self) -> u32;
+    fn channels(&self) -> u8;
+    fn duration_ms(&self) -> u64;
+    /// Siguiente trozo, o `None` al terminar.
+    fn next(&mut self) -> Option<Vec<i16>>;
+    /// Salta a `ms`; devuelve el instante real.
+    fn seek(&mut self, ms: u64) -> u64;
+}
+
+impl Pcm for Mpt4Reader<File> {
+    fn sample_rate(&self) -> u32 { self.header.sample_rate }
+    fn channels(&self) -> u8 { self.header.channels }
+    fn duration_ms(&self) -> u64 { Mpt4Reader::duration_ms(self) }
+    fn next(&mut self) -> Option<Vec<i16>> { self.next_block().ok().flatten() }
+    fn seek(&mut self, ms: u64) -> u64 { self.seek_ms(ms) }
+}
+
+/// Un original aún sin convertir (MP3, FLAC…), leído con symphonia.
+pub struct Original(pub Opened);
+
+impl Pcm for Original {
+    fn sample_rate(&self) -> u32 { self.0.sample_rate }
+    fn channels(&self) -> u8 { self.0.channels }
+    fn duration_ms(&self) -> u64 { self.0.duration_ms.unwrap_or(0) }
+    fn next(&mut self) -> Option<Vec<i16>> { self.0.next_chunk().ok().flatten().map(|c| c.to_vec()) }
+    fn seek(&mut self, ms: u64) -> u64 { self.0.seek_ms(ms).unwrap_or(0) }
+}
+
+/// Lo que Kotlin necesita saber del reproductor.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, serde::Serialize)]
+pub struct Snapshot {
+    /// Canción que suena (el número que dio Kotlin), o -1.
+    pub track: i64,
+    pub position_ms: u64,
+    pub duration_ms: u64,
+    pub playing: bool,
+    /// Sin sonido decodificado todavía (abriendo o tras un salto).
+    pub buffering: bool,
+    /// La cola se acabó.
+    pub ended: bool,
+    pub sample_rate: u32,
+    pub channels: u8,
+    /// Cuenta cuántas veces cambió de canción sola (Kotlin lo compara para saber que debe avanzar la cola).
+    pub advanced: u32,
+}
+
+/// Una canción dentro del colchón.
+struct Segment {
+    id: i64,
+    /// Fotograma desde el que empezó (tras un salto).
+    start_frame: u64,
+    played_frames: u64,
+    /// Muestras de esta canción que esperan en el colchón.
+    queued: usize,
+    decoded_all: bool,
+    duration_ms: u64,
+}
+
+struct Inner {
+    buf: VecDeque<i16>,
+    segments: VecDeque<Segment>,
+    rate: u32,
+    channels: u8,
+    playing: bool,
+    volume: f32,
+    gain: f32,
+    ended: bool,
+    advanced: u32,
+}
+
+/// Decodificadores: solo los toca el hilo de decodificación y las órdenes, nunca la salida de sonido.
+struct Decoders {
+    current: Option<(i64, Box<dyn Pcm>)>,
+    next: Option<(i64, Box<dyn Pcm>)>,
+    /// La siguiente ya empezó a entrar en el colchón detrás de la actual.
+    next_started: bool,
+}
+
+pub struct Engine {
+    inner: Mutex<Inner>,
+    decoders: Mutex<Decoders>,
+    wake: Condvar,
+    quit: AtomicBool,
+}
+
+impl Engine {
+    pub fn new() -> Arc<Engine> {
+        Arc::new(Engine {
+            inner: Mutex::new(Inner {
+                buf: VecDeque::new(),
+                segments: VecDeque::new(),
+                rate: 44_100,
+                channels: 2,
+                playing: false,
+                volume: 1.0,
+                gain: 0.0,
+                ended: false,
+                advanced: 0,
+            }),
+            decoders: Mutex::new(Decoders { current: None, next: None, next_started: false }),
+            wake: Condvar::new(),
+            quit: AtomicBool::new(false),
+        })
+    }
+
+    /// Carga una canción y la deja lista desde `start_ms` (sin empezar a sonar). Devuelve su formato:
+    /// si cambia, la salida debe volver a abrirse con [`Engine::format`].
+    pub fn load(&self, id: i64, mut pcm: Box<dyn Pcm>, start_ms: u64) -> (u32, u8) {
+        let at = if start_ms > 0 { pcm.seek(start_ms) } else { 0 };
+        let (rate, channels, duration_ms) = (pcm.sample_rate(), pcm.channels(), pcm.duration_ms());
+        let mut d = self.decoders.lock().unwrap();
+        d.current = Some((id, pcm));
+        d.next_started = false;
+        let mut i = self.inner.lock().unwrap();
+        i.buf.clear();
+        i.segments.clear();
+        i.segments.push_back(Segment {
+            id,
+            start_frame: at * rate as u64 / 1000,
+            played_frames: 0,
+            queued: 0,
+            decoded_all: false,
+            duration_ms,
+        });
+        i.rate = rate;
+        i.channels = channels;
+        i.ended = false;
+        i.gain = 0.0;
+        drop(i);
+        drop(d);
+        self.wake.notify_all();
+        (rate, channels)
+    }
+
+    /// La que sonará después de la actual. Si comparte formato, entra sin silencio entre ambas.
+    pub fn set_next(&self, id: i64, pcm: Box<dyn Pcm>) {
+        let mut d = self.decoders.lock().unwrap();
+        if d.next_started {
+            return; // ya está sonando detrás; cambiarla ahora cortaría el sonido
+        }
+        d.next = Some((id, pcm));
+        drop(d);
+        self.wake.notify_all();
+    }
+
+    pub fn clear_next(&self) {
+        let mut d = self.decoders.lock().unwrap();
+        if !d.next_started {
+            d.next = None;
+        }
+    }
+
+    pub fn play(&self) {
+        let mut i = self.inner.lock().unwrap();
+        if !i.segments.is_empty() {
+            i.playing = true;
+            i.ended = false;
+        }
+    }
+
+    pub fn pause(&self) {
+        self.inner.lock().unwrap().playing = false;
+    }
+
+    pub fn set_volume(&self, volume: f32) {
+        self.inner.lock().unwrap().volume = volume.clamp(0.0, 1.0);
+    }
+
+    /// Salta dentro de la canción actual.
+    pub fn seek(&self, ms: u64) {
+        let mut d = self.decoders.lock().unwrap();
+        let Some((id, pcm)) = d.current.as_mut() else { return };
+        let id = *id;
+        let at = pcm.seek(ms);
+        // Lo que ya entró de la siguiente se descarta: se volverá a decodificar.
+        if d.next_started {
+            d.next_started = false;
+            d.next = None;
+        }
+        let mut i = self.inner.lock().unwrap();
+        let rate = i.rate as u64;
+        let duration_ms = i.segments.front().map_or(0, |s| s.duration_ms);
+        i.buf.clear();
+        i.segments.clear();
+        i.segments.push_back(Segment { id, start_frame: at * rate / 1000, played_frames: 0, queued: 0, decoded_all: false, duration_ms });
+        i.ended = false;
+        i.gain = 0.0;
+        drop(i);
+        drop(d);
+        self.wake.notify_all();
+    }
+
+    pub fn stop(&self) {
+        let mut d = self.decoders.lock().unwrap();
+        d.current = None;
+        d.next = None;
+        d.next_started = false;
+        let mut i = self.inner.lock().unwrap();
+        i.buf.clear();
+        i.segments.clear();
+        i.playing = false;
+    }
+
+    /// Formato de la canción actual: la salida se abre con él.
+    pub fn format(&self) -> (u32, u8) {
+        let i = self.inner.lock().unwrap();
+        (i.rate, i.channels)
+    }
+
+    pub fn snapshot(&self) -> Snapshot {
+        let i = self.inner.lock().unwrap();
+        let rate = i.rate.max(1) as u64;
+        match i.segments.front() {
+            Some(s) => Snapshot {
+                track: s.id,
+                position_ms: (s.start_frame + s.played_frames) * 1000 / rate,
+                duration_ms: s.duration_ms,
+                playing: i.playing,
+                buffering: i.buf.is_empty() && !s.decoded_all,
+                ended: i.ended,
+                sample_rate: i.rate,
+                channels: i.channels,
+                advanced: i.advanced,
+            },
+            None => Snapshot { track: -1, ended: i.ended, sample_rate: i.rate, channels: i.channels, advanced: i.advanced, ..Default::default() },
+        }
+    }
+
+    /// Decodifica lo que falte para llenar el colchón. Devuelve `false` si no había nada que hacer.
+    /// La llama el hilo de decodificación (y las pruebas).
+    pub fn pump(&self) -> bool {
+        let mut d = self.decoders.lock().unwrap();
+        let (rate, channels, queued) = {
+            let i = self.inner.lock().unwrap();
+            (i.rate, i.channels, i.buf.len())
+        };
+        if queued >= rate as usize * channels as usize * AHEAD_SECONDS {
+            return false;
+        }
+        // ¿Decodificar la actual o ya la siguiente?
+        let use_next = d.next_started;
+        let source = if use_next { d.next.as_mut() } else { d.current.as_mut() };
+        let Some((id, pcm)) = source else { return false };
+        let id = *id;
+        match pcm.next() {
+            Some(chunk) => {
+                let mut i = self.inner.lock().unwrap();
+                if i.segments.back().map(|s| s.id) != Some(id) {
+                    return true; // un salto o una carga cambió todo mientras decodificábamos
+                }
+                if let Some(s) = i.segments.back_mut() {
+                    s.queued += chunk.len();
+                }
+                i.buf.extend(chunk);
+                true
+            }
+            None => {
+                let mut i = self.inner.lock().unwrap();
+                if let Some(s) = i.segments.back_mut() {
+                    if s.id == id {
+                        s.decoded_all = true;
+                    }
+                }
+                drop(i);
+                if use_next {
+                    // La siguiente también terminó: la cola sigue desde Kotlin.
+                    return false;
+                }
+                // Empieza a entrar la siguiente, sin silencio, si comparte formato.
+                let fits = d.next.as_ref().is_some_and(|(_, n)| n.sample_rate() == rate && n.channels() == channels);
+                if fits {
+                    let (next_id, duration_ms) = d.next.as_ref().map(|(id, n)| (*id, n.duration_ms())).unwrap();
+                    d.next_started = true;
+                    let mut i = self.inner.lock().unwrap();
+                    i.segments.push_back(Segment { id: next_id, start_frame: 0, played_frames: 0, queued: 0, decoded_all: false, duration_ms });
+                    true
+                } else {
+                    false
+                }
+            }
+        }
+    }
+
+    /// Llena `out` (intercalado, con el formato de [`Engine::format`]). Nunca espera: si el candado está
+    /// ocupado, entrega silencio.
+    pub fn render(&self, out: &mut [i16]) {
+        let Ok(mut i) = self.inner.try_lock() else {
+            out.fill(0);
+            return;
+        };
+        let ch = i.channels.max(1) as usize;
+        let frames = out.len() / ch;
+        let target = if i.playing { i.volume } else { 0.0 };
+        let step = 1.0 / RAMP_FRAMES as f32;
+        let mut written = 0;
+        let mut advanced = false;
+        while written < frames {
+            // Silencio en pausa una vez terminado el fundido: no se consume nada.
+            if !i.playing && i.gain <= 0.0 {
+                break;
+            }
+            let Some(front) = i.segments.front() else { break };
+            if front.queued < ch {
+                if front.decoded_all && i.segments.len() > 1 {
+                    i.segments.pop_front();
+                    i.advanced = i.advanced.wrapping_add(1);
+                    advanced = true;
+                    continue;
+                }
+                if front.decoded_all {
+                    i.playing = false;
+                    i.ended = true;
+                }
+                break;
+            }
+            let gain = if i.gain < target { (i.gain + step).min(target) } else { (i.gain - step).max(target) };
+            i.gain = gain;
+            for c in 0..ch {
+                let s = i.buf.pop_front().unwrap_or(0);
+                out[written * ch + c] = (s as f32 * gain) as i16;
+            }
+            let seg = i.segments.front_mut().unwrap();
+            seg.queued -= ch;
+            seg.played_frames += 1;
+            written += 1;
+        }
+        out[written * ch..].fill(0);
+        drop(i);
+        if advanced || written > 0 {
+            self.wake.notify_all();
+        }
+    }
+
+    /// Hilo que mantiene el colchón lleno. Termina con [`Engine::shutdown`].
+    pub fn spawn_decoder(self: &Arc<Self>) -> std::thread::JoinHandle<()> {
+        let engine = Arc::clone(self);
+        std::thread::Builder::new()
+            .name("stone-motor-decoder".into())
+            .spawn(move || {
+                while !engine.quit.load(Ordering::Acquire) {
+                    if !engine.pump() {
+                        let d = engine.decoders.lock().unwrap();
+                        let _ = engine.wake.wait_timeout(d, std::time::Duration::from_millis(50));
+                    }
+                }
+            })
+            .expect("hilo del decodificador")
+    }
+
+    pub fn shutdown(&self) {
+        self.quit.store(true, Ordering::Release);
+        self.wake.notify_all();
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Una canción de prueba: rampa de valores para saber exactamente qué muestra suena.
+    struct Fake { rate: u32, ch: u8, total: usize, pos: usize, value: i16 }
+
+    impl Pcm for Fake {
+        fn sample_rate(&self) -> u32 { self.rate }
+        fn channels(&self) -> u8 { self.ch }
+        fn duration_ms(&self) -> u64 { (self.total as u64) * 1000 / self.rate as u64 }
+        fn next(&mut self) -> Option<Vec<i16>> {
+            if self.pos >= self.total { return None; }
+            let n = 1000.min(self.total - self.pos);
+            self.pos += n;
+            Some(vec![self.value; n * self.ch as usize])
+        }
+        fn seek(&mut self, ms: u64) -> u64 {
+            self.pos = (ms as usize * self.rate as usize / 1000).min(self.total);
+            (self.pos * 1000 / self.rate as usize) as u64
+        }
+    }
+
+    fn fake(frames: usize, value: i16) -> Box<dyn Pcm> {
+        Box::new(Fake { rate: 1000, ch: 2, total: frames, pos: 0, value })
+    }
+
+    fn fill(e: &Engine) { while e.pump() {} }
+
+    fn play_frames(e: &Engine, frames: usize) -> Vec<i16> {
+        let mut out = vec![0; frames * 2];
+        e.render(&mut out);
+        out
+    }
+
+    #[test]
+    fn plays_with_fade_in_and_reports_position() {
+        let e = Engine::new();
+        assert_eq!(e.load(7, fake(3000, 10_000), 0), (1000, 2));
+        fill(&e);
+        assert_eq!(play_frames(&e, 10), vec![0; 20], "en pausa no suena ni avanza");
+        assert_eq!(e.snapshot().position_ms, 0);
+        e.play();
+        let out = play_frames(&e, 500);
+        assert!(out[0] < 100, "empieza con fundido");
+        assert_eq!(out[999], 10_000, "luego a volumen completo");
+        let s = e.snapshot();
+        assert_eq!((s.track, s.position_ms, s.duration_ms, s.playing), (7, 500, 3000, true));
+    }
+
+    #[test]
+    fn gapless_advances_to_next_and_then_ends() {
+        let e = Engine::new();
+        e.load(1, fake(1000, 1), 0);
+        e.set_next(2, fake(500, 2));
+        e.play();
+        fill(&e);
+        let out = play_frames(&e, 1200);
+        assert_eq!(out[2 * 999], 1, "última muestra de la primera");
+        assert_eq!(out[2 * 1000], 2, "sin silencio entre canciones");
+        let s = e.snapshot();
+        assert_eq!((s.track, s.advanced, s.position_ms), (2, 1, 200));
+        play_frames(&e, 400);
+        let s = e.snapshot();
+        assert!(s.ended && !s.playing);
+    }
+
+    #[test]
+    fn different_format_waits_for_kotlin() {
+        let e = Engine::new();
+        e.load(1, fake(100, 1), 0);
+        e.set_next(2, Box::new(Fake { rate: 2000, ch: 2, total: 100, pos: 0, value: 2 }));
+        e.play();
+        fill(&e);
+        play_frames(&e, 300);
+        let s = e.snapshot();
+        assert_eq!((s.track, s.advanced, s.ended), (1, 0, true), "Kotlin carga la siguiente y reabre la salida");
+    }
+
+    #[test]
+    fn seek_and_pause_with_fade_out() {
+        let e = Engine::new();
+        e.load(1, fake(10_000, 5000), 2000);
+        assert_eq!(e.snapshot().position_ms, 2000, "carga desde donde se dejó");
+        e.play();
+        fill(&e);
+        e.seek(6000);
+        fill(&e);
+        play_frames(&e, 1000);
+        assert_eq!(e.snapshot().position_ms, 7000);
+        e.pause();
+        let out = play_frames(&e, 1000);
+        assert!(out[0] > 0 && out[2 * RAMP_FRAMES] == 0, "fundido de salida y luego silencio");
+        let paused_at = e.snapshot().position_ms;
+        play_frames(&e, 1000);
+        assert_eq!(e.snapshot().position_ms, paused_at, "en pausa no avanza");
+    }
+
+    #[test]
+    fn volume_and_stop() {
+        let e = Engine::new();
+        e.load(1, fake(5000, 10_000), 0);
+        e.set_volume(0.5);
+        e.play();
+        fill(&e);
+        let out = play_frames(&e, 1000);
+        assert_eq!(out[1999], 5000);
+        e.stop();
+        assert_eq!(e.snapshot().track, -1);
+        assert_eq!(play_frames(&e, 10), vec![0; 20]);
+    }
+
+    #[test]
+    fn decoder_thread_fills_the_buffer() {
+        let e = Engine::new();
+        e.load(1, fake(4000, 3), 0);
+        let t = e.spawn_decoder();
+        e.play();
+        let mut heard = 0;
+        for _ in 0..200 {
+            if play_frames(&e, 100).iter().any(|&s| s != 0) { heard += 1; }
+            std::thread::sleep(std::time::Duration::from_millis(1));
+        }
+        e.shutdown();
+        t.join().unwrap();
+        assert!(heard > 30, "el hilo mantiene el colchón: {heard}");
+    }
+
+    #[test]
+    fn plays_a_real_mpt4_file() {
+        use crate::convert::{convert, tests::wav};
+        let (file, pcm) = wav(8000, 8000, 2);
+        let mut bytes = Vec::new();
+        convert(std::io::Cursor::new(file), "wav", &mut bytes, 0, &mut None, |_| true).unwrap();
+        let path = std::env::temp_dir().join(format!("stone-motor-{}.mpt4", std::process::id()));
+        std::fs::write(&path, &bytes).unwrap();
+        let reader = Mpt4Reader::open(File::open(&path).unwrap()).unwrap();
+        let e = Engine::new();
+        assert_eq!(e.load(1, Box::new(reader), 0), (8000, 2));
+        e.set_volume(1.0);
+        e.play();
+        fill(&e);
+        let mut out = vec![0; 8000 * 2];
+        e.render(&mut out);
+        std::fs::remove_file(&path).ok();
+        // Tras el fundido de entrada, cada muestra es la del original.
+        assert_eq!(&out[2 * 300..2 * 400], &pcm[2 * 300..2 * 400]);
+        play_frames(&e, 1); // la salida vuelve a pedir y ve que no queda nada
+        assert!(e.snapshot().ended);
+    }
+}

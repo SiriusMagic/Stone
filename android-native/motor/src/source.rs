@@ -31,6 +31,8 @@ pub struct Opened {
     pub channels: u8,
     pub tags: Tags,
     pub cover: Option<Vec<u8>>,
+    /// Duración si el archivo la declara (MP3 sin cabecera Xing puede no hacerlo).
+    pub duration_ms: Option<u64>,
     reader: Box<dyn symphonia::core::formats::FormatReader>,
     decoder: Box<dyn symphonia::core::codecs::Decoder>,
     track_id: u32,
@@ -98,10 +100,24 @@ pub fn open<R: Read + Seek + Send + Sync + 'static>(input: R, extension: &str) -
         .map_err(map_err)?;
     let sample_rate = params.sample_rate.unwrap_or(44_100);
     let channels = params.channels.map(|c| c.count()).unwrap_or(2).clamp(1, 8) as u8;
-    Ok(Opened { sample_rate, channels, tags, cover, reader, decoder, track_id, buffer: None })
+    let duration_ms = params.n_frames.map(|n| n * 1000 / sample_rate.max(1) as u64);
+    Ok(Opened { sample_rate, channels, tags, cover, duration_ms, reader, decoder, track_id, buffer: None })
 }
 
 impl Opened {
+    /// Salta a `ms`; devuelve el instante real al que llegó.
+    pub fn seek_ms(&mut self, ms: u64) -> Result<u64, SourceError> {
+        use symphonia::core::formats::{SeekMode, SeekTo};
+        use symphonia::core::units::Time;
+        let time = Time::new(ms / 1000, (ms % 1000) as f64 / 1000.0);
+        let to = self
+            .reader
+            .seek(SeekMode::Accurate, SeekTo::Time { time, track_id: Some(self.track_id) })
+            .map_err(map_err)?;
+        self.decoder.reset();
+        Ok(to.actual_ts * 1000 / self.sample_rate.max(1) as u64)
+    }
+
     /// Siguiente trozo de PCM intercalado (`channels` canales), o `None` al terminar.
     /// Los paquetes dañados se saltan, como haría cualquier reproductor.
     pub fn next_chunk(&mut self) -> Result<Option<&[i16]>, SourceError> {
@@ -122,7 +138,7 @@ impl Opened {
             };
             let spec = *decoded.spec();
             let frames = decoded.capacity() as u64;
-            let need_new = self.buffer.as_ref().map_or(true, |b| (b.capacity() as u64) < frames * spec.channels.count() as u64);
+            let need_new = self.buffer.as_ref().is_none_or(|b| (b.capacity() as u64) < frames * spec.channels.count() as u64);
             if need_new {
                 self.buffer = Some(SampleBuffer::<i16>::new(frames, spec));
             }
