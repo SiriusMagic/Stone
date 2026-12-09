@@ -56,6 +56,9 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
 - **settings**: `get`, `set_language`, `set_audio_mode`, `set_transitions`, `set_hardware_acceleration`,
   `set_play_with_others`, `set_option`.
 - **library / playlist (extra)**: `library_set_favorite`, `playlist_rename`, `playlist_delete`.
+- **motor (Rust)**: `library_motor_status` (carpeta, calidad y progreso), `library_motor_convert` (convertir lo que
+  falta, en segundo plano) y `library_motor_pause`. Elegir la carpeta de destino no tiene herramienta: lo hace la
+  persona en Ajustes › Carpeta de destino.
 - **metadata (lotes)**: `search_lyrics`, `fetch_lyrics`, `suggest_tags`, `suggest_tags_many`, `rename`,
   `prepare_write`, `history`, `undo`.
 - **stone**: `help`, `troubleshoot` (diccionario de soluciones), `activity` (tus últimas llamadas y errores),

@@ -1,4 +1,4 @@
-# Sin publicar
+# Stone Kotlin 1.8.4
 
 - **Motor de Stone en Rust (fase 1 de 4, `docs/MOTOR-RUST.md`).** Nuevo núcleo `android-native/motor/` sin recolector
   de basura: lee MP3, AAC/M4A, FLAC, OGG y WAV y los convierte al formato del motor (`.mpt4`, códec MPT4.5) con sus
@@ -11,6 +11,7 @@
   cambiar carpeta o calidad, ver el progreso y «Convertir lo que falta».
 - MCP: `library_motor_status`, `library_motor_convert` y `library_motor_pause`.
 - Todavía reproduce Media3; se va en las fases 2 (audio) y 3 (video).
+- El APK pasa de 4,1 MB a 10 MB: lleva el motor para los tres tipos de procesador (arm64, arm de 32 bits y x86_64).
 
 # Stone Kotlin 1.8.3
 
