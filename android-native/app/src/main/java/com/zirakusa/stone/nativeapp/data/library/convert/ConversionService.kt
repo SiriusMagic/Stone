@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.net.Uri
+import androidx.core.net.toUri
 import android.os.Build
 import android.os.IBinder
 import androidx.core.app.NotificationCompat
@@ -49,7 +50,7 @@ class ConversionService : Service() {
         }
         work = scope.launch {
             val songs = LibraryRepository(applicationContext).cached().songs
-            LibraryConverter(applicationContext).run(Uri.parse(folder), store.motorQuality(), songs)
+            LibraryConverter(applicationContext).run(folder.toUri(), store.motorQuality(), songs)
             LibraryConverter.state.value.let { done ->
                 if (done.phase == ConversionState.Phase.FINISHED && done.done == done.total && done.failed == 0)
                     store.setMotorSignature(MotorSync.signature(songs))

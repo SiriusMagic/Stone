@@ -2,6 +2,7 @@ package com.zirakusa.stone.nativeapp.data.library.convert
 
 import android.content.Context
 import android.net.Uri
+import androidx.core.net.toUri
 import android.provider.DocumentsContract
 import android.provider.OpenableColumns
 import com.zirakusa.stone.core.Song
@@ -88,7 +89,7 @@ class LibraryConverter(private val context: Context) {
         val part = root.createPart(file) ?: return -1
         var cover: ByteArray? = null
         val result = runCatching {
-            val input = resolver.openFileDescriptor(Uri.parse(source.getString("id")), "r") ?: error("sin original")
+            val input = resolver.openFileDescriptor(source.getString("id").toUri(), "r") ?: error("sin original")
             val output = resolver.openFileDescriptor(part, "rwt") ?: run { input.close(); error("sin destino") }
             val listener = object : MotorNative.Listener {
                 override fun onProgress(ms: Long): Boolean {
@@ -110,7 +111,7 @@ class LibraryConverter(private val context: Context) {
 
     /** Nombre, tamaño y fecha del original: lo que el índice compara para saber si cambió. */
     private fun sourceOf(song: Song): JSONObject? = runCatching {
-        resolver.query(Uri.parse(song.uri), arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+        resolver.query(song.uri.toUri(), arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
             if (!c.moveToFirst()) return@use null
             JSONObject().put("id", song.uri).put("name", c.getString(0).orEmpty())
                 .put("size", song.size).put("modified", song.modifiedMs)

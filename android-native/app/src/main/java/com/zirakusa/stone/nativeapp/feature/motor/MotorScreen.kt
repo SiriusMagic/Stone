@@ -3,6 +3,7 @@ package com.zirakusa.stone.nativeapp.feature.motor
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import androidx.core.net.toUri
 import android.provider.DocumentsContract
 import androidx.activity.compose.ManagedActivityResultLauncher
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -119,7 +120,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
 /** El nombre que la persona reconoce: «Music/Stone» en vez del `content://` completo. */
 internal fun folderLabel(folder: String): String = runCatching {
-    DocumentsContract.getTreeDocumentId(Uri.parse(folder)).substringAfter(':').ifEmpty { "/" }
+    DocumentsContract.getTreeDocumentId(folder.toUri()).substringAfter(':').ifEmpty { "/" }
 }.getOrDefault(folder)
 
 /** Selector de carpeta de destino: guarda el permiso de lectura y escritura para siempre. */
