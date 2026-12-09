@@ -11,6 +11,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Headphones
 import androidx.compose.material.icons.filled.QueueMusic
 import androidx.compose.material.icons.filled.Settings
@@ -263,8 +264,9 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
         Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize().padding(padding)
             .padding(bottom = if (layout.showMiniPlayer) miniPlayerHeight else 0.dp)) {
-            if (player.failed) Text(stringResource(if (player.ready) R.string.playback_failed
-                else R.string.playback_connect_failed), color = MaterialTheme.colorScheme.error)
+            if (player.failed) PlaybackErrorBanner(
+                player.error.ifEmpty { stringResource(if (player.ready) R.string.playback_failed
+                    else R.string.playback_connect_failed) }, playback::dismissError)
             if (layout.fullPlayer) PlayerScreen(player, currentSong, playback,
                 { playerOpen = false }, library::delete, { library.refresh() },
                 state.playlists, library::createPlaylist, library::addToPlaylist,
@@ -319,7 +321,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                     if (!it) settingsPage = null
                 }, artistDestination = artistDestination,
                 onArtistDestinationConsumed = { artistDestination = null },
-                onDelete = library::delete,
+                onDelete = { song -> playback.remove(song.id); library.delete(song) },
                 layout = layout, landscapeLayoutMode = landscapeMode,
                 onLandscapeLayoutChange = {
                     settingsStore.setLandscapeLayoutMode(it)
@@ -531,5 +533,19 @@ private fun cyclePlayMode(context: android.content.Context, state: com.zirakusa.
         scaleX = .82f + .18f * t; scaleY = .82f + .18f * t
         alpha = (t * 1.6f).coerceAtMost(1f)
         transformOrigin = androidx.compose.ui.graphics.TransformOrigin(.12f, .96f)
+    }
+}
+
+/** Aviso rojo de reproducción: dice el motivo real y se cierra con ×. */
+@Composable
+private fun PlaybackErrorBanner(message: String, onDismiss: () -> Unit) {
+    androidx.compose.foundation.layout.Row(Modifier.fillMaxWidth().padding(start = 16.dp),
+        verticalAlignment = Alignment.CenterVertically) {
+        Text(message, Modifier.weight(1f), color = MaterialTheme.colorScheme.error,
+            style = MaterialTheme.typography.bodySmall)
+        androidx.compose.material3.IconButton(onClick = onDismiss) {
+            androidx.compose.material3.Icon(Icons.Filled.Close,
+                stringResource(R.string.close), tint = MaterialTheme.colorScheme.error)
+        }
     }
 }

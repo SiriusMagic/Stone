@@ -52,7 +52,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ConversionService.kt` (167) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
 - `LibraryConverter.kt` (244) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
 - `MotorLibrary.kt` (72) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
-- `MotorSongs.kt` (98) «Cargar música de la carpeta»:
+- `MotorSongs.kt` (118) «Cargar música de la carpeta»:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
 ## app/data/library/lyrics
@@ -72,7 +72,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `FolderScanner.kt` (77) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (62) Disposable index only;
-- `LibraryRepository.kt` (120) Whole-device scanning is on and Android granted the media permission.
+- `LibraryRepository.kt` (130) Whole-device scanning is on and Android granted the media permission.
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 
@@ -253,7 +253,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (645) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (655) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -270,7 +270,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/playback/motor
 - `MotorEffects.kt` (33) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
-- `MotorPlayer.kt` (444) El único reproductor de Stone:
+- `MotorPlayer.kt` (452) El único reproductor de Stone:
 - `MotorVideo.kt` (37) Lo que [MotorPlayer] necesita para el video (fase 3):
 
 ## app/playback/session
@@ -278,7 +278,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (536) La persona cerró la barra de estado del motor para esta fase;
+- `StoneApp.kt` (552) La persona cerró la barra de estado del motor para esta fase;
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.

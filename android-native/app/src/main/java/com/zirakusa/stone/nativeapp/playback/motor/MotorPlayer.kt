@@ -56,6 +56,8 @@ class MotorPlayer(context: Context) : StonePlayer {
     private var level = 1f
     private var ducked = false
     private var error: String? = null
+    /** Canciones rotas saltadas seguidas; si todas fallan, se para con el error. */
+    private var skipped = 0
     private var snap = Snap()
     /** Número de Rust → entrada de la cola. */
     private val tracks = HashMap<Long, Item>()
@@ -152,7 +154,7 @@ class MotorPlayer(context: Context) : StonePlayer {
     override fun setMediaItems(items: List<StoneMedia>, startIndex: Int, startPositionMs: Long) {
         this.items = items.map(::Item)
         index = startIndex.coerceIn(0, (this.items.size - 1).coerceAtLeast(0))
-        error = null
+        error = null; skipped = 0
         if (this.items.isEmpty()) { stopEngine(); state = STATE_ENDED; changed(); return }
         loadCurrent(startPositionMs.coerceAtLeast(0))
     }
@@ -327,13 +329,19 @@ class MotorPlayer(context: Context) : StonePlayer {
             main.post {
                 if (loaded !== item) return@post
                 size = opened
-                if (ok) { state = STATE_READY; error = null; startPolling(); changed() }
-                else fail("No se pudo abrir «${item.media.title.ifEmpty { uri.substringAfterLast('/') }}»" +
+                if (ok) { state = STATE_READY; error = null; skipped = 0; startPolling(); changed(); return@post }
+                val message = "No se pudo abrir «${item.media.title.ifEmpty { uri.substringAfterLast('/') }}»" +
                     when {
                         problem.isNotEmpty() -> ": $problem"
                         video && !MotorVideo.motorCanTry(null, uri) -> ": el motor aún no lee este formato de video"
                         else -> ""
-                    })
+                    }
+                // Sonando: una canción rota (borrada, sin permiso) no detiene la música; se pasa a la siguiente.
+                val next = nextIndex()?.takeIf { play && it != index && skipped < items.size }
+                if (next == null) { skipped = 0; fail(message); return@post }
+                skipped++; index = next
+                transitionReason = StonePlayer.TRANSITION_AUTO
+                loadCurrent(0)
             }
         }
     }

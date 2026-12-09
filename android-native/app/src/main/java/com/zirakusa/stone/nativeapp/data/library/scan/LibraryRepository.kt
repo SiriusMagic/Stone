@@ -56,7 +56,7 @@ class LibraryRepository(context: Context) {
     }
     /** Suma las canciones cargadas de la carpeta de destino cuyo original no está ya en [songs]. */
     private fun withMotor(songs: List<Song>): List<Song> {
-        val extra = motorSongs.songs(songs.mapTo(HashSet()) { it.uri })
+        val extra = motorSongs.songs(songs.mapTo(HashSet()) { it.uri }, disposition.deletedIds() + disposition.purgedIds())
         return if (extra.isEmpty()) songs else (songs + extra).distinctBy { it.id }.sortedBy { it.title.lowercase() }
     }
 
@@ -101,12 +101,22 @@ class LibraryRepository(context: Context) {
     /** Deletes the file from the device. Blocking I/O: call from a background dispatcher. */
     fun deletePermanently(song: Song): Boolean {
         if (!SongFileDeleter.delete(appContext, song.uri)) return false
-        disposition.purge(song.id)
-        imported.remove(song.uri)
+        markPurged(song)
         return true
     }
 
-    fun markPurged(song: Song) { disposition.purge(song.id); imported.remove(song.uri) }
+    fun markPurged(song: Song) {
+        disposition.purge(song.id)
+        imported.remove(song.uri)
+        dropMotorCopy(song)
+    }
+
+    /** Eliminar para siempre también borra la copia convertida (`.mpt4`) de la carpeta de destino. */
+    private fun dropMotorCopy(song: Song) {
+        val copy = motorSongs.forget(song.uri) ?: return
+        if (copy != song.uri && runCatching { SongFileDeleter.delete(appContext, copy) }.getOrDefault(false))
+            disposition.purge("local:$copy")
+    }
 
     private fun entries(songs: List<Song>): CachedLibrary {
         val deleted = disposition.deletedIds()

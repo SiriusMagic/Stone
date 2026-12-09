@@ -32,13 +32,32 @@ class MotorSongs(context: Context) {
     /** ¿La persona ya cargó la carpeta alguna vez? Entonces se vuelve a leer sola al terminar cada conversión. */
     val loaded: Boolean get() = index.exists()
 
-    /** Canciones cargadas, sin las que tienen su original entre [knownUris]. */
-    @Synchronized fun songs(knownUris: Set<String>): List<Song> = runCatching {
-        val values = JSONArray(index.takeIf(File::exists)?.readText() ?: return emptyList())
-        List(values.length()) { values.getJSONObject(it) }
-            .filter { it.optString("source") !in knownUris }
+    /**
+     * Canciones cargadas, sin las que tienen su original entre [knownUris] ni aquellas cuyo original la persona
+     * borró en Stone ([droppedSources], ids `local:…` en la papelera o eliminados): borrar una canción también
+     * esconde su copia convertida, para que no vuelva a aparecer.
+     */
+    @Synchronized fun songs(knownUris: Set<String>, droppedSources: Set<String> = emptySet()): List<Song> = runCatching {
+        entries().filter { it.optString("source").let { source -> source !in knownUris && sourceId(source) !in droppedSources } }
             .map { SongJson.fromJson(it.getJSONObject("song")) }
     }.getOrDefault(emptyList())
+
+    /**
+     * El original [sourceUri] se eliminó para siempre: quita su copia de la lista y devuelve la dirección del
+     * `.mpt4` para borrarlo también (o null si no había copia cargada).
+     */
+    @Synchronized fun forget(sourceUri: String): String? = runCatching {
+        val all = entries()
+        val gone = all.filter { it.optString("source") == sourceUri }
+        if (gone.isEmpty()) return null
+        write(JSONArray(all - gone.toSet()))
+        gone.first().getJSONObject("song").optString("uri").takeIf { it.isNotEmpty() }
+    }.getOrNull()
+
+    private fun entries(): List<JSONObject> {
+        val values = JSONArray(index.takeIf(File::exists)?.readText() ?: return emptyList())
+        return List(values.length()) { values.getJSONObject(it) }
+    }
 
     /** Lee la carpeta de destino y guarda sus canciones. Fuera del hilo principal. */
     suspend fun load(knownUris: Collection<String>): Result = withContext(Dispatchers.IO) {
@@ -90,6 +109,7 @@ class MotorSongs(context: Context) {
 
     companion object {
         private const val COVERS = ".portadas"
+        private fun sourceId(source: String) = "local:$source"
         private val changes = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
         /** Avisa a la biblioteca de que hay canciones nuevas cargadas. */
         val updates = changes.asSharedFlow()

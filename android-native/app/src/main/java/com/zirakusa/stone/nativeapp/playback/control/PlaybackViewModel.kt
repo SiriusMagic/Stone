@@ -87,6 +87,8 @@ enum class HardwareAcceleration(val key: String) {
 data class PlaybackState(val ready: Boolean = false, val title: String = "", val artist: String = "",
     val playing: Boolean = false, val shuffle: Boolean = false, val repeat: Int = StonePlayer.REPEAT_MODE_OFF,
     val queue: List<QueueEntry> = emptyList(), val index: Int = -1, val failed: Boolean = false,
+    /** Por qué falló, tal como lo cuenta el motor (vacío si no se sabe). */
+    val error: String = "",
     val currentId: String = "", val favorite: Boolean = false, val speed: Float = 1f,
     val equalizerEnabled: Boolean = false, val equalizerValues: List<Int> = List(10) { 0 },
     val equalizerPreset: String = "Personalizado",
@@ -135,6 +137,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     private var systemArtworkJob: Job? = null
     private var systemArtworkGeneration = 0L
     private val systemArtworkSources = mutableMapOf<String, ArtworkSource>()
+    private var dismissedError: String? = null
     private var manualShuffle = false
     private var originalQueueIds: List<String> = emptyList()
 
@@ -210,6 +213,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             QueueEntry(item.mediaId, item.title, item.artist, item.uri, item.album)
         }
         val actualId = player.currentMediaItem?.mediaId.orEmpty()
+        val error = player.playerError
         val currentId = requested.shown(actualId, player.playbackState == StonePlayer.STATE_READY)
         // While the tapped song is pinned, title and position come from its queue entry.
         val pinned = queue.indexOfFirst { it.id == currentId }.takeIf { currentId != actualId && it >= 0 }
@@ -218,7 +222,8 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             artist = pinned?.let { queue[it].artist } ?: player.currentMediaItem?.artist.orEmpty(),
             playing = player.isPlaying,
             shuffle = manualShuffle, repeat = player.repeatMode,
-            queue = queue, index = pinned ?: player.currentMediaItemIndex, failed = player.playerError != null,
+            queue = queue, index = pinned ?: player.currentMediaItemIndex,
+            failed = error != null && error != dismissedError, error = error.orEmpty(),
             currentId = currentId,
             favorite = data.isFavorite(currentId),
             speed = speed, equalizerEnabled = equalizerEnabled,
@@ -526,6 +531,11 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             previous = current
         }
         player.repeatMode = previousRepeat
+    }
+    /** La persona cerró el aviso rojo: no vuelve hasta que falle otra cosa. */
+    fun dismissError() {
+        dismissedError = controller?.playerError
+        if (!mutable.value.ready) mutable.value = mutable.value.copy(failed = false) else publish()
     }
     fun remove(id: String) {
         val player = controller ?: return

@@ -1,3 +1,14 @@
+# Stone Kotlin 1.8.10
+
+- **Las canciones borradas ya no vuelven.** Al vaciar la papelera, la copia convertida (`.mpt4`) de la carpeta de
+  destino volvía a entrar en la biblioteca como si fuera otra canción. Ahora borrar una canción también esconde su
+  copia, y «Eliminar para siempre» borra el `.mpt4` de la carpeta de destino.
+- **El aviso rojo dice qué pasó y se puede cerrar.** En vez de «No se pudo reproducir esta canción…», muestra el motivo
+  real (por ejemplo, qué archivo no se pudo abrir) y tiene una ✕ para quitarlo.
+- **Una canción rota ya no para la música:** si está sonando y la siguiente no se puede abrir (borrada, sin permiso),
+  Stone pasa a la que sigue. Solo se detiene y avisa si ninguna se puede abrir.
+- Borrar una canción desde la biblioteca también la quita de la cola de reproducción.
+
 # Stone Kotlin 1.8.9
 
 - **Nuevo: «Cargar música de la carpeta»** en Ajustes › Carpeta de destino. Pone en tu biblioteca las canciones ya
