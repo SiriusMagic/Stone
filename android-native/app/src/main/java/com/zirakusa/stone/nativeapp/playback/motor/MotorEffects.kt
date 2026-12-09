@@ -1,0 +1,32 @@
+package com.zirakusa.stone.nativeapp.playback.motor
+
+import com.zirakusa.stone.nativeapp.motor.MotorNative
+
+/**
+ * Ecualizador y refuerzo de volumen para el motor. Los ajustes llegan por el mismo sitio que antes
+ * (`PlaybackEqualizer`, `PlaybackVolumeBoost`) y aquí se guardan para el reproductor activo y el siguiente.
+ */
+internal object MotorEffects {
+    @Volatile var player: MotorPlayer? = null
+    @Volatile private var eqEnabled = false
+    @Volatile private var eqValues = IntArray(10)
+    @Volatile private var boostPercent = 100
+
+    fun equalizer(enabled: Boolean, values: IntArray) {
+        eqEnabled = enabled; eqValues = values.copyOf(10)
+        player?.onEngine(::apply)
+    }
+
+    /** 100 = sin refuerzo; hasta 300. */
+    fun boost(percent: Int) {
+        boostPercent = percent.coerceIn(100, 300)
+        player?.onEngine(::apply)
+    }
+
+    /** En el hilo del motor. */
+    fun apply(handle: Long) {
+        if (handle == 0L) return
+        MotorNative.playerEqualizer(handle, eqEnabled, eqValues)
+        MotorNative.playerBoost(handle, boostPercent)
+    }
+}

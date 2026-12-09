@@ -636,6 +636,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     private fun mediaItem(song: Song): MediaItem {
         val metadata = MediaMetadata.Builder().setTitle(song.title).setArtist(song.artist)
             .setAlbumTitle(song.album)
+            .setMediaType(if (song.isVideo) MediaMetadata.MEDIA_TYPE_VIDEO else MediaMetadata.MEDIA_TYPE_MUSIC)
         // An extracted cover is a safe fallback while the derived watermark is
         // being prepared. Embedded artwork is loaded by ArtworkLoader below.
         if (song.artworkUri.isNotBlank()) metadata.setArtworkUri(song.artworkUri.toUri())

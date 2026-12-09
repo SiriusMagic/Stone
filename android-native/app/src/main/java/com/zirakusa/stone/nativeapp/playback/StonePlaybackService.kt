@@ -32,6 +32,9 @@ import com.zirakusa.stone.nativeapp.playback.control.StoneEcoEngine
 import com.zirakusa.stone.nativeapp.playback.control.TrackTransitions
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnosticSnapshot
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnostics
+import com.zirakusa.stone.nativeapp.motor.MotorNative
+import com.zirakusa.stone.nativeapp.playback.motor.MotorPlayer
+import com.zirakusa.stone.nativeapp.playback.motor.MotorRouting
 
 /** Sole owner of playback; the UI only connects with a MediaController. */
 class StonePlaybackService : MediaSessionService() {
@@ -251,6 +254,7 @@ class StonePlaybackService : MediaSessionService() {
         fun applyPlayerVolume() {
             val target = if (volumePercent <= 0) 0f else modeGain * transitionFade * sleepFade
             activePlayer?.let { if (it.volume != target) it.volume = target }
+            instance?.motor?.let { if (it.volume != target) it.volume = target }
         }
 
         fun setSleepFade(value: Float) { sleepFade = value.coerceIn(0f, 1f); applyPlayerVolume() }
@@ -261,8 +265,8 @@ class StonePlaybackService : MediaSessionService() {
             instance?.ecoEngine?.let { engine -> activePlayer?.let { engine.setGaplessRequired(gapless, it) } }
         }
 
-        /** The service's player, for the home-screen widget (null when the service is not running). */
-        fun currentPlayer(): Player? = activePlayer
+        /** The session's player (motor or ExoPlayer), for the home-screen widget; null when stopped. */
+        fun currentPlayer(): Player? = instance?.session?.player ?: activePlayer
 
         fun hideVolumeOverlay(forRevision: Long) {
             if (mutableVolumeUi.value.revision == forRevision)
@@ -270,6 +274,8 @@ class StonePlaybackService : MediaSessionService() {
         }
     }
     private var session: MediaSession? = null
+    /** Rust engine for music queues; null when the native library is missing (ExoPlayer plays all). */
+    private var motor: Player? = null
     private var ecoEngine: StoneEcoEngine? = null
     private var transitions: TrackTransitions? = null
     private val audioDeviceCallback = object : AudioDeviceCallback() {
@@ -411,7 +417,14 @@ class StonePlaybackService : MediaSessionService() {
         if (diagnosticBoostDisabled) volumeBoost?.disableForDiagnostics()
         val openApp = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        session = MediaSession.Builder(this, player).setSessionActivity(openApp).build()
+        motor = if (MotorNative.available) MotorPlayer(this).also {
+            it.addListener(StoneWidgetProvider.listener(applicationContext))
+        } else null
+        val routing = MotorRouting(player, { motor }) { chosen ->
+            applyPlayerVolume()
+            logAudio("service.player-switched(${if (chosen === motor) "motor" else "exoplayer"})", player = chosen)
+        }
+        session = MediaSession.Builder(this, player).setSessionActivity(openApp).setCallback(routing).build()
         registerAudioDiagnostics()
         logAudio("service.media-session-created", includeSystemEffects = true, player = player)
     }
@@ -437,8 +450,11 @@ class StonePlaybackService : MediaSessionService() {
         unregisterAudioDiagnostics()
         transitions?.release()
         transitions = null
-        session?.run { player.release(); release() }
+        session?.release()
         session = null
+        motor?.release()
+        motor = null
+        activePlayer?.release()
         activePlayer = null
         StoneWidgetProvider.refresh(applicationContext)
         volumeBoost?.release()

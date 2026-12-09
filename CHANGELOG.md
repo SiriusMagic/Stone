@@ -1,3 +1,11 @@
+# Sin publicar
+
+- **La música ya suena con el motor de Stone en Rust (fase 2).** Sale directo por AAudio, sin Media3: lee la versión
+  convertida (`.mpt4`) y, si aún no está, el archivo original. Pasa a la siguiente canción sin silencio cuando tienen
+  el mismo formato. El ecualizador y el refuerzo de volumen funcionan dentro del motor. Se pausa al quitar los
+  auriculares o con una llamada, y baja el volumen con los avisos. Los videos siguen con el reproductor anterior.
+- Aún no en el motor: velocidad de reproducción y crossfade (con la música en el motor no se aplican por ahora).
+
 # Stone Kotlin 1.8.4
 
 - **Motor de Stone en Rust (fase 1 de 4, `docs/MOTOR-RUST.md`).** Nuevo núcleo `android-native/motor/` sin recolector

@@ -49,9 +49,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConversionService.kt` (105) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
-- `LibraryConverter.kt` (133) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
-- `SafFolder.kt` (67) Una carpeta elegida con el selector de Android.
+- `ConversionService.kt` (106) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
+- `LibraryConverter.kt` (134) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
+- `MotorLibrary.kt` (65) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
+- `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
 ## app/data/library/lyrics
 - `EmbeddedLyricsReader.kt` (91) Lyrics embedded in the file:
@@ -142,7 +143,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/motor
 - `MotorLoading.kt` (113) La pantalla de carga:
-- `MotorScreen.kt` (137) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
+- `MotorScreen.kt` (138) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
 - `MotorSettings.kt` (67) Ajustes › Carpeta de destino:
 
 ## app/feature/onboarding
@@ -233,11 +234,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (33) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (56) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
-- `StonePlaybackService.kt` (497) Sole owner of playback;
+- `StonePlaybackService.kt` (513) Sole owner of playback;
 - `StoneWidgetProvider.kt` (131) Home-screen player (4×2):
 - `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
@@ -245,11 +246,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AndroidVolumeMapper.kt` (33) Conversion between Android's discrete STREAM_MUSIC levels and Stone's native 0..100% display.
 - `AudioGenreAnalyzer.kt` (49) On-demand metadata classifier.
 - `GenreEqualizer.kt` (45) Equalizer by genre:
-- `PlaybackEqualizer.kt` (89) Read-only state used by the audio investigation;
-- `PlaybackVolumeBoost.kt` (164) A percentage above 100 maps to a logarithmic gain;
+- `PlaybackEqualizer.kt` (91) Read-only state used by the audio investigation;
+- `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (709) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (710) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (132) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -259,6 +260,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AudioDiagnostics.kt` (213) Read-only audio tracing used while investigating volume changes.
 - `DiagnosticsReportExporter.kt` (33)
 - `PerformanceDiagnostics.kt` (88) /proc exposes this count without allocating a stack trace for every thread.
+
+## app/playback/motor
+- `MotorEffects.kt` (33) Ecualizador y refuerzo de volumen para el motor.
+- `MotorFocus.kt` (87) Lo que ExoPlayer hacía solo y ahora hace Stone:
+- `MotorPlayer.kt` (373) El reproductor de música de Stone:
+- `MotorRouting.kt` (60) Chooses the player for each new queue:
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that

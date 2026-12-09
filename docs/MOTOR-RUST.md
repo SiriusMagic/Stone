@@ -35,9 +35,15 @@ Cine ocupa más que el MP3 de origen: es el precio de no perder nada más. En el
    Kotlin: `motor/MotorNative`, `data/library/convert/` (conversor, carpeta SAF, servicio en primer plano),
    `feature/motor/` (pantalla de carga, elegir carpeta, Ajustes › Carpeta de destino). MCP: `library_motor_status`,
    `library_motor_convert`, `library_motor_pause`. Media3 sigue reproduciendo mientras tanto.
-2. **Reproductor en Rust.** Salida con AAudio (NDK) desde Rust; cola, transiciones, crossfade, ecualizador, modo Eco y
-   volumen en Rust. Sesión de medios con `android.media.session` (notificación, pantalla de bloqueo, Bluetooth,
-   widget). La biblioteca lee del índice del motor. **Aquí se quita Media3 del audio.**
+2. **En curso — Reproductor en Rust.** Hecho: `motor/src/player.rs` (búfer de 2 s, hilo decodificador, siguiente
+   canción sin pausa si tiene el mismo formato, fundidos de 256 muestras), `dsp.rs` (ecualizador de 10 bandas y
+   refuerzo de volumen con limitador suave) y `output.rs` (AAudio, se reabre si cambia el formato o el dispositivo).
+   Kotlin: `playback/motor/` — `MotorPlayer` (un `SimpleBasePlayer`, así la notificación, la pantalla de bloqueo,
+   Bluetooth y el widget siguen igual), `MotorFocus` (foco de audio, auriculares desconectados, wake lock),
+   `MotorEffects` (ecualizador y refuerzo) y `MotorRouting` (las colas de música van al motor; las de video, a
+   ExoPlayer). `MotorLibrary` abre el `.mpt4` convertido o, si aún no existe, el original.
+   Falta: velocidad, crossfade y modo Eco en Rust, y sustituir la sesión de Media3 por `android.media.session`.
+   **Al terminar se quita Media3 del audio.**
 3. **Video en el motor.** Demultiplexar MP4/MKV en Rust, decodificar con `AMediaCodec`, pintar en `ANativeWindow`,
    sincronizar con el reloj de audio de la fase 2. **Aquí desaparece Media3 del todo** (`media3-*` fuera de Gradle).
 4. **Lo demás a Rust.** Búsqueda, etiquetas, letras y base de datos de la biblioteca.

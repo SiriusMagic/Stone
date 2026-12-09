@@ -27,6 +27,9 @@ internal class SafFolder(private val resolver: ContentResolver, private val tree
         }
     }.getOrNull()
 
+    /** El archivo `name` de esta carpeta, si existe. */
+    fun uri(name: String): Uri? = names[name]
+
     fun readText(name: String): String? = names[name]?.let { file ->
         runCatching { resolver.openInputStream(file)?.bufferedReader()?.use { it.readText() } }.getOrNull()
     }

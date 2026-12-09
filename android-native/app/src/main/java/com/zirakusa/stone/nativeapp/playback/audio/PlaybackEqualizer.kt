@@ -25,6 +25,8 @@ class PlaybackEqualizer {
     fun configure(nextEnabled: Boolean, nextValues: IntArray) {
         enabled = nextEnabled
         values = IntArray(10) { nextValues.getOrElse(it) { 0 }.coerceIn(-10, 10) }
+        // La música suena en el motor Rust: el ecualizador se aplica allí; este efecto queda para el video.
+        com.zirakusa.stone.nativeapp.playback.motor.MotorEffects.equalizer(enabled, values)
         apply()
     }
 

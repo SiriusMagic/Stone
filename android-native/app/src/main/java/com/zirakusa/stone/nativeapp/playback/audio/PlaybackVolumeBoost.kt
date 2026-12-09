@@ -72,6 +72,8 @@ class PlaybackVolumeBoost {
 
     fun setPercent(percent: Int, allowBoost: Boolean = true) {
         val value = percent.coerceIn(0, 300)
+        // La música suena en el motor Rust: el mismo refuerzo se aplica allí.
+        com.zirakusa.stone.nativeapp.playback.motor.MotorEffects.boost(if (allowBoost) value else 100)
         val enhancer = effect ?: return
         // LoudnessEnhancer is completely off for the native Android range.
         // It is only enabled when Stone is explicitly above 100%.

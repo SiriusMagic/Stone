@@ -47,7 +47,7 @@ object MotorNative {
     @JvmStatic external fun playerStop(handle: Long)
     @JvmStatic external fun playerEqualizer(handle: Long, enabled: Boolean, values: IntArray)
     @JvmStatic external fun playerBoost(handle: Long, percent: Int)
-    /** `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]`; ver [PlayerSnapshot]. */
+    /** `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]`; ver `Snapshot` en `motor/src/player.rs`. */
     @JvmStatic external fun playerState(handle: Long): LongArray?
 
     const val KIND_MPT4 = 0
