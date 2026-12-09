@@ -561,6 +561,7 @@
     <string name="motor_folder">Pasta de destino</string>
     <string name="motor_channel">Conversão para o motor</string>
     <string name="motor_converting_count">Música %1$d de %2$d</string>
+    <string name="motor_compressing_count">Comprimindo %1$d de %2$d</string>
     <string name="motor_pause">Pausar</string>
     <string name="motor_indexing">Indexando…</string>
     <string name="motor_loading_title">Passando sua música pelo motor</string>
@@ -570,7 +571,7 @@
     <string name="motor_done_summary">Convertidas: %1$d · Com problemas: %2$d</string>
     <string name="motor_done_button">Pronto</string>
     <string name="motor_setup_title">Escolha onde sua música vai morar</string>
-    <string name="motor_setup_hint">O Stone vai converter suas músicas para o formato próprio (.mpt4) na pasta que você escolher. Os arquivos originais não são tocados.</string>
+    <string name="motor_setup_hint">O Stone guardará as suas músicas no próprio formato (.mpt4) na pasta que escolher, primeiro com a qualidade máxima (Cinema) e depois o motor as comprime na qualidade escolhida. Os seus arquivos originais não são alterados.</string>
     <string name="motor_pick_folder">Escolher pasta de destino</string>
     <string name="motor_start">Começar</string>
     <string name="motor_quality_cinema">Cinema</string>
@@ -583,7 +584,7 @@
     <string name="motor_no_folder">Não escolhida</string>
     <string name="motor_change_folder">Mudar pasta</string>
     <string name="motor_quality">Qualidade</string>
-    <string name="motor_quality_change_hint">Vale para as músicas convertidas daqui em diante.</string>
+    <string name="motor_quality_change_hint">Tudo é guardado primeiro em Cinema; o motor comprime o que já foi convertido para a qualidade escolhida. Aumentar a qualidade só afeta o que for novo.</string>
     <string name="motor_convert_pending">Converter o que falta</string>
     <string-array name="motor_phrases">
         <item>Afinando as cordas…</item>

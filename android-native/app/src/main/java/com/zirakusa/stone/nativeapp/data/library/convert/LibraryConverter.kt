@@ -28,9 +28,10 @@ data class ConversionState(
     val converted: Int = 0,
     val error: String = "",
 ) {
-    enum class Phase { IDLE, INDEXING, CONVERTING, FINISHED, FAILED }
+    /** COMPRESSING: el motor baja a la calidad elegida lo que se guardó en Cine. */
+    enum class Phase { IDLE, INDEXING, CONVERTING, COMPRESSING, FINISHED, FAILED }
 
-    val running get() = phase == Phase.INDEXING || phase == Phase.CONVERTING
+    val running get() = phase == Phase.INDEXING || phase == Phase.CONVERTING || phase == Phase.COMPRESSING
     /** Avance total, de 0 a 1. */
     val progress get() = if (total == 0) 0f else ((done + songProgress) / total).coerceIn(0f, 1f)
 }
@@ -39,6 +40,8 @@ data class ConversionState(
  * Convierte la biblioteca a `.mpt4` en la carpeta de destino que eligió la persona. Kotlin solo abre archivos
  * (permisos de Android); leer, convertir y llevar el índice es Rust ([MotorNative]).
  * Los originales nunca se tocan. Cada archivo se escribe como `.part` y se renombra al terminar.
+ * La primera vez todo se guarda en Cine (sin pérdida, la máxima calidad); después el motor comprime cada `.mpt4` a
+ * la calidad elegida ([compress]). Así nunca se pierde más de lo que la persona pidió.
  */
 class LibraryConverter(private val context: Context) {
     private val resolver get() = context.contentResolver
@@ -64,7 +67,7 @@ class LibraryConverter(private val context: Context) {
                 val song = bySource[source.getString("id")] ?: continue
                 state = state.copy(title = song.title, songProgress = 0f)
                 publish(state)
-                val saved = convertOne(root, covers, handle, source, song, quality) { part ->
+                val saved = convertOne(root, covers, handle, source, song, MAX_QUALITY) { part ->
                     publish(state.copy(songProgress = part))
                 }
                 state = if (saved >= 0) state.copy(done = state.done + 1, converted = saved)
@@ -73,6 +76,7 @@ class LibraryConverter(private val context: Context) {
                 if (saved >= 0 && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
             }
             root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
+            if (quality > MAX_QUALITY && !cancelRequested) state = compress(root, handle, quality, state)
             publish(state.copy(phase = ConversionState.Phase.FINISHED, title = "", songProgress = 0f))
         } catch (e: Exception) {
             publish(_state.value.copy(phase = ConversionState.Phase.FAILED, error = e.message.orEmpty()))
@@ -109,6 +113,53 @@ class LibraryConverter(private val context: Context) {
         return MotorNative.catalogPut(handle, source.toString(), file, coverName, result.getJSONObject("info").toString())
     }
 
+    /** Baja a [quality] cada `.mpt4` guardado con más calidad. Devuelve el estado final (con sus fallos sumados). */
+    private suspend fun compress(root: SafFolder, handle: Long, quality: Int, before: ConversionState): ConversionState {
+        val list = JSONArray(MotorNative.catalogCompressible(handle, quality))
+        if (list.length() == 0) return before
+        var state = before.copy(phase = ConversionState.Phase.COMPRESSING, done = 0, total = list.length(), title = "",
+            songProgress = 0f)
+        publish(state)
+        for (i in 0 until list.length()) {
+            if (cancelRequested || !currentCoroutineContext().isActive) break
+            val entry = list.getJSONObject(i)
+            val file = entry.getString("file")
+            state = state.copy(title = file.removeSuffix(".mpt4"), songProgress = 0f)
+            publish(state)
+            val ok = compressOne(root, handle, entry, quality) { part -> publish(state.copy(songProgress = part)) }
+            state = state.copy(done = state.done + 1, failed = state.failed + if (ok) 0 else 1)
+            publish(state)
+            if (ok && state.done % SAVE_EVERY == 0) root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
+        }
+        root.writeBytes(CATALOG, MotorNative.catalogJson(handle).toByteArray())
+        // Al terminar, el contador vuelve a ser el de la conversión: así «Listo» y la firma cuentan lo convertido.
+        // Lo que quedó sin comprimir (pausa) cuenta como pendiente: así se retoma en la siguiente pasada.
+        return before.copy(failed = state.failed + (state.total - state.done))
+    }
+
+    private fun compressOne(root: SafFolder, handle: Long, entry: JSONObject, quality: Int, onPart: (Float) -> Unit): Boolean {
+        val file = entry.getString("file")
+        val current = root.uri(file) ?: return false
+        val part = root.createPart(file) ?: return false
+        val durationMs = entry.optLong("duration_ms")
+        val result = runCatching {
+            val input = resolver.openFileDescriptor(current, "r") ?: error("sin .mpt4")
+            val output = resolver.openFileDescriptor(part, "rwt") ?: run { input.close(); error("sin destino") }
+            val listener = object : MotorNative.Listener {
+                override fun onProgress(ms: Long): Boolean {
+                    if (durationMs > 0) onPart((ms.toFloat() / durationMs).coerceIn(0f, 1f))
+                    return !cancelRequested
+                }
+                override fun onCover(bytes: ByteArray) = Unit
+            }
+            JSONObject(MotorNative.recompress(input.detachFd(), output.detachFd(), quality, listener))
+        }.getOrElse { JSONObject().put("ok", false).put("error", it.message.orEmpty()) }
+        if (!result.optBoolean("ok") || !root.commitPart(part, file)) { root.discard(part); return false }
+        val info = result.getJSONObject("info")
+        return MotorNative.catalogRecompressed(handle, entry.getString("source"), info.getInt("quality"),
+            info.getInt("channels"), info.getLong("bytes"))
+    }
+
     /** Nombre, tamaño y fecha del original: lo que el índice compara para saber si cambió. */
     private fun sourceOf(song: Song): JSONObject? = runCatching {
         resolver.query(song.uri.toUri(), arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
@@ -120,6 +171,8 @@ class LibraryConverter(private val context: Context) {
 
     companion object {
         const val CATALOG = "stone-biblioteca.json"
+        /** Cine: la primera conversión siempre guarda la máxima calidad. */
+        const val MAX_QUALITY = 0
         private const val COVERS = ".portadas"
         private const val SAVE_EVERY = 10
 

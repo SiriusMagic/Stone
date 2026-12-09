@@ -47,7 +47,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     Text(stringResource(R.string.motor_quality), Modifier.padding(top = 18.dp), color = StonePalette.Yellow,
         fontWeight = FontWeight.Bold)
     Text(stringResource(R.string.motor_quality_change_hint), color = StonePalette.Muted, fontSize = 13.sp)
-    QualityChoice(quality, audioDurationMs, { quality = it; store?.setMotorQuality(it) }, Modifier.padding(top = 8.dp))
+    QualityChoice(quality, audioDurationMs, { quality = it; store?.setMotorQuality(it); ConversionService.start(context) }, Modifier.padding(top = 8.dp))
     if (state.running) {
         Text(stringResource(R.string.motor_converting_count, state.done, state.total), Modifier.padding(top = 18.dp),
             color = StonePalette.Text)

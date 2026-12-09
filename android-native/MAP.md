@@ -49,8 +49,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConversionService.kt` (106) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
-- `LibraryConverter.kt` (134) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
+- `ConversionService.kt` (107) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
+- `LibraryConverter.kt` (187) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
 - `MotorLibrary.kt` (65) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
@@ -142,7 +142,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
 ## app/feature/motor
-- `MotorLoading.kt` (113) La pantalla de carga:
+- `MotorLoading.kt` (114) La pantalla de carga:
 - `MotorScreen.kt` (138) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
 - `MotorSettings.kt` (67) Ajustes › Carpeta de destino:
 
@@ -234,7 +234,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (56) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (62) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):

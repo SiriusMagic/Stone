@@ -561,6 +561,7 @@
     <string name="motor_folder">Cartella di destinazione</string>
     <string name="motor_channel">Conversione al motore</string>
     <string name="motor_converting_count">Brano %1$d di %2$d</string>
+    <string name="motor_compressing_count">Compressione %1$d di %2$d</string>
     <string name="motor_pause">Pausa</string>
     <string name="motor_indexing">Indicizzazione…</string>
     <string name="motor_loading_title">La tua musica passa nel motore</string>
@@ -570,7 +571,7 @@
     <string name="motor_done_summary">Convertiti: %1$d · Con problemi: %2$d</string>
     <string name="motor_done_button">Fatto</string>
     <string name="motor_setup_title">Scegli dove vivrà la tua musica</string>
-    <string name="motor_setup_hint">Stone convertirà i tuoi brani nel suo formato (.mpt4) nella cartella che scegli. I file originali non vengono toccati.</string>
+    <string name="motor_setup_hint">Stone salverà i tuoi brani nel suo formato (.mpt4) nella cartella che scegli, prima alla massima qualità (Cinema) e poi il motore li comprime alla qualità scelta. I file originali non vengono toccati.</string>
     <string name="motor_pick_folder">Scegli la cartella di destinazione</string>
     <string name="motor_start">Inizia</string>
     <string name="motor_quality_cinema">Cinema</string>
@@ -583,7 +584,7 @@
     <string name="motor_no_folder">Non scelta</string>
     <string name="motor_change_folder">Cambia cartella</string>
     <string name="motor_quality">Qualità</string>
-    <string name="motor_quality_change_hint">Vale per i brani convertiti da ora in poi.</string>
+    <string name="motor_quality_change_hint">Tutto viene salvato prima in Cinema; il motore comprime ciò che è già convertito alla qualità scelta. Aumentare la qualità riguarda solo i brani nuovi.</string>
     <string name="motor_convert_pending">Converti ciò che manca</string>
     <string-array name="motor_phrases">
         <item>Accordiamo le corde…</item>

@@ -79,7 +79,8 @@ class ConversionService : Service() {
             PendingIntent.FLAG_IMMUTABLE)
         return NotificationCompat.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_new_media)
-            .setContentTitle(getString(R.string.motor_converting_count, state.done, state.total))
+            .setContentTitle(getString(if (state.phase == ConversionState.Phase.COMPRESSING) R.string.motor_compressing_count
+                else R.string.motor_converting_count, state.done, state.total))
             .setContentText(state.title)
             .setProgress(1000, (state.progress * 1000).toInt(), state.phase == ConversionState.Phase.INDEXING)
             .setOngoing(true).setOnlyAlertOnce(true).setSilent(true)

@@ -4,7 +4,7 @@
 
 use std::collections::{BTreeMap, HashSet};
 
-use crate::convert::Converted;
+use crate::convert::{Converted, Recompressed};
 
 /// Nombre del índice dentro de la carpeta de destino.
 pub const CATALOG_FILE: &str = "stone-biblioteca.json";
@@ -89,6 +89,21 @@ impl Catalog {
     pub fn put(&mut self, entry: Entry) {
         self.entries.insert(entry.source.id.clone(), entry);
     }
+
+    /// Canciones guardadas con más calidad que `target` (0 Cine, 1 Equilibrada, 2 Eco), que el motor puede
+    /// comprimir. Nunca se sube la calidad: lo perdido no vuelve.
+    pub fn compressible(&self, target: u8) -> Vec<&Entry> {
+        self.entries.values().filter(|e| e.info.quality < target.min(2)).collect()
+    }
+
+    /// Anota que el `.mpt4` de `source_id` ya está en otra calidad. `false` si no está en el índice.
+    pub fn recompressed(&mut self, source_id: &str, r: Recompressed) -> bool {
+        let Some(e) = self.entries.get_mut(source_id) else { return false };
+        e.info.quality = r.quality;
+        e.info.channels = r.channels;
+        e.info.bytes = r.bytes;
+        true
+    }
 }
 
 /// ¿Stone sabe convertir este archivo?
@@ -140,6 +155,21 @@ mod tests {
         // Si el original cambia, se vuelve a convertir.
         let changed = vec![src("a", "a.mp3", 11)];
         assert_eq!(c.pending(&changed).len(), 1);
+    }
+
+    #[test]
+    fn compression_only_goes_down() {
+        let mut c = Catalog::default();
+        c.put(entry(src("a", "a.mp3", 10), "a.mpt4"));
+        c.put(entry(src("b", "b.mp3", 10), "b.mpt4"));
+        assert!(c.compressible(0).is_empty());
+        assert_eq!(c.compressible(1).len(), 2);
+        assert!(c.recompressed("a", Recompressed { quality: 2, channels: 1, bytes: 5 }));
+        assert!(!c.recompressed("zz", Recompressed { quality: 2, channels: 1, bytes: 5 }));
+        let left: Vec<_> = c.compressible(1).iter().map(|e| e.file.as_str()).collect();
+        assert_eq!(left, ["b.mpt4"]);
+        assert_eq!(c.entries["a"].info.bytes, 5);
+        assert_eq!(c.compressible(9).len(), 1);
     }
 
     #[test]

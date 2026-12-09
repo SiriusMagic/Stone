@@ -28,6 +28,7 @@ pub struct Converted {
 #[derive(Debug, PartialEq, Eq)]
 pub enum ConvertError {
     Source(SourceError),
+    Read(String),
     Write(String),
     Cancelled,
     Empty,
@@ -37,6 +38,7 @@ impl std::fmt::Display for ConvertError {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         match self {
             ConvertError::Source(e) => write!(f, "{e}"),
+            ConvertError::Read(m) => write!(f, "no se pudo leer: {m}"),
             ConvertError::Write(m) => write!(f, "no se pudo escribir: {m}"),
             ConvertError::Cancelled => write!(f, "cancelado"),
             ConvertError::Empty => write!(f, "el archivo no tiene sonido"),
@@ -118,6 +120,47 @@ where
         duration_ms: frames * 1000 / sample_rate.max(1) as u64,
         bytes,
     })
+}
+
+/// Resultado de bajar la calidad de un `.mpt4`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, serde::Serialize)]
+pub struct Recompressed {
+    pub quality: u8,
+    pub channels: u8,
+    pub bytes: u64,
+}
+
+/// Vuelve a codificar un `.mpt4` (guardado en Cine, sin pérdida) en otra calidad, bloque a bloque.
+/// Así la primera conversión siempre guarda lo mejor posible y el motor comprime después.
+/// `progress(ms_hechos)` devuelve `false` para cancelar.
+pub fn recompress<R, W, P>(input: R, output: &mut W, quality_id: u8, mut progress: P) -> Result<Recompressed, ConvertError>
+where
+    R: Read + Seek,
+    W: Write,
+    P: FnMut(u64) -> bool,
+{
+    let q = quality(quality_id);
+    let mut reader = Mpt4Reader::open(input).map_err(ConvertError::Read)?;
+    let (rate, channels) = (reader.header.sample_rate, reader.header.channels);
+    let header = mpt4::write_header(rate, channels, q);
+    let mut bytes = header.len() as u64;
+    output.write_all(&header).map_err(|e| ConvertError::Write(e.to_string()))?;
+    let mut frames = 0u64;
+    while let Some(pcm) = reader.next_block().map_err(ConvertError::Read)? {
+        let payload = mpt4::encode_block(&pcm, channels, q);
+        output.write_all(&(payload.len() as u32).to_le_bytes()).map_err(|e| ConvertError::Write(e.to_string()))?;
+        output.write_all(&payload).map_err(|e| ConvertError::Write(e.to_string()))?;
+        bytes += 4 + payload.len() as u64;
+        frames += (pcm.len() / channels.max(1) as usize) as u64;
+        if !progress(frames * 1000 / rate.max(1) as u64) {
+            return Err(ConvertError::Cancelled);
+        }
+    }
+    if frames == 0 {
+        return Err(ConvertError::Empty);
+    }
+    output.flush().map_err(|e| ConvertError::Write(e.to_string()))?;
+    Ok(Recompressed { quality: quality_id.min(2), channels: mpt4::stored_channels(channels, q), bytes })
 }
 
 /// Lector de `.mpt4`: entrega PCM intercalado bloque a bloque y sabe saltar a un instante.
@@ -280,6 +323,22 @@ pub(crate) mod tests {
         let mut cover = None;
         let r = convert(Cursor::new(file), "wav", &mut Vec::new(), 0, &mut cover, |_| false);
         assert_eq!(r, Err(ConvertError::Cancelled));
+    }
+
+    #[test]
+    fn recompress_lowers_quality_and_keeps_length() {
+        let (cinema, file, _) = convert_wav(20_000, 0);
+        let mut out = Vec::new();
+        let mut last = 0;
+        let r = recompress(Cursor::new(file.clone()), &mut out, 2, |ms| { last = ms; true }).unwrap();
+        assert_eq!(r, Recompressed { quality: 2, channels: 1, bytes: out.len() as u64 });
+        assert!(r.bytes < cinema.bytes);
+        assert_eq!(last, cinema.duration_ms);
+        let reader = Mpt4Reader::open(Cursor::new(out)).unwrap();
+        assert_eq!(reader.header.quality, quality(2));
+        assert_eq!(reader.total_frames, cinema.frames);
+        assert!(recompress(Cursor::new(file), &mut Vec::new(), 1, |_| false) == Err(ConvertError::Cancelled));
+        assert!(matches!(recompress(Cursor::new(b"nada".to_vec()), &mut Vec::new(), 1, |_| true), Err(ConvertError::Read(_))));
     }
 
     #[test]

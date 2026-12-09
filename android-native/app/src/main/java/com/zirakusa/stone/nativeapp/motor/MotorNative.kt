@@ -29,6 +29,12 @@ object MotorNative {
     @JvmStatic external fun catalogPut(handle: Long, source: String, file: String, cover: String, info: String): Int
     /** Devuelve `{"ok":true,"info":{…}}` o `{"ok":false,"error":"…","cancelled":bool}`. */
     @JvmStatic external fun convert(inFd: Int, extension: String, outFd: Int, quality: Int, listener: Listener): String
+    /** Canciones guardadas con más calidad que [quality]: JSON `[{"source","file","duration_ms"}]`. */
+    @JvmStatic external fun catalogCompressible(handle: Long, quality: Int): String
+    /** Anota la nueva calidad de una canción recomprimida; `false` si no está en el índice. */
+    @JvmStatic external fun catalogRecompressed(handle: Long, source: String, quality: Int, channels: Int, bytes: Long): Boolean
+    /** Vuelve a codificar un `.mpt4` en [quality]; mismo JSON que [convert] con `info` = `{quality,channels,bytes}`. */
+    @JvmStatic external fun recompress(inFd: Int, outFd: Int, quality: Int, listener: Listener): String
 
     // ── Reproductor (un número por reproductor, de playerCreate a playerRelease, desde un solo hilo) ──
 

@@ -134,6 +134,63 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_conve
     to_java(&mut env, &json)
 }
 
+/// Canciones del índice con más calidad que `quality`: JSON `[{"source":"…","file":"…","duration_ms":…}]`.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogCompressible(
+    mut env: JNIEnv, _: JClass, handle: jlong, quality: jint,
+) -> jstring {
+    let list: Vec<_> = catalog(handle)
+        .map(|c| {
+            c.compressible(quality.clamp(0, 2) as u8)
+                .into_iter()
+                .map(|e| serde_json::json!({ "source": e.source.id, "file": e.file, "duration_ms": e.info.duration_ms }))
+                .collect()
+        })
+        .unwrap_or_default();
+    to_java(&mut env, &serde_json::Value::Array(list).to_string())
+}
+
+/// Anota la nueva calidad de una canción ya recomprimida. `false` si no está en el índice.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogRecompressed(
+    mut env: JNIEnv, _: JClass, handle: jlong, source: JString, quality: jint, channels: jint, bytes: jlong,
+) -> jni::sys::jboolean {
+    let source = from_java(&mut env, &source);
+    let r = convert::Recompressed { quality: quality.clamp(0, 2) as u8, channels: channels.clamp(1, 255) as u8, bytes: bytes.max(0) as u64 };
+    let ok = catalog(handle).is_some_and(|c| c.recompressed(&source, r));
+    ok as jni::sys::jboolean
+}
+
+/// Lee un `.mpt4` de `inFd` y lo escribe en `outFd` con la calidad `quality` (el motor baja la compresión).
+/// `listener.onProgress(ms)` devuelve `false` para cancelar. Devuelve JSON `{"ok":true,"info":{quality,channels,bytes}}`
+/// o `{"ok":false,"error":"…","cancelled":bool}`.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_recompress(
+    mut env: JNIEnv, _: JClass, in_fd: jint, out_fd: jint, quality: jint, listener: JObject,
+) -> jstring {
+    let (Some(input), Some(output)) = (file(in_fd), file(out_fd)) else {
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo","cancelled":false}"#);
+    };
+    let input = std::io::BufReader::with_capacity(256 * 1024, input);
+    let mut output = std::io::BufWriter::with_capacity(256 * 1024, output);
+    let result = convert::recompress(input, &mut output, quality.clamp(0, 2) as u8, |ms| {
+        env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
+            .and_then(|v| v.z())
+            .unwrap_or(false)
+    });
+    if env.exception_check().unwrap_or(false) {
+        let _ = env.exception_clear();
+    }
+    let json = match result {
+        Ok(info) => serde_json::json!({ "ok": true, "info": info }).to_string(),
+        Err(e) => serde_json::json!({
+            "ok": false, "error": e.to_string(), "cancelled": e == convert::ConvertError::Cancelled
+        })
+        .to_string(),
+    };
+    to_java(&mut env, &json)
+}
+
 // ── Reproductor ────────────────────────────────────────────────────────────────────────────────────────────
 
 use std::sync::Arc;

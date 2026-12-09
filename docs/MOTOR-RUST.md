@@ -28,6 +28,12 @@ que elige la persona.
 
 Cine ocupa más que el MP3 de origen: es el precio de no perder nada más. En el teléfono, unas 3–5 veces más lento.
 
+**Primero Cine, luego comprimir.** La primera conversión siempre guarda en Cine (la máxima calidad: lo mismo que tenía
+el original). Si la persona eligió Equilibrada o Eco, el motor recomprime después cada `.mpt4` (`convert::recompress`,
+bloque a bloque; `Catalog::compressible` / `recompressed`). Bajar la calidad en Ajustes comprime lo ya convertido;
+subirla solo afecta a lo nuevo (lo perdido no vuelve). Mientras tanto la carpeta ocupa lo de Cine. Cuando MMPT2 esté
+listo, ese será el formato de máxima calidad.
+
 ## Fases
 
 1. **Hecho — Núcleo y conversión.** `android-native/motor/` (Rust): `source` (leer), `convert` (escribir y leer

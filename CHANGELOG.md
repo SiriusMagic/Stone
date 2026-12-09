@@ -4,6 +4,9 @@
   convertida (`.mpt4`) y, si aún no está, el archivo original. Pasa a la siguiente canción sin silencio cuando tienen
   el mismo formato. El ecualizador y el refuerzo de volumen funcionan dentro del motor. Se pausa al quitar los
   auriculares o con una llamada, y baja el volumen con los avisos. Los videos siguen con el reproductor anterior.
+- **Siempre la máxima calidad primero.** Cada canción se guarda la primera vez en Cine (sin pérdida, igual que el
+  original). Si elegiste Equilibrada o Eco, después el motor la comprime («Comprimiendo X de Y»). Bajar la calidad en
+  Ajustes › Carpeta de destino comprime también lo ya convertido.
 - Aún no en el motor: velocidad de reproducción y crossfade (con la música en el motor no se aplican por ahora).
 
 # Stone Kotlin 1.8.4

@@ -463,6 +463,7 @@
     <string name="motor_folder">Destination folder</string>
     <string name="motor_channel">Engine conversion</string>
     <string name="motor_converting_count">Song %1$d of %2$d</string>
+    <string name="motor_compressing_count">Compressing %1$d of %2$d</string>
     <string name="motor_pause">Pause</string>
     <string name="motor_indexing">Indexing…</string>
     <string name="motor_loading_title">Running your music through the engine</string>
@@ -472,7 +473,7 @@
     <string name="motor_done_summary">Converted: %1$d · With problems: %2$d</string>
     <string name="motor_done_button">Done</string>
     <string name="motor_setup_title">Choose where your music will live</string>
-    <string name="motor_setup_hint">Stone will convert your songs to its own format (.mpt4) in the folder you choose. Your original files are never touched.</string>
+    <string name="motor_setup_hint">Stone will store your songs in its own format (.mpt4) in the folder you choose, first at the highest quality (Cinema), and then the engine compresses them to the quality you pick. Your original files are never touched.</string>
     <string name="motor_pick_folder">Choose destination folder</string>
     <string name="motor_start">Start</string>
     <string name="motor_quality_cinema">Cinema</string>
@@ -485,7 +486,7 @@
     <string name="motor_no_folder">Not chosen</string>
     <string name="motor_change_folder">Change folder</string>
     <string name="motor_quality">Quality</string>
-    <string name="motor_quality_change_hint">Applies to songs converted from now on.</string>
+    <string name="motor_quality_change_hint">Everything is stored in Cinema first; the engine compresses what is already converted to the chosen quality. Raising the quality only affects new songs.</string>
     <string name="motor_convert_pending">Convert what\'s missing</string>
     <string-array name="motor_phrases">
         <item>Tuning the strings…</item>

@@ -66,7 +66,8 @@ import kotlinx.coroutines.delay
             color = StonePalette.Yellow, fontSize = 40.sp, fontWeight = FontWeight.Black)
         LinearProgressIndicator(progress = { progress }, Modifier.fillMaxWidth().padding(top = 10.dp).height(8.dp)
             .clip(RoundedCornerShape(4.dp)), color = StonePalette.Yellow, trackColor = StonePalette.Surface)
-        if (state.total > 0) Text(stringResource(R.string.motor_converting_count, state.done, state.total),
+        if (state.total > 0) Text(stringResource(if (state.phase == ConversionState.Phase.COMPRESSING)
+            R.string.motor_compressing_count else R.string.motor_converting_count, state.done, state.total),
             Modifier.padding(top = 12.dp), color = StonePalette.Text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
         Text(state.title, Modifier.padding(top = 4.dp), color = StonePalette.Muted, fontSize = 15.sp,
             maxLines = 1, overflow = TextOverflow.Ellipsis)

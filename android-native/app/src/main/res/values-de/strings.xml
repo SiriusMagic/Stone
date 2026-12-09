@@ -561,6 +561,7 @@
     <string name="motor_folder">Zielordner</string>
     <string name="motor_channel">Umwandlung für die Engine</string>
     <string name="motor_converting_count">Titel %1$d von %2$d</string>
+    <string name="motor_compressing_count">Komprimiere %1$d von %2$d</string>
     <string name="motor_pause">Pausieren</string>
     <string name="motor_indexing">Indexiere…</string>
     <string name="motor_loading_title">Deine Musik läuft durch die Engine</string>
@@ -570,7 +571,7 @@
     <string name="motor_done_summary">Umgewandelt: %1$d · Mit Problemen: %2$d</string>
     <string name="motor_done_button">Fertig</string>
     <string name="motor_setup_title">Wähle, wo deine Musik wohnen soll</string>
-    <string name="motor_setup_hint">Stone wandelt deine Titel in sein eigenes Format (.mpt4) im gewählten Ordner um. Deine Originaldateien bleiben unberührt.</string>
+    <string name="motor_setup_hint">Stone speichert deine Songs in seinem eigenen Format (.mpt4) im gewählten Ordner, zuerst in höchster Qualität (Kino), danach komprimiert der Motor sie auf die gewählte Qualität. Deine Originaldateien bleiben unberührt.</string>
     <string name="motor_pick_folder">Zielordner wählen</string>
     <string name="motor_start">Starten</string>
     <string name="motor_quality_cinema">Kino</string>
@@ -583,7 +584,7 @@
     <string name="motor_no_folder">Nicht gewählt</string>
     <string name="motor_change_folder">Ordner ändern</string>
     <string name="motor_quality">Qualität</string>
-    <string name="motor_quality_change_hint">Gilt für Titel, die ab jetzt umgewandelt werden.</string>
+    <string name="motor_quality_change_hint">Alles wird zuerst in Kino gespeichert; der Motor komprimiert bereits Konvertiertes auf die gewählte Qualität. Eine höhere Qualität gilt nur für Neues.</string>
     <string name="motor_convert_pending">Fehlende umwandeln</string>
     <string-array name="motor_phrases">
         <item>Die Saiten werden gestimmt…</item>
