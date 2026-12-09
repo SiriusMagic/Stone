@@ -1,14 +1,10 @@
 package com.zirakusa.stone.nativeapp.playback.motor
 
-import android.view.Surface
-import android.view.SurfaceHolder
-import android.view.SurfaceView
-import android.view.TextureView
 import org.json.JSONObject
 
 /**
  * Lo que [MotorPlayer] necesita para el video (fase 3): qué videos intenta el motor, qué dice Rust de cada uno
- * (`MotorNative.videoProbe`) y de dónde sale la superficie donde pinta.
+ * (`MotorNative.videoProbe`) y cómo se reconoce un video en la cola.
  */
 internal object MotorVideo {
     /** Respuesta de `videoProbe`: tamaño ya girado, duración y si trae sonido; o por qué no se puede. */
@@ -21,7 +17,7 @@ internal object MotorVideo {
         else Probe(true, o.optInt("width"), o.optInt("height"), o.optLong("durationMs"), o.optBoolean("hasAudio"))
     }.getOrElse { Probe(false, error = it.message.orEmpty()) }
 
-    /** Contenedores que lee el motor (MP4 y familia). MKV, WebM y AVI siguen con el reproductor anterior. */
+    /** Contenedores que lee el motor (MP4 y familia). MKV, WebM y AVI aún no. */
     private val MP4_MIMES = setOf("video/mp4", "video/quicktime", "video/3gpp", "video/3gpp2", "video/x-m4v", "video/mp4v-es")
     private val MP4_EXTENSIONS = setOf("mp4", "m4v", "mov", "3gp", "3g2")
 
@@ -31,12 +27,10 @@ internal object MotorVideo {
         return uri.substringBefore('?').substringAfterLast('.', "").lowercase() in MP4_EXTENSIONS
     }
 
-    /** La superficie de lo que mande la pantalla (por la sesión llega como `Surface`). */
-    fun surfaceOf(output: Any?): Surface? = when (output) {
-        is Surface -> output.takeIf { it.isValid }
-        is SurfaceHolder -> output.surface?.takeIf { it.isValid }
-        is SurfaceView -> output.holder.surface?.takeIf { it.isValid }
-        is TextureView -> output.surfaceTexture?.let(::Surface)
-        else -> null
-    }
+    /** Un video: un `content://…/video/…` de MediaStore, un tipo de video o una extensión de video. */
+    fun isVideoUri(uri: String, mimeType: String? = null): Boolean =
+        mimeType?.startsWith("video/") == true || "/video/" in uri ||
+            VIDEO_EXTENSIONS.any { uri.lowercase().substringBefore('?').endsWith(".$it") }
+
+    private val VIDEO_EXTENSIONS = listOf("mp4", "m4v", "mkv", "webm", "3gp", "3g2", "mov", "avi")
 }

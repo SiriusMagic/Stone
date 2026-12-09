@@ -7,7 +7,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.widget.RemoteViews
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.MainActivity
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.artwork.ArtworkLoader
@@ -65,7 +65,7 @@ class StoneWidgetProvider : AppWidgetProvider() {
                 val idle = WidgetLook.idle(player != null, player?.mediaItemCount ?: 0) || item == null
                 val current = item?.takeUnless { idle }
                 val artwork = current?.let { media ->
-                    val source = media.mediaMetadata.artworkUri?.toString() ?: media.localConfiguration?.uri?.toString()
+                    val source = media.artworkUri.ifEmpty { media.uri }.takeIf { it.isNotEmpty() }
                     source?.let { withContext(Dispatchers.IO) {
                         runCatching { ArtworkLoader.load(app, it, 0L) }.getOrNull()
                     } }
@@ -82,9 +82,9 @@ class StoneWidgetProvider : AppWidgetProvider() {
                     setInt(R.id.widget_bg, "setColorFilter", WidgetLook.card(tone))
                     setInt(R.id.widget_bg, "setImageAlpha", WidgetLook.CARD_ALPHA)
                     setImageViewResource(R.id.widget_mascot, mascot.drawable)
-                    setTextViewText(R.id.widget_title, current?.mediaMetadata?.title ?: app.getString(R.string.app_name))
+                    setTextViewText(R.id.widget_title, current?.title?.takeIf { it.isNotEmpty() } ?: app.getString(R.string.app_name))
                     setTextViewText(R.id.widget_artist, if (current == null) app.getString(R.string.widget_idle)
-                        else current.mediaMetadata.artist ?: "")
+                        else current.artist)
                     if (cover != null) setImageViewBitmap(R.id.widget_cover, cover)
                     else setImageViewResource(R.id.widget_cover, R.drawable.ic_stat_new_media)
                     // Play/pause in a circle of Stone's accent, icon in dark ink.
@@ -120,10 +120,10 @@ class StoneWidgetProvider : AppWidgetProvider() {
         private fun openApp(context: Context) = runCatching { openIntent(context).send() }
 
         /** Player listener that keeps placed widgets in sync. */
-        fun listener(context: Context) = object : Player.Listener {
-            override fun onEvents(player: Player, events: Player.Events) {
-                if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED, Player.EVENT_MEDIA_ITEM_TRANSITION,
-                        Player.EVENT_MEDIA_METADATA_CHANGED)) refresh(context)
+        fun listener(context: Context) = object : StonePlayer.Listener {
+            override fun onEvents(player: StonePlayer, events: StonePlayer.Events) {
+                if (events.containsAny(StonePlayer.EVENT_IS_PLAYING_CHANGED, StonePlayer.EVENT_MEDIA_ITEM_TRANSITION,
+                        StonePlayer.EVENT_MEDIA_METADATA_CHANGED)) refresh(context)
             }
         }
     }

@@ -5,6 +5,7 @@
     <string name="open_player">Apri il lettore</string>
     <string name="open_video">Apri il video</string>
     <string name="app_name">Stone</string>
+    <string name="playback_channel">Riproduzione</string>
     <string name="stone">Stone</string>
     <string name="choose_folder">Aggiungi cartella</string>
     <string name="search">Cerca brani, artisti, album…</string>
@@ -342,10 +343,6 @@
     <string name="video_forward_10">Avanti di 10 s</string>
     <string name="video_mute">Disattiva audio</string>
     <string name="play_mode">Modalità di riproduzione</string>
-    <string name="subtitles">Sottotitoli/CC</string>
-    <string name="audio_track">Traccia audio</string>
-    <string name="track_off">Disattivati</string>
-    <string name="track_none">Questo video non ha tracce di questo tipo.</string>
     <string name="information">Informazioni</string>
     <string name="video_scale_short_auto">Automatica</string>
     <string name="video_scale_short_fit">Originale</string>
@@ -513,7 +510,6 @@
     <string name="tags_auto_offline">Catalogo non raggiungibile. Controlla la connessione.</string>
     <string name="video_unlock">Sblocca</string>
     <string name="video_lock">Blocca schermo</string>
-    <string name="video_subtitles">Sottotitoli</string>
     <string name="video_size">Dimensione</string>
     <string name="video_background_play">Riproduzione in background</string>
     <string name="video_night_mode">Modalità notte</string>

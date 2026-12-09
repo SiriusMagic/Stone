@@ -6,7 +6,7 @@ import android.media.audiofx.AudioEffect
 import android.media.AudioManager
 import android.os.Build
 import android.util.Log
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -53,7 +53,7 @@ object AudioDiagnostics {
     private var lastSnapshot: AudioDiagnosticSnapshot? = null
 
     data class State(
-        val player: Player? = null,
+        val player: StonePlayer? = null,
         val requestedAudioSessionId: Int = 0,
         val reportedAudioSessionId: Int = 0,
         val stoneVolumePercent: Int = -1,
@@ -77,9 +77,7 @@ object AudioDiagnostics {
             ((streamVolume - streamMin) * 100f / (streamMax - streamMin)).roundToInt().coerceIn(0, 100)
         } else -1
         val player = state.player
-        val attributes = player?.audioAttributes?.let {
-            "usage=${it.usage},content=${it.contentType},flags=0x${it.flags.toString(16)}"
-        } ?: "ninguno"
+        val attributes = if (player == null) "ninguno" else "usage=media,content=music (AAudio del motor)"
         return AudioDiagnosticSnapshot(
             timestampMs = System.currentTimeMillis(),
             streamVolume = streamVolume,

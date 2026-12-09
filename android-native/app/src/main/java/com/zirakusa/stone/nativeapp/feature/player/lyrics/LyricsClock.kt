@@ -6,7 +6,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.core.LyricCursor
 import com.zirakusa.stone.core.LyricTimeline
 import com.zirakusa.stone.core.LyricsDocument
@@ -40,7 +40,7 @@ private val NoLyrics = LyricsDocument(emptyList(), emptyList())
 
 /**
  * Current line/word, read from the player itself. Instead of a free-running timer, it sleeps
- * exactly until the next timestamp (scaled by playback speed) and then asks the player again,
+ * exactly until the next timestamp and then asks the player again,
  * so it cannot drift. Seeks, pauses, speed and track changes wake it at once. The state only
  * changes when the line or word changes, so the UI recomposes once per phrase.
  */
@@ -53,8 +53,8 @@ private val NoLyrics = LyricsDocument(emptyList(), emptyList())
     val owner = LocalLifecycleOwner.current
     var wake by remember { mutableIntStateOf(0) }
     DisposableEffect(player, timeline) {
-        val listener = object : Player.Listener {
-            override fun onEvents(player: Player, events: Player.Events) {
+        val listener = object : StonePlayer.Listener {
+            override fun onEvents(player: StonePlayer, events: StonePlayer.Events) {
                 cursor.value = timeline.cursorAt(player.currentPosition)
                 wake++
             }
@@ -70,9 +70,8 @@ private val NoLyrics = LyricsDocument(emptyList(), emptyList())
                 cursor.value = timeline.cursorAt(position)
                 if (!source.isPlaying) break
                 val next = timeline.nextChangeAfter(position) ?: break
-                val speed = source.playbackParameters.speed.coerceAtLeast(.1f)
-                // Re-check at least every second in case the player was moved without an event.
-                delay(((next - position) / speed).toLong().coerceIn(8L, 1_000L))
+                                // Re-check at least every second in case the player was moved without an event.
+                delay((next - position).coerceIn(8L, 1_000L))
             }
         }
     }

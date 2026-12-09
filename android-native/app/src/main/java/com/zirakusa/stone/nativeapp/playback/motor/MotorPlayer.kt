@@ -5,60 +5,57 @@ import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.view.Surface
-import androidx.annotation.OptIn
-import androidx.media3.common.AudioAttributes
-import androidx.media3.common.C
-import androidx.media3.common.MediaItem
-import androidx.media3.common.PlaybackException
-import androidx.media3.common.Player
-import androidx.media3.common.SimpleBasePlayer
-import androidx.media3.common.VideoSize
-import androidx.media3.common.util.UnstableApi
-import com.google.common.util.concurrent.Futures
-import com.google.common.util.concurrent.ListenableFuture
-import com.google.common.util.concurrent.SettableFuture
 import com.zirakusa.stone.nativeapp.data.library.convert.MotorLibrary
 import com.zirakusa.stone.nativeapp.motor.MotorNative
+import com.zirakusa.stone.nativeapp.playback.engine.StoneMedia
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.Companion.STATE_BUFFERING
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.Companion.STATE_ENDED
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.Companion.STATE_IDLE
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.Companion.STATE_READY
+import com.zirakusa.stone.nativeapp.playback.engine.VideoSize
+import java.util.concurrent.CompletableFuture
 import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledFuture
 import java.util.concurrent.TimeUnit
 
 /**
- * El reproductor de Stone: la sesión de Android y la interfaz lo ven como cualquier `Player`, pero el sonido lo
- * decodifica, procesa y entrega el motor Rust ([MotorNative]); ExoPlayer ya no toca la música.
- * Video (fase 3): los MP4 los lee Rust y los decodifica el hardware del teléfono, sincronizados con el sonido.
- * Si un video no se puede (otro contenedor, códec o sonido), [onUnsupported] lo pasa al reproductor anterior.
+ * El único reproductor de Stone: el sonido lo decodifica, procesa y entrega el motor Rust ([MotorNative]) y los
+ * videos MP4 los lee Rust y los decodifica el hardware del teléfono, sincronizados con el sonido. Sin Media3.
  *
- * Hilos: el estado de la cola vive en el hilo principal; todas las llamadas a Rust van por un único hilo propio
- * ([worker]), que también pregunta el estado del motor cada [POLL_MS].
+ * Hilos: la cola y el estado viven en el hilo principal (ahí llegan los avisos); todas las llamadas a Rust van por
+ * un único hilo propio ([worker]), que también pregunta el estado del motor cada [POLL_MS].
  */
-@OptIn(UnstableApi::class)
-class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
+class MotorPlayer(context: Context) : StonePlayer {
     /** Una entrada de la cola; su identidad distingue dos veces la misma canción. */
-    private class Item(val media: MediaItem)
+    private class Item(val media: StoneMedia)
 
     private data class Snap(val track: Long = -1, val positionMs: Long = 0, val durationMs: Long = 0,
         val playing: Boolean = false, val buffering: Boolean = false, val ended: Boolean = false,
         val advanced: Long = 0, val atRealtime: Long = 0)
+
+    /** Lo que ve la app, para saber qué avisar. */
+    private data class Seen(val playing: Boolean, val item: Item?, val state: Int, val size: VideoSize,
+        val count: Int, val repeat: Int, val error: String?, val duration: Long)
 
     private val library = MotorLibrary(context)
     private val worker = Executors.newSingleThreadScheduledExecutor { Thread(it, "stone-motor-player") }
     private val main = Handler(Looper.getMainLooper())
     private val focus = MotorFocus(context, onPause = { pauseFromSystem() }, onResume = { startPlayback() },
         onDuck = { ducked = it; pushVolume() })
+    private val listeners = java.util.concurrent.CopyOnWriteArrayList<StonePlayer.Listener>()
     private var handle = 0L // solo en worker
     private var poll: ScheduledFuture<*>? = null
 
     // Estado (hilo principal).
     private var items = listOf<Item>()
     private var index = 0
-    private var playWhenReady = false
-    private var playbackState = Player.STATE_IDLE
-    private var repeat = Player.REPEAT_MODE_OFF
-    private var shuffle = false
-    private var volume = 1f
+    private var wantPlay = false
+    private var state = STATE_IDLE
+    private var repeat = StonePlayer.REPEAT_MODE_OFF
+    private var level = 1f
     private var ducked = false
-    private var error: PlaybackException? = null
+    private var error: String? = null
     private var snap = Snap()
     /** Número de Rust → entrada de la cola. */
     private val tracks = HashMap<Long, Item>()
@@ -69,54 +66,48 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
     /** Posición pedida mientras el motor aún no confirma (carga o salto). */
     private var pendingPositionMs = 0L
     private var pending = false
-    private var autoTransition = false
-    /** Tamaño del video que suena (ya girado); desconocido si es música. */
-    private var videoSize = VideoSize.UNKNOWN
-    /** Superficie donde pinta el video (la manda la pantalla por la sesión). */
+    private var transitionReason = StonePlayer.TRANSITION_PLAYLIST
+    private var size = VideoSize.UNKNOWN
+    /** Superficie donde pinta el video (la manda la pantalla). */
     private var surface: Surface? = null
+    private var seen = Seen(false, null, STATE_IDLE, VideoSize.UNKNOWN, 0, repeat, null, StonePlayer.TIME_UNSET)
 
-    /**
-     * Un video que el motor no puede poner: el servicio pasa la cola al reproductor anterior, desde el mismo punto.
-     * Recibe la cola, el índice, la posición, si sonaba y el motivo.
-     */
-    var onUnsupported: ((List<MediaItem>, Int, Long, Boolean, String) -> Unit)? = null
+    override var handleAudioFocus = true
 
     init {
-        worker.execute { handle = MotorNative.playerCreate(); MotorEffects.apply(handle) }
+        engine { handle = MotorNative.playerCreate(); MotorEffects.apply(handle) }
         MotorEffects.player = this
     }
 
-    private val commands = Player.Commands.Builder().addAllCommands().removeAll(
-        Player.COMMAND_SET_SPEED_AND_PITCH, Player.COMMAND_SET_TRACK_SELECTION_PARAMETERS,
-        Player.COMMAND_SET_DEVICE_VOLUME, Player.COMMAND_SET_DEVICE_VOLUME_WITH_FLAGS,
-        Player.COMMAND_ADJUST_DEVICE_VOLUME, Player.COMMAND_ADJUST_DEVICE_VOLUME_WITH_FLAGS,
-        Player.COMMAND_SET_AUDIO_ATTRIBUTES, Player.COMMAND_GET_TEXT, Player.COMMAND_SET_PLAYLIST_METADATA,
-    ).build()
+    /** En el hilo del motor; si la biblioteca nativa no cargó, no hace nada. Un fallo nunca cierra Stone. */
+    private fun engine(block: () -> Unit) {
+        if (worker.isShutdown) return
+        worker.execute { if (MotorNative.available) runCatching(block) }
+    }
 
-    override fun getState(): State {
-        val current = items.getOrNull(index)
-        val known = snap.takeIf { current != null && tracks[it.track] === current && !pending }
-        val builder = State.Builder()
-            .setAvailableCommands(commands)
-            .setPlayWhenReady(playWhenReady, Player.PLAY_WHEN_READY_CHANGE_REASON_USER_REQUEST)
-            .setPlaybackState(if (items.isEmpty() && playbackState != Player.STATE_ENDED) Player.STATE_IDLE else playbackState)
-            .setRepeatMode(repeat).setShuffleModeEnabled(shuffle).setVolume(volume)
-            .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA)
-                .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build())
-            .setPlaylist(items.map { item ->
-                val duration = if (item === current) known?.durationMs ?: 0 else 0
-                MediaItemData.Builder(item).setMediaItem(item.media).setIsSeekable(true)
-                    .setDurationUs(if (duration > 0) duration * 1000 else C.TIME_UNSET).build()
-            })
-            .setCurrentMediaItemIndex(if (items.isEmpty()) C.INDEX_UNSET else index)
-            .setContentPositionMs { position(known) }
-            .setPlayerError(error)
-            .setVideoSize(videoSize)
-        if (autoTransition) {
-            autoTransition = false
-            builder.setPositionDiscontinuity(Player.DISCONTINUITY_REASON_AUTO_TRANSITION, 0)
-        }
-        return builder.build()
+    // ── Lo que ve la app ──
+
+    override val mediaItemCount get() = items.size
+    override fun getMediaItemAt(index: Int) = items[index].media
+    override val currentMediaItem get() = items.getOrNull(index)?.media
+    override val currentMediaItemIndex get() = if (items.isEmpty()) -1 else index
+    override val playbackState get() = if (items.isEmpty() && state != STATE_ENDED) STATE_IDLE else state
+    override val playWhenReady get() = wantPlay
+    override val isPlaying get() = wantPlay && playbackState == STATE_READY
+    override val videoSize get() = size
+    override val playerError get() = error
+    override val currentPosition: Long get() = position(known())
+    override val duration: Long get() = known()?.durationMs?.takeIf { it > 0 } ?: StonePlayer.TIME_UNSET
+    override var repeatMode: Int
+        get() = repeat
+        set(value) { repeat = value; refreshNext(); changed() }
+    override var volume: Float
+        get() = level
+        set(value) { level = value.coerceIn(0f, 1f); pushVolume() }
+
+    private fun known(): Snap? {
+        val current = items.getOrNull(index) ?: return null
+        return snap.takeIf { tracks[it.track] === current && !pending }
     }
 
     private fun position(known: Snap?): Long {
@@ -126,219 +117,237 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
         return if (known.durationMs > 0) at.coerceAtMost(known.durationMs) else at
     }
 
-    // ── Órdenes de la sesión (hilo principal) ──
+    override fun addListener(listener: StonePlayer.Listener) { listeners += listener }
+    override fun removeListener(listener: StonePlayer.Listener) { listeners -= listener }
 
-    override fun handleSetMediaItems(mediaItems: List<MediaItem>, startIndex: Int, startPositionMs: Long): ListenableFuture<*> {
-        items = mediaItems.map(::Item)
-        index = if (startIndex == C.INDEX_UNSET) 0 else startIndex.coerceIn(0, (items.size - 1).coerceAtLeast(0))
-        error = null
-        if (items.isEmpty()) { stopEngine(); playbackState = Player.STATE_ENDED; return Futures.immediateVoidFuture() }
-        return loadCurrent(if (startPositionMs == C.TIME_UNSET) 0 else startPositionMs)
-    }
-
-    override fun handlePrepare(): ListenableFuture<*> {
-        if (items.isEmpty() || loaded === items.getOrNull(index)) return Futures.immediateVoidFuture()
-        return loadCurrent(pendingPositionMs)
-    }
-
-    override fun handleSetPlayWhenReady(playWhenReady: Boolean): ListenableFuture<*> {
-        if (playWhenReady) startPlayback() else { this.playWhenReady = false; focus.release(); worker.execute { MotorNative.playerPause(handle) } }
-        return Futures.immediateVoidFuture()
-    }
-
-    override fun handleSeek(mediaItemIndex: Int, positionMs: Long, seekCommand: Int): ListenableFuture<*> {
-        val target = if (positionMs == C.TIME_UNSET) 0 else positionMs.coerceAtLeast(0)
-        if (mediaItemIndex == C.INDEX_UNSET || items.isEmpty()) return Futures.immediateVoidFuture()
-        if (mediaItemIndex == index && loaded === items[index]) {
-            pendingPositionMs = target; pending = true
-            if (playbackState == Player.STATE_ENDED) playbackState = Player.STATE_BUFFERING
-            worker.execute { MotorNative.playerSeek(handle, target); prepareNextOnWorker() }
-            return Futures.immediateVoidFuture()
+    /** Compara con lo último que vio la app y avisa de lo que cambió. */
+    private fun changed(extra: Int = 0) {
+        val now = Seen(isPlaying, items.getOrNull(index), playbackState, size, items.size, repeat, error, duration)
+        val before = seen
+        seen = now
+        var flags = extra
+        if (now.playing != before.playing) flags = flags or StonePlayer.EVENT_IS_PLAYING_CHANGED
+        if (now.item !== before.item) flags = flags or StonePlayer.EVENT_MEDIA_ITEM_TRANSITION or
+            StonePlayer.EVENT_MEDIA_METADATA_CHANGED
+        if (now.state != before.state) flags = flags or StonePlayer.EVENT_PLAYBACK_STATE_CHANGED
+        if (now.size != before.size) flags = flags or StonePlayer.EVENT_VIDEO_SIZE_CHANGED
+        if (now.count != before.count || now.duration != before.duration) flags = flags or StonePlayer.EVENT_TIMELINE_CHANGED
+        if (now.repeat != before.repeat) flags = flags or StonePlayer.EVENT_REPEAT_MODE_CHANGED
+        if (now.error != before.error && now.error != null) flags = flags or StonePlayer.EVENT_PLAYER_ERROR
+        if (flags == 0) return
+        val events = StonePlayer.Events(flags)
+        listeners.forEach { l ->
+            if (events.contains(StonePlayer.EVENT_IS_PLAYING_CHANGED)) l.onIsPlayingChanged(now.playing)
+            if (events.contains(StonePlayer.EVENT_MEDIA_ITEM_TRANSITION)) l.onMediaItemTransition(now.item?.media, transitionReason)
+            if (events.contains(StonePlayer.EVENT_PLAYBACK_STATE_CHANGED)) l.onPlaybackStateChanged(now.state)
+            if (events.contains(StonePlayer.EVENT_VIDEO_SIZE_CHANGED)) l.onVideoSizeChanged(now.size)
+            if (events.contains(StonePlayer.EVENT_PLAYER_ERROR)) l.onPlayerError(now.error.orEmpty())
+            l.onEvents(this, events)
         }
-        index = mediaItemIndex.coerceIn(0, items.size - 1)
-        return loadCurrent(target)
+        transitionReason = StonePlayer.TRANSITION_PLAYLIST
     }
 
-    override fun handleStop(): ListenableFuture<*> {
-        stopEngine()
-        playbackState = Player.STATE_IDLE
-        return Futures.immediateVoidFuture()
+    // ── Órdenes (hilo principal) ──
+
+    override fun setMediaItems(items: List<StoneMedia>, startIndex: Int, startPositionMs: Long) {
+        this.items = items.map(::Item)
+        index = startIndex.coerceIn(0, (this.items.size - 1).coerceAtLeast(0))
+        error = null
+        if (this.items.isEmpty()) { stopEngine(); state = STATE_ENDED; changed(); return }
+        loadCurrent(startPositionMs.coerceAtLeast(0))
     }
 
-    override fun handleRelease(): ListenableFuture<*> {
+    override fun prepare() {
+        if (items.isEmpty() || loaded === items.getOrNull(index)) return
+        loadCurrent(pendingPositionMs)
+    }
+
+    override fun play() = startPlayback()
+
+    override fun pause() {
+        wantPlay = false; focus.release(); engine { MotorNative.playerPause(handle) }; changed()
+    }
+
+    override fun seekTo(positionMs: Long) = seekTo(index, positionMs)
+
+    override fun seekToDefaultPosition(index: Int) = seekTo(index, 0)
+
+    private fun seekTo(target: Int, positionMs: Long) {
+        if (items.isEmpty()) return
+        val at = positionMs.coerceAtLeast(0)
+        if (target == index && loaded === items[index]) {
+            pendingPositionMs = at; pending = true
+            if (state == STATE_ENDED) state = STATE_BUFFERING
+            engine { MotorNative.playerSeek(handle, at); prepareNextOnWorker() }
+            changed(StonePlayer.EVENT_POSITION_DISCONTINUITY)
+            return
+        }
+        index = target.coerceIn(0, items.size - 1)
+        transitionReason = StonePlayer.TRANSITION_SEEK
+        loadCurrent(at)
+    }
+
+    override fun hasNextMediaItem() = index + 1 < items.size || (repeat == StonePlayer.REPEAT_MODE_ALL && items.isNotEmpty())
+
+    override fun seekToNext() {
+        if (items.isEmpty()) return
+        val next = if (index + 1 < items.size) index + 1 else if (repeat == StonePlayer.REPEAT_MODE_ALL) 0 else return
+        seekTo(next, 0)
+    }
+
+    /** Como en todos los reproductores: pasados 3 s vuelve al principio de la canción; antes, a la anterior. */
+    override fun seekToPrevious() {
+        if (items.isEmpty()) return
+        if (currentPosition > RESTART_MS || (index == 0 && repeat != StonePlayer.REPEAT_MODE_ALL)) { seekTo(index, 0); return }
+        seekTo(if (index > 0) index - 1 else items.size - 1, 0)
+    }
+
+    override fun stop() { stopEngine(); state = STATE_IDLE; changed() }
+
+    override fun release() {
         focus.release()
         poll?.cancel(false)
+        listeners.clear()
         if (MotorEffects.player === this) MotorEffects.player = null
-        worker.execute { MotorNative.playerRelease(handle); handle = 0 }
+        engine { MotorNative.playerRelease(handle); handle = 0 }
         worker.shutdown()
-        return Futures.immediateVoidFuture()
     }
 
-    override fun handleSetVideoOutput(videoOutput: Any): ListenableFuture<*> {
-        surface = MotorVideo.surfaceOf(videoOutput)
-        val s = surface
-        worker.execute { MotorNative.playerVideoSurface(handle, s) }
-        return Futures.immediateVoidFuture()
+    override fun setVideoSurface(surface: Surface?) {
+        if (surface === this.surface) return
+        this.surface = surface?.takeIf { it.isValid }
+        val s = this.surface
+        engine { MotorNative.playerVideoSurface(handle, s) }
     }
 
-    override fun handleClearVideoOutput(videoOutput: Any?): ListenableFuture<*> {
-        if (videoOutput == null || MotorVideo.surfaceOf(videoOutput) == surface) {
-            surface = null
-            worker.execute { MotorNative.playerVideoSurface(handle, null) }
-        }
-        return Futures.immediateVoidFuture()
+    override fun addMediaItems(index: Int, items: List<StoneMedia>) {
+        val list = this.items.toMutableList(); list.addAll(index.coerceIn(0, list.size), items.map(::Item))
+        val wasEmpty = this.items.isEmpty()
+        this.items = list
+        if (wasEmpty) { this.index = 0; loadCurrent(0); return }
+        if (index <= this.index) this.index += items.size
+        refreshNext(); changed()
     }
 
-    override fun handleSetRepeatMode(repeatMode: Int): ListenableFuture<*> {
-        repeat = repeatMode; refreshNext(); return Futures.immediateVoidFuture()
-    }
-
-    override fun handleSetShuffleModeEnabled(shuffleModeEnabled: Boolean): ListenableFuture<*> {
-        shuffle = shuffleModeEnabled; refreshNext(); return Futures.immediateVoidFuture()
-    }
-
-    override fun handleSetVolume(volume: Float): ListenableFuture<*> {
-        this.volume = volume.coerceIn(0f, 1f); pushVolume(); return Futures.immediateVoidFuture()
-    }
-
-    override fun handleAddMediaItems(index: Int, mediaItems: List<MediaItem>): ListenableFuture<*> {
-        val list = items.toMutableList(); list.addAll(index.coerceIn(0, list.size), mediaItems.map(::Item))
-        val wasEmpty = items.isEmpty()
-        items = list
-        if (wasEmpty) return loadCurrent(0)
-        if (index <= this.index) this.index += mediaItems.size
-        refreshNext(); return Futures.immediateVoidFuture()
-    }
-
-    override fun handleMoveMediaItems(fromIndex: Int, toIndex: Int, newIndex: Int): ListenableFuture<*> {
+    override fun moveMediaItem(from: Int, to: Int) {
+        if (from !in items.indices || to !in items.indices || from == to) return
         val current = items.getOrNull(index)
-        val list = items.toMutableList(); val moved = list.subList(fromIndex, toIndex).toList()
-        repeat(toIndex - fromIndex) { list.removeAt(fromIndex) }
-        list.addAll(newIndex.coerceIn(0, list.size), moved)
+        val list = items.toMutableList(); list.add(to, list.removeAt(from))
         items = list; index = items.indexOfFirst { it === current }.coerceAtLeast(0)
-        refreshNext(); return Futures.immediateVoidFuture()
+        refreshNext(); changed(StonePlayer.EVENT_TIMELINE_CHANGED)
     }
 
-    override fun handleReplaceMediaItems(fromIndex: Int, toIndex: Int, mediaItems: List<MediaItem>): ListenableFuture<*> {
-        val current = items.getOrNull(index)
-        val list = items.toMutableList()
-        repeat(toIndex - fromIndex) { list.removeAt(fromIndex) }
-        list.addAll(fromIndex, mediaItems.map(::Item))
-        items = list
-        if (index in fromIndex until toIndex && current != null) {
+    override fun replaceMediaItem(index: Int, item: StoneMedia) {
+        if (index !in items.indices) return
+        val old = items[index]
+        val replacement = Item(item)
+        items = items.toMutableList().also { it[index] = replacement }
+        if (old.media.mediaId == item.mediaId) {
             // Misma canción con otros datos (por ejemplo, la portada para la notificación): no se interrumpe.
-            val replacement = items.getOrNull(index)
-            if (replacement != null && replacement.media.mediaId == current.media.mediaId) {
-                tracks.entries.filter { it.value === current }.forEach { tracks[it.key] = replacement }
-                if (loaded === current) loaded = replacement
-                return Futures.immediateVoidFuture()
-            }
-            return loadCurrent(0)
+            tracks.entries.filter { it.value === old }.forEach { tracks[it.key] = replacement }
+            if (loaded === old) loaded = replacement
+            if (index == this.index) { seen = seen.copy(item = replacement); changed(StonePlayer.EVENT_MEDIA_METADATA_CHANGED) }
+            else changed(StonePlayer.EVENT_TIMELINE_CHANGED)
+            return
         }
-        refreshNext(); return Futures.immediateVoidFuture()
+        if (index == this.index) loadCurrent(0) else { refreshNext(); changed(StonePlayer.EVENT_TIMELINE_CHANGED) }
     }
 
-    override fun handleRemoveMediaItems(fromIndex: Int, toIndex: Int): ListenableFuture<*> {
-        val current = items.getOrNull(index)
-        val list = items.toMutableList(); repeat(toIndex - fromIndex) { list.removeAt(fromIndex) }
-        items = list
-        if (items.isEmpty()) { stopEngine(); playbackState = Player.STATE_ENDED; return Futures.immediateVoidFuture() }
+    override fun removeMediaItem(index: Int) {
+        if (index !in items.indices) return
+        val current = items.getOrNull(this.index)
+        items = items.toMutableList().also { it.removeAt(index) }
+        if (items.isEmpty()) { stopEngine(); state = STATE_ENDED; changed(); return }
         val kept = items.indexOfFirst { it === current }
-        if (kept >= 0) { index = kept; refreshNext(); return Futures.immediateVoidFuture() }
-        index = fromIndex.coerceAtMost(items.size - 1)
-        return loadCurrent(0)
+        if (kept >= 0) { this.index = kept; refreshNext(); changed(StonePlayer.EVENT_TIMELINE_CHANGED); return }
+        this.index = index.coerceAtMost(items.size - 1)
+        loadCurrent(0)
     }
+
+    override fun clearMediaItems() = setMediaItems(emptyList(), 0, 0)
 
     // ── Motor ──
 
     private fun startPlayback() {
         if (items.isEmpty()) return
-        if (!focus.acquire()) { playWhenReady = false; invalidateState(); return }
-        playWhenReady = true
-        if (playbackState == Player.STATE_ENDED) { index = 0; loadCurrent(0); return }
-        worker.execute {
-            if (!MotorNative.playerPlay(handle)) main.post { fail("No se pudo abrir la salida de sonido") }
-        }
+        if (handleAudioFocus && !focus.acquire()) { wantPlay = false; changed(); return }
+        wantPlay = true
+        if (state == STATE_ENDED) { index = 0; loadCurrent(0); return }
+        if (loaded !== items.getOrNull(index)) { loadCurrent(pendingPositionMs); return }
+        engine { if (!MotorNative.playerPlay(handle)) main.post { fail("No se pudo abrir la salida de sonido") } }
         startPolling()
-        invalidateState()
+        changed()
     }
 
     /** Pausa que viene del sistema (llamada, auriculares): avisa a la interfaz. */
     private fun pauseFromSystem() {
-        if (!playWhenReady) return
-        playWhenReady = false
+        if (!wantPlay) return
+        wantPlay = false
         focus.pausedTransiently()
-        worker.execute { MotorNative.playerPause(handle) }
-        invalidateState()
+        engine { MotorNative.playerPause(handle) }
+        changed()
     }
 
-    private fun loadCurrent(startMs: Long): ListenableFuture<*> {
-        val item = items.getOrNull(index) ?: return Futures.immediateVoidFuture()
+    private fun loadCurrent(startMs: Long) {
+        val item = items.getOrNull(index) ?: return
         val id = ++counter
         tracks.clear(); tracks[id] = item
         loaded = item; pendingPositionMs = startMs; pending = true
-        playbackState = Player.STATE_BUFFERING
-        val done = SettableFuture.create<Unit>()
-        val uri = item.media.localConfiguration?.uri?.toString() ?: item.media.mediaId
-        val play = playWhenReady
-        val video = MotorRouting.isVideo(item.media)
+        state = STATE_BUFFERING
+        size = VideoSize.UNKNOWN
+        val uri = item.media.uri.ifEmpty { item.media.mediaId }
+        val play = wantPlay
+        val video = item.media.isVideo || MotorVideo.isVideoUri(uri)
         val screen = surface
+        changed()
+        if (!MotorNative.available) { fail("El motor de Stone no está disponible en este teléfono"); return }
         worker.execute {
-            var size = VideoSize.UNKNOWN
+            var opened = VideoSize.UNKNOWN
             var problem = ""
-            val ok = if (video) {
-                val probe = library.original(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it)) }
-                    ?: MotorVideo.Probe(false, error = "no se pudo abrir")
-                problem = probe.error
-                probe.ok && run {
-                    val audio = if (probe.hasAudio) library.original(uri)?.let {
-                        MotorNative.playerLoad(handle, id, it, MotorNative.KIND_ORIGINAL, "mp4", startMs) } == true
-                        else MotorNative.playerLoadSilence(handle, id, probe.durationMs, startMs)
-                    if (!audio) problem = "el sonido de este video no lo lee el motor"
-                    audio && library.original(uri)?.let { MotorNative.playerVideoOpen(handle, id, it, startMs) } == true
-                }.also { opened ->
-                    if (opened) { size = VideoSize(probe.width, probe.height); screen?.let { MotorNative.playerVideoSurface(handle, it) } }
+            val ok = runCatching {
+                if (video) {
+                    val probe = library.original(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it)) }
+                        ?: MotorVideo.Probe(false, error = "no se pudo abrir")
+                    problem = probe.error
+                    probe.ok && run {
+                        val audio = if (probe.hasAudio) library.original(uri)?.let {
+                            MotorNative.playerLoad(handle, id, it, MotorNative.KIND_ORIGINAL, "mp4", startMs) } == true
+                            else MotorNative.playerLoadSilence(handle, id, probe.durationMs, startMs)
+                        if (!audio) problem = "el sonido de este video no lo lee el motor"
+                        audio && library.original(uri)?.let { MotorNative.playerVideoOpen(handle, id, it, startMs) } == true
+                    }.also { done ->
+                        if (done) { opened = VideoSize(probe.width, probe.height); screen?.let { MotorNative.playerVideoSurface(handle, it) } }
+                    }
+                } else {
+                    val source = library.open(uri)
+                    source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, source.extension, startMs)
                 }
-            } else {
-                val source = library.open(uri)
-                source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, source.extension, startMs)
-            }
-            if (ok) { prepareNextOnWorker(); if (play) MotorNative.playerPlay(handle) }
+            }.getOrElse { problem = it.message.orEmpty(); false }
+            if (ok) { runCatching { prepareNextOnWorker() }; if (play) MotorNative.playerPlay(handle) }
             main.post {
-                if (loaded === item) {
-                    videoSize = size
-                    if (ok) { playbackState = Player.STATE_READY; error = null; startPolling() }
-                    else if (video && onUnsupported != null) handOver(startMs, play, problem)
-                    else fail("No se pudo abrir «${item.media.mediaMetadata.title ?: uri}»" +
-                        if (problem.isNotEmpty()) ": $problem" else "")
-                    invalidateState()
-                }
-                done.set(Unit)
+                if (loaded !== item) return@post
+                size = opened
+                if (ok) { state = STATE_READY; error = null; startPolling(); changed() }
+                else fail("No se pudo abrir «${item.media.title.ifEmpty { uri.substringAfterLast('/') }}»" +
+                    when {
+                        problem.isNotEmpty() -> ": $problem"
+                        video && !MotorVideo.motorCanTry(null, uri) -> ": el motor aún no lee este formato de video"
+                        else -> ""
+                    })
             }
         }
-        return done
     }
 
-    /** Pasa la cola al reproductor anterior (video que el motor no puede poner), desde el mismo punto. */
-    private fun handOver(positionMs: Long, play: Boolean, reason: String) {
-        val queue = items.map { it.media }
-        val at = index
-        stopEngine()
-        items = emptyList(); index = 0; playbackState = Player.STATE_IDLE; videoSize = VideoSize.UNKNOWN
-        onUnsupported?.invoke(queue, at, positionMs, play, reason)
-    }
-
-    /** Siguiente según repetir y aleatorio (hilo principal). */
+    /** Siguiente según repetir (hilo principal). El orden aleatorio ya viene hecho en la cola. */
     private fun nextIndex(): Int? = when {
         items.isEmpty() -> null
-        repeat == Player.REPEAT_MODE_ONE -> index
-        shuffle && items.size > 1 -> (items.indices - index).random()
+        repeat == StonePlayer.REPEAT_MODE_ONE -> index
         index + 1 < items.size -> index + 1
-        repeat == Player.REPEAT_MODE_ALL -> 0
+        repeat == StonePlayer.REPEAT_MODE_ALL -> 0
         else -> null
     }
 
-    private fun refreshNext() = worker.execute { prepareNextOnWorker() }
+    private fun refreshNext() = engine { prepareNextOnWorker() }
 
     /** Prepara la siguiente en el motor para que entre sin silencio. */
     private fun prepareNextOnWorker() {
@@ -346,38 +355,40 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
             if (tracks[nextId] !== loaded) tracks.remove(nextId)
             val next = nextIndex()?.let { items[it] } ?: return@mainSync null
             // Videos: sin encadenar en el motor; cada uno abre su propio decodificador al llegar.
-            if (MotorRouting.isVideo(next.media) || loaded?.let { MotorRouting.isVideo(it.media) } == true) return@mainSync null
+            if (next.media.isVideo || loaded?.media?.isVideo == true) return@mainSync null
             val id = ++counter
             tracks[id] = next
             nextId = id
-            id to (next.media.localConfiguration?.uri?.toString() ?: next.media.mediaId)
+            id to next.media.uri.ifEmpty { next.media.mediaId }
         } ?: run { MotorNative.playerClearNext(handle); return }
         val source = library.open(uri) ?: return
         MotorNative.playerSetNext(handle, id, source.fd, source.kind, source.extension)
     }
 
     private fun stopEngine() {
-        playWhenReady = false; loaded = null; tracks.clear(); pending = false
+        wantPlay = false; loaded = null; tracks.clear(); pending = false; size = VideoSize.UNKNOWN
         focus.release(); poll?.cancel(false); poll = null
-        worker.execute { MotorNative.playerStop(handle) }
+        engine { MotorNative.playerStop(handle) }
     }
 
     private fun fail(message: String) {
-        error = PlaybackException(message, null, PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND)
-        playWhenReady = false; playbackState = Player.STATE_IDLE
+        error = message
+        // Sin cargar: «Reproducir» vuelve a intentarlo (por ejemplo, tras dar el permiso o volver la tarjeta SD).
+        loaded = null; tracks.clear(); pending = false
+        wantPlay = false; state = STATE_IDLE
         focus.release()
-        invalidateState()
+        changed()
     }
 
     private fun pushVolume() {
-        val v = volume * if (ducked) DUCK else 1f
-        worker.execute { MotorNative.playerVolume(handle, v) }
+        val v = level * if (ducked) DUCK else 1f
+        engine { MotorNative.playerVolume(handle, v) }
     }
 
     private fun startPolling() {
-        if (poll != null) return
+        if (poll != null || worker.isShutdown || !MotorNative.available) return
         poll = worker.scheduleWithFixedDelay({
-            val s = MotorNative.playerState(handle) ?: return@scheduleWithFixedDelay
+            val s = runCatching { MotorNative.playerState(handle) }.getOrNull() ?: return@scheduleWithFixedDelay
             val now = SystemClock.elapsedRealtime()
             main.post { onSnapshot(Snap(s[0], s[1], s[2], s[3] == 1L, s[4] == 1L, s[5] == 1L, s[6], now)) }
         }, 0, POLL_MS, TimeUnit.MILLISECONDS)
@@ -386,14 +397,14 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
     private fun onSnapshot(s: Snap) {
         val before = snap
         snap = s
-        var changed = false
-        if (pending && tracks[s.track] === loaded && !s.buffering) { pending = false; changed = true }
+        var extra = 0
+        if (pending && tracks[s.track] === loaded && !s.buffering) pending = false
         if (s.advanced != lastAdvanced) {
             lastAdvanced = s.advanced
             tracks[s.track]?.let { now ->
                 val at = items.indexOfFirst { it === now }
                 if (at >= 0) {
-                    index = at; loaded = now; autoTransition = true; changed = true
+                    index = at; loaded = now; transitionReason = StonePlayer.TRANSITION_AUTO
                     tracks.keys.retainAll(setOf(s.track))
                     refreshNext()
                 }
@@ -401,33 +412,31 @@ class MotorPlayer(context: Context) : SimpleBasePlayer(Looper.getMainLooper()) {
         }
         if (s.ended && !before.ended && tracks[s.track] === loaded) {
             val next = nextIndex()
-            if (next != null && playWhenReady) {
-                index = next; autoTransition = true; loadCurrent(0) // formato distinto: se vuelve a abrir la salida
-            } else {
-                playbackState = Player.STATE_ENDED; focus.release(); poll?.cancel(false); poll = null
+            if (next != null && wantPlay) {
+                index = next; transitionReason = StonePlayer.TRANSITION_AUTO
+                loadCurrent(0) // formato distinto: se vuelve a abrir la salida
+                return
             }
-            changed = true
+            state = STATE_ENDED; wantPlay = false; focus.release(); poll?.cancel(false); poll = null
         }
-        val ready = if (playbackState == Player.STATE_ENDED || loaded == null) playbackState
-            else if (s.buffering) Player.STATE_BUFFERING else Player.STATE_READY
-        if (ready != playbackState) { playbackState = ready; changed = true }
-        if (changed || s.playing != before.playing || s.durationMs != before.durationMs) invalidateState()
+        if (state != STATE_ENDED && loaded != null) state = if (s.buffering) STATE_BUFFERING else STATE_READY
+        if (s.positionMs + 1_000 < before.positionMs && s.track == before.track) extra = StonePlayer.EVENT_POSITION_DISCONTINUITY
+        changed(extra)
     }
 
     /** Ejecuta [block] en el hilo del motor con su número (para los efectos). */
-    internal fun onEngine(block: (Long) -> Unit) {
-        if (!worker.isShutdown) worker.execute { block(handle) }
-    }
+    internal fun onEngine(block: (Long) -> Unit) = engine { block(handle) }
 
     /** Ejecuta en el hilo principal y espera el resultado (solo desde [worker]). */
     private fun <T> mainSync(block: () -> T): T {
-        val result = SettableFuture.create<T>()
-        main.post { result.set(block()) }
+        val result = CompletableFuture<T>()
+        main.post { result.complete(runCatching(block).getOrNull()) }
         return result.get()
     }
 
     private companion object {
         const val POLL_MS = 150L
+        const val RESTART_MS = 3_000L
         /** Volumen mientras otra app habla por encima (navegador GPS, avisos). */
         const val DUCK = 0.2f
     }

@@ -93,11 +93,8 @@
         </activity-alias>
         <service android:name=".data.library.convert.ConversionService" android:exported="false"
             android:foregroundServiceType="dataSync|mediaProcessing" />
-        <service android:name=".playback.StonePlaybackService" android:exported="true"
-            android:permission="android.permission.BIND_MEDIA_SESSION"
-            android:foregroundServiceType="mediaPlayback">
-            <intent-filter><action android:name="androidx.media3.session.MediaSessionService" /></intent-filter>
-        </service>
+        <service android:name=".playback.StonePlaybackService" android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
         <!-- Arka's channel, IPC only (FAMILIA.md §3): see automation/ipc (signature permission, Arka's package, the switch, HMAC). -->
         <provider android:name=".automation.ipc.HubLinkProvider" android:authorities="${applicationId}.hublink"
             android:exported="true" android:permission="com.zirakusa.gatewayhub.permission.LINK" />

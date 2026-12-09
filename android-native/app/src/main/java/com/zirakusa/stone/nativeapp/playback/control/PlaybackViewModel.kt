@@ -2,18 +2,14 @@ package com.zirakusa.stone.nativeapp.playback.control
 
 import android.app.Application
 import android.content.ComponentName
-import androidx.core.net.toUri
-import androidx.core.content.ContextCompat
+import android.content.Context
+import android.content.Intent
+import android.content.ServiceConnection
+import android.os.IBinder
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import androidx.media3.common.MediaItem
-import androidx.media3.common.MediaMetadata
-import androidx.media3.common.PlaybackException
-import androidx.media3.common.Player
-import androidx.media3.common.AudioAttributes
-import androidx.media3.common.C
-import androidx.media3.session.MediaController
-import androidx.media3.session.SessionToken
+import com.zirakusa.stone.nativeapp.playback.engine.StoneMedia
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.persistence.PlaybackDataStore
 import com.zirakusa.stone.nativeapp.data.persistence.SavedPlayback
@@ -89,7 +85,7 @@ enum class HardwareAcceleration(val key: String) {
 }
 
 data class PlaybackState(val ready: Boolean = false, val title: String = "", val artist: String = "",
-    val playing: Boolean = false, val shuffle: Boolean = false, val repeat: Int = Player.REPEAT_MODE_OFF,
+    val playing: Boolean = false, val shuffle: Boolean = false, val repeat: Int = StonePlayer.REPEAT_MODE_OFF,
     val queue: List<QueueEntry> = emptyList(), val index: Int = -1, val failed: Boolean = false,
     val currentId: String = "", val favorite: Boolean = false, val speed: Float = 1f,
     val equalizerEnabled: Boolean = false, val equalizerValues: List<Int> = List(10) { 0 },
@@ -108,18 +104,14 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
 
     private val mutable = MutableStateFlow(PlaybackState())
     val state = mutable.asStateFlow()
-    private var controller: MediaController? = null
+    private var controller: StonePlayer? = null
     private val requested = RequestedItemGuard()
     private val data = PlaybackDataStore(application)
     private val settings = StoneSettingsStore(application)
     private val equalizer = PlaybackEqualizer()
     private val analyzer = AudioGenreAnalyzer(application)
     private var playWithOthers = settings.read().playWithOthers
-    private var audioFocusPolicy = if (playWithOthers) {
-        "Media3: handleAudioFocus=false (reproducir con otras apps)"
-    } else {
-        "Media3: handleAudioFocus=true"
-    }
+    private var audioFocusPolicy = focusPolicy(playWithOthers)
     private var speed = data.float("speed", 1f)
     private var equalizerEnabled = data.boolean("equalizer-enabled", false)
     private var equalizerValues = IntArray(10) { data.int("equalizer-$it", 0) }
@@ -146,71 +138,53 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     private var manualShuffle = false
     private var originalQueueIds: List<String> = emptyList()
 
-    private fun diagnosticState(player: Player? = controller): AudioDiagnostics.State {
+    private fun diagnosticState(player: StonePlayer? = controller): AudioDiagnostics.State {
         val serviceState = StonePlaybackService.diagnosticState(player, audioFocusPolicy)
         return serviceState.copy(effects = "${serviceState.effects};${equalizer.diagnostics()}")
     }
 
-    private val future = MediaController.Builder(application,
-        SessionToken(application, ComponentName(application, StonePlaybackService::class.java))).buildAsync()
-    private val listener = object : Player.Listener {
-        override fun onEvents(player: Player, events: Player.Events) = publish()
-        override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
-            followGenre(mediaItem)
-            publish()
+    private val listener = object : StonePlayer.Listener {
+        override fun onEvents(player: StonePlayer, events: StonePlayer.Events) = publish()
+        override fun onMediaItemTransition(item: StoneMedia?, reason: Int) {
+            followGenre(item)
             requestSystemArtwork()
-            AudioDiagnostics.log(getApplication(), "MediaController.onMediaItemTransition(reason=$reason)",
+            AudioDiagnostics.log(getApplication(), "Player.onMediaItemTransition(reason=$reason)",
                 state = diagnosticState(controller))
         }
-        @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-        override fun onAudioSessionIdChanged(audioSessionId: Int) {
-            AudioDiagnostics.log(getApplication(),
-                "MediaController.onAudioSessionIdChanged($audioSessionId)",
-                state = diagnosticState(controller), includeSystemEffects = true)
-        }
-        override fun onAudioAttributesChanged(audioAttributes: AudioAttributes) {
-            AudioDiagnostics.log(getApplication(),
-                "MediaController.onAudioAttributesChanged(usage=${audioAttributes.usage}," +
-                    "content=${audioAttributes.contentType},flags=${audioAttributes.flags})",
-                state = diagnosticState(controller))
-        }
-        override fun onVolumeChanged(volume: Float) {
-            AudioDiagnostics.log(getApplication(), "MediaController.onVolumeChanged($volume)",
-                state = diagnosticState(controller))
-        }
-        override fun onDeviceInfoChanged(deviceInfo: androidx.media3.common.DeviceInfo) {
-            AudioDiagnostics.log(getApplication(), "MediaController.onDeviceInfoChanged",
-                state = diagnosticState(controller), includeSystemEffects = true)
-        }
-        override fun onDeviceVolumeChanged(volume: Int, muted: Boolean) {
-            AudioDiagnostics.log(getApplication(),
-                "MediaController.onDeviceVolumeChanged(volume=$volume,muted=$muted)",
-                state = diagnosticState(controller))
-        }
-        override fun onPlaybackStateChanged(playbackState: Int) {
-            AudioDiagnostics.log(getApplication(), "MediaController.onPlaybackStateChanged($playbackState)",
-                state = diagnosticState(controller))
+        override fun onPlaybackStateChanged(state: Int) {
+            AudioDiagnostics.log(getApplication(), "Player.onPlaybackStateChanged($state)", state = diagnosticState(controller))
         }
         override fun onIsPlayingChanged(isPlaying: Boolean) {
-            AudioDiagnostics.log(getApplication(), "MediaController.onIsPlayingChanged($isPlaying)",
-                state = diagnosticState(controller))
+            AudioDiagnostics.log(getApplication(), "Player.onIsPlayingChanged($isPlaying)", state = diagnosticState(controller))
         }
-        override fun onPlayWhenReadyChanged(playWhenReady: Boolean, reason: Int) {
-            AudioDiagnostics.log(getApplication(),
-                "MediaController.onPlayWhenReadyChanged(ready=$playWhenReady,reason=$reason)",
-                state = diagnosticState(controller))
-        }
-        override fun onPlaybackSuppressionReasonChanged(playbackSuppressionReason: Int) {
-            AudioDiagnostics.log(getApplication(),
-                "MediaController.onPlaybackSuppressionReasonChanged($playbackSuppressionReason)",
-                state = diagnosticState(controller))
-        }
-        override fun onPlayerError(error: PlaybackException) {
+        override fun onPlayerError(message: String) {
             PerformanceDiagnostics.recordPlaybackError()
-            AudioDiagnostics.log(getApplication(),
-                "MediaController.onPlayerError(${error.errorCodeName})",
+            AudioDiagnostics.log(getApplication(), "Player.onPlayerError($message)",
                 state = diagnosticState(controller), includeSystemEffects = true)
+        }
+    }
+
+    /** The service lives in the same process: binding hands over its player directly (no Media3 controller). */
+    private val connection = object : ServiceConnection {
+        override fun onServiceConnected(name: ComponentName?, binder: IBinder?) {
+            val service = (binder as? StonePlaybackService.LocalBinder)?.service
+            val player = service?.player ?: run { mutable.value = PlaybackState(failed = true); return }
+            if (controller === player) return
+            val before = AudioDiagnostics.capture(getApplication(), diagnosticState(player = null))
+            controller = player
+            player.addListener(listener)
+            applyAudioMixing(player, playWithOthers)
+            service.applyAudioMode(audioMode)
+            service.applyHardwareAcceleration(hardwareAcceleration)
+            if (player.mediaItemCount == 0) restoreQueue(player)
+            configureEqualizer(equalizerEnabled)
+            AudioDiagnostics.log(getApplication(), "Player.connected", before,
+                diagnosticState(player), includeSystemEffects = true)
             publish()
+        }
+        override fun onServiceDisconnected(name: ComponentName?) {
+            controller?.removeListener(listener); controller = null
+            mutable.value = mutable.value.copy(ready = false)
         }
     }
 
@@ -223,41 +197,27 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
                 }
             }
         }
-        future.addListener({
-            val before = AudioDiagnostics.capture(getApplication(), diagnosticState(player = null))
-            runCatching { future.get() }.onSuccess {
-                controller = it
-                it.addListener(listener)
-                it.setPlaybackSpeed(speed)
-                applyAudioMixing(it, playWithOthers)
-                StonePlaybackService.instance?.applyAudioMode(audioMode)
-                StonePlaybackService.instance?.applyHardwareAcceleration(hardwareAcceleration)
-                if (it.mediaItemCount == 0) restoreQueue(it)
-                configureEqualizer(equalizerEnabled)
-                AudioDiagnostics.log(getApplication(), "MediaController.connected", before,
-                    diagnosticState(it), includeSystemEffects = true)
-                publish()
-            }.onFailure { mutable.value = PlaybackState(failed = true) }
-        }, ContextCompat.getMainExecutor(application))
+        val bound = runCatching {
+            application.bindService(Intent(application, StonePlaybackService::class.java), connection, Context.BIND_AUTO_CREATE)
+        }.getOrDefault(false)
+        if (!bound) mutable.value = PlaybackState(failed = true)
     }
 
     private fun publish() {
         val player = controller ?: return
         val queue = List(player.mediaItemCount) {
             val item = player.getMediaItemAt(it)
-            QueueEntry(item.mediaId, item.mediaMetadata.title?.toString().orEmpty(),
-                item.mediaMetadata.artist?.toString().orEmpty(),
-                item.localConfiguration?.uri?.toString(), item.mediaMetadata.albumTitle?.toString().orEmpty())
+            QueueEntry(item.mediaId, item.title, item.artist, item.uri, item.album)
         }
         val actualId = player.currentMediaItem?.mediaId.orEmpty()
-        val currentId = requested.shown(actualId, player.playbackState == Player.STATE_READY)
+        val currentId = requested.shown(actualId, player.playbackState == StonePlayer.STATE_READY)
         // While the tapped song is pinned, title and position come from its queue entry.
         val pinned = queue.indexOfFirst { it.id == currentId }.takeIf { currentId != actualId && it >= 0 }
         mutable.value = PlaybackState(ready = true,
-            title = pinned?.let { queue[it].title } ?: player.mediaMetadata.title?.toString().orEmpty(),
-            artist = pinned?.let { queue[it].artist } ?: player.mediaMetadata.artist?.toString().orEmpty(),
+            title = pinned?.let { queue[it].title } ?: player.currentMediaItem?.title.orEmpty(),
+            artist = pinned?.let { queue[it].artist } ?: player.currentMediaItem?.artist.orEmpty(),
             playing = player.isPlaying,
-            shuffle = manualShuffle || player.shuffleModeEnabled, repeat = player.repeatMode,
+            shuffle = manualShuffle, repeat = player.repeatMode,
             queue = queue, index = pinned ?: player.currentMediaItemIndex, failed = player.playerError != null,
             currentId = currentId,
             favorite = data.isFavorite(currentId),
@@ -278,7 +238,6 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
         manualShuffle = false
         requested.request(song.id)
         controller?.apply {
-            shuffleModeEnabled = false
             setMediaItems(songs.map(::mediaItem), index, 0)
             prepare()
             play()
@@ -336,32 +295,28 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
         settings.setBoolean("playWithOthers", enabled)
         controller?.let { applyAudioMixing(it, enabled) }
     }
-    private fun applyAudioMixing(player: Player, enabled: Boolean) {
+    private fun focusPolicy(withOthers: Boolean) =
+        if (withOthers) "Motor: sin foco de audio (reproducir con otras apps)" else "Motor: foco de audio"
+
+    private fun applyAudioMixing(player: StonePlayer, enabled: Boolean) {
         val before = AudioDiagnostics.capture(getApplication(), diagnosticState(player))
-        audioFocusPolicy = if (enabled) {
-            "Media3: handleAudioFocus=false (reproducir con otras apps)"
-        } else {
-            "Media3: handleAudioFocus=true"
-        }
-        player.setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA)
-            .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), !enabled)
+        audioFocusPolicy = focusPolicy(enabled)
+        player.handleAudioFocus = !enabled
         AudioDiagnostics.log(getApplication(), "MediaController.applyAudioMixing(enabled=$enabled)",
             before, diagnosticState(player))
     }
     fun setShuffle(enabled: Boolean) {
         val player = controller ?: return
-        if (enabled == (manualShuffle || player.shuffleModeEnabled)) return
+        if (enabled == manualShuffle) return
         val currentId = player.currentMediaItem?.mediaId ?: return
         if (enabled) {
             if (originalQueueIds.isEmpty()) originalQueueIds = queueIds(player)
             val randomized = listOf(currentId) + queueIds(player).filterNot { it == currentId }.shuffled()
             applyQueueOrder(player, randomized)
-            player.shuffleModeEnabled = false
             manualShuffle = true
         } else {
             val restored = listOf(currentId) + originalQueueIds.filterNot { it == currentId }
             applyQueueOrder(player, restored)
-            player.shuffleModeEnabled = false
             manualShuffle = false
             originalQueueIds = restored
         }
@@ -397,16 +352,16 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             cancelSystemArtworkRequests(clearSources = true)
             originalQueueIds = emptyList()
             manualShuffle = false
-            data.saveQueue(SavedPlayback(emptyList(), 0, 0L, false, Player.REPEAT_MODE_OFF))
+            data.saveQueue(SavedPlayback(emptyList(), 0, 0L, false, StonePlayer.REPEAT_MODE_OFF))
             publish()
         }
     }
 
-    private fun queueIds(player: Player): List<String> = List(player.mediaItemCount) {
+    private fun queueIds(player: StonePlayer): List<String> = List(player.mediaItemCount) {
         player.getMediaItemAt(it).mediaId
     }
 
-    private fun applyQueueOrder(player: Player, ids: List<String>) {
+    private fun applyQueueOrder(player: StonePlayer, ids: List<String>) {
         ids.forEachIndexed { target, id ->
             val from = (target until player.mediaItemCount).firstOrNull {
                 player.getMediaItemAt(it).mediaId == id
@@ -429,7 +384,6 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     fun setSpeed(value: Float) {
         speed = value.coerceIn(.5f, 2f)
         data.put("speed", speed)
-        controller?.setPlaybackSpeed(speed)
         publish()
     }
     fun setEqualizerEnabled(value: Boolean) {
@@ -452,9 +406,9 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
      * Applies the preset of [item]'s genre without saving it, so the user's own bands stay stored
      * and come back for songs with no (or an unknown) genre and when the mode is turned off.
      */
-    private fun followGenre(item: MediaItem?) {
+    private fun followGenre(item: StoneMedia?) {
         if (!equalizerByGenre || !equalizerEnabled) return
-        val uri = item?.localConfiguration?.uri?.toString() ?: return
+        val uri = item?.uri?.takeIf { it.isNotEmpty() } ?: return
         genreJob?.cancel()
         genreJob = viewModelScope.launch {
             val genre = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { analyzer.rawGenre(uri) }
@@ -563,12 +517,12 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     private suspend fun waitForTrackEnd() {
         val player = controller ?: return
         val previousRepeat = player.repeatMode
-        player.repeatMode = Player.REPEAT_MODE_ONE
+        player.repeatMode = StonePlayer.REPEAT_MODE_ONE
         var previous = player.currentPosition
         while (true) {
             delay(200)
             val current = player.currentPosition
-            if (current + 1_000 < previous || player.playbackState == Player.STATE_ENDED) break
+            if (current + 1_000 < previous || player.playbackState == StonePlayer.STATE_ENDED) break
             previous = current
         }
         player.repeatMode = previousRepeat
@@ -582,34 +536,28 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     fun progress(): Pair<Long, Long> = controller?.let {
         it.currentPosition.coerceAtLeast(0) to it.duration.coerceAtLeast(0)
     } ?: (0L to 0L)
-    fun player(): Player? = controller
+    fun player(): StonePlayer? = controller
     fun persist() {
         val player = controller ?: return
         if (player.mediaItemCount == 0) {
-            data.saveQueue(SavedPlayback(emptyList(), 0, 0L, false, Player.REPEAT_MODE_OFF))
+            data.saveQueue(SavedPlayback(emptyList(), 0, 0L, false, StonePlayer.REPEAT_MODE_OFF))
             return
         }
         data.saveQueue(SavedPlayback(List(player.mediaItemCount) { index ->
-            val item = player.getMediaItemAt(index); val metadata = item.mediaMetadata
-            val mediaUri = item.localConfiguration?.uri?.toString().orEmpty()
+            val item = player.getMediaItemAt(index)
+            val mediaUri = item.uri
             val artwork = systemArtworkSources[item.mediaId]
                 ?.takeIf { it.uri.isNotBlank() && it.uri != mediaUri }
-            SavedQueueItem(item.mediaId, mediaUri,
-                metadata.title?.toString().orEmpty(), metadata.artist?.toString().orEmpty(),
-                metadata.albumTitle?.toString().orEmpty(), artwork?.uri.orEmpty(),
+            SavedQueueItem(item.mediaId, mediaUri, item.title, item.artist, item.album, artwork?.uri.orEmpty(),
                 artwork?.modifiedMs ?: 0L)
-        }, player.currentMediaItemIndex, player.currentPosition.coerceAtLeast(0),
-            manualShuffle || player.shuffleModeEnabled, player.repeatMode))
+        }, player.currentMediaItemIndex, player.currentPosition.coerceAtLeast(0), manualShuffle, player.repeatMode))
     }
 
-    private fun restoreQueue(player: MediaController) {
+    private fun restoreQueue(player: StonePlayer) {
         val saved = data.queue()?.takeIf { it.items.isNotEmpty() } ?: return
         val media = saved.items.filter { it.uri.isNotEmpty() }.map { item ->
-            val metadata = MediaMetadata.Builder().setTitle(item.title).setArtist(item.artist)
-                .setAlbumTitle(item.album)
-            if (item.artworkUri.isNotBlank()) metadata.setArtworkUri(item.artworkUri.toUri())
-            MediaItem.Builder().setMediaId(item.id).setUri(item.uri)
-                .setMediaMetadata(metadata.build()).build()
+            StoneMedia(item.id, item.uri, item.title, item.artist, item.album, item.artworkUri,
+                isVideo = com.zirakusa.stone.nativeapp.playback.motor.MotorVideo.isVideoUri(item.uri))
         }
         if (media.isEmpty()) return
         cancelSystemArtworkRequests(clearSources = true)
@@ -620,7 +568,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
         originalQueueIds = media.map { it.mediaId }
         manualShuffle = saved.shuffle
         player.setMediaItems(media, saved.index.coerceIn(0, media.lastIndex), saved.position.coerceAtLeast(0))
-        player.shuffleModeEnabled = false; player.repeatMode = saved.repeat; player.prepare()
+        player.repeatMode = saved.repeat; player.prepare()
         requestSystemArtwork()
     }
 
@@ -633,16 +581,9 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
         c.addMediaItems(c.currentMediaItemIndex + 1, songs.map(::mediaItem))
     }
 
-    private fun mediaItem(song: Song): MediaItem {
-        val metadata = MediaMetadata.Builder().setTitle(song.title).setArtist(song.artist)
-            .setAlbumTitle(song.album)
-            .setMediaType(if (song.isVideo) MediaMetadata.MEDIA_TYPE_VIDEO else MediaMetadata.MEDIA_TYPE_MUSIC)
-        // An extracted cover is a safe fallback while the derived watermark is
-        // being prepared. Embedded artwork is loaded by ArtworkLoader below.
-        if (song.artworkUri.isNotBlank()) metadata.setArtworkUri(song.artworkUri.toUri())
-        return MediaItem.Builder().setMediaId(song.id).setUri(song.uri)
-            .setMediaMetadata(metadata.build()).build()
-    }
+    // An extracted cover is a safe fallback while the derived watermark is being prepared.
+    private fun mediaItem(song: Song) = StoneMedia(song.id, song.uri, song.title, song.artist, song.album,
+        song.artworkUri, song.isVideo)
 
     private fun prepareSystemArtworkSources(songs: List<Song>) {
         cancelSystemArtworkRequests(clearSources = true)
@@ -652,18 +593,16 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     }
 
     /**
-     * Media3's default notification provider reads MediaMetadata.artworkData.
-     * The player still owns the original media file; only the immutable media
-     * item metadata is replaced with the cached, derived image for Android's
-     * system controls.
+     * The media session and the notification read [StoneMedia.artworkData]. The player still owns the
+     * original media file; only the queue entry's data is replaced with the cached, derived image for
+     * Android's system controls.
      */
     private fun requestSystemArtwork(index: Int = controller?.currentMediaItemIndex ?: -1) {
         val player = controller ?: return
         if (index !in 0 until player.mediaItemCount) return
         val item = player.getMediaItemAt(index)
-        if (item.mediaMetadata.artworkData != null) return
-        val source = systemArtworkSources[item.mediaId]
-            ?: ArtworkSource(item.localConfiguration?.uri?.toString().orEmpty(), 0L)
+        if (item.artworkData != null) return
+        val source = systemArtworkSources[item.mediaId] ?: ArtworkSource(item.uri, 0L)
         if (source.uri.isBlank()) return
         val generation = systemArtworkGeneration
         systemArtworkJob?.cancel()
@@ -675,13 +614,9 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             val activeIndex = activePlayer.currentMediaItemIndex
             if (activeIndex !in 0 until activePlayer.mediaItemCount) return@launch
             val activeItem = activePlayer.getMediaItemAt(activeIndex)
-            if (activeItem.mediaId != item.mediaId || activeItem.mediaMetadata.artworkData != null) return@launch
-            val metadata = activeItem.mediaMetadata.buildUpon()
-                .setArtworkData(artwork, MediaMetadata.PICTURE_TYPE_FRONT_COVER).build()
-            // ExoPlayer keeps the current URI and playback position when a
-            // playlist item is replaced with the same media source.
-            activePlayer.replaceMediaItem(activeIndex,
-                activeItem.buildUpon().setMediaMetadata(metadata).build())
+            if (activeItem.mediaId != item.mediaId || activeItem.artworkData != null) return@launch
+            // The engine keeps playing when the same song is replaced with new data.
+            activePlayer.replaceMediaItem(activeIndex, activeItem.copy(artworkData = artwork))
         }
     }
 
@@ -698,7 +633,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
         cancelSystemArtworkRequests(clearSources = true)
         persist()
         controller?.removeListener(listener)
-        MediaController.releaseFuture(future)
+        runCatching { getApplication<Application>().unbindService(connection) }
         equalizer.release()
     }
 

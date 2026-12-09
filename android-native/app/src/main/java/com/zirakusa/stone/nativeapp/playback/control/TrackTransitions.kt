@@ -2,31 +2,26 @@ package com.zirakusa.stone.nativeapp.playback.control
 
 import android.os.Handler
 import android.os.Looper
-import androidx.media3.common.C
-import androidx.media3.common.MediaItem
-import androidx.media3.common.Player
-import androidx.media3.exoplayer.ExoPlayer
+import com.zirakusa.stone.nativeapp.playback.engine.StoneMedia
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 
 /**
  * Song-to-song transitions on Stone's single player (no second decoder):
  *
- * - **Sin pausas**: ExoPlayer already joins consecutive files without a gap and trims encoder
- *   padding. On top of that, silence at the start and end of each song is skipped, so dead air
- *   recorded inside the files disappears too.
+ * - **Sin pausas**: the Rust engine joins consecutive files of the same format without a gap
+ *   (the next one is prepared ahead).
  * - **Crossfade**: the volume falls during the last N seconds of a song and rises during the
  *   first N seconds of the next one.
  *
  * Runs only while audio is playing and at least one option is on; video is never touched.
  */
-@androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-class TrackTransitions(private val player: ExoPlayer, private val onFade: (Float) -> Unit) {
+class TrackTransitions(private val player: StonePlayer, private val onFade: (Float) -> Unit) {
     var gapless = true; private set
     var crossfade = false; private set
     var crossfadeMs = 5_000L; private set
 
     private val handler = Handler(Looper.getMainLooper())
     private var running = false
-    private var skipping = false
     private var factor = 1f
     private val tick = object : Runnable {
         override fun run() {
@@ -34,10 +29,12 @@ class TrackTransitions(private val player: ExoPlayer, private val onFade: (Float
             if (running) handler.postDelayed(this, TICK_MS)
         }
     }
-    private val listener = object : Player.Listener {
+    private val listener = object : StonePlayer.Listener {
         override fun onIsPlayingChanged(isPlaying: Boolean) = refresh()
-        override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) = update()
-        override fun onPositionDiscontinuity(old: Player.PositionInfo, new: Player.PositionInfo, reason: Int) = update()
+        override fun onMediaItemTransition(item: StoneMedia?, reason: Int) = update()
+        override fun onEvents(player: StonePlayer, events: StonePlayer.Events) {
+            if (events.contains(StonePlayer.EVENT_POSITION_DISCONTINUITY)) update()
+        }
     }
 
     init { player.addListener(listener) }
@@ -55,7 +52,7 @@ class TrackTransitions(private val player: ExoPlayer, private val onFade: (Float
     }
 
     private fun refresh() {
-        val wanted = player.isPlaying && (gapless || crossfade)
+        val wanted = player.isPlaying && crossfade
         if (wanted && !running) { running = true; handler.post(tick) }
         else if (!wanted && running) stop()
         else update()
@@ -64,30 +61,20 @@ class TrackTransitions(private val player: ExoPlayer, private val onFade: (Float
     private fun stop() {
         running = false
         handler.removeCallbacks(tick)
-        setSkip(false)
         setFactor(1f)
     }
 
     private fun update() {
         val duration = player.duration
         val position = player.currentPosition
-        val audioOnly = !player.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)
-        if (!audioOnly || duration == C.TIME_UNSET || duration <= 0) {
-            setSkip(false); setFactor(1f); return
+        if (player.currentMediaItem?.isVideo != false || duration == StonePlayer.TIME_UNSET || duration <= 0) {
+            setFactor(1f); return
         }
-        val remaining = duration - position
-        setSkip(gapless && (position < EDGE_START_MS || remaining < EDGE_END_MS))
         setFactor(if (crossfade) TransitionMath.fade(position, duration, crossfadeMs, hasFollower()) else 1f)
     }
 
     /** A song follows when the queue continues or repeats; the last song of the queue just ends. */
-    private fun hasFollower() = player.hasNextMediaItem() || player.repeatMode != Player.REPEAT_MODE_OFF
-
-    private fun setSkip(value: Boolean) {
-        if (skipping == value) return
-        skipping = value
-        runCatching { player.skipSilenceEnabled = value }
-    }
+    private fun hasFollower() = player.hasNextMediaItem() || player.repeatMode != StonePlayer.REPEAT_MODE_OFF
 
     private fun setFactor(value: Float) {
         if (factor == value) return
@@ -97,9 +84,6 @@ class TrackTransitions(private val player: ExoPlayer, private val onFade: (Float
 
     private companion object {
         const val TICK_MS = 100L
-        /** Silence is skipped only near the edges so quiet passages inside a song stay intact. */
-        const val EDGE_START_MS = 4_000L
-        const val EDGE_END_MS = 6_000L
     }
 }
 

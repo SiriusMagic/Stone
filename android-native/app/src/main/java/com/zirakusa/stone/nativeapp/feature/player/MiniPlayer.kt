@@ -13,7 +13,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Repeat
 import androidx.compose.material.icons.rounded.RepeatOne
 import androidx.compose.material.icons.rounded.Shuffle
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -94,7 +94,7 @@ import kotlin.math.abs
             if (onPlayMode != null) IconButton(onClick = onPlayMode) {
                 val (icon, label) = when {
                     state.shuffle -> Icons.Rounded.Shuffle to R.string.play_mode_shuffle
-                    state.repeat == Player.REPEAT_MODE_ONE -> Icons.Rounded.RepeatOne to R.string.play_mode_one
+                    state.repeat == StonePlayer.REPEAT_MODE_ONE -> Icons.Rounded.RepeatOne to R.string.play_mode_one
                     else -> Icons.Rounded.Repeat to R.string.play_mode_all
                 }
                 Icon(icon, stringResource(label), tint = Color.White.copy(alpha = .85f))

@@ -1,6 +1,6 @@
 # Stone para Android — migración a Kotlin
 
-Kotlin + Jetpack Compose + Media3. No necesita Node, Expo ni un servidor.
+Kotlin + Jetpack Compose + el motor propio en Rust (`motor/`), sin Media3. No necesita Node, Expo ni un servidor.
 
 ## Abrir y compilar
 
@@ -16,12 +16,12 @@ Para el APK descargable optimizado: `./gradlew :app:assemblePreview`.
 Sale en `app/build/outputs/apk/preview/app-preview.apk`, con firma de desarrollo,
 sin depuración y con reducción de código y recursos. No es una publicación estable.
 La prueba usa `com.zirakusa.stone.kotlin.preview` y el nombre **Stone Kotlin · Prueba**.
-La última versión generada es `1.8.7` (versionCode 80). El APK final de este cambio incluye
+La última versión generada es `1.8.8` (versionCode 81). El APK final de este cambio incluye
 la distribución horizontal configurable y fuerza la actualización al girar la ventana; consulta
 [`DISENO-HORIZONTAL.md`](DISENO-HORIZONTAL.md). `lintDebug` debe terminar con 0 avisos.
 El contexto de continuidad y las decisiones de la entrega están en
 [`../docs/STONE-CONTEXTO-ACTUAL.md`](../docs/STONE-CONTEXTO-ACTUAL.md).
-En Git también se conserva `Stone-1.8.7-optimized.apk`: es la misma app con R8 y recursos
+En Git también se conserva `Stone-1.8.8-optimized.apk`: es la misma app con R8 y recursos
 reducidos (aprox. 4,3 MB). `app-debug.apk` es el paquete de diagnóstico sin reducción
 (aprox. 21,6 MB), preferible para comprobar una instalación cuando se sospecha de un APK
 demasiado pequeño.
@@ -41,7 +41,7 @@ android-native/
     │   ├── data/library/           Carpeta SAF, metadatos e índice local
     │   ├── feature/library/        Estado y pantalla de biblioteca
     │   ├── feature/player/         Pantalla, controles, cola y mini reproductor
-    │   ├── playback/               Servicio Media3 y conexión de la interfaz
+    │   ├── playback/               Servicio, motor, sesión de Android y conexión de la interfaz
     │   └── ui/                    Composición de pantallas y tema de Stone
     └── res/                       Textos, estilos e icono original de Stone
 ```
@@ -54,7 +54,7 @@ van en `core` y el acceso a Android en `data` o `playback`. No crear carpetas va
 
 Elegir carpeta → conservar permiso → cargar índice → buscar/agrupar canciones → reproducir →
 mini reproductor → pantalla completa → cola, anterior/siguiente, avance, aleatorio y repetición.
-Media3 controla la sesión y notificación; su funcionamiento en un teléfono requiere pruebas.
+El motor de Stone reproduce; la sesión y la notificación son las de Android (`StoneMediaSession`).
 
 La biblioteca se revisa al iniciar y al volver a primer plano (mínimo 15 minutos entre
 escaneos automáticos dentro del mismo proceso), o manualmente. No hay sondeo periódico.

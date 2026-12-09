@@ -13,7 +13,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
@@ -81,7 +81,7 @@ data class CompactPlayerActions(
 
 @Composable private fun RepeatControl(state: PlaybackState, actions: CompactPlayerActions) {
     IconButton(onClick = actions.repeat, enabled = state.ready) {
-        Icon(if (state.repeat == Player.REPEAT_MODE_ONE) Icons.Default.RepeatOne else Icons.Default.Repeat,
-            stringResource(R.string.repeat), tint = if (state.repeat != Player.REPEAT_MODE_OFF) StonePalette.Yellow else StonePalette.Secondary)
+        Icon(if (state.repeat == StonePlayer.REPEAT_MODE_ONE) Icons.Default.RepeatOne else Icons.Default.Repeat,
+            stringResource(R.string.repeat), tint = if (state.repeat != StonePlayer.REPEAT_MODE_OFF) StonePalette.Yellow else StonePalette.Secondary)
     }
 }

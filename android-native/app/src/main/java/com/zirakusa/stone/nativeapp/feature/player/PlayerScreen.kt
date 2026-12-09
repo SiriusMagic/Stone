@@ -1,5 +1,3 @@
-@file:androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-
 package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.activity.compose.BackHandler
@@ -30,7 +28,6 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.PointerInputScope
 import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.viewinterop.AndroidView
-import androidx.media3.ui.PlayerView
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
@@ -49,6 +46,7 @@ import com.zirakusa.stone.nativeapp.feature.player.sheets.rememberPlayerSheetsSt
 import com.zirakusa.stone.nativeapp.feature.player.video.FullscreenVideoPlayer
 import com.zirakusa.stone.nativeapp.feature.player.video.PortraitVideoPlayer
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoControlSettings
+import com.zirakusa.stone.nativeapp.feature.player.video.StoneVideoView
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
 import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControls
 
@@ -123,7 +121,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
         }
         if (song?.isVideo == true) Box(Modifier.weight(1f).fillMaxWidth()) {
             AndroidView(factory = { context ->
-                PlayerView(context).apply { useController = false; resizeMode = videoScale.resolve(0, 0, false).resizeMode
+                StoneVideoView(context).apply { resizeMode = videoScale.resolve(0, 0, false).resizeMode
                     player = playback.player() }
             }, update = { it.player = playback.player(); it.resizeMode = videoScale.resolve(0, 0, false).resizeMode }, modifier = Modifier.fillMaxSize()
                 .clip(RoundedCornerShape(20.dp)))

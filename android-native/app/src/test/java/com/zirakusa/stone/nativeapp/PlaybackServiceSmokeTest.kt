@@ -1,52 +1,66 @@
 package com.zirakusa.stone.nativeapp
 
-import android.net.Uri
+import android.app.NotificationManager
+import android.content.Context
 import android.os.Looper
-import androidx.media3.common.MediaItem
 import com.zirakusa.stone.nativeapp.playback.StonePlaybackService
+import com.zirakusa.stone.nativeapp.playback.engine.StoneMedia
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
-import java.io.File
-import java.nio.ByteBuffer
-import java.nio.ByteOrder
+import java.time.Duration
 
-/** Starts the real playback service and plays a short WAV: catches crashes at "play". */
+/**
+ * Starts the real playback service (engine + Android media session, no Media3) and drives its queue.
+ * The Rust library does not load on the JVM, so the engine reports why it cannot play instead of crashing.
+ */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class PlaybackServiceSmokeTest {
-    private fun wav(file: File) {
-        val samples = 44_100 / 2
-        val data = ByteBuffer.allocate(samples * 2).order(ByteOrder.LITTLE_ENDIAN)
-        repeat(samples) { data.putShort((Math.sin(it / 10.0) * 8000).toInt().toShort()) }
-        val header = ByteBuffer.allocate(44).order(ByteOrder.LITTLE_ENDIAN).apply {
-            put("RIFF".toByteArray()); putInt(36 + samples * 2); put("WAVE".toByteArray()); put("fmt ".toByteArray())
-            putInt(16); putShort(1); putShort(1); putInt(44_100); putInt(88_200); putShort(2); putShort(16)
-            put("data".toByteArray()); putInt(samples * 2)
-        }
-        file.writeBytes(header.array() + data.array())
-    }
+    private fun idle() = repeat(20) { shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(50)) }
 
-    @Test fun serviceStartsAndPlays() {
+    @Test fun serviceStartsAndDrivesTheQueue() {
         val controller = Robolectric.buildService(StonePlaybackService::class.java).create()
         val player = StonePlaybackService.currentPlayer()
         assertNotNull(player)
-        val file = File.createTempFile("tone", ".wav").also(::wav)
-        player!!.setMediaItem(MediaItem.Builder().setMediaId("local:test").setUri(Uri.fromFile(file)).build())
+        player!!
+        val events = mutableListOf<Int>()
+        player.addListener(object : StonePlayer.Listener {
+            override fun onMediaItemTransition(item: StoneMedia?, reason: Int) { events += reason }
+        })
+        val songs = listOf(StoneMedia("local:a", "content://fixture/a.mp3", "A", "Artist"),
+            StoneMedia("local:b", "content://fixture/b.mp3", "B", "Artist"))
+        player.setMediaItems(songs, 0, 0)
         player.prepare(); player.play()
-        repeat(40) { shadowOf(Looper.getMainLooper()).idleFor(java.time.Duration.ofMillis(50)) }
-        // The media notification (foreground service) is what a real phone shows on play.
-        val service = controller.get()
-        val field = StonePlaybackService::class.java.getDeclaredField("session").apply { isAccessible = true }
-        val session = field.get(service) as androidx.media3.session.MediaSession
-        service.onUpdateNotification(session, true)
-        repeat(10) { shadowOf(Looper.getMainLooper()).idleFor(java.time.Duration.ofMillis(50)) }
-        player.seekToNext(); player.pause()
-        shadowOf(Looper.getMainLooper()).idle()
+        idle()
+        assertEquals("local:a", player.currentMediaItem?.mediaId)
+        player.seekToNext()
+        idle()
+        assertEquals("local:b", player.currentMediaItem?.mediaId)
+        assertTrue(events.isNotEmpty())
+        // Without the native engine nothing sounds, and the reason is reported (never a crash).
+        assertNotNull(player.playerError)
+        player.moveMediaItem(1, 0)
+        assertEquals(0, player.currentMediaItemIndex)
+        player.replaceMediaItem(0, songs[1].copy(artworkData = byteArrayOf(1)))
+        assertEquals("local:b", player.currentMediaItem?.mediaId)
+        player.removeMediaItem(1)
+        assertEquals(1, player.mediaItemCount)
+        // The notification buttons reach the service as actions.
+        controller.startCommand(0, 1)
+        controller.get().onStartCommand(android.content.Intent("com.zirakusa.stone.playback.NEXT"), 0, 2)
+        idle()
+        player.clearMediaItems()
+        idle()
+        val notifications = controller.get().getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        assertTrue(shadowOf(notifications).allNotifications.none { it.channelId == "stone_playback" && it.flags and android.app.Notification.FLAG_ONGOING_EVENT != 0 })
         controller.destroy()
     }
 }

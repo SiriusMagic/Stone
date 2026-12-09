@@ -34,7 +34,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.IntOffset
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
 import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
@@ -60,7 +60,7 @@ private val QueueBrown = Color(0xFF5A3436)
     val light = tint.luminance() > .5f
     val ink = if (light) Color(0xFF1E1A1C) else Color.White
     val subInk = ink.copy(alpha = .72f)
-    val repeatOne = state.repeat == Player.REPEAT_MODE_ONE
+    val repeatOne = state.repeat == StonePlayer.REPEAT_MODE_ONE
     val current = state.queue.getOrNull(state.index)
     ModalBottomSheet(onDismissRequest = onClose, containerColor = tint,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
@@ -178,13 +178,13 @@ private val QueueBrown = Color(0xFF5A3436)
             // Intentionally outside LazyColumn: these controls never scroll away. One mode at a time.
             Row(Modifier.fillMaxWidth().padding(vertical = 14.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 QueueModeButton(repeatOne, tint, Modifier.weight(1f), {
-                    playback.setShuffle(false); playback.setRepeat(Player.REPEAT_MODE_ONE)
+                    playback.setShuffle(false); playback.setRepeat(StonePlayer.REPEAT_MODE_ONE)
                 }) { Icon(Icons.Default.RepeatOne, stringResource(R.string.play_mode_one)) }
-                QueueModeButton(!repeatOne && !state.shuffle && state.repeat == Player.REPEAT_MODE_ALL, tint, Modifier.weight(1f), {
-                    playback.setShuffle(false); playback.setRepeat(Player.REPEAT_MODE_ALL)
+                QueueModeButton(!repeatOne && !state.shuffle && state.repeat == StonePlayer.REPEAT_MODE_ALL, tint, Modifier.weight(1f), {
+                    playback.setShuffle(false); playback.setRepeat(StonePlayer.REPEAT_MODE_ALL)
                 }) { Icon(Icons.Default.Repeat, stringResource(R.string.play_mode_all)) }
                 QueueModeButton(state.shuffle && !repeatOne, tint, Modifier.weight(1f), {
-                    playback.setRepeat(Player.REPEAT_MODE_ALL); playback.setShuffle(true)
+                    playback.setRepeat(StonePlayer.REPEAT_MODE_ALL); playback.setShuffle(true)
                 }) { Icon(Icons.Default.Shuffle, stringResource(R.string.play_mode_shuffle)) }
             }
             if (clearDialog) AlertDialog(

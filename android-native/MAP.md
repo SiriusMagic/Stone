@@ -161,14 +161,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
 - `PlayerProgress.kt` (103)
-- `PlayerScreen.kt` (228) Horizontal swipe changes tracks;
+- `PlayerScreen.kt` (226) Horizontal swipe changes tracks;
 - `PlayerTransport.kt` (68) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
 ## app/feature/player/lyrics
 - `LyricPhrase.kt` (45) One phrase on a single line, left aligned (or centred, in the player's glass pill).
 - `LyricsAutoSearch.kt` (67) "Buscar automáticamente":
-- `LyricsClock.kt` (91) The song's lyrics:
+- `LyricsClock.kt` (90) The song's lyrics:
 - `LyricsFileSync.kt` (45) Copies saved lyrics into the song file itself (MP3 USLT, FLAC LYRICS, M4A ©lyr), so they travel with the file when it is shared or opened in another p
 - `LyricsSearchBrowser.kt` (118) Search engines offered as chips;
 - `LyricsSheet.kt` (227)
@@ -191,17 +191,18 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoTagEditorSheet.kt` (157) "Editar información de video":
 
 ## app/feature/player/video
-- `LandscapeVideoChrome.kt` (170) Which right-hand panel is open over the landscape video.
-- `LandscapeVideoPreviewPanel.kt` (312) Video-specific preview used by the horizontal library layout.
+- `LandscapeVideoChrome.kt` (159) Which right-hand panel is open over the landscape video.
+- `LandscapeVideoPreviewPanel.kt` (307) Video-specific preview used by the horizontal library layout.
 - `PortraitVideoChrome.kt` (118) Portrait video controls:
-- `VideoControlPreferences.kt` (80) Secondary actions that can be shown below a video preview or player.
-- `VideoControlRow.kt` (113) Renders the user-configurable secondary video actions in their saved order.
-- `VideoGestures.kt` (222) Handles vertical brightness/volume adjustments and horizontal track changes.
-- `VideoOptionsSheet.kt` (198) Video ⋮ menu.
-- `VideoPlayers.kt` (89) Controls stay visible;
-- `VideoPreferences.kt` (67) How the video is fitted inside its available bounds.
+- `StoneVideoView.kt` (102) Donde el motor pinta el video:
+- `VideoControlPreferences.kt` (77) Secondary actions that can be shown below a video preview or player.
+- `VideoControlRow.kt` (98) Renders the user-configurable secondary video actions in their saved order.
+- `VideoGestures.kt` (220) Handles vertical brightness/volume adjustments and horizontal track changes.
+- `VideoOptionsSheet.kt` (125) Video ⋮ menu.
+- `VideoPlayers.kt` (82) Controls stay visible;
+- `VideoPreferences.kt` (64) How the video is fitted inside its available bounds.
 - `VideoSidePanels.kt` (145) ⋮ menu of the landscape video:
-- `VideoTimeline.kt` (142) A bounded, YouTube-like preview strip.
+- `VideoTimeline.kt` (140) A bounded, YouTube-like preview strip.
 
 ## app/feature/settings
 - `AudioLevelSettings.kt` (115) The «in range» green of the loudness readings.
@@ -239,7 +240,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
-- `StonePlaybackService.kt` (522) Sole owner of playback;
+- `StonePlaybackService.kt` (442) Sole owner of playback:
 - `StoneWidgetProvider.kt` (131) Home-screen player (4×2):
 - `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
@@ -251,23 +252,28 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (710) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (645) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
-- `StoneEcoEngine.kt` (132) Lightweight playback policy.
+- `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
-- `TrackTransitions.kt` (120) Song-to-song transitions on Stone's single player (no second decoder):
+- `TrackTransitions.kt` (104) Song-to-song transitions on Stone's single player (no second decoder):
 
 ## app/playback/diagnostics
-- `AudioDiagnostics.kt` (213) Read-only audio tracing used while investigating volume changes.
+- `AudioDiagnostics.kt` (211) Read-only audio tracing used while investigating volume changes.
 - `DiagnosticsReportExporter.kt` (33)
 - `PerformanceDiagnostics.kt` (88) /proc exposes this count without allocating a stack trace for every thread.
 
+## app/playback/engine
+- `StonePlayer.kt` (121) Una canción o un video de la cola:
+
 ## app/playback/motor
 - `MotorEffects.kt` (33) Ecualizador y refuerzo de volumen para el motor.
-- `MotorFocus.kt` (87) Lo que ExoPlayer hacía solo y ahora hace Stone:
-- `MotorPlayer.kt` (435) El reproductor de Stone:
-- `MotorRouting.kt` (65) Chooses the player for each new queue:
-- `MotorVideo.kt` (43) Lo que [MotorPlayer] necesita para el video (fase 3):
+- `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
+- `MotorPlayer.kt` (444) El único reproductor de Stone:
+- `MotorVideo.kt` (37) Lo que [MotorPlayer] necesita para el video (fase 3):
+
+## app/playback/session
+- `StoneMediaSession.kt` (162) La cara de Stone hacia el sistema, sin Media3:
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that

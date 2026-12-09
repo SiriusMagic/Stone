@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.playback
 
 import android.app.PendingIntent
+import android.app.Service
 import android.content.Context
 import android.content.Intent
 import android.database.ContentObserver
@@ -11,14 +12,8 @@ import android.provider.Settings
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
-import androidx.media3.common.AudioAttributes
-import androidx.media3.common.C
-import androidx.media3.common.Player
-import androidx.media3.exoplayer.DefaultRenderersFactory
-import androidx.media3.exoplayer.ExoPlayer
-import androidx.media3.session.MediaSession
-import androidx.media3.session.MediaSessionService
-import androidx.media3.common.util.UnstableApi
+import android.os.Binder
+import android.os.IBinder
 import com.zirakusa.stone.nativeapp.BuildConfig
 import com.zirakusa.stone.nativeapp.MainActivity
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
@@ -32,12 +27,15 @@ import com.zirakusa.stone.nativeapp.playback.control.StoneEcoEngine
 import com.zirakusa.stone.nativeapp.playback.control.TrackTransitions
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnosticSnapshot
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnostics
-import com.zirakusa.stone.nativeapp.motor.MotorNative
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.playback.motor.MotorPlayer
-import com.zirakusa.stone.nativeapp.playback.motor.MotorRouting
+import com.zirakusa.stone.nativeapp.playback.session.StoneMediaSession
 
-/** Sole owner of playback; the UI only connects with a MediaController. */
-class StonePlaybackService : MediaSessionService() {
+/**
+ * Sole owner of playback: the Rust engine ([MotorPlayer]) and Android's media session. The UI binds to it in the
+ * same process and talks to [player] directly; there is no Media3 anywhere.
+ */
+class StonePlaybackService : Service() {
     data class VolumeUiState(val percent: Int = 100, val revision: Long = 0,
         val visible: Boolean = false, val maxPercent: Int = AudioMode.BALANCED.maxVolumePercent)
     data class AudioDiagnosticUiState(val loudnessEnhancerDisabled: Boolean = false, val revision: Long = 0)
@@ -45,7 +43,7 @@ class StonePlaybackService : MediaSessionService() {
         @Volatile var instance: StonePlaybackService? = null
         @Volatile var playbackAudioSessionId: Int = 0; private set
         @Volatile var reportedAudioSessionId: Int = 0; private set
-        @Volatile private var activePlayer: ExoPlayer? = null
+        @Volatile private var activePlayer: StonePlayer? = null
         @Volatile private var volumePercent: Int = 100
         @Volatile private var maxVolumePercent: Int = AudioMode.BALANCED.maxVolumePercent
         /** Software gain of the current mode (Dormilón attenuates; others are 1). */
@@ -67,8 +65,8 @@ class StonePlaybackService : MediaSessionService() {
             reportedAudioSessionId.takeIf { it > 0 } ?: playbackAudioSessionId
 
         fun diagnosticState(
-            player: Player? = activePlayer,
-            audioFocusPolicy: String = "Media3: handleAudioFocus=true (servicio)",
+            player: StonePlayer? = activePlayer,
+            audioFocusPolicy: String = "Motor: foco de audio (servicio)",
         ) = AudioDiagnostics.State(
             player = player,
             requestedAudioSessionId = playbackAudioSessionId,
@@ -161,7 +159,7 @@ class StonePlaybackService : MediaSessionService() {
             // At zero the player itself is muted too: this never depends on how the device's
             // audio path applies the stream volume.
             applyPlayerVolume()
-            service?.let { live -> activePlayer?.let { live.ecoEngine?.setMuted(volumePercent <= 0, it) } }
+            service?.ecoEngine?.setMuted(volumePercent <= 0)
             revision++
             mutableVolumeUi.value = VolumeUiState(volumePercent, revision, showOverlay, maxVolumePercent)
             service?.let {
@@ -254,7 +252,6 @@ class StonePlaybackService : MediaSessionService() {
         fun applyPlayerVolume() {
             val target = if (volumePercent <= 0) 0f else modeGain * transitionFade * sleepFade
             activePlayer?.let { if (it.volume != target) it.volume = target }
-            instance?.motor?.let { if (it.volume != target) it.volume = target }
         }
 
         fun setSleepFade(value: Float) { sleepFade = value.coerceIn(0f, 1f); applyPlayerVolume() }
@@ -262,20 +259,23 @@ class StonePlaybackService : MediaSessionService() {
         /** Applies the Reproducción sin pausas / Crossfade switches to the running player. */
         fun configureTransitions(gapless: Boolean, crossfade: Boolean, seconds: Int) {
             instance?.transitions?.configure(gapless, crossfade, seconds)
-            instance?.ecoEngine?.let { engine -> activePlayer?.let { engine.setGaplessRequired(gapless, it) } }
+            instance?.ecoEngine?.setGaplessRequired(gapless)
         }
 
-        /** The session's player (motor or ExoPlayer), for the home-screen widget; null when stopped. */
-        fun currentPlayer(): Player? = instance?.session?.player ?: activePlayer
+        /** The player, for the home-screen widget and the UI; null when the service is not running. */
+        fun currentPlayer(): StonePlayer? = activePlayer
 
         fun hideVolumeOverlay(forRevision: Long) {
             if (mutableVolumeUi.value.revision == forRevision)
                 mutableVolumeUi.value = mutableVolumeUi.value.copy(visible = false)
         }
     }
-    private var session: MediaSession? = null
-    /** Rust engine for music queues; null when the native library is missing (ExoPlayer plays all). */
-    private var motor: Player? = null
+    /** In-process binding: the UI gets [player] straight from the service. */
+    inner class LocalBinder : Binder() { val service: StonePlaybackService get() = this@StonePlaybackService }
+    private val binder = LocalBinder()
+    private var session: StoneMediaSession? = null
+    /** The Rust engine; the only player. */
+    val player: StonePlayer? get() = activePlayer
     private var ecoEngine: StoneEcoEngine? = null
     private var transitions: TrackTransitions? = null
     private val audioDeviceCallback = object : AudioDeviceCallback() {
@@ -311,14 +311,13 @@ class StonePlaybackService : MediaSessionService() {
         event: String,
         before: AudioDiagnosticSnapshot? = null,
         includeSystemEffects: Boolean = false,
-        player: Player? = session?.player,
-        audioFocusPolicy: String = "Media3: handleAudioFocus=true (servicio)",
+        player: StonePlayer? = activePlayer,
+        audioFocusPolicy: String = "Motor: foco de audio (servicio)",
     ) {
         AudioDiagnostics.log(this, event, before,
             diagnosticState(player, audioFocusPolicy), includeSystemEffects)
     }
 
-    @androidx.annotation.OptIn(UnstableApi::class)
     override fun onCreate() {
         super.onCreate()
         com.zirakusa.stone.nativeapp.data.persistence.CrashLog.install(this)
@@ -326,73 +325,14 @@ class StonePlaybackService : MediaSessionService() {
         reportedAudioSessionId = 0
         AudioDiagnostics.reset()
         val before = AudioDiagnostics.capture(this, diagnosticState(player = null), includeSystemEffects = true)
-        if (activePlayer != null) {
-            Log.w(AudioDiagnostics.TAG, "service.onCreate found an existing active player=" +
-                System.identityHashCode(activePlayer))
-        }
-        // Float output keeps 24/32-bit PCM (hi-res FLAC/WAV) intact instead of
-        // truncating it to 16 bits; 16-bit sources keep the regular path.
-        val renderers = DefaultRenderersFactory(this)
-            .setEnableAudioFloatOutput(true)
-            .setEnableDecoderFallback(true)
-        val player = ExoPlayer.Builder(this, renderers).build()
-        player.addListener(object : Player.Listener {
-            override fun onAudioSessionIdChanged(audioSessionId: Int) {
-                reportedAudioSessionId = audioSessionId
-                if (audioSessionId > 0) {
-                    volumeBoost?.attach(audioSessionId)
-                    if (!diagnosticBoostDisabled) {
-                        volumeBoost?.setPercent(volumePercent, maxVolumePercent > 100)
-                    }
-                }
-                logAudio("ExoPlayer.onAudioSessionIdChanged($audioSessionId)",
-                    includeSystemEffects = true, player = player)
-            }
-
-            override fun onAudioAttributesChanged(audioAttributes: AudioAttributes) {
-                logAudio("ExoPlayer.onAudioAttributesChanged(usage=${audioAttributes.usage}," +
-                    "content=${audioAttributes.contentType},flags=${audioAttributes.flags})",
-                    player = player)
-            }
-
-            override fun onVolumeChanged(volume: Float) {
-                logAudio("ExoPlayer.onVolumeChanged($volume)", player = player)
-            }
-
-            override fun onDeviceInfoChanged(deviceInfo: androidx.media3.common.DeviceInfo) {
-                logAudio("ExoPlayer.onDeviceInfoChanged", includeSystemEffects = true, player = player)
-            }
-
-            override fun onDeviceVolumeChanged(volume: Int, muted: Boolean) {
-                logAudio("ExoPlayer.onDeviceVolumeChanged(volume=$volume,muted=$muted)", player = player)
-                syncWithAndroidVolume("ExoPlayer.onDeviceVolumeChanged")
-            }
-
-            override fun onPlaybackStateChanged(playbackState: Int) {
-                logAudio("ExoPlayer.onPlaybackStateChanged($playbackState)", player = player)
-            }
-
-            override fun onIsPlayingChanged(isPlaying: Boolean) {
-                logAudio("ExoPlayer.onIsPlayingChanged($isPlaying)", player = player)
-            }
-
-            override fun onPlayWhenReadyChanged(playWhenReady: Boolean, reason: Int) {
-                logAudio("ExoPlayer.onPlayWhenReadyChanged(ready=$playWhenReady,reason=$reason)",
-                    player = player)
-            }
-
-            override fun onPlaybackSuppressionReasonChanged(playbackSuppressionReason: Int) {
-                logAudio("ExoPlayer.onPlaybackSuppressionReasonChanged($playbackSuppressionReason)",
-                    player = player)
-            }
+        val player = MotorPlayer(this)
+        player.addListener(object : StonePlayer.Listener {
+            override fun onPlaybackStateChanged(state: Int) = logAudio("Motor.onPlaybackStateChanged($state)", player = player)
+            override fun onIsPlayingChanged(isPlaying: Boolean) = logAudio("Motor.onIsPlayingChanged($isPlaying)", player = player)
+            override fun onPlayerError(message: String) = logAudio("Motor.onPlayerError($message)", player = player)
         })
         val audioManager = getSystemService(Context.AUDIO_SERVICE) as AudioManager
         playbackAudioSessionId = audioManager.generateAudioSessionId()
-        if (playbackAudioSessionId > 0) player.setAudioSessionId(playbackAudioSessionId)
-        player.setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA)
-            .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true)
-        player.setHandleAudioBecomingNoisy(true)
-        player.setWakeMode(C.WAKE_MODE_LOCAL)
         activePlayer = player
         player.addListener(StoneWidgetProvider.listener(applicationContext))
         AudioDiagnostics.log(this, "service.player-created", before,
@@ -403,7 +343,7 @@ class StonePlaybackService : MediaSessionService() {
         lastAppliedNativeLevel = initialNativeLevel
         volumePercent = volumeRange.levelToPercent(initialNativeLevel)
         ecoEngine = StoneEcoEngine(applicationContext).also {
-            it.apply(AudioMode.BALANCED, player)
+            it.apply(AudioMode.BALANCED)
         }
         logAudio("service.eco-engine-applied", player = player)
         val saved = StoneSettingsStore(this).read()
@@ -411,45 +351,27 @@ class StonePlaybackService : MediaSessionService() {
         transitions = TrackTransitions(player) { fade -> transitionFade = fade; applyPlayerVolume() }.also {
             it.configure(saved.gapless, saved.crossfade, saved.crossfadeSeconds)
         }
-        ecoEngine?.setGaplessRequired(saved.gapless, player)
+        ecoEngine?.setGaplessRequired(saved.gapless)
         volumeBoost = PlaybackVolumeBoost().apply { attach(playbackAudioSessionId) }
         setVolumePercent(volumePercent, showOverlay = false)
         if (diagnosticBoostDisabled) volumeBoost?.disableForDiagnostics()
         val openApp = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        motor = if (MotorNative.available) MotorPlayer(this).also { engine ->
-            engine.addListener(StoneWidgetProvider.listener(applicationContext))
-            // Un video que el motor no puede poner sigue en ExoPlayer, desde el mismo punto y sin cortar.
-            engine.onUnsupported = { queue, index, positionMs, play, reason ->
-                logAudio("service.motor-handover($reason)", player = player)
-                session?.player = player
-                player.setMediaItems(queue, index, positionMs)
-                player.prepare()
-                player.playWhenReady = play
-                applyPlayerVolume()
-            }
-        } else null
-        val routing = MotorRouting(player, { motor }, { chosen ->
-            applyPlayerVolume()
-            logAudio("service.player-switched(${if (chosen === motor) "motor" else "exoplayer"})", player = chosen)
-        }, mimeOf = { item -> item.localConfiguration?.uri?.let { runCatching { contentResolver.getType(it) }.getOrNull() } })
-        session = MediaSession.Builder(this, player).setSessionActivity(openApp).setCallback(routing).build()
+        session = StoneMediaSession(this, player, openApp)
         registerAudioDiagnostics()
         logAudio("service.media-session-created", includeSystemEffects = true, player = player)
     }
-    override fun onGetSession(controllerInfo: MediaSession.ControllerInfo): MediaSession? {
-        logAudio("MediaSession.onGetSession(package=${controllerInfo.packageName})", player = session?.player)
-        return session
-    }
+
+    override fun onBind(intent: Intent?): IBinder = binder
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        logAudio("MediaSessionService.onStartCommand(action=${intent?.action ?: "null"},startId=$startId)")
-        syncWithAndroidVolume("MediaSessionService.onStartCommand")
-        return super.onStartCommand(intent, flags, startId)
+        logAudio("service.onStartCommand(action=${intent?.action ?: "null"},startId=$startId)")
+        if (session?.handle(intent?.action) != true) syncWithAndroidVolume("service.onStartCommand")
+        return START_NOT_STICKY
     }
 
     override fun onTaskRemoved(rootIntent: Intent?) {
-        val player = session?.player
+        val player = activePlayer
         logAudio("service.onTaskRemoved(playing=${player?.isPlaying},items=${player?.mediaItemCount})", player = player)
         if (player == null || !player.playWhenReady || player.mediaItemCount == 0) stopSelf()
     }
@@ -461,8 +383,6 @@ class StonePlaybackService : MediaSessionService() {
         transitions = null
         session?.release()
         session = null
-        motor?.release()
-        motor = null
         activePlayer?.release()
         activePlayer = null
         StoneWidgetProvider.refresh(applicationContext)
@@ -483,14 +403,14 @@ class StonePlaybackService : MediaSessionService() {
         currentMode = mode
         applyPlayerVolume()
         setMaxVolumePercent(mode.maxVolumePercent)
-        session?.player?.let { ecoEngine?.apply(mode, it) }
-        logAudio("service.applyAudioMode(${mode.key})", before, player = session?.player)
+        ecoEngine?.apply(mode)
+        logAudio("service.applyAudioMode(${mode.key})", before)
     }
 
     fun applyHardwareAcceleration(mode: HardwareAcceleration) {
         val before = AudioDiagnostics.capture(this, diagnosticState(), includeSystemEffects = false)
-        session?.player?.let { ecoEngine?.applyHardwareAcceleration(mode, it) }
-        logAudio("service.applyHardwareAcceleration(${mode.key})", before, player = session?.player)
+        ecoEngine?.applyHardwareAcceleration(mode)
+        logAudio("service.applyHardwareAcceleration(${mode.key})", before)
     }
 
     private fun registerAudioDiagnostics() {

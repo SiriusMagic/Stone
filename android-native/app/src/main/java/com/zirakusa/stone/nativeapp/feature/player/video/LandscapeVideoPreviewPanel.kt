@@ -1,5 +1,3 @@
-@file:androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.foundation.Image
@@ -32,7 +30,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.media3.ui.PlayerView
 import androidx.compose.ui.viewinterop.AndroidView
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
@@ -171,9 +168,7 @@ import com.zirakusa.stone.nativeapp.feature.player.duration
             if (active) {
                 AndroidView(
                     factory = { viewContext ->
-                        PlayerView(viewContext).apply {
-                            useController = false
-                            resizeMode = resolvedScale.resizeMode
+                        StoneVideoView(viewContext).apply { resizeMode = resolvedScale.resizeMode
                             player = playback.player()
                         }
                     },

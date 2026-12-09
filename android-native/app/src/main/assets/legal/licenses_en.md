@@ -8,7 +8,6 @@ github.com/SiriusMagic/Stone
 - AndroidX: Activity, Core, Lifecycle and ViewModel — The Android Open Source Project.
 - Jetpack Compose (UI, Foundation, Material 3) — The Android Open Source Project.
 - Material Icons — Google.
-- AndroidX Media3 (ExoPlayer, Session, UI) — The Android Open Source Project.
 - Kotlin and its standard library — JetBrains and contributors.
 - kotlinx.coroutines — JetBrains and contributors.
 - OkHttp and Okio — Square, Inc.

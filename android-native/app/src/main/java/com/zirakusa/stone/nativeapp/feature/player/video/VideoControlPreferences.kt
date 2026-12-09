@@ -1,7 +1,6 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ClosedCaption
 import androidx.compose.material.icons.filled.Crop
 import androidx.compose.material.icons.filled.Forward10
 import androidx.compose.material.icons.filled.Headphones
@@ -25,7 +24,6 @@ enum class VideoControlId(val key: String) {
     Rewind("rewind"),
     Forward("forward"),
     Repeat("repeat"),
-    Subtitles("subtitles"),
     Mute("mute")
 }
 
@@ -44,7 +42,6 @@ object VideoControlRegistry {
         VideoControlDefinition(VideoControlId.Rewind, Icons.Default.Replay10, R.string.video_rewind_10),
         VideoControlDefinition(VideoControlId.Forward, Icons.Default.Forward10, R.string.video_forward_10),
         VideoControlDefinition(VideoControlId.Repeat, Icons.Default.Repeat, R.string.play_mode),
-        VideoControlDefinition(VideoControlId.Subtitles, Icons.Default.ClosedCaption, R.string.subtitles),
         VideoControlDefinition(VideoControlId.Mute, Icons.Default.VolumeOff, R.string.video_mute),
     )
 

@@ -5,6 +5,7 @@
     <string name="open_player">Player öffnen</string>
     <string name="open_video">Video öffnen</string>
     <string name="app_name">Stone</string>
+    <string name="playback_channel">Wiedergabe</string>
     <string name="stone">Stone</string>
     <string name="choose_folder">Ordner hinzufügen</string>
     <string name="search">Songs, Künstler, Alben suchen…</string>
@@ -342,10 +343,6 @@
     <string name="video_forward_10">10 s vor</string>
     <string name="video_mute">Stumm</string>
     <string name="play_mode">Wiedergabemodus</string>
-    <string name="subtitles">Untertitel/CC</string>
-    <string name="audio_track">Audiospur</string>
-    <string name="track_off">Aus</string>
-    <string name="track_none">Dieses Video hat keine Spuren dieser Art.</string>
     <string name="information">Informationen</string>
     <string name="video_scale_short_auto">Automatisch</string>
     <string name="video_scale_short_fit">Original</string>
@@ -513,7 +510,6 @@
     <string name="tags_auto_offline">Katalog nicht erreichbar. Prüfe die Verbindung.</string>
     <string name="video_unlock">Entsperren</string>
     <string name="video_lock">Bildschirm sperren</string>
-    <string name="video_subtitles">Untertitel</string>
     <string name="video_size">Größe</string>
     <string name="video_background_play">Wiedergabe im Hintergrund</string>
     <string name="video_night_mode">Nachtmodus</string>

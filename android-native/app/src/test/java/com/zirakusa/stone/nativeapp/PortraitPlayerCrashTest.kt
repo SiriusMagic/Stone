@@ -33,13 +33,13 @@ class PortraitPlayerCrashTest {
 
     private var service: org.robolectric.android.controller.ServiceController<com.zirakusa.stone.nativeapp.playback.StonePlaybackService>? = null
 
-    // Robolectric cannot bind a MediaSessionService by itself: hand it the real service's binder.
+    // Robolectric cannot bind the playback service by itself: hand it the real service's binder.
     private fun connectPlayback(): PlaybackViewModel {
         val app = ApplicationProvider.getApplicationContext<android.app.Application>()
         val controller = org.robolectric.Robolectric.buildService(com.zirakusa.stone.nativeapp.playback.StonePlaybackService::class.java).create()
         service = controller
         val component = android.content.ComponentName(app, com.zirakusa.stone.nativeapp.playback.StonePlaybackService::class.java)
-        val binder = controller.get().onBind(android.content.Intent(androidx.media3.session.MediaSessionService.SERVICE_INTERFACE).setComponent(component))
+        val binder = controller.get().onBind(android.content.Intent().setComponent(component))
         org.robolectric.Shadows.shadowOf(app).setComponentNameAndServiceForBindService(component, binder)
         return PlaybackViewModel(app)
     }

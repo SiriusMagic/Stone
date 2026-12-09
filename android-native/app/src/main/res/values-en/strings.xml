@@ -4,6 +4,7 @@
     <string name="open_player">Open player</string>
     <string name="open_video">Open video</string>
     <string name="app_name">Stone</string><string name="stone">Stone</string>
+    <string name="playback_channel">Playback</string>
     <string name="choose_folder">Add folder</string>
     <string name="search">Search songs, artists, albums…</string><string name="songs">Songs</string>
     <string name="folders">Folders</string><string name="artists">Artists</string><string name="albums">Albums</string>
@@ -244,10 +245,6 @@
     <string name="video_forward_10">Forward 10 s</string>
     <string name="video_mute">Mute</string>
     <string name="play_mode">Play mode</string>
-    <string name="subtitles">Subtitles/CC</string>
-    <string name="audio_track">Audio track</string>
-    <string name="track_off">Off</string>
-    <string name="track_none">This video has no tracks of this kind.</string>
     <string name="information">Information</string>
     <string name="video_scale_short_auto">Auto</string>
     <string name="video_scale_short_fit">Original</string>
@@ -415,7 +412,6 @@
     <string name="tags_auto_offline">Could not reach the catalogue. Check the connection.</string>
     <string name="video_unlock">Unlock</string>
     <string name="video_lock">Lock screen</string>
-    <string name="video_subtitles">Subtitles</string>
     <string name="video_size">Size</string>
     <string name="video_background_play">Background playback</string>
     <string name="video_night_mode">Night mode</string>

@@ -42,7 +42,7 @@ interface AutomationHost {
     val librarySort: Pair<String, Boolean> get() = "title" to false
     val videoScale: String get() = "auto"
     fun setShuffle(enabled: Boolean) {}
-    /** 0 off, 1 one, 2 all (Media3 repeat modes). */
+    /** 0 off, 1 one, 2 all (StonePlayer repeat modes). */
     fun setRepeat(mode: Int) {}
     fun playQueueIndex(index: Int) {}
     fun moveQueue(from: Int, to: Int) {}

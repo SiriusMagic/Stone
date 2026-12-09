@@ -3,10 +3,6 @@ package com.zirakusa.stone.nativeapp.playback.control
 import android.content.Context
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
-import androidx.media3.common.C
-import androidx.media3.common.Player
-import androidx.media3.common.TrackSelectionParameters
-import androidx.media3.exoplayer.ExoPlayer
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
@@ -17,7 +13,7 @@ class StoneEcoEngine(context: Context) {
         val output: String = "Desconocida",
         val usb: Boolean = false,
         val offloadAvailable: Boolean = false,
-        val strategy: String = "Ruta normal de Media3"
+        val strategy: String = "Motor de Stone"
     )
 
     private val audioManager = context.getSystemService(AudioManager::class.java)
@@ -27,81 +23,50 @@ class StoneEcoEngine(context: Context) {
     private var mode = AudioMode.BALANCED
     private var acceleration = HardwareAcceleration.AUTOMATIC
 
-    @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-    fun apply(mode: AudioMode, player: Player) {
+    fun apply(mode: AudioMode) {
         this.mode = mode
-        player.setAudioAttributes(
-            androidx.media3.common.AudioAttributes.Builder()
-                .setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(),
-            true
-        )
-        // Output always follows Android's active route (headphones, Bluetooth, USB DAC
-        // or speaker). Pinning the speaker leaked audio while headphones were connected.
-        (player as? ExoPlayer)?.let { exo -> runCatching { exo.setPreferredAudioDevice(null) } }
-        applyPowerPolicy(player)
+        applyPowerPolicy()
     }
 
     private var muted = false
 
-    /** Volume reached zero (or left it): leave/re-enter offload so silence is guaranteed. */
-    fun setMuted(value: Boolean, player: Player) {
+    fun setMuted(value: Boolean) {
         if (muted == value) return
         muted = value
-        applyPowerPolicy(player)
+        applyPowerPolicy()
     }
 
     private var gaplessRequired = true
 
-    /** With Reproducción sin pausas on, offload is used only where the DSP keeps songs joined. */
-    fun setGaplessRequired(value: Boolean, player: Player) {
+    fun setGaplessRequired(value: Boolean) {
         if (gaplessRequired == value) return
         gaplessRequired = value
-        applyPowerPolicy(player)
+        applyPowerPolicy()
     }
 
-    fun applyHardwareAcceleration(mode: HardwareAcceleration, player: Player) {
+    fun applyHardwareAcceleration(mode: HardwareAcceleration) {
         acceleration = mode
-        applyPowerPolicy(player)
+        applyPowerPolicy()
     }
 
     /**
-     * Offload hands decoding to the audio DSP so the CPU can sleep between buffers. It is
-     * requested only when no Stone effect needs the PCM stream (Ahorro has no EQ and no
-     * gain above 100 %). Media3 falls back to the normal path when a format, route or
-     * video track does not support it, so this never interrupts playback.
+     * The Rust engine always decodes and processes the sound itself and writes it to AAudio, which follows
+     * Android's active route (headphones, Bluetooth, USB DAC or speaker). This keeps only the description of
+     * the profile and of the output for Ajustes › Diagnóstico.
      */
-    @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-    private fun applyPowerPolicy(player: Player) {
-        // Offload hands volume to the audio DSP, and some devices ignore both a reduced track
-        // gain and a zero stream volume there. So it is never used by modes that attenuate
-        // in software (Dormilón, Personalizado) nor while the volume is at zero.
-        val offload = !muted && mode.gain >= 1f && (mode == AudioMode.BATTERY || (mode == AudioMode.BALANCED &&
+    private fun applyPowerPolicy() {
+        val lowPower = !muted && mode.gain >= 1f && (mode == AudioMode.BATTERY || (mode == AudioMode.BALANCED &&
             (acceleration == HardwareAcceleration.FULL || acceleration == HardwareAcceleration.ADAPTIVE)))
-        val preferences = TrackSelectionParameters.AudioOffloadPreferences.Builder()
-            .setAudioOffloadMode(
-                if (offload) TrackSelectionParameters.AudioOffloadPreferences.AUDIO_OFFLOAD_MODE_ENABLED
-                else TrackSelectionParameters.AudioOffloadPreferences.AUDIO_OFFLOAD_MODE_DISABLED
-            )
-            .setIsGaplessSupportRequired(gaplessRequired)
-            .setIsSpeedChangeSupportRequired(false)
-            .build()
-        runCatching {
-            player.trackSelectionParameters = player.trackSelectionParameters.buildUpon()
-                .setAudioOffloadPreferences(preferences).build()
-        }
-        // Media3 already drops its wake lock while sleeping for offload; keeping LOCAL
-        // protects the non-offload fallback from being stopped with the screen off.
-        (player as? ExoPlayer)?.let { exo -> runCatching { exo.setWakeMode(C.WAKE_MODE_LOCAL) } }
         val strategy = when {
-            mode == AudioMode.BATTERY -> "Ahorro: offload al DSP cuando el formato lo admite, sin efectos"
+            mode == AudioMode.BATTERY -> "Ahorro: motor de Stone sin efectos, salida AAudio de bajo consumo"
             mode == AudioMode.SLEEPY -> "Dormilón: ganancia -20 dB (máximo 10 %) aplicada por software"
-            offload -> "Offload solicitado; Media3 vuelve a la ruta normal si no es compatible"
-            mode == AudioMode.HIFI -> "Alta fidelidad: PCM de alta resolución en coma flotante y ruta activa del sistema"
-            else -> "Equilibrado: ruta activa del sistema con efectos de Stone"
+            mode == AudioMode.HIFI -> "Alta fidelidad: PCM en coma flotante del motor y ruta activa del sistema"
+            else -> "Equilibrado: motor de Stone con sus efectos y ruta activa del sistema" +
+                if (gaplessRequired) ", sin pausas" else ""
         }
         val output = inspectOutput()
         mutableDiagnostics.value = Diagnostics(mode, output.first, output.second,
-            offloadAvailable = offload, strategy = strategy)
+            offloadAvailable = lowPower, strategy = strategy)
     }
 
     private fun inspectOutput(): Pair<String, Boolean> {

@@ -1,5 +1,3 @@
-@file:androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.foundation.layout.*
@@ -11,7 +9,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.core.graphics.get
 import androidx.compose.ui.viewinterop.AndroidView
-import androidx.media3.ui.PlayerView
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
@@ -28,9 +25,7 @@ import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerTool
     val resolvedScale = rememberResolvedVideoScale(playback.player(), videoScale, true, song.id)
     Box(Modifier.fillMaxSize().background(Color.Black)) {
         AndroidView(factory = { context ->
-            PlayerView(context).apply {
-                useController = false
-                resizeMode = resolvedScale.resizeMode
+            StoneVideoView(context).apply { resizeMode = resolvedScale.resizeMode
                 player = playback.player()
             }
         }, update = { it.player = playback.player(); it.resizeMode = resolvedScale.resizeMode },
@@ -56,9 +51,7 @@ import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerTool
     val resolvedScale = rememberResolvedVideoScale(playback.player(), videoScale, false, song.id)
     Box(Modifier.fillMaxSize().background(Color.Black)) {
         AndroidView(factory = { context ->
-            PlayerView(context).apply {
-                useController = false
-                resizeMode = resolvedScale.resizeMode
+            StoneVideoView(context).apply { resizeMode = resolvedScale.resizeMode
                 player = playback.player()
             }
         }, update = { it.player = playback.player(); it.resizeMode = resolvedScale.resizeMode },

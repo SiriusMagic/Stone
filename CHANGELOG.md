@@ -1,3 +1,16 @@
+# Stone Kotlin 1.8.8
+
+- **Media3 ya no está en Stone.** Todo suena con el motor propio en Rust: música y videos. Se quitaron ExoPlayer,
+  la sesión de Media3 y su vista de video; el APK pesa ~1,3 MB menos.
+- Los controles del sistema (notificación, pantalla de bloqueo, auriculares y Bluetooth, coche, Ajustes rápidos)
+  ahora usan la sesión multimedia de Android directamente, con anterior, reproducir/pausar y siguiente.
+- El video se pinta en una vista propia que respeta «Ajustar», «Recortar» y «Estirar».
+- El crossfade vuelve a funcionar con el motor (baja y sube el volumen entre canciones).
+- Si algo no se puede reproducir, Stone dice por qué (por ejemplo, «el motor aún no lee este formato de video»), y
+  al tocar «Reproducir» otra vez lo vuelve a intentar.
+- **Ya no disponible hasta que el motor lo tenga:** videos MKV, WebM y AVI (MP4, MOV, M4V y 3GP sí), subtítulos y
+  elegir pista de audio. La velocidad de reproducción se guarda pero aún no se aplica.
+
 # Stone Kotlin 1.8.7
 
 - **Arreglado: «Empezar» no hacía nada y la conversión nunca arrancaba.** El botón ahora pone en marcha la conversión

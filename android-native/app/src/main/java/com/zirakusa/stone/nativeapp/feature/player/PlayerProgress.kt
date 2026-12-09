@@ -23,7 +23,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
@@ -36,8 +36,8 @@ import kotlinx.coroutines.isActive
     val owner = LocalLifecycleOwner.current
     val player = playback.player()
     DisposableEffect(player, owner) {
-        val listener = object : Player.Listener {
-            override fun onEvents(player: Player, events: Player.Events) {
+        val listener = object : StonePlayer.Listener {
+            override fun onEvents(player: StonePlayer, events: StonePlayer.Events) {
                 if (owner.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) progress = playback.progress()
             }
         }

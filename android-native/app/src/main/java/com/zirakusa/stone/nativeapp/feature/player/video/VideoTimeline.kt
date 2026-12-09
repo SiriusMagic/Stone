@@ -1,5 +1,3 @@
-@file:androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
-
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.foundation.layout.*

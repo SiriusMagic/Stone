@@ -505,11 +505,11 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
 private fun cyclePlayMode(context: android.content.Context, state: com.zirakusa.stone.nativeapp.playback.control.PlaybackState,
     playback: com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel) {
     val label = when {
-        state.shuffle -> { playback.setShuffle(false); playback.setRepeat(androidx.media3.common.Player.REPEAT_MODE_ALL); R.string.play_mode_all }
-        state.repeat == androidx.media3.common.Player.REPEAT_MODE_ONE -> {
-            playback.setRepeat(androidx.media3.common.Player.REPEAT_MODE_ALL); playback.setShuffle(true); R.string.play_mode_shuffle
+        state.shuffle -> { playback.setShuffle(false); playback.setRepeat(com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.REPEAT_MODE_ALL); R.string.play_mode_all }
+        state.repeat == com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.REPEAT_MODE_ONE -> {
+            playback.setRepeat(com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.REPEAT_MODE_ALL); playback.setShuffle(true); R.string.play_mode_shuffle
         }
-        else -> { playback.setShuffle(false); playback.setRepeat(androidx.media3.common.Player.REPEAT_MODE_ONE); R.string.play_mode_one }
+        else -> { playback.setShuffle(false); playback.setRepeat(com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.REPEAT_MODE_ONE); R.string.play_mode_one }
     }
     android.widget.Toast.makeText(context, label, android.widget.Toast.LENGTH_SHORT).show()
 }

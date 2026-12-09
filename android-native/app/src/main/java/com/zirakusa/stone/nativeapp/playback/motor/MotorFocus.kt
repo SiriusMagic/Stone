@@ -13,7 +13,7 @@ import android.os.PowerManager
 import androidx.core.content.ContextCompat
 
 /**
- * Lo que ExoPlayer hacía solo y ahora hace Stone: pedir el foco de audio (otra app que suena, una llamada),
+ * Lo que hace el reproductor de Stone por sí mismo: pedir el foco de audio (otra app que suena, una llamada),
  * pausar al desconectar los auriculares y mantener la CPU despierta mientras suena.
  */
 internal class MotorFocus(context: Context, private val onPause: () -> Unit, private val onResume: () -> Unit,

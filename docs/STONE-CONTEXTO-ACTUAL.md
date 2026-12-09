@@ -50,7 +50,7 @@ directamente desde GitHub.
 
 ## Estado funcional actual
 
-- Existe un único servicio de reproducción Media3: `StonePlaybackService`.
+- Existe un único servicio de reproducción, sin Media3: `StonePlaybackService` (motor Rust + `android.media.session`).
 - El volumen base de 0–100 % se sincroniza con `AudioManager.STREAM_MUSIC`; la amplificación
   superior usa el componente de amplificación existente de Stone.
 - El modo inmersivo global se controla desde `ImmersiveSystemBarsController`, no desde cada

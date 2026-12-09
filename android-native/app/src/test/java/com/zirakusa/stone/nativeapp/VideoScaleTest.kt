@@ -1,6 +1,6 @@
 package com.zirakusa.stone.nativeapp
 
-import androidx.media3.ui.AspectRatioFrameLayout
+import com.zirakusa.stone.nativeapp.feature.player.video.StoneVideoView
 import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -20,8 +20,15 @@ class VideoScaleTest {
         assertEquals(VideoScale.ZOOM, VideoScale.FIT.next())
     }
 
-    @Test fun fillUsesMedia3StretchModeAndZoomPreservesAspectRatio() {
-        assertEquals(AspectRatioFrameLayout.RESIZE_MODE_FILL, VideoScale.FILL.resizeMode)
-        assertEquals(AspectRatioFrameLayout.RESIZE_MODE_ZOOM, VideoScale.ZOOM.resizeMode)
+    @Test fun fillStretchesAndZoomPreservesAspectRatio() {
+        assertEquals(StoneVideoView.RESIZE_MODE_FILL, VideoScale.FILL.resizeMode)
+        assertEquals(StoneVideoView.RESIZE_MODE_ZOOM, VideoScale.ZOOM.resizeMode)
+        val fit = StoneVideoView::fitted
+        // 16:9 video on a 1080×1920 portrait screen.
+        assertEquals(1080 to 607, fit(1080, 1920, 1920, 1080, StoneVideoView.RESIZE_MODE_FIT))
+        assertEquals(3413 to 1920, fit(1080, 1920, 1920, 1080, StoneVideoView.RESIZE_MODE_ZOOM))
+        assertEquals(1080 to 1920, fit(1080, 1920, 1920, 1080, StoneVideoView.RESIZE_MODE_FILL))
+        // Vertical video on a landscape screen: bands left and right.
+        assertEquals(405 to 720, fit(1280, 720, 1080, 1920, StoneVideoView.RESIZE_MODE_FIT))
     }
 }

@@ -28,8 +28,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.media3.common.C
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
@@ -43,7 +42,7 @@ import com.zirakusa.stone.nativeapp.feature.player.sheets.PlayerTool
 internal enum class VideoPanel { None, Menu, List }
 
 /**
- * Landscape video controls: title bar (HD, subtitles, list, menu), labelled quick actions on both
+ * Landscape video controls: title bar (HD, list, menu), labelled quick actions on both
  * sides (Girar, Tamaño | Repetir, Segundo plano, Mudo), timeline and the transport row with
  * lock, ±10 s, speed and floating window. Owns the lock, night mode and side-panel state.
  */
@@ -56,12 +55,7 @@ internal enum class VideoPanel { None, Menu, List }
     var locked by remember { mutableStateOf(false) }
     var night by rememberSaveableNight()
     var panel by remember { mutableStateOf(VideoPanel.None) }
-    var subtitleRevision by remember { mutableIntStateOf(0) }
     var volumeBeforeMute by remember { mutableIntStateOf(0) }
-    val subtitlesOff = remember(subtitleRevision, player) {
-        player?.trackSelectionParameters?.disabledTrackTypes?.contains(C.TRACK_TYPE_TEXT) == true
-    }
-    val hasSubtitles = player?.currentTracks?.groups?.any { it.type == C.TRACK_TYPE_TEXT } == true
     val hd = (player?.videoSize?.height ?: 0) >= 720
     val muted = state.volumePercent == 0
     val activity = remember(context) { context.findActivity() }
@@ -88,11 +82,6 @@ internal enum class VideoPanel { None, Menu, List }
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                     if (hd) Text("HD", Modifier.padding(horizontal = 8.dp).border(2.dp, Color.White, RoundedCornerShape(6.dp))
                         .padding(horizontal = 6.dp, vertical = 1.dp), color = Color.White, fontWeight = FontWeight.Black, fontSize = 13.sp)
-                    if (hasSubtitles) IconButton(onClick = {
-                        player?.let { it.trackSelectionParameters = it.trackSelectionParameters.buildUpon()
-                            .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, !subtitlesOff).build() }
-                        subtitleRevision++
-                    }) { Icon(if (subtitlesOff) Icons.Default.SubtitlesOff else Icons.Default.Subtitles, stringResource(R.string.video_subtitles), tint = Color.White) }
                     IconButton(onClick = { panel = VideoPanel.List }) {
                         Icon(Icons.AutoMirrored.Filled.PlaylistPlay, stringResource(R.string.queue), tint = Color.White)
                     }
@@ -105,9 +94,9 @@ internal enum class VideoPanel { None, Menu, List }
                     SideAction(Icons.Default.AspectRatio, R.string.video_size, labelFirst = false, onClick = onScaleToggle)
                 }
                 Column(Modifier.align(Alignment.CenterEnd).padding(end = 24.dp), horizontalAlignment = Alignment.End) {
-                    SideAction(if (state.repeat == Player.REPEAT_MODE_ONE) Icons.Default.RepeatOne else Icons.Default.Repeat,
-                        R.string.repeat, active = state.repeat != Player.REPEAT_MODE_OFF) {
-                        playback.setRepeat(if (state.repeat == Player.REPEAT_MODE_ONE) Player.REPEAT_MODE_OFF else Player.REPEAT_MODE_ONE)
+                    SideAction(if (state.repeat == StonePlayer.REPEAT_MODE_ONE) Icons.Default.RepeatOne else Icons.Default.Repeat,
+                        R.string.repeat, active = state.repeat != StonePlayer.REPEAT_MODE_OFF) {
+                        playback.setRepeat(if (state.repeat == StonePlayer.REPEAT_MODE_ONE) StonePlayer.REPEAT_MODE_OFF else StonePlayer.REPEAT_MODE_ONE)
                     }
                     SideAction(Icons.Default.Headphones, R.string.video_background_play, onClick = onAudioOnly)
                     SideAction(if (muted) Icons.Default.VolumeOff else Icons.Default.VolumeMute, R.string.video_mute, active = muted) {

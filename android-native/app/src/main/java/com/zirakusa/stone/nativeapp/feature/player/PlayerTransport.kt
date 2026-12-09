@@ -20,7 +20,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
-import androidx.media3.common.Player
+import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
@@ -49,11 +49,11 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
         IconButton(playback::next, Modifier.size(56.dp)) {
             Icon(Icons.Rounded.SkipNext, stringResource(R.string.next), Modifier.size(34.dp), tint = Color.White)
         }
-        val repeatOne = state.repeat == Player.REPEAT_MODE_ONE
+        val repeatOne = state.repeat == StonePlayer.REPEAT_MODE_ONE
         ModeButton(if (repeatOne) Icons.Rounded.RepeatOne else Icons.Rounded.Repeat, stringResource(R.string.repeat),
-            state.repeat != Player.REPEAT_MODE_OFF, stringResource(when (state.repeat) {
-                Player.REPEAT_MODE_ONE -> R.string.play_mode_one
-                Player.REPEAT_MODE_ALL -> R.string.play_mode_all
+            state.repeat != StonePlayer.REPEAT_MODE_OFF, stringResource(when (state.repeat) {
+                StonePlayer.REPEAT_MODE_ONE -> R.string.play_mode_one
+                StonePlayer.REPEAT_MODE_ALL -> R.string.play_mode_all
                 else -> R.string.mode_off
             }), playback::repeat)
     }

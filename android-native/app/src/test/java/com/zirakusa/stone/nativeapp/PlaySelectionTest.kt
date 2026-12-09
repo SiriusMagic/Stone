@@ -3,7 +3,6 @@ package com.zirakusa.stone.nativeapp
 import android.app.Application
 import android.content.ComponentName
 import android.content.Intent
-import androidx.media3.session.MediaSessionService
 import androidx.test.core.app.ApplicationProvider
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
@@ -32,7 +31,7 @@ class PlaySelectionTest {
         val controller = Robolectric.buildService(StonePlaybackService::class.java).create(); service = controller
         val component = ComponentName(app, StonePlaybackService::class.java)
         shadowOf(app).setComponentNameAndServiceForBindService(component,
-            controller.get().onBind(Intent(MediaSessionService.SERVICE_INTERFACE).setComponent(component)))
+            controller.get().onBind(Intent().setComponent(component)))
         val playback = PlaybackViewModel(app)
         repeat(50) { shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(20)) }
         val songs = (1..200).map { Song("content://fixture/$it.mp3", "Song $it", "A", "B", "M", 100_000, 1, 1) }
