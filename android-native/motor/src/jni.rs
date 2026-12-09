@@ -55,6 +55,19 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catal
     to_java(&mut env, &json)
 }
 
+/// `known`: lista JSON de direcciones de originales que ya tiene la biblioteca. Devuelve la lista JSON de
+/// canciones convertidas (`LibrarySong`) para mostrarlas y reproducirlas desde la carpeta de destino.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogLibrary(
+    mut env: JNIEnv, _: JClass, handle: jlong, known: JString,
+) -> jstring {
+    let text = from_java(&mut env, &known);
+    let known: Vec<String> = serde_json::from_str(&text).unwrap_or_default();
+    let songs = catalog(handle).map(|c| c.library(&known)).unwrap_or_default();
+    let json = serde_json::to_string(&songs).unwrap_or_else(|_| "[]".into());
+    to_java(&mut env, &json)
+}
+
 /// `sources`: lista JSON de `SourceFile`. Devuelve el plan JSON: `{pending, unsupported, invalid, converted}`.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogPending(

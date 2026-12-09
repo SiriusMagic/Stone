@@ -560,6 +560,15 @@
     <string name="motor_problems_title">Canciones con problemas</string>
     <string name="motor_error_reason">Motivo: %1$s</string>
     <string name="motor_error_unknown">Motivo desconocido</string>
+    <string name="motor_load_music">Cargar música de la carpeta</string>
+    <string name="motor_loading_music">Cargando…</string>
+    <string name="motor_load_hint">Pone en tu biblioteca lo ya convertido (.mpt4) para escucharlo con el motor, aunque el original ya no esté.</string>
+    <string name="motor_load_empty">Esta carpeta aún no tiene música convertida. Toca «Convertir lo que falta».</string>
+    <plurals name="motor_loaded">
+        <item quantity="one">%1$d canción lista en tu biblioteca, desde la carpeta (%2$d ya estaban por su original).</item>
+        <item quantity="many">%1$d canciones listas en tu biblioteca, desde la carpeta (%2$d ya estaban por su original).</item>
+        <item quantity="other">%1$d canciones listas en tu biblioteca, desde la carpeta (%2$d ya estaban por su original).</item>
+    </plurals>
     <string name="motor_status_empty">Nada que convertir</string>
     <string name="motor_empty_no_music">No hay canciones en la biblioteca todavía. Escanea una carpeta o el dispositivo y vuelve a intentarlo.</string>
     <plurals name="motor_empty_unsupported">

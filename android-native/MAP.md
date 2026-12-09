@@ -21,7 +21,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (218) Queue, equalizer, video and library-view actions (added in 1.6.7).
 - `StoneMetadataActions.kt` (143) Tags, lyrics and covers of songs and videos:
-- `StoneMotorActions.kt` (58) El motor Rust:
+- `StoneMotorActions.kt` (74) El motor Rust:
 - `StoneSettingsActions.kt` (118) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
 
@@ -49,9 +49,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConversionService.kt` (165) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
+- `ConversionService.kt` (167) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
 - `LibraryConverter.kt` (244) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
-- `MotorLibrary.kt` (69) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
+- `MotorLibrary.kt` (72) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
+- `MotorSongs.kt` (98) «Cargar música de la carpeta»:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
 ## app/data/library/lyrics
@@ -71,7 +72,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `FolderScanner.kt` (77) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (62) Disposable index only;
-- `LibraryRepository.kt` (113) Whole-device scanning is on and Android granted the media permission.
+- `LibraryRepository.kt` (120) Whole-device scanning is on and Android granted the media permission.
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 
@@ -108,7 +109,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
 - `LibraryScreen.kt` (242) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (188) Refreshes which songs have lyrics (background, cached per file).
+- `LibraryViewModel.kt` (199) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (29) "Herramientas rápidas":
 
@@ -144,7 +145,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/motor
 - `MotorLoading.kt` (114) La pantalla de carga:
 - `MotorScreen.kt` (144) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
-- `MotorSettings.kt` (62) Ajustes › Carpeta de destino:
+- `MotorSettings.kt` (95) Ajustes › Carpeta de destino:
 - `MotorStatusBar.kt` (149) Estado de la conversión ahora:
 
 ## app/feature/onboarding
@@ -236,7 +237,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (73) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (75) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):

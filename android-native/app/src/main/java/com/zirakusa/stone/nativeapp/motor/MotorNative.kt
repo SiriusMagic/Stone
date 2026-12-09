@@ -22,6 +22,8 @@ object MotorNative {
     @JvmStatic external fun catalogOpen(json: String): Long
     @JvmStatic external fun catalogClose(handle: Long)
     @JvmStatic external fun catalogJson(handle: Long): String
+    /** Canciones convertidas para la biblioteca (JSON). `known`: lista JSON de originales que ya tiene Stone. */
+    @JvmStatic external fun catalogLibrary(handle: Long, known: String): String
     /** `sources`: lista JSON de `{id,name,size,modified}`; devuelve los que faltan por convertir. */
     @JvmStatic external fun catalogPending(handle: Long, sources: String): String
     @JvmStatic external fun catalogFileName(handle: Long, source: String, title: String, artist: String): String

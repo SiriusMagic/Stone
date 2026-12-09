@@ -595,6 +595,14 @@
     <string name="motor_problems_title">Songs mit Problemen</string>
     <string name="motor_error_reason">Grund: %1$s</string>
     <string name="motor_error_unknown">Unbekannter Grund</string>
+    <string name="motor_load_music">Musik aus dem Ordner laden</string>
+    <string name="motor_loading_music">Wird geladen…</string>
+    <string name="motor_load_hint">Fügt bereits Konvertiertes (.mpt4) deiner Bibliothek hinzu, um es mit der Engine zu hören, auch wenn das Original fehlt.</string>
+    <string name="motor_load_empty">Dieser Ordner hat noch keine konvertierte Musik. Tippe auf „Fehlendes konvertieren“.</string>
+    <plurals name="motor_loaded">
+        <item quantity="one">%1$d Lied in deiner Bibliothek, aus dem Ordner (%2$d waren schon über ihr Original da).</item>
+        <item quantity="other">%1$d Lieder in deiner Bibliothek, aus dem Ordner (%2$d waren schon über ihr Original da).</item>
+    </plurals>
     <string name="motor_status_empty">Nichts zu konvertieren</string>
     <string name="motor_empty_no_music">Noch keine Lieder in der Bibliothek. Scanne einen Ordner oder das Gerät und versuche es erneut.</string>
     <plurals name="motor_empty_unsupported">

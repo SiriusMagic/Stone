@@ -121,6 +121,34 @@ impl Catalog {
         plan
     }
 
+    /// Las canciones convertidas como entradas de la biblioteca, ordenadas por título. `known`: originales que ya
+    /// están en la biblioteca de Stone; esas se marcan (`in_library`) porque ya suenan desde su `.mpt4`.
+    pub fn library(&self, known: &[String]) -> Vec<LibrarySong> {
+        let known: HashSet<&str> = known.iter().map(String::as_str).collect();
+        let mut songs: Vec<LibrarySong> = self
+            .entries
+            .values()
+            .map(|e| {
+                let stem = e.file.strip_suffix(".mpt4").unwrap_or(&e.file);
+                let tags = &e.info.tags;
+                LibrarySong {
+                    source: e.source.id.clone(),
+                    file: e.file.clone(),
+                    cover: e.cover.clone().unwrap_or_default(),
+                    title: if tags.title.trim().is_empty() { stem.to_string() } else { tags.title.clone() },
+                    artist: tags.artist.clone(),
+                    album: tags.album.clone(),
+                    genre: tags.genre.clone(),
+                    duration_ms: e.info.duration_ms,
+                    bytes: e.info.bytes,
+                    in_library: known.contains(e.source.id.as_str()),
+                }
+            })
+            .collect();
+        songs.sort_by_cached_key(|s| (s.title.to_lowercase(), s.file.clone()));
+        songs
+    }
+
     pub fn put(&mut self, entry: Entry) {
         self.entries.insert(entry.source.id.clone(), entry);
     }
@@ -139,6 +167,22 @@ impl Catalog {
         e.info.bytes = r.bytes;
         true
     }
+}
+
+/// Una canción convertida, lista para la biblioteca (ver [`Catalog::library`]).
+#[derive(Debug, Clone, PartialEq, Eq, serde::Serialize)]
+pub struct LibrarySong {
+    pub source: String,
+    pub file: String,
+    /// Portada en `.portadas/`, o vacío.
+    pub cover: String,
+    pub title: String,
+    pub artist: String,
+    pub album: String,
+    pub genre: String,
+    pub duration_ms: u64,
+    pub bytes: u64,
+    pub in_library: bool,
 }
 
 /// Resultado de [`Catalog::plan`]: lo que falta, lo que ya está y lo que el motor no sabe leer.
@@ -219,6 +263,24 @@ mod tests {
         assert_eq!(plan.unsupported, ["c.opus"]);
         assert_eq!((plan.invalid, plan.converted), (1, 1));
         assert_eq!(c.plan("no es json").invalid, 1);
+    }
+
+    #[test]
+    fn converted_songs_become_library_entries() {
+        let mut c = Catalog::default();
+        let mut b = entry(src("b", "b.mp3", 10), "Zeta - Banda.mpt4");
+        b.info.tags.title = "Zeta".into();
+        b.info.tags.artist = "Banda".into();
+        b.info.duration_ms = 1234;
+        b.cover = Some("Zeta - Banda.jpg".into());
+        c.put(b);
+        c.put(entry(src("a", "a.flac", 10), "sin etiquetas.mpt4"));
+        let songs = c.library(&["b".to_string()]);
+        assert_eq!(songs.len(), 2);
+        // Sin título: el nombre del archivo, sin la extensión.
+        assert_eq!((songs[0].title.as_str(), songs[0].in_library), ("sin etiquetas", false));
+        assert_eq!((songs[1].title.as_str(), songs[1].artist.as_str(), songs[1].duration_ms), ("Zeta", "Banda", 1234));
+        assert_eq!((songs[1].cover.as_str(), songs[1].in_library), ("Zeta - Banda.jpg", true));
     }
 
     #[test]

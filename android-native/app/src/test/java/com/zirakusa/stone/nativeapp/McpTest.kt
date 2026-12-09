@@ -164,7 +164,7 @@ class McpTest {
     @Test fun motorTools() {
         val names = rpc("tools/list").getJSONObject("result").getJSONArray("tools")
             .let { t -> (0 until t.length()).map { t.getJSONObject(it).getString("name") } }
-        assertTrue(names.containsAll(listOf("library_motor_status", "library_motor_convert", "library_motor_pause")))
+        assertTrue(names.containsAll(listOf("library_motor_status", "library_motor_convert", "library_motor_pause", "library_motor_load")))
         val status = tool("library_motor_status")
         assertFalse(status.getBoolean("isError"))
         val body = status.getJSONObject("structuredContent")
@@ -172,6 +172,8 @@ class McpTest {
         assertTrue(body.isNull("folder"))
         assertEquals("INVALID_PARAM", code(tool("library_motor_status", JSONObject().put("bogus", 1))))
         assertEquals("NOT_FOUND", code(tool("library_motor_convert")))
+        assertEquals("NOT_FOUND", code(tool("library_motor_load")))
+        assertEquals("INVALID_PARAM", code(tool("library_motor_load", JSONObject().put("bogus", 1))))
         assertEquals("Nothing was converting", tool("library_motor_pause").getJSONObject("structuredContent").getString("message"))
     }
 

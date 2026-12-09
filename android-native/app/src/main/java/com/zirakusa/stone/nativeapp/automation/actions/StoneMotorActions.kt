@@ -47,6 +47,22 @@ internal object StoneMotorActions {
             ConversionService.start(context)
             JSONObject().put("ok", true).put("message", "Conversion started")
         },
+        StoneAction("library.motor_load", "Load the songs already converted to .mpt4 in the destination folder into " +
+            "Stone's library, so they play with the engine even if the original file is gone. Songs whose original " +
+            "is already in the library are not repeated.", ActionRisk.REVERSIBLE) {
+            val context = context()
+            if (StoneSettingsStore(context).motorFolder().isEmpty()) throw ActionException(
+                "No destination folder yet.", "NOT_FOUND", "The person chooses it on the phone: Ajustes › Carpeta de destino.")
+            val known = com.zirakusa.stone.nativeapp.data.library.scan.LibraryRepository(context).cached().songs.map { it.uri }
+            val result = com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs(context).load(known)
+            when (result.error) {
+                "" -> JSONObject().put("ok", true).put("songs", result.songs)
+                    .put("alreadyInLibrary", result.alreadyInLibrary).put("missingFiles", result.missing)
+                "empty" -> throw ActionException("The destination folder has no converted music yet.", "NOT_FOUND",
+                    "Run library_motor_convert first.")
+                else -> throw ActionException("Could not read the destination folder: ${result.error}", "ACTION_FAILED")
+            }
+        },
         StoneAction("library.motor_pause", "Pause the conversion to the engine; library_motor_convert continues it later.",
             ActionRisk.REVERSIBLE) {
             val running = LibraryConverter.state.value.running

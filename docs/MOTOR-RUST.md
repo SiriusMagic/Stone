@@ -83,3 +83,6 @@ cargo install cargo-ndk
 - Anotar las tres herramientas en `Laucher-mcp/MCP-MAPA.md`. Elegir la carpeta de destino no tiene herramienta a
   propósito: necesita el selector de Android y el permiso de la persona.
 - Intención en Arka (`gateway-hub-mcp`): «¿cuánto falta para convertir mi música?» → `library_motor_status`.
+- «Cargar música de la carpeta» (1.8.9): Rust arma la lista desde el índice (`Catalog::library`, JNI `catalogLibrary`);
+  Kotlin solo resuelve las direcciones SAF (`MotorSongs`). MCP: `library_motor_load`. Intención en Arka propuesta:
+  «carga mi música convertida» → `library_motor_load` (pendiente en `gateway-hub-mcp`).

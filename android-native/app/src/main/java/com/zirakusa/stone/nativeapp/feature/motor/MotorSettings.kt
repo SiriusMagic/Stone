@@ -11,9 +11,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -21,6 +23,9 @@ import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.convert.ConversionService
 import com.zirakusa.stone.nativeapp.data.library.convert.LibraryConverter
+import com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs
+import com.zirakusa.stone.nativeapp.data.library.scan.LibraryRepository
+import kotlinx.coroutines.launch
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
@@ -57,5 +62,33 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             Text(stringResource(R.string.motor_convert_pending))
         }
     }
+    if (folder.isNotEmpty()) LoadFromFolder()
     MotorProblems(state, Modifier.padding(top = 18.dp))
+}
+
+/** «Cargar música de la carpeta»: lo ya convertido entra en la biblioteca y suena con el motor. */
+@Composable private fun LoadFromFolder() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var loading by remember { mutableStateOf(false) }
+    var result by remember { mutableStateOf<MotorSongs.Result?>(null) }
+    OutlinedButton(onClick = {
+        loading = true
+        scope.launch {
+            val known = runCatching { LibraryRepository(context).cached().songs.map { it.uri } }.getOrDefault(emptyList())
+            result = MotorSongs(context).load(known)
+            loading = false
+        }
+    }, Modifier.fillMaxWidth().padding(top = 8.dp), enabled = !loading) {
+        Text(stringResource(if (loading) R.string.motor_loading_music else R.string.motor_load_music))
+    }
+    Text(stringResource(R.string.motor_load_hint), Modifier.padding(top = 4.dp), color = StonePalette.Muted, fontSize = 13.sp)
+    result?.let { r ->
+        val text = when (r.error) {
+            "" -> pluralStringResource(R.plurals.motor_loaded, r.songs, r.songs, r.alreadyInLibrary)
+            "empty" -> stringResource(R.string.motor_load_empty)
+            else -> stringResource(R.string.motor_error_reason, r.error)
+        }
+        Text(text, Modifier.padding(top = 8.dp), color = if (r.error.isEmpty()) StonePalette.Yellow else StonePalette.Muted)
+    }
 }

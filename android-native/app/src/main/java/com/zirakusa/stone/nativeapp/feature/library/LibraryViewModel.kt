@@ -72,6 +72,17 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    /** «Cargar música de la carpeta» (o una conversión terminada) cambió las canciones del motor: se releen. */
+    init {
+        viewModelScope.launch {
+            com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs.updates.collect {
+                loadJob.join()
+                val cached = repository.cached()
+                mutable.update { it.copy(songs = cached.songs, hasFolder = repository.hasSource) }
+            }
+        }
+    }
+
     fun onForeground() { active = true; if (settings.read().autoRescan) refresh(false) }
     fun onBackground() { active = false; scanJob?.cancel() }
 

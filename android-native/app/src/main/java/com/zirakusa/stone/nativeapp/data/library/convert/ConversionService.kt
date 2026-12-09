@@ -68,6 +68,8 @@ class ConversionService : Service() {
                     MotorStatus.complete(done.done, done.total, done.failed, done.converted))
                     store.setMotorSignature(MotorSync.signature(songs))
             }
+            // Si la persona ya cargó la carpeta en la biblioteca, lo recién convertido aparece solo.
+            MotorSongs(applicationContext).let { if (it.loaded) it.load(songs.map { song -> song.uri }) }
             updates.cancel()
             ServiceCompat.stopForeground(this@ConversionService, ServiceCompat.STOP_FOREGROUND_REMOVE)
             outcome(LibraryConverter.state.value)

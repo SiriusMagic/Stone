@@ -595,6 +595,15 @@
     <string name="motor_problems_title">Brani con problemi</string>
     <string name="motor_error_reason">Motivo: %1$s</string>
     <string name="motor_error_unknown">Motivo sconosciuto</string>
+    <string name="motor_load_music">Carica la musica dalla cartella</string>
+    <string name="motor_loading_music">Caricamento…</string>
+    <string name="motor_load_hint">Aggiunge alla libreria ciò che è già convertito (.mpt4) per ascoltarlo con il motore, anche senza l’originale.</string>
+    <string name="motor_load_empty">Questa cartella non ha ancora musica convertita. Tocca «Converti ciò che manca».</string>
+    <plurals name="motor_loaded">
+        <item quantity="one">%1$d brano pronto nella libreria, dalla cartella (%2$d c’erano già con l’originale).</item>
+        <item quantity="many">%1$d brani pronti nella libreria, dalla cartella (%2$d c’erano già con l’originale).</item>
+        <item quantity="other">%1$d brani pronti nella libreria, dalla cartella (%2$d c’erano già con l’originale).</item>
+    </plurals>
     <string name="motor_status_empty">Niente da convertire</string>
     <string name="motor_empty_no_music">Non ci sono ancora brani nella libreria. Scansiona una cartella o il dispositivo e riprova.</string>
     <plurals name="motor_empty_unsupported">

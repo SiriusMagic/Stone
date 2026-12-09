@@ -26,13 +26,14 @@ class LibraryRepository(context: Context) {
     private val scanner = FolderScanner(context)
     private val disposition = SongDispositionStore(context)
     private val imported = ImportedLibraryStore(context)
+    private val motorSongs = com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs(context)
     private val policy = RefreshPolicy()
     private val device = DeviceMediaScanner(appContext)
     private val settings = com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore(appContext)
 
     /** Whole-device scanning is on and Android granted the media permission. */
     fun deviceScanActive(): Boolean = settings.read().deviceScan && DeviceMediaAccess.audioGranted(appContext)
-    val hasSource: Boolean get() = folders.isNotEmpty() || deviceScanActive()
+    val hasSource: Boolean get() = folders.isNotEmpty() || deviceScanActive() || motorSongs.loaded
 
     /**
      * Folder songs win over MediaStore copies of the same file (they keep SAF write access). Other apps'
@@ -53,9 +54,15 @@ class LibraryRepository(context: Context) {
             putString("folder", selected.firstOrNull())
         }
     }
+    /** Suma las canciones cargadas de la carpeta de destino cuyo original no está ya en [songs]. */
+    private fun withMotor(songs: List<Song>): List<Song> {
+        val extra = motorSongs.songs(songs.mapTo(HashSet()) { it.uri })
+        return if (extra.isEmpty()) songs else (songs + extra).distinctBy { it.id }.sortedBy { it.title.lowercase() }
+    }
+
     suspend fun cached(): CachedLibrary = withContext(Dispatchers.IO) {
         val deviceSongs = if (deviceScanActive()) cache.read(DEVICE_KEY) else emptyList()
-        entries((merge(folders.flatMap(cache::read), deviceSongs) + imported.songs()).distinctBy { it.id })
+        entries(withMotor((merge(folders.flatMap(cache::read), deviceSongs) + imported.songs()).distinctBy { it.id }))
     }
 
     suspend fun refresh(manual: Boolean): CachedLibrary? {
@@ -80,7 +87,7 @@ class LibraryRepository(context: Context) {
                 if (trees.isNotEmpty() && scannedTrees == 0 && !scanDevice)
                     throw IllegalStateException("No se pudo actualizar ninguna carpeta")
                 val deviceSongs = if (scanDevice) device.scan().also { cache.write(DEVICE_KEY, it) } else emptyList()
-                (merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id }
+                withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id })
             }
             success = true
             GosbiWriter.write(songs)

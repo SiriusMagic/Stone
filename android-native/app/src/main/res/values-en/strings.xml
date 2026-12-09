@@ -497,6 +497,14 @@
     <string name="motor_problems_title">Songs with problems</string>
     <string name="motor_error_reason">Reason: %1$s</string>
     <string name="motor_error_unknown">Unknown reason</string>
+    <string name="motor_load_music">Load music from the folder</string>
+    <string name="motor_loading_music">Loading…</string>
+    <string name="motor_load_hint">Adds what is already converted (.mpt4) to your library to play it with the engine, even if the original is gone.</string>
+    <string name="motor_load_empty">This folder has no converted music yet. Tap “Convert what is missing”.</string>
+    <plurals name="motor_loaded">
+        <item quantity="one">%1$d song ready in your library, from the folder (%2$d were already there by their original).</item>
+        <item quantity="other">%1$d songs ready in your library, from the folder (%2$d were already there by their original).</item>
+    </plurals>
     <string name="motor_status_empty">Nothing to convert</string>
     <string name="motor_empty_no_music">There are no songs in the library yet. Scan a folder or the device and try again.</string>
     <plurals name="motor_empty_unsupported">

@@ -1,3 +1,13 @@
+# Stone Kotlin 1.8.9
+
+- **Nuevo: «Cargar música de la carpeta»** en Ajustes › Carpeta de destino. Pone en tu biblioteca las canciones ya
+  convertidas (`.mpt4`) con su título, artista, álbum, duración y portada, y suenan con el motor de Stone, aunque el
+  archivo original ya no esté (otro teléfono, tarjeta retirada o borrado). Las que tienen su original en la
+  biblioteca no se repiten: esas ya suenan desde su `.mpt4`. Dice cuántas cargó; si la carpeta aún no tiene nada
+  convertido, lo dice.
+- Una vez cargada, cada conversión que termina añade lo nuevo sola.
+- MCP: `library_motor_load` hace lo mismo que el botón.
+
 # Stone Kotlin 1.8.8
 
 - **Media3 ya no está en Stone.** Todo suena con el motor propio en Rust: música y videos. Se quitaron ExoPlayer,
