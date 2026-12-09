@@ -273,3 +273,22 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
     }
     array.into_raw()
 }
+
+/// Ecualizador de 10 bandas, de −10 a +10.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerEqualizer(
+    env: JNIEnv, _: JClass, handle: jlong, enabled: jboolean, values: jni::objects::JIntArray,
+) {
+    let Some(p) = player(handle) else { return };
+    let mut bands = [0i32; 10];
+    let _ = env.get_int_array_region(&values, 0, &mut bands);
+    p.engine.set_equalizer(enabled != JNI_FALSE, &bands);
+}
+
+/// Refuerzo de volumen por encima del 100 % (hasta 300 %).
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerBoost(_: JNIEnv, _: JClass, handle: jlong, percent: jint) {
+    if let Some(p) = player(handle) {
+        p.engine.set_boost_percent(percent);
+    }
+}

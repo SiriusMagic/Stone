@@ -12,6 +12,7 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Condvar, Mutex};
 
 use crate::convert::Mpt4Reader;
+use crate::dsp::Effects;
 use crate::source::Opened;
 
 /// Segundos de sonido que se mantienen decodificados por delante.
@@ -89,6 +90,7 @@ struct Inner {
     gain: f32,
     ended: bool,
     advanced: u32,
+    fx: Effects,
 }
 
 /// Decodificadores: solo los toca el hilo de decodificación y las órdenes, nunca la salida de sonido.
@@ -119,6 +121,7 @@ impl Engine {
                 gain: 0.0,
                 ended: false,
                 advanced: 0,
+                fx: Effects::default(),
             }),
             decoders: Mutex::new(Decoders { current: None, next: None, next_started: false }),
             wake: Condvar::new(),
@@ -147,6 +150,7 @@ impl Engine {
         });
         i.rate = rate;
         i.channels = channels;
+        i.fx.set_rate(rate);
         i.ended = false;
         i.gain = 0.0;
         drop(i);
@@ -187,6 +191,16 @@ impl Engine {
 
     pub fn set_volume(&self, volume: f32) {
         self.inner.lock().unwrap().volume = volume.clamp(0.0, 1.0);
+    }
+
+    /// Ecualizador de 10 bandas (−10…+10 cada una).
+    pub fn set_equalizer(&self, enabled: bool, values: &[i32]) {
+        self.inner.lock().unwrap().fx.set_equalizer(enabled, values);
+    }
+
+    /// Refuerzo por encima del 100 % (hasta 300 %).
+    pub fn set_boost_percent(&self, percent: i32) {
+        self.inner.lock().unwrap().fx.set_boost_percent(percent);
     }
 
     /// Salta dentro de la canción actual.
@@ -348,6 +362,7 @@ impl Engine {
             written += 1;
         }
         out[written * ch..].fill(0);
+        i.fx.process(&mut out[..written * ch], ch);
         drop(i);
         if advanced || written > 0 {
             self.wake.notify_all();

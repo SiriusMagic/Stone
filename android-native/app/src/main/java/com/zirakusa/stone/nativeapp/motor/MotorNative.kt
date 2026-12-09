@@ -29,4 +29,27 @@ object MotorNative {
     @JvmStatic external fun catalogPut(handle: Long, source: String, file: String, cover: String, info: String): Int
     /** Devuelve `{"ok":true,"info":{…}}` o `{"ok":false,"error":"…","cancelled":bool}`. */
     @JvmStatic external fun convert(inFd: Int, extension: String, outFd: Int, quality: Int, listener: Listener): String
+
+    // ── Reproductor (un número por reproductor, de playerCreate a playerRelease, desde un solo hilo) ──
+
+    @JvmStatic external fun playerCreate(): Long
+    @JvmStatic external fun playerRelease(handle: Long)
+    /** `kind`: [KIND_MPT4] o [KIND_ORIGINAL]. Carga sin empezar a sonar; false si no se pudo abrir. */
+    @JvmStatic external fun playerLoad(handle: Long, id: Long, fd: Int, kind: Int, extension: String, startMs: Long): Boolean
+    /** La siguiente, sin silencio entre ambas si comparten formato. */
+    @JvmStatic external fun playerSetNext(handle: Long, id: Long, fd: Int, kind: Int, extension: String): Boolean
+    @JvmStatic external fun playerClearNext(handle: Long)
+    /** False si Android no dejó abrir la salida de sonido. */
+    @JvmStatic external fun playerPlay(handle: Long): Boolean
+    @JvmStatic external fun playerPause(handle: Long)
+    @JvmStatic external fun playerSeek(handle: Long, ms: Long)
+    @JvmStatic external fun playerVolume(handle: Long, volume: Float)
+    @JvmStatic external fun playerStop(handle: Long)
+    @JvmStatic external fun playerEqualizer(handle: Long, enabled: Boolean, values: IntArray)
+    @JvmStatic external fun playerBoost(handle: Long, percent: Int)
+    /** `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]`; ver [PlayerSnapshot]. */
+    @JvmStatic external fun playerState(handle: Long): LongArray?
+
+    const val KIND_MPT4 = 0
+    const val KIND_ORIGINAL = 1
 }
