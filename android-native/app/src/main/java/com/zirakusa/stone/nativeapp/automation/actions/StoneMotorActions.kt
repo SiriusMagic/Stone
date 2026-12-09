@@ -32,7 +32,8 @@ internal object StoneMotorActions {
                 .put("failed", state.failed).put("converted", state.converted)
                 .put("progressPercent", MotorStatus.percent(state.progress)).put("current", state.title)
                 .put("status", MotorStatus.of(state.phase.name, state.failed,
-                    if (state.updatedAt == 0L) 0 else System.nanoTime() / 1_000_000 - state.updatedAt).name.lowercase())
+                    if (state.updatedAt == 0L) 0 else System.nanoTime() / 1_000_000 - state.updatedAt, state.empty).name.lowercase())
+                .put("seen", state.seen).put("unsupported", state.unsupportedCount).put("unreadable", state.unreadable)
                 .put("error", state.error.ifEmpty { JSONObject.NULL })
                 .put("problems", org.json.JSONArray(state.problems.map {
                     JSONObject().put("title", it.title).put("reason", it.reason) }))

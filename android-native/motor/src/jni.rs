@@ -55,15 +55,14 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catal
     to_java(&mut env, &json)
 }
 
-/// `sources`: lista JSON de `SourceFile`. Devuelve la lista JSON de los que faltan por convertir.
+/// `sources`: lista JSON de `SourceFile`. Devuelve el plan JSON: `{pending, unsupported, invalid, converted}`.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogPending(
     mut env: JNIEnv, _: JClass, handle: jlong, sources: JString,
 ) -> jstring {
     let text = from_java(&mut env, &sources);
-    let list: Vec<SourceFile> = serde_json::from_str(&text).unwrap_or_default();
-    let pending: Vec<&SourceFile> = catalog(handle).map(|c| c.pending(&list)).unwrap_or_default();
-    let json = serde_json::to_string(&pending).unwrap_or_else(|_| "[]".into());
+    let plan = catalog(handle).map(|c| c.plan(&text)).unwrap_or_default();
+    let json = serde_json::to_string(&plan).unwrap_or_else(|_| "{}".into());
     to_java(&mut env, &json)
 }
 

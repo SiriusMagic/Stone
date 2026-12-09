@@ -55,7 +55,7 @@ private fun nowMs() = System.nanoTime() / 1_000_000
     var now by remember { mutableLongStateOf(nowMs()) }
     LaunchedEffect(state.running) { while (state.running) { delay(5_000); now = nowMs() } }
     val since = if (state.updatedAt == 0L) 0L else (maxOf(now, nowMs()) - state.updatedAt).coerceAtLeast(0)
-    return MotorStatus.of(state.phase.name, state.failed, since)
+    return MotorStatus.of(state.phase.name, state.failed, since, state.empty)
 }
 
 /**
@@ -66,12 +66,12 @@ private fun nowMs() = System.nanoTime() / 1_000_000
     onOpen: (() -> Unit)? = null, onPause: () -> Unit, onRetry: () -> Unit, onHide: (() -> Unit)? = null) {
     if (kind == Kind.HIDDEN) return
     val percent = MotorStatus.percent(state.progress)
-    val accent = when (kind) { Kind.FAILED -> ErrorRed; Kind.STALLED, Kind.PROBLEMS -> Color(0xFFFFB74D) else -> StonePalette.Yellow }
+    val accent = when (kind) { Kind.FAILED -> ErrorRed; Kind.STALLED, Kind.PROBLEMS, Kind.EMPTY -> Color(0xFFFFB74D) else -> StonePalette.Yellow }
     val icon = when (kind) {
         Kind.FAILED -> Icons.Default.ErrorOutline
         Kind.STALLED -> Icons.Default.HourglassTop
         Kind.PAUSED -> Icons.Default.PauseCircle
-        Kind.PROBLEMS -> Icons.Default.WarningAmber
+        Kind.PROBLEMS, Kind.EMPTY -> Icons.Default.WarningAmber
         else -> Icons.Default.Sync
     }
     val title = when (kind) {
@@ -81,6 +81,7 @@ private fun nowMs() = System.nanoTime() / 1_000_000
         Kind.PAUSED -> stringResource(R.string.motor_status_paused)
         Kind.FAILED -> stringResource(R.string.motor_status_failed)
         Kind.PROBLEMS -> stringResource(R.string.motor_status_problems, state.failed)
+        Kind.EMPTY -> stringResource(R.string.motor_status_empty)
         Kind.HIDDEN -> ""
     }
     val detail = when (kind) {
@@ -89,6 +90,8 @@ private fun nowMs() = System.nanoTime() / 1_000_000
             state.error.ifBlank { stringResource(R.string.motor_error_unknown) })
         Kind.PROBLEMS -> state.problems.lastOrNull()?.let { "${it.title}: ${it.reason}" }.orEmpty()
         Kind.PAUSED -> stringResource(R.string.motor_converting_count, state.done, state.total)
+        Kind.EMPTY -> com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.emptyReason(
+            androidx.compose.ui.platform.LocalContext.current, state)
         else -> state.title.takeIf { it.isNotBlank() }?.let { stringResource(R.string.motor_status_now, it) }.orEmpty()
     }
     Column(modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(StonePalette.Surface)
@@ -106,13 +109,13 @@ private fun nowMs() = System.nanoTime() / 1_000_000
                 Text(title, color = StonePalette.Text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
                     maxLines = 1, overflow = TextOverflow.Ellipsis)
                 if (detail.isNotEmpty()) Text(detail, color = if (kind == Kind.FAILED) accent else StonePalette.Muted,
-                    fontSize = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    fontSize = 13.sp, maxLines = 3, overflow = TextOverflow.Ellipsis)
             }
             when (kind) {
                 Kind.WORKING, Kind.INDEXING, Kind.STALLED ->
                     TextButton(onClick = onPause) { Text(stringResource(R.string.motor_pause), color = accent) }
                 Kind.PAUSED -> TextButton(onClick = onRetry) { Text(stringResource(R.string.motor_resume), color = accent) }
-                Kind.FAILED, Kind.PROBLEMS ->
+                Kind.FAILED, Kind.PROBLEMS, Kind.EMPTY ->
                     TextButton(onClick = onRetry) { Text(stringResource(R.string.motor_retry), color = accent) }
                 Kind.HIDDEN -> Unit
             }

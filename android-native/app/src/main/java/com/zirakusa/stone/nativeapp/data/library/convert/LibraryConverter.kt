@@ -32,6 +32,13 @@ data class ConversionState(
     val error: String = "",
     /** Últimas canciones que fallaron, con su motivo (lo que dice el motor). */
     val problems: List<Problem> = emptyList(),
+    /** Canciones (no videos) que se miraron en esta pasada. */
+    val seen: Int = 0,
+    /** Archivos con un formato que el motor aún no lee (ejemplos, hasta 20). */
+    val unsupported: List<String> = emptyList(),
+    val unsupportedCount: Int = 0,
+    /** Canciones que Android no dejó abrir (sin permiso o ya no existen). */
+    val unreadable: Int = 0,
     /** Reloj monótono (ms) del último avance publicado: si no cambia, la conversión no avanza. */
     val updatedAt: Long = 0,
 ) {
@@ -43,6 +50,8 @@ data class ConversionState(
     val running get() = phase == Phase.INDEXING || phase == Phase.CONVERTING || phase == Phase.COMPRESSING
     /** Avance total, de 0 a 1. */
     val progress get() = if (total == 0) 0f else ((done + songProgress) / total).coerceIn(0f, 1f)
+    /** Terminó sin nada convertido ni por convertir: hay que decir por qué. */
+    val empty get() = total == 0 && converted == 0
 }
 
 /**
@@ -58,7 +67,7 @@ class LibraryConverter(private val context: Context) {
     suspend fun run(tree: Uri, quality: Int, songs: List<Song>) {
         if (!MotorNative.available) { publish(ConversionState(ConversionState.Phase.FAILED, error = "motor")); return }
         cancelRequested = false
-        publish(ConversionState(ConversionState.Phase.INDEXING))
+        publish(ConversionState(ConversionState.Phase.INDEXING, title = context.getString(com.zirakusa.stone.nativeapp.R.string.motor_indexing)))
         // Si Stone se cerró en mitad de una canción, esa se salta para no cerrarse otra vez (MotorSkips).
         val settings = StoneSettingsStore(context)
         val skipped = MotorSkips.recover(settings.motorInProgress(), settings.motorSkipped())
@@ -69,12 +78,18 @@ class LibraryConverter(private val context: Context) {
             val root = SafFolder(resolver, tree, DocumentsContract.buildDocumentUriUsingTree(tree,
                 DocumentsContract.getTreeDocumentId(tree)))
             handle = MotorNative.catalogOpen(root.readText(CATALOG).orEmpty())
-            val sources = songs.filter { !it.isVideo && it.uri !in skip }
-                .mapNotNull { song -> sourceOf(song)?.let { it to song } }
+            val music = songs.filter { !it.isVideo && it.uri !in skip }
+            val sources = music.map { song -> sourceOf(song) to song }
             val bySource = sources.associate { (source, song) -> source.getString("id") to song }
-            val pending = JSONArray(MotorNative.catalogPending(handle, JSONArray(sources.map { it.first }).toString()))
+            // El motor decide qué falta; si una canción trae datos raros, se cuenta aparte y las demás siguen.
+            val plan = JSONObject(MotorNative.catalogPending(handle, JSONArray(sources.map { it.first }).toString()))
+            val pending = plan.optJSONArray("pending") ?: JSONArray()
+            val unsupported = plan.optJSONArray("unsupported") ?: JSONArray()
             var state = ConversionState(ConversionState.Phase.CONVERTING, total = pending.length(),
-                converted = JSONObject(MotorNative.catalogJson(handle)).optJSONObject("entries")?.length() ?: 0)
+                converted = JSONObject(MotorNative.catalogJson(handle)).optJSONObject("entries")?.length() ?: 0,
+                seen = music.size, unsupportedCount = unsupported.length(),
+                unsupported = (0 until minOf(unsupported.length(), 20)).map { unsupported.getString(it) },
+                unreadable = plan.optInt("invalid"))
             publish(state)
             val covers = root.childFolder(COVERS)
             for (i in 0 until pending.length()) {
@@ -196,14 +211,20 @@ class LibraryConverter(private val context: Context) {
             info.getInt("channels"), info.getLong("bytes"))
     }
 
-    /** Nombre, tamaño y fecha del original: lo que el índice compara para saber si cambió. */
-    private fun sourceOf(song: Song): JSONObject? = runCatching {
-        resolver.query(song.uri.toUri(), arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
-            if (!c.moveToFirst()) return@use null
-            JSONObject().put("id", song.uri).put("name", c.getString(0).orEmpty())
-                .put("size", song.size).put("modified", song.modifiedMs)
-        }
-    }.getOrNull()
+    /**
+     * Nombre, tamaño y fecha del original: lo que el índice compara para saber si cambió. Si Android no da el
+     * nombre, se usa el del final de la dirección; nunca se descarta la canción en silencio.
+     */
+    private fun sourceOf(song: Song): JSONObject {
+        val name = runCatching {
+            resolver.query(song.uri.toUri(), arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+                if (c.moveToFirst()) c.getString(0) else null
+            }
+        }.getOrNull()?.takeIf { it.isNotBlank() }
+            ?: Uri.decode(song.uri).substringAfterLast('/').substringAfterLast(':')
+        return JSONObject().put("id", song.uri).put("name", name)
+            .put("size", song.size.coerceAtLeast(0)).put("modified", song.modifiedMs.coerceAtLeast(0))
+    }
 
     companion object {
         const val CATALOG = "stone-biblioteca.json"

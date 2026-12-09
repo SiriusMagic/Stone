@@ -86,6 +86,41 @@ impl Catalog {
         name
     }
 
+    /// Qué hacer con la lista de originales que manda Kotlin (JSON). Tolera datos imperfectos: un tamaño o una
+    /// fecha desconocidos (negativos) cuentan como 0, y una entrada ilegible se cuenta aparte en vez de tirar
+    /// la lista entera (antes, una sola canción rara dejaba «nada que convertir»).
+    pub fn plan(&self, sources_json: &str) -> Plan {
+        let values = match serde_json::from_str::<serde_json::Value>(sources_json) {
+            Ok(serde_json::Value::Array(v)) => v,
+            _ => return Plan { invalid: 1, ..Plan::default() },
+        };
+        let mut plan = Plan::default();
+        let mut sources = Vec::with_capacity(values.len());
+        for v in &values {
+            let id = v.get("id").and_then(|x| x.as_str()).unwrap_or_default();
+            let name = v.get("name").and_then(|x| x.as_str()).unwrap_or_default();
+            if id.is_empty() {
+                plan.invalid += 1;
+                continue;
+            }
+            let number = |key: &str| {
+                let n = v.get(key).and_then(|x| x.as_i64().or_else(|| x.as_f64().map(|f| f as i64)));
+                n.unwrap_or(0).max(0) as u64
+            };
+            let source = SourceFile { id: id.into(), name: name.into(), size: number("size"), modified: number("modified") };
+            if !is_audio(&source.name) {
+                plan.unsupported.push(source.name.clone());
+                continue;
+            }
+            if self.entries.contains_key(&source.id) && self.pending(std::slice::from_ref(&source)).is_empty() {
+                plan.converted += 1;
+            }
+            sources.push(source);
+        }
+        plan.pending = self.pending(&sources).into_iter().cloned().collect();
+        plan
+    }
+
     pub fn put(&mut self, entry: Entry) {
         self.entries.insert(entry.source.id.clone(), entry);
     }
@@ -104,6 +139,18 @@ impl Catalog {
         e.info.bytes = r.bytes;
         true
     }
+}
+
+/// Resultado de [`Catalog::plan`]: lo que falta, lo que ya está y lo que el motor no sabe leer.
+#[derive(Debug, Clone, Default, PartialEq, Eq, serde::Serialize)]
+pub struct Plan {
+    pub pending: Vec<SourceFile>,
+    /// Nombres de archivos con un formato que el motor no lee (por ejemplo `.opus`, `.wma`).
+    pub unsupported: Vec<String>,
+    /// Entradas sin identificador.
+    pub invalid: usize,
+    /// Ya convertidas y sin cambios.
+    pub converted: usize,
 }
 
 /// ¿Stone sabe convertir este archivo?
@@ -155,6 +202,23 @@ mod tests {
         // Si el original cambia, se vuelve a convertir.
         let changed = vec![src("a", "a.mp3", 11)];
         assert_eq!(c.pending(&changed).len(), 1);
+    }
+
+    #[test]
+    fn one_odd_song_never_empties_the_plan() {
+        let mut c = Catalog::default();
+        c.put(entry(src("a", "a.mp3", 10), "a.mpt4"));
+        // Tamaño y fecha desconocidos (-1), una sin id, un formato que no lee y una ya convertida.
+        let json = r#"[{"id":"b","name":"b.flac","size":-1,"modified":-1},{"id":"","name":"x.mp3","size":1,"modified":1},
+            {"id":"c","name":"c.opus","size":5,"modified":5},{"id":"a","name":"a.mp3","size":10,"modified":7},
+            {"id":"d","name":"d.M4A","size":3.0,"modified":2}]"#;
+        let plan = c.plan(json);
+        let ids: Vec<_> = plan.pending.iter().map(|s| s.id.as_str()).collect();
+        assert_eq!(ids, ["b", "d"]);
+        assert_eq!(plan.pending[0].size, 0);
+        assert_eq!(plan.unsupported, ["c.opus"]);
+        assert_eq!((plan.invalid, plan.converted), (1, 1));
+        assert_eq!(c.plan("no es json").invalid, 1);
     }
 
     #[test]

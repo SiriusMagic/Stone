@@ -177,7 +177,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
     LaunchedEffect(motorFolder, state.songs) {
         if (com.zirakusa.stone.nativeapp.motor.MotorNative.available && !motorState.running &&
             com.zirakusa.stone.core.MotorSync.shouldConvert(motorFolder, state.songs, settingsStore.motorSignature()))
-            com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context)
+            com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context, state.songs)
     }
     val owner = LocalLifecycleOwner.current
     DisposableEffect(owner, library) {
@@ -473,7 +473,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                     else { settingsPage = "motor"; settingsVisible = true }
                 },
                 onPause = { com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.pause(context) },
-                onRetry = { motorBarHiddenFor = null; com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context) },
+                onRetry = { motorBarHiddenFor = null; com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context, state.songs) },
                 onHide = { motorBarHiddenFor = motorState.phase })
         if (!onboardingDone) com.zirakusa.stone.nativeapp.feature.onboarding.OnboardingScreen(language,
             onLanguage = { language = it; settingsStore.setLanguage(it); (context as? Activity)?.recreate() }) {
@@ -488,10 +488,14 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                 onPickFolder = { motorPicker.launch(null) },
                 onQuality = { motorQuality = it },
                 onStart = {
-                    settingsStore.setMotorFolder(motorPendingFolder)
+                    // «Empezar» arranca de verdad: sin depender de la firma guardada (una pasada vacía no la deja).
+                    val chosen = motorPendingFolder.ifEmpty { motorFolder }
+                    settingsStore.setMotorFolder(chosen)
                     settingsStore.setMotorQuality(motorQuality)
+                    settingsStore.setMotorSignature("")
                     motorWatching = true
-                    motorFolder = motorPendingFolder
+                    motorFolder = chosen
+                    com.zirakusa.stone.nativeapp.data.library.convert.ConversionService.start(context, state.songs)
                 },
                 onHide = { motorWatching = false })
     } } } }

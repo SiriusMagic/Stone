@@ -68,7 +68,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             }
             state.phase == ConversionState.Phase.FINISHED || state.phase == ConversionState.Phase.FAILED ||
                 state.phase == ConversionState.Phase.PAUSED -> {
-                Title(if (state.phase == ConversionState.Phase.FINISHED) R.string.motor_done_title else R.string.motor_failed_title)
+                Title(if (state.phase == ConversionState.Phase.FINISHED && !state.empty) R.string.motor_done_title else R.string.motor_failed_title)
                 Text(stringResource(R.string.motor_done_summary, state.converted, state.failed), Modifier.padding(top = 12.dp),
                     color = StonePalette.Muted, fontSize = 16.sp, textAlign = TextAlign.Center)
                 val context = androidx.compose.ui.platform.LocalContext.current

@@ -25,4 +25,14 @@ class MotorStatusTest {
         assertEquals(0, MotorStatus.percent(-1f)); assertEquals(42, MotorStatus.percent(.425f)); assertEquals(100, MotorStatus.percent(2f))
         assertEquals(listOf(2, 3), MotorStatus.keepLast(listOf(1, 2), 3, max = 2))
     }
+
+    @Test fun anEmptyRunIsShownAndNeverRemembered() {
+        assertEquals(Kind.EMPTY, MotorStatus.of("FINISHED", 0, 0, empty = true))
+        assertEquals(Kind.PROBLEMS, MotorStatus.of("FINISHED", 2, 0, empty = true))
+        assertEquals(Kind.HIDDEN, MotorStatus.of("FINISHED", 0, 0))
+        assertEquals(false, MotorStatus.complete(0, 0, 0, 0))
+        assertEquals(false, MotorStatus.complete(3, 3, 1, 2))
+        assertEquals(false, MotorStatus.complete(2, 3, 0, 2))
+        assertEquals(true, MotorStatus.complete(3, 3, 0, 3))
+    }
 }

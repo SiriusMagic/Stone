@@ -14,6 +14,7 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
+import com.zirakusa.stone.core.MotorStatus
 import com.zirakusa.stone.core.MotorSync
 import com.zirakusa.stone.nativeapp.MainActivity
 import com.zirakusa.stone.nativeapp.R
@@ -45,23 +46,26 @@ class ConversionService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         if (intent?.action == ACTION_CANCEL) { LibraryConverter.cancel(); return START_NOT_STICKY }
-        // Android puede negar el primer plano (p. ej. desde segundo plano): entonces no se convierte ahora.
-        if (runCatching { startForegroundCompat(notification(LibraryConverter.state.value)) }.isFailure) {
+        if (work?.isActive == true) return START_NOT_STICKY
+        // Si Android niega la notificación de primer plano, se convierte igual mientras Stone está abierta.
+        val foreground = runCatching { startForegroundCompat(notification(LibraryConverter.state.value)) }
+        foreground.exceptionOrNull()?.let { android.util.Log.w("StoneMotor", "sin primer plano", it) }
+        val store = StoneSettingsStore(applicationContext)
+        val folder = store.motorFolder().takeIf { it.isNotEmpty() } ?: run {
+            LibraryConverter.publish(ConversionState(ConversionState.Phase.FAILED, error = getString(R.string.motor_pick_folder)))
             stopSelf(); return START_NOT_STICKY
         }
-        if (work?.isActive == true) return START_NOT_STICKY
-        val store = StoneSettingsStore(applicationContext)
-        val folder = store.motorFolder().takeIf { it.isNotEmpty() } ?: run { stopSelf(); return START_NOT_STICKY }
         val updates = scope.launch {
             LibraryConverter.state.collectLatest { state ->
                 runCatching { getSystemService(NotificationManager::class.java)?.notify(ID, notification(state)) }
             }
         }
         work = scope.launch {
-            val songs = LibraryRepository(applicationContext).cached().songs
+            val songs = LibraryRepository(applicationContext).cached().songs.ifEmpty { pendingSongs }
             LibraryConverter(applicationContext).run(folder.toUri(), store.motorQuality(), songs)
             LibraryConverter.state.value.let { done ->
-                if (done.phase == ConversionState.Phase.FINISHED && done.done == done.total && done.failed == 0)
+                if (done.phase == ConversionState.Phase.FINISHED &&
+                    MotorStatus.complete(done.done, done.total, done.failed, done.converted))
                     store.setMotorSignature(MotorSync.signature(songs))
             }
             updates.cancel()
@@ -79,6 +83,8 @@ class ConversionService : Service() {
         val text = when {
             state.phase == ConversionState.Phase.FAILED -> getString(R.string.motor_status_failed) + ": " +
                 state.error.ifBlank { getString(R.string.motor_error_unknown) }
+            state.phase == ConversionState.Phase.FINISHED && state.failed == 0 && state.empty ->
+                emptyReason(this, state)
             state.phase == ConversionState.Phase.FINISHED && state.failed > 0 ->
                 getString(R.string.motor_status_problems, state.failed) +
                     (state.problems.lastOrNull()?.let { " · ${it.title}: ${it.reason}" } ?: "")
@@ -124,9 +130,30 @@ class ConversionService : Service() {
         private const val ID = 4107
         private const val ACTION_CANCEL = "com.zirakusa.stone.motor.CANCEL"
 
-        /** Empieza (o continúa) la conversión de lo que falte. */
-        fun start(context: Context) {
-            runCatching { ContextCompat.startForegroundService(context, Intent(context, ConversionService::class.java)) }
+        /** Canciones que ve la pantalla, por si la caché de la biblioteca aún está vacía. */
+        @Volatile internal var pendingSongs: List<com.zirakusa.stone.core.Song> = emptyList()
+
+        /**
+         * Empieza (o continúa) la conversión de lo que falte. Con Stone abierta basta un servicio normal (que luego
+         * pide primer plano); desde segundo plano, uno de primer plano. Si Android no deja ninguno, se dice.
+         */
+        fun start(context: Context, songs: List<com.zirakusa.stone.core.Song> = emptyList()) {
+            if (songs.isNotEmpty()) pendingSongs = songs
+            if (!LibraryConverter.state.value.running)
+                LibraryConverter.publish(ConversionState(ConversionState.Phase.INDEXING, title = context.getString(R.string.motor_indexing)))
+            val intent = Intent(context, ConversionService::class.java)
+            val started = runCatching { context.startService(intent) }.isSuccess ||
+                runCatching { ContextCompat.startForegroundService(context, intent) }.isSuccess
+            if (!started) LibraryConverter.publish(ConversionState(ConversionState.Phase.FAILED,
+                error = context.getString(R.string.motor_error_start)))
+        }
+
+        /** Por qué no se convirtió nada: sin canciones, formatos que aún no lee o archivos que no se pudieron abrir. */
+        fun emptyReason(context: Context, state: ConversionState): String = when {
+            state.seen == 0 -> context.getString(R.string.motor_empty_no_music)
+            state.unsupportedCount > 0 -> context.resources.getQuantityString(R.plurals.motor_empty_unsupported, state.unsupportedCount, state.unsupportedCount,
+                state.unsupported.take(3).joinToString(", "))
+            else -> context.resources.getQuantityString(R.plurals.motor_empty_unreadable, state.seen, state.seen)
         }
 
         fun pause(context: Context) {

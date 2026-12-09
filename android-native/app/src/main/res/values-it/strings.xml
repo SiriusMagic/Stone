@@ -599,6 +599,19 @@
     <string name="motor_problems_title">Brani con problemi</string>
     <string name="motor_error_reason">Motivo: %1$s</string>
     <string name="motor_error_unknown">Motivo sconosciuto</string>
+    <string name="motor_status_empty">Niente da convertire</string>
+    <string name="motor_empty_no_music">Non ci sono ancora brani nella libreria. Scansiona una cartella o il dispositivo e riprova.</string>
+    <plurals name="motor_empty_unsupported">
+        <item quantity="one">%1$d file in un formato che il motore non legge ancora (%2$s).</item>
+        <item quantity="other">%1$d file in un formato che il motore non legge ancora (%2$s).</item>
+        <item quantity="many">%1$d file in un formato che il motore non legge ancora (%2$s).</item>
+    </plurals>
+    <plurals name="motor_empty_unreadable">
+        <item quantity="one">Nessuno dei %1$d brani si è potuto aprire: controlla il permesso musica.</item>
+        <item quantity="other">Nessuno dei %1$d brani si è potuto aprire: controlla il permesso musica.</item>
+        <item quantity="many">Nessuno dei %1$d brani si è potuto aprire: controlla il permesso musica.</item>
+    </plurals>
+    <string name="motor_error_start">Android non ha lasciato avviare la conversione. Apri Stone e tocca «Riprova».</string>
     <string-array name="motor_phrases">
         <item>Accordiamo le corde…</item>
         <item>Il disco passa nel motore…</item>

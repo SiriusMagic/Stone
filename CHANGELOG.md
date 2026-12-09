@@ -1,3 +1,16 @@
+# Stone Kotlin 1.8.7
+
+- **Arreglado: «Empezar» no hacía nada y la conversión nunca arrancaba.** El botón ahora pone en marcha la conversión
+  al instante (se ve «Preparando…» con su barra), sin depender de una comprobación guardada. Antes, si una sola
+  canción traía un tamaño o una fecha desconocidos, el motor descartaba la lista entera, terminaba «sin nada» en
+  silencio y además se quedaba anotado como hecho, así que no volvía a intentarlo. Ahora esa canción se convierte
+  igual, una pasada vacía nunca se anota como hecha, y una canción cuyo nombre Android no da ya no se pierde.
+- **Si no hay nada que convertir, lo dice y por qué:** no hay canciones en la biblioteca, «N archivos con un formato
+  que el motor aún no lee» (con ejemplos) o que no se pudo abrir ninguna (permiso de música).
+- Si Android no deja mostrar la notificación de la conversión, se convierte igual mientras Stone está abierta; si no
+  deja ni empezar, aparece «La conversión se detuvo» con el motivo en vez de nada.
+- MCP: `library_motor_status` añade `seen`, `unsupported`, `unreadable` y el estado `empty`.
+
 # Stone Kotlin 1.8.6
 
 - **Video en el motor de Stone (fase 3).** Los videos MP4, MOV y 3GP ya los lee el motor en Rust y los decodifica el
