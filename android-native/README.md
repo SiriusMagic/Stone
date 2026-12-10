@@ -21,7 +21,7 @@ la distribución horizontal configurable y fuerza la actualización al girar la 
 [`DISENO-HORIZONTAL.md`](DISENO-HORIZONTAL.md). `lintDebug` debe terminar con 0 avisos.
 El contexto de continuidad y las decisiones de la entrega están en
 [`../docs/STONE-CONTEXTO-ACTUAL.md`](../docs/STONE-CONTEXTO-ACTUAL.md).
-En Git también se conservan `Stone-1.8.11-optimized.apk` y `Stone-1.8.12-optimized.apk` y `Stone-1.8.13-optimized.apk`: es la misma app con R8 y recursos
+En Git se conserva `Stone-1.8.13-optimized.apk` (las versiones anteriores quedan en el historial): es la misma app con R8 y recursos
 reducidos (aprox. 4,3 MB). `app-debug.apk` es el paquete de diagnóstico sin reducción
 (aprox. 21,6 MB), preferible para comprobar una instalación cuando se sospecha de un APK
 demasiado pequeño.
