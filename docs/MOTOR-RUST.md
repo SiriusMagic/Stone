@@ -67,6 +67,11 @@ listo, ese será el formato de máxima calidad.
    Falta: MKV/WebM (EBML en Rust), velocidad, subtítulos y elegir pista.
    Sin herramienta MCP nueva: es el mismo «reproducir» de siempre (las herramientas de reproducción ya lo cubren).
 4. **Lo demás a Rust.** Búsqueda, etiquetas, letras y base de datos de la biblioteca.
+5. **En curso — Cancelación de ruido propia (`motor/src/anc.rs`).** Filtro FxLMS normalizado con estimación de la
+   trayectoria secundaria. Probado en simulación (9 pruebas): cancela ruido de motor de baja frecuencia (tonos) y ruido
+   blanco cuando el antirruido llega a tiempo; no cancela ruido blanco si el altavoz tiene más retardo que el camino del
+   ruido (límite físico, medido). **Sin conectar aún a la app ni a los audífonos:** el destino es audífonos cableados con
+   micrófono de referencia y de error, y el interruptor de ANC independiente del modo (no forma parte de Deportes).
 
 ## Compilar
 

@@ -8,6 +8,7 @@
 //! - `output` (solo Android): la salida de sonido AAudio que pide sonido al reproductor.
 //! - `jni` (solo Android): el puente fino que usa Kotlin (`motor/MotorNative.kt`).
 
+pub mod anc;
 pub mod catalog;
 pub mod convert;
 pub mod dsp;
