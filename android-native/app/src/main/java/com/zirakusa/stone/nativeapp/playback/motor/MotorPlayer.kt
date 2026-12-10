@@ -7,6 +7,7 @@ import android.os.SystemClock
 import android.view.Surface
 import com.zirakusa.stone.nativeapp.data.library.convert.MotorLibrary
 import com.zirakusa.stone.nativeapp.motor.MotorNative
+import com.zirakusa.stone.nativeapp.playback.control.AudioMode
 import com.zirakusa.stone.nativeapp.playback.engine.StoneMedia
 import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
 import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer.Companion.STATE_BUFFERING
@@ -164,10 +165,14 @@ class MotorPlayer(context: Context) : StonePlayer {
         loadCurrent(pendingPositionMs)
     }
 
-    override fun play() = startPlayback()
+    override fun play() {
+        startPlayback()
+        restartPolling()
+    }
 
     override fun pause() {
         wantPlay = false; focus.release(); engine { MotorNative.playerPause(handle) }; changed()
+        restartPolling()
     }
 
     override fun seekTo(positionMs: Long) = seekTo(index, positionMs)
@@ -393,13 +398,29 @@ class MotorPlayer(context: Context) : StonePlayer {
         engine { MotorNative.playerVolume(handle, v) }
     }
 
+    /** Modo de energía (Ajustes › Modo de audio): decide cada cuánto se pregunta al motor. */
+    @Volatile private var powerMode = AudioMode.BALANCED
+
+    fun setPowerMode(mode: AudioMode) {
+        if (powerMode == mode) return
+        powerMode = mode
+        restartPolling()
+    }
+
+    private fun restartPolling() {
+        poll?.cancel(false)
+        poll = null
+        startPolling()
+    }
+
     private fun startPolling() {
         if (poll != null || worker.isShutdown || !MotorNative.available) return
+        val interval = PollPolicy.intervalMs(powerMode, wantPlay)
         poll = worker.scheduleWithFixedDelay({
             val s = runCatching { MotorNative.playerState(handle) }.getOrNull() ?: return@scheduleWithFixedDelay
             val now = SystemClock.elapsedRealtime()
             main.post { onSnapshot(Snap(s[0], s[1], s[2], s[3] == 1L, s[4] == 1L, s[5] == 1L, s[6], now)) }
-        }, 0, POLL_MS, TimeUnit.MILLISECONDS)
+        }, 0, interval, TimeUnit.MILLISECONDS)
     }
 
     private fun onSnapshot(s: Snap) {
@@ -443,7 +464,6 @@ class MotorPlayer(context: Context) : StonePlayer {
     }
 
     private companion object {
-        const val POLL_MS = 150L
         const val RESTART_MS = 3_000L
         /** Volumen mientras otra app habla por encima (navegador GPS, avisos). */
         const val DUCK = 0.2f

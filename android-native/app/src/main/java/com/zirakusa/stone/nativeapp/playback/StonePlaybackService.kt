@@ -404,6 +404,7 @@ class StonePlaybackService : Service() {
         applyPlayerVolume()
         setMaxVolumePercent(mode.maxVolumePercent)
         ecoEngine?.apply(mode)
+        (activePlayer as? com.zirakusa.stone.nativeapp.playback.motor.MotorPlayer)?.setPowerMode(mode)
         logAudio("service.applyAudioMode(${mode.key})", before)
     }
 
