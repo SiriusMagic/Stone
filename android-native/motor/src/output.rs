@@ -46,6 +46,15 @@ impl Output {
         Ok(())
     }
 
+    /// Se llama en cada consulta mientras suena: solo reabre si el flujo falta o se perdió. Así no se reabre en
+    /// cada consulta (eso cortaba y arrancaba el sonido varias veces por segundo).
+    pub fn recover_if_lost(&mut self, engine: &Arc<Engine>) -> Result<(), String> {
+        if self.stream.is_some() && !self.lost.load(Ordering::Acquire) && self.format == engine.format() {
+            return Ok(());
+        }
+        self.start(engine)
+    }
+
     /// Detiene el flujo (no gasta batería en pausa). El fundido de salida ya lo hizo el motor.
     pub fn pause(&mut self) {
         if let Some(s) = &self.stream {

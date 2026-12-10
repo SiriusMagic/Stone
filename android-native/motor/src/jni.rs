@@ -414,7 +414,7 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
     let s = p.engine.snapshot();
     if s.playing {
         // Si no se puede abrir la salida, no fingir que suena: se pasa a pausa y la app lo muestra.
-        if p.output.start(&p.engine).is_err() {
+        if p.output.recover_if_lost(&p.engine).is_err() {
             p.engine.pause();
         } else {
             p.output.measure_latency(&p.engine);

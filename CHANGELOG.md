@@ -1,3 +1,9 @@
+# Stone Kotlin 1.8.13
+
+- **Arreglado: la música se cortaba y volvía a arrancar varias veces.** La versión 1.8.12 reabría la salida de sonido
+  en cada consulta mientras sonaba. Ahora solo se reabre si se perdió de verdad; si no se puede, la música se pausa
+  y le das a reproducir para volver a intentarlo.
+
 # Stone Kotlin 1.8.12
 
 - **Arreglado: el motor se detenía sin avisar.** Si la salida de sonido se cortaba (por ejemplo, al desconectar
