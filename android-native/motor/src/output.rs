@@ -27,11 +27,23 @@ impl Output {
     pub fn start(&mut self, engine: &Arc<Engine>) -> Result<(), String> {
         let format = engine.format();
         if self.stream.is_none() || self.format != format || self.lost.swap(false, Ordering::AcqRel) {
-            self.stream = None;
-            self.stream = Some(open(engine, format, Arc::clone(&self.lost))?);
-            self.format = format;
+            self.open_fresh(engine, format)?;
         }
+        if let Some(s) = &self.stream {
+            if s.request_start().is_ok() {
+                return Ok(());
+            }
+        }
+        // El flujo murió sin avisar (p. ej. se desconectó Bluetooth): se abre otro y se intenta una vez más.
+        self.open_fresh(engine, format)?;
         self.stream.as_ref().map_or(Ok(()), |s| s.request_start().map_err(|e| e.to_string()))
+    }
+
+    fn open_fresh(&mut self, engine: &Arc<Engine>, format: (u32, u8)) -> Result<(), String> {
+        self.stream = None;
+        self.stream = Some(open(engine, format, Arc::clone(&self.lost))?);
+        self.format = format;
+        Ok(())
     }
 
     /// Detiene el flujo (no gasta batería en pausa). El fundido de salida ya lo hizo el motor.

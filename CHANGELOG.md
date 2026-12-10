@@ -1,3 +1,9 @@
+# Stone Kotlin 1.8.12
+
+- **Arreglado: el motor se detenía sin avisar.** Si la salida de sonido se cortaba (por ejemplo, al desconectar
+  Bluetooth), Stone seguía marcando la canción como «sonando» pero en silencio. Ahora reabre la salida y, si no puede,
+  pasa a pausa y lo muestra, para que puedas volver a darle a reproducir.
+
 # Stone Kotlin 1.8.11
 
 - **Recompilada con el código de Gosbi más reciente de Stone** (carpeta de destino y motor). No hay cambios visibles

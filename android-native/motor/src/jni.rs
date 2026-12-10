@@ -413,8 +413,12 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
     let Some(p) = player(handle) else { return std::ptr::null_mut() };
     let s = p.engine.snapshot();
     if s.playing {
-        let _ = p.output.start(&p.engine);
-        p.output.measure_latency(&p.engine);
+        // Si no se puede abrir la salida, no fingir que suena: se pasa a pausa y la app lo muestra.
+        if p.output.start(&p.engine).is_err() {
+            p.engine.pause();
+        } else {
+            p.output.measure_latency(&p.engine);
+        }
     }
     let values = [s.track, s.position_ms as jlong, s.duration_ms as jlong, s.playing as jlong, s.buffering as jlong,
         s.ended as jlong, s.advanced as jlong];
