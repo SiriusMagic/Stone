@@ -1,3 +1,8 @@
+# Stone Kotlin 1.8.11
+
+- **Recompilada con el código de Gosbi más reciente de Stone** (carpeta de destino y motor). No hay cambios visibles
+  respecto a 1.8.10: instala encima de la anterior sin perder datos.
+
 # Stone Kotlin 1.8.10
 
 - **Las canciones borradas ya no vuelven.** Al vaciar la papelera, la copia convertida (`.mpt4`) de la carpeta de
