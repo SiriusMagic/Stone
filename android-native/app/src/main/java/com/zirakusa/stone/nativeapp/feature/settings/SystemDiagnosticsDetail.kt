@@ -50,6 +50,7 @@ import com.zirakusa.stone.nativeapp.feature.settings.feedback.CrashReportCard
         AudioMode.BALANCED -> stringResource(R.string.audio_mode_balanced)
         AudioMode.HIFI -> stringResource(R.string.audio_mode_hifi)
         AudioMode.SLEEPY -> stringResource(R.string.audio_mode_sleepy)
+        AudioMode.SPORTS -> stringResource(R.string.audio_mode_sports)
         AudioMode.CUSTOM -> stringResource(R.string.audio_mode_custom)
     }
     Text(stringResource(R.string.system_diagnostics_hint), color = StonePalette.Muted,

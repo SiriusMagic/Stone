@@ -337,6 +337,9 @@
     <string name="tags_format_unsupported">Este formato ainda não permite editar tags (compatíveis: MP3, FLAC, M4A).</string>
     <string name="audio_mode_sleepy">Dorminhoco</string>
     <string name="audio_mode_sleepy_info" formatted="false">Para ouvir na cama sem incomodar: o volume máximo fica em 10&#160;% e até o nível mais baixo soa suave. Economiza bateria.</string>
+    <string name="audio_mode_sports">Esportes</string>
+    <string name="audio_mode_sports_info" formatted="false">Para se concentrar em movimento: boa qualidade e reprodução estável. Pensado para cancelamento de ruído.</string>
+    <string name="anc_coming_soon">O cancelamento de ruído chega com fones com fio. Ainda não está disponível.</string>
     <plurals name="folder_count"><item quantity="one">%1$d pasta</item><item quantity="many">%1$d pastas</item><item quantity="other">%1$d pastas</item></plurals>
     <string name="video_rotate">Girar tela</string>
     <string name="video_rewind_10">Voltar 10 s</string>

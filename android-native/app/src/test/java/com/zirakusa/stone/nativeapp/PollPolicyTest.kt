@@ -26,6 +26,11 @@ class PollPolicyTest {
             PollPolicy.intervalMs(AudioMode.CUSTOM, true))
     }
 
+    @Test fun sportsPollsLikeBalanced() {
+        assertEquals(PollPolicy.intervalMs(AudioMode.BALANCED, true),
+            PollPolicy.intervalMs(AudioMode.SPORTS, true))
+    }
+
     @Test fun pausedIsTheSlowestRegardlessOfMode() {
         AudioMode.entries.forEach { mode ->
             assertEquals(PollPolicy.PAUSED_MS, PollPolicy.intervalMs(mode, playing = false))

@@ -109,6 +109,7 @@ import kotlinx.coroutines.delay
             AudioMode.BALANCED -> "audio_mode_balanced"
             AudioMode.HIFI -> "audio_mode_hifi"
             AudioMode.SLEEPY -> "audio_mode_sleepy"
+            AudioMode.SPORTS -> "audio_mode_sports"
             AudioMode.CUSTOM, null -> null
         }
     )
@@ -124,7 +125,13 @@ import kotlinx.coroutines.delay
         Toast.makeText(context, stoneResources.getString(R.string.quick_action_activated, label),
             Toast.LENGTH_SHORT).show()
     }
-    val dispatchQuickAction: (String) -> Unit = { id ->
+    val dispatchQuickAction: (String) -> Unit = quick@{ id ->
+        if (id == "audio_anc") {
+            // ANC propio: aún sin audífonos cableados conectados. Se avisa, no se finge que está activo.
+            Toast.makeText(context, stoneResources.getString(R.string.anc_coming_soon), Toast.LENGTH_LONG).show()
+            quickToolsOpen = false
+            return@quick
+        }
         // Every shortcut gets immediate visual feedback. Stateful modes remain highlighted by
         // their real state.
         feedbackQuickActionId = id
@@ -141,6 +148,9 @@ import kotlinx.coroutines.delay
             }
             "audio_mode_sleepy" -> {
                 playbackViewModel?.setPlaybackProfile(AudioMode.SLEEPY, HardwareAcceleration.ADAPTIVE)
+            }
+            "audio_mode_sports" -> {
+                playbackViewModel?.setPlaybackProfile(AudioMode.SPORTS, HardwareAcceleration.AUTOMATIC)
             }
         }
         quickToolsOpen = false

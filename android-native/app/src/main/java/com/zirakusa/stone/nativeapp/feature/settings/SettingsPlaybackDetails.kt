@@ -104,6 +104,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
         AudioMode.BALANCED -> R.string.audio_mode_balanced
         AudioMode.HIFI -> R.string.audio_mode_hifi
         AudioMode.SLEEPY -> R.string.audio_mode_sleepy
+        AudioMode.SPORTS -> R.string.audio_mode_sports
         AudioMode.CUSTOM -> R.string.audio_mode_custom
     })
     Row(Modifier.fillMaxWidth().heightIn(min = 82.dp).clickable(onClick = open),
@@ -132,6 +133,8 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                 Icons.Default.GraphicEq)
             AudioMode.SLEEPY -> Triple(R.string.audio_mode_sleepy, R.string.audio_mode_sleepy_info,
                 Icons.Default.Bedtime)
+            AudioMode.SPORTS -> Triple(R.string.audio_mode_sports, R.string.audio_mode_sports_info,
+                Icons.Default.Headphones)
             AudioMode.CUSTOM -> Triple(R.string.audio_mode_custom, R.string.audio_mode_custom_info,
                 Icons.Default.Tune)
         }

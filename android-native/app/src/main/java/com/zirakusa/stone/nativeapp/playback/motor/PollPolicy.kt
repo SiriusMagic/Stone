@@ -24,7 +24,7 @@ object PollPolicy {
         if (!playing) return PAUSED_MS
         return when (mode) {
             AudioMode.HIFI -> CINE_MS
-            AudioMode.BALANCED, AudioMode.CUSTOM -> BALANCED_MS
+            AudioMode.BALANCED, AudioMode.SPORTS, AudioMode.CUSTOM -> BALANCED_MS
             AudioMode.BATTERY -> ECO_MS
             AudioMode.SLEEPY -> SLEEPY_MS
         }

@@ -38,6 +38,8 @@ enum class AudioMode(val key: String, val defaultMaxPercent: Int, val defaultGai
     BATTERY("battery", 100), BALANCED("balanced", 150), HIFI("hifi", 300),
     /** Dormilón: for sleeping next to someone; at most 10 % with a soft gain. */
     SLEEPY("sleepy", 10, defaultGain = 0.8f),
+    /** Deportes: concentración con buena calidad y reproducción estable al moverse. */
+    SPORTS("sports", 150),
     /** The user's own level. */
     CUSTOM("custom", 150);
 

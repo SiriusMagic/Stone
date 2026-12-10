@@ -337,6 +337,9 @@
     <string name="tags_format_unsupported">Dieses Format unterstützt noch keine Tag-Bearbeitung (unterstützt: MP3, FLAC, M4A).</string>
     <string name="audio_mode_sleepy">Schlafmütze</string>
     <string name="audio_mode_sleepy_info" formatted="false">Zum Hören im Bett, ohne zu stören: Die Höchstlautstärke bleibt bei 10&#160;% und selbst die niedrigste Stufe klingt sanft. Spart Akku.</string>
+    <string name="audio_mode_sports">Sport</string>
+    <string name="audio_mode_sports_info" formatted="false">Zum Konzentrieren unterwegs: gute Qualität und stabile Wiedergabe. Gedacht für Geräuschunterdrückung.</string>
+    <string name="anc_coming_soon">Geräuschunterdrückung kommt mit Kabelkopfhörern. Noch nicht verfügbar.</string>
     <plurals name="folder_count"><item quantity="one">%1$d Ordner</item><item quantity="other">%1$d Ordner</item></plurals>
     <string name="video_rotate">Bildschirm drehen</string>
     <string name="video_rewind_10">10 s zurück</string>

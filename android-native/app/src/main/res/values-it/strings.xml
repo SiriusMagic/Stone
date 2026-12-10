@@ -337,6 +337,9 @@
     <string name="tags_format_unsupported">Questo formato non consente ancora di modificare i tag (compatibili: MP3, FLAC, M4A).</string>
     <string name="audio_mode_sleepy">Dormiglione</string>
     <string name="audio_mode_sleepy_info" formatted="false">Per ascoltare a letto senza disturbare: il volume massimo resta al 10&#160;% e anche il livello più basso suona morbido. Risparmia batteria.</string>
+    <string name="audio_mode_sports">Sport</string>
+    <string name="audio_mode_sports_info" formatted="false">Per concentrarsi in movimento: buona qualità e riproduzione stabile. Pensato per la cancellazione del rumore.</string>
+    <string name="anc_coming_soon">La cancellazione del rumore arriva con le cuffie con filo. Non ancora disponibile.</string>
     <plurals name="folder_count"><item quantity="one">%1$d cartella</item><item quantity="many">%1$d cartelle</item><item quantity="other">%1$d cartelle</item></plurals>
     <string name="video_rotate">Ruota schermo</string>
     <string name="video_rewind_10">Indietro di 10 s</string>
