@@ -29,6 +29,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StoneLook
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryContent
+import com.zirakusa.stone.nativeapp.feature.library.video.SelectionCheck
 import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -186,8 +187,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                 if (managing) Row(Modifier.fillMaxWidth().clickable {
                     selectedIds = if (song.id in selectedIds) selectedIds - song.id else selectedIds + song.id
                 }, verticalAlignment = Alignment.CenterVertically) {
-                    RadioButton(song.id in selectedIds, null,
-                        colors = RadioButtonDefaults.colors(selectedColor = StonePalette.Yellow))
+                    SelectionCheck(song.id in selectedIds, Modifier.padding(horizontal = 6.dp))
                     Box(Modifier.weight(1f)) {
                         LibrarySongRow(song, song.id == currentId, false, compact = dense,
                             trailing = if (selectedIds.size == 1 && song.id in selectedIds) {
