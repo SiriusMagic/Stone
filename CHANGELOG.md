@@ -1,3 +1,14 @@
+# Stone Kotlin 1.8.14
+
+- **Nuevo modo Deportes.** Pensado para moverse: sonido bueno y reproducción estable. Está junto a Cine, Balanceado y
+  Dormilón en las herramientas rápidas y en Ajustes › Modo de audio.
+- **ANC aparece como «pronto».** El botón de cancelación de ruido ya está en las herramientas rápidas, pero todavía no
+  hace nada: al tocarlo, Stone avisa de que no está activa. Hará falta auriculares con cable y micrófono.
+- **Menos consultas al motor, menos batería.** Stone pregunta al motor con la frecuencia que pide cada modo (Cine cada
+  150 ms, Balanceado 500 ms, Ahorro 2 s, Dormilón 3 s; en pausa, 3 s). Antes era fijo cada 150 ms.
+- **Motor:** nuevo cancelador de ruido adaptativo en Rust (FxLMS), probado en simulación y todavía no conectado a la app.
+  No se nota en el uso diario.
+
 # Stone Kotlin 1.8.13
 
 - **Arreglado: la música se cortaba y volvía a arrancar varias veces.** La versión 1.8.12 reabría la salida de sonido

@@ -108,10 +108,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (242) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (252) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (199) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
-- `QuickActions.kt` (29) "Herramientas rápidas":
+- `QuickActions.kt` (35) "Herramientas rápidas":
 
 ## app/feature/library/components
 - `AlbumCard.kt` (57)
@@ -214,9 +214,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ReorderButton.kt` (72) A tap moves once;
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
-- `SettingsPlaybackDetails.kt` (187)
+- `SettingsPlaybackDetails.kt` (190)
 - `SettingsScreens.kt` (265) Languages Stone ships complete translations for (names in their own language).
-- `SystemDiagnosticsDetail.kt` (226)
+- `SystemDiagnosticsDetail.kt` (227)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
 - `VideoControlSettings.kt` (80)
 
@@ -241,7 +241,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
-- `StonePlaybackService.kt` (442) Sole owner of playback:
+- `StonePlaybackService.kt` (443) Sole owner of playback:
 - `StoneWidgetProvider.kt` (131) Home-screen player (4×2):
 - `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
@@ -253,7 +253,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (655) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (657) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -270,8 +270,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/playback/motor
 - `MotorEffects.kt` (33) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
-- `MotorPlayer.kt` (452) El único reproductor de Stone:
+- `MotorPlayer.kt` (472) El único reproductor de Stone:
 - `MotorVideo.kt` (37) Lo que [MotorPlayer] necesita para el video (fase 3):
+- `PollPolicy.kt` (33) Cada cuántos milisegundos la app pregunta al motor su estado.
 
 ## app/playback/session
 - `StoneMediaSession.kt` (162) La cara de Stone hacia el sistema, sin Media3:
