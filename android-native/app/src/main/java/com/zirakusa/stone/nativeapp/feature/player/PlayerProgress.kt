@@ -6,6 +6,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
 import androidx.compose.material3.*
@@ -82,7 +83,7 @@ import kotlinx.coroutines.isActive
         onValueChangeFinished = {
             dragging?.let { playback.seek(it.toLong()) }
             dragging = null
-        }, modifier = verticalGesture.semantics { contentDescription = label },
+        }, modifier = verticalGesture.heightIn(min = 48.dp).semantics { contentDescription = label },
         colors = colors, interactionSource = interaction,
         thumb = {
             Box(Modifier.size(28.dp), contentAlignment = Alignment.Center) {
@@ -93,9 +94,12 @@ import kotlinx.coroutines.isActive
             SliderDefaults.Track(sliderState, Modifier.height(5.dp), colors = colors, thumbTrackGapSize = 4.dp)
         })
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-        val time = Color.White.copy(alpha = .6f)
-        Text(duration(progress.first), color = time, fontSize = 12.sp)
-        Text(duration(progress.second), color = time, fontSize = 12.sp)
+        val time = Color.White.copy(alpha = .75f)
+        // While dragging, the left time shows where the seek will land, in the accent colour.
+        val dragTime = dragging
+        Text(duration(dragTime?.toLong() ?: progress.first), color = if (dragTime != null) StonePalette.Yellow else time,
+            fontSize = 13.sp, fontWeight = if (dragTime != null) FontWeight.Bold else FontWeight.Normal)
+        Text(duration(progress.second), color = time, fontSize = 13.sp)
     }
 }
 

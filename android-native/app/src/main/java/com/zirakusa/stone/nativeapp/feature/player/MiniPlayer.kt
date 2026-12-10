@@ -84,9 +84,10 @@ import kotlin.math.abs
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
                 Text(state.title, color = Color.White, fontSize = 15.sp, fontWeight = FontWeight.Bold,
                     maxLines = 1, overflow = TextOverflow.Ellipsis, letterSpacing = 0.sp)
-                // The artist says more than "Toca para reproducir"; the button already shows the state.
+                // Artist, then album, before the state words: a line of real info, not an empty hint.
                 val artist = state.artist.ifBlank { song?.artist.orEmpty() }
-                Text(artist.ifBlank { stringResource(if (state.playing) R.string.now_playing else R.string.tap_to_play) },
+                val detail = artist.ifBlank { song?.album.orEmpty() }
+                Text(detail.ifBlank { stringResource(if (state.playing) R.string.now_playing else R.string.tap_to_play) },
                     Modifier.padding(top = 2.dp), color = Color.White.copy(alpha = .7f), fontSize = 12.sp,
                     maxLines = 1, overflow = TextOverflow.Ellipsis, letterSpacing = 0.sp)
             }
@@ -109,7 +110,7 @@ import kotlin.math.abs
             value = progress()
             while (state.playing) { delay(500); value = progress() }
         }
-        Box(Modifier.align(Alignment.BottomStart).fillMaxWidth().height(2.dp).background(Color.White.copy(alpha = .10f))) {
+        Box(Modifier.align(Alignment.BottomStart).fillMaxWidth().height(3.dp).background(Color.White.copy(alpha = .14f))) {
             Box(Modifier.fillMaxHeight().fillMaxWidth(fraction.coerceIn(0f, 1f)).background(StonePalette.Yellow))
         }
         }

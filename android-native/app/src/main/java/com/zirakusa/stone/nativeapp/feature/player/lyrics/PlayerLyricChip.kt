@@ -47,8 +47,9 @@ private const val LyricSlideMs = 650
                 val cursor by rememberLyricCursor(playback, timeline)
                 LyricStrip(song?.id, timeline.lines, cursor, centered = true)
             } else {
-                // No timing to follow: show the start of plain lyrics, or just the label.
-                LyricPhrase(document.plain.firstOrNull() ?: label, muted = true, Modifier.fillMaxWidth(), centered = true)
+                // No timing to follow: the start of plain lyrics; with none at all, invite adding them.
+                LyricPhrase(document.plain.firstOrNull() ?: stringResource(R.string.lyrics_add), muted = true,
+                    Modifier.fillMaxWidth(), centered = true)
             }
         }
     }

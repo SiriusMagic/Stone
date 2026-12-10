@@ -2,6 +2,8 @@ package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.background
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
@@ -59,9 +61,17 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     }
 }
 
+/**
+ * Shuffle or repeat. Meets the 48 dp touch minimum; an active mode shows both the yellow icon
+ * and a dot under it, so the state does not depend on colour alone.
+ */
 @Composable private fun ModeButton(icon: ImageVector, label: String, active: Boolean, state: String, onClick: () -> Unit) {
-    IconButton(onClick, Modifier.size(44.dp).semantics { stateDescription = state }) {
-        Icon(icon, label, Modifier.size(24.dp),
-            tint = if (active) StonePalette.Yellow else Color.White.copy(alpha = .6f))
+    IconButton(onClick, Modifier.size(48.dp).semantics { stateDescription = state }) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Icon(icon, label, Modifier.size(24.dp),
+                tint = if (active) StonePalette.Yellow else Color.White.copy(alpha = .7f))
+            Box(Modifier.padding(top = 2.dp).size(4.dp).clip(CircleShape)
+                .background(if (active) StonePalette.Yellow else Color.Transparent))
+        }
     }
 }

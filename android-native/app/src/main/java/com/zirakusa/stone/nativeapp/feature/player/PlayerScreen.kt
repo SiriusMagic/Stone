@@ -113,7 +113,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
             }
             // One quiet line, centred on the same axis as the close arrow; the artist is under the title.
             Text(stringResource(R.string.player_now), Modifier.align(Alignment.Center),
-                color = Color.White.copy(alpha = .6f), fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
+                color = Color.White.copy(alpha = .75f), fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                 letterSpacing = 1.5.sp, maxLines = 1)
             if (state.sleepMinutes > 0) SleepTimerIndicator(state.sleepMinutes,
                 Modifier.align(Alignment.CenterEnd).height(30.dp), endAtMillis = state.sleepEndAtMs,
@@ -137,7 +137,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
             Column(Modifier.weight(1f)) {
                 Text(state.title, fontSize = 23.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1,
                     letterSpacing = (-.5).sp, overflow = TextOverflow.Ellipsis, color = Color.White)
-                Text(state.artist, color = Color.White.copy(alpha = .65f), fontSize = 15.sp,
+                Text(state.artist, color = Color.White.copy(alpha = .75f), fontSize = 15.sp,
                     modifier = Modifier.padding(top = 5.dp).clickable(
                         enabled = state.artist.isNotBlank(), onClick = onArtist), maxLines = 1)
             }
@@ -155,16 +155,24 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
                 PlayerTransport(state, playback)
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween) {
-                    IconButton(onClick = { sheets.tool = PlayerTool.Equalizer }) {
+                    // Labelled, and lit in yellow with a dot while the equalizer is on.
+                    IconButton(onClick = { sheets.tool = PlayerTool.Equalizer }, Modifier.width(92.dp).height(56.dp)) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Icon(Icons.Default.Tune, stringResource(R.string.equalizer))
-                            if (state.equalizerEnabled) Text("ON", fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                            Icon(Icons.Default.Tune, null, tint = if (state.equalizerEnabled) StonePalette.Yellow else Color.Unspecified)
+                            Text(stringResource(R.string.equalizer), fontSize = 10.sp, maxLines = 1, softWrap = false,
+                                color = if (state.equalizerEnabled) StonePalette.Yellow else Color.White.copy(alpha = .75f))
                         }
                     }
                     // Reloads after the lyrics sheet closes, in case lyrics were edited there.
                     CurrentLyricChip(song, playback, { sheets.lyricsVisible = true }, Modifier.weight(1f),
                         refreshKey = sheets.lyricsVisible)
-                    IconButton(onClick = { sheets.queueVisible = true }) { Icon(Icons.Default.Menu, stringResource(R.string.queue)) }
+                    IconButton(onClick = { sheets.queueVisible = true }, Modifier.width(92.dp).height(56.dp)) {
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            Icon(Icons.Default.Menu, null)
+                            Text(stringResource(R.string.queue), fontSize = 10.sp, maxLines = 1, softWrap = false,
+                                color = Color.White.copy(alpha = .75f))
+                        }
+                    }
                 }
             }
         }
