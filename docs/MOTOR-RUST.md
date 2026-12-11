@@ -6,7 +6,7 @@
   ni reproduce MP3, M4A, FLAC, MP4… y no usa decodificadores del teléfono para reproducir.
 - **Dependencias:** `mmpt-core` (contenedor MMPT v2, códec de audio GSBI, códec de video propio GSBV, sin dependencias)
   y `convertidor` (el único que lee formatos ajenos), ambos de
-  [motor-de-audio](https://github.com/SiriusMagic/motor-de-audio) en el commit `98273c4`. Ya no se usa `motor-audio`
+  [motor-de-audio](https://github.com/SiriusMagic/motor-de-audio) en el commit `a85ab92` (desde la 1.8.21: codificador GSBI en paralelo). Ya no se usa `motor-audio`
   (`e48a50a`) ni `.mpt4`.
 - **Módulos:** `mmpt2.rs` (audio por partes desde disco; también lee el sonido de un `.mmpt5`), `mmpt5.rs` (video GSBV
   por partes, a RGBA; fotograma de vista previa), `video.rs` (Android: un hilo pinta cada cuadro en la superficie

@@ -93,6 +93,9 @@
         </activity-alias>
         <service android:name=".playback.StonePlaybackService" android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
+        <!-- Convertidor: mantiene viva la pasada con la pantalla apagada (Android 15+: procesamiento de medios). -->
+        <service android:name=".data.library.convert.ConvertService" android:exported="false"
+            android:foregroundServiceType="dataSync|mediaProcessing" />
         <!-- Arka's channel, IPC only (FAMILIA.md §3): see automation/ipc (signature permission, Arka's package, the switch, HMAC). -->
         <provider android:name=".automation.ipc.HubLinkProvider" android:authorities="${applicationId}.hublink"
             android:exported="true" android:permission="com.zirakusa.gatewayhub.permission.LINK" />

@@ -48,7 +48,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `Mmpt2Converter.kt` (350) Reglas puras del convertidor (sin Android):
+- `ConvertService.kt` (131) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
+- `Mmpt2Converter.kt` (353) Reglas puras del convertidor (sin Android):
 - `Mmpt2Songs.kt` (124) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (44) Dada una canción o un video (su `content://`), abre lo que el motor reproduce:
 - `NewMusicRules.kt` (20) Reglas puras (sin Android) del aviso «Música nueva»:

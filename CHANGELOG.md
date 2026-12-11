@@ -1,3 +1,15 @@
+# Stone Kotlin 1.8.21
+
+- **El convertidor es mucho más rápido.** Convertir 198 canciones tardaba un día entero. Había dos causas:
+  - Android congelaba Stone en cuanto salías de la app o se apagaba la pantalla, y la conversión solo avanzaba con
+    Stone abierta. Ahora corre en primer plano, con su notificación «Convirtiendo 3 de 12: canción» y el botón
+    «Detener», y sigue con la pantalla apagada. Al terminar deja el resumen en otra notificación.
+  - El códec GSBI usa todos los núcleos del teléfono y calcula mucho menos para lo mismo. En una canción de 3,5
+    minutos, codificar pasa de 7,7 s a 1,0 s en un procesador de 4 núcleos. El formato no cambia, sigue siendo sin
+    pérdida y Stone lee igual los `.mmpt2` de antes; los nuevos pueden salir un 0,5–2 % más grandes.
+- Sin herramienta MCP para convertir (igual que en la 1.8.20): lo decide la persona en el teléfono.
+- Pruebas: 184 en `:core` y `:app`, 43 del motor de Stone y 77 del códec (`mmpt-core`) sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.20
 
 - **Se acabó el aviso rojo «No se pudo leer la carpeta».** No era la carpeta. Tras escanear, Stone guarda una copia de

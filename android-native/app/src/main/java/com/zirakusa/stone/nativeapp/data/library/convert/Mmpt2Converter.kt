@@ -80,7 +80,8 @@ object Mmpt2Naming {
  * Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino,
  * espejando las subcarpetas.
  * Los originales no se tocan. Cada salida se escribe como `.part` y solo se renombra si terminó bien.
- * Corre en un proceso de Stone: si Android cierra la app, la pasada se reanuda al volver a iniciarla (lo ya hecho se salta).
+ * Corre en un proceso de Stone, acompañada de [ConvertService] (primer plano), así que sigue con la pantalla apagada.
+ * Si Android cierra la app, lo ya hecho se salta al volver a iniciarla.
  */
 object Mmpt2Converter {
     data class Progress(
@@ -121,6 +122,8 @@ object Mmpt2Converter {
             if (_state.value.converted > 0)
                 com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.rescanRequests.tryEmit(Unit)
         }
+        // Primer plano: sin él, Android congela Stone al salir de la app y la pasada se queda parada.
+        ConvertService.follow(app)
         return true
     }
 

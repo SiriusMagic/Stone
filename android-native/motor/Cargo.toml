@@ -11,9 +11,9 @@ crate-type = ["rlib", "cdylib"]
 
 [dependencies]
 # El convertidor: único lugar con formatos ajenos (MP3/AAC/FLAC/OGG/WAV → .mmpt2; MP4/MOV/3GP → .mmpt5). Sin LAME.
-convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "98273c40c9fb60428af2148d319cbae6a742f95d" }
+convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "a85ab92f0db36abf37a5c113925825d7d2ec583d" }
 # Núcleo propio: contenedor, GSBI (audio) y GSBV (vídeo).
-mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "98273c40c9fb60428af2148d319cbae6a742f95d" }
+mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "a85ab92f0db36abf37a5c113925825d7d2ec583d" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

@@ -4,7 +4,11 @@ import androidx.core.content.edit
 import androidx.test.core.app.ApplicationProvider
 import android.content.Context
 import com.zirakusa.stone.nativeapp.automation.gosbi.GosbiContract
+import androidx.core.net.toUri
+import com.zirakusa.stone.nativeapp.data.library.convert.ConvertService
+import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Converter
 import com.zirakusa.stone.nativeapp.data.library.convert.NewMusicRules
+import kotlinx.coroutines.flow.first
 import com.zirakusa.stone.nativeapp.data.library.scan.LibraryRepository
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -49,5 +53,14 @@ class NewMusicTest {
         assertNotNull(result)
         // La carpeta sin permiso se avisa sola; el resto de la biblioteca se actualiza.
         assertEquals(listOf(tree), result!!.unreadable)
+    }
+
+    /** Sin servicio en primer plano, Android congela Stone al salir y la conversión se queda parada. */
+    @Test fun cada_conversion_pide_su_servicio_en_primer_plano() {
+        val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        assertTrue(Mmpt2Converter.start(app, "content://x/tree/origen".toUri(), "content://x/tree/destino".toUri()))
+        val started = org.robolectric.Shadows.shadowOf(app).nextStartedService
+        assertEquals(ConvertService::class.java.name, started.component?.className)
+        runBlocking { Mmpt2Converter.state.first { !it.running } }
     }
 }
