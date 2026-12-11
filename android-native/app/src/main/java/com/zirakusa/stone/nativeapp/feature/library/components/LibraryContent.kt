@@ -29,7 +29,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StoneLook
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryContent
-import com.zirakusa.stone.nativeapp.feature.library.video.SelectionCheck
+import com.zirakusa.stone.nativeapp.feature.library.components.SelectionCheck
 import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
 
 @OptIn(ExperimentalMaterial3Api::class)
