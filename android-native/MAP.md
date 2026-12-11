@@ -21,7 +21,6 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (218) Queue, equalizer, video and library-view actions (added in 1.6.7).
 - `StoneMetadataActions.kt` (143) Tags, lyrics and covers of songs and videos:
-- `StoneMotorActions.kt` (74) El motor Rust:
 - `StoneSettingsActions.kt` (118) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
 
@@ -49,13 +48,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConversionService.kt` (167) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
-- `LibraryConverter.kt` (244) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
 - `Mmpt2Converter.kt` (194) Reglas puras del convertidor (sin Android):
 - `Mmpt2Songs.kt` (71) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (75) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
-- `MotorSongs.kt` (118) «Cargar música de la carpeta»:
-- `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
 ## app/data/library/lyrics
 - `EmbeddedLyricsReader.kt` (91) Lyrics embedded in the file:
@@ -71,6 +66,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/data/library/scan
 - `DeviceMediaScanner.kt` (84) Runtime permission needed to read every song and video indexed by Android.
+- `LibraryFormats.kt` Only `.mmpt2` (audio) and `.mmpt5` (video) are accepted into the library; nothing else is read.
 - `FolderScanner.kt` (77) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (62) Disposable index only;
@@ -79,7 +75,6 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 
 ## app/data/library/tags
-- `AudioMetadataReader.kt` (35) Port of Stone's metadata reader, without its React Native bridge.
 - `AudioTagEditor.kt` (94) New front cover (JPEG/PNG bytes) or null to keep the current one.
 - `AudioTagWriters.kt` (261) Pure tag builders (no I/O) so they can be unit tested.
 - `EditJournal.kt` (73) What a tag, lyrics or cover edit replaced, so it can be undone.
@@ -145,9 +140,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
 ## app/feature/motor
-- `MotorLoading.kt` (114) La pantalla de carga:
 - `MotorSettings.kt` (102) Ajustes › Convertidor:
-- `MotorStatusBar.kt` (149) Estado de la conversión ahora:
 
 ## app/feature/onboarding
 - `OnboardingScreen.kt` (91) First launch, drawn over the app so the library underneath is already loading:
@@ -305,10 +298,6 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `HubSession.kt` (62) The signed IPC session with Arka (FAMILIA.md §3).
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
-- `MotorSkips.kt` (17) Seguro contra cierres en bucle:
-- `MotorSpace.kt` (23) Cuánto ocupará la biblioteca convertida al motor (`.mpt4`), para avisar antes de empezar.
-- `MotorStatus.kt` (40) Qué decirle a la persona sobre la conversión al motor, para que siempre sepa si de verdad avanza, si está en pausa o si algo falló.
-- `MotorSync.kt` (20) Cuándo hace falta volver a pasar la biblioteca por el motor.
 - `RefreshPolicy.kt` (21) Event-triggered only.
 - `Song.kt` (28) Optional artwork extracted from a Stone package.
 - `VoicePlay.kt` (82) What to play when an assistant asks:

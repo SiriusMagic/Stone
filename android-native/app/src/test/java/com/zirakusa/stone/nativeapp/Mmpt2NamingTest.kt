@@ -14,7 +14,7 @@ class Mmpt2NamingTest {
     }
 
     @Test fun ignora_lo_que_no_es_audio_y_lo_ya_convertido() {
-        listOf("foto.jpg", "nota.txt", "cancion.mmpt2", "cancion.mpt4", "sin_extension", ".oculto").forEach {
+        listOf("foto.jpg", "nota.txt", "cancion.mmpt2", "cancion.mmpt5", "sin_extension", ".oculto").forEach {
             assertFalse(it, Mmpt2Naming.isSource(it))
         }
     }

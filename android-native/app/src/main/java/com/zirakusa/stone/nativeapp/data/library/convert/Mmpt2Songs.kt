@@ -40,19 +40,24 @@ class Mmpt2Songs(context: Context) {
         val key = file.uri.toString()
         val signature = file.length() * 31 + file.lastModified()
         cache[key]?.takeIf { it.first == signature }?.let { return it.second }
-        val info = info(file.uri) ?: return null
-        val song = Song(
-            uri = key,
-            title = info.title.ifBlank { Mmpt2Naming.titleOf(file.name.orEmpty()) },
+        val song = readFile(file.uri, file.name.orEmpty(), folder, file.length(), file.lastModified()) ?: return null
+        cache[key] = signature to song
+        return song
+    }
+
+    /** Una canción `.mmpt2` desde su dirección (sin caché): null si Rust no la reconoce. Lo usa el escáner de carpetas. */
+    fun readFile(uri: Uri, name: String, folder: String, size: Long, modified: Long): Song? {
+        val info = info(uri) ?: return null
+        return Song(
+            uri = uri.toString(),
+            title = info.title.ifBlank { Mmpt2Naming.titleOf(name) },
             artist = info.artist,
             album = info.album,
             folder = folder,
             durationMs = info.durationMs,
-            size = file.length(),
-            modifiedMs = file.lastModified(),
+            size = size,
+            modifiedMs = modified,
         )
-        cache[key] = signature to song
-        return song
     }
 
     private fun info(uri: Uri): Info? {

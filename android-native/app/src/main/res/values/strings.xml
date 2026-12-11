@@ -523,48 +523,6 @@
 
     <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Carpeta de destino</string>
-    <string name="motor_channel">Conversión al motor</string>
-    <string name="motor_converting_count">Canción %1$d de %2$d</string>
-    <string name="motor_compressing_count">Comprimiendo %1$d de %2$d</string>
-    <string name="motor_pause">Pausar</string>
-    <string name="motor_indexing">Indexando…</string>
-    <string name="motor_pick_folder">Elegir carpeta de destino</string>
-    <string name="motor_status_working">Convirtiendo %1$d de %2$d · %3$d %%</string>
-    <string name="motor_status_compressing">Comprimiendo %1$d de %2$d · %3$d %%</string>
-    <string name="motor_status_stalled">Sin avance desde hace %1$d s: puede ser una canción muy larga. Si sigue igual, pausa y continúa.</string>
-    <string name="motor_status_paused">Conversión en pausa</string>
-    <string name="motor_status_failed">La conversión se detuvo</string>
-    <string name="motor_status_problems">Con problemas: %1$d</string>
-    <string name="motor_status_now">Ahora: %1$s</string>
-    <string name="motor_retry">Reintentar</string>
-    <string name="motor_resume">Continuar</string>
-    <string name="motor_hide">Ocultar</string>
-    <string name="motor_problems_title">Canciones con problemas</string>
-    <string name="motor_error_reason">Motivo: %1$s</string>
-    <string name="motor_error_unknown">Motivo desconocido</string>
-    <string name="motor_status_empty">Nada que convertir</string>
-    <string name="motor_empty_no_music">No hay canciones en la biblioteca todavía. Escanea una carpeta o el dispositivo y vuelve a intentarlo.</string>
-    <plurals name="motor_empty_unsupported">
-        <item quantity="one">%1$d archivos con un formato que el motor aún no lee (%2$s).</item>
-        <item quantity="other">%1$d archivos con un formato que el motor aún no lee (%2$s).</item>
-        <item quantity="many">%1$d archivos con un formato que el motor aún no lee (%2$s).</item>
-    </plurals>
-    <plurals name="motor_empty_unreadable">
-        <item quantity="one">No se pudo abrir ninguna de las %1$d canciones: revisa el permiso de música.</item>
-        <item quantity="other">No se pudo abrir ninguna de las %1$d canciones: revisa el permiso de música.</item>
-        <item quantity="many">No se pudo abrir ninguna de las %1$d canciones: revisa el permiso de música.</item>
-    </plurals>
-    <string name="motor_error_start">Android no dejó empezar la conversión. Abre Stone y toca «Reintentar».</string>
-    <string-array name="motor_phrases">
-        <item>Afinando las cuerdas…</item>
-        <item>Pasando el disco por el motor…</item>
-        <item>Contando corcheas…</item>
-        <item>Quitándole el polvo a los vinilos…</item>
-        <item>Despertando al bajista…</item>
-        <item>Ordenando las partituras…</item>
-        <item>Calentando los altavoces…</item>
-        <item>Puliendo cada nota…</item>
-    </string-array>
     <string name="conv_menu">Convertidor de audio</string>
     <string name="conv_hint">Convierte tu música al formato propio de Stone, .mmpt2. Elige la carpeta de origen y la de destino; los originales no se tocan ni se recomprimen.</string>
     <string name="conv_formats">Entra MP3, M4A/MP4 (audio), AAC, FLAC, OGG y WAV.</string>

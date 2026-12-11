@@ -6,16 +6,17 @@ import android.provider.DocumentsContract
 import android.provider.DocumentsContract.Document
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.core.LyricsParser
+import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
 import java.io.IOException
-import com.zirakusa.stone.nativeapp.data.library.tags.AudioMetadataReader
 
-/** Uses Stone's selected SAF folder; never broadens access to the whole phone. */
+/**
+ * Uses Stone's selected SAF folder; never broadens access to the whole phone. Solo entra lo que
+ * [LibraryFormats] lee: `.mmpt2` (audio, ficha leída por Rust) y `.mmpt5` (video, por ahora solo el nombre).
+ */
 class FolderScanner(private val context: Context) {
-    private val reader = AudioMetadataReader(context)
-    private val extensions = setOf("mp3", "m4a", "aac", "wav", "flac", "ogg")
-    private val videoExtensions = setOf("mp4", "mkv", "mov", "webm")
+    private val mmpt2 = Mmpt2Songs(context)
 
     suspend fun scan(tree: Uri, previous: List<Song>): List<Song> {
         val known = previous.associateBy { it.uri }
@@ -50,15 +51,18 @@ class FolderScanner(private val context: Context) {
                         pending.add(entry.id to entry.name)
                         return@forEach
                     }
-                    val extension = entry.name.substringAfterLast('.', "").lowercase()
-                    if (extension !in extensions && extension !in videoExtensions) return@forEach
+                    val kind = LibraryFormats.kindOf(entry.name) ?: return@forEach
                     val uri = DocumentsContract.buildDocumentUriUsingTree(tree, entry.id)
                     val size = entry.size
                     val modified = entry.modified
                     val cached = known[uri.toString()]
-                    var song = if (cached?.canReuse(size, modified) == true) cached
-                        else reader.read(uri, entry.name, folder, size, modified)
-                    song = song.copy(isVideo = extension in videoExtensions)
+                    val read = when {
+                        cached?.canReuse(size, modified) == true -> cached
+                        kind == LibraryFormats.Kind.AUDIO -> mmpt2.readFile(uri, entry.name, folder, size, modified)
+                        else -> Song(uri.toString(), entry.name.substringBeforeLast('.'), "", "", folder,
+                            durationMs = 0, size = size, modifiedMs = modified)
+                    } ?: return@forEach
+                    var song = read.copy(isVideo = kind == LibraryFormats.Kind.VIDEO)
                     sidecars[entry.name.substringBeforeLast('.').lowercase()]?.takeIf { !song.isVideo }?.let { lyric ->
                         val lyricUri = DocumentsContract.buildDocumentUriUsingTree(tree, lyric.id)
                         val value = context.contentResolver.openInputStream(lyricUri)?.bufferedReader()

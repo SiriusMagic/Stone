@@ -26,7 +26,6 @@ class LibraryRepository(context: Context) {
     private val scanner = FolderScanner(context)
     private val disposition = SongDispositionStore(context)
     private val imported = ImportedLibraryStore(context)
-    private val motorSongs = com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs(context)
     private val mmpt2Songs = com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs(context)
     private val policy = RefreshPolicy()
     private val device = DeviceMediaScanner(appContext)
@@ -34,7 +33,7 @@ class LibraryRepository(context: Context) {
 
     /** Whole-device scanning is on and Android granted the media permission. */
     fun deviceScanActive(): Boolean = settings.read().deviceScan && DeviceMediaAccess.audioGranted(appContext)
-    val hasSource: Boolean get() = folders.isNotEmpty() || deviceScanActive() || motorSongs.loaded
+    val hasSource: Boolean get() = folders.isNotEmpty() || deviceScanActive()
 
     /**
      * Folder songs win over MediaStore copies of the same file (they keep SAF write access). Other apps'
@@ -55,14 +54,9 @@ class LibraryRepository(context: Context) {
             putString("folder", selected.firstOrNull())
         }
     }
-    /**
-     * Suma las canciones de la carpeta de destino: las `.mpt4` cuyo original no está ya en [songs] y las `.mmpt2`
-     * que hay en la carpeta del convertidor.
-     */
+    /** Suma las `.mmpt2` de la carpeta del convertidor (las que no se borraron en Stone). */
     private fun withMotor(songs: List<Song>): List<Song> {
-        val mpt4 = motorSongs.songs(songs.mapTo(HashSet()) { it.uri }, disposition.deletedIds() + disposition.purgedIds())
-        val mmpt2 = mmpt2Songs.songs(settings.convertDestination()).filterNot { it.id in disposition.deletedIds() + disposition.purgedIds() }
-        val extra = mpt4 + mmpt2
+        val extra = mmpt2Songs.songs(settings.convertDestination()).filterNot { it.id in disposition.deletedIds() + disposition.purgedIds() }
         return if (extra.isEmpty()) songs else (songs + extra).distinctBy { it.id }.sortedBy { it.title.lowercase() }
     }
 
@@ -114,14 +108,6 @@ class LibraryRepository(context: Context) {
     fun markPurged(song: Song) {
         disposition.purge(song.id)
         imported.remove(song.uri)
-        dropMotorCopy(song)
-    }
-
-    /** Eliminar para siempre también borra la copia convertida (`.mpt4`) de la carpeta de destino. */
-    private fun dropMotorCopy(song: Song) {
-        val copy = motorSongs.forget(song.uri) ?: return
-        if (copy != song.uri && runCatching { SongFileDeleter.delete(appContext, copy) }.getOrDefault(false))
-            disposition.purge("local:$copy")
     }
 
     private fun entries(songs: List<Song>): CachedLibrary {

@@ -95,26 +95,11 @@ class StoneSettingsStore(context: Context) {
         value.takeIf { it in setOf("grid", "list", "compact") } ?: "grid")
     fun setDeviceScan(value: Boolean) = db.setSetting("deviceScan", value.toString())
     fun setAutoRescan(value: Boolean) = db.setSetting("autoRescan", value.toString())
-    /** Carpeta de destino del motor (`content://` de un árbol SAF), o vacío si aún no se eligió. */
-    fun motorFolder() = db.setting("motorFolder", "")
-    fun setMotorFolder(uri: String) = db.setSetting("motorFolder", uri)
-    /** Calidad de conversión: 0 Cine (sin pérdida), 1 Equilibrada, 2 Eco. */
-    fun motorQuality() = db.setting("motorQuality", "0").toIntOrNull()?.coerceIn(0, 2) ?: 0
-    fun setMotorQuality(value: Int) = db.setSetting("motorQuality", value.coerceIn(0, 2).toString())
-    /** Huella de la biblioteca en la última conversión completa (`MotorSync.signature`). */
-    fun motorSignature() = db.setting("motorSignature", "")
-    fun setMotorSignature(value: String) = db.setSetting("motorSignature", value)
     /** Ajustes › Convertidor: carpeta de origen y de destino (`content://` de árbol SAF), o vacío. */
     fun convertSource() = db.setting("convertSource", "")
     fun setConvertSource(uri: String) = db.setSetting("convertSource", uri)
     fun convertDestination() = db.setting("convertDestination", "")
     fun setConvertDestination(uri: String) = db.setSetting("convertDestination", uri)
-    /** Fuente que el motor está convirtiendo ahora (`MotorSkips`); vacío si terminó bien. */
-    fun motorInProgress() = db.setting("motorInProgress", "")
-    fun setMotorInProgress(source: String) = db.setSetting("motorInProgress", source)
-    /** Fuentes que cerraron Stone al convertirse: no se reintentan (suenan desde el original). */
-    fun motorSkipped() = db.setting("motorSkipped", "")
-    fun setMotorSkipped(value: String) = db.setSetting("motorSkipped", value)
     /** True once Stone asked for the media permission on first launch. */
     fun onboardingDone() = db.setting("onboardingDone", "false").toBoolean()
     fun setOnboardingDone() = db.setSetting("onboardingDone", "true")
