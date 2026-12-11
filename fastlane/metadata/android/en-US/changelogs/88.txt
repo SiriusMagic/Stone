@@ -1,0 +1,1 @@
+Plays .mmpt2 files. New Settings › Converter. No need to pick a folder or quality when opening the app.

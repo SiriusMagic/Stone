@@ -1,0 +1,1 @@
+Reproduce los archivos .mmpt2. Nuevo Ajustes › Convertidor. Ya no hay que elegir carpeta ni calidad al abrir la app.

@@ -1,0 +1,15 @@
+Stone es un reproductor de música para Android hecho en Kotlin nativo. Tu música está en el teléfono: no hay cuenta, servidor propio, anuncios ni estadísticas.
+
+Qué hace:
+• Biblioteca por canciones, álbumes, artistas, géneros y carpetas, con papelera para recuperar lo borrado.
+• Reproductor con letras sincronizadas que se deslizan con la canción.
+• Reproduce el formato propio .mmpt2 y trae un convertidor en Ajustes.
+• Temas, acento de color, tamaño de letra e icono a elegir.
+• Widget para la pantalla de inicio.
+• Modo horizontal y pantalla dividida.
+
+Internet solo cuando tú lo pides: buscar letras (LRCLIB), sugerir etiquetas y portadas (iTunes Search API) o abrir el buscador de letras en la web. Nunca se envía tu biblioteca, solo el título y el artista que se buscan.
+
+Conexión opcional con Arka por IPC firmado de Android, apagada de fábrica.
+
+El núcleo de audio está escrito en Rust.

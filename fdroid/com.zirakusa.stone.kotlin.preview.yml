@@ -1,0 +1,44 @@
+# BORRADOR de la receta para fdroiddata (metadata/com.zirakusa.stone.kotlin.preview.yml). No se ha enviado nada a F-Droid.
+# Antes de enviar: licencia, etiqueta v1.8.15 en el repo y `fdroid lint` / `fdroid build -v -l com.zirakusa.stone.kotlin.preview`.
+Categories:
+  - Multimedia
+  - Local Media Player
+License: Apache-2.0
+AuthorName: SiriusMagic
+SourceCode: https://github.com/SiriusMagic/Stone
+IssueTracker: https://github.com/SiriusMagic/Stone/issues
+Changelog: https://github.com/SiriusMagic/Stone/blob/HEAD/CHANGELOG.md
+
+AutoName: Stone
+
+RepoType: git
+Repo: https://github.com/SiriusMagic/Stone.git
+
+AntiFeatures:
+  NonFreeNet:
+    en-US: iTunes Search API (tags and covers) and lyrics websites, only when the user asks.
+
+Builds:
+  - versionName: 1.8.15
+    versionCode: 88
+    commit: v1.8.15
+    subdir: android-native/app
+    gradle:
+      - yes
+    rm:
+      - android-native/*.apk
+    # Núcleo Rust (android-native/motor) con cargo-ndk. Comprobar versiones antes de enviar.
+    srclibs:
+      - rustup@1.28.2
+    prebuild:
+      - $$rustup$$/rustup-init.sh -y --default-toolchain stable --profile minimal
+      - source $HOME/.cargo/env
+      - rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+      - cargo install cargo-ndk --locked
+    # Comprobar: cargo tiene que estar en el PATH cuando Gradle llama a `cargo ndk`.
+    ndk: 29.0.13113456
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9.]+$
+CurrentVersion: 1.8.15
+CurrentVersionCode: 88

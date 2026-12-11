@@ -1,0 +1,15 @@
+Stone is a native Kotlin music player for Android. Your music stays on your phone: no account, no own server, no ads and no analytics.
+
+What it does:
+• Library by songs, albums, artists, genres and folders, with a trash to restore deleted items.
+• Player with synced lyrics that scroll with the song.
+• Plays its own .mmpt2 format and includes a converter in Settings.
+• Themes, accent color, text size and a choice of launcher icons.
+• Home screen widget.
+• Landscape and split-screen layouts.
+
+Internet only when you ask: looking up lyrics (LRCLIB), suggesting tags and covers (iTunes Search API) or opening the web lyrics search. Your library is never sent, only the title and artist being searched.
+
+Optional connection to Arka through signed Android IPC, off by default.
+
+The audio core is written in Rust.
