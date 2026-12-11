@@ -10,14 +10,15 @@ name = "stone_motor"
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-# Códec MPT4.5 (SiriusMagic/Motor-de-audio, rama ccr-decfb053-8qadv1): último commit con el códec completo.
+# Códec MPT4.5 (SiriusMagic/Motor-de-audio): último commit con el códec completo, más su LICENSE Apache-2.0
+# (rama licencia-motor-audio; convertidor y mmpt-core en licencia-gosbi: el mismo código, solo se suma la licencia).
 # Los siguientes empiezan MMPT2, aún con modos sin terminar; no subir hasta que tenga pruebas de ida y vuelta.
-motor-audio = { git = "https://github.com/SiriusMagic/Motor-de-audio", rev = "e48a50a0be2c72905072c867f98fc899bc6feff2", default-features = false }
+motor-audio = { git = "https://github.com/SiriusMagic/Motor-de-audio", rev = "f3217a54fff36a1af8efe6aa92586d15faf61420", default-features = false }
 symphonia = { version = "0.5.4", default-features = false, features = ["mp3", "aac", "isomp4", "flac", "vorbis", "ogg", "wav", "pcm"] }
 # Convertidor a .mmpt2 (cualquier MP3/AAC/FLAC/OGG/WAV/MP4 de audio → contenedor propio). Solo la biblioteca; sin LAME.
-convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "f4f1d9fdb8a73a696bc2571245e2b2a6f506e990" }
+convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "3df804b6aa50eec904f2301dcd2dd844fa84f052" }
 # Lector de .mmpt2 por partes (reproducción desde disco) y piezas del contenedor.
-mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "f4f1d9fdb8a73a696bc2571245e2b2a6f506e990" }
+mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "3df804b6aa50eec904f2301dcd2dd844fa84f052" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

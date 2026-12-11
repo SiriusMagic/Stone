@@ -18,8 +18,21 @@ Paquete `com.zirakusa.stone.kotlin.preview` · versión 1.8.15 (88).
 - **Firma:** F-Droid firma con su propia clave. Quien instale desde F-Droid no podrá actualizar desde Store (Store
   exige la firma de la familia) y al revés. Para que sean la misma app habría que usar compilaciones reproducibles
   con una clave de publicación propia (no la de depuración).
-- El motor Rust baja `Motor-de-audio` por git (rev fija). Su `Cargo.toml` dice MIT pero ese repo no tiene archivo `LICENSE`: conviene añadirlo allí también.
 - Hay que construir con Rust y cargo-ndk (la receta lo trae).
+
+## Reglas de F-Droid revisadas (11 dic 2026, f-droid.org/docs)
+- **3 meses de desarrollo público:** F-Droid pide al menos 3 meses de desarrollo a la vista antes de incluir una app,
+  salvo que ya tenga usuarios probados o que el autor ya mantenga otras apps en F-Droid. Este repo existe desde el
+  1 nov 2026: cumple los 3 meses el **1 feb 2027**. Una vez que una app de la familia esté dentro, las demás pueden pedir la excepción.
+- **Bloque de dependencias:** el APK ya no lleva el bloque cifrado de dependencias de Google Play
+  (`dependenciesInfo` apagado en `app/build.gradle.kts`); el escáner de F-Droid lo rechaza.
+- **Receta:** formato actual de fdroiddata (AntiFeatures con motivo en inglés, versiones entre comillas). Al enviar,
+  `commit:` lleva el hash completo del commit de la etiqueta, no el nombre de la etiqueta.
+- **ID de la app:** `com.zirakusa.*` debe corresponder a un dominio tuyo o libre; F-Droid rechaza un ID que use el
+  dominio de otra persona.
+- **Sin rastreadores, anuncios ni bibliotecas cerradas:** revisado, no hay.
+- **Motor de audio:** el núcleo en Rust usa SiriusMagic/Motor-de-audio. Ahora apunta a commits con LICENSE
+  Apache-2.0 (ramas `licencia-motor-audio` y `licencia-gosbi`: el mismo código, solo se suma la licencia). `cargo check --locked` pasa.
 
 ## Antifunciones (avisos que F-Droid mostrará)
 - **NonFreeNet:** iTunes Search API (etiquetas y portadas) y webs de letras (Google, Genius, Musixmatch, Letras.com), solo si la persona lo pide.
