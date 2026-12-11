@@ -1,3 +1,23 @@
+# Stone Kotlin 1.8.17
+
+- **Portada, letra y etiquetas dentro del `.mmpt2`.** Al convertir un MP3, M4A, OGG o FLAC, el convertidor guarda su
+  portada, su letra (con o sin tiempos) y su título, artista, álbum, año y género. La biblioteca y el reproductor las
+  muestran.
+- **Las canciones ya convertidas se completan solas.** Al pulsar «Convertir» otra vez en Ajustes › Convertidor, las
+  que ya estaban convertidas reciben la portada y las etiquetas de su original sin volver a convertir el audio
+  (mucho más rápido). El mensaje final dice cuántas se completaron.
+- **Títulos más limpios.** Si el original no trae título, los guiones bajos del nombre pasan a espacios
+  («Let s raise a glass or two (MP3 320K)»).
+- **«No se pudo leer la carpeta» ya no bloquea la biblioteca.** Una carpeta sin permiso se salta y se nombra; tocando
+  el aviso la eliges de nuevo. El resto de la biblioteca se actualiza igual.
+- **Fuera los MP3 que quedaban de versiones anteriores.** La lista guardada y el escaneo del teléfono solo muestran
+  `.mmpt2` y `.mmpt5`.
+- **ANC tiene su propio botón** en la cabecera (y en la barra lateral en horizontal); ya no está en Herramientas
+  rápidas. Sigue avisando de que llegará con audífonos cableados.
+- Sin herramienta MCP nueva: la ficha (título, artista, álbum, género) ya sale por las herramientas de biblioteca; la
+  portada y la letra no salen del teléfono.
+- Pruebas: 183 en `:core` y `:app` y 49 del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.16
 
 - **La biblioteca solo muestra `.mmpt2` (audio) y `.mmpt5` (video).** Cualquier otro archivo de la carpeta se ignora:

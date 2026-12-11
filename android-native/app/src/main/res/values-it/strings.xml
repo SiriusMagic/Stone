@@ -573,6 +573,7 @@
     <string name="conv_same_folder">Origine e destinazione non possono essere la stessa cartella.</string>
     <string name="conv_progress">Conversione %1$d di %2$d: %3$s</string>
     <string name="conv_done">Fatto: %1$d convertiti, %2$d già presenti, %3$d con errori.</string>
+    <plurals name="conv_completed"><item quantity="one">%1$d brano già convertito ha ricevuto copertina e tag dall’originale.</item><item quantity="many">%1$d brani già convertiti hanno ricevuto copertina e tag dall’originale.</item><item quantity="other">%1$d brani già convertiti hanno ricevuto copertina e tag dall’originale.</item></plurals>
     <string name="conv_stopped">Fermato: %1$d convertiti, %2$d già presenti, %3$d con errori. Il resto si può riprendere.</string>
     <string name="conv_empty">Nella cartella di origine non c\'è audio in un formato supportato.</string>
     <string name="conv_no_engine">Il motore di Stone non è disponibile su questo telefono.</string>

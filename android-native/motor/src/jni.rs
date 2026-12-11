@@ -176,24 +176,75 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2
     to_java(&mut env, &json)
 }
 
-/// Ficha y formato de un `.mmpt2` sin reproducirlo: `{"ok":true,"title","artist","album","durationMs","sampleRate","channels"}`
-/// o `{"ok":false,"error"}`. Lee solo cabecera, tabla, HEAD y SEEK. El descriptor pasa a Rust.
+/// Ficha y formato de un `.mmpt2` sin reproducirlo:
+/// `{"ok":true,"title","artist","album","year","durationMs","sampleRate","channels","tags":{…},"lyrics":[{"ms","text"}],
+/// "hasCover","sourceRead"}` o `{"ok":false,"error"}`. Lee solo cabecera, tabla, HEAD, SEEK, TAGS y LYRC (nunca el audio
+/// ni la portada). El descriptor pasa a Rust.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Info(mut env: JNIEnv, _: JClass, fd: jint) -> jstring {
     let Some(input) = file(fd) else {
         return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
     };
     let json = crate::guard(r#"{"ok":false,"error":"el archivo está dañado"}"#.to_string(), || {
+        let extra = input.try_clone().ok().and_then(|f| crate::mmpt2::ficha_extra(f).ok()).unwrap_or_default();
         match crate::mmpt2::Mmpt2Reader::open(input) {
             Ok(r) => {
                 let (channels, sample_rate) = r.format();
                 let m = r.meta();
+                let tags: serde_json::Map<String, serde_json::Value> =
+                    extra.tags.iter().map(|(k, v)| (k.clone(), serde_json::Value::from(v.clone()))).collect();
+                let lyrics: Vec<_> =
+                    extra.lyrics.iter().map(|(ms, text)| serde_json::json!({ "ms": ms, "text": text })).collect();
+                let source_read = extra.tags.iter().any(|(k, _)| k == "FUENTE_LEIDA");
                 serde_json::json!({
-                    "ok": true, "title": m.title, "artist": m.artist, "album": m.album,
+                    "ok": true, "title": m.title, "artist": m.artist, "album": m.album, "year": m.year,
                     "durationMs": r.duration_ms(), "sampleRate": sample_rate, "channels": channels,
+                    "tags": tags, "lyrics": lyrics, "hasCover": extra.has_cover, "sourceRead": source_read,
                 })
                 .to_string()
             }
+            Err(e) => serde_json::json!({ "ok": false, "error": e }).to_string(),
+        }
+    });
+    to_java(&mut env, &json)
+}
+
+/// Bytes de la portada de un `.mmpt2` (bloque PICT), o `null` si no tiene. El descriptor pasa a Rust.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Cover(
+    env: JNIEnv, _: JClass, fd: jint,
+) -> jni::sys::jbyteArray {
+    let Some(input) = file(fd) else { return std::ptr::null_mut() };
+    let picture = crate::guard(None, || crate::mmpt2::portada(input).ok().flatten());
+    match picture {
+        Some(p) => env.byte_array_from_slice(&p.data).map(|a| a.into_raw()).unwrap_or(std::ptr::null_mut()),
+        None => std::ptr::null_mut(),
+    }
+}
+
+/// Completa la ficha de un `.mmpt2` ya convertido (`mmptFd`) con las etiquetas, la portada y la letra de su fuente
+/// (`srcFd`), y escribe el resultado en `outFd`. El audio no se vuelve a codificar. Devuelve `{"ok":true}` o
+/// `{"ok":false,"error"}`. Los tres descriptores pasan a Rust y se cierran aquí.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Complete(
+    mut env: JNIEnv, _: JClass, src_fd: jint, extension: JString, mmpt_fd: jint, out_fd: jint, title: JString,
+) -> jstring {
+    let extension = from_java(&mut env, &extension);
+    let title = from_java(&mut env, &title);
+    let (Some(mut source), Some(mut mmpt), Some(mut output)) = (file(src_fd), file(mmpt_fd), file(out_fd)) else {
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
+    };
+    let json = crate::guard(r#"{"ok":false,"error":"el archivo está dañado"}"#.to_string(), || {
+        use std::io::{Read, Write};
+        let (mut fuente, mut actual) = (Vec::new(), Vec::new());
+        if let Err(e) = source.read_to_end(&mut fuente).and_then(|_| mmpt.read_to_end(&mut actual)) {
+            return serde_json::json!({ "ok": false, "error": format!("no se pudo leer: {e}") }).to_string();
+        }
+        match convertidor::completa_ficha(&actual, &fuente, &extension, &title) {
+            Ok(bytes) => match output.write_all(&bytes).and_then(|_| output.flush()) {
+                Ok(()) => serde_json::json!({ "ok": true, "bytes": bytes.len() }).to_string(),
+                Err(e) => serde_json::json!({ "ok": false, "error": format!("no se pudo escribir: {e}") }).to_string(),
+            },
             Err(e) => serde_json::json!({ "ok": false, "error": e }).to_string(),
         }
     });

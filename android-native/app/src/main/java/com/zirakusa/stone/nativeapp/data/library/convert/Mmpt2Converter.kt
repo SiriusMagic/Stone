@@ -2,6 +2,7 @@ package com.zirakusa.stone.nativeapp.data.library.convert
 
 import android.content.Context
 import android.net.Uri
+import android.os.ParcelFileDescriptor
 import androidx.documentfile.provider.DocumentFile
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.motor.MotorNative
@@ -24,8 +25,15 @@ object Mmpt2Naming {
 
     fun isSource(name: String): Boolean = name.contains('.') && extensionOf(name) in SOURCE_EXTENSIONS
 
-    /** «Canción.mp3» → «Canción», el título que lleva el contenedor. */
+    /** «Canción.mp3» → «Canción»: base del nombre de salida. No cambiar: decide qué ya está convertido. */
     fun titleOf(name: String): String = name.substringBeforeLast('.')
+
+    /**
+     * Título de reserva cuando el original no trae etiqueta de título: «_Let_s_raise__(MP3_320K).mp3» →
+     * «Let s raise (MP3 320K)». Los guiones bajos de las descargas pasan a espacios.
+     */
+    fun displayTitleOf(name: String): String =
+        titleOf(name).replace('_', ' ').replace(Regex("\\s+"), " ").trim().ifEmpty { titleOf(name) }
 
     /** Una tarea por archivo de origen, en el mismo orden. [skip]: ya existe su salida, no se toca. */
     data class Job(val source: String, val output: String, val skip: Boolean)
@@ -63,6 +71,8 @@ object Mmpt2Converter {
         val current: String = "",
         val converted: Int = 0,
         val skipped: Int = 0,
+        /** Ya convertidos a los que se les añadió portada, letra y etiquetas del original. */
+        val completed: Int = 0,
         val failed: Int = 0,
         val lastError: String = "",
         /** Mensaje final de la última pasada («Listo…», «Detenido…»); vacío mientras corre. */
@@ -91,6 +101,7 @@ object Mmpt2Converter {
     private class Pass(val ctx: Context) {
         var converted = 0
         var skipped = 0
+        var completed = 0
         var failed = 0
         var index = 0
         var lastError = ""
@@ -128,7 +139,13 @@ object Mmpt2Converter {
                 pass.index++
                 val file = sources.first { it.name == job.source }
                 if (job.skip) {
-                    pass.skipped++
+                    // Convertido antes de que se guardaran etiquetas: se le añaden sin volver a convertir el audio.
+                    publish(pass, job.source)
+                    when (completeOne(pass.ctx, file, dst, job.output)) {
+                        Completion.DONE -> pass.completed++
+                        Completion.NOT_NEEDED -> pass.skipped++
+                        Completion.FAILED -> pass.skipped++
+                    }
                     publish(pass, job.source)
                     continue
                 }
@@ -138,15 +155,17 @@ object Mmpt2Converter {
                 publish(pass, job.source)
             }
         }
-        val done = pass.ctx.getString(
+        val base = pass.ctx.getString(
             if (stopRequested) R.string.conv_stopped else R.string.conv_done, pass.converted, pass.skipped, pass.failed)
+        val done = if (pass.completed > 0) "$base " + pass.ctx.resources.getQuantityString(
+            R.plurals.conv_completed, pass.completed, pass.completed) else base
         return if (pass.failed > 0 && pass.lastError.isNotEmpty()) "$done ${pass.lastError}" else done
     }
 
     private fun publish(pass: Pass, current: String) {
         _state.update {
             it.copy(index = pass.index, current = current, converted = pass.converted, skipped = pass.skipped,
-                failed = pass.failed, lastError = pass.lastError)
+                completed = pass.completed, failed = pass.failed, lastError = pass.lastError)
         }
     }
 
@@ -179,11 +198,44 @@ object Mmpt2Converter {
         val outFd = ctx.contentResolver.openFileDescriptor(target.uri, "w")?.detachFd()
             ?: run { target.delete(); return "no se pudo escribir la salida" }
         val json = runCatching {
-            JSONObject(MotorNative.mmpt2Convert(inFd, Mmpt2Naming.extensionOf(name), outFd, Mmpt2Naming.titleOf(name)))
+            JSONObject(MotorNative.mmpt2Convert(inFd, Mmpt2Naming.extensionOf(name), outFd, Mmpt2Naming.displayTitleOf(name)))
         }.getOrElse { return fail(target, "motor no responde") }
         if (!json.optBoolean("ok")) return fail(target, json.optString("error", "error desconocido"))
         if (!target.renameTo(output)) return fail(target, "no se pudo dar el nombre final")
         return null
+    }
+
+    private enum class Completion { DONE, NOT_NEEDED, FAILED }
+
+    /**
+     * Si el `.mmpt2` [output] se convirtió antes de que el convertidor guardara etiquetas, le añade las del original
+     * (portada, letra, artista…) escribiendo un `.part` y sustituyéndolo al final; el audio no se toca. Un fallo deja
+     * el archivo como estaba.
+     */
+    private fun completeOne(ctx: Context, file: DocumentFile, dst: DocumentFile, output: String): Completion {
+        val current = dst.findFile(output)?.takeIf { it.isFile } ?: return Completion.NOT_NEEDED
+        val info = Mmpt2Songs(ctx).info(current.uri) ?: return Completion.FAILED
+        if (info.sourceRead) return Completion.NOT_NEEDED
+        val part = "$output.part"
+        dst.findFile(part)?.delete()
+        val target = dst.createFile("application/octet-stream", part) ?: return Completion.FAILED
+        val name = file.name.orEmpty()
+        val resolver = ctx.contentResolver
+        val srcFd = resolver.openFileDescriptor(file.uri, "r")?.detachFd() ?: run { target.delete(); return Completion.FAILED }
+        val mmptFd = resolver.openFileDescriptor(current.uri, "r")?.detachFd()
+            ?: run { ParcelFileDescriptor.adoptFd(srcFd).close(); target.delete(); return Completion.FAILED }
+        val outFd = resolver.openFileDescriptor(target.uri, "w")?.detachFd() ?: run {
+            ParcelFileDescriptor.adoptFd(srcFd).close(); ParcelFileDescriptor.adoptFd(mmptFd).close()
+            target.delete(); return Completion.FAILED
+        }
+        val ok = runCatching {
+            JSONObject(MotorNative.mmpt2Complete(srcFd, Mmpt2Naming.extensionOf(name), mmptFd, outFd,
+                Mmpt2Naming.displayTitleOf(name))).optBoolean("ok")
+        }.getOrDefault(false)
+        if (!ok) { target.delete(); return Completion.FAILED }
+        // El nuevo ya está entero: se quita el viejo y el nuevo toma su nombre.
+        if (!current.delete() || !target.renameTo(output)) { target.delete(); return Completion.FAILED }
+        return Completion.DONE
     }
 
     private fun fail(target: DocumentFile, reason: String): String {

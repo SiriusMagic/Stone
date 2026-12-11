@@ -573,6 +573,7 @@
     <string name="conv_same_folder">Quelle und Ziel dürfen nicht derselbe Ordner sein.</string>
     <string name="conv_progress">Konvertiere %1$d von %2$d: %3$s</string>
     <string name="conv_done">Fertig: %1$d konvertiert, %2$d waren schon da, %3$d mit Fehlern.</string>
+    <plurals name="conv_completed"><item quantity="one">%1$d bereits umgewandelter Titel hat Cover und Tags vom Original erhalten.</item><item quantity="other">%1$d bereits umgewandelte Titel haben Cover und Tags vom Original erhalten.</item></plurals>
     <string name="conv_stopped">Gestoppt: %1$d konvertiert, %2$d waren schon da, %3$d mit Fehlern. Der Rest kann fortgesetzt werden.</string>
     <string name="conv_empty">Im Quellordner gibt es kein Audio in einem unterstützten Format.</string>
     <string name="conv_no_engine">Stones Motor ist auf diesem Telefon nicht verfügbar.</string>

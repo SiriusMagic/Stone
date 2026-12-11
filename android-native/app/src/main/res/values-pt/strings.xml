@@ -573,6 +573,7 @@
     <string name="conv_same_folder">A origem e o destino não podem ser a mesma pasta.</string>
     <string name="conv_progress">A converter %1$d de %2$d: %3$s</string>
     <string name="conv_done">Pronto: %1$d convertidos, %2$d já existiam, %3$d com erro.</string>
+    <plurals name="conv_completed"><item quantity="one">%1$d música já convertida recebeu capa e etiquetas do original.</item><item quantity="many">%1$d músicas já convertidas receberam capa e etiquetas do original.</item><item quantity="other">%1$d músicas já convertidas receberam capa e etiquetas do original.</item></plurals>
     <string name="conv_stopped">Parado: %1$d convertidos, %2$d já existiam, %3$d com erro. O resto pode ser retomado.</string>
     <string name="conv_empty">Não há áudio num formato suportado na pasta de origem.</string>
     <string name="conv_no_engine">O motor do Stone não está disponível neste telefone.</string>

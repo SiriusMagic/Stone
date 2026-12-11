@@ -475,6 +475,7 @@
     <string name="conv_same_folder">The source and destination cannot be the same folder.</string>
     <string name="conv_progress">Converting %1$d of %2$d: %3$s</string>
     <string name="conv_done">Done. Converted: %1$d, already there: %2$d, errors: %3$d.</string>
+    <plurals name="conv_completed"><item quantity="one">%1$d already converted song got its cover and tags from the original.</item><item quantity="other">%1$d already converted songs got their cover and tags from the original.</item></plurals>
     <string name="conv_stopped">Stopped. Converted: %1$d, already there: %2$d, errors: %3$d. The rest can be resumed.</string>
     <string name="conv_empty">No audio in a supported format in the source folder.</string>
     <string name="conv_no_engine">Stone\'s engine is not available on this phone.</string>

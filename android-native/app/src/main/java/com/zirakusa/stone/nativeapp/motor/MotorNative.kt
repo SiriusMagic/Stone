@@ -46,6 +46,15 @@ object MotorNative {
     /** Ficha y formato de un `.mmpt2` (JSON, ver `Mmpt2Songs`); no lo reproduce. */
     @JvmStatic external fun mmpt2Info(fd: Int): String
 
+    /** Bytes de la portada de un `.mmpt2` (bloque PICT), o null si no tiene. */
+    @JvmStatic external fun mmpt2Cover(fd: Int): ByteArray?
+
+    /**
+     * Completa la ficha (etiquetas, portada, letra) del `.mmpt2` [mmptFd] con las de su original [srcFd] y la escribe
+     * en [outFd], sin volver a codificar el audio. JSON `{"ok":true}` o `{"ok":false,"error"}`.
+     */
+    @JvmStatic external fun mmpt2Complete(srcFd: Int, extension: String, mmptFd: Int, outFd: Int, title: String): String
+
     /** Archivo original que el motor lee por su extensión (MP3, M4A, FLAC…). */
     const val KIND_ORIGINAL = 1
     /** `.mmpt2`, leído por partes desde el archivo (sin cargarlo entero). */

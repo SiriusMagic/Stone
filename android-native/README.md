@@ -16,11 +16,11 @@ Para el APK descargable optimizado: `./gradlew :app:assemblePreview`.
 Sale en `app/build/outputs/apk/preview/app-preview.apk`, con firma de desarrollo,
 sin depuración y con reducción de código y recursos. No es una publicación estable.
 La prueba usa `com.zirakusa.stone.kotlin.preview` y el nombre **Stone Kotlin · Prueba**.
-La última versión generada es `1.8.16` (versionCode 89). Incluye Ajustes › Convertidor y la reproducción
+La última versión generada es `1.8.17` (versionCode 90). Incluye Ajustes › Convertidor y la reproducción
 de `.mmpt2` desde su archivo; ver [`../CHANGELOG.md`](../CHANGELOG.md). `lintDebug` debe terminar con 0 avisos nuevos.
 El contexto de continuidad y las decisiones de la entrega están en
 [`../docs/STONE-CONTEXTO-ACTUAL.md`](../docs/STONE-CONTEXTO-ACTUAL.md).
-En Git se conservan `Stone-1.8.16-optimized.apk` y `Stone-1.8.15-optimized.apk` (las versiones anteriores quedan en el historial): es la misma app con R8 y recursos
+En Git se conservan `Stone-1.8.17-optimized.apk` y `Stone-1.8.16-optimized.apk` (las versiones anteriores quedan en el historial): es la misma app con R8 y recursos
 reducidos (aprox. 9,6 MB). `app-debug.apk` es el paquete de diagnóstico sin reducción
 (aprox. 21,6 MB), preferible para comprobar una instalación cuando se sospecha de un APK
 demasiado pequeño.

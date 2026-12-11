@@ -24,6 +24,14 @@ class Mmpt2NamingTest {
         assertEquals("disco.final", Mmpt2Naming.titleOf("disco.final.flac"))
     }
 
+    @Test fun el_titulo_de_reserva_cambia_guiones_bajos_por_espacios_sin_tocar_el_nombre_de_salida() {
+        val name = "_Let_s_raise_a_glass_or_two__(MP3_320K).mp3"
+        assertEquals("Let s raise a glass or two (MP3 320K)", Mmpt2Naming.displayTitleOf(name))
+        assertEquals("_Let_s_raise_a_glass_or_two__(MP3_320K)", Mmpt2Naming.titleOf(name))
+        assertEquals("___", Mmpt2Naming.displayTitleOf("___.mp3"))
+        assertEquals("Canción", Mmpt2Naming.displayTitleOf("Canción.mp3"))
+    }
+
     @Test fun cada_original_sale_con_su_nombre_mmpt2() {
         val jobs = Mmpt2Naming.plan(listOf("a.mp3", "b.flac"), emptySet())
         assertEquals(listOf("a.mmpt2", "b.mmpt2"), jobs.map { it.output })

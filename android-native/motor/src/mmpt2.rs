@@ -11,6 +11,9 @@ use std::io::{Read, Seek, SeekFrom};
 
 use mmpt_core::gosbi::{self, Stream, FRAME};
 use mmpt_core::meta::head::Head;
+use mmpt_core::meta::lyrc::Lyrics;
+use mmpt_core::meta::pict::Picture;
+use mmpt_core::meta::tags::Tags;
 use mmpt_core::meta::seek::SeekTable;
 use mmpt_core::v2::{self, Entry, BLOCK_HEADER_LEN};
 
@@ -27,6 +30,82 @@ pub struct Metadatos {
     pub title: String,
     pub artist: String,
     pub album: String,
+    /// Año de grabación (0 si no se sabe).
+    pub year: u16,
+}
+
+/// Lo que el `.mmpt2` guarda además de HEAD: etiquetas (TAGS), letra (LYRC) y si trae portada (PICT).
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+pub struct FichaExtra {
+    pub tags: Vec<(String, String)>,
+    /// (inicio en ms, texto) por línea. Todas a 0 ms: letra sin tiempos.
+    pub lyrics: Vec<(u32, String)>,
+    pub has_cover: bool,
+}
+
+/// Tope de lo que se lee de TAGS y LYRC (texto), y de PICT (imagen).
+const MAX_TEXT_BLOCK: u64 = 1024 * 1024;
+const MAX_PICTURE: u64 = 8 * 1024 * 1024;
+
+/// Etiquetas, letra y si hay portada, leyendo solo la tabla y esos bloques pequeños (nunca el audio).
+/// Un bloque dañado se ignora: la canción sigue con lo demás.
+pub fn ficha_extra<R: Read + Seek>(mut input: R) -> Result<FichaExtra, String> {
+    let (size, entries) = tabla(&mut input)?;
+    let mut extra = FichaExtra::default();
+    if let Some(e) = entries.iter().copied().find(|e| e.ty == *b"TAGS") {
+        if let Ok(bytes) = carga(&mut input, e, size, MAX_TEXT_BLOCK) {
+            extra.tags = Tags::decode(&bytes).map(|t| t.entries).unwrap_or_default();
+        }
+    }
+    if let Some(e) = entries.iter().copied().find(|e| e.ty == *b"LYRC") {
+        if let Ok(bytes) = carga(&mut input, e, size, MAX_TEXT_BLOCK) {
+            if let Ok(l) = Lyrics::decode(&bytes) {
+                extra.lyrics = l.lines.into_iter().map(|line| (line.start_ms, line.text)).collect();
+            }
+        }
+    }
+    extra.has_cover = entries.iter().any(|e| e.ty == *b"PICT" && e.len > 0 && e.len <= MAX_PICTURE);
+    Ok(extra)
+}
+
+/// Portada del `.mmpt2` (bloque PICT), o `None` si no tiene o está dañada.
+pub fn portada<R: Read + Seek>(mut input: R) -> Result<Option<Picture>, String> {
+    let (size, entries) = tabla(&mut input)?;
+    let Some(e) = entries.iter().copied().find(|e| e.ty == *b"PICT") else { return Ok(None) };
+    Ok(carga(&mut input, e, size, MAX_PICTURE).ok().and_then(|b| Picture::decode(&b).ok()).filter(|p| !p.data.is_empty()))
+}
+
+/// Cabecera y tabla de bloques (con sus comprobaciones); devuelve el tamaño del archivo y las entradas.
+fn tabla<R: Read + Seek>(input: &mut R) -> Result<(u64, Vec<Entry>), String> {
+    let size = input.seek(SeekFrom::End(0)).map_err(|e| e.to_string())?;
+    let mut head = [0u8; v2::HEADER_LEN];
+    read_exact_at(input, 0, &mut head)?;
+    let h = v2::read_header(&head).map_err(|e| format!("no es un .mmpt2 válido: {e:?}"))?;
+    if h.count == 0 || h.count > 4096 {
+        return Err("número de bloques fuera de rango".into());
+    }
+    let table_len = h.count as u64 * v2::ENTRY_LEN as u64;
+    if h.table_off.checked_add(table_len).is_none_or(|end| end > size) {
+        return Err("tabla fuera del archivo".into());
+    }
+    let mut table = vec![0u8; table_len as usize];
+    read_exact_at(input, h.table_off, &mut table)?;
+    let entries = v2::read_table(&table, h.count).map_err(|e| format!("tabla: {e:?}"))?;
+    Ok((size, entries))
+}
+
+/// Carga entera de un bloque pequeño, comprobada contra su CRC.
+fn carga<R: Read + Seek>(input: &mut R, e: Entry, size: u64, max: u64) -> Result<Vec<u8>, String> {
+    if e.len > max {
+        return Err("bloque demasiado grande".into());
+    }
+    let (start, end) = payload_range(input, e, size, &e.ty)?;
+    let mut bytes = vec![0u8; (end - start) as usize];
+    read_exact_at(input, start, &mut bytes)?;
+    if v2::crc32(&bytes) != e.crc {
+        return Err("bloque dañado (CRC)".into());
+    }
+    Ok(bytes)
 }
 
 pub struct Mmpt2Reader<R> {
@@ -46,22 +125,7 @@ pub struct Mmpt2Reader<R> {
 impl<R: Read + Seek> Mmpt2Reader<R> {
     /// Abre el archivo leyendo solo cabecera, tabla, cabecera GSBI y el bloque SEEK.
     pub fn open(mut input: R) -> Result<Self, String> {
-        let size = input.seek(SeekFrom::End(0)).map_err(|e| e.to_string())?;
-        input.seek(SeekFrom::Start(0)).map_err(|e| e.to_string())?;
-
-        let mut head = [0u8; v2::HEADER_LEN];
-        read_exact_at(&mut input, 0, &mut head)?;
-        let h = v2::read_header(&head).map_err(|e| format!("no es un .mmpt2 válido: {e:?}"))?;
-        if h.count == 0 || h.count > 4096 {
-            return Err("número de bloques fuera de rango".into());
-        }
-        let table_len = h.count as u64 * v2::ENTRY_LEN as u64;
-        if h.table_off.checked_add(table_len).is_none_or(|end| end > size) {
-            return Err("tabla fuera del archivo".into());
-        }
-        let mut table = vec![0u8; table_len as usize];
-        read_exact_at(&mut input, h.table_off, &mut table)?;
-        let entries = v2::read_table(&table, h.count).map_err(|e| format!("tabla: {e:?}"))?;
+        let (size, entries) = tabla(&mut input)?;
 
         let audio = find(&entries, *b"AUDF")?;
         let seek = find(&entries, *b"SEEK")?;
@@ -200,7 +264,7 @@ fn read_head<R: Read + Seek>(input: &mut R, e: Entry, size: u64) -> Result<Metad
         return Err("ficha dañada (CRC)".into());
     }
     let h = Head::decode(&bytes).map_err(|e| format!("HEAD: {e:?}"))?;
-    Ok(Metadatos { title: h.title, artist: h.artist, album: h.album })
+    Ok(Metadatos { title: h.title, artist: h.artist, album: h.album, year: h.year })
 }
 
 /// Lee exactamente `buf.len()` bytes desde `at`; un archivo más corto es error, no pánico.
@@ -234,6 +298,64 @@ mod tests {
             out.extend(bloque);
         }
         out
+    }
+
+    /// `.mmpt2` con portada, letra y etiquetas (lo que escribe el convertidor desde un MP3 etiquetado).
+    fn con_ficha() -> Vec<u8> {
+        use convertidor::mmpt::Ficha;
+        use mmpt_core::meta::lyrc::{Line, Lyrics};
+        let (base, _) = mmpt2(4000, 44100, 2);
+        let ficha = Ficha {
+            titulo: "After Dark".into(),
+            artista: "Mr.Kitty".into(),
+            album: "Time".into(),
+            anio: 2014,
+            etiquetas: vec![("GENRE".into(), "Synthwave".into()), ("FUENTE_LEIDA".into(), "1".into())],
+            portada: Some(Picture { role: 0, mime: "image/jpeg".into(), data: vec![0xFF, 0xD8, 0xFF, 9, 9] }),
+            letras: Some(Lyrics { lang: *b"und", lines: vec![
+                Line { start_ms: 1000, text: "Uno".into(), words: vec![] },
+                Line { start_ms: 2500, text: "Dos".into(), words: vec![] },
+            ] }),
+            ..Ficha::default()
+        };
+        convertidor::mmpt::reescribe_ficha(&base, &ficha).expect("ficha")
+    }
+
+    #[test]
+    fn lee_etiquetas_letra_y_portada_sin_tocar_el_audio() {
+        let data = con_ficha();
+        let r = Mmpt2Reader::open(Cursor::new(data.clone())).unwrap();
+        assert_eq!(r.meta().title, "After Dark");
+        assert_eq!(r.meta().artist, "Mr.Kitty");
+        assert_eq!(r.meta().year, 2014);
+        let extra = ficha_extra(Cursor::new(data.clone())).unwrap();
+        assert!(extra.has_cover);
+        assert!(extra.tags.contains(&("GENRE".to_string(), "Synthwave".to_string())));
+        assert_eq!(extra.lyrics, vec![(1000, "Uno".to_string()), (2500, "Dos".to_string())]);
+        let p = portada(Cursor::new(data)).unwrap().unwrap();
+        assert_eq!(p.mime, "image/jpeg");
+        assert_eq!(p.data, vec![0xFF, 0xD8, 0xFF, 9, 9]);
+    }
+
+    #[test]
+    fn sin_ficha_extra_y_con_bytes_alterados_no_hay_panico() {
+        let (sin, _) = mmpt2(2000, 22050, 1);
+        let extra = ficha_extra(Cursor::new(sin.clone())).unwrap();
+        assert!(!extra.has_cover && extra.lyrics.is_empty());
+        assert!(portada(Cursor::new(sin)).unwrap().is_none());
+        let data = con_ficha();
+        for cut in [0, 10, 31, data.len() / 2, data.len() - 1] {
+            let _ = ficha_extra(Cursor::new(data[..cut].to_vec()));
+            let _ = portada(Cursor::new(data[..cut].to_vec()));
+        }
+        let mut alterado = data.clone();
+        let n = alterado.len();
+        for i in (0..n).step_by(97).chain(n.saturating_sub(400)..n) {
+            alterado[i] ^= 0x5A;
+            let _ = ficha_extra(Cursor::new(alterado.clone()));
+            let _ = portada(Cursor::new(alterado.clone()));
+            alterado[i] ^= 0x5A;
+        }
     }
 
     #[test]

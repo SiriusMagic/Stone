@@ -538,6 +538,7 @@
     <string name="conv_same_folder">El origen y el destino no pueden ser la misma carpeta.</string>
     <string name="conv_progress">Convirtiendo %1$d de %2$d: %3$s</string>
     <string name="conv_done">Listo: %1$d convertidos, %2$d ya estaban, %3$d con error.</string>
+    <plurals name="conv_completed"><item quantity="one">%1$d ya convertida recibió portada y etiquetas del original.</item><item quantity="many">%1$d ya convertidas recibieron portada y etiquetas del original.</item><item quantity="other">%1$d ya convertidas recibieron portada y etiquetas del original.</item></plurals>
     <string name="conv_stopped">Detenido: %1$d convertidos, %2$d ya estaban, %3$d con error. Lo que falta se puede retomar.</string>
     <string name="conv_empty">No hay audio en un formato soportado en la carpeta de origen.</string>
     <string name="conv_no_engine">El motor de Stone no está disponible en este teléfono.</string>

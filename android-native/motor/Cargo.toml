@@ -15,9 +15,9 @@ crate-type = ["rlib", "cdylib"]
 motor-audio = { git = "https://github.com/SiriusMagic/Motor-de-audio", rev = "e48a50a0be2c72905072c867f98fc899bc6feff2", default-features = false }
 symphonia = { version = "0.5.4", default-features = false, features = ["mp3", "aac", "isomp4", "flac", "vorbis", "ogg", "wav", "pcm"] }
 # Convertidor a .mmpt2 (cualquier MP3/AAC/FLAC/OGG/WAV/MP4 de audio → contenedor propio). Solo la biblioteca; sin LAME.
-convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "f4f1d9fdb8a73a696bc2571245e2b2a6f506e990" }
+convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "c40032fbb0e8ec1f54a2564e20c5cea4a7afbba3" }
 # Lector de .mmpt2 por partes (reproducción desde disco) y piezas del contenedor.
-mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "f4f1d9fdb8a73a696bc2571245e2b2a6f506e990" }
+mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "c40032fbb0e8ec1f54a2564e20c5cea4a7afbba3" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
