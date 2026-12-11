@@ -2,6 +2,7 @@
 
 package com.zirakusa.stone.nativeapp.feature.library.video
 
+import com.zirakusa.stone.nativeapp.feature.library.components.SelectionCheck
 import androidx.core.net.toUri
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -207,15 +208,5 @@ fun VideoListRow(song: Song, selected: Boolean = false, play: () -> Unit,
         else if (checked == null) IconButton(onClick = onOptions) {
             Icon(Icons.Default.MoreVert, stringResource(R.string.more_options), tint = Color.White)
         }
-    }
-}
-
-/** Round check used on selected cards. */
-@Composable internal fun SelectionCheck(checked: Boolean, modifier: Modifier = Modifier) {
-    Box(modifier.size(28.dp).clip(androidx.compose.foundation.shape.CircleShape)
-        .background(if (checked) StonePalette.Yellow else Color(0x66000000))
-        .border(2.dp, if (checked) StonePalette.Yellow else Color(0xCCFFFFFF), androidx.compose.foundation.shape.CircleShape),
-        contentAlignment = Alignment.Center) {
-        if (checked) Icon(Icons.Default.Check, null, tint = StonePalette.OnAccent, modifier = Modifier.size(18.dp))
     }
 }
