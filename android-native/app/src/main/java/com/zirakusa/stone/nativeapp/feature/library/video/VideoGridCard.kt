@@ -2,16 +2,13 @@
 
 package com.zirakusa.stone.nativeapp.feature.library.video
 
-import com.zirakusa.stone.nativeapp.feature.library.components.SelectionCheck
+import com.zirakusa.stone.nativeapp.feature.library.components.SelectableCard
 import androidx.core.net.toUri
 import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.Icon
@@ -21,7 +18,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -38,8 +34,6 @@ import com.zirakusa.stone.nativeapp.ui.components.StoneGlyph
 import com.zirakusa.stone.nativeapp.ui.components.StoneIcon
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.feature.library.components.EditTagsButton
-
-private val VideoShape = RoundedCornerShape(16.dp)
 
 @Composable
 private fun rememberVideoFrame(song: Song): ArtworkLoader.VideoFrame {
@@ -85,11 +79,7 @@ internal fun VideoThumbnail(song: Song, selected: Boolean, modifier: Modifier = 
     showPlay: Boolean = true, onOptions: (() -> Unit)? = null, fill: Boolean = false,
     checked: Boolean? = null) {
     val frame = rememberVideoFrame(song)
-    Box(modifier.clip(VideoShape).background(Color(0xFF17161D)).border(
-        if (selected) 2.dp else 0.dp,
-        if (selected) StonePalette.Yellow else Color.Transparent,
-        VideoShape
-    )) {
+    SelectableCard(checked, 16.dp, selected, modifier, background = Color(0xFF17161D)) {
         frame.bitmap?.let { bitmap ->
             Image(
                 bitmap.asImageBitmap(),
@@ -117,8 +107,7 @@ internal fun VideoThumbnail(song: Song, selected: Boolean, modifier: Modifier = 
                 Icon(Icons.Default.MoreVert, stringResource(R.string.more_options), tint = Color.White)
             }
         }
-        if (checked != null) SelectionCheck(checked, Modifier.align(Alignment.TopStart).padding(8.dp))
-        else qualityLabel(frame)?.let { quality ->
+        if (checked == null) qualityLabel(frame)?.let { quality ->
             Surface(
                 Modifier.align(Alignment.TopStart).padding(7.dp),
                 shape = RoundedCornerShape(6.dp),

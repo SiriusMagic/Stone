@@ -1,3 +1,12 @@
+# Stone Kotlin 1.8.19
+
+- **Nuevo check de selección.** Al marcar una canción o un video en la cuadrícula, la esquina de la tarjeta se curva
+  hacia dentro alrededor del check y el borde amarillo sigue esa curva. Ya no hay un arco suelto alrededor del círculo.
+  Sin marcar, la tarjeta tiene sus cuatro esquinas redondas y el círculo vacío en el mismo sitio. Las miniaturas
+  pequeñas de la vista de lista conservan las esquinas redondas, porque el hueco no cabe.
+- Sin herramienta MCP: es solo dibujo.
+- Pruebas: 179 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.18
 
 - **Stone usa solo su propio motor.** Reproduce únicamente `.mmpt2` (audio) y `.mmpt5` (video), con el motor de Stone.

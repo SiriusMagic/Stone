@@ -128,11 +128,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaylistLibrary.kt` (117)
 - `QuickToolsSheet.kt` (87) The header's wave button:
 - `RecentlyDeletedSheet.kt` (172) Trash:
-- `SelectionBadge.kt` (50) Selection mark on a card:
-- `SongGridCard.kt` (41) Song card of the "Grande" layout:
+- `SelectionBadge.kt` (105) Medidas del check de selección:
+- `SongGridCard.kt` (34) Song card of the "Grande" layout:
 
 ## app/feature/library/video
-- `VideoGridCard.kt` (213)
+- `VideoGridCard.kt` (202)
 - `VideoLibraryContent.kt` (129)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
