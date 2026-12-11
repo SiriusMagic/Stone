@@ -222,8 +222,7 @@ import kotlinx.coroutines.delay
         immersiveEnabled = immersiveEnabled,
         onImmersiveEnabledChange = onImmersiveEnabledChange,
         shakeToReport = shakeToReport,
-        onShakeToReportChange = onShakeToReportChange,
-        audioDurationMs = remember(state.songs) { state.songs.sumOf { if (it.isVideo) 0L else it.durationMs } })
+        onShakeToReportChange = onShakeToReportChange)
     if (quickToolsOpen) QuickToolsSheet(headerTools, highlightedQuickActionIds, dispatchQuickAction) {
         quickToolsOpen = false
     }

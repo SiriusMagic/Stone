@@ -104,6 +104,11 @@ class StoneSettingsStore(context: Context) {
     /** Huella de la biblioteca en la última conversión completa (`MotorSync.signature`). */
     fun motorSignature() = db.setting("motorSignature", "")
     fun setMotorSignature(value: String) = db.setSetting("motorSignature", value)
+    /** Ajustes › Convertidor: carpeta de origen y de destino (`content://` de árbol SAF), o vacío. */
+    fun convertSource() = db.setting("convertSource", "")
+    fun setConvertSource(uri: String) = db.setSetting("convertSource", uri)
+    fun convertDestination() = db.setting("convertDestination", "")
+    fun setConvertDestination(uri: String) = db.setSetting("convertDestination", uri)
     /** Fuente que el motor está convirtiendo ahora (`MotorSkips`); vacío si terminó bien. */
     fun motorInProgress() = db.setting("motorInProgress", "")
     fun setMotorInProgress(source: String) = db.setSetting("motorInProgress", source)

@@ -31,6 +31,8 @@ object MotorNative {
     @JvmStatic external fun catalogPut(handle: Long, source: String, file: String, cover: String, info: String): Int
     /** Devuelve `{"ok":true,"info":{…}}` o `{"ok":false,"error":"…","cancelled":bool}`. */
     @JvmStatic external fun convert(inFd: Int, extension: String, outFd: Int, quality: Int, listener: Listener): String
+    /** Convierte cualquier audio soportado de [inFd] a `.mmpt2` en [outFd] (sin recomprimir). JSON `{"ok":true,…}` o `{"ok":false,"error"}`. */
+    @JvmStatic external fun mmpt2Convert(inFd: Int, extension: String, outFd: Int, title: String): String
     /** Canciones guardadas con más calidad que [quality]: JSON `[{"source","file","duration_ms"}]`. */
     @JvmStatic external fun catalogCompressible(handle: Long, quality: Int): String
     /** Anota la nueva calidad de una canción recomprimida; `false` si no está en el índice. */

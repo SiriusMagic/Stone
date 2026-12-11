@@ -563,28 +563,7 @@
     <string name="motor_compressing_count">Compressione %1$d di %2$d</string>
     <string name="motor_pause">Pausa</string>
     <string name="motor_indexing">Indicizzazione…</string>
-    <string name="motor_loading_title">La tua musica passa nel motore</string>
-    <string name="motor_keep_using">Continua a usare Stone</string>
-    <string name="motor_done_title">La tua musica è nel motore!</string>
-    <string name="motor_failed_title">La conversione si è fermata</string>
-    <string name="motor_done_summary">Convertiti: %1$d · Con problemi: %2$d</string>
-    <string name="motor_done_button">Fatto</string>
-    <string name="motor_setup_title">Scegli dove vivrà la tua musica</string>
-    <string name="motor_setup_hint">Stone salverà i tuoi brani nel suo formato (.mpt4) nella cartella che scegli, prima alla massima qualità (Cinema) e poi il motore li comprime alla qualità scelta. I file originali non vengono toccati.</string>
     <string name="motor_pick_folder">Scegli la cartella di destinazione</string>
-    <string name="motor_start">Inizia</string>
-    <string name="motor_quality_cinema">Cinema</string>
-    <string name="motor_quality_cinema_hint">Senza perdita: identico all’originale</string>
-    <string name="motor_quality_balanced">Bilanciata</string>
-    <string name="motor_quality_balanced_hint">Occupa meno e quasi non si nota</string>
-    <string name="motor_quality_eco">Eco</string>
-    <string name="motor_quality_eco_hint">Mono: la più leggera e parsimoniosa</string>
-    <string name="motor_settings_hint">Qui vive la tua musica convertita dal motore di Stone. I nuovi brani si convertono all’apertura.</string>
-    <string name="motor_no_folder">Non scelta</string>
-    <string name="motor_change_folder">Cambia cartella</string>
-    <string name="motor_quality">Qualità</string>
-    <string name="motor_quality_change_hint">Tutto viene salvato prima in Cinema; il motore comprime ciò che è già convertito alla qualità scelta. Aumentare la qualità riguarda solo i brani nuovi.</string>
-    <string name="motor_convert_pending">Converti ciò che manca</string>
     <string name="motor_status_working">Conversione %1$d di %2$d · %3$d %%</string>
     <string name="motor_status_compressing">Compressione %1$d di %2$d · %3$d %%</string>
     <string name="motor_status_stalled">Nessun avanzamento da %1$d s: potrebbe essere un brano molto lungo. Se resta così, metti in pausa e continua.</string>
@@ -598,15 +577,6 @@
     <string name="motor_problems_title">Brani con problemi</string>
     <string name="motor_error_reason">Motivo: %1$s</string>
     <string name="motor_error_unknown">Motivo sconosciuto</string>
-    <string name="motor_load_music">Carica la musica dalla cartella</string>
-    <string name="motor_loading_music">Caricamento…</string>
-    <string name="motor_load_hint">Aggiunge alla libreria ciò che è già convertito (.mpt4) per ascoltarlo con il motore, anche senza l’originale.</string>
-    <string name="motor_load_empty">Questa cartella non ha ancora musica convertita. Tocca «Converti ciò che manca».</string>
-    <plurals name="motor_loaded">
-        <item quantity="one">%1$d brano pronto nella libreria, dalla cartella (%2$d c’erano già con l’originale).</item>
-        <item quantity="many">%1$d brani pronti nella libreria, dalla cartella (%2$d c’erano già con l’originale).</item>
-        <item quantity="other">%1$d brani pronti nella libreria, dalla cartella (%2$d c’erano già con l’originale).</item>
-    </plurals>
     <string name="motor_status_empty">Niente da convertire</string>
     <string name="motor_empty_no_music">Non ci sono ancora brani nella libreria. Scansiona una cartella o il dispositivo e riprova.</string>
     <plurals name="motor_empty_unsupported">
@@ -630,4 +600,21 @@
         <item>Scaldiamo le casse…</item>
         <item>Lucidiamo ogni nota…</item>
     </string-array>
+    <string name="conv_menu">Convertitore audio</string>
+    <string name="conv_hint">Converte la tua musica nel formato proprio di Stone, .mmpt2. Scegli la cartella di origine e quella di destinazione; gli originali non vengono toccati né ricompressi.</string>
+    <string name="conv_formats">Accetta MP3, M4A/MP4 (audio), AAC, FLAC, OGG e WAV.</string>
+    <string name="conv_source">Cartella di origine</string>
+    <string name="conv_destination">Cartella di destinazione</string>
+    <string name="conv_no_folder">Non scelta</string>
+    <string name="conv_pick">Scegli cartella</string>
+    <string name="conv_change">Cambia</string>
+    <string name="conv_start">Avvia conversione</string>
+    <string name="conv_stop">Ferma</string>
+    <string name="conv_same_folder">Origine e destinazione non possono essere la stessa cartella.</string>
+    <string name="conv_progress">Conversione %1$d di %2$d: %3$s</string>
+    <string name="conv_done">Fatto: %1$d convertiti, %2$d già presenti, %3$d con errori.</string>
+    <string name="conv_stopped">Fermato: %1$d convertiti, %2$d già presenti, %3$d con errori. Il resto si può riprendere.</string>
+    <string name="conv_empty">Nella cartella di origine non c\'è audio in un formato supportato.</string>
+    <string name="conv_no_engine">Il motore di Stone non è disponibile su questo telefono.</string>
+    <string name="conv_no_access">Stone non può leggere la cartella di origine o scrivere in quella di destinazione.</string>
 </resources>

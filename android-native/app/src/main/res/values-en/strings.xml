@@ -465,28 +465,7 @@
     <string name="motor_compressing_count">Compressing %1$d of %2$d</string>
     <string name="motor_pause">Pause</string>
     <string name="motor_indexing">Indexing…</string>
-    <string name="motor_loading_title">Running your music through the engine</string>
-    <string name="motor_keep_using">Keep using Stone</string>
-    <string name="motor_done_title">Your music is in the engine!</string>
-    <string name="motor_failed_title">The conversion stopped</string>
-    <string name="motor_done_summary">Converted: %1$d · With problems: %2$d</string>
-    <string name="motor_done_button">Done</string>
-    <string name="motor_setup_title">Choose where your music will live</string>
-    <string name="motor_setup_hint">Stone will store your songs in its own format (.mpt4) in the folder you choose, first at the highest quality (Cinema), and then the engine compresses them to the quality you pick. Your original files are never touched.</string>
     <string name="motor_pick_folder">Choose destination folder</string>
-    <string name="motor_start">Start</string>
-    <string name="motor_quality_cinema">Cinema</string>
-    <string name="motor_quality_cinema_hint">Lossless: sounds exactly like the original</string>
-    <string name="motor_quality_balanced">Balanced</string>
-    <string name="motor_quality_balanced_hint">Smaller and hard to tell apart</string>
-    <string name="motor_quality_eco">Eco</string>
-    <string name="motor_quality_eco_hint">Mono: the smallest and lightest</string>
-    <string name="motor_settings_hint">Your music converted by Stone\'s engine lives here. New songs are converted when you open the app.</string>
-    <string name="motor_no_folder">Not chosen</string>
-    <string name="motor_change_folder">Change folder</string>
-    <string name="motor_quality">Quality</string>
-    <string name="motor_quality_change_hint">Everything is stored in Cinema first; the engine compresses what is already converted to the chosen quality. Raising the quality only affects new songs.</string>
-    <string name="motor_convert_pending">Convert what\'s missing</string>
     <string name="motor_status_working">Converting %1$d of %2$d · %3$d %%</string>
     <string name="motor_status_compressing">Compressing %1$d of %2$d · %3$d %%</string>
     <string name="motor_status_stalled">No progress for %1$d s: it may be a very long song. If it stays like this, pause and continue.</string>
@@ -500,14 +479,6 @@
     <string name="motor_problems_title">Songs with problems</string>
     <string name="motor_error_reason">Reason: %1$s</string>
     <string name="motor_error_unknown">Unknown reason</string>
-    <string name="motor_load_music">Load music from the folder</string>
-    <string name="motor_loading_music">Loading…</string>
-    <string name="motor_load_hint">Adds what is already converted (.mpt4) to your library to play it with the engine, even if the original is gone.</string>
-    <string name="motor_load_empty">This folder has no converted music yet. Tap “Convert what is missing”.</string>
-    <plurals name="motor_loaded">
-        <item quantity="one">%1$d song ready in your library, from the folder (%2$d were already there by their original).</item>
-        <item quantity="other">%1$d songs ready in your library, from the folder (%2$d were already there by their original).</item>
-    </plurals>
     <string name="motor_status_empty">Nothing to convert</string>
     <string name="motor_empty_no_music">There are no songs in the library yet. Scan a folder or the device and try again.</string>
     <plurals name="motor_empty_unsupported">
@@ -529,4 +500,21 @@
         <item>Warming up the speakers…</item>
         <item>Polishing every note…</item>
     </string-array>
+    <string name="conv_menu">Audio converter</string>
+    <string name="conv_hint">Converts your music to Stone\'s own format, .mmpt2. Choose the source and destination folders; the originals are not touched or recompressed.</string>
+    <string name="conv_formats">Accepts MP3, M4A/MP4 (audio), AAC, FLAC, OGG and WAV.</string>
+    <string name="conv_source">Source folder</string>
+    <string name="conv_destination">Destination folder</string>
+    <string name="conv_no_folder">Not chosen</string>
+    <string name="conv_pick">Choose folder</string>
+    <string name="conv_change">Change</string>
+    <string name="conv_start">Start conversion</string>
+    <string name="conv_stop">Stop</string>
+    <string name="conv_same_folder">The source and destination cannot be the same folder.</string>
+    <string name="conv_progress">Converting %1$d of %2$d: %3$s</string>
+    <string name="conv_done">Done. Converted: %1$d, already there: %2$d, errors: %3$d.</string>
+    <string name="conv_stopped">Stopped. Converted: %1$d, already there: %2$d, errors: %3$d. The rest can be resumed.</string>
+    <string name="conv_empty">No audio in a supported format in the source folder.</string>
+    <string name="conv_no_engine">Stone\'s engine is not available on this phone.</string>
+    <string name="conv_no_access">Stone cannot read the source folder or write to the destination folder.</string>
 </resources>

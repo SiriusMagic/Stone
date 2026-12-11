@@ -60,9 +60,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
     immersiveEnabled: Boolean = true,
     onImmersiveEnabledChange: (Boolean) -> Unit = {},
     shakeToReport: Boolean = true,
-    onShakeToReportChange: (Boolean) -> Unit = {},
-    /** Duración total de la música, para calcular cuánto ocupará en el motor. */
-    audioDurationMs: Long = 0) {
+    onShakeToReportChange: (Boolean) -> Unit = {}) {
     var settingsQuery by rememberSaveable { mutableStateOf("") }
     // In a sub-page the back gesture returns to the settings menu; on the menu it closes the sheet.
     ModalBottomSheet(onDismissRequest = { if (page != null) onPage(if (page in legalPages) "about" else null) else onClose() },
@@ -97,9 +95,9 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                     SettingsMenuSection(R.string.settings_section_library, listOf(
                         SettingsMenuItem(Icons.Default.TravelExplore, stringResource(R.string.device_scan), "",
                             "biblioteca escanear automáticamente dispositivo permiso archivos música buscar", { onPage("library-scan") }),
-                        SettingsMenuItem(Icons.Default.FolderSpecial, stringResource(R.string.motor_folder),
-                            store?.motorFolder()?.takeIf { it.isNotEmpty() }?.let { com.zirakusa.stone.nativeapp.feature.motor.folderLabel(it) }.orEmpty(),
-                            "biblioteca carpeta destino motor convertir conversión mpt4 calidad cine eco rust", { onPage("motor") }),
+                        SettingsMenuItem(Icons.Default.FolderSpecial, stringResource(R.string.conv_menu),
+                            store?.convertDestination()?.takeIf { it.isNotEmpty() }?.let { com.zirakusa.stone.nativeapp.feature.motor.folderLabel(it) }.orEmpty(),
+                            "convertidor convertir conversión mmpt2 mp3 mp4 flac ogg wav carpeta origen destino audio formato", { onPage("motor") }),
                         SettingsMenuItem(Icons.Default.Delete, stringResource(R.string.recently_deleted), "",
                             "biblioteca papelera eliminados restaurar", { onClose(); onLibrarySheet("deleted") })
                     )),
@@ -173,7 +171,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                         SettingsChoiceText(item.label, language == item.code) { onLanguage(item.code) }
                     }
                     "library-scan" -> LibraryScanSettings(store)
-                    "motor" -> com.zirakusa.stone.nativeapp.feature.motor.MotorSettings(store, audioDurationMs)
+                    "motor" -> com.zirakusa.stone.nativeapp.feature.motor.MotorSettings(store)
                     // Temas y personalización: preview and three tabs; the theme lives in "Apariencia".
                     "custom", "theme" -> LookSettings(store, theme, onTheme)
                     "notifications" -> NotificationSettings(store)

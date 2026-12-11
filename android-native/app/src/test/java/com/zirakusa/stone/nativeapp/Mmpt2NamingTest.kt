@@ -1,0 +1,51 @@
+package com.zirakusa.stone.nativeapp
+
+import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Naming
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class Mmpt2NamingTest {
+    @Test fun acepta_los_formatos_del_convertidor_sin_importar_mayusculas() {
+        listOf("a.mp3", "b.M4A", "c.mp4", "d.aac", "e.flac", "f.ogg", "g.oga", "h.WAV").forEach {
+            assertTrue(it, Mmpt2Naming.isSource(it))
+        }
+    }
+
+    @Test fun ignora_lo_que_no_es_audio_y_lo_ya_convertido() {
+        listOf("foto.jpg", "nota.txt", "cancion.mmpt2", "cancion.mpt4", "sin_extension", ".oculto").forEach {
+            assertFalse(it, Mmpt2Naming.isSource(it))
+        }
+    }
+
+    @Test fun el_titulo_es_el_nombre_sin_la_ultima_extension() {
+        assertEquals("Canción", Mmpt2Naming.titleOf("Canción.mp3"))
+        assertEquals("disco.final", Mmpt2Naming.titleOf("disco.final.flac"))
+    }
+
+    @Test fun cada_original_sale_con_su_nombre_mmpt2() {
+        val jobs = Mmpt2Naming.plan(listOf("a.mp3", "b.flac"), emptySet())
+        assertEquals(listOf("a.mmpt2", "b.mmpt2"), jobs.map { it.output })
+        assertTrue(jobs.none { it.skip })
+    }
+
+    @Test fun dos_originales_con_el_mismo_nombre_no_se_pisan() {
+        val jobs = Mmpt2Naming.plan(listOf("a.mp3", "a.m4a", "a.wav"), emptySet())
+        assertEquals(listOf("a.mmpt2", "a (2).mmpt2", "a (3).mmpt2"), jobs.map { it.output })
+    }
+
+    @Test fun lo_que_ya_existe_en_destino_se_salta_y_nunca_se_sobrescribe() {
+        val jobs = Mmpt2Naming.plan(listOf("a.mp3", "b.mp3"), setOf("a.mmpt2"))
+        assertTrue(jobs[0].skip)
+        assertFalse(jobs[1].skip)
+    }
+
+    @Test fun en_una_repeticion_cada_original_encuentra_su_salida_anterior() {
+        // Primera pasada: a.mp3 → a.mmpt2, a.m4a → a (2).mmpt2. Segunda pasada con ambas ya en destino.
+        val existing = setOf("a.mmpt2", "a (2).mmpt2")
+        val jobs = Mmpt2Naming.plan(listOf("a.mp3", "a.m4a"), existing)
+        assertTrue(jobs.all { it.skip })
+        assertEquals(listOf("a.mmpt2", "a (2).mmpt2"), jobs.map { it.output })
+    }
+}

@@ -148,6 +148,34 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_conve
     to_java(&mut env, &json)
 }
 
+/// Convierte cualquier audio soportado de `inFd` a `.mmpt2` en `outFd`, sin recomprimir (el perfil se aplica al reproducir).
+/// Devuelve `{"ok":true}` o `{"ok":false,"error":"…"}`. Los descriptores pasan a Rust y se cierran aquí.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Convert(
+    mut env: JNIEnv, _: JClass, in_fd: jint, extension: JString, out_fd: jint, title: JString,
+) -> jstring {
+    let extension = from_java(&mut env, &extension);
+    let title = from_java(&mut env, &title);
+    let (Some(mut input), Some(mut output)) = (file(in_fd), file(out_fd)) else {
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
+    };
+    let json = crate::guard(r#"{"ok":false,"error":"el archivo está dañado"}"#.to_string(), || {
+        use std::io::{Read, Write};
+        let mut data = Vec::new();
+        if let Err(e) = input.read_to_end(&mut data) {
+            return serde_json::json!({ "ok": false, "error": format!("no se pudo leer: {e}") }).to_string();
+        }
+        match convertidor::a_mmpt2(&data, &extension, &title) {
+            Ok(bytes) => match output.write_all(&bytes).and_then(|_| output.flush()) {
+                Ok(()) => serde_json::json!({ "ok": true, "bytes": bytes.len() }).to_string(),
+                Err(e) => serde_json::json!({ "ok": false, "error": format!("no se pudo escribir: {e}") }).to_string(),
+            },
+            Err(e) => serde_json::json!({ "ok": false, "error": e }).to_string(),
+        }
+    });
+    to_java(&mut env, &json)
+}
+
 /// Canciones del índice con más calidad que `quality`: JSON `[{"source":"…","file":"…","duration_ms":…}]`.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogCompressible(
