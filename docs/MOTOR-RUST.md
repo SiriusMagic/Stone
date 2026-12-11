@@ -1,5 +1,33 @@
 # Motor Rust: Stone sin Media3
 
+## Estado actual (1.8.18): solo formatos propios
+
+- **Stone reproduce solo `.mmpt2` (audio) y `.mmpt5` (video)**, con su propio motor (`android-native/motor`). No abre
+  ni reproduce MP3, M4A, FLAC, MP4… y no usa decodificadores del teléfono para reproducir.
+- **Dependencias:** `mmpt-core` (contenedor MMPT v2, códec de audio GSBI, códec de video propio GSBV, sin dependencias)
+  y `convertidor` (el único que lee formatos ajenos), ambos de
+  [motor-de-audio](https://github.com/SiriusMagic/motor-de-audio) en el commit `98273c4`. Ya no se usa `motor-audio`
+  (`e48a50a`) ni `.mpt4`.
+- **Módulos:** `mmpt2.rs` (audio por partes desde disco; también lee el sonido de un `.mmpt5`), `mmpt5.rs` (video GSBV
+  por partes, a RGBA; fotograma de vista previa), `video.rs` (Android: un hilo pinta cada cuadro en la superficie
+  cuando el sonido llega a su instante, `Engine::clock_us`), `ficha.rs` (editar título, artista, álbum, género,
+  portada y letra de un `.mmpt2` sin tocar el audio), `convertir.rs` (trabajo sucio: MP4 → `.mmpt5`; tono WAV),
+  `player.rs`, `dsp.rs`, `anc.rs`, `jni.rs`.
+- **Convertir video (Ajustes › Convertidor):** el lector MP4 del convertidor saca las muestras; `AMediaCodec` las
+  decodifica **una sola vez** a un `AImageReader` (YUV 4:2:0); la imagen se endereza, se reduce a 1280 px de lado
+  mayor y se codifica con GSBV (qp 26, cuadro clave cada 2 s). El sonido lo decodifica el convertidor y va como en
+  `.mmpt2` (silencio si el video no tenía). Un MP4 sin imagen sale como `.mmpt2`.
+- **Kotlin:** `MotorNative` (puente), `MotorLibrary` (abre solo `.mmpt2`/`.mmpt5`), `MotorPlayer`, `MotorVideo`,
+  `Mmpt2Converter` (audio y video, con avance y cancelación), `AudioTagEditor` (solo `.mmpt2`, vía `mmpt2Retag`),
+  `ArtworkLoader` (portada y fotogramas desde el motor).
+- **Límites:** el codificador de video es de un hilo y de calidad fija; el sonido de un video largo se convierte en
+  memoria; MKV/WebM no se convierten aún; la ficha de un `.mmpt5` no se reescribe (los cambios se guardan en Stone).
+
+## Historia (antes de 1.8.18)
+
+Lo que sigue describe el camino hasta aquí; parte ya no aplica (`.mpt4`, symphonia en el reproductor, MP4 por
+hardware al reproducir).
+
 Objetivo: el núcleo de Stone en Rust (sin recolector de basura), Media3 fuera para siempre y Kotlin solo para pantallas
 y un puente fino (JNI). La música se convierte una vez al formato propio del motor (`.mpt4`) en una carpeta de destino
 que elige la persona.

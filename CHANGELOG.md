@@ -1,3 +1,26 @@
+# Stone Kotlin 1.8.18
+
+- **Stone usa solo su propio motor.** Reproduce únicamente `.mmpt2` (audio) y `.mmpt5` (video), con el motor de Stone.
+  Ya no abre MP3, M4A, FLAC ni MP4 para sonar, ni usa los decodificadores del teléfono para reproducir. Un archivo de
+  otro formato muestra «conviértelo primero».
+- **Videos `.mmpt5` con el códec de video propio.** Ajustes › Convertidor convierte los videos MP4, MOV, M4V y 3GP a
+  `.mmpt5`: la imagen se codifica con el códec propio de Stone (GSBV) y el sonido como en `.mmpt2`. La barra avanza
+  dentro de cada video (tarda unos minutos por video) y «Detener» corta el que está en curso. Un MP4 sin imagen sale
+  como `.mmpt2`. Los MP4 que antes salieron solo como `.mmpt2` reciben ahora también su `.mmpt5`.
+- **El motor pinta los videos `.mmpt5`** al compás del sonido, y saca de ellos las miniaturas de la cola y de la barra
+  de avance. La biblioteca lee del `.mmpt5` su título, duración y portada.
+- **Editar etiquetas, portada y letra solo en `.mmpt2`.** Las escribe el motor dentro del `.mmpt2` sin tocar el audio.
+  Los cambios de un video `.mmpt5` se guardan en Stone. Stone ya no escribe etiquetas en MP3, FLAC ni M4A.
+- **Tono de llamada desde un `.mmpt2`:** el motor saca los 30 s elegidos en WAV, que es lo que Android sabe sonar.
+- **El convertidor es lo único que lee otros formatos** (MP3, M4A, AAC, FLAC, OGG, WAV y videos MP4). Para convertir
+  video usa una vez el decodificador del teléfono; para reproducir, nunca.
+- Sin herramienta MCP nueva: editar fichas ya sale por `metadata_update` y `metadata_set_lyrics` (sus descripciones
+  dicen ahora que el archivo solo se escribe en `.mmpt2`). Convertir videos no tiene herramienta: es un trabajo largo
+  que la persona empieza en el teléfono, con carpetas que elige en el selector de Android.
+- Sin verificar en un teléfono real: la conversión de video (decodificador del teléfono), la imagen del video en
+  pantalla y el tono de llamada.
+- Pruebas: 176 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.17
 
 - **Portada, letra y etiquetas dentro del `.mmpt2`.** Al convertir un MP3, M4A, OGG o FLAC, el convertidor guarda su

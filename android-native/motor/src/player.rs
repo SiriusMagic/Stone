@@ -7,13 +7,10 @@
 //! - Kotlin pregunta el estado con [`Engine::snapshot`] (posición, canción, si terminó).
 
 use std::collections::VecDeque;
-use std::fs::File;
 use std::sync::atomic::{AtomicBool, AtomicI64, Ordering};
 use std::sync::{Arc, Condvar, Mutex};
 
-use crate::convert::Mpt4Reader;
 use crate::dsp::Effects;
-use crate::source::Opened;
 
 /// Segundos de sonido que se mantienen decodificados por delante.
 const AHEAD_SECONDS: usize = 2;
@@ -29,56 +26,6 @@ pub trait Pcm: Send {
     fn next(&mut self) -> Option<Vec<i16>>;
     /// Salta a `ms`; devuelve el instante real.
     fn seek(&mut self, ms: u64) -> u64;
-}
-
-impl Pcm for Mpt4Reader<File> {
-    fn sample_rate(&self) -> u32 { self.header.sample_rate }
-    fn channels(&self) -> u8 { self.header.channels }
-    fn duration_ms(&self) -> u64 { Mpt4Reader::duration_ms(self) }
-    fn next(&mut self) -> Option<Vec<i16>> { crate::guard(None, || self.next_block().ok().flatten()) }
-    fn seek(&mut self, ms: u64) -> u64 { crate::guard(0, || self.seek_ms(ms)) }
-}
-
-/// Un original aún sin convertir (MP3, FLAC…), leído con symphonia.
-pub struct Original(pub Opened);
-
-impl Pcm for Original {
-    fn sample_rate(&self) -> u32 { self.0.sample_rate }
-    fn channels(&self) -> u8 { self.0.channels }
-    fn duration_ms(&self) -> u64 { self.0.duration_ms.unwrap_or(0) }
-    // Un fallo dentro de symphonia (archivo dañado) termina la canción en vez de cerrar Stone.
-    fn next(&mut self) -> Option<Vec<i16>> { crate::guard(None, || self.0.next_chunk().ok().flatten().map(|c| c.to_vec())) }
-    fn seek(&mut self, ms: u64) -> u64 { crate::guard(0, || self.0.seek_ms(ms).unwrap_or(0)) }
-}
-
-/// Silencio de una duración dada: el reloj de un video sin sonido.
-pub struct Silence {
-    rate: u32,
-    total: u64,
-    pos: u64,
-}
-
-impl Silence {
-    pub fn new(duration_ms: u64) -> Silence {
-        let rate = 48_000;
-        Silence { rate, total: duration_ms * rate as u64 / 1000, pos: 0 }
-    }
-}
-
-impl Pcm for Silence {
-    fn sample_rate(&self) -> u32 { self.rate }
-    fn channels(&self) -> u8 { 2 }
-    fn duration_ms(&self) -> u64 { self.total * 1000 / self.rate as u64 }
-    fn next(&mut self) -> Option<Vec<i16>> {
-        let n = 4096.min(self.total - self.pos);
-        if n == 0 { return None; }
-        self.pos += n;
-        Some(vec![0; n as usize * 2])
-    }
-    fn seek(&mut self, ms: u64) -> u64 {
-        self.pos = (ms * self.rate as u64 / 1000).min(self.total);
-        self.pos * 1000 / self.rate as u64
-    }
 }
 
 /// Lo que Kotlin necesita saber del reproductor.
@@ -621,14 +568,12 @@ mod tests {
     }
 
     #[test]
-    fn plays_a_real_mpt4_file() {
-        use crate::convert::{convert, tests::wav};
-        let (file, pcm) = wav(8000, 8000, 2);
-        let mut bytes = Vec::new();
-        convert(std::io::Cursor::new(file), "wav", &mut bytes, 0, &mut None, |_| true).unwrap();
-        let path = std::env::temp_dir().join(format!("stone-motor-{}.mpt4", std::process::id()));
-        std::fs::write(&path, &bytes).unwrap();
-        let reader = Mpt4Reader::open(File::open(&path).unwrap()).unwrap();
+    fn plays_a_real_mmpt2_file() {
+        let (rate, frames) = (8000u32, 8000usize);
+        let samples: Vec<i32> = (0..frames * 2).map(|i| ((i as i32 * 37) % 20_000) - 10_000).collect();
+        let pcm = mmpt_core::gosbi::Pcm { sample_rate: rate, channels: 2, bits: 16, samples: samples.clone() };
+        let bytes = convertidor::mmpt::write_mmpt2(&pcm, &convertidor::mmpt::Ficha::default()).unwrap();
+        let reader = crate::mmpt2::Mmpt2Reader::open(std::io::Cursor::new(bytes)).unwrap();
         let e = Engine::new();
         assert_eq!(e.load(1, Box::new(reader), 0), (8000, 2));
         e.set_volume(1.0);
@@ -636,9 +581,9 @@ mod tests {
         fill(&e);
         let mut out = vec![0; 8000 * 2];
         e.render(&mut out);
-        std::fs::remove_file(&path).ok();
         // Tras el fundido de entrada, cada muestra es la del original.
-        assert_eq!(&out[2 * 300..2 * 400], &pcm[2 * 300..2 * 400]);
+        let original: Vec<i16> = samples.iter().map(|&s| s as i16).collect();
+        assert_eq!(&out[2 * 300..2 * 400], &original[2 * 300..2 * 400]);
         play_frames(&e, 1); // la salida vuelve a pedir y ve que no queda nada
         assert!(e.snapshot().ended);
     }
@@ -659,15 +604,5 @@ mod tests {
         e.set_latency_us(200_000);
         let later = e.clock_us(4).unwrap();
         assert!(later < heard, "con retraso de salida, el video espera a que se oiga");
-    }
-
-    #[test]
-    fn silence_is_a_clock_for_videos_without_sound() {
-        let mut s = Silence::new(1000);
-        assert_eq!((s.sample_rate(), s.channels(), s.duration_ms()), (48_000, 2, 1000));
-        let mut frames = 0;
-        while let Some(c) = s.next() { assert!(c.iter().all(|x| *x == 0)); frames += c.len() / 2; }
-        assert_eq!(frames, 48_000);
-        assert_eq!(s.seek(500), 500);
     }
 }

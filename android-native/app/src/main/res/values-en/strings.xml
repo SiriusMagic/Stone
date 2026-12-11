@@ -215,8 +215,7 @@
     <string name="video_metadata_date">Date</string>
     <string name="video_metadata_genre">Genre</string>
     <string name="video_metadata_frame">Use current frame</string>
-    <string name="video_metadata_native_status">Compatible fields are written to the file without recompressing it.</string>
-    <string name="video_metadata_internal_status">This format or location cannot be written safely; Stone will store the changes.</string>
+    <string name="video_metadata_internal_status">Changes to a .mmpt5 video are kept in Stone, without rewriting the file.</string>
     <string name="video_metadata_saved_native">Metadata was written to the file and saved in Stone.</string>
     <string name="video_metadata_saved_internal">Metadata was saved in Stone; the original file was not changed.</string>
     <string name="video_metadata_native_failed">The file could not be modified. Changes were saved in Stone.</string>
@@ -237,7 +236,7 @@
     <string name="device_scan_grant">Grant permission</string>
     <string name="device_scan_open_settings">Open app settings</string>
     <string name="tags_saved_in_file">Tags saved in the original file.</string>
-    <string name="tags_format_unsupported">This format can\'t be tagged yet (supported: MP3, FLAC, M4A).</string>
+    <string name="tags_format_unsupported">Only .mmpt2 files can be tagged. Convert this file first.</string>
     <string name="audio_mode_sleepy">Sleepy</string>
     <string name="audio_mode_sleepy_info" formatted="false">Listen in bed without disturbing anyone: maximum volume is 10% and even the lowest step is soft. Saves battery.</string>
     <string name="audio_mode_sports">Sports</string>
@@ -384,7 +383,7 @@
     <string name="lyrics_follow">Follow the song</string>
     <string name="lyrics_file_saved">Lyrics also saved inside the file: they travel with the song when you share it.</string>
     <string name="lyrics_file_failed">Lyrics saved in Stone, but not in the file: %1$s</string>
-    <string name="lyrics_file_unsupported">Lyrics saved in Stone. This format can’t hold lyrics inside the file (MP3, FLAC and M4A can).</string>
+    <string name="lyrics_file_unsupported">Lyrics saved in Stone. Only .mmpt2 files keep lyrics inside the file.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_video">Video</string>
     <string name="settings_section_notifications">Notifications</string>
@@ -462,9 +461,9 @@
 
     <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Destination folder</string>
-    <string name="conv_menu">Audio converter</string>
-    <string name="conv_hint">Converts your music to Stone\'s own format, .mmpt2. Choose the source and destination folders; the originals are not touched or recompressed.</string>
-    <string name="conv_formats">Accepts MP3, M4A/MP4 (audio), AAC, FLAC, OGG and WAV.</string>
+    <string name="conv_menu">Converter</string>
+    <string name="conv_hint">Converts your music to .mmpt2 and your videos to .mmpt5, Stone\'s own formats: it plays only those. Choose the source and destination folders; the originals are not touched.</string>
+    <string name="conv_formats">Accepts MP3, M4A, AAC, FLAC, OGG and WAV (to .mmpt2) and MP4, MOV, M4V and 3GP videos (to .mmpt5, with Stone\'s own video codec; a few minutes per video).</string>
     <string name="conv_source">Source folder</string>
     <string name="conv_destination">Destination folder</string>
     <string name="conv_no_folder">Not chosen</string>
@@ -477,7 +476,7 @@
     <string name="conv_done">Done. Converted: %1$d, already there: %2$d, errors: %3$d.</string>
     <plurals name="conv_completed"><item quantity="one">%1$d already converted song got its cover and tags from the original.</item><item quantity="other">%1$d already converted songs got their cover and tags from the original.</item></plurals>
     <string name="conv_stopped">Stopped. Converted: %1$d, already there: %2$d, errors: %3$d. The rest can be resumed.</string>
-    <string name="conv_empty">No audio in a supported format in the source folder.</string>
+    <string name="conv_empty">No audio or video in a supported format in the source folder.</string>
     <string name="conv_no_engine">Stone\'s engine is not available on this phone.</string>
     <string name="conv_no_access">Stone cannot read the source folder or write to the destination folder.</string>
 </resources>

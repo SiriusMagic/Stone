@@ -4,19 +4,17 @@ import android.content.ClipData
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
-import android.media.MediaCodec
-import android.media.MediaExtractor
-import android.media.MediaFormat
-import android.media.MediaMuxer
 import android.media.RingtoneManager
 import android.os.Build
 import android.os.Environment
+import android.os.ParcelFileDescriptor
 import android.provider.MediaStore
 import android.provider.Settings
 import androidx.core.content.FileProvider
 import androidx.core.net.toUri
+import com.zirakusa.stone.nativeapp.motor.MotorNative
+import org.json.JSONObject
 import java.io.File
-import java.nio.ByteBuffer
 
 object SongActions {
     fun share(context: Context, uri: String, title: String) {
@@ -61,63 +59,50 @@ object SongActions {
 
     fun canSetRingtone(context: Context) = Settings.System.canWrite(context)
 
+    /**
+     * Tono de llamada: 30 s desde [startMs]. Android no sabe sonar `.mmpt2`, así que el motor (su convertidor) saca
+     * ese trozo en WAV; el tono se guarda en Tonos/Stone.
+     */
     fun setRingtone(context: Context, source: String, title: String, startMs: Int) {
         check(canSetRingtone(context)) { "Debes permitir que Stone modifique los ajustes del sistema." }
         val resolver = context.contentResolver
         val safeTitle = title.replace(Regex("[^A-Za-z0-9 _-]"), "").take(60).ifBlank { "Stone ringtone" }
-        val clip = runCatching { createClip(context, source, startMs) }.getOrNull()
-        val values = ContentValues().apply {
-            put(MediaStore.Audio.Media.DISPLAY_NAME, "$safeTitle-${startMs / 1000}s.${if (clip != null) "m4a" else "mp3"}")
-            put(MediaStore.Audio.Media.TITLE, safeTitle)
-            put(MediaStore.Audio.Media.MIME_TYPE, if (clip != null) "audio/mp4" else "audio/mpeg")
-            put(MediaStore.Audio.Media.IS_RINGTONE, true); put(MediaStore.Audio.Media.IS_MUSIC, false)
-            if (Build.VERSION.SDK_INT >= 29) put(MediaStore.Audio.Media.RELATIVE_PATH,
-                Environment.DIRECTORY_RINGTONES + "/Stone")
-        }
-        val target = resolver.insert(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, values)
-            ?: error("Android no pudo crear el tono")
+        val clip = createClip(context, source, startMs)
         try {
-            (clip?.inputStream() ?: resolver.openInputStream(source.toUri()) ?: error("No se pudo abrir la canción"))
-                .use { input -> resolver.openOutputStream(target, "w")!!.use(input::copyTo) }
-            RingtoneManager.setActualDefaultRingtoneUri(context, RingtoneManager.TYPE_RINGTONE, target)
-        } catch (error: Exception) { resolver.delete(target, null, null); throw error }
-        finally { clip?.delete() }
+            val values = ContentValues().apply {
+                put(MediaStore.Audio.Media.DISPLAY_NAME, "$safeTitle-${startMs / 1000}s.wav")
+                put(MediaStore.Audio.Media.TITLE, safeTitle)
+                put(MediaStore.Audio.Media.MIME_TYPE, "audio/x-wav")
+                put(MediaStore.Audio.Media.IS_RINGTONE, true); put(MediaStore.Audio.Media.IS_MUSIC, false)
+                if (Build.VERSION.SDK_INT >= 29) put(MediaStore.Audio.Media.RELATIVE_PATH,
+                    Environment.DIRECTORY_RINGTONES + "/Stone")
+            }
+            val target = resolver.insert(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, values)
+                ?: error("Android no pudo crear el tono")
+            try {
+                clip.inputStream().use { input -> (resolver.openOutputStream(target, "w") ?: error("Android no pudo crear el tono"))
+                    .use(input::copyTo) }
+                RingtoneManager.setActualDefaultRingtoneUri(context, RingtoneManager.TYPE_RINGTONE, target)
+            } catch (error: Exception) { resolver.delete(target, null, null); throw error }
+        } finally { clip.delete() }
     }
 
     private fun createClip(context: Context, value: String, startMs: Int): File {
-        val extractor = MediaExtractor()
-        val descriptor = context.contentResolver.openAssetFileDescriptor(value.toUri(), "r")
-            ?: error("No se pudo abrir la canción")
+        check(MotorNative.available) { "El motor de Stone no está disponible en este teléfono" }
+        val output = File.createTempFile("stone-ringtone-", ".wav", context.cacheDir)
         try {
-            extractor.setDataSource(descriptor.fileDescriptor, descriptor.startOffset, descriptor.length)
-            val sourceTrack = (0 until extractor.trackCount).firstOrNull {
-                extractor.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith("audio/") == true
-            } ?: error("El archivo no contiene audio")
-            extractor.selectTrack(sourceTrack)
-            val output = File.createTempFile("stone-ringtone-", ".m4a", context.cacheDir)
-            val muxer = MediaMuxer(output.absolutePath, MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
-            try {
-                val targetTrack = muxer.addTrack(extractor.getTrackFormat(sourceTrack)); muxer.start()
-                val startUs = startMs.coerceAtLeast(0) * 1000L; val endUs = startUs + 30_000_000L
-                extractor.seekTo(startUs, MediaExtractor.SEEK_TO_CLOSEST_SYNC)
-                val buffer = ByteBuffer.allocate(1024 * 1024); val info = MediaCodec.BufferInfo()
-                while (true) {
-                    val timeUs = extractor.sampleTime
-                    if (timeUs < 0 || timeUs > endUs) break
-                    val size = extractor.readSampleData(buffer, 0); if (size < 0) break
-                    val flags = if (extractor.sampleFlags and MediaExtractor.SAMPLE_FLAG_SYNC != 0)
-                        MediaCodec.BUFFER_FLAG_KEY_FRAME else 0
-                    info.set(0, size, (timeUs - startUs).coerceAtLeast(0), flags)
-                    muxer.writeSampleData(targetTrack, buffer, info); extractor.advance()
-                }
-                muxer.stop()
-            } finally { muxer.release() }
+            val inFd = context.contentResolver.openFileDescriptor(value.toUri(), "r")?.detachFd()
+                ?: error("No se pudo abrir la canción")
+            val outFd = ParcelFileDescriptor.open(output, ParcelFileDescriptor.MODE_WRITE_ONLY or
+                ParcelFileDescriptor.MODE_TRUNCATE).detachFd()
+            val result = JSONObject(MotorNative.mmpt2Ringtone(inFd, outFd, startMs.coerceAtLeast(0).toLong(), 30_000))
+            check(result.optBoolean("ok")) { result.optString("error", "No se pudo crear el tono") }
             return output
-        } finally { extractor.release(); descriptor.close() }
+        } catch (error: Exception) { output.delete(); throw error }
     }
 
     private fun audioMime(value: String) = when (value.substringAfterLast('.', "").lowercase()) {
-        "m4a", "mp4" -> "audio/mp4"; "wav" -> "audio/wav"; "flac" -> "audio/flac"
-        "ogg", "opus" -> "audio/ogg"; else -> "audio/mpeg"
+        "mmpt5" -> "video/*"
+        else -> "application/octet-stream"
     }
 }

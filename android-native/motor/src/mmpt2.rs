@@ -76,7 +76,7 @@ pub fn portada<R: Read + Seek>(mut input: R) -> Result<Option<Picture>, String> 
 }
 
 /// Cabecera y tabla de bloques (con sus comprobaciones); devuelve el tamaño del archivo y las entradas.
-fn tabla<R: Read + Seek>(input: &mut R) -> Result<(u64, Vec<Entry>), String> {
+pub(crate) fn tabla<R: Read + Seek>(input: &mut R) -> Result<(u64, Vec<Entry>), String> {
     let size = input.seek(SeekFrom::End(0)).map_err(|e| e.to_string())?;
     let mut head = [0u8; v2::HEADER_LEN];
     read_exact_at(input, 0, &mut head)?;
@@ -236,7 +236,7 @@ fn find(entries: &[Entry], ty: [u8; 4]) -> Result<Entry, String> {
 
 /// Rango `[inicio, fin)` de la carga de un bloque. Comprueba en el archivo que la cabecera del bloque
 /// tiene el mismo tipo y longitud que la tabla, y que la carga cabe.
-fn payload_range<R: Read + Seek>(input: &mut R, e: Entry, size: u64, ty: &[u8; 4]) -> Result<(u64, u64), String> {
+pub(crate) fn payload_range<R: Read + Seek>(input: &mut R, e: Entry, size: u64, ty: &[u8; 4]) -> Result<(u64, u64), String> {
     let mut hdr = [0u8; BLOCK_HEADER_LEN];
     read_exact_at(input, e.off, &mut hdr)?;
     if hdr[..4] != *ty {
@@ -253,7 +253,7 @@ fn payload_range<R: Read + Seek>(input: &mut R, e: Entry, size: u64, ty: &[u8; 4
 }
 
 /// Lee y valida la ficha HEAD (cabe de sobra en 4 KB; si no cuadra, error).
-fn read_head<R: Read + Seek>(input: &mut R, e: Entry, size: u64) -> Result<Metadatos, String> {
+pub(crate) fn read_head<R: Read + Seek>(input: &mut R, e: Entry, size: u64) -> Result<Metadatos, String> {
     if e.len > 4096 {
         return Err("ficha demasiado grande".into());
     }
@@ -268,7 +268,7 @@ fn read_head<R: Read + Seek>(input: &mut R, e: Entry, size: u64) -> Result<Metad
 }
 
 /// Lee exactamente `buf.len()` bytes desde `at`; un archivo más corto es error, no pánico.
-fn read_exact_at<R: Read + Seek>(input: &mut R, at: u64, buf: &mut [u8]) -> Result<(), String> {
+pub(crate) fn read_exact_at<R: Read + Seek>(input: &mut R, at: u64, buf: &mut [u8]) -> Result<(), String> {
     input.seek(SeekFrom::Start(at)).map_err(|e| e.to_string())?;
     input.read_exact(buf).map_err(|e| format!("lectura: {e}"))
 }
@@ -286,9 +286,41 @@ mod tests {
     use super::*;
     use std::io::Cursor;
 
+    /// WAV de 16 bits hecho a mano, con una etiqueta de título (LIST/INFO).
+    pub(crate) fn wav(frames: usize, rate: u32, channels: u16) -> (Vec<u8>, Vec<i16>) {
+        let pcm: Vec<i16> = (0..frames)
+            .flat_map(|i| {
+                let t = i as f32 / rate as f32;
+                (0..channels).map(move |c| ((t * (440.0 + 220.0 * c as f32) * std::f32::consts::TAU).sin() * 9000.0) as i16)
+            })
+            .collect();
+        let data: Vec<u8> = pcm.iter().flat_map(|s| s.to_le_bytes()).collect();
+        let title = b"INAM\x06\x00\x00\x00Prueba";
+        let list_len = 4 + title.len() as u32;
+        let mut out = Vec::new();
+        out.extend_from_slice(b"RIFF");
+        out.extend_from_slice(&(4 + 24 + 8 + data.len() as u32 + 8 + list_len).to_le_bytes());
+        out.extend_from_slice(b"WAVEfmt ");
+        out.extend_from_slice(&16u32.to_le_bytes());
+        out.extend_from_slice(&1u16.to_le_bytes());
+        out.extend_from_slice(&channels.to_le_bytes());
+        out.extend_from_slice(&rate.to_le_bytes());
+        out.extend_from_slice(&(rate * channels as u32 * 2).to_le_bytes());
+        out.extend_from_slice(&(channels * 2).to_le_bytes());
+        out.extend_from_slice(&16u16.to_le_bytes());
+        out.extend_from_slice(b"LIST");
+        out.extend_from_slice(&list_len.to_le_bytes());
+        out.extend_from_slice(b"INFO");
+        out.extend_from_slice(title);
+        out.extend_from_slice(b"data");
+        out.extend_from_slice(&(data.len() as u32).to_le_bytes());
+        out.extend_from_slice(&data);
+        (out, pcm)
+    }
+
     /// `.mmpt2` hecho por el convertidor a partir de un WAV de prueba, y las muestras originales.
     fn mmpt2(frames: usize, rate: u32, channels: u16) -> (Vec<u8>, Vec<i16>) {
-        let (wav, pcm) = crate::convert::tests::wav(frames, rate, channels);
+        let (wav, pcm) = wav(frames, rate, channels);
         (convertidor::a_mmpt2(&wav, "wav", "Prueba").expect("convertir"), pcm)
     }
 
@@ -395,7 +427,7 @@ mod tests {
 
     #[test]
     fn la_ficha_sale_del_bloque_head() {
-        let (wav, _) = crate::convert::tests::wav(FRAME, 44_100, 2);
+        let (wav, _) = wav(FRAME, 44_100, 2);
         let bytes = convertidor::a_mmpt2(&wav, "wav", "Canción de prueba").unwrap();
         let r = Mmpt2Reader::open(Cursor::new(bytes)).unwrap();
         assert_eq!(r.meta().title, "Canción de prueba");

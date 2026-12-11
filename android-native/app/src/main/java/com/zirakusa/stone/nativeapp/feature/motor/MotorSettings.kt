@@ -64,7 +64,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
     // Una línea de carga: «Convirtiendo 3 de 12: canción.mp3», y al terminar, el resumen.
     if (state.running) {
-        val fraction = if (state.total > 0) state.index.toFloat() / state.total else 0f
+        val fraction = if (state.total > 0) ((state.index - 1).coerceAtLeast(0) + state.file) / state.total else 0f
         LinearProgressIndicator(progress = { fraction }, Modifier.fillMaxWidth().padding(top = 14.dp))
         Text(stringResource(R.string.conv_progress, state.index, state.total, state.current),
             Modifier.padding(top = 6.dp), color = StonePalette.Text, fontSize = 14.sp)

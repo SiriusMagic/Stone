@@ -313,21 +313,21 @@ class MotorPlayer(context: Context) : StonePlayer {
             var problem = ""
             val ok = runCatching {
                 if (video) {
-                    val probe = library.original(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it)) }
-                        ?: MotorVideo.Probe(false, error = "no se pudo abrir")
+                    val probe = library.video(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it)) }
+                        ?: MotorVideo.Probe(false, error = "Stone solo reproduce videos .mmpt5; conviértelo primero")
                     problem = probe.error
                     probe.ok && run {
-                        val audio = if (probe.hasAudio) library.original(uri)?.let {
-                            MotorNative.playerLoad(handle, id, it, MotorNative.KIND_ORIGINAL, "mp4", startMs) } == true
-                            else MotorNative.playerLoadSilence(handle, id, probe.durationMs, startMs)
-                        if (!audio) problem = "el sonido de este video no lo lee el motor"
-                        audio && library.original(uri)?.let { MotorNative.playerVideoOpen(handle, id, it, startMs) } == true
+                        // Un `.mmpt5` siempre trae sonido (silencio si el original no tenía): es el reloj del video.
+                        val audio = library.open(uri)?.let { MotorNative.playerLoad(handle, id, it.fd, it.kind, startMs) } == true
+                        if (!audio) problem = "el sonido de este video está dañado"
+                        audio && library.video(uri)?.let { MotorNative.playerVideoOpen(handle, id, it, startMs) } == true
                     }.also { done ->
                         if (done) { opened = VideoSize(probe.width, probe.height); screen?.let { MotorNative.playerVideoSurface(handle, it) } }
                     }
                 } else {
                     val source = library.open(uri)
-                    source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, source.extension, startMs)
+                    if (source == null) problem = "Stone solo reproduce .mmpt2 y .mmpt5; conviértelo primero"
+                    source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, startMs)
                 }
             }.getOrElse { problem = it.message.orEmpty(); false }
             if (ok) { runCatching { prepareNextOnWorker() }; if (play) MotorNative.playerPlay(handle) }
@@ -336,11 +336,7 @@ class MotorPlayer(context: Context) : StonePlayer {
                 size = opened
                 if (ok) { state = STATE_READY; error = null; skipped = 0; startPolling(); changed(); return@post }
                 val message = "No se pudo abrir «${item.media.title.ifEmpty { uri.substringAfterLast('/') }}»" +
-                    when {
-                        problem.isNotEmpty() -> ": $problem"
-                        video && !MotorVideo.motorCanTry(null, uri) -> ": el motor aún no lee este formato de video"
-                        else -> ""
-                    }
+                    if (problem.isNotEmpty()) ": $problem" else ""
                 // Sonando: una canción rota (borrada, sin permiso) no detiene la música; se pasa a la siguiente.
                 val next = nextIndex()?.takeIf { play && it != index && skipped < items.size }
                 if (next == null) { skipped = 0; fail(message); return@post }
@@ -375,7 +371,7 @@ class MotorPlayer(context: Context) : StonePlayer {
             id to next.media.uri.ifEmpty { next.media.mediaId }
         } ?: run { MotorNative.playerClearNext(handle); return }
         val source = library.open(uri) ?: return
-        MotorNative.playerSetNext(handle, id, source.fd, source.kind, source.extension)
+        MotorNative.playerSetNext(handle, id, source.fd, source.kind)
     }
 
     private fun stopEngine() {

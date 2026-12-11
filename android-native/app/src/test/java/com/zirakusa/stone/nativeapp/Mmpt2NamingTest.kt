@@ -56,4 +56,21 @@ class Mmpt2NamingTest {
         assertTrue(jobs.all { it.skip })
         assertEquals(listOf("a.mmpt2", "a (2).mmpt2"), jobs.map { it.output })
     }
+
+    @Test fun los_videos_salen_como_mmpt5_y_reservan_su_mmpt2_por_si_no_traen_imagen() {
+        listOf("a.mp4", "b.MOV", "c.m4v", "d.3gp", "e.3g2").forEach { assertTrue(it, Mmpt2Naming.isVideoSource(it)) }
+        listOf("a.mp3", "b.m4a", "c.flac", "d.mkv").forEach { assertFalse(it, Mmpt2Naming.isVideoSource(it)) }
+        val jobs = Mmpt2Naming.plan(listOf("clip.mp4", "clip.mp3"), emptySet())
+        assertEquals(listOf("clip.mmpt5", "clip (2).mmpt2"), jobs.map { it.output })
+        assertTrue(jobs[0].video); assertFalse(jobs[1].video)
+        assertEquals("clip.mmpt2", jobs[0].audioOutput)
+    }
+
+    @Test fun un_video_ya_convertido_se_salta_y_se_sabe_si_su_sonido_ya_existe() {
+        val done = Mmpt2Naming.plan(listOf("clip.mp4"), setOf("clip.mmpt5")).single()
+        assertTrue(done.skip)
+        // Antes los MP4 salían como `.mmpt2` (solo sonido): ahora sale también su `.mmpt5`, sin borrar nada.
+        val before = Mmpt2Naming.plan(listOf("clip.mp4"), setOf("clip.mmpt2")).single()
+        assertFalse(before.skip); assertTrue(before.audioExists)
+    }
 }

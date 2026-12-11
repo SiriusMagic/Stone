@@ -1,21 +1,24 @@
 //! Núcleo de Stone en Rust, sin recolector de basura.
 //!
-//! - [`source`]: lee MP3, AAC/M4A, FLAC, OGG y WAV (symphonia) con sus etiquetas y portada.
-//! - [`convert`]: convierte a `.mpt4` (códec del Motor de audio) y lee `.mpt4` con saltos precisos.
+//! Stone solo reproduce sus formatos propios: `.mmpt2` (música) y `.mmpt5` (vídeo). Los formatos ajenos solo los toca
+//! el convertidor (`convertidor`, del Motor de audio) para traducirlos.
+//!
+//! - [`mmpt2`]: sonido de `.mmpt2` y `.mmpt5` por partes desde disco (GSBI), con su ficha, portada y letra.
+//! - [`mmpt5`]: vídeo de `.mmpt5` por partes (códec propio GSBV) y paso a RGBA.
+//! - [`convertir`]: vídeo ajeno → `.mmpt5` (el decodificador del teléfono solo se usa aquí, para leer la fuente).
 //! - [`player`]: reproductor (colchón, sin cortes entre canciones, fundidos) que alimenta la salida de sonido.
 //! - [`dsp`]: ecualizador de 10 bandas, refuerzo de volumen y limitador.
-//! - [`catalog`]: índice de la biblioteca convertida, en la carpeta de destino.
 //! - `output` (solo Android): la salida de sonido AAudio que pide sonido al reproductor.
+//! - `video` (solo Android): pinta el vídeo `.mmpt5` en la superficie al ritmo del sonido.
 //! - `jni` (solo Android): el puente fino que usa Kotlin (`motor/MotorNative.kt`).
 
 pub mod anc;
-pub mod catalog;
-pub mod convert;
+pub mod convertir;
 pub mod dsp;
+pub mod ficha;
 pub mod mmpt2;
-pub mod mp4;
+pub mod mmpt5;
 pub mod player;
-pub mod source;
 
 #[cfg(target_os = "android")]
 mod jni;

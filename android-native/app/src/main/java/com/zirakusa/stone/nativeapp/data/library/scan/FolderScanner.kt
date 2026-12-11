@@ -13,7 +13,7 @@ import java.io.IOException
 
 /**
  * Uses Stone's selected SAF folder; never broadens access to the whole phone. Solo entra lo que
- * [LibraryFormats] lee: `.mmpt2` (audio, ficha leída por Rust) y `.mmpt5` (video, por ahora solo el nombre).
+ * [LibraryFormats] lee: `.mmpt2` (audio, ficha leída por Rust) y `.mmpt5` (video); de ambos, la ficha la lee Rust.
  */
 class FolderScanner(private val context: Context) {
     private val mmpt2 = Mmpt2Songs(context)
@@ -59,7 +59,8 @@ class FolderScanner(private val context: Context) {
                     val read = when {
                         cached?.canReuse(size, modified) == true -> cached
                         kind == LibraryFormats.Kind.AUDIO -> mmpt2.readFile(uri, entry.name, folder, size, modified)
-                        else -> Song(uri.toString(), entry.name.substringBeforeLast('.'), "", "", folder,
+                        // Un `.mmpt5` lleva la misma ficha que un `.mmpt2` (título, duración, portada): la lee Rust.
+                        else -> mmpt2.readFile(uri, entry.name, folder, size, modified) ?: Song(uri.toString(), entry.name.substringBeforeLast('.'), "", "", folder,
                             durationMs = 0, size = size, modifiedMs = modified)
                     } ?: return@forEach
                     var song = read.copy(isVideo = kind == LibraryFormats.Kind.VIDEO)

@@ -1,0 +1,368 @@
+//! Conversión de vídeo ajeno (MP4, MOV, 3GP con H.264, H.265…) a `.mmpt5`: el trabajo sucio del convertidor.
+//!
+//! El lector del contenedor es el del convertidor (`convertidor::importa::mp4`); el sonido lo decodifica el
+//! convertidor; la imagen ajena la decodifica **una sola vez** el decodificador del teléfono (AMediaCodec), que la
+//! deja en un `AImageReader` (YUV 4:2:0 con sus pasos), y de ahí pasa al códec propio GSBV
+//! (`convertidor::video::EscritorMmpt5`). Stone nunca reproduce el original: solo el `.mmpt5` resultante.
+//!
+//! Aquí vive la parte pura (pasar los planos de la imagen a I420, cuadros por segundo); la de Android, en `android`.
+
+use convertidor::importa::mp4::VideoTrack;
+
+/// Un plano de una imagen YUV 4:2:0 tal como lo entrega Android: datos, bytes por línea y bytes entre píxeles.
+pub struct Plano<'a> {
+    pub datos: &'a [u8],
+    pub paso_fila: usize,
+    pub paso_pixel: usize,
+}
+
+/// Copia los planos (Y, U, V) del recorte `(izq, arriba)` a un I420 compacto de `ancho`x`alto` (pares). Si la
+/// imagen es más pequeña que eso, repite el último píxel. `false` si los planos no traen datos suficientes.
+pub fn planos_a_i420(planos: [Plano<'_>; 3], izq: usize, arriba: usize, real: (usize, usize), ancho: usize, alto: usize, out: &mut Vec<u8>) -> bool {
+    out.clear();
+    let (rw, rh) = (real.0.max(1), real.1.max(1));
+    for (i, p) in planos.iter().enumerate() {
+        let (sub, w, h, ox, oy) = if i == 0 { (1, ancho, alto, izq, arriba) } else { (2, ancho / 2, alto / 2, izq / 2, arriba / 2) };
+        let (mw, mh) = ((rw / sub).max(1), (rh / sub).max(1));
+        if p.paso_pixel == 0 {
+            return false;
+        }
+        for y in 0..h {
+            let fila = (oy + y.min(mh - 1)) * p.paso_fila;
+            for x in 0..w {
+                let Some(&v) = p.datos.get(fila + (ox + x.min(mw - 1)) * p.paso_pixel) else { return false };
+                out.push(v);
+            }
+        }
+    }
+    true
+}
+
+/// Cuadros por segundo nominales de la pista (en milésimas, para no perder 29,97).
+pub fn fps(track: &VideoTrack) -> (u32, u32) {
+    let n = track.samples.len() as u64;
+    let dur = track.duration_us.max(1) as u64;
+    if n < 2 {
+        return (30, 1);
+    }
+    let milesimas = (n.saturating_mul(1_000_000_000) / dur).clamp(1_000, 240_000);
+    (milesimas as u32, 1000)
+}
+
+#[cfg(target_os = "android")]
+pub mod android {
+    use std::fs::File;
+    use std::io::BufWriter;
+    use std::time::{Duration, Instant};
+
+    use convertidor::importa::mp4::{self, Mp4Error};
+    use convertidor::mmpt::Ficha;
+    use convertidor::video::{self, EscritorMmpt5, Fuente};
+    use ndk::media::image_reader::{AcquireResult, ImageFormat, ImageReader};
+    use ndk::media::media_codec::{DequeuedInputBufferResult, DequeuedOutputBufferInfoResult, MediaCodec, MediaCodecDirection};
+    use ndk::media::media_format::MediaFormat;
+
+    use super::{fps, planos_a_i420, Plano};
+
+    const BUFFER_FLAG_END_OF_STREAM: u32 = 4;
+    /// Los instantes que van al decodificador se desplazan esto, para que nunca sean negativos.
+    const OFFSET_US: i64 = 10_000_000;
+
+    /// Por qué no se convirtió: `SinVideo` (un MP4 solo de sonido: que vaya a `.mmpt2`), `Cancelado` u otro motivo.
+    #[derive(Debug)]
+    pub enum Fallo {
+        SinVideo,
+        Cancelado,
+        Otro(String),
+    }
+
+    impl From<String> for Fallo {
+        fn from(e: String) -> Self {
+            Fallo::Otro(e)
+        }
+    }
+
+    /// Resultado de una conversión.
+    pub struct Hecho {
+        pub ancho: usize,
+        pub alto: usize,
+        pub cuadros: u32,
+        pub sin_sonido: bool,
+    }
+
+    /// Convierte el vídeo de `entrada` a `.mmpt5` en `salida`. `avisa(‰)` informa del avance y devuelve `false` para
+    /// cancelar.
+    pub fn convierte(mut entrada: File, salida: File, titulo: &str, mut avisa: impl FnMut(u32) -> bool) -> Result<Hecho, Fallo> {
+        let info = match mp4::probe(&mut entrada) {
+            Ok(i) => i,
+            Err(Mp4Error::NoVideo) => return Err(Fallo::SinVideo),
+            Err(e) => return Err(Fallo::Otro(e.to_string())),
+        };
+        let track = info.video;
+        if track.samples.is_empty() {
+            return Err(Fallo::Otro("el vídeo no tiene imágenes".into()));
+        }
+        let codec = MediaCodec::from_decoder_type(track.mime)
+            .ok_or_else(|| Fallo::Otro(format!("este teléfono no lee {}", track.mime)))?;
+
+        // Sonido: el del original o, si no tiene (o no se puede leer), silencio del largo del vídeo.
+        let audio = if info.has_audio {
+            entrada.try_clone().ok().and_then(|f| convertidor::con_perdida::decodifica_archivo(f, "mp4").ok())
+        } else {
+            None
+        };
+        let sin_sonido = audio.is_none();
+        let pcm = audio.unwrap_or_else(|| video::silencio(info.duration_ms.max(1)));
+        if !avisa(0) {
+            return Err(Fallo::Cancelado);
+        }
+
+        let (ancho, alto) = ((track.width as usize) & !1, (track.height as usize) & !1);
+        let (fps_num, fps_den) = fps(&track);
+        let fuente = Fuente { ancho, alto, giro: track.rotation % 360, fps_num, fps_den };
+        let origen = format!(
+            "{} ({}), {}x{}; imagen recodificada a GSBV, {}",
+            track.mime,
+            track.codec,
+            track.width,
+            track.height,
+            if sin_sonido { "sin sonido" } else { "sonido decodificado a PCM de 24 bits" }
+        );
+        let ficha = Ficha { titulo: titulo.to_owned(), origen, ..Default::default() };
+        let mut escritor = EscritorMmpt5::empieza(BufWriter::with_capacity(1 << 20, salida), &pcm, &ficha, fuente, video::ajustes_para(&fuente))?;
+        drop(pcm);
+
+        let reader = ImageReader::new(track.width as i32, track.height as i32, ImageFormat::YUV_420_888, 3)
+            .map_err(|e| format!("lector de imágenes: {e}"))?;
+        let window = reader.window().map_err(|e| format!("lector de imágenes: {e}"))?;
+        let mut format = MediaFormat::new();
+        format.set_str("mime", track.mime);
+        format.set_i32("width", track.width as i32);
+        format.set_i32("height", track.height as i32);
+        let biggest = track.samples.iter().map(|s| s.size).max().unwrap_or(0) as i32;
+        format.set_i32("max-input-size", biggest + biggest / 8 + 1024);
+        for (i, csd) in track.csd.iter().enumerate() {
+            format.set_buffer(&format!("csd-{i}"), csd);
+        }
+        codec.configure(&format, Some(&window), MediaCodecDirection::Decoder).map_err(|e| format!("decodificador: {e}"))?;
+        codec.start().map_err(|e| format!("decodificador: {e}"))?;
+
+        let total_us = track.duration_us.max(1);
+        let mut siguiente = 0usize;
+        let mut fin_enviado = false;
+        let mut muestra = Vec::new();
+        let mut i420 = Vec::new();
+        let mut ultimo_aviso = Instant::now();
+        let mut sin_salida = Instant::now();
+        loop {
+            // Entradas: los fotogramas del MP4 en orden de decodificación, y el fin.
+            for _ in 0..4 {
+                if fin_enviado {
+                    break;
+                }
+                let Ok(DequeuedInputBufferResult::Buffer(mut input)) = codec.dequeue_input_buffer(Duration::ZERO) else { break };
+                let Some(s) = track.samples.get(siguiente).copied() else {
+                    let _ = codec.queue_input_buffer(input, 0, 0, 0, BUFFER_FLAG_END_OF_STREAM);
+                    fin_enviado = true;
+                    break;
+                };
+                siguiente += 1;
+                let ok = track.read_sample(&mut entrada, &s, &mut muestra).is_ok();
+                let room = input.buffer_mut();
+                let n = if ok { muestra.len().min(room.len()) } else { 0 };
+                for (dst, src) in room.iter_mut().zip(&muestra[..n]) {
+                    dst.write(*src);
+                }
+                let _ = codec.queue_input_buffer(input, 0, n, (s.pts_us + OFFSET_US).max(0) as u64, 0);
+            }
+            // Salidas: cada imagen se pinta en el lector, se recoge y se codifica antes de pedir la siguiente.
+            match codec.dequeue_output_buffer(Duration::from_millis(10)) {
+                Ok(DequeuedOutputBufferInfoResult::Buffer(b)) => {
+                    sin_salida = Instant::now();
+                    let info = *b.info();
+                    if info.flags() & BUFFER_FLAG_END_OF_STREAM != 0 && info.size() == 0 {
+                        let _ = codec.release_output_buffer(b, false);
+                        break;
+                    }
+                    let pts = info.presentation_time_us() - OFFSET_US;
+                    let fin = info.flags() & BUFFER_FLAG_END_OF_STREAM != 0;
+                    codec.release_output_buffer(b, true).map_err(|e| format!("decodificador: {e}"))?;
+                    if let Some(img) = espera_imagen(&reader) {
+                        let leida = (|| -> Option<bool> {
+                            let crop = img.crop_rect().ok()?;
+                            let (izq, arriba) = (crop.left.max(0) as usize, crop.top.max(0) as usize);
+                            let real = ((crop.right - crop.left).max(0) as usize, (crop.bottom - crop.top).max(0) as usize);
+                            let plano = |i: i32| {
+                                Some(Plano {
+                                    datos: img.plane_data(i).ok()?,
+                                    paso_fila: img.plane_row_stride(i).ok()?.max(0) as usize,
+                                    paso_pixel: img.plane_pixel_stride(i).ok()?.max(0) as usize,
+                                })
+                            };
+                            Some(planos_a_i420([plano(0)?, plano(1)?, plano(2)?], izq, arriba, real, ancho, alto, &mut i420))
+                        })();
+                        drop(img);
+                        if leida == Some(true) {
+                            escritor.cuadro(&i420, pts)?;
+                        }
+                    }
+                    if ultimo_aviso.elapsed() > Duration::from_millis(250) {
+                        ultimo_aviso = Instant::now();
+                        if !avisa(((pts.max(0) * 1000) / total_us).clamp(0, 999) as u32) {
+                            return Err(Fallo::Cancelado);
+                        }
+                    }
+                    if fin {
+                        break;
+                    }
+                }
+                Ok(_) => {}
+                Err(e) => return Err(Fallo::Otro(format!("decodificador: {e}"))),
+            }
+            if sin_salida.elapsed() > Duration::from_secs(10) {
+                return Err(Fallo::Otro("el decodificador del teléfono dejó de responder".into()));
+            }
+        }
+        let _ = codec.stop();
+        let (w, h) = escritor.tamaño();
+        let cuadros = escritor.cuadros();
+        let mut out = escritor.termina()?;
+        use std::io::Write;
+        out.flush().map_err(|e| format!("no se pudo escribir: {e}"))?;
+        avisa(1000);
+        Ok(Hecho { ancho: w, alto: h, cuadros, sin_sonido })
+    }
+
+    /// Espera (hasta medio segundo) a que la imagen pintada llegue al lector.
+    fn espera_imagen(reader: &ImageReader) -> Option<ndk::media::image_reader::Image> {
+        let inicio = Instant::now();
+        loop {
+            match reader.acquire_next_image() {
+                Ok(AcquireResult::Image(img)) => return Some(img),
+                Ok(_) if inicio.elapsed() < Duration::from_millis(500) => std::thread::sleep(Duration::from_millis(2)),
+                _ => return None,
+            }
+        }
+    }
+}
+
+/// Tono de llamada: `largo_ms` de la canción desde `inicio_ms`, en WAV PCM de 16 bits. Android no lee `.mmpt2`, así
+/// que el tono sale del convertidor en un formato que el sistema sabe sonar; Stone nunca lo reproduce.
+pub fn tono_wav<R: std::io::Read + std::io::Seek>(mut lector: crate::mmpt2::Mmpt2Reader<R>, inicio_ms: u64, largo_ms: u64) -> Result<Vec<u8>, String> {
+    let (canales, frecuencia) = lector.format();
+    let canales = canales.max(1) as usize;
+    let desde = lector.seek_ms(inicio_ms);
+    // El punto de salto puede quedar antes de lo pedido: se descartan esas muestras.
+    let mut saltar = (inicio_ms.saturating_sub(desde) * frecuencia as u64 / 1000) as usize * canales;
+    let total = (largo_ms.min(10 * 60_000) * frecuencia as u64 / 1000) as usize * canales;
+    let mut muestras: Vec<i16> = Vec::with_capacity(total.min(1 << 24));
+    while muestras.len() < total {
+        let Some(bloque) = lector.next_block()? else { break };
+        let resto = &bloque[saltar.min(bloque.len())..];
+        saltar = saltar.saturating_sub(bloque.len());
+        muestras.extend_from_slice(&resto[..resto.len().min(total - muestras.len())]);
+    }
+    if muestras.is_empty() {
+        return Err("no hay sonido en ese punto".into());
+    }
+    let datos = (muestras.len() * 2) as u32;
+    let mut out = Vec::with_capacity(44 + datos as usize);
+    out.extend_from_slice(b"RIFF");
+    out.extend_from_slice(&(36 + datos).to_le_bytes());
+    out.extend_from_slice(b"WAVEfmt ");
+    out.extend_from_slice(&16u32.to_le_bytes());
+    out.extend_from_slice(&1u16.to_le_bytes());
+    out.extend_from_slice(&(canales as u16).to_le_bytes());
+    out.extend_from_slice(&frecuencia.to_le_bytes());
+    out.extend_from_slice(&(frecuencia * canales as u32 * 2).to_le_bytes());
+    out.extend_from_slice(&(canales as u16 * 2).to_le_bytes());
+    out.extend_from_slice(&16u16.to_le_bytes());
+    out.extend_from_slice(b"data");
+    out.extend_from_slice(&datos.to_le_bytes());
+    for m in muestras {
+        out.extend_from_slice(&m.to_le_bytes());
+    }
+    Ok(out)
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn el_tono_es_un_wav_del_trozo_pedido() {
+        let samples: Vec<i32> = (0..8000 * 2 * 3).map(|i| ((i * 37) % 20_000) - 10_000).collect();
+        let pcm = mmpt_core::gosbi::Pcm { sample_rate: 8000, channels: 2, bits: 16, samples };
+        let bytes = convertidor::mmpt::write_mmpt2(&pcm, &convertidor::mmpt::Ficha::default()).unwrap();
+        let abre = || crate::mmpt2::Mmpt2Reader::open(std::io::Cursor::new(bytes.clone())).unwrap();
+        let wav = tono_wav(abre(), 1000, 1000).unwrap();
+        assert_eq!(&wav[..4], b"RIFF");
+        assert_eq!(&wav[8..16], b"WAVEfmt ");
+        assert_eq!(wav.len(), 44 + 8000 * 2 * 2);
+        // Pide más de lo que queda: sale hasta el final.
+        assert_eq!(tono_wav(abre(), 2500, 30_000).unwrap().len(), 44 + 4000 * 2 * 2);
+        assert!(tono_wav(abre(), 10_000, 1000).is_err());
+    }
+    use super::*;
+
+    #[test]
+    fn planos_semiplanos_con_paso_y_recorte() {
+        // Imagen 6x4 con 8 bytes por línea y recorte de 1 px a la izquierda; croma intercalada (paso 2), como NV12.
+        let mut y = vec![0u8; 8 * 4];
+        for f in 0..4 {
+            for c in 0..8 {
+                y[f * 8 + c] = (f * 10 + c) as u8;
+            }
+        }
+        let uv: Vec<u8> = (0..16).map(|i| 100 + i as u8).collect();
+        let (u, v) = (&uv[..], &uv[1..]);
+        let mut out = Vec::new();
+        let planos = [
+            Plano { datos: &y, paso_fila: 8, paso_pixel: 1 },
+            Plano { datos: u, paso_fila: 8, paso_pixel: 2 },
+            Plano { datos: v, paso_fila: 8, paso_pixel: 2 },
+        ];
+        assert!(planos_a_i420(planos, 2, 0, (4, 4), 4, 4, &mut out));
+        assert_eq!(&out[..4], &[2, 3, 4, 5]);
+        assert_eq!(&out[12..16], &[32, 33, 34, 35]);
+        // U: recorte 1 (2/2), pasos de 2 → 102, 104; V: 103, 105.
+        assert_eq!(&out[16..18], &[102, 104]);
+        assert_eq!(&out[20..22], &[103, 105]);
+    }
+
+    #[test]
+    fn imagen_mas_pequena_repite_el_borde_y_datos_cortos_fallan() {
+        let y = [7u8; 4];
+        let c = [9u8; 1];
+        let mut out = Vec::new();
+        let p = || [
+            Plano { datos: &y, paso_fila: 2, paso_pixel: 1 },
+            Plano { datos: &c, paso_fila: 1, paso_pixel: 1 },
+            Plano { datos: &c, paso_fila: 1, paso_pixel: 1 },
+        ];
+        assert!(planos_a_i420(p(), 0, 0, (2, 2), 4, 4, &mut out));
+        assert_eq!(out.len(), 24);
+        assert!(out[..16].iter().all(|&v| v == 7));
+        assert!(!planos_a_i420(p(), 2, 2, (2, 2), 4, 4, &mut out), "recorte fuera de los datos");
+        let cero = [Plano { datos: &y, paso_fila: 2, paso_pixel: 0 }, Plano { datos: &c, paso_fila: 1, paso_pixel: 1 }, Plano { datos: &c, paso_fila: 1, paso_pixel: 1 }];
+        assert!(!planos_a_i420(cero, 0, 0, (2, 2), 2, 2, &mut out));
+    }
+
+    #[test]
+    fn cuadros_por_segundo() {
+        let mut t = VideoTrack {
+            mime: "video/avc",
+            codec: "avc1".into(),
+            width: 2,
+            height: 2,
+            rotation: 0,
+            csd: vec![],
+            nal_length: None,
+            samples: vec![],
+            duration_us: 10_000_000,
+        };
+        assert_eq!(fps(&t), (30, 1));
+        t.samples = vec![convertidor::importa::mp4::Sample { offset: 0, size: 1, pts_us: 0, sync: true }; 300];
+        assert_eq!(fps(&t), (30_000, 1000));
+        t.duration_us = 10_010_000;
+        assert_eq!(fps(&t), (29_970, 1000));
+    }
+}

@@ -10,8 +10,6 @@ use jni::objects::{JClass, JObject, JString, JValue};
 use jni::sys::{jint, jlong, jstring};
 use jni::JNIEnv;
 
-use crate::catalog::{Catalog, Entry, SourceFile};
-use crate::convert::{self, Converted};
 
 fn to_java(env: &mut JNIEnv, text: &str) -> jstring {
     env.new_string(text).map(|s| s.into_raw()).unwrap_or(std::ptr::null_mut())
@@ -24,128 +22,6 @@ fn from_java(env: &mut JNIEnv, text: &JString) -> String {
 /// SAFETY: el descriptor lo entrega Kotlin con `detachFd()`, así que nadie más lo cierra.
 fn file(fd: jint) -> Option<File> {
     (fd >= 0).then(|| unsafe { File::from_raw_fd(fd) })
-}
-
-fn catalog<'a>(handle: jlong) -> Option<&'a mut Catalog> {
-    // SAFETY: `handle` sale de `catalogOpen` y Kotlin lo usa desde un solo hilo hasta `catalogClose`.
-    (handle != 0).then(|| unsafe { &mut *(handle as *mut Catalog) })
-}
-
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogOpen(
-    mut env: JNIEnv, _: JClass, json: JString,
-) -> jlong {
-    let text = from_java(&mut env, &json);
-    Box::into_raw(Box::new(Catalog::from_json(&text))) as jlong
-}
-
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogClose(_: JNIEnv, _: JClass, handle: jlong) {
-    if handle != 0 {
-        // SAFETY: ver `catalog`; tras esto Kotlin olvida el número.
-        drop(unsafe { Box::from_raw(handle as *mut Catalog) });
-    }
-}
-
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogJson(
-    mut env: JNIEnv, _: JClass, handle: jlong,
-) -> jstring {
-    let json = catalog(handle).map(|c| c.to_json()).unwrap_or_default();
-    to_java(&mut env, &json)
-}
-
-/// `known`: lista JSON de direcciones de originales que ya tiene la biblioteca. Devuelve la lista JSON de
-/// canciones convertidas (`LibrarySong`) para mostrarlas y reproducirlas desde la carpeta de destino.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogLibrary(
-    mut env: JNIEnv, _: JClass, handle: jlong, known: JString,
-) -> jstring {
-    let text = from_java(&mut env, &known);
-    let known: Vec<String> = serde_json::from_str(&text).unwrap_or_default();
-    let songs = catalog(handle).map(|c| c.library(&known)).unwrap_or_default();
-    let json = serde_json::to_string(&songs).unwrap_or_else(|_| "[]".into());
-    to_java(&mut env, &json)
-}
-
-/// `sources`: lista JSON de `SourceFile`. Devuelve el plan JSON: `{pending, unsupported, invalid, converted}`.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogPending(
-    mut env: JNIEnv, _: JClass, handle: jlong, sources: JString,
-) -> jstring {
-    let text = from_java(&mut env, &sources);
-    let plan = catalog(handle).map(|c| c.plan(&text)).unwrap_or_default();
-    let json = serde_json::to_string(&plan).unwrap_or_else(|_| "{}".into());
-    to_java(&mut env, &json)
-}
-
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogFileName(
-    mut env: JNIEnv, _: JClass, handle: jlong, source: JString, title: JString, artist: JString,
-) -> jstring {
-    let source: Option<SourceFile> = serde_json::from_str(&from_java(&mut env, &source)).ok();
-    let (title, artist) = (from_java(&mut env, &title), from_java(&mut env, &artist));
-    let name = match (catalog(handle), source) {
-        (Some(c), Some(s)) => c.file_name_for(&s, &title, &artist),
-        _ => String::new(),
-    };
-    to_java(&mut env, &name)
-}
-
-/// Guarda una canción convertida. `info` es el JSON que devolvió `convert`.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogPut(
-    mut env: JNIEnv, _: JClass, handle: jlong, source: JString, file: JString, cover: JString, info: JString,
-) -> jint {
-    let source: Option<SourceFile> = serde_json::from_str(&from_java(&mut env, &source)).ok();
-    let info: Option<Converted> = serde_json::from_str(&from_java(&mut env, &info)).ok();
-    let file = from_java(&mut env, &file);
-    let cover = Some(from_java(&mut env, &cover)).filter(|c| !c.is_empty());
-    match (catalog(handle), source, info) {
-        (Some(c), Some(source), Some(info)) if !file.is_empty() => {
-            c.put(Entry { source, file, cover, info });
-            c.entries.len() as jint
-        }
-        _ => -1,
-    }
-}
-
-/// Lee de `inFd` (MP3, AAC, FLAC, OGG o WAV) y escribe `.mpt4` en `outFd`.
-/// `listener` es un `MotorNative.Listener`: `onProgress(ms): Boolean` (false = cancelar) y `onCover(ByteArray)`.
-/// Devuelve JSON: `{"ok":true,"info":{…}}` o `{"ok":false,"error":"…","cancelled":bool}`.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_convert(
-    mut env: JNIEnv, _: JClass, in_fd: jint, extension: JString, out_fd: jint, quality: jint, listener: JObject,
-) -> jstring {
-    let extension = from_java(&mut env, &extension);
-    let (Some(input), Some(output)) = (file(in_fd), file(out_fd)) else {
-        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo","cancelled":false}"#);
-    };
-    let mut output = std::io::BufWriter::with_capacity(256 * 1024, output);
-    let mut cover = None;
-    let result = crate::guard(Err(convert::ConvertError::Read("el archivo está dañado".into())), || {
-        convert::convert(input, &extension, &mut output, quality.clamp(0, 2) as u8, &mut cover, |ms| {
-            env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
-                .and_then(|v| v.z())
-                .unwrap_or(false)
-        })
-    });
-    if let Some(bytes) = cover {
-        if let Ok(array) = env.byte_array_from_slice(&bytes) {
-            let _ = env.call_method(&listener, "onCover", "([B)V", &[JValue::Object(&array)]);
-        }
-    }
-    let json = match result {
-        Ok(info) => serde_json::json!({ "ok": true, "info": info }).to_string(),
-        Err(e) => serde_json::json!({
-            "ok": false, "error": e.to_string(), "cancelled": e == convert::ConvertError::Cancelled
-        })
-        .to_string(),
-    };
-    if env.exception_check().unwrap_or(false) {
-        let _ = env.exception_clear();
-    }
-    to_java(&mut env, &json)
 }
 
 /// Convierte cualquier audio soportado de `inFd` a `.mmpt2` en `outFd`, sin recomprimir (el perfil se aplica al reproducir).
@@ -251,48 +127,22 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2
     to_java(&mut env, &json)
 }
 
-/// Canciones del índice con más calidad que `quality`: JSON `[{"source":"…","file":"…","duration_ms":…}]`.
+/// Convierte un vídeo ajeno de `inFd` (MP4, MOV, 3GP) a `.mmpt5` en `outFd`, con el códec propio. `progress` es un
+/// `MotorNative.Progress`: `onProgress(perMille): Boolean` (false = cancelar). Devuelve `{"ok":true,"width","height",
+/// "frames","silent"}` o `{"ok":false,"error","noVideo","cancelled"}` (`noVideo`: el MP4 solo tiene sonido; va a
+/// `.mmpt2`). Los descriptores pasan a Rust y se cierran aquí.
 #[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogCompressible(
-    mut env: JNIEnv, _: JClass, handle: jlong, quality: jint,
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt5Convert(
+    mut env: JNIEnv, _: JClass, in_fd: jint, out_fd: jint, title: JString, progress: JObject,
 ) -> jstring {
-    let list: Vec<_> = catalog(handle)
-        .map(|c| {
-            c.compressible(quality.clamp(0, 2) as u8)
-                .into_iter()
-                .map(|e| serde_json::json!({ "source": e.source.id, "file": e.file, "duration_ms": e.info.duration_ms }))
-                .collect()
-        })
-        .unwrap_or_default();
-    to_java(&mut env, &serde_json::Value::Array(list).to_string())
-}
-
-/// Anota la nueva calidad de una canción ya recomprimida. `false` si no está en el índice.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogRecompressed(
-    mut env: JNIEnv, _: JClass, handle: jlong, source: JString, quality: jint, channels: jint, bytes: jlong,
-) -> jni::sys::jboolean {
-    let source = from_java(&mut env, &source);
-    let r = convert::Recompressed { quality: quality.clamp(0, 2) as u8, channels: channels.clamp(1, 255) as u8, bytes: bytes.max(0) as u64 };
-    let ok = catalog(handle).is_some_and(|c| c.recompressed(&source, r));
-    ok as jni::sys::jboolean
-}
-
-/// Lee un `.mpt4` de `inFd` y lo escribe en `outFd` con la calidad `quality` (el motor baja la compresión).
-/// `listener.onProgress(ms)` devuelve `false` para cancelar. Devuelve JSON `{"ok":true,"info":{quality,channels,bytes}}`
-/// o `{"ok":false,"error":"…","cancelled":bool}`.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_recompress(
-    mut env: JNIEnv, _: JClass, in_fd: jint, out_fd: jint, quality: jint, listener: JObject,
-) -> jstring {
+    use crate::convertir::android::{convierte, Fallo};
+    let title = from_java(&mut env, &title);
     let (Some(input), Some(output)) = (file(in_fd), file(out_fd)) else {
-        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo","cancelled":false}"#);
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
     };
-    let input = std::io::BufReader::with_capacity(256 * 1024, input);
-    let mut output = std::io::BufWriter::with_capacity(256 * 1024, output);
-    let result = crate::guard(Err(convert::ConvertError::Read("el archivo está dañado".into())), || {
-        convert::recompress(input, &mut output, quality.clamp(0, 2) as u8, |ms| {
-            env.call_method(&listener, "onProgress", "(J)Z", &[JValue::Long(ms as jlong)])
+    let result = crate::guard(Err(Fallo::Otro("el vídeo está dañado".into())), || {
+        convierte(input, output, &title, |por_mil| {
+            env.call_method(&progress, "onProgress", "(I)Z", &[JValue::Int(por_mil as jint)])
                 .and_then(|v| v.z())
                 .unwrap_or(false)
         })
@@ -301,12 +151,102 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_recom
         let _ = env.exception_clear();
     }
     let json = match result {
-        Ok(info) => serde_json::json!({ "ok": true, "info": info }).to_string(),
-        Err(e) => serde_json::json!({
-            "ok": false, "error": e.to_string(), "cancelled": e == convert::ConvertError::Cancelled
-        })
-        .to_string(),
+        Ok(h) => serde_json::json!({ "ok": true, "width": h.ancho, "height": h.alto, "frames": h.cuadros, "silent": h.sin_sonido }),
+        Err(Fallo::SinVideo) => serde_json::json!({ "ok": false, "error": "no tiene vídeo", "noVideo": true }),
+        Err(Fallo::Cancelado) => serde_json::json!({ "ok": false, "error": "cancelado", "cancelled": true }),
+        Err(Fallo::Otro(e)) => serde_json::json!({ "ok": false, "error": e }),
     };
+    to_java(&mut env, &json.to_string())
+}
+
+/// Cambia la ficha de un `.mmpt2` (`inFd`) y escribe el archivo entero en `outFd`; el audio no se toca. `change` es
+/// JSON con solo lo que cambia: `title`, `artist`, `album`, `genre`, `lyrics` (vacía la quita), `removeCover`;
+/// `cover` (JPEG/PNG) pone portada nueva. Devuelve `{"ok":true}` o `{"ok":false,"error"}`.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Retag(
+    mut env: JNIEnv, _: JClass, in_fd: jint, out_fd: jint, change: JString, cover: jni::objects::JByteArray,
+) -> jstring {
+    let change = from_java(&mut env, &change);
+    let cover = if cover.is_null() { None } else { env.convert_byte_array(&cover).ok() };
+    let (Some(mut input), Some(mut output)) = (file(in_fd), file(out_fd)) else {
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
+    };
+    let json = crate::guard(r#"{"ok":false,"error":"el archivo está dañado"}"#.to_string(), || {
+        use std::io::{Read, Write};
+        let c: serde_json::Value = serde_json::from_str(&change).unwrap_or_default();
+        let texto = |k: &str| c.get(k).and_then(|v| v.as_str()).map(str::to_owned);
+        let cambio = crate::ficha::Cambio {
+            titulo: texto("title"),
+            artista: texto("artist"),
+            album: texto("album"),
+            genero: texto("genre"),
+            letra: texto("lyrics"),
+            portada: cover,
+            quitar_portada: c.get("removeCover").and_then(|v| v.as_bool()).unwrap_or(false),
+        };
+        let mut datos = Vec::new();
+        if let Err(e) = Read::take(&mut input, crate::ficha::MAX_EDITABLE as u64 + 1).read_to_end(&mut datos) {
+            return serde_json::json!({ "ok": false, "error": format!("no se pudo leer: {e}") }).to_string();
+        }
+        match crate::ficha::reetiqueta(&datos, &cambio) {
+            Ok(bytes) => match output.write_all(&bytes).and_then(|_| output.flush()) {
+                Ok(()) => serde_json::json!({ "ok": true }).to_string(),
+                Err(e) => serde_json::json!({ "ok": false, "error": format!("no se pudo escribir: {e}") }).to_string(),
+            },
+            Err(e) => serde_json::json!({ "ok": false, "error": e }).to_string(),
+        }
+    });
+    to_java(&mut env, &json)
+}
+
+/// Fotograma de vista previa de un `.mmpt5` en `ms`, con el lado mayor hasta `maxSide`: `[ancho, alto, píxeles ARGB…]`
+/// (como `Bitmap.createBitmap(int[])`), o `null` si no se pudo leer. El descriptor pasa a Rust.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt5Frame(
+    env: JNIEnv, _: JClass, fd: jint, ms: jlong, max_side: jint,
+) -> jni::sys::jintArray {
+    let Some(input) = file(fd) else { return std::ptr::null_mut() };
+    let frame = crate::guard(None, || {
+        crate::mmpt5::fotograma(std::io::BufReader::new(input), ms.max(0) as u64, max_side.clamp(16, 2048) as usize).ok()
+    });
+    let Some((w, h, px)) = frame else { return std::ptr::null_mut() };
+    let mut out = Vec::with_capacity(px.len() + 2);
+    out.push(w as i32);
+    out.push(h as i32);
+    out.extend(px.into_iter().map(|p| p as i32));
+    let Ok(len) = i32::try_from(out.len()) else { return std::ptr::null_mut() };
+    match env.new_int_array(len) {
+        Ok(a) => {
+            if env.set_int_array_region(&a, 0, &out).is_err() {
+                return std::ptr::null_mut();
+            }
+            a.into_raw()
+        }
+        Err(_) => std::ptr::null_mut(),
+    }
+}
+
+/// Tono de llamada: `lengthMs` del `.mmpt2` (`inFd`) desde `startMs`, en WAV, escrito en `outFd`. Android no sabe
+/// sonar `.mmpt2`; esto es trabajo del convertidor. `{"ok":true}` o `{"ok":false,"error"}`.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Ringtone(
+    mut env: JNIEnv, _: JClass, in_fd: jint, out_fd: jint, start_ms: jlong, length_ms: jlong,
+) -> jstring {
+    let (Some(input), Some(mut output)) = (file(in_fd), file(out_fd)) else {
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
+    };
+    let json = crate::guard(r#"{"ok":false,"error":"el archivo está dañado"}"#.to_string(), || {
+        use std::io::Write;
+        let wav = crate::mmpt2::Mmpt2Reader::open(std::io::BufReader::new(input))
+            .and_then(|r| crate::convertir::tono_wav(r, start_ms.max(0) as u64, length_ms.max(0) as u64));
+        match wav {
+            Ok(bytes) => match output.write_all(&bytes).and_then(|_| output.flush()) {
+                Ok(()) => serde_json::json!({ "ok": true }).to_string(),
+                Err(e) => serde_json::json!({ "ok": false, "error": format!("no se pudo escribir: {e}") }).to_string(),
+            },
+            Err(e) => serde_json::json!({ "ok": false, "error": e }).to_string(),
+        }
+    });
     to_java(&mut env, &json)
 }
 
@@ -317,7 +257,7 @@ use std::sync::Arc;
 use jni::sys::{jboolean, jfloat, jlongArray, JNI_FALSE, JNI_TRUE};
 
 use crate::output::Output;
-use crate::player::{Engine, Original, Pcm};
+use crate::player::{Engine, Pcm};
 
 /// Lo que Kotlin sostiene con un número: el motor, su salida y su hilo de decodificación.
 struct Player {
@@ -333,20 +273,18 @@ fn player<'a>(handle: jlong) -> Option<&'a mut Player> {
     (handle != 0).then(|| unsafe { &mut *(handle as *mut Player) })
 }
 
-/// `kind` 0 = `.mpt4` convertido, 1 = original sin convertir (MP3, FLAC…), 2 = `.mmpt2` (por partes, desde disco).
-fn open_pcm(env: &mut JNIEnv, fd: jint, kind: jint, extension: &JString) -> Option<Box<dyn Pcm>> {
+/// Abre el sonido de un `.mmpt2` o de un `.mmpt5` (mismos bloques AUDF y SEEK), por partes desde disco. Stone solo
+/// reproduce sus formatos propios: `kind` debe ser 2 ([`KIND_PROPIO`]).
+fn open_pcm(fd: jint, kind: jint) -> Option<Box<dyn Pcm>> {
     let file = file(fd)?;
-    let ext = if kind == 1 { from_java(env, extension) } else { String::new() };
-    crate::guard(None, move || {
-        if kind == 0 {
-            crate::convert::Mpt4Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
-        } else if kind == 2 {
-            crate::mmpt2::Mmpt2Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
-        } else {
-            crate::source::open(file, &ext).ok().map(|o| Box::new(Original(o)) as Box<dyn Pcm>)
-        }
-    })
+    if kind != KIND_PROPIO {
+        return None;
+    }
+    crate::guard(None, move || crate::mmpt2::Mmpt2Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>))
 }
+
+/// Tipo de archivo que Kotlin pasa a `playerLoad`: el único que queda, `.mmpt2` o `.mmpt5`.
+const KIND_PROPIO: jint = 2;
 
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerCreate(_: JNIEnv, _: JClass) -> jlong {
@@ -373,56 +311,45 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 /// Carga una canción desde `startMs`, sin empezar a sonar. Devuelve false si no se pudo abrir.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerLoad(
-    mut env: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, kind: jint, extension: JString, start_ms: jlong,
+    _: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, kind: jint, start_ms: jlong,
 ) -> jboolean {
     let Some(p) = player(handle) else { return JNI_FALSE };
-    let Some(pcm) = open_pcm(&mut env, fd, kind, &extension) else { return JNI_FALSE };
+    let Some(pcm) = open_pcm(fd, kind) else { return JNI_FALSE };
     p.video = None; // otra canción: el video anterior se apaga (Kotlin abre el nuevo con playerVideoOpen)
     p.engine.load(id, pcm, start_ms.max(0) as u64);
     JNI_TRUE
 }
 
-/// Carga `durationMs` de silencio como canción `id`: el reloj de un video sin sonido.
-#[no_mangle]
-pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerLoadSilence(
-    _: JNIEnv, _: JClass, handle: jlong, id: jlong, duration_ms: jlong, start_ms: jlong,
-) -> jboolean {
-    let Some(p) = player(handle) else { return JNI_FALSE };
-    p.video = None;
-    p.engine.load(id, Box::new(crate::player::Silence::new(duration_ms.max(1) as u64)), start_ms.max(0) as u64);
-    JNI_TRUE
-}
-
-/// Qué es este video y si el motor puede ponerlo: JSON `{"ok":true,"mime","width","height","rotation",
-/// "durationMs","hasAudio"}` (ancho y alto ya girados) o `{"ok":false,"error":"…"}`.
+/// Qué es este `.mmpt5`: JSON `{"ok":true,"width","height","frames","durationMs","hasAudio":true}` o
+/// `{"ok":false,"error":"…"}`. Lee solo cabecera, tabla e índice del vídeo.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_videoProbe(mut env: JNIEnv, _: JClass, fd: jint) -> jstring {
-    let Some(mut f) = file(fd) else { return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#) };
-    let json = crate::guard(serde_json::json!({ "ok": false, "error": "MP4 dañado" }), || match crate::mp4::probe(&mut f) {
-        Ok(info) if !crate::video::can_decode(info.video.mime) => serde_json::json!({
-            "ok": false, "error": format!("este teléfono no decodifica {}", info.video.mime)
-        }),
-        Ok(info) => {
-            let (w, h) = info.video.display_size();
-            serde_json::json!({
-                "ok": true, "mime": info.video.mime, "width": w, "height": h, "rotation": info.video.rotation,
-                "durationMs": info.duration_ms, "hasAudio": info.has_audio
-            })
+    let Some(f) = file(fd) else { return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#) };
+    let json = crate::guard(serde_json::json!({ "ok": false, "error": "el vídeo está dañado" }), || {
+        let audio = f.try_clone().ok().is_some_and(|a| crate::mmpt2::Mmpt2Reader::open(a).is_ok());
+        match crate::mmpt5::Mmpt5Video::open(f) {
+            Ok(v) => {
+                let i = v.info();
+                serde_json::json!({
+                    "ok": true, "width": i.ancho, "height": i.alto, "frames": i.cuadros, "durationMs": i.duracion_ms,
+                    "hasAudio": audio
+                })
+            }
+            Err(e) => serde_json::json!({ "ok": false, "error": e }),
         }
-        Err(e) => serde_json::json!({ "ok": false, "error": e.to_string() }),
     });
     to_java(&mut env, &json.to_string())
 }
 
-/// Abre el video de la canción `id` (ya cargada con `playerLoad`/`playerLoadSilence`) desde `startMs`.
+/// Abre el vídeo del `.mmpt5` de la canción `id` (su sonido ya cargado con `playerLoad`) desde `startMs`.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerVideoOpen(
     _: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, start_ms: jlong,
 ) -> jboolean {
     let Some(p) = player(handle) else { return JNI_FALSE };
-    let Some(mut f) = file(fd) else { return JNI_FALSE };
-    let Some(info) = crate::guard(None, || crate::mp4::probe(&mut f).ok()) else { return JNI_FALSE };
-    p.video = Some(crate::video::Video::start(f, info, Arc::clone(&p.engine), id, start_ms.max(0) as u64));
+    let Some(f) = file(fd) else { return JNI_FALSE };
+    let Some(video) = crate::guard(None, || crate::mmpt5::Mmpt5Video::open(f).ok()) else { return JNI_FALSE };
+    p.video = Some(crate::video::Video::start(video, Arc::clone(&p.engine), id, start_ms.max(0) as u64));
     JNI_TRUE
 }
 
@@ -452,10 +379,10 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 /// La que sonará después, sin silencio entre ambas si comparten formato.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerSetNext(
-    mut env: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, kind: jint, extension: JString,
+    _: JNIEnv, _: JClass, handle: jlong, id: jlong, fd: jint, kind: jint,
 ) -> jboolean {
     let Some(p) = player(handle) else { return JNI_FALSE };
-    let Some(pcm) = open_pcm(&mut env, fd, kind, &extension) else { return JNI_FALSE };
+    let Some(pcm) = open_pcm(fd, kind) else { return JNI_FALSE };
     p.engine.set_next(id, pcm);
     JNI_TRUE
 }

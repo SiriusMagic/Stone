@@ -18,12 +18,17 @@ import org.json.JSONObject
 
 /** Reglas puras del convertidor (sin Android): qué archivos entran, cómo se llaman y cuáles se saltan. */
 object Mmpt2Naming {
-    /** Formatos que el convertidor sabe leer (`convertidor/`: MP3, AAC/M4A/MP4 de audio, FLAC, OGG, WAV). */
-    val SOURCE_EXTENSIONS = setOf("mp3", "m4a", "mp4", "aac", "flac", "ogg", "oga", "wav")
+    /** Videos (familia MP4) que el convertidor pasa a `.mmpt5`. Un MP4 sin imagen sale como `.mmpt2`. */
+    val VIDEO_EXTENSIONS = setOf("mp4", "m4v", "mov", "3gp", "3g2")
+
+    /** Formatos que el convertidor sabe leer (`convertidor/`: MP3, AAC/M4A, FLAC, OGG, WAV y los videos MP4). */
+    val SOURCE_EXTENSIONS = setOf("mp3", "m4a", "aac", "flac", "ogg", "oga", "wav") + VIDEO_EXTENSIONS
 
     fun extensionOf(name: String): String = name.substringAfterLast('.', "").lowercase()
 
     fun isSource(name: String): Boolean = name.contains('.') && extensionOf(name) in SOURCE_EXTENSIONS
+
+    fun isVideoSource(name: String): Boolean = name.contains('.') && extensionOf(name) in VIDEO_EXTENSIONS
 
     /** «Canción.mp3» → «Canción»: base del nombre de salida. No cambiar: decide qué ya está convertido. */
     fun titleOf(name: String): String = name.substringBeforeLast('.')
@@ -35,8 +40,15 @@ object Mmpt2Naming {
     fun displayTitleOf(name: String): String =
         titleOf(name).replace('_', ' ').replace(Regex("\\s+"), " ").trim().ifEmpty { titleOf(name) }
 
-    /** Una tarea por archivo de origen, en el mismo orden. [skip]: ya existe su salida, no se toca. */
-    data class Job(val source: String, val output: String, val skip: Boolean)
+    /**
+     * Una tarea por archivo de origen, en el mismo orden. [skip]: ya existe su salida, no se toca. Un video sale como
+     * `.mmpt5` ([output]); si resulta no tener imagen, su sonido sale como [audioOutput] (`.mmpt2`), que se salta si
+     * ya existe ([audioExists]).
+     */
+    data class Job(val source: String, val output: String, val skip: Boolean,
+        val audioOutput: String = output, val audioExists: Boolean = skip) {
+        val video: Boolean get() = output.endsWith(".mmpt5")
+    }
 
     /**
      * Nombres de salida para los originales de una carpeta. Dos originales que comparten nombre («a.mp3» y
@@ -44,22 +56,29 @@ object Mmpt2Naming {
      */
     fun plan(sources: List<String>, existing: Set<String>): List<Job> {
         val claimed = HashSet<String>()
-        return sources.map { source ->
-            val base = titleOf(source)
+        fun claim(base: String, extension: String): String {
             var n = 1
             var output: String
             do {
-                output = if (n == 1) "$base.mmpt2" else "$base ($n).mmpt2"
+                output = if (n == 1) "$base.$extension" else "$base ($n).$extension"
                 n++
             } while (output in claimed)
             claimed += output
-            Job(source, output, skip = output in existing)
+            return output
+        }
+        return sources.map { source ->
+            val base = titleOf(source)
+            val audio = claim(base, "mmpt2")
+            if (!isVideoSource(source)) return@map Job(source, audio, skip = audio in existing)
+            val video = claim(base, "mmpt5")
+            Job(source, video, skip = video in existing, audioOutput = audio, audioExists = audio in existing)
         }
     }
 }
 
 /**
- * Convierte la música de una carpeta de origen (SAF) a `.mmpt2` en una carpeta de destino, espejando las subcarpetas.
+ * Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino,
+ * espejando las subcarpetas.
  * Los originales no se tocan. Cada salida se escribe como `.part` y solo se renombra si terminó bien.
  * Corre en un proceso de Stone: si Android cierra la app, la pasada se reanuda al volver a iniciarla (lo ya hecho se salta).
  */
@@ -75,6 +94,8 @@ object Mmpt2Converter {
         val completed: Int = 0,
         val failed: Int = 0,
         val lastError: String = "",
+        /** Avance dentro del archivo en curso (0..1): los videos tardan, el audio va de un salto. */
+        val file: Float = 0f,
         /** Mensaje final de la última pasada («Listo…», «Detenido…»); vacío mientras corre. */
         val message: String = "",
     )
@@ -95,7 +116,7 @@ object Mmpt2Converter {
         return true
     }
 
-    /** Pide parar: el archivo en curso termina, y no se empieza ninguno más. */
+    /** Pide parar: un audio en curso termina, un video se corta (se borra su `.part`) y no se empieza ninguno más. */
     fun stop() { stopRequested = true }
 
     private class Pass(val ctx: Context) {
@@ -138,6 +159,11 @@ object Mmpt2Converter {
                 if (stopRequested) break
                 pass.index++
                 val file = sources.first { it.name == job.source }
+                if (job.skip && job.video) {
+                    pass.skipped++
+                    publish(pass, job.source, 1f)
+                    continue
+                }
                 if (job.skip) {
                     // Convertido antes de que se guardaran etiquetas: se le añaden sin volver a convertir el audio.
                     publish(pass, job.source)
@@ -150,9 +176,14 @@ object Mmpt2Converter {
                     continue
                 }
                 publish(pass, job.source)
-                val error = convertOne(pass.ctx, file, dst, job.output)
-                if (error == null) pass.converted++ else { pass.failed++; pass.lastError = "${job.source}: $error" }
-                publish(pass, job.source)
+                val result = if (job.video) convertVideo(pass, file, dst, job) else convertOne(pass.ctx, file, dst, job.output)
+                when {
+                    result == null -> pass.converted++
+                    result == ALREADY -> pass.skipped++
+                    result == CANCELLED -> Unit
+                    else -> { pass.failed++; pass.lastError = "${job.source}: $result" }
+                }
+                publish(pass, job.source, 1f)
             }
         }
         val base = pass.ctx.getString(
@@ -162,11 +193,45 @@ object Mmpt2Converter {
         return if (pass.failed > 0 && pass.lastError.isNotEmpty()) "$done ${pass.lastError}" else done
     }
 
-    private fun publish(pass: Pass, current: String) {
+    private fun publish(pass: Pass, current: String, file: Float = 0f) {
         _state.update {
             it.copy(index = pass.index, current = current, converted = pass.converted, skipped = pass.skipped,
-                completed = pass.completed, failed = pass.failed, lastError = pass.lastError)
+                completed = pass.completed, failed = pass.failed, lastError = pass.lastError, file = file)
         }
+    }
+
+    /**
+     * Convierte un video a `.mmpt5`: el motor lee el MP4, decodifica la imagen y la vuelve a codificar con el códec
+     * propio. Puede tardar varios minutos; «Detener» lo corta y borra el `.part`. Si el MP4 no trae imagen, sale su
+     * sonido como `.mmpt2` (o se salta si ya existe). Null si salió bien, [ALREADY], [CANCELLED] o el motivo.
+     */
+    private fun convertVideo(pass: Pass, file: DocumentFile, dst: DocumentFile, job: Mmpt2Naming.Job): String? {
+        val ctx = pass.ctx
+        val part = "${job.output}.part"
+        dst.findFile(part)?.delete() // restos de una pasada interrumpida: son nuestros
+        val target = dst.createFile("application/octet-stream", part) ?: return "no se pudo crear la salida"
+        val name = file.name.orEmpty()
+        val inFd = ctx.contentResolver.openFileDescriptor(file.uri, "r")?.detachFd()
+            ?: run { target.delete(); return "no se pudo abrir el original" }
+        val outFd = ctx.contentResolver.openFileDescriptor(target.uri, "w")?.detachFd()
+            ?: run { target.delete(); return "no se pudo escribir la salida" }
+        val json = runCatching {
+            JSONObject(MotorNative.mmpt5Convert(inFd, outFd, Mmpt2Naming.displayTitleOf(name)) { perMille ->
+                publish(pass, job.source, perMille / 1000f)
+                !stopRequested
+            })
+        }.getOrElse { return fail(target, "motor no responde") }
+        if (!json.optBoolean("ok")) {
+            target.delete()
+            return when {
+                json.optBoolean("cancelled") -> CANCELLED
+                json.optBoolean("noVideo") && job.audioExists -> ALREADY
+                json.optBoolean("noVideo") -> convertOne(ctx, file, dst, job.audioOutput)
+                else -> json.optString("error", "error desconocido")
+            }
+        }
+        if (!target.renameTo(job.output)) return fail(target, "no se pudo dar el nombre final")
+        return null
     }
 
     /** Reúne los originales por subcarpeta (ruta relativa como lista). */
@@ -237,6 +302,9 @@ object Mmpt2Converter {
         if (!current.delete() || !target.renameTo(output)) { target.delete(); return Completion.FAILED }
         return Completion.DONE
     }
+
+    private const val ALREADY = "\u0000ya"
+    private const val CANCELLED = "\u0000cancelado"
 
     private fun fail(target: DocumentFile, reason: String): String {
         target.delete()

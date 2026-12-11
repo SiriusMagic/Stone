@@ -1,33 +1,19 @@
 package com.zirakusa.stone.nativeapp.playback.audio
 
 import android.content.Context
-import android.media.MediaMetadataRetriever
 import androidx.core.net.toUri
+import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
 
 data class AudioAnalysis(val genre: String?, val bitrate: String?, val durationMs: Long)
 
-/** On-demand metadata classifier. It has no resident model and releases the retriever immediately. */
+/** Género y duración de una canción, desde la ficha de su `.mmpt2` (la lee el motor; no se carga el audio). */
 class AudioGenreAnalyzer(private val context: Context) {
-    fun analyze(uri: String): AudioAnalysis = runCatching {
-        val retriever = MediaMetadataRetriever()
-        try {
-            retriever.setDataSource(context, uri.toUri())
-            val rawGenre = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_GENRE)
-                ?.trim()?.takeIf { it.isNotEmpty() }
-            AudioAnalysis(normalize(rawGenre),
-                retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_BITRATE),
-                retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0)
-        } finally { retriever.release() }
-    }.getOrDefault(AudioAnalysis(null, null, 0))
+    fun analyze(uri: String): AudioAnalysis = Mmpt2Songs(context).info(uri.toUri())
+        ?.let { AudioAnalysis(normalize(it.genre.trim().ifEmpty { null }), null, it.durationMs) }
+        ?: AudioAnalysis(null, null, 0)
 
     /** The genre tag exactly as the file has it (null when empty or unreadable). */
-    fun rawGenre(uri: String): String? = runCatching {
-        val retriever = MediaMetadataRetriever()
-        try {
-            retriever.setDataSource(context, uri.toUri())
-            retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_GENRE)?.trim()?.takeIf { it.isNotEmpty() }
-        } finally { retriever.release() }
-    }.getOrNull()
+    fun rawGenre(uri: String): String? = Mmpt2Songs(context).info(uri.toUri())?.genre?.trim()?.takeIf { it.isNotEmpty() }
 
     private fun normalize(value: String?): String? {
         val genre = value?.lowercase() ?: return null

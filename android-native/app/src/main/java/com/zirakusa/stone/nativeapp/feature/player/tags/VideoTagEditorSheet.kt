@@ -140,9 +140,8 @@ import java.util.Locale
         InfoRow(R.string.tags_duration, formatVideoDuration(song.durationMs))
         InfoRow(R.string.tags_size, formatSize(song.size))
         InfoRow(R.string.tags_path, path)
-        document?.let {
-            Text(stringResource(if (it.nativeWriteAvailable) R.string.video_metadata_native_status
-                else R.string.video_metadata_internal_status), color = StonePalette.Muted, fontSize = 12.sp,
+        if (document != null) {
+            Text(stringResource(R.string.video_metadata_internal_status), color = StonePalette.Muted, fontSize = 12.sp,
                 modifier = Modifier.padding(top = 18.dp))
         }
     }

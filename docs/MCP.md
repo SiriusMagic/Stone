@@ -97,8 +97,9 @@ una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de ped
 - `metadata_rename`: plantillas `{title} {artist} {album} {file} {date} {n} {n:2}`, `clean`
   (quita `_`, extensiones, `[1080p]`, `x264`, IDs de YouTube…) y `find`/`replace` con regex.
 - Los lotes devuelven `total`, `updated`, `failed`, `durationMs`, `batchId` y un resultado por elemento.
-- Las letras guardadas por API también se escriben dentro del archivo (MP3, FLAC, M4A) cuando Android
-  ya lo permite: `embeddedInFile: true`. `metadata_undo` restaura también el archivo.
+- Las letras guardadas por API también se escriben dentro del archivo cuando es un `.mmpt2` y Android
+  ya lo permite: `embeddedInFile: true`. `metadata_undo` restaura también el archivo. Desde 1.8.18 Stone solo
+  escribe fichas en `.mmpt2` (lo hace su motor); los cambios de un video `.mmpt5` se guardan en Stone.
 
 ### Lotes grandes, trabajos y límites de lrclib.net / iTunes
 

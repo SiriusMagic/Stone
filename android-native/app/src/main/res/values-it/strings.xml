@@ -314,8 +314,7 @@
     <string name="video_metadata_date">Data</string>
     <string name="video_metadata_genre">Genere</string>
     <string name="video_metadata_frame">Usa il fotogramma attuale</string>
-    <string name="video_metadata_native_status">Viene scritto direttamente nel file MP4 senza ricomprimere il video.</string>
-    <string name="video_metadata_internal_status">Questo formato o percorso non consente una scrittura sicura; verrà salvato in Stone.</string>
+    <string name="video_metadata_internal_status">Le modifiche a un video .mmpt5 vengono salvate in Stone, senza riscrivere il file.</string>
     <string name="video_metadata_saved_native">Metadati scritti nel file e salvati in Stone.</string>
     <string name="video_metadata_saved_internal">Metadati salvati in Stone; il file originale non è stato modificato.</string>
     <string name="video_metadata_native_failed">Impossibile modificare il file. Le modifiche sono state salvate in Stone.</string>
@@ -335,7 +334,7 @@
     <string name="device_scan_grant">Concedi permesso</string>
     <string name="device_scan_open_settings">Apri impostazioni dell\'app</string>
     <string name="tags_saved_in_file">Tag salvati nel file originale.</string>
-    <string name="tags_format_unsupported">Questo formato non consente ancora di modificare i tag (compatibili: MP3, FLAC, M4A).</string>
+    <string name="tags_format_unsupported">Si possono modificare i tag solo dei file .mmpt2. Converti prima questo file.</string>
     <string name="audio_mode_sleepy">Dormiglione</string>
     <string name="audio_mode_sleepy_info" formatted="false">Per ascoltare a letto senza disturbare: il volume massimo resta al 10&#160;% e anche il livello più basso suona morbido. Risparmia batteria.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -482,7 +481,7 @@
     <string name="lyrics_follow">Segui il brano</string>
     <string name="lyrics_file_saved">Testo salvato anche nel file: viaggia con il brano quando lo condividi.</string>
     <string name="lyrics_file_failed">Testo salvato in Stone, ma non nel file: %1$s</string>
-    <string name="lyrics_file_unsupported">Testo salvato in Stone. Questo formato non può contenere il testo nel file (MP3, FLAC e M4A sì).</string>
+    <string name="lyrics_file_unsupported">Testo salvato in Stone. Solo i file .mmpt2 conservano il testo nel file.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_video">Video</string>
     <string name="settings_section_notifications">Notifiche</string>
@@ -560,9 +559,9 @@
 
     <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Cartella di destinazione</string>
-    <string name="conv_menu">Convertitore audio</string>
-    <string name="conv_hint">Converte la tua musica nel formato proprio di Stone, .mmpt2. Scegli la cartella di origine e quella di destinazione; gli originali non vengono toccati né ricompressi.</string>
-    <string name="conv_formats">Accetta MP3, M4A/MP4 (audio), AAC, FLAC, OGG e WAV.</string>
+    <string name="conv_menu">Convertitore</string>
+    <string name="conv_hint">Converte la tua musica in .mmpt2 e i tuoi video in .mmpt5, i formati propri di Stone: riproduce solo quelli. Scegli la cartella di origine e quella di destinazione; gli originali non vengono toccati.</string>
+    <string name="conv_formats">Accetta MP3, M4A, AAC, FLAC, OGG e WAV (in .mmpt2) e video MP4, MOV, M4V e 3GP (in .mmpt5, con il codec video proprio di Stone; qualche minuto per video).</string>
     <string name="conv_source">Cartella di origine</string>
     <string name="conv_destination">Cartella di destinazione</string>
     <string name="conv_no_folder">Non scelta</string>
@@ -575,7 +574,7 @@
     <string name="conv_done">Fatto: %1$d convertiti, %2$d già presenti, %3$d con errori.</string>
     <plurals name="conv_completed"><item quantity="one">%1$d brano già convertito ha ricevuto copertina e tag dall’originale.</item><item quantity="many">%1$d brani già convertiti hanno ricevuto copertina e tag dall’originale.</item><item quantity="other">%1$d brani già convertiti hanno ricevuto copertina e tag dall’originale.</item></plurals>
     <string name="conv_stopped">Fermato: %1$d convertiti, %2$d già presenti, %3$d con errori. Il resto si può riprendere.</string>
-    <string name="conv_empty">Nella cartella di origine non c\'è audio in un formato supportato.</string>
+    <string name="conv_empty">Nella cartella di origine non ci sono audio o video in un formato supportato.</string>
     <string name="conv_no_engine">Il motore di Stone non è disponibile su questo telefono.</string>
     <string name="conv_no_access">Stone non può leggere la cartella di origine o scrivere in quella di destinazione.</string>
 </resources>
