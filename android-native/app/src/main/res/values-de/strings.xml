@@ -15,6 +15,7 @@
     <string name="albums">Alben</string>
     <string name="no_results">Keine Songs gefunden.</string>
     <string name="scan_failed">Der Ordner konnte nicht gelesen werden. Prüfe den Zugriff oder wähle ihn erneut. Die bisherige Mediathek bleibt erhalten.</string>
+    <string name="scan_folder_unreadable">%1$s konnte nicht gelesen werden. Tippe hier, um ihn erneut zu wählen; der Rest der Mediathek ist aktuell.</string>
     <string name="playback_failed">Dieser Song konnte nicht abgespielt werden. Prüfe die Datei und den Zugriff auf ihren Ordner.</string>
     <string name="playback_connect_failed">Keine Verbindung zum Player. Öffne Stone erneut.</string>
     <string name="play">Abspielen</string>
@@ -340,6 +341,7 @@
     <string name="audio_mode_sports">Sport</string>
     <string name="audio_mode_sports_info" formatted="false">Zum Konzentrieren unterwegs: gute Qualität und stabile Wiedergabe. Gedacht für Geräuschunterdrückung.</string>
     <string name="anc_coming_soon">Geräuschunterdrückung kommt mit Kabelkopfhörern. Noch nicht verfügbar.</string>
+    <string name="anc">Geräuschunterdrückung (ANC)</string>
     <plurals name="folder_count"><item quantity="one">%1$d Ordner</item><item quantity="other">%1$d Ordner</item></plurals>
     <string name="video_rotate">Bildschirm drehen</string>
     <string name="video_rewind_10">10 s zurück</string>

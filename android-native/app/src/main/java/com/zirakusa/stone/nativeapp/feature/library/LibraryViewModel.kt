@@ -26,7 +26,8 @@ data class LibraryState(val songs: List<Song> = emptyList(), val scanning: Boole
     val playlists: List<StonePlaylist> = emptyList(), val favoriteIds: Set<String> = emptySet(),
     val recentIds: List<String> = emptyList(), val playCounts: Map<String, Int> = emptyMap(),
     val deletedSongs: List<Song> = emptyList(),
-    val playlistCovers: Map<String, String> = emptyMap())
+    val playlistCovers: Map<String, String> = emptyMap(),
+    val unreadableFolders: List<String> = emptyList())
 
 class LibraryViewModel(application: Application) : AndroidViewModel(application) {
     private data class UserSnapshot(val playlists: List<StonePlaylist>, val favorites: Set<String>,
@@ -87,8 +88,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         scanJob = viewModelScope.launch {
             previous?.join()
             loadJob.join()
-            repository.selectFolder(uri)
-            mutable.update { it.copy(hasFolder = true, failed = false) }
+            repository.selectFolder(uri, mutable.value.unreadableFolders)
+            mutable.update { it.copy(hasFolder = true, failed = false, unreadableFolders = emptyList()) }
             if (active) scan(true)
         }
     }
@@ -177,7 +178,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                     userStore.favoriteIds() to userStore.playCounts(songs)
                 }
                 mutable.update { it.copy(songs = songs, deletedSongs = refreshed.deletedSongs,
-                    favoriteIds = favorites, playCounts = counts) }
+                    favoriteIds = favorites, playCounts = counts, unreadableFolders = refreshed.unreadable) }
                 indexLyrics()
             }
         } catch (cancelled: CancellationException) { throw cancelled }

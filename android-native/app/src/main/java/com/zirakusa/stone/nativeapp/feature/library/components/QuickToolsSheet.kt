@@ -10,6 +10,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material.icons.outlined.GraphicEq
+import androidx.compose.material.icons.outlined.Headphones
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -40,7 +41,15 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     }
 }
 
-/** "Herramientas rápidas": the four sound modes, with the active one highlighted. */
+/** ANC on its own, next to the quick tools: noise cancelling is not a sound mode. */
+@Composable internal fun AncButton(onClick: () -> Unit) {
+    IconButton(onClick = onClick, modifier = Modifier.size(44.dp)) {
+        Icon(Icons.Outlined.Headphones, stringResource(R.string.anc), tint = StonePalette.IconTint,
+            modifier = Modifier.size(24.dp * StoneLook.iconScale))
+    }
+}
+
+/** "Herramientas rápidas": the sound modes, with the active one highlighted. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable internal fun QuickToolsSheet(actions: List<QuickActionDefinition>, activeIds: Set<String>,
     onAction: (String) -> Unit, onDismiss: () -> Unit) {

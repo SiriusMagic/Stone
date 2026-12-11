@@ -65,8 +65,9 @@ class FolderScanner(private val context: Context) {
                     var song = read.copy(isVideo = kind == LibraryFormats.Kind.VIDEO)
                     sidecars[entry.name.substringBeforeLast('.').lowercase()]?.takeIf { !song.isVideo }?.let { lyric ->
                         val lyricUri = DocumentsContract.buildDocumentUriUsingTree(tree, lyric.id)
-                        val value = context.contentResolver.openInputStream(lyricUri)?.bufferedReader()
-                            ?.use { source -> source.readText() }.orEmpty()
+                        // Una letra ilegible no debe dejar fuera la carpeta entera.
+                        val value = runCatching { context.contentResolver.openInputStream(lyricUri)?.bufferedReader()
+                            ?.use { source -> source.readText() } }.getOrNull().orEmpty()
                         val parsed = LyricsParser.parse(value)
                         if (parsed.plain.isNotEmpty()) song = song.copy(lyrics = parsed.plain,
                             syncedLyrics = parsed.synced)

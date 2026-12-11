@@ -15,6 +15,7 @@
     <string name="albums">Album</string>
     <string name="no_results">Nessun brano trovato.</string>
     <string name="scan_failed">Impossibile leggere la cartella. Controlla l\'accesso o sceglila di nuovo. La libreria precedente è stata mantenuta.</string>
+    <string name="scan_folder_unreadable">Impossibile leggere %1$s. Tocca qui per sceglierla di nuovo; il resto della libreria è aggiornato.</string>
     <string name="playback_failed">Impossibile riprodurre questo brano. Controlla il file e l\'accesso alla sua cartella.</string>
     <string name="playback_connect_failed">Impossibile collegarsi al lettore. Riapri Stone.</string>
     <string name="play">Riproduci</string>
@@ -340,6 +341,7 @@
     <string name="audio_mode_sports">Sport</string>
     <string name="audio_mode_sports_info" formatted="false">Per concentrarsi in movimento: buona qualità e riproduzione stabile. Pensato per la cancellazione del rumore.</string>
     <string name="anc_coming_soon">La cancellazione del rumore arriva con le cuffie con filo. Non ancora disponibile.</string>
+    <string name="anc">Cancellazione del rumore (ANC)</string>
     <plurals name="folder_count"><item quantity="one">%1$d cartella</item><item quantity="many">%1$d cartelle</item><item quantity="other">%1$d cartelle</item></plurals>
     <string name="video_rotate">Ruota schermo</string>
     <string name="video_rewind_10">Indietro di 10 s</string>

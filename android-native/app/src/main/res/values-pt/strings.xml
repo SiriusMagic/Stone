@@ -15,6 +15,7 @@
     <string name="albums">Álbuns</string>
     <string name="no_results">Nenhuma música encontrada.</string>
     <string name="scan_failed">Não foi possível ler a pasta. Verifique o acesso ou escolha-a novamente. A biblioteca anterior foi mantida.</string>
+    <string name="scan_folder_unreadable">Não foi possível ler %1$s. Toque aqui para escolhê-la de novo; o resto da biblioteca está atualizado.</string>
     <string name="playback_failed">Não foi possível tocar esta música. Verifique o arquivo e o acesso à pasta.</string>
     <string name="playback_connect_failed">Não foi possível conectar ao player. Abra o Stone novamente.</string>
     <string name="play">Tocar</string>
@@ -340,6 +341,7 @@
     <string name="audio_mode_sports">Esportes</string>
     <string name="audio_mode_sports_info" formatted="false">Para se concentrar em movimento: boa qualidade e reprodução estável. Pensado para cancelamento de ruído.</string>
     <string name="anc_coming_soon">O cancelamento de ruído chega com fones com fio. Ainda não está disponível.</string>
+    <string name="anc">Cancelamento de ruído (ANC)</string>
     <plurals name="folder_count"><item quantity="one">%1$d pasta</item><item quantity="many">%1$d pastas</item><item quantity="other">%1$d pastas</item></plurals>
     <string name="video_rotate">Girar tela</string>
     <string name="video_rewind_10">Voltar 10 s</string>

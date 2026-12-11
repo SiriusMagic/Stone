@@ -7,6 +7,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.GraphicEq
+import androidx.compose.material.icons.outlined.Headphones
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -30,7 +31,8 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
  * with the four sound modes — and Ajustes. Sort lives above the list, the equalizer in ⋮.
  */
 @Composable fun HomeNavigationRail(tools: List<QuickActionDefinition>, activeIds: Set<String>,
-    expanded: Boolean, onHome: () -> Unit, onQuickTools: () -> Unit, onSettings: () -> Unit) {
+    expanded: Boolean, onHome: () -> Unit, onQuickTools: () -> Unit, onSettings: () -> Unit,
+    onAnc: (() -> Unit)? = null) {
     Column(Modifier.fillMaxSize().padding(horizontal = 6.dp),
         horizontalAlignment = Alignment.CenterHorizontally) {
         val homeLabel = stringResource(R.string.home)
@@ -40,6 +42,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             StoneAvatar(Modifier.size(44.dp).clip(RoundedCornerShape(12.dp)))
             if (expanded) Text(homeLabel, Modifier.padding(start = 8.dp), maxLines = 1)
         }
+        onAnc?.let { RailAction(Icons.Outlined.Headphones, stringResource(R.string.anc), expanded, onClick = it) }
         if (tools.isNotEmpty()) {
             val activeMode = tools.firstOrNull { it.id.startsWith("audio_mode_") && it.id in activeIds }
             RailAction(activeMode?.icon ?: Icons.Outlined.GraphicEq,

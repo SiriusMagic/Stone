@@ -13,4 +13,14 @@ object LibraryFormats {
         "mmpt5" -> Kind.VIDEO
         else -> null
     }
+
+    /**
+     * true si la dirección guardada apunta a un archivo que la biblioteca lee (por su último tramo, ya decodificado:
+     * `…/document/primary%3AMusic%2Fa.mmpt2` → `a.mmpt2`). Sirve para tirar entradas viejas (MP3, `.mpt4`) de índices
+     * guardados por versiones anteriores. Una dirección sin nombre de archivo (MediaStore) no pasa.
+     */
+    fun acceptsUri(uri: String): Boolean {
+        val decoded = runCatching { java.net.URLDecoder.decode(uri.replace("+", "%2B"), "UTF-8") }.getOrDefault(uri)
+        return kindOf(decoded.substringAfterLast('/')) != null
+    }
 }

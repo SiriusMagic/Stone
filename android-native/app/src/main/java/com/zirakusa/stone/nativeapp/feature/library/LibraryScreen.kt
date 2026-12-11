@@ -13,6 +13,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -125,13 +126,11 @@ import kotlinx.coroutines.delay
         Toast.makeText(context, stoneResources.getString(R.string.quick_action_activated, label),
             Toast.LENGTH_SHORT).show()
     }
-    val dispatchQuickAction: (String) -> Unit = quick@{ id ->
-        if (id == "audio_anc") {
-            // ANC propio: aún sin audífonos cableados conectados. Se avisa, no se finge que está activo.
-            Toast.makeText(context, stoneResources.getString(R.string.anc_coming_soon), Toast.LENGTH_LONG).show()
-            quickToolsOpen = false
-            return@quick
-        }
+    // ANC propio: aún sin audífonos cableados conectados. Se avisa, no se finge que está activo.
+    val openAnc: (() -> Unit)? = if (settingsStore == null) null else {
+        { Toast.makeText(context, stoneResources.getString(R.string.anc_coming_soon), Toast.LENGTH_LONG).show() }
+    }
+    val dispatchQuickAction: (String) -> Unit = { id ->
         // Every shortcut gets immediate visual feedback. Stateful modes remain highlighted by
         // their real state.
         feedbackQuickActionId = id
@@ -164,7 +163,7 @@ import kotlinx.coroutines.delay
             expanded = layout.sidebarWidthDp >= 160f,
             onHome = { tab = LibraryTab.Songs; collection = null; query = ""; onHome() },
             onQuickTools = { quickToolsOpen = true },
-            onSettings = { onOpenSettings(); onSettingsSheetVisible(true) })
+            onSettings = { onOpenSettings(); onSettingsSheetVisible(true) }, onAnc = openAnc)
     }, player = { showPanel -> playerContent(showPanel, tab.isVideo) }) {
         val fixedChrome = Modifier.fillMaxWidth().zIndex(1f).background(StonePalette.Background)
         if (layout.sidebar) Box(fixedChrome) {
@@ -173,7 +172,7 @@ import kotlinx.coroutines.delay
         } else Box(fixedChrome) {
             LibraryHeader(onSettings = { onOpenSettings(); onSettingsSheetVisible(true) },
                 quickActions = headerTools, activeQuickActionIds = highlightedQuickActionIds,
-                onQuickTools = { quickToolsOpen = true }, compact = searchCollapsed && query.isEmpty())
+                onQuickTools = { quickToolsOpen = true }, onAnc = openAnc, compact = searchCollapsed && query.isEmpty())
         }
         // Search sits under the header and folds away while scrolling down, back on scrolling up.
         AnimatedVisibility(!searchCollapsed || query.isNotEmpty(), fixedChrome,
@@ -185,6 +184,11 @@ import kotlinx.coroutines.delay
         if (state.failed) Box(fixedChrome) {
             Text(stringResource(R.string.scan_failed), Modifier.padding(horizontal = 16.dp),
                 color = MaterialTheme.colorScheme.error)
+        } else if (state.unreadableFolders.isNotEmpty()) Box(fixedChrome.clickable(onClick = onFolder)) {
+            // Dice qué carpeta falla y cómo arreglarlo; el resto de la biblioteca sí se actualizó.
+            Text(stringResource(R.string.scan_folder_unreadable,
+                state.unreadableFolders.joinToString(", ") { com.zirakusa.stone.nativeapp.feature.motor.folderLabel(it) }),
+                Modifier.padding(horizontal = 16.dp, vertical = 6.dp), color = MaterialTheme.colorScheme.error)
         }
         Box(Modifier.weight(1f).fillMaxWidth().clipToBounds().zIndex(0f).nestedScroll(collapseSearch)) {
         // "Cambio de pestaña": the new tab slides in a little from its side while the old one fades.

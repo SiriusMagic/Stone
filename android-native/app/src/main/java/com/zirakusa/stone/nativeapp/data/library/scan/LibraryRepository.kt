@@ -7,6 +7,7 @@ import androidx.core.content.edit
 import androidx.core.net.toUri
 import com.zirakusa.stone.core.RefreshPolicy
 import com.zirakusa.stone.core.Song
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
@@ -16,7 +17,8 @@ import com.zirakusa.stone.nativeapp.data.library.user.SongDispositionStore
 import com.zirakusa.stone.nativeapp.data.library.user.SongFileDeleter
 import com.zirakusa.stone.nativeapp.automation.gosbi.GosbiWriter
 
-data class CachedLibrary(val songs: List<Song>, val deletedSongs: List<Song>)
+/** [unreadable]: carpetas elegidas que esta vez no se pudieron leer (permiso perdido, carpeta borrada…). */
+data class CachedLibrary(val songs: List<Song>, val deletedSongs: List<Song>, val unreadable: List<String> = emptyList())
 
 class LibraryRepository(context: Context) {
     private val appContext = context.applicationContext
@@ -47,8 +49,9 @@ class LibraryRepository(context: Context) {
         ?.toList().orEmpty().ifEmpty { listOfNotNull(preferences.getString("folder", null)) }
     val folder: String? get() = folders.firstOrNull()
 
-    fun selectFolder(uri: Uri) {
-        val selected = (folders + uri.toString()).distinct()
+    /** Añade [uri]; las carpetas de [replacing] (las que ya no se pueden leer) se quitan, porque la nueva las sustituye. */
+    fun selectFolder(uri: Uri, replacing: Collection<String> = emptyList()) {
+        val selected = (folders.filterNot { it in replacing && it != uri.toString() } + uri.toString()).distinct()
         preferences.edit {
             putStringSet("folders", selected.toSet())
             putString("folder", selected.firstOrNull())
@@ -72,28 +75,33 @@ class LibraryRepository(context: Context) {
         if (!policy.tryStart(manual, SystemClock.elapsedRealtime())) return null
         var success = false
         return try {
+            val unreadable = mutableListOf<String>()
             val songs = withContext(Dispatchers.IO) {
-                var scannedTrees = 0
+                // Una carpeta que falla no tumba a las demás: se conserva lo que ya se sabía de ella y se avisa.
                 val merged = trees.flatMap { tree ->
                     currentCoroutineContext().ensureActive()
                     val previous = cache.read(tree)
                     try {
-                        scanner.scan(tree.toUri(), previous).also { cache.write(tree, it); scannedTrees++ }
-                    } catch (error: Exception) {
-                        if (previous.isEmpty()) throw error
+                        if (!canRead(tree)) throw SecurityException("Stone ya no tiene permiso para esta carpeta")
+                        scanner.scan(tree.toUri(), previous).also { cache.write(tree, it) }
+                    } catch (cancelled: CancellationException) { throw cancelled }
+                    catch (_: Exception) {
+                        unreadable += tree
                         previous
                     }
                 }.distinctBy { it.id }.sortedBy { it.title.lowercase() }
-                if (trees.isNotEmpty() && scannedTrees == 0 && !scanDevice)
-                    throw IllegalStateException("No se pudo actualizar ninguna carpeta")
                 val deviceSongs = if (scanDevice) device.scan().also { cache.write(DEVICE_KEY, it) } else emptyList()
                 withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id })
             }
             success = true
             GosbiWriter.write(songs)
-            entries(songs)
+            entries(songs).copy(unreadable = unreadable)
         } finally { policy.finish(success, SystemClock.elapsedRealtime()) }
     }
+
+    /** Android recuerda el permiso de la carpeta (también tras reiniciar o actualizar Stone). */
+    private fun canRead(tree: String): Boolean =
+        appContext.contentResolver.persistedUriPermissions.any { it.isReadPermission && it.uri.toString() == tree }
 
     fun delete(song: Song) = disposition.delete(song.id)
     fun restoreDeleted(song: Song) = disposition.restoreDeleted(song.id)

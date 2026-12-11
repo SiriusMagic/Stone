@@ -15,6 +15,7 @@
     <string name="albums">Albums</string>
     <string name="no_results">Aucune chanson trouvée.</string>
     <string name="scan_failed">Impossible de lire le dossier. Vérifiez l\'accès ou choisissez-le à nouveau. La bibliothèque précédente est conservée.</string>
+    <string name="scan_folder_unreadable">Impossible de lire %1$s. Touchez ici pour la choisir à nouveau ; le reste de la bibliothèque est à jour.</string>
     <string name="playback_failed">Impossible de lire cette chanson. Vérifiez le fichier et l\'accès à son dossier.</string>
     <string name="playback_connect_failed">Impossible de se connecter au lecteur. Rouvrez Stone.</string>
     <string name="play">Lire</string>
@@ -340,6 +341,7 @@
     <string name="audio_mode_sports">Sport</string>
     <string name="audio_mode_sports_info" formatted="false">Pour se concentrer en mouvement : bonne qualité et lecture stable. Conçu pour la réduction de bruit.</string>
     <string name="anc_coming_soon">La réduction de bruit arrive avec les casques filaires. Pas encore disponible.</string>
+    <string name="anc">Réduction de bruit (ANC)</string>
     <plurals name="folder_count"><item quantity="one">%1$d dossier</item><item quantity="many">%1$d dossiers</item><item quantity="other">%1$d dossiers</item></plurals>
     <string name="video_rotate">Pivoter l\'écran</string>
     <string name="video_rewind_10">Reculer de 10 s</string>

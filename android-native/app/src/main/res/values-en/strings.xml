@@ -10,6 +10,7 @@
     <string name="folders">Folders</string><string name="artists">Artists</string><string name="albums">Albums</string>
     <string name="no_results">No songs found.</string>
     <string name="scan_failed">Could not read the folder. Check access or choose it again. Your previous library is preserved.</string>
+    <string name="scan_folder_unreadable">Couldn’t read %1$s. Tap here to choose it again; the rest of the library is up to date.</string>
     <string name="playback_failed">Could not play this song. Check the file and folder access.</string>
     <string name="playback_connect_failed">Could not connect to the player. Reopen Stone.</string>
     <string name="play">Play</string><string name="pause">Pause</string><string name="next">Next</string>
@@ -242,6 +243,7 @@
     <string name="audio_mode_sports">Sports</string>
     <string name="audio_mode_sports_info" formatted="false">Focus while moving: good quality and steady playback. Made for use with noise cancelling.</string>
     <string name="anc_coming_soon">Noise cancelling arrives with wired headphones. It is not available yet.</string>
+    <string name="anc">Noise cancelling (ANC)</string>
     <plurals name="folder_count"><item quantity="one">%1$d folder</item><item quantity="other">%1$d folders</item></plurals>
     <string name="video_rotate">Rotate screen</string>
     <string name="video_rewind_10">Back 10 s</string>

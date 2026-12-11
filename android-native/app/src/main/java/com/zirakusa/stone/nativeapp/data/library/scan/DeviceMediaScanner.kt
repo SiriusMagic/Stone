@@ -61,6 +61,8 @@ class DeviceMediaScanner(private val context: Context) {
             context.contentResolver.query(collection, projection, selection, null, null)?.use { cursor ->
                 fun text(index: Int) = cursor.getString(index)?.takeUnless { it == "<unknown>" }.orEmpty()
                 while (cursor.moveToNext()) {
+                    // Solo `.mmpt2`/`.mmpt5`: MP3, M4A, MP4… no entran en la biblioteca (son del convertidor).
+                    if (LibraryFormats.kindOf(text(2)) == null) continue
                     val uri = ContentUris.withAppendedId(collection, cursor.getLong(0))
                     val name = text(2).substringBeforeLast('.')
                     val folder = text(6).let { if (folderColumn() == FOLDER_LEGACY) it.substringBeforeLast('/').substringAfterLast('/') else it }
