@@ -38,9 +38,12 @@ class MotorLibrary(context: Context) {
         }.getOrNull().orEmpty()
         val fd = runCatching { resolver.openFileDescriptor(uri, "r") }.getOrNull() ?: return null
         val extension = name.ifEmpty { Uri.decode(source) }.substringAfterLast('.', "").lowercase()
-        // Una canción cargada desde la carpeta de destino ya es un `.mpt4`.
-        return if (extension == "mpt4") Opened(fd.detachFd(), MotorNative.KIND_MPT4, "mpt4")
-            else Opened(fd.detachFd(), MotorNative.KIND_ORIGINAL, extension)
+        // Una canción de la carpeta de destino ya es un `.mpt4` o un `.mmpt2`: se reproduce desde ese archivo.
+        return when (extension) {
+            "mpt4" -> Opened(fd.detachFd(), MotorNative.KIND_MPT4, "mpt4")
+            "mmpt2" -> Opened(fd.detachFd(), MotorNative.KIND_MMPT2, "mmpt2")
+            else -> Opened(fd.detachFd(), MotorNative.KIND_ORIGINAL, extension)
+        }
     }
 
     /** Descriptor (`detachFd`) del archivo original, para el video: pasa a ser del motor. */

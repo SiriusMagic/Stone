@@ -12,6 +12,7 @@ pub mod anc;
 pub mod catalog;
 pub mod convert;
 pub mod dsp;
+pub mod mmpt2;
 pub mod mp4;
 pub mod player;
 pub mod source;

@@ -27,6 +27,7 @@ class LibraryRepository(context: Context) {
     private val disposition = SongDispositionStore(context)
     private val imported = ImportedLibraryStore(context)
     private val motorSongs = com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs(context)
+    private val mmpt2Songs = com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs(context)
     private val policy = RefreshPolicy()
     private val device = DeviceMediaScanner(appContext)
     private val settings = com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore(appContext)
@@ -54,9 +55,14 @@ class LibraryRepository(context: Context) {
             putString("folder", selected.firstOrNull())
         }
     }
-    /** Suma las canciones cargadas de la carpeta de destino cuyo original no está ya en [songs]. */
+    /**
+     * Suma las canciones de la carpeta de destino: las `.mpt4` cuyo original no está ya en [songs] y las `.mmpt2`
+     * que hay en la carpeta del convertidor.
+     */
     private fun withMotor(songs: List<Song>): List<Song> {
-        val extra = motorSongs.songs(songs.mapTo(HashSet()) { it.uri }, disposition.deletedIds() + disposition.purgedIds())
+        val mpt4 = motorSongs.songs(songs.mapTo(HashSet()) { it.uri }, disposition.deletedIds() + disposition.purgedIds())
+        val mmpt2 = mmpt2Songs.songs(settings.convertDestination()).filterNot { it.id in disposition.deletedIds() + disposition.purgedIds() }
+        val extra = mpt4 + mmpt2
         return if (extra.isEmpty()) songs else (songs + extra).distinctBy { it.id }.sortedBy { it.title.lowercase() }
     }
 

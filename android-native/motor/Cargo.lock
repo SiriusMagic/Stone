@@ -149,7 +149,7 @@ dependencies = [
 [[package]]
 name = "convertidor"
 version = "0.1.0"
-source = "git+https://github.com/SiriusMagic/motor-de-audio?rev=102bec42406cf09c57adfabcc0a2f8370472e70e#102bec42406cf09c57adfabcc0a2f8370472e70e"
+source = "git+https://github.com/SiriusMagic/motor-de-audio?rev=f4f1d9fdb8a73a696bc2571245e2b2a6f506e990#f4f1d9fdb8a73a696bc2571245e2b2a6f506e990"
 dependencies = [
  "mmpt-core",
  "symphonia 0.6.1",
@@ -421,7 +421,7 @@ dependencies = [
 [[package]]
 name = "mmpt-core"
 version = "0.1.0"
-source = "git+https://github.com/SiriusMagic/motor-de-audio?rev=102bec42406cf09c57adfabcc0a2f8370472e70e#102bec42406cf09c57adfabcc0a2f8370472e70e"
+source = "git+https://github.com/SiriusMagic/motor-de-audio?rev=f4f1d9fdb8a73a696bc2571245e2b2a6f506e990#f4f1d9fdb8a73a696bc2571245e2b2a6f506e990"
 
 [[package]]
 name = "motor-audio"
@@ -732,6 +732,7 @@ dependencies = [
  "convertidor",
  "jni",
  "libc",
+ "mmpt-core",
  "motor-audio",
  "ndk",
  "serde",

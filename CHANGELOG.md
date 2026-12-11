@@ -1,3 +1,16 @@
+# Stone Kotlin 1.8.15
+
+- **Reproduce los `.mmpt2`.** Las canciones convertidas aparecen en la biblioteca desde la carpeta de destino del
+  convertidor, con su título, artista, álbum y duración, y suenan desde su propio archivo. Stone lee solo lo que
+  necesita, así que una canción larga no ocupa la memoria de su versión sin comprimir.
+- **Ajustes › Convertidor.** Eliges la carpeta de origen y la de destino, y conviertes MP3, M4A/MP4 (audio), AAC,
+  FLAC, OGG y WAV a `.mmpt2` sin recomprimir. Ves una línea de progreso y puedes detenerlo. Los originales no se tocan;
+  lo que ya está convertido se salta al volver a empezar.
+- **Ya no hay que elegir carpeta ni calidad al abrir la app.** Se quitó el paso obligatorio del motor y la conversión
+  automática al arrancar.
+- **Limitaciones de esta versión:** el convertidor corre mientras Stone está abierto (si Android cierra la app, hay que
+  volver a iniciarlo), y los `.mmpt2` todavía no llevan carátula.
+
 # Stone Kotlin 1.8.14
 
 - **Nuevo modo Deportes.** Pensado para moverse: sonido bueno y reproducción estable. Está junto a Cine, Balanceado y

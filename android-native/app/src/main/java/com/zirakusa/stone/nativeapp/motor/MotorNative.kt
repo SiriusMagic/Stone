@@ -55,7 +55,7 @@ object MotorNative {
 
     @JvmStatic external fun playerCreate(): Long
     @JvmStatic external fun playerRelease(handle: Long)
-    /** `kind`: [KIND_MPT4] o [KIND_ORIGINAL]. Carga sin empezar a sonar; false si no se pudo abrir. */
+    /** `kind`: [KIND_MPT4], [KIND_ORIGINAL] o [KIND_MMPT2]. Carga sin empezar a sonar; false si no se pudo abrir. */
     @JvmStatic external fun playerLoad(handle: Long, id: Long, fd: Int, kind: Int, extension: String, startMs: Long): Boolean
     /** La siguiente, sin silencio entre ambas si comparten formato. */
     @JvmStatic external fun playerSetNext(handle: Long, id: Long, fd: Int, kind: Int, extension: String): Boolean
@@ -71,6 +71,11 @@ object MotorNative {
     /** `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]`; ver `Snapshot` en `motor/src/player.rs`. */
     @JvmStatic external fun playerState(handle: Long): LongArray?
 
+    /** Ficha y formato de un `.mmpt2` (JSON, ver `Mmpt2Songs`); no lo reproduce. */
+    @JvmStatic external fun mmpt2Info(fd: Int): String
+
     const val KIND_MPT4 = 0
     const val KIND_ORIGINAL = 1
+    /** `.mmpt2`, leído por partes desde el archivo (sin cargarlo entero). */
+    const val KIND_MMPT2 = 2
 }

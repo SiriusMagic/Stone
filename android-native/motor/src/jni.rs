@@ -176,6 +176,30 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2
     to_java(&mut env, &json)
 }
 
+/// Ficha y formato de un `.mmpt2` sin reproducirlo: `{"ok":true,"title","artist","album","durationMs","sampleRate","channels"}`
+/// o `{"ok":false,"error"}`. Lee solo cabecera, tabla, HEAD y SEEK. El descriptor pasa a Rust.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Info(mut env: JNIEnv, _: JClass, fd: jint) -> jstring {
+    let Some(input) = file(fd) else {
+        return to_java(&mut env, r#"{"ok":false,"error":"sin archivo"}"#);
+    };
+    let json = crate::guard(r#"{"ok":false,"error":"el archivo está dañado"}"#.to_string(), || {
+        match crate::mmpt2::Mmpt2Reader::open(input) {
+            Ok(r) => {
+                let (channels, sample_rate) = r.format();
+                let m = r.meta();
+                serde_json::json!({
+                    "ok": true, "title": m.title, "artist": m.artist, "album": m.album,
+                    "durationMs": r.duration_ms(), "sampleRate": sample_rate, "channels": channels,
+                })
+                .to_string()
+            }
+            Err(e) => serde_json::json!({ "ok": false, "error": e }).to_string(),
+        }
+    });
+    to_java(&mut env, &json)
+}
+
 /// Canciones del índice con más calidad que `quality`: JSON `[{"source":"…","file":"…","duration_ms":…}]`.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_catalogCompressible(
@@ -258,13 +282,15 @@ fn player<'a>(handle: jlong) -> Option<&'a mut Player> {
     (handle != 0).then(|| unsafe { &mut *(handle as *mut Player) })
 }
 
-/// `kind` 0 = `.mpt4` convertido, 1 = original sin convertir (MP3, FLAC…).
+/// `kind` 0 = `.mpt4` convertido, 1 = original sin convertir (MP3, FLAC…), 2 = `.mmpt2` (por partes, desde disco).
 fn open_pcm(env: &mut JNIEnv, fd: jint, kind: jint, extension: &JString) -> Option<Box<dyn Pcm>> {
     let file = file(fd)?;
-    let ext = if kind == 0 { String::new() } else { from_java(env, extension) };
+    let ext = if kind == 1 { from_java(env, extension) } else { String::new() };
     crate::guard(None, move || {
         if kind == 0 {
             crate::convert::Mpt4Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
+        } else if kind == 2 {
+            crate::mmpt2::Mmpt2Reader::open(file).ok().map(|r| Box::new(r) as Box<dyn Pcm>)
         } else {
             crate::source::open(file, &ext).ok().map(|o| Box::new(Original(o)) as Box<dyn Pcm>)
         }

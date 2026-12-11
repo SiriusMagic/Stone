@@ -51,7 +51,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/data/library/convert
 - `ConversionService.kt` (167) Convierte la biblioteca en segundo plano, con una notificación de progreso, aunque la persona salga de Stone.
 - `LibraryConverter.kt` (244) Progreso de la conversión, compartido por la pantalla de carga, Ajustes, la notificación y el MCP.
-- `MotorLibrary.kt` (72) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
+- `Mmpt2Converter.kt` (194) Reglas puras del convertidor (sin Android):
+- `Mmpt2Songs.kt` (71) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
+- `MotorLibrary.kt` (75) Dada una canción (su `content://` original), abre lo que el motor debe reproducir:
 - `MotorSongs.kt` (118) «Cargar música de la carpeta»:
 - `SafFolder.kt` (70) Una carpeta elegida con el selector de Android.
 
@@ -72,7 +74,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `FolderScanner.kt` (77) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (62) Disposable index only;
-- `LibraryRepository.kt` (130) Whole-device scanning is on and Android granted the media permission.
+- `LibraryRepository.kt` (136) Whole-device scanning is on and Android granted the media permission.
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 
@@ -104,11 +106,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookImages.kt` (42) Private copies of images chosen in Personalizado (background, avatar, shortcut icon).
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
 - `StoneDatabase.kt` (91) Versioned source of truth for user-created Stone data.
-- `StoneSettings.kt` (143) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (148) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (252) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (251) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (199) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (35) "Herramientas rápidas":
@@ -144,8 +146,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/motor
 - `MotorLoading.kt` (114) La pantalla de carga:
-- `MotorScreen.kt` (144) Paso obligatorio del motor, dibujado sobre la app como la bienvenida:
-- `MotorSettings.kt` (95) Ajustes › Carpeta de destino:
+- `MotorSettings.kt` (102) Ajustes › Convertidor:
 - `MotorStatusBar.kt` (149) Estado de la conversión ahora:
 
 ## app/feature/onboarding
@@ -157,13 +158,13 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LandscapePlayerPanel.kt` (90)
 - `LandscapeVinylPlayer.kt` (194) One full turn of the record moves the song this far (like scratching a real vinyl).
 - `LibraryPlaybackPane.kt` (79)
-- `MiniPlayer.kt` (148)
+- `MiniPlayer.kt` (149)
 - `MiniPlayerOptionsPanel.kt` (70) Right-side options panel used only by the horizontal mini player.
 - `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
-- `PlayerProgress.kt` (103)
-- `PlayerScreen.kt` (226) Horizontal swipe changes tracks;
-- `PlayerTransport.kt` (68) Shuffle · previous · PLAY · next · repeat.
+- `PlayerProgress.kt` (107)
+- `PlayerScreen.kt` (234) Horizontal swipe changes tracks;
+- `PlayerTransport.kt` (78) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
 ## app/feature/player/lyrics
@@ -174,7 +175,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricsSearchBrowser.kt` (118) Search engines offered as chips;
 - `LyricsSheet.kt` (227)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
-- `PlayerLyricChip.kt` (87) Compact lyric window under the player controls:
+- `PlayerLyricChip.kt` (88) Compact lyric window under the player controls:
 
 ## app/feature/player/sheets
 - `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
@@ -215,7 +216,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (190)
-- `SettingsScreens.kt` (265) Languages Stone ships complete translations for (names in their own language).
+- `SettingsScreens.kt` (263) Languages Stone ships complete translations for (names in their own language).
 - `SystemDiagnosticsDetail.kt` (227)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
 - `VideoControlSettings.kt` (80)
@@ -237,7 +238,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (75) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (82) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
@@ -279,7 +280,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (552) La persona cerró la barra de estado del motor para esta fase;
+- `StoneApp.kt` (510) Mini player button:
 
 ## app/ui/components
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
