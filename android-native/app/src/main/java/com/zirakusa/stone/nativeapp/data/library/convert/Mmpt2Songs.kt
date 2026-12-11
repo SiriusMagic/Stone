@@ -3,7 +3,8 @@ package com.zirakusa.stone.nativeapp.data.library.convert
 import android.content.Context
 import android.net.Uri
 import androidx.core.net.toUri
-import androidx.documentfile.provider.DocumentFile
+import android.provider.DocumentsContract
+import android.provider.DocumentsContract.Document
 import com.zirakusa.stone.core.LyricLine
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.motor.MotorNative
@@ -33,27 +34,49 @@ class Mmpt2Songs(context: Context) {
 
     private val covers = File(appContext.filesDir, "mmpt2-covers")
 
-    /** Todas las canciones `.mmpt2` de [folder] (un árbol SAF), subcarpetas incluidas. Llamar fuera del hilo principal. */
-    @Synchronized fun songs(folder: String): List<Song> {
+    /**
+     * Todas las canciones `.mmpt2` de [folder] (un árbol SAF), subcarpetas incluidas. Llamar fuera del hilo principal.
+     * [known]: las que ya se conocían (el índice guardado); si un archivo no cambió de tamaño ni de fecha se reutiliza
+     * sin abrirlo. Cada carpeta se lee con una sola consulta (nombre, tipo, tamaño y fecha a la vez).
+     */
+    @Synchronized fun songs(folder: String, known: Collection<Song> = emptyList()): List<Song> {
         if (folder.isEmpty()) return emptyList()
-        val root = runCatching { DocumentFile.fromTreeUri(appContext, folder.toUri()) }.getOrNull() ?: return emptyList()
+        known.forEach { song -> if (song.uri !in cache) cache[song.uri] = signature(song.size, song.modifiedMs) to song }
+        val tree = folder.toUri()
+        val rootId = runCatching { DocumentsContract.getTreeDocumentId(tree) }.getOrNull() ?: return emptyList()
         val out = ArrayList<Song>()
-        walk(root, "", out)
+        walk(tree, rootId, "", out, depth = 0)
         return out
     }
 
-    private fun walk(dir: DocumentFile, folderName: String, out: MutableList<Song>) {
-        for (child in runCatching { dir.listFiles() }.getOrDefault(emptyArray())) {
-            if (child.isDirectory) walk(child, child.name.orEmpty(), out)
-            else if (child.isFile && child.name.orEmpty().endsWith(".mmpt2")) song(child, folderName)?.let(out::add)
+    private fun walk(tree: Uri, dirId: String, folderName: String, out: MutableList<Song>, depth: Int) {
+        if (depth > MAX_DEPTH) return
+        val children = DocumentsContract.buildChildDocumentsUriUsingTree(tree, dirId)
+        val columns = arrayOf(Document.COLUMN_DOCUMENT_ID, Document.COLUMN_DISPLAY_NAME, Document.COLUMN_MIME_TYPE,
+            Document.COLUMN_SIZE, Document.COLUMN_LAST_MODIFIED)
+        val entries = ArrayList<Entry>()
+        runCatching {
+            appContext.contentResolver.query(children, columns, null, null, null)?.use { c ->
+                while (c.moveToNext()) entries += Entry(c.getString(0) ?: continue, c.getString(1).orEmpty(),
+                    c.getString(2).orEmpty(), if (c.isNull(3)) 0L else c.getLong(3), if (c.isNull(4)) 0L else c.getLong(4))
+            }
+        }
+        for (entry in entries) {
+            if (entry.mime == Document.MIME_TYPE_DIR) walk(tree, entry.id, entry.name, out, depth + 1)
+            else if (entry.name.endsWith(".mmpt2")) song(DocumentsContract.buildDocumentUriUsingTree(tree, entry.id),
+                entry, folderName)?.let(out::add)
         }
     }
 
-    private fun song(file: DocumentFile, folder: String): Song? {
-        val key = file.uri.toString()
-        val signature = file.length() * 31 + file.lastModified()
+    private class Entry(val id: String, val name: String, val mime: String, val size: Long, val modified: Long)
+
+    private fun signature(size: Long, modified: Long) = size * 31 + modified
+
+    private fun song(uri: Uri, entry: Entry, folder: String): Song? {
+        val key = uri.toString()
+        val signature = signature(entry.size, entry.modified)
         cache[key]?.takeIf { it.first == signature }?.let { return it.second }
-        val song = readFile(file.uri, file.name.orEmpty(), folder, file.length(), file.lastModified()) ?: return null
+        val song = readFile(uri, entry.name, folder, entry.size, entry.modified) ?: return null
         cache[key] = signature to song
         return song
     }
@@ -106,6 +129,9 @@ class Mmpt2Songs(context: Context) {
     }
 
     companion object {
+        /** Carpetas dentro de carpetas que se recorren como mucho (evita bucles raros del proveedor). */
+        private const val MAX_DEPTH = 12
+
         /** `{"ok":true,…}` → ficha; `{"ok":false}` o basura → null (el archivo no entra en la biblioteca). */
         fun parseInfo(json: JSONObject): Info? {
             if (!json.optBoolean("ok")) return null

@@ -50,7 +50,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/data/library/convert
 - `ConvertService.kt` (131) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
 - `Mmpt2Converter.kt` (353) Reglas puras del convertidor (sin Android):
-- `Mmpt2Songs.kt` (124) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
+- `Mmpt2Songs.kt` (150) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (44) Dada una canción o un video (su `content://`), abre lo que el motor reproduce:
 - `NewMusicRules.kt` (20) Reglas puras (sin Android) del aviso «Música nueva»:
 
@@ -73,7 +73,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (66) Disposable index only;
 - `LibraryFormats.kt` (27) Formatos que la biblioteca acepta (regla pura, sin Android):
-- `LibraryRepository.kt` (131) [unreadable]:
+- `LibraryRepository.kt` (140) [unreadable]:
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 

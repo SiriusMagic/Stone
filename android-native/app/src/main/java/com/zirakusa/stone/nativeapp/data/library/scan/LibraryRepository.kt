@@ -58,14 +58,23 @@ class LibraryRepository(context: Context) {
         }
     }
     /** Suma las `.mmpt2` de la carpeta del convertidor (las que no se borraron en Stone). */
-    private fun withMotor(songs: List<Song>): List<Song> {
-        val extra = mmpt2Songs.songs(settings.convertDestination()).filterNot { it.id in disposition.deletedIds() + disposition.purgedIds() }
+    /**
+     * Añade las `.mmpt2` de la carpeta del convertidor. Con [scan] recorre la carpeta (reutiliza lo ya conocido) y guarda
+     * el resultado; sin él usa solo lo guardado, para que abrir Stone no espere a leer la carpeta.
+     */
+    private fun withMotor(songs: List<Song>, scan: Boolean): List<Song> {
+        val destination = settings.convertDestination()
+        val saved = cache.read(MOTOR_KEY).takeIf { destination.isNotEmpty() }.orEmpty()
+        val found = if (scan && destination.isNotEmpty()) mmpt2Songs.songs(destination, saved).also { cache.write(MOTOR_KEY, it) } else saved
+        val hidden = disposition.deletedIds() + disposition.purgedIds()
+        val extra = found.filterNot { it.id in hidden }
         return if (extra.isEmpty()) songs else (songs + extra).distinctBy { it.id }.sortedBy { it.title.lowercase() }
     }
 
+    /** Lo último que se supo de la biblioteca, sin recorrer ninguna carpeta: es lo que se ve al abrir Stone. */
     suspend fun cached(): CachedLibrary = withContext(Dispatchers.IO) {
         val deviceSongs = if (deviceScanActive()) cache.read(DEVICE_KEY) else emptyList()
-        entries(withMotor((merge(folders.flatMap(cache::read), deviceSongs) + imported.songs()).distinctBy { it.id }))
+        entries(withMotor((merge(folders.flatMap(cache::read), deviceSongs) + imported.songs()).distinctBy { it.id }, scan = false))
     }
 
     suspend fun refresh(manual: Boolean): CachedLibrary? {
@@ -91,7 +100,7 @@ class LibraryRepository(context: Context) {
                     }
                 }.distinctBy { it.id }.sortedBy { it.title.lowercase() }
                 val deviceSongs = if (scanDevice) device.scan().also { cache.write(DEVICE_KEY, it) } else emptyList()
-                withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id })
+                withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id }, scan = true)
             }
             success = true
             // La copia para Arka en Descargas/model es opcional: si Android no deja escribirla, la biblioteca sigue.
@@ -126,5 +135,5 @@ class LibraryRepository(context: Context) {
         return CachedLibrary(visible.filterNot { it.id in deleted }, visible.filter { it.id in deleted })
     }
 
-    private companion object { const val DEVICE_KEY = "device://mediastore" }
+    private companion object { const val DEVICE_KEY = "device://mediastore"; const val MOTOR_KEY = "motor://mmpt2" }
 }

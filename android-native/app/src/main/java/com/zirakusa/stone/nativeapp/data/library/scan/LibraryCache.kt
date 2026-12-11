@@ -40,7 +40,7 @@ class LibraryCache(context: Context) {
                 item.optJSONArray("syncedLyrics")?.let { values -> List(values.length()) {
                     SongJson.line(values.getJSONObject(it))
                 } } ?: emptyList(), item.optBoolean("isVideo", false))
-                .copy(artworkUri = item.optString("artworkUri", ""))
+                .copy(artworkUri = item.optString("artworkUri", ""), genre = item.optString("genre", ""))
         }
     }.getOrDefault(emptyList())
 
@@ -51,7 +51,7 @@ class LibraryCache(context: Context) {
                 .put("artist", song.artist).put("album", song.album).put("folder", song.folder)
                 .put("duration", song.durationMs).put("size", song.size).put("modified", song.modifiedMs)
                 .put("isVideo", song.isVideo)
-                .put("artworkUri", song.artworkUri)
+                .put("artworkUri", song.artworkUri).put("genre", song.genre)
                 .put("lyrics", JSONArray(song.lyrics)).put("syncedLyrics", JSONArray().apply {
                     song.syncedLyrics.forEach { line -> put(SongJson.lineJson(line)) }
                 }))

@@ -1,3 +1,15 @@
+# Stone Kotlin 1.8.23
+
+- **Las canciones salen al instante al abrir Stone.** Antes tardaban unos 30 segundos: al abrir, Stone recorría la
+  carpeta del convertidor y abría cada `.mmpt2` para leer su ficha, y no mostraba nada hasta terminar. Ahora muestra
+  enseguida lo último que sabía (el índice guardado) y revisa la carpeta después, sin bloquear la lista.
+- **Revisar la carpeta también es más rápido:** cada carpeta se lee con una sola consulta, y una canción que no cambió
+  (mismo tamaño y fecha) ya no se vuelve a abrir.
+- La primera vez tras actualizar, las `.mmpt2` aparecen cuando termina esa primera revisión; desde entonces, al instante.
+- El índice guarda también el género de cada canción.
+- Sin herramienta MCP: cambia cuánto tarda, no qué se puede hacer.
+- Pruebas: 188 en `:core` y `:app` y las del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.22
 
 - **Nueva selección en la lista.** Al seleccionar canciones en la vista de lista, la esquina de la carátula se curva
