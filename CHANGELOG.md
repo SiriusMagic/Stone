@@ -1,3 +1,18 @@
+# Stone Kotlin 1.8.20
+
+- **Se acabó el aviso rojo «No se pudo leer la carpeta».** No era la carpeta. Tras escanear, Stone guarda una copia de
+  la biblioteca para Arka en `Descargas/model/gosbi/stone`. Si Android no dejaba escribirla, el escaneo entero se daba
+  por fallido: salía el aviso y había que volver a elegir la carpeta cada vez. Ahora esa copia es opcional y la
+  biblioteca se actualiza igual. Si algún día falla el escaneo de verdad, el aviso ya no pide elegir la carpeta otra vez.
+- **Aviso de música nueva.** Al abrir Stone, el convertidor mira su carpeta de origen (Ajustes › Convertidor). Si
+  encuentra música o videos sin convertir que no había avisado antes, sale una notificación: «N canciones nuevas sin
+  convertir», con sus nombres y el botón «Convertir». Ese botón convierte solo esos archivos, no toda la carpeta.
+  Nada se convierte sin ese toque. Al terminar, las canciones nuevas entran solas en la biblioteca.
+- El escaneo sigue leyendo solo `.mmpt2` y `.mmpt5`. Se corrigió el texto de «Escanear todo el dispositivo», que aún
+  hablaba de «música y vídeos» en general.
+- Sin herramienta MCP para convertir: escribe archivos y gasta batería, así que lo decide la persona en el teléfono.
+- Pruebas: 183 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.19
 
 - **Nuevo check de selección.** Al marcar una canción o un video en la cuadrícula, la esquina de la tarjeta se curva

@@ -9,7 +9,7 @@
     <string name="search">Search songs, artists, albums…</string><string name="songs">Songs</string>
     <string name="folders">Folders</string><string name="artists">Artists</string><string name="albums">Albums</string>
     <string name="no_results">No songs found.</string>
-    <string name="scan_failed">Could not read the folder. Check access or choose it again. Your previous library is preserved.</string>
+    <string name="scan_failed">Could not update the library. The previous one is kept; try again in a moment.</string>
     <string name="scan_folder_unreadable">Couldn’t read %1$s. Tap here to choose it again; the rest of the library is up to date.</string>
     <string name="playback_failed">Could not play this song. Check the file and folder access.</string>
     <string name="playback_connect_failed">Could not connect to the player. Reopen Stone.</string>
@@ -227,7 +227,7 @@
     <string name="video_metadata_save_failed">The metadata could not be saved</string>
 
     <string name="device_scan">Scan the whole device</string>
-    <string name="device_scan_subtitle">Finds music and videos across the phone, like any player.</string>
+    <string name="device_scan_subtitle">Finds your .mmpt2 and .mmpt5 files in Android\'s index. If they do not show up, choose their folder.</string>
     <string name="device_scan_hint">Stone uses Android\'s media index: fast and without opening every file. Folders chosen by hand keep working.</string>
     <string name="auto_rescan">Scan automatically</string>
     <string name="auto_rescan_subtitle">Refreshes the library when Stone opens (at most every 15 minutes).</string>
@@ -479,4 +479,10 @@
     <string name="conv_empty">No audio or video in a supported format in the source folder.</string>
     <string name="conv_no_engine">Stone\'s engine is not available on this phone.</string>
     <string name="conv_no_access">Stone cannot read the source folder or write to the destination folder.</string>
+    <string name="new_music_channel">New music to convert</string>
+    <string name="new_music_text">Convert it to .mmpt2 / .mmpt5? Only this music is converted, not the whole folder.</string>
+    <string name="new_music_convert">Convert</string>
+    <string name="new_music_busy">The converter is already working. See Settings › Converter.</string>
+    <plurals name="new_music_title"><item quantity="one">%1$d new song not converted yet</item><item quantity="other">%1$d new songs not converted yet</item></plurals>
+    <plurals name="new_music_converting"><item quantity="one">Converting %1$d new file…</item><item quantity="other">Converting %1$d new files…</item></plurals>
 </resources>

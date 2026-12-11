@@ -14,7 +14,7 @@
     <string name="artists">Artistes</string>
     <string name="albums">Albums</string>
     <string name="no_results">Aucune chanson trouvée.</string>
-    <string name="scan_failed">Impossible de lire le dossier. Vérifiez l\'accès ou choisissez-le à nouveau. La bibliothèque précédente est conservée.</string>
+    <string name="scan_failed">Impossible de mettre à jour la bibliothèque. La précédente est conservée ; réessayez dans un instant.</string>
     <string name="scan_folder_unreadable">Impossible de lire %1$s. Touchez ici pour la choisir à nouveau ; le reste de la bibliothèque est à jour.</string>
     <string name="playback_failed">Impossible de lire cette chanson. Vérifiez le fichier et l\'accès à son dossier.</string>
     <string name="playback_connect_failed">Impossible de se connecter au lecteur. Rouvrez Stone.</string>
@@ -325,7 +325,7 @@
     <string name="video_metadata_image_failed">Impossible d\'enregistrer l\'image</string>
     <string name="video_metadata_save_failed">Impossible d\'enregistrer les métadonnées</string>
     <string name="device_scan">Analyser tout l\'appareil</string>
-    <string name="device_scan_subtitle">Cherche musique et vidéos dans tout le téléphone, comme n\'importe quel lecteur.</string>
+    <string name="device_scan_subtitle">Cherche vos .mmpt2 et .mmpt5 dans l\'index d\'Android. S\'ils n\'apparaissent pas, choisissez leur dossier.</string>
     <string name="device_scan_hint">Stone utilise l\'index multimédia d\'Android : c\'est rapide et chaque fichier n\'est pas ouvert. Les dossiers choisis à la main fonctionnent toujours.</string>
     <string name="auto_rescan">Analyser automatiquement</string>
     <string name="auto_rescan_subtitle">Met à jour la bibliothèque à l\'ouverture de Stone (au plus toutes les 15 minutes).</string>
@@ -577,4 +577,10 @@
     <string name="conv_empty">Aucun audio ni vidéo dans un format pris en charge dans le dossier source.</string>
     <string name="conv_no_engine">Le moteur de Stone n\'est pas disponible sur ce téléphone.</string>
     <string name="conv_no_access">Stone ne peut pas lire le dossier source ni écrire dans le dossier de destination.</string>
+    <string name="new_music_channel">Nouvelle musique à convertir</string>
+    <string name="new_music_text">La convertir en .mmpt2 / .mmpt5 ? Seule cette musique est convertie, pas tout le dossier.</string>
+    <string name="new_music_convert">Convertir</string>
+    <string name="new_music_busy">Le convertisseur travaille déjà. Voir Réglages › Convertisseur.</string>
+    <plurals name="new_music_title"><item quantity="one">%1$d nouvelle chanson à convertir</item><item quantity="many">%1$d nouvelles chansons à convertir</item><item quantity="other">%1$d nouvelles chansons à convertir</item></plurals>
+    <plurals name="new_music_converting"><item quantity="one">Conversion de %1$d nouveau fichier…</item><item quantity="many">Conversion de %1$d nouveaux fichiers…</item><item quantity="other">Conversion de %1$d nouveaux fichiers…</item></plurals>
 </resources>

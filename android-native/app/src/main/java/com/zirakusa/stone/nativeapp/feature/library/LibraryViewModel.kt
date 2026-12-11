@@ -7,6 +7,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.notifications.NewFilesNotifier
+import com.zirakusa.stone.nativeapp.data.library.notifications.NewMusicOffer
 import com.zirakusa.stone.nativeapp.data.library.scan.LibraryRepository
 import com.zirakusa.stone.nativeapp.data.library.user.LibraryUserStore
 import com.zirakusa.stone.nativeapp.data.library.user.PlaylistCoverStore
@@ -173,13 +174,15 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                 val songs = refreshed.songs
                 // Only after a first index exists, so a fresh install does not announce the whole library.
                 if (known.isNotEmpty() && settings.read().notifyNewFiles)
-                    NewFilesNotifier.notify(getApplication(), songs.filter { it.id !in known })
+                    runCatching { NewFilesNotifier.notify(getApplication(), songs.filter { it.id !in known }) }
                 val (favorites, counts) = withContext(Dispatchers.IO) {
                     userStore.favoriteIds() to userStore.playCounts(songs)
                 }
                 mutable.update { it.copy(songs = songs, deletedSongs = refreshed.deletedSongs,
                     favoriteIds = favorites, playCounts = counts, unreadableFolders = refreshed.unreadable) }
                 indexLyrics()
+                // «Música nueva»: originales sin convertir en la carpeta de origen del convertidor.
+                viewModelScope.launch(Dispatchers.IO) { runCatching { NewMusicOffer.check(getApplication()) } }
             }
         } catch (cancelled: CancellationException) { throw cancelled }
         catch (_: Exception) { mutable.update { it.copy(failed = true) } }

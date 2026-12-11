@@ -14,7 +14,7 @@
     <string name="artists">Künstler</string>
     <string name="albums">Alben</string>
     <string name="no_results">Keine Songs gefunden.</string>
-    <string name="scan_failed">Der Ordner konnte nicht gelesen werden. Prüfe den Zugriff oder wähle ihn erneut. Die bisherige Mediathek bleibt erhalten.</string>
+    <string name="scan_failed">Die Mediathek konnte nicht aktualisiert werden. Die bisherige bleibt erhalten; versuche es gleich noch einmal.</string>
     <string name="scan_folder_unreadable">%1$s konnte nicht gelesen werden. Tippe hier, um ihn erneut zu wählen; der Rest der Mediathek ist aktuell.</string>
     <string name="playback_failed">Dieser Song konnte nicht abgespielt werden. Prüfe die Datei und den Zugriff auf ihren Ordner.</string>
     <string name="playback_connect_failed">Keine Verbindung zum Player. Öffne Stone erneut.</string>
@@ -325,7 +325,7 @@
     <string name="video_metadata_image_failed">Bild konnte nicht gespeichert werden</string>
     <string name="video_metadata_save_failed">Metadaten konnten nicht gespeichert werden</string>
     <string name="device_scan">Ganzes Gerät scannen</string>
-    <string name="device_scan_subtitle">Sucht Musik und Videos auf dem ganzen Telefon, wie jeder Player.</string>
+    <string name="device_scan_subtitle">Sucht deine .mmpt2- und .mmpt5-Dateien im Android-Index. Fehlen sie, wähle ihren Ordner.</string>
     <string name="device_scan_hint">Stone nutzt den Medienindex von Android: Das ist schnell und öffnet nicht jede Datei. Von Hand gewählte Ordner funktionieren weiterhin.</string>
     <string name="auto_rescan">Automatisch scannen</string>
     <string name="auto_rescan_subtitle">Aktualisiert die Mediathek beim Öffnen von Stone (höchstens alle 15 Minuten).</string>
@@ -577,4 +577,10 @@
     <string name="conv_empty">Im Quellordner gibt es kein Audio oder Video in einem unterstützten Format.</string>
     <string name="conv_no_engine">Stones Motor ist auf diesem Telefon nicht verfügbar.</string>
     <string name="conv_no_access">Stone kann den Quellordner nicht lesen oder nicht in den Zielordner schreiben.</string>
+    <string name="new_music_channel">Neue Musik zum Umwandeln</string>
+    <string name="new_music_text">In .mmpt2 / .mmpt5 umwandeln? Nur diese Musik wird umgewandelt, nicht der ganze Ordner.</string>
+    <string name="new_music_convert">Umwandeln</string>
+    <string name="new_music_busy">Der Konverter arbeitet bereits. Siehe Einstellungen › Konverter.</string>
+    <plurals name="new_music_title"><item quantity="one">%1$d neuer Song noch nicht umgewandelt</item><item quantity="other">%1$d neue Songs noch nicht umgewandelt</item></plurals>
+    <plurals name="new_music_converting"><item quantity="one">%1$d neue Datei wird umgewandelt…</item><item quantity="other">%1$d neue Dateien werden umgewandelt…</item></plurals>
 </resources>

@@ -106,14 +106,46 @@ object Mmpt2Converter {
 
     @Volatile private var stopRequested = false
 
-    /** Arranca una pasada. False si ya hay una corriendo. */
-    fun start(context: Context, source: Uri, destination: Uri): Boolean {
+    /**
+     * Arranca una pasada. [only]: claves de [NewMusicRules.key] de los originales a convertir (la música nueva que avisó
+     * la notificación); null = toda la carpeta. False si ya hay una corriendo.
+     */
+    fun start(context: Context, source: Uri, destination: Uri, only: Set<String>? = null): Boolean {
         if (_state.value.running) return false
         stopRequested = false
         _state.value = Progress(running = true)
         val app = context.applicationContext
-        scope.launch { runPass(app, source, destination) }
+        scope.launch {
+            runPass(app, source, destination, only)
+            // La biblioteca suma lo convertido en cuanto termina, sin esperar al siguiente escaneo.
+            if (_state.value.converted > 0)
+                com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.rescanRequests.tryEmit(Unit)
+        }
         return true
+    }
+
+    /**
+     * Originales de [source] que aún no tienen su `.mmpt2`/`.mmpt5` en [destination], como claves de [NewMusicRules.key].
+     * Solo lee: no crea carpetas ni toca archivos. Vacío si falta alguna carpeta o el permiso. Llamar fuera del hilo principal.
+     */
+    fun pending(context: Context, source: Uri, destination: Uri): List<String> {
+        val srcRoot = runCatching { DocumentFile.fromTreeUri(context, source) }.getOrNull() ?: return emptyList()
+        val dstRoot = runCatching { DocumentFile.fromTreeUri(context, destination) }.getOrNull() ?: return emptyList()
+        if (!srcRoot.canRead() || !dstRoot.canRead()) return emptyList()
+        val dirs = LinkedHashMap<List<String>, Pair<DocumentFile, MutableList<DocumentFile>>>()
+        collect(srcRoot, emptyList(), dirs)
+        return dirs.flatMap { (path, entry) ->
+            val existing = findDir(dstRoot, path)?.listFiles()?.mapNotNull { it.name }?.toSet().orEmpty()
+            Mmpt2Naming.plan(entry.second.mapNotNull { it.name }.sorted(), existing)
+                .filterNot { it.skip }.map { NewMusicRules.key(path, it.source) }
+        }
+    }
+
+    /** Carpeta de destino para [path] si ya existe (sin crearla). */
+    private fun findDir(root: DocumentFile, path: List<String>): DocumentFile? {
+        var dir: DocumentFile = root
+        for (name in path) dir = dir.findFile(name)?.takeIf { it.isDirectory } ?: return null
+        return dir
     }
 
     /** Pide parar: un audio en curso termina, un video se corta (se borra su `.part`) y no se empieza ninguno más. */
@@ -128,35 +160,39 @@ object Mmpt2Converter {
         var lastError = ""
     }
 
-    private fun runPass(ctx: Context, source: Uri, destination: Uri) {
+    private fun runPass(ctx: Context, source: Uri, destination: Uri, only: Set<String>?) {
         val srcRoot = DocumentFile.fromTreeUri(ctx, source)
         val dstRoot = DocumentFile.fromTreeUri(ctx, destination)
         val message = when {
             !MotorNative.available -> ctx.getString(R.string.conv_no_engine)
             srcRoot == null || dstRoot == null || !srcRoot.canRead() || !dstRoot.canWrite() ->
                 ctx.getString(R.string.conv_no_access)
-            else -> convertTree(Pass(ctx), srcRoot, dstRoot)
+            else -> convertTree(Pass(ctx), srcRoot, dstRoot, only)
         }
         _state.update { it.copy(running = false, current = "", message = message) }
     }
 
     /** Devuelve el mensaje final. Recorre el árbol de origen, creando en destino las mismas subcarpetas. */
-    private fun convertTree(pass: Pass, srcRoot: DocumentFile, dstRoot: DocumentFile): String {
+    private fun convertTree(pass: Pass, srcRoot: DocumentFile, dstRoot: DocumentFile, only: Set<String>?): String {
         // Primero se cuentan los originales, para mostrar «3 de 12».
         val dirs = LinkedHashMap<List<String>, Pair<DocumentFile, MutableList<DocumentFile>>>()
         collect(srcRoot, emptyList(), dirs)
-        val total = dirs.values.sumOf { it.second.size }
+        fun chosen(path: List<String>, name: String) = only == null || NewMusicRules.key(path, name) in only
+        val total = dirs.entries.sumOf { (path, entry) -> entry.second.count { chosen(path, it.name.orEmpty()) } }
         _state.update { it.copy(total = total) }
         if (total == 0) return pass.ctx.getString(R.string.conv_empty)
 
         for ((path, entry) in dirs) {
             if (stopRequested) break
+            if (entry.second.none { chosen(path, it.name.orEmpty()) }) continue
             val dst = ensureDir(dstRoot, path) ?: continue
             val sources = entry.second.sortedBy { it.name.orEmpty() }
             val existing = dst.listFiles().mapNotNull { it.name }.toSet()
+            // El plan se hace con toda la carpeta, para que los nombres de salida sean los mismos que en una pasada completa.
             val jobs = Mmpt2Naming.plan(sources.map { it.name.orEmpty() }, existing)
             for (job in jobs) {
                 if (stopRequested) break
+                if (!chosen(path, job.source)) continue
                 pass.index++
                 val file = sources.first { it.name == job.source }
                 if (job.skip && job.video) {

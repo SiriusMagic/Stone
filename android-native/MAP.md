@@ -4,7 +4,7 @@ Generado por `tools/update_map.py`. Lee este mapa, abre solo el archivo que nece
 si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/
-- `MainActivity.kt` (117) Volume keys drive Stone's own overlay;
+- `MainActivity.kt` (119) Volume keys drive Stone's own overlay;
 
 ## app/automation/actions
 - `AutomationHost.kt` (71) What the running app offers to automation.
@@ -48,9 +48,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `Mmpt2Converter.kt` (314) Reglas puras del convertidor (sin Android):
+- `Mmpt2Converter.kt` (350) Reglas puras del convertidor (sin Android):
 - `Mmpt2Songs.kt` (124) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (44) Dada una canción o un video (su `content://`), abre lo que el motor reproduce:
+- `NewMusicRules.kt` (20) Reglas puras (sin Android) del aviso «Música nueva»:
 
 ## app/data/library/lyrics
 - `EmbeddedLyricsReader.kt` (22) La letra guardada dentro de un `.mmpt2` (bloque LYRC), como texto:
@@ -62,6 +63,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/data/library/notifications
 - `NewFilesNotifier.kt` (96) "Notificación de nuevos archivos":
+- `NewMusicOffer.kt` (106) «Música nueva»:
 - `NotificationScheduler.kt` (51) Ajustes › Notificaciones:
 
 ## app/data/library/scan
@@ -70,7 +72,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
 - `LibraryCache.kt` (66) Disposable index only;
 - `LibraryFormats.kt` (27) Formatos que la biblioteca acepta (regla pura, sin Android):
-- `LibraryRepository.kt` (130) [unreadable]:
+- `LibraryRepository.kt` (131) [unreadable]:
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
 - `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
 
@@ -103,7 +105,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
 - `LibraryScreen.kt` (255) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (189) Refreshes which songs have lyrics (background, cached per file).
+- `LibraryViewModel.kt` (192) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
 

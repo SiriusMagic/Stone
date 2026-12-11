@@ -94,7 +94,8 @@ class LibraryRepository(context: Context) {
                 withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id })
             }
             success = true
-            GosbiWriter.write(songs)
+            // La copia para Arka en Descargas/model es opcional: si Android no deja escribirla, la biblioteca sigue.
+            runCatching { GosbiWriter.write(songs) }
             entries(songs).copy(unreadable = unreadable)
         } finally { policy.finish(success, SystemClock.elapsedRealtime()) }
     }
