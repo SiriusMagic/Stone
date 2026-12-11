@@ -1,0 +1,18 @@
+{
+  "_nota": "Ficha de la app en Store (Acerca de esta app). La escribe el desarrollador; Store la muestra tal cual. cifrado: true si lo que envía va por https; quítalo si la app no envía nada fuera del teléfono. lanzamiento: el día en que la app empezó en GitHub (cámbialo si prefieres otra fecha).",
+  "etiquetas": [
+    "Música",
+    "Letras",
+    "Sin anuncios",
+    "Sin cuenta"
+  ],
+  "ofrecidaPor": "SiriusMagic",
+  "lanzamiento": "2026-11-01",
+  "seguridad": {
+    "comparte": [
+      "Título y artista de la canción, a lrclib.net (letras) y a iTunes (datos de la canción), solo cuando buscas letras o etiquetas"
+    ],
+    "recopila": [],
+    "cifrado": true
+  }
+}
