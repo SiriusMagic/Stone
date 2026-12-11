@@ -11,8 +11,8 @@ android {
         applicationId = "com.zirakusa.stone.kotlin.preview"
         minSdk = 26
         targetSdk = 35
-        versionCode = 88
-        versionName = "1.8.15"
+        versionCode = 89
+        versionName = "1.8.16"
         // Solo las arquitecturas para las que se compila el núcleo Rust (motor/).
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }

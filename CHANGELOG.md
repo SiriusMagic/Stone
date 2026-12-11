@@ -1,3 +1,12 @@
+# Stone Kotlin 1.8.16
+
+- **La biblioteca solo muestra `.mmpt2` (audio) y `.mmpt5` (video).** Cualquier otro archivo de la carpeta se ignora:
+  Stone ya no busca ni lee MP3, M4A, FLAC u otros formatos en la biblioteca.
+- **`.mpt4` retirado.** Ya no aparece ni se reproduce; es el formato antiguo.
+- **El convertidor sigue en Ajustes › Convertidor.** Es el único lugar que lee MP3, M4A/MP4 de audio, AAC, FLAC, OGG y
+  WAV para convertirlos a `.mmpt2`. Se quitó el canal antiguo de conversión que había dentro de la biblioteca.
+- Pruebas: 179 en `:core` y `:app` sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.15
 
 - **Reproduce los `.mmpt2`.** Las canciones convertidas aparecen en la biblioteca desde la carpeta de destino del
