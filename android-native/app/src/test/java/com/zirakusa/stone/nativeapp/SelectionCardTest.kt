@@ -3,6 +3,7 @@ package com.zirakusa.stone.nativeapp
 import android.graphics.Region
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.padding
@@ -20,7 +21,9 @@ import androidx.compose.ui.unit.dp
 import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.matcher.ViewMatchers.isRoot
 import com.github.takahirom.roborazzi.captureRoboImage
+import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.feature.library.components.HuggingCornerShape
+import com.zirakusa.stone.nativeapp.feature.library.components.LibrarySongRow
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectableCard
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHug
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
@@ -69,5 +72,38 @@ class SelectionCardTest {
             }
         } } }
         onView(isRoot()).captureRoboImage("build/screenshots/stone-selection-card.png")
+    }
+
+    /** En la lista el check va a la medida de la carátula: cabe en la normal (52 dp), la compacta y las de video. */
+    @Test fun theListCoversAlsoHugTheirSmallCheck() {
+        val density = Density(1f)
+        val cases = listOf(Triple(Size(52f, 52f), 12.dp, SelectionHug.List), Triple(Size(44f, 44f), 10.dp, SelectionHug.ListCompact),
+            Triple(Size(84f, 47f), 10.dp, SelectionHug.ListCompact), Triple(Size(132f, 74f), 10.dp, SelectionHug.Row))
+        for ((size, corner, hug) in cases) {
+            val outline = HuggingCornerShape(corner, hug).createOutline(size, LayoutDirection.Ltr, density)
+            assertTrue("$size", outline is Outline.Generic)
+            val region = Region().apply {
+                setPath((outline as Outline.Generic).path.asAndroidPath(), Region(0, 0, size.width.toInt(), size.height.toInt()))
+            }
+            val center = hug.center.value.toInt()
+            assertFalse("el check queda fuera de la carátula $size", region.contains(center, center))
+            assertTrue(region.contains(size.width.toInt() - 6, size.height.toInt() / 2))
+        }
+    }
+
+    @Test fun checkedListRowsScreenshot() {
+        fun song(n: Int, title: String, artist: String) =
+            Song("content://fixture/list-$n", title, artist, "Single", "Music", 180_000, 1, 1)
+        compose.setContent { StoneTheme { Surface(color = StonePalette.Background) {
+            Column(Modifier.padding(16.dp)) {
+                LibrarySongRow(song(1, "Alone", "Alan Walker"), current = false, enabled = true, checked = true) {}
+                LibrarySongRow(song(2, "Faded", "Alan Walker"), current = false, enabled = true, checked = false) {}
+                LibrarySongRow(song(3, "Darkside", "Alan Walker"), current = false, enabled = true, compact = true,
+                    checked = true) {}
+                LibrarySongRow(song(4, "On My Way", "Alan Walker"), current = false, enabled = true, compact = true,
+                    checked = false) {}
+            }
+        } } }
+        onView(isRoot()).captureRoboImage("build/screenshots/stone-selection-list.png")
     }
 }

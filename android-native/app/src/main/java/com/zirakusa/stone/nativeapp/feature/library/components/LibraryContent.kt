@@ -29,7 +29,6 @@ import com.zirakusa.stone.nativeapp.ui.theme.StoneLook
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryContent
-import com.zirakusa.stone.nativeapp.feature.library.components.SelectionCheck
 import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -184,16 +183,12 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                     }
                 }
             } else items(visible, key = { it.id }) { song ->
-                if (managing) Row(Modifier.fillMaxWidth().clickable {
+                // Al seleccionar, la carátula abraza el check y la fila marcada se vuelve tarjeta.
+                if (managing) LibrarySongRow(song, song.id == currentId, enabled = true, compact = dense,
+                    trailing = if (selectedIds.size == 1 && song.id in selectedIds) {
+                        { EditTagsButton { tagSong = song } }
+                    } else null, checked = song.id in selectedIds) {
                     selectedIds = if (song.id in selectedIds) selectedIds - song.id else selectedIds + song.id
-                }, verticalAlignment = Alignment.CenterVertically) {
-                    SelectionCheck(song.id in selectedIds, Modifier.padding(horizontal = 6.dp))
-                    Box(Modifier.weight(1f)) {
-                        LibrarySongRow(song, song.id == currentId, false, compact = dense,
-                            trailing = if (selectedIds.size == 1 && song.id in selectedIds) {
-                                { EditTagsButton { tagSong = song } }
-                            } else null) { }
-                    }
                 } else LibrarySongRow(song, song.id == currentId, canPlay, compact = dense,
                     onLongClick = { managing = true; selectedIds = setOf(song.id) }) { onPlay(song, visible) }
             }

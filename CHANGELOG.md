@@ -1,3 +1,12 @@
+# Stone Kotlin 1.8.22
+
+- **Nueva selección en la lista.** Al seleccionar canciones en la vista de lista, la esquina de la carátula se curva
+  alrededor del check, con un borde fino, y la fila marcada se vuelve tarjeta. Ya no hay un círculo suelto a la
+  izquierda de cada fila. El check va a la medida de la carátula (16 dp en la normal, 14 dp en la compacta), así que
+  el hueco ocupa más o menos la mitad, como en el diseño. La lista de videos hace lo mismo con su miniatura.
+- Sin herramienta MCP: es solo dibujo.
+- Pruebas: 186 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.21
 
 - **El convertidor es mucho más rápido.** Convertir 198 canciones tardaba un día entero. Había dos causas:

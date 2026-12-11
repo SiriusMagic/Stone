@@ -2,7 +2,9 @@
 
 package com.zirakusa.stone.nativeapp.feature.library.video
 
+import com.zirakusa.stone.nativeapp.feature.library.components.HugSize
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectableCard
+import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHug
 import androidx.core.net.toUri
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.combinedClickable
@@ -77,9 +79,12 @@ private fun qualityLabel(frame: ArtworkLoader.VideoFrame): String? {
 @Composable
 internal fun VideoThumbnail(song: Song, selected: Boolean, modifier: Modifier = Modifier,
     showPlay: Boolean = true, onOptions: (() -> Unit)? = null, fill: Boolean = false,
-    checked: Boolean? = null) {
+    checked: Boolean? = null, listHug: HugSize? = null) {
     val frame = rememberVideoFrame(song)
-    SelectableCard(checked, 16.dp, selected, modifier, background = Color(0xFF17161D)) {
+    // En la lista, check a la medida de la miniatura y borde fino; al marcarse redondea menos para que el hueco quepa.
+    SelectableCard(checked, if (listHug != null && checked == true) 10.dp else 16.dp, selected, modifier,
+        background = Color(0xFF17161D), hug = listHug ?: SelectionHug.Card,
+        edgeWidth = if (listHug != null) 1.2.dp else 2.dp) {
         frame.bitmap?.let { bitmap ->
             Image(
                 bitmap.asImageBitmap(),
@@ -174,7 +179,8 @@ fun VideoListRow(song: Song, selected: Boolean = false, play: () -> Unit,
             modifier = Modifier.width(if (dense) 84.dp else 132.dp).aspectRatio(16f / 9f),
             showPlay = !dense,
             onOptions = null,
-            checked = checked
+            checked = checked,
+            listHug = if (dense) SelectionHug.ListCompact else SelectionHug.Row
         )
         Column(Modifier.weight(1f).padding(start = 12.dp)) {
             Text(

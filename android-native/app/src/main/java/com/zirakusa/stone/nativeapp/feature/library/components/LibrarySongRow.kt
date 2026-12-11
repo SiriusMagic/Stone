@@ -31,17 +31,22 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
  */
 @Composable fun LibrarySongRow(song: Song, current: Boolean, enabled: Boolean,
     compact: Boolean = false, onLongClick: (() -> Unit)? = null,
-    trailing: (@Composable () -> Unit)? = null, play: () -> Unit) {
+    trailing: (@Composable () -> Unit)? = null, checked: Boolean? = null, play: () -> Unit) {
     val hasLyrics = com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex.has(song)
     val rowShape = RoundedCornerShape(16.dp)
-    val card = if (current) Modifier.clip(rowShape).background(playingBrush(song)) else Modifier.clip(rowShape)
+    // Al seleccionar, la fila marcada se vuelve tarjeta (la que suena conserva su color).
+    val card = when {
+        current -> Modifier.clip(rowShape).background(playingBrush(song))
+        checked == true -> Modifier.clip(rowShape).background(StonePalette.Surface)
+        else -> Modifier.clip(rowShape)
+    }
     Row(Modifier.fillMaxWidth().padding(vertical = 1.dp).then(card)
         .combinedClickable(enabled = enabled || onLongClick != null, onLongClick = onLongClick,
             onClick = { if (enabled) play() })
         .padding(horizontal = 8.dp, vertical = if (compact) 6.dp else 8.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(if (compact) 10.dp else 12.dp)) {
-        if (song.isVideo) LibraryCover(glyph = StoneGlyph.Video, compact = compact)
-        else LibraryCover(song = song, compact = compact)
+        if (song.isVideo) LibraryCover(glyph = StoneGlyph.Video, compact = compact, checked = checked)
+        else LibraryCover(song = song, compact = compact, checked = checked)
         Column(Modifier.weight(1f)) {
             // The badge follows the title, so every subtitle starts at the same place.
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -74,9 +79,25 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     return Brush.horizontalGradient(listOf(tint, tint.copy(alpha = .55f).compositeOver(StonePalette.Surface)))
 }
 
-@Composable fun LibraryCover(song: Song? = null, glyph: StoneGlyph = StoneGlyph.Note, compact: Boolean = false) {
+/**
+ * Carátula de una fila. [checked] (al seleccionar): la esquina abraza un check a la medida de la carátula
+ * ([SelectionHug.List] o [SelectionHug.ListCompact]); null, sin selección.
+ */
+@Composable fun LibraryCover(song: Song? = null, glyph: StoneGlyph = StoneGlyph.Note, compact: Boolean = false,
+    checked: Boolean? = null) {
+    val side = if (compact) 44.dp else 52.dp
+    if (checked != null) {
+        SelectableCard(checked, if (compact) 10.dp else 12.dp, highlighted = false, Modifier.size(side),
+            hug = if (compact) SelectionHug.ListCompact else SelectionHug.List, edgeWidth = 1.2.dp) {
+            CoverArt(song, glyph, Modifier.fillMaxSize())
+        }
+        return
+    }
     val shape = RoundedCornerShape(if (compact) 10.dp else 12.dp)
-    val size = Modifier.size(if (compact) 44.dp else 52.dp).clip(shape)
-    if (song != null) StoneArtwork(song.artworkSource, song.modifiedMs, size, seed = song.title.ifBlank { song.id })
-    else ArtworkPlaceholder(glyph.name, size, glyph)
+    CoverArt(song, glyph, Modifier.size(side).clip(shape))
+}
+
+@Composable private fun CoverArt(song: Song?, glyph: StoneGlyph, modifier: Modifier) {
+    if (song != null) StoneArtwork(song.artworkSource, song.modifiedMs, modifier, seed = song.title.ifBlank { song.id })
+    else ArtworkPlaceholder(glyph.name, modifier, glyph)
 }
