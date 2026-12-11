@@ -1,5 +1,5 @@
 {
-  "_nota": "Ficha de la app en Store (Acerca de esta app). La escribe el desarrollador; Store la muestra tal cual. cifrado: true si lo que envía va por https; quítalo si la app no envía nada fuera del teléfono. lanzamiento: el día en que la app empezó en GitHub (cámbialo si prefieres otra fecha).",
+  "_nota": "Ficha de la app en Store (Acerca de esta app). La escribe el desarrollador; Store la muestra tal cual. cifrado: true si lo que envía va por https; quítalo si la app no envía nada fuera del teléfono. lanzamiento: el día en que la app empezó en GitHub (cámbialo si prefieres otra fecha). clasificacion.edad: 3 (Todos), 10, 13 (Adolescentes) o 17; Store la muestra como indicada por el desarrollador.",
   "etiquetas": [
     "Música",
     "Letras",
@@ -14,5 +14,9 @@
     ],
     "recopila": [],
     "cifrado": true
+  },
+  "clasificacion": {
+    "edad": 3,
+    "motivo": "Reproductor de tu propia música; busca letras en internet"
   }
 }
