@@ -11,6 +11,7 @@ internal object MotorEffects {
     @Volatile private var eqEnabled = false
     @Volatile private var eqValues = IntArray(10)
     @Volatile private var boostPercent = 100
+    @Volatile private var tempo = 1f
 
     fun equalizer(enabled: Boolean, values: IntArray) {
         eqEnabled = enabled; eqValues = values.copyOf(10)
@@ -23,10 +24,17 @@ internal object MotorEffects {
         player?.onEngine(::apply)
     }
 
+    /** Velocidad de reproducción (0,5 a 2), sin cambiar el tono. */
+    fun speed(value: Float) {
+        tempo = value.coerceIn(.5f, 2f)
+        player?.onEngine(::apply)
+    }
+
     /** En el hilo del motor. */
     fun apply(handle: Long) {
         if (handle == 0L) return
         MotorNative.playerEqualizer(handle, eqEnabled, eqValues)
         MotorNative.playerBoost(handle, boostPercent)
+        MotorNative.playerSpeed(handle, tempo)
     }
 }

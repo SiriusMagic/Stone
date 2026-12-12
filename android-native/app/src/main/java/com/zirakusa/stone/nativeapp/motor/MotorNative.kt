@@ -48,6 +48,8 @@ object MotorNative {
     @JvmStatic external fun playerPause(handle: Long)
     @JvmStatic external fun playerSeek(handle: Long, ms: Long)
     @JvmStatic external fun playerVolume(handle: Long, volume: Float)
+    /** Velocidad 0,5 a 2 sin cambiar el tono (WSOLA en el motor). */
+    @JvmStatic external fun playerSpeed(handle: Long, speed: Float)
     @JvmStatic external fun playerStop(handle: Long)
     @JvmStatic external fun playerEqualizer(handle: Long, enabled: Boolean, values: IntArray)
     @JvmStatic external fun playerBoost(handle: Long, percent: Int)

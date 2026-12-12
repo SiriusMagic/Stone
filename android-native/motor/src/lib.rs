@@ -19,6 +19,7 @@ pub mod ficha;
 pub mod mmpt2;
 pub mod mmpt5;
 pub mod player;
+pub mod stretch;
 
 #[cfg(target_os = "android")]
 mod jni;

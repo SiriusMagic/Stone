@@ -423,6 +423,13 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 }
 
 #[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerSpeed(_: JNIEnv, _: JClass, handle: jlong, speed: jfloat) {
+    if let Some(p) = player(handle) {
+        p.engine.set_tempo(speed);
+    }
+}
+
+#[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerVolume(_: JNIEnv, _: JClass, handle: jlong, volume: jfloat) {
     if let Some(p) = player(handle) {
         p.engine.set_volume(volume);
