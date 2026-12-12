@@ -11,7 +11,7 @@ import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 
 /** Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons). */
 enum class StoneAccent(val key: String, val color: Color, val label: Int) {
-    GOLD("gold", Color(0xFFF5C518), R.string.color_gold),
+    GOLD("gold", Color(0xFFC5A65C), R.string.color_gold),
     ORANGE("orange", Color(0xFFFF8A3D), R.string.color_orange),
     BLUE("blue", Color(0xFF4FB3FF), R.string.color_blue),
     TEAL("teal", Color(0xFF3FD0D4), R.string.color_teal),
@@ -47,7 +47,7 @@ enum class StoneInk(val key: String, val color: Color, val label: Int) {
 object StoneLook {
     var accent by mutableStateOf(StoneAccent.GOLD)
     /** Colour used when [accent] is [StoneAccent.CUSTOM]. */
-    var customAccent by mutableStateOf(Color(0xFFF5C518))
+    var customAccent by mutableStateOf(Color(0xFFC5A65C))
     var textInk by mutableStateOf(StoneInk.WHITE)
     var iconInk by mutableStateOf(StoneInk.WHITE)
     var fontScale by mutableFloatStateOf(1f)
@@ -83,7 +83,7 @@ object StoneLook {
         this.store = store
         songLayout = store.look("songLayout", "list")
         accent = StoneAccent.from(store.look("accent", "gold"))
-        customAccent = parseHex(store.look("customAccent", "")) ?: Color(0xFFF5C518)
+        customAccent = parseHex(store.look("customAccent", "")) ?: Color(0xFFC5A65C)
         textInk = StoneInk.from(store.look("textInk", "white"), StoneInk.WHITE)
         iconInk = StoneInk.from(store.look("iconInk", "white"), StoneInk.WHITE)
         fontScale = store.look("fontScale", "1").toFloatOrNull()?.coerceIn(.8f, 1.4f) ?: 1f
@@ -117,7 +117,7 @@ object StoneLook {
 
     /** Back to Stone's defaults; saved when a store was given. */
     fun resetDefaults() {
-        accent = StoneAccent.GOLD; customAccent = Color(0xFFF5C518); textInk = StoneInk.WHITE; iconInk = StoneInk.WHITE
+        accent = StoneAccent.GOLD; customAccent = Color(0xFFC5A65C); textInk = StoneInk.WHITE; iconInk = StoneInk.WHITE
         fontScale = 1f; iconScale = 1f; backgroundImage = null; avatarImage = null; appTitle = ""
         backgroundOpacity = DEFAULT_OPACITY; backgroundMode = "wallpaper"; artworkShape = "square"; fontStyle = "roman"
         persist()

@@ -26,10 +26,10 @@ import org.robolectric.annotation.GraphicsMode
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class WidgetLookTest {
     @Test fun playUsesTheAccentChosenInPersonalizado() {
-        assertEquals(0xFFF5C518.toInt(), WidgetLook.accent("gold", ""))
+        assertEquals(0xFFC5A65C.toInt(), WidgetLook.accent("gold", ""))
         assertEquals(0xFF3FA7FF.toInt(), WidgetLook.accent("custom", "#3FA7FF"))
         // A broken custom colour falls back to gold instead of an invisible button.
-        assertEquals(0xFFF5C518.toInt(), WidgetLook.accent("custom", "nope"))
+        assertEquals(0xFFC5A65C.toInt(), WidgetLook.accent("custom", "nope"))
     }
 
     @Test fun nothingLoadedShowsOnlyTheOpenButton() {
