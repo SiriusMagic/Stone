@@ -199,6 +199,7 @@
     <string name="settings_section_library">Library</string>
     <string name="sleep_timer_active">Sleep timer active</string>
     <string name="sort_lyrics">Lyrics</string>
+    <string name="sort_language">Language</string>
     <string name="start_diagnostics">Start diagnostics</string>
     <string name="stone_consumption">Stone consumption</string>
     <string name="stone_consumption_hint">Only Stone process metrics; they do not represent total phone usage.</string>

@@ -21,6 +21,8 @@ object SongJson {
         put("isVideo", song.isVideo)
         put("artworkUri", song.artworkUri)
         put("genre", song.genre)
+        put("language", song.language)
+        put("languageChecked", song.languageChecked)
         put("lyrics", JSONArray(song.lyrics))
         put("syncedLyrics", JSONArray().apply {
             song.syncedLyrics.forEach { put(lineJson(it)) }
@@ -48,7 +50,7 @@ object SongJson {
         item.optJSONArray("syncedLyrics")?.let { values -> List(values.length()) {
             line(values.getJSONObject(it))
         } } ?: emptyList(), item.optBoolean("isVideo", false), item.optString("artworkUri", ""),
-        item.optString("genre", ""))
+        item.optString("genre", ""), item.optString("language", ""), item.optBoolean("languageChecked", false))
 
     fun lrc(song: Song): String = if (song.syncedLyrics.isNotEmpty()) {
         LyricsParser.toLrc(song.syncedLyrics)

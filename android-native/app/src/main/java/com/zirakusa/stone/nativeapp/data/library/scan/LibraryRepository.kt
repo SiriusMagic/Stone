@@ -23,6 +23,7 @@ class LibraryRepository(context: Context) {
     private val videoMetadata = VideoMetadataStore(context)
     private val preferences = context.getSharedPreferences("stone-native-library", Context.MODE_PRIVATE)
     private val cache = LibraryCache(context)
+    private val languages = LanguageFiller(context)
     private val scanner = FolderScanner(context)
     private val disposition = SongDispositionStore(context)
     private val imported = ImportedLibraryStore(context)
@@ -92,7 +93,7 @@ class LibraryRepository(context: Context) {
                 }.distinctBy { it.id }.sortedBy { it.title.lowercase() }
                 if (trees.isNotEmpty() && scannedTrees == 0 && !scanDevice)
                     throw IllegalStateException("No se pudo actualizar ninguna carpeta")
-                val deviceSongs = if (scanDevice) device.scan().also { cache.write(DEVICE_KEY, it) } else emptyList()
+                val deviceSongs = if (scanDevice) languages.fill(device.scan(), cache.read(DEVICE_KEY)).also { cache.write(DEVICE_KEY, it) } else emptyList()
                 withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id })
             }
             success = true

@@ -16,6 +16,10 @@ data class Song(
     val artworkUri: String = "",
     /** Genre tag ("Electrónica", "Rock"…); empty when the file has none. */
     val genre: String = "",
+    /** Language tag as the file has it («eng», «Español»…); empty when there is none. See [Language]. */
+    val language: String = "",
+    /** True once the file's tags were read for [language], so an empty language means «no tag», not «not read yet». */
+    val languageChecked: Boolean = false,
 ) {
     val id: String get() = "local:$uri"
     val artworkSource: String get() = artworkUri.ifBlank { uri }

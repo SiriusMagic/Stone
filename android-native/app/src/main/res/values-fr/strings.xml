@@ -46,6 +46,7 @@
     <string name="sort_size">Taille</string>
     <string name="sort_most_played">Les plus écoutées</string>
     <string name="sort_lyrics">Paroles</string>
+    <string name="sort_language">Langue</string>
     <string name="ascending">Croissant</string>
     <string name="descending">Décroissant</string>
     <plurals name="song_count"><item quantity="one">%1$d chanson</item><item quantity="many">%1$d chansons</item><item quantity="other">%1$d chansons</item></plurals>

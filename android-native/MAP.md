@@ -73,16 +73,18 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `DeviceMediaScanner.kt` (84) Runtime permission needed to read every song and video indexed by Android.
 - `FolderScanner.kt` (77) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
-- `LibraryCache.kt` (62) Disposable index only;
-- `LibraryRepository.kt` (136) Whole-device scanning is on and Android granted the media permission.
+- `LanguageFiller.kt` (34) Adds the language to the songs Android's media index gives (it has no language column).
+- `LibraryCache.kt` (64) Disposable index only;
+- `LibraryRepository.kt` (137) Whole-device scanning is on and Android granted the media permission.
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
-- `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
+- `SongJson.kt` (59) Stable representation shared by the library cache and legacy app-private media index.
 
 ## app/data/library/tags
-- `AudioMetadataReader.kt` (35) Port of Stone's metadata reader, without its React Native bridge.
+- `AudioMetadataReader.kt` (37) Port of Stone's metadata reader, without its React Native bridge.
 - `AudioTagEditor.kt` (94) New front cover (JPEG/PNG bytes) or null to keep the current one.
 - `AudioTagWriters.kt` (261) Pure tag builders (no I/O) so they can be unit tested.
 - `EditJournal.kt` (73) What a tag, lyrics or cover edit replaced, so it can be undone.
+- `LanguageTagReader.kt` (103) The language tag of a song, read from the start of its file:
 - `MediaFileIo.kt` (175) Shared file access for the tag editors.
 - `Mp4Atoms.kt` (196) Pure MP4 box logic for metadata editing.
 - `Mp4MetadataWriter.kt` (177) Streams an MP4/M4V edit without loading the media into memory.
@@ -109,7 +111,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneSettings.kt` (148) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
-- `LibraryOrdering.kt` (35)
+- `LibraryOrdering.kt` (60) Ascending:
 - `LibraryScreen.kt` (251) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (199) Refreshes which songs have lyrics (background, cached per file).
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
@@ -136,10 +138,11 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaylistLibrary.kt` (117)
 - `QuickToolsSheet.kt` (78) The header's wave button:
 - `RecentlyDeletedSheet.kt` (172) Trash:
+- `SelectionBadge.kt` (50) Selection mark on a card:
 - `SongGridCard.kt` (41) Song card of the "Grande" layout:
 
 ## app/feature/library/video
-- `VideoGridCard.kt` (222) Round check used on selected cards.
+- `VideoGridCard.kt` (213)
 - `VideoLibraryContent.kt` (129)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
@@ -303,6 +306,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `GenreOrder.kt` (37) The «Géneros» grid:
 - `HomeLayout.kt` (39) Pure window policy:
 - `HubSession.kt` (62) The signed IPC session with Arka (FAMILIA.md §3).
+- `Language.kt` (25) The language of a song, from its tag:
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
 - `MotorSkips.kt` (17) Seguro contra cierres en bucle:
@@ -310,5 +314,5 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `MotorStatus.kt` (40) Qué decirle a la persona sobre la conversión al motor, para que siempre sepa si de verdad avanza, si está en pausa o si algo falló.
 - `MotorSync.kt` (20) Cuándo hace falta volver a pasar la biblioteca por el motor.
 - `RefreshPolicy.kt` (21) Event-triggered only.
-- `Song.kt` (28) Optional artwork extracted from a Stone package.
+- `Song.kt` (32) Optional artwork extracted from a Stone package.
 - `VoicePlay.kt` (82) What to play when an assistant asks:

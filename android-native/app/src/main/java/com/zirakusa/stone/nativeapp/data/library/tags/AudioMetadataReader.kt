@@ -18,7 +18,9 @@ class AudioMetadataReader(private val context: Context) {
             reader.setDataSource(context, uri)
             fun text(key: Int) = reader.extractMetadata(key)?.takeIf(String::isNotBlank)
             val lyrics = LyricsParser.parse(embeddedLyrics.read(uri))
+            val language = runCatching { LanguageTagReader.read(MediaFileIo.readHead(context, uri, LanguageTagReader.HEAD)) }.getOrDefault("")
             fallback.copy(
+                language = language, languageChecked = true,
                 title = text(MediaMetadataRetriever.METADATA_KEY_TITLE) ?: fallback.title,
                 artist = text(MediaMetadataRetriever.METADATA_KEY_ARTIST) ?: fallback.artist,
                 album = text(MediaMetadataRetriever.METADATA_KEY_ALBUM) ?: fallback.album,

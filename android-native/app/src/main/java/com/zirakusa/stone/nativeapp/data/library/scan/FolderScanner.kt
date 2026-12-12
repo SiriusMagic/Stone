@@ -56,7 +56,7 @@ class FolderScanner(private val context: Context) {
                     val size = entry.size
                     val modified = entry.modified
                     val cached = known[uri.toString()]
-                    var song = if (cached?.canReuse(size, modified) == true) cached
+                    var song = if (cached?.canReuse(size, modified) == true && cached.languageChecked) cached
                         else reader.read(uri, entry.name, folder, size, modified)
                     song = song.copy(isVideo = extension in videoExtensions)
                     sidecars[entry.name.substringBeforeLast('.').lowercase()]?.takeIf { !song.isVideo }?.let { lyric ->
