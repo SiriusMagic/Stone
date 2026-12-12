@@ -8,12 +8,13 @@
 
 use std::collections::VecDeque;
 use std::fs::File;
-use std::sync::atomic::{AtomicBool, AtomicI64, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicI64, AtomicU32, Ordering};
 use std::sync::{Arc, Condvar, Mutex};
 
 use crate::convert::Mpt4Reader;
 use crate::dsp::Effects;
 use crate::source::Opened;
+use crate::stretch::Stretch;
 
 /// Segundos de sonido que se mantienen decodificados por delante.
 const AHEAD_SECONDS: usize = 2;
@@ -122,6 +123,9 @@ struct Inner {
     ended: bool,
     advanced: u32,
     fx: Effects,
+    /// Cambio de velocidad sin cambiar el tono; `fifo` guarda lo ya estirado y aún no sonado.
+    stretch: Stretch,
+    fifo: VecDeque<f32>,
 }
 
 /// Decodificadores: solo los toca el hilo de decodificación y las órdenes, nunca la salida de sonido.
@@ -151,11 +155,64 @@ struct Clock {
     running: AtomicBool,
     /// Retraso de la salida (µs): lo entregado tarda esto en oírse (Bluetooth: cientos de ms).
     latency_us: AtomicI64,
+    /// Velocidad actual (f32 en bits), para extrapolar el reloj entre entregas.
+    tempo_bits: AtomicU32,
 }
 
 impl Clock {
     fn now_ns(&self) -> i64 {
         self.epoch.elapsed().as_nanos() as i64
+    }
+}
+
+impl Inner {
+    /// ¿Ya está todo decodificado? (lo que queda en el colchón es lo último que suena)
+    fn input_done(&self) -> bool {
+        self.segments.iter().all(|s| s.decoded_all)
+    }
+
+    /// Fotogramas consumidos que todavía no suenan (los que están en `fifo`, en tiempo de entrada).
+    fn lag_frames(&self) -> u64 {
+        let ch = self.channels.max(1) as usize;
+        ((self.fifo.len() / ch) as f32 * self.stretch.tempo()) as u64
+    }
+
+    /// Un salto de velocidad: pasa la entrada a `fifo` y consume lo que avanza. `false` si aún no hay
+    /// entrada suficiente (y el resto de la canción no ha terminado).
+    fn stretch_hop(&mut self) -> bool {
+        let ch = self.channels.max(1) as usize;
+        let avail = self.buf.len() / ch;
+        if avail == 0 || (avail < self.stretch.needs() && !self.input_done()) {
+            return false;
+        }
+        let consume = {
+            let buf = &self.buf;
+            let read = |t: usize, c: usize| buf.get(t * ch + c).map_or(0.0, |&v| v as f32);
+            self.stretch.hop(ch, read, &mut self.fifo)
+        };
+        self.consume_frames(consume.min(avail));
+        true
+    }
+
+    /// Quita `frames` fotogramas de entrada del colchón, llevando la cuenta de cada canción igual que
+    /// la salida normal (y cambiando de canción al acabar una).
+    fn consume_frames(&mut self, frames: usize) {
+        let ch = self.channels.max(1) as usize;
+        for _ in 0..frames {
+            if self.buf.len() < ch {
+                break;
+            }
+            let finished = self.segments.front().is_some_and(|f| f.queued < ch && f.decoded_all);
+            if finished && self.segments.len() > 1 {
+                self.segments.pop_front();
+                self.advanced = self.advanced.wrapping_add(1);
+            }
+            self.buf.drain(..ch);
+            if let Some(seg) = self.segments.front_mut() {
+                seg.queued = seg.queued.saturating_sub(ch);
+                seg.played_frames += 1;
+            }
+        }
     }
 }
 
@@ -173,6 +230,8 @@ impl Engine {
                 ended: false,
                 advanced: 0,
                 fx: Effects::default(),
+                stretch: Stretch::new(),
+                fifo: VecDeque::new(),
             }),
             decoders: Mutex::new(Decoders { current: None, next: None, next_started: false }),
             wake: Condvar::new(),
@@ -184,6 +243,7 @@ impl Engine {
                 at_ns: AtomicI64::new(0),
                 running: AtomicBool::new(false),
                 latency_us: AtomicI64::new(0),
+                tempo_bits: AtomicU32::new(1f32.to_bits()),
             },
         })
     }
@@ -200,7 +260,8 @@ impl Engine {
         }
         // Entre dos entregas el sonido sigue avanzando (como mucho un cuarto de segundo sin noticias).
         let since = ((c.now_ns() - c.at_ns.load(Ordering::Acquire)) / 1000).clamp(0, 250_000);
-        Some((pos + since - c.latency_us.load(Ordering::Acquire)).max(0))
+        let tempo = f32::from_bits(c.tempo_bits.load(Ordering::Acquire)) as f64;
+        Some((pos + (since as f64 * tempo) as i64 - c.latency_us.load(Ordering::Acquire)).max(0))
     }
 
     /// Retraso medido de la salida de sonido (lo calcula `output` con las marcas de tiempo de AAudio).
@@ -217,7 +278,8 @@ impl Engine {
         let c = &self.clock;
         match i.segments.front() {
             Some(s) => {
-                let us = (s.start_frame + s.played_frames) as i64 * 1_000_000 / i.rate.max(1) as i64;
+                let heard = (s.start_frame + s.played_frames).saturating_sub(i.lag_frames());
+                let us = heard as i64 * 1_000_000 / i.rate.max(1) as i64;
                 c.track.store(s.id, Ordering::Release);
                 c.position_us.store(us, Ordering::Release);
             }
@@ -238,6 +300,8 @@ impl Engine {
         let mut i = self.inner.lock().unwrap();
         i.buf.clear();
         i.segments.clear();
+        i.fifo.clear();
+        i.stretch.reset();
         i.segments.push_back(Segment {
             id,
             start_frame: at * rate as u64 / 1000,
@@ -302,6 +366,14 @@ impl Engine {
         self.inner.lock().unwrap().fx.set_boost_percent(percent);
     }
 
+    /// Velocidad de reproducción (0,5 a 2) sin cambiar el tono. 1 = sonido tal cual.
+    pub fn set_tempo(&self, tempo: f32) {
+        let mut i = self.inner.lock().unwrap();
+        i.stretch.set_tempo(tempo);
+        i.fifo.clear();
+        self.clock.tempo_bits.store(i.stretch.tempo().to_bits(), Ordering::Release);
+    }
+
     /// Salta dentro de la canción actual.
     pub fn seek(&self, ms: u64) {
         let mut d = self.decoders.lock().unwrap();
@@ -318,6 +390,8 @@ impl Engine {
         let duration_ms = i.segments.front().map_or(0, |s| s.duration_ms);
         i.buf.clear();
         i.segments.clear();
+        i.fifo.clear();
+        i.stretch.reset();
         i.segments.push_back(Segment { id, start_frame: at * rate / 1000, played_frames: 0, queued: 0, decoded_all: false, duration_ms });
         i.ended = false;
         i.gain = 0.0;
@@ -335,6 +409,8 @@ impl Engine {
         let mut i = self.inner.lock().unwrap();
         i.buf.clear();
         i.segments.clear();
+        i.fifo.clear();
+        i.stretch.reset();
         i.playing = false;
     }
 
@@ -350,7 +426,7 @@ impl Engine {
         match i.segments.front() {
             Some(s) => Snapshot {
                 track: s.id,
-                position_ms: (s.start_frame + s.played_frames) * 1000 / rate,
+                position_ms: (s.start_frame + s.played_frames).saturating_sub(i.lag_frames()) * 1000 / rate,
                 duration_ms: s.duration_ms,
                 playing: i.playing,
                 buffering: i.buf.is_empty() && !s.decoded_all,
@@ -435,6 +511,26 @@ impl Engine {
             // Silencio en pausa una vez terminado el fundido: no se consume nada.
             if !i.playing && i.gain <= 0.0 {
                 break;
+            }
+            if i.stretch.tempo() != 1.0 {
+                if i.fifo.len() < ch {
+                    if i.stretch_hop() {
+                        continue;
+                    }
+                    if i.buf.is_empty() && i.input_done() {
+                        i.playing = false;
+                        i.ended = true;
+                    }
+                    break;
+                }
+                let gain = if i.gain < target { (i.gain + step).min(target) } else { (i.gain - step).max(target) };
+                i.gain = gain;
+                for c in 0..ch {
+                    let s = i.fifo.pop_front().unwrap_or(0.0);
+                    out[written * ch + c] = (s * gain) as i16;
+                }
+                written += 1;
+                continue;
             }
             let Some(front) = i.segments.front() else { break };
             if front.queued < ch {
@@ -659,6 +755,62 @@ mod tests {
         e.set_latency_us(200_000);
         let later = e.clock_us(4).unwrap();
         assert!(later < heard, "con retraso de salida, el video espera a que se oiga");
+    }
+
+    /// Reproduce en bloques hasta el final; devuelve cuántos fotogramas salieron.
+    fn play_to_end(e: &Engine) -> usize {
+        let mut frames = 0;
+        for _ in 0..1000 {
+            fill(e); // lo que haría el hilo de decodificación
+            play_frames(e, 100);
+            frames += 100;
+            if e.snapshot().ended {
+                break;
+            }
+        }
+        frames
+    }
+
+    #[test]
+    fn double_speed_takes_half_the_time_and_keeps_the_position_in_the_track() {
+        let e = Engine::new();
+        e.load(5, fake(4000, 10_000), 0);
+        e.set_tempo(2.0);
+        e.play();
+        fill(&e);
+        let frames = play_to_end(&e);
+        assert!((1800..=2300).contains(&frames), "a 2x: {frames} fotogramas (deberían ser ~2000)");
+        let s = e.snapshot();
+        assert!(s.ended, "terminó");
+        assert!((3900..=4100).contains(&(s.position_ms as i64)), "la posición sigue la canción: {}", s.position_ms);
+    }
+
+    #[test]
+    fn speed_keeps_the_loudness_of_the_sound() {
+        let e = Engine::new();
+        e.load(5, fake(4000, 10_000), 0);
+        e.set_tempo(1.5);
+        e.play();
+        fill(&e);
+        play_frames(&e, 300);
+        fill(&e);
+        let out = play_frames(&e, 400);
+        let mid = &out[200..600];
+        assert!(mid.iter().all(|&v| (9_000..=11_000).contains(&v)), "sin huecos ni saltos de volumen");
+    }
+
+    #[test]
+    fn back_to_normal_speed_keeps_playing() {
+        let e = Engine::new();
+        e.load(5, fake(3000, 10_000), 0);
+        e.play();
+        fill(&e);
+        play_frames(&e, 300);
+        e.set_tempo(1.5);
+        play_frames(&e, 300);
+        e.set_tempo(1.0);
+        let out = play_frames(&e, 300);
+        assert!(out.iter().all(|&v| v == 10_000), "a 1x vuelve el sonido normal");
     }
 
     #[test]

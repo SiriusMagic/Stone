@@ -194,6 +194,8 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     }
 
     init {
+        // La velocidad guardada se aplica al motor al abrir la app.
+        com.zirakusa.stone.nativeapp.playback.motor.MotorEffects.speed(speed)
         viewModelScope.launch {
             StonePlaybackService.volumeUi.collect { volume ->
                 if (volume.revision > 0) {
@@ -391,6 +393,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     fun setSpeed(value: Float) {
         speed = value.coerceIn(.5f, 2f)
         data.put("speed", speed)
+        com.zirakusa.stone.nativeapp.playback.motor.MotorEffects.speed(speed)
         publish()
     }
     fun setEqualizerEnabled(value: Boolean) {

@@ -16,6 +16,7 @@ pub mod mmpt2;
 pub mod mp4;
 pub mod player;
 pub mod source;
+pub mod stretch;
 
 #[cfg(target_os = "android")]
 mod jni;

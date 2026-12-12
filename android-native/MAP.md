@@ -236,12 +236,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookColorEditor.kt` (58) Mixer for the free accent colour:
 - `LookColorPalette.kt` (51) Touch palette:
 - `LookPreview.kt` (69) Live preview at the top of Personalizado:
-- `LookSettings.kt` (188) Ajustes › Temas y personalización:
+- `LookSettings.kt` (191) Ajustes › Temas y personalización:
 - `LookSettingsParts.kt` (96) Small building blocks shared by the Personalizado screens.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (82) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (84) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
@@ -257,7 +257,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (657) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (660) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -272,7 +272,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StonePlayer.kt` (121) Una canción o un video de la cola:
 
 ## app/playback/motor
-- `MotorEffects.kt` (33) Ecualizador y refuerzo de volumen para el motor.
+- `MotorEffects.kt` (41) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
 - `MotorPlayer.kt` (472) El único reproductor de Stone:
 - `MotorVideo.kt` (37) Lo que [MotorPlayer] necesita para el video (fase 3):
@@ -300,7 +300,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LauncherIcon.kt` (73) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
 - `StoneLook.kt` (140) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
-- `StoneTheme.kt` (107) Depth by tone:
+- `StoneTheme.kt` (108) Depth by tone:
 
 ## core/
 - `GenreOrder.kt` (37) The «Géneros» grid:
