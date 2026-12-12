@@ -35,38 +35,62 @@ class Mmpt2Songs(context: Context) {
     private val covers = File(appContext.filesDir, "mmpt2-covers")
 
     /**
-     * Todas las canciones `.mmpt2` de [folder] (un árbol SAF), subcarpetas incluidas. Llamar fuera del hilo principal.
-     * [known]: las que ya se conocían (el índice guardado); si un archivo no cambió de tamaño ni de fecha se reutiliza
-     * sin abrirlo. Cada carpeta se lee con una sola consulta (nombre, tipo, tamaño y fecha a la vez).
+     * Todas las canciones `.mmpt2` de [folder] (un árbol SAF), subcarpetas incluidas, o null si la carpeta no se pudo
+     * leer (así se conserva el índice anterior). Llamar fuera del hilo principal. [known]: las que ya se conocían (el
+     * índice guardado); si un archivo no cambió de tamaño ni de fecha se reutiliza sin abrirlo. Cada carpeta se lee con
+     * una sola consulta. [progress] recibe, cada [BATCH] canciones leídas de nuevo, lo hallado más lo aún no visitado.
      */
-    @Synchronized fun songs(folder: String, known: Collection<Song> = emptyList()): List<Song> {
+    @Synchronized fun songs(folder: String, known: Collection<Song> = emptyList(),
+        progress: ((List<Song>) -> Unit)? = null): List<Song>? {
         if (folder.isEmpty()) return emptyList()
         known.forEach { song -> if (song.uri !in cache) cache[song.uri] = signature(song.size, song.modifiedMs) to song }
         val tree = folder.toUri()
-        val rootId = runCatching { DocumentsContract.getTreeDocumentId(tree) }.getOrNull() ?: return emptyList()
-        val out = ArrayList<Song>()
-        walk(tree, rootId, "", out, depth = 0)
-        return out
+        val rootId = runCatching { DocumentsContract.getTreeDocumentId(tree) }.getOrNull() ?: return null
+        val walk = Walk(tree, known, progress)
+        if (!walk.dir(rootId, "", depth = 0)) return null
+        return walk.out
     }
 
-    private fun walk(tree: Uri, dirId: String, folderName: String, out: MutableList<Song>, depth: Int) {
-        if (depth > MAX_DEPTH) return
-        val children = DocumentsContract.buildChildDocumentsUriUsingTree(tree, dirId)
+    private inner class Walk(val tree: Uri, val known: Collection<Song>, val progress: ((List<Song>) -> Unit)?) {
+        val out = ArrayList<Song>()
+        private var fresh = 0
+
+        /** Lee una carpeta; false si Android no dejó leerla. */
+        fun dir(dirId: String, folderName: String, depth: Int): Boolean {
+            if (depth > MAX_DEPTH) return true
+            val entries = children(tree, dirId) ?: return false
+            for (entry in entries) {
+                if (entry.mime == Document.MIME_TYPE_DIR) dir(entry.id, entry.name, depth + 1)
+                else if (entry.name.endsWith(".mmpt2")) {
+                    val uri = DocumentsContract.buildDocumentUriUsingTree(tree, entry.id)
+                    val wasKnown = cache[uri.toString()]?.first == signature(entry.size, entry.modified)
+                    song(uri, entry, folderName)?.let(out::add)
+                    if (!wasKnown && ++fresh % BATCH == 0) progress?.invoke(partial())
+                }
+            }
+            return true
+        }
+
+        private fun partial(): List<Song> {
+            val seen = out.mapTo(HashSet()) { it.uri }
+            return out + known.filterNot { it.uri in seen }
+        }
+    }
+
+    private fun children(tree: Uri, dirId: String): List<Entry>? = runCatching {
         val columns = arrayOf(Document.COLUMN_DOCUMENT_ID, Document.COLUMN_DISPLAY_NAME, Document.COLUMN_MIME_TYPE,
             Document.COLUMN_SIZE, Document.COLUMN_LAST_MODIFIED)
         val entries = ArrayList<Entry>()
-        runCatching {
-            appContext.contentResolver.query(children, columns, null, null, null)?.use { c ->
-                while (c.moveToNext()) entries += Entry(c.getString(0) ?: continue, c.getString(1).orEmpty(),
-                    c.getString(2).orEmpty(), if (c.isNull(3)) 0L else c.getLong(3), if (c.isNull(4)) 0L else c.getLong(4))
+        appContext.contentResolver.query(DocumentsContract.buildChildDocumentsUriUsingTree(tree, dirId), columns,
+            null, null, null)!!.use { c ->
+            while (c.moveToNext()) {
+                val id = c.getString(0) ?: continue
+                entries += Entry(id, c.getString(1).orEmpty(), c.getString(2).orEmpty(),
+                    if (c.isNull(3)) 0L else c.getLong(3), if (c.isNull(4)) 0L else c.getLong(4))
             }
         }
-        for (entry in entries) {
-            if (entry.mime == Document.MIME_TYPE_DIR) walk(tree, entry.id, entry.name, out, depth + 1)
-            else if (entry.name.endsWith(".mmpt2")) song(DocumentsContract.buildDocumentUriUsingTree(tree, entry.id),
-                entry, folderName)?.let(out::add)
-        }
-    }
+        entries
+    }.getOrNull()
 
     private class Entry(val id: String, val name: String, val mime: String, val size: Long, val modified: Long)
 
@@ -131,6 +155,8 @@ class Mmpt2Songs(context: Context) {
     companion object {
         /** Carpetas dentro de carpetas que se recorren como mucho (evita bucles raros del proveedor). */
         private const val MAX_DEPTH = 12
+        /** Cada cuántas canciones nuevas se guarda el avance (si se cierra Stone a medias, no se pierde). */
+        const val BATCH = 20
 
         /** `{"ok":true,…}` → ficha; `{"ok":false}` o basura → null (el archivo no entra en la biblioteca). */
         fun parseInfo(json: JSONObject): Info? {

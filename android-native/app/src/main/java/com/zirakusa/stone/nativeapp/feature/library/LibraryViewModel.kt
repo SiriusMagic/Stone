@@ -53,6 +53,26 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     }
 
     private var lyricsJob: Job? = null
+    private var motorJob: Job? = null
+
+    /**
+     * Revisa la carpeta del convertidor aparte del escaneo completo: no se corta al salir de Stone y cada pocas
+     * canciones nuevas las muestra (y las deja guardadas), así nunca hay que esperar a que termine todo.
+     */
+    private fun refreshMotor() {
+        if (motorJob?.isActive == true) return
+        motorJob = viewModelScope.launch {
+            loadJob.join()
+            val changed = runCatching { repository.refreshMotor { viewModelScope.launch { showSaved() } } }.getOrDefault(false)
+            if (changed) { showSaved(); indexLyrics() }
+        }
+    }
+
+    /** Vuelve a pintar lo guardado (rápido: no recorre carpetas). */
+    private suspend fun showSaved() {
+        val saved = repository.cached()
+        mutable.update { it.copy(songs = saved.songs, deletedSongs = saved.deletedSongs) }
+    }
 
     /** Refreshes which songs have lyrics (background, cached per file). */
     private fun indexLyrics() {
@@ -66,9 +86,11 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex.ensureLoaded(getApplication())
         runCatching { com.zirakusa.stone.nativeapp.data.library.notifications.NotificationScheduler.schedule(getApplication()) }
         viewModelScope.launch { loadJob.join(); indexLyrics() }
+        refreshMotor()
         viewModelScope.launch {
             com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.rescanRequests.collect {
                 mutable.update { it.copy(hasFolder = repository.hasSource) }
+                refreshMotor()
                 if (active) refresh(true)
             }
         }
@@ -99,6 +121,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         if (!active || scanJob?.isActive == true) return
         val previous = scanJob
         scanJob = viewModelScope.launch { previous?.join(); loadJob.join(); scan(manual) }
+        if (manual) refreshMotor()
     }
 
     fun delete(song: Song) {

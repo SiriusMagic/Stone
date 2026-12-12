@@ -1,3 +1,13 @@
+# Stone Kotlin 1.8.24
+
+- **Arreglo: tras 1.8.23 las canciones convertidas (`.mmpt2`) no aparecían al cerrar y volver a abrir.** Su lista solo
+  se guardaba al terminar el escaneo completo, y ese escaneo se corta al salir de Stone. Ahora la carpeta del
+  convertidor se revisa aparte, nada más abrir: no espera al escaneo completo, no se corta al salir, va mostrando las
+  canciones mientras las encuentra y guarda el avance cada 20 canciones nuevas. Al volver a abrir salen al instante.
+- Si la carpeta del convertidor no se puede leer, se conserva la lista anterior en vez de quedar vacía.
+- Sin herramienta MCP: cambia cuándo aparecen las canciones, no qué se puede hacer.
+- Pruebas: 191 en `:core` y `:app` y las del motor Rust sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.23
 
 - **Las canciones salen al instante al abrir Stone.** Antes tardaban unos 30 segundos: al abrir, Stone recorría la

@@ -57,24 +57,34 @@ class LibraryRepository(context: Context) {
             putString("folder", selected.firstOrNull())
         }
     }
-    /** Suma las `.mmpt2` de la carpeta del convertidor (las que no se borraron en Stone). */
-    /**
-     * Añade las `.mmpt2` de la carpeta del convertidor. Con [scan] recorre la carpeta (reutiliza lo ya conocido) y guarda
-     * el resultado; sin él usa solo lo guardado, para que abrir Stone no espere a leer la carpeta.
-     */
-    private fun withMotor(songs: List<Song>, scan: Boolean): List<Song> {
-        val destination = settings.convertDestination()
-        val saved = cache.read(MOTOR_KEY).takeIf { destination.isNotEmpty() }.orEmpty()
-        val found = if (scan && destination.isNotEmpty()) mmpt2Songs.songs(destination, saved).also { cache.write(MOTOR_KEY, it) } else saved
+    /** Suma las `.mmpt2` de la carpeta del convertidor que se conocen (índice guardado), salvo las borradas en Stone. */
+    private fun withMotor(songs: List<Song>): List<Song> {
+        if (settings.convertDestination().isEmpty()) return songs
         val hidden = disposition.deletedIds() + disposition.purgedIds()
-        val extra = found.filterNot { it.id in hidden }
+        val extra = cache.read(MOTOR_KEY).filterNot { it.id in hidden }
         return if (extra.isEmpty()) songs else (songs + extra).distinctBy { it.id }.sortedBy { it.title.lowercase() }
+    }
+
+    /**
+     * Revisa la carpeta del convertidor por su cuenta (no espera al escaneo completo ni se corta al salir de Stone) y
+     * guarda lo hallado; cada pocas canciones nuevas guarda el avance y llama a [progress]. Si la carpeta no se puede
+     * leer, se conserva el índice anterior. Devuelve true si el índice cambió.
+     */
+    suspend fun refreshMotor(progress: () -> Unit = {}): Boolean = withContext(Dispatchers.IO) {
+        val destination = settings.convertDestination()
+        if (destination.isEmpty()) return@withContext false
+        val saved = cache.read(MOTOR_KEY)
+        val found = mmpt2Songs.songs(destination, saved) { partial -> cache.write(MOTOR_KEY, partial); progress() }
+            ?: return@withContext false
+        if (found == saved) return@withContext false
+        cache.write(MOTOR_KEY, found)
+        true
     }
 
     /** Lo último que se supo de la biblioteca, sin recorrer ninguna carpeta: es lo que se ve al abrir Stone. */
     suspend fun cached(): CachedLibrary = withContext(Dispatchers.IO) {
         val deviceSongs = if (deviceScanActive()) cache.read(DEVICE_KEY) else emptyList()
-        entries(withMotor((merge(folders.flatMap(cache::read), deviceSongs) + imported.songs()).distinctBy { it.id }, scan = false))
+        entries(withMotor((merge(folders.flatMap(cache::read), deviceSongs) + imported.songs()).distinctBy { it.id }))
     }
 
     suspend fun refresh(manual: Boolean): CachedLibrary? {
@@ -100,7 +110,7 @@ class LibraryRepository(context: Context) {
                     }
                 }.distinctBy { it.id }.sortedBy { it.title.lowercase() }
                 val deviceSongs = if (scanDevice) device.scan().also { cache.write(DEVICE_KEY, it) } else emptyList()
-                withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id }, scan = true)
+                withMotor((merge(merged, deviceSongs).sortedBy { it.title.lowercase() } + imported.songs()).distinctBy { it.id })
             }
             success = true
             // La copia para Arka en Descargas/model es opcional: si Android no deja escribirla, la biblioteca sigue.
