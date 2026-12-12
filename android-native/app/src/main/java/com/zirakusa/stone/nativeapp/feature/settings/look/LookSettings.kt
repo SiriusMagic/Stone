@@ -17,7 +17,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -46,9 +45,13 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
  * Ajustes › Temas y personalización: a live preview, then three tabs (Apariencia, Reproductor,
  * Identidad) instead of one long scroll. Owns the state; every change is saved and shown at once.
  */
+private val lookTab = mutableIntStateOf(0)
+
 @Composable internal fun LookSettings(store: StoneSettingsStore?, theme: String, onTheme: (String) -> Unit) {
     fun persist() { store?.let(StoneLook::save) }
-    var tab by rememberSaveable { mutableIntStateOf(0) }
+    // Kept outside the composition: rememberSaveable is dropped when this page leaves and re-enters
+    // composition (a text-size change re-lays out the whole app), which jumped back to Apariencia.
+    var tab by lookTab
     // The home-screen widget wears the accent and the mascot: redraw it once on leaving.
     val context = LocalContext.current
     DisposableEffect(Unit) { onDispose { com.zirakusa.stone.nativeapp.playback.StoneWidgetProvider.refresh(context) } }
