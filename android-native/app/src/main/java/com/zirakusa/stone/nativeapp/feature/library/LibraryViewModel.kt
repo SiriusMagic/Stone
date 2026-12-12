@@ -23,6 +23,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 data class LibraryState(val songs: List<Song> = emptyList(), val scanning: Boolean = false,
+    /** Revisando la carpeta del convertidor (las `.mmpt2`): la barra de carga también se ve mientras tanto. */
+    val loadingMotor: Boolean = false,
     val hasFolder: Boolean = false, val failed: Boolean = false,
     val playlists: List<StonePlaylist> = emptyList(), val favoriteIds: Set<String> = emptySet(),
     val recentIds: List<String> = emptyList(), val playCounts: Map<String, Int> = emptyMap(),
@@ -63,7 +65,10 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         if (motorJob?.isActive == true) return
         motorJob = viewModelScope.launch {
             loadJob.join()
-            val changed = runCatching { repository.refreshMotor { viewModelScope.launch { showSaved() } } }.getOrDefault(false)
+            mutable.update { it.copy(loadingMotor = true) }
+            val changed = try {
+                runCatching { repository.refreshMotor { viewModelScope.launch { showSaved() } } }.getOrDefault(false)
+            } finally { mutable.update { it.copy(loadingMotor = false) } }
             if (changed) { showSaved(); indexLyrics() }
         }
     }

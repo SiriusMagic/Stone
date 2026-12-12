@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.library
 
 import android.net.Uri
+import com.zirakusa.stone.nativeapp.ui.components.SegmentBar
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -180,7 +181,7 @@ import kotlinx.coroutines.delay
             LibrarySearch(query) { query = it }
         }
         Box(fixedChrome) { LibraryTabs(tab, landscape = layout.sidebar) { tab = it; collection = null } }
-        if (state.scanning) Box(fixedChrome) { LinearProgressIndicator(Modifier.fillMaxWidth()) }
+        if (state.scanning || state.loadingMotor) Box(fixedChrome) { SegmentBar(null, Modifier.padding(horizontal = 16.dp, vertical = 4.dp), height = 4.dp) }
         if (state.failed) Box(fixedChrome) {
             Text(stringResource(R.string.scan_failed), Modifier.padding(horizontal = 16.dp),
                 color = MaterialTheme.colorScheme.error)

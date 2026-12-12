@@ -1,3 +1,20 @@
+# Stone Kotlin 1.8.25
+
+- **Convertir a `.mmpt2` va más rápido en segundo plano.**
+  - Antes, por cada canción, Stone volvía a preguntar a Android por todos los archivos de la carpeta de destino: con
+    cientos de canciones, cada una tardaba más que la anterior. Ahora cada carpeta se lee una sola vez.
+  - En teléfonos con 4 núcleos o más y memoria libre de sobra, se convierten **dos canciones a la vez**: mientras una
+    se codifica, la otra se lee y se decodifica. Los videos siguen de uno en uno.
+- **Nuevo: Ajustes › Convertidor › «Convertir sin prisa»** (apagado de fábrica): una canción a la vez, con prioridad
+  baja y una pausa entre canciones. El teléfono va más fresco y el resto de apps más fluidas; tarda más. Se puede
+  encender o apagar a mitad de una conversión y vale desde la siguiente canción.
+- **Barras de carga nuevas:** al abrir Stone (mientras busca música y revisa las `.mmpt2`) y al convertir, una barra de
+  segmentos que se van fijando, con un pulso por delante. Al convertir, los segmentos fijos siguen el avance real;
+  al abrir, se llena despacio sin pasar del 90 % hasta que termina.
+- **Favorito con estallido:** el corazón del reproductor rebota al marcarlo y suelta corazoncitos.
+- Sin herramienta MCP nueva: la conversión no tiene herramienta (una IA no lanza trabajos de horas en el teléfono) y
+  la barra y el corazón son solo dibujo. Favorito ya tenía la suya.
+
 # Stone Kotlin 1.8.24
 
 - **Arreglo: tras 1.8.23 las canciones convertidas (`.mmpt2`) no aparecían al cerrar y volver a abrir.** Su lista solo

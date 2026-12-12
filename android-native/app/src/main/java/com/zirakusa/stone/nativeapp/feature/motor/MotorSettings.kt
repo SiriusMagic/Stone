@@ -11,12 +11,15 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
-import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.Switch
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -29,6 +32,7 @@ import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Converter
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
+import com.zirakusa.stone.nativeapp.ui.components.SegmentBar
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
 /** Ajustes › Convertidor: elige origen y destino; convierte cualquier audio soportado a `.mmpt2`. Sin recomprimir. */
@@ -46,6 +50,16 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     FolderRow(stringResource(R.string.conv_source), source, state.running) { pickSource.launch(null) }
     FolderRow(stringResource(R.string.conv_destination), destination, state.running) { pickDestination.launch(null) }
 
+    // «Convertir sin prisa»: vale también a mitad de una pasada (desde la siguiente canción).
+    var slow by remember { mutableStateOf(store?.convertSlow() ?: false) }
+    Row(Modifier.fillMaxWidth().padding(top = 18.dp), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(R.string.conv_slow), color = StonePalette.Text, fontWeight = FontWeight.Bold)
+            Text(stringResource(R.string.conv_slow_hint), color = StonePalette.Muted, fontSize = 13.sp)
+        }
+        Switch(slow, { slow = it; store?.setConvertSlow(it); Mmpt2Converter.slow = it })
+    }
+
     if (state.running) {
         OutlinedButton(onClick = { Mmpt2Converter.stop() }, Modifier.fillMaxWidth().padding(top = 18.dp)) {
             Text(stringResource(R.string.conv_stop))
@@ -53,7 +67,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     } else {
         Button(
             onClick = {
-                Mmpt2Converter.start(context, source.toUri(), destination.toUri())
+                Mmpt2Converter.start(context, source.toUri(), destination.toUri(), slow = slow)
             },
             Modifier.fillMaxWidth().padding(top = 18.dp),
             enabled = source.isNotEmpty() && destination.isNotEmpty() && source != destination,
@@ -64,8 +78,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
     // Una línea de carga: «Convirtiendo 3 de 12: canción.mp3», y al terminar, el resumen.
     if (state.running) {
-        val fraction = if (state.total > 0) ((state.index - 1).coerceAtLeast(0) + state.file) / state.total else 0f
-        LinearProgressIndicator(progress = { fraction }, Modifier.fillMaxWidth().padding(top = 14.dp))
+        SegmentBar(if (state.total > 0) state.fraction else null, Modifier.padding(top = 14.dp))
         Text(stringResource(R.string.conv_progress, state.index, state.total, state.current),
             Modifier.padding(top = 6.dp), color = StonePalette.Text, fontSize = 14.sp)
     } else if (state.message.isNotEmpty()) {

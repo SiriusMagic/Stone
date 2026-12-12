@@ -48,11 +48,13 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
-- `ConvertService.kt` (131) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
-- `Mmpt2Converter.kt` (353) Reglas puras del convertidor (sin Android):
+- `ConvertService.kt` (130) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
+- `Mmpt2Converter.kt` (331) Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino, espejando las subcarpetas.
+- `Mmpt2Naming.kt` (62) Reglas puras del convertidor (sin Android):
 - `Mmpt2Songs.kt` (176) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (44) Dada una canción o un video (su `content://`), abre lo que el motor reproduce:
 - `NewMusicRules.kt` (20) Reglas puras (sin Android) del aviso «Música nueva»:
+- `SafDir.kt` (100) Una carpeta de un árbol SAF leída con **una** consulta:
 
 ## app/data/library/lyrics
 - `EmbeddedLyricsReader.kt` (22) La letra guardada dentro de un `.mmpt2` (bloque LYRC), como texto:
@@ -101,12 +103,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookImages.kt` (42) Private copies of images chosen in Personalizado (background, avatar, shortcut icon).
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
 - `StoneDatabase.kt` (91) Versioned source of truth for user-created Stone data.
-- `StoneSettings.kt` (133) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (136) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
 - `LibraryOrdering.kt` (35)
-- `LibraryScreen.kt` (255) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (215) Revisa la carpeta del convertidor aparte del escaneo completo:
+- `LibraryScreen.kt` (256) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryViewModel.kt` (220) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
 
@@ -141,7 +143,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
 ## app/feature/motor
-- `MotorSettings.kt` (102) Ajustes › Convertidor:
+- `MotorSettings.kt` (115) Ajustes › Convertidor:
 
 ## app/feature/onboarding
 - `OnboardingScreen.kt` (91) First launch, drawn over the app so the library underneath is already loading:
@@ -149,15 +151,15 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/player
 - `ActivityLookup.kt` (13) The Activity behind a Compose context (rotation, brightness, picture-in-picture).
 - `CompactPlayerControls.kt` (88)
-- `LandscapePlayerPanel.kt` (90)
-- `LandscapeVinylPlayer.kt` (194) One full turn of the record moves the song this far (like scratching a real vinyl).
+- `LandscapePlayerPanel.kt` (89)
+- `LandscapeVinylPlayer.kt` (192) One full turn of the record moves the song this far (like scratching a real vinyl).
 - `LibraryPlaybackPane.kt` (79)
 - `MiniPlayer.kt` (149)
 - `MiniPlayerOptionsPanel.kt` (70) Right-side options panel used only by the horizontal mini player.
 - `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
 - `PlayerProgress.kt` (107)
-- `PlayerScreen.kt` (234) Horizontal swipe changes tracks;
+- `PlayerScreen.kt` (233) Horizontal swipe changes tracks;
 - `PlayerTransport.kt` (78) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
@@ -188,7 +190,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/player/video
 - `LandscapeVideoChrome.kt` (159) Which right-hand panel is open over the landscape video.
-- `LandscapeVideoPreviewPanel.kt` (307) Video-specific preview used by the horizontal library layout.
+- `LandscapeVideoPreviewPanel.kt` (297) Video-specific preview used by the horizontal library layout.
 - `PortraitVideoChrome.kt` (118) Portrait video controls:
 - `StoneVideoView.kt` (102) Donde el motor pinta el video:
 - `VideoControlPreferences.kt` (77) Secondary actions that can be shown below a video preview or player.
@@ -277,6 +279,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneApp.kt` (510) Mini player button:
 
 ## app/ui/components
+- `BurstHeart.kt` (133) Un corazoncito del estallido:
+- `SegmentBar.kt` (107) Reglas puras de la barra de segmentos (sin Compose), con pruebas.
 - `SleepTimerIndicator.kt` (101) Shows the active sleep timer using the sun by day and the moon by night.
 - `StoneArtwork.kt` (44) [seed] picks the placeholder's colours (usually the title), so each song keeps its own.
 - `StoneAvatar.kt` (17) The chosen mascot (same as the home-screen icon), or the image the user picked in Personalizado.

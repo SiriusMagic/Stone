@@ -84,12 +84,11 @@ class ConvertService : Service() {
         channel()
         val stop = PendingIntent.getService(this, 1, Intent(this, ConvertService::class.java).setAction(ACTION_STOP),
             PendingIntent.FLAG_IMMUTABLE)
-        val fraction = if (state.total > 0) ((state.index - 1).coerceAtLeast(0) + state.file) / state.total else 0f
         return NotificationCompat.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_new_media)
             .setContentTitle(if (state.total > 0) getString(R.string.conv_progress, state.index, state.total, state.current)
                 else getString(R.string.conv_menu))
-            .setProgress(1000, (fraction * 1000).toInt(), state.total == 0)
+            .setProgress(1000, (state.fraction * 1000).toInt(), state.total == 0)
             .setOngoing(true).setOnlyAlertOnce(true).setSilent(true)
             .setContentIntent(openApp())
             .addAction(0, getString(R.string.conv_stop), stop)

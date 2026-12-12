@@ -471,6 +471,8 @@
     <string name="conv_change">Change</string>
     <string name="conv_start">Start conversion</string>
     <string name="conv_stop">Stop</string>
+    <string name="conv_slow">Convert without hurry</string>
+    <string name="conv_slow_hint">One song at a time, with pauses: the phone stays cooler and other apps stay smooth. Takes longer.</string>
     <string name="conv_same_folder">The source and destination cannot be the same folder.</string>
     <string name="conv_progress">Converting %1$d of %2$d: %3$s</string>
     <string name="conv_done">Done. Converted: %1$d, already there: %2$d, errors: %3$d.</string>

@@ -569,6 +569,8 @@
     <string name="conv_change">Ändern</string>
     <string name="conv_start">Konvertierung starten</string>
     <string name="conv_stop">Stopp</string>
+    <string name="conv_slow">Ohne Eile umwandeln</string>
+    <string name="conv_slow_hint">Ein Lied nach dem anderen, mit Pausen: Das Telefon bleibt kühler und andere Apps flüssig. Dauert länger.</string>
     <string name="conv_same_folder">Quelle und Ziel dürfen nicht derselbe Ordner sein.</string>
     <string name="conv_progress">Konvertiere %1$d von %2$d: %3$s</string>
     <string name="conv_done">Fertig: %1$d konvertiert, %2$d waren schon da, %3$d mit Fehlern.</string>

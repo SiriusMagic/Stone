@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.compose.animation.core.Animatable
+import com.zirakusa.stone.nativeapp.ui.components.BurstHeartButton
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -80,11 +81,8 @@ private val Cream = Color(0xFFF1E3CC)
                 .pointerInput(song?.id) { detectTapGestures { onLyrics() } })
             if (scrubMs != null) PlayerProgress(shownProgress, playback)
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                IconToggleButton(state.favorite, { playback.toggleFavorite() }) {
-                    Icon(if (state.favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                        stringResource(R.string.favorite), tint = if (state.favorite) StonePalette.Yellow else Cream,
-                        modifier = Modifier.size(30.dp))
-                }
+                BurstHeartButton(state.favorite, { playback.toggleFavorite() }, stringResource(R.string.favorite),
+                    iconSize = 30.dp, inactiveColor = Cream)
                 Spacer(Modifier.weight(1f))
                 IconButton(playback::previous, Modifier.size(56.dp)) {
                     Icon(Icons.Default.FastRewind, stringResource(R.string.previous), tint = Cream, modifier = Modifier.size(40.dp))

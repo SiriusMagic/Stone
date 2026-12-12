@@ -69,7 +69,7 @@ object NewMusicOffer {
         store.setText(TOKEN, "")
         store.setText(OFFER, "[]")
         val started = offer.isNotEmpty() && Mmpt2Converter.start(activity,
-            store.convertSource().toUri(), store.convertDestination().toUri(), only = offer)
+            store.convertSource().toUri(), store.convertDestination().toUri(), only = offer, slow = store.convertSlow())
         Toast.makeText(activity, if (started) activity.resources.getQuantityString(R.plurals.new_music_converting,
             offer.size, offer.size) else activity.getString(R.string.new_music_busy), Toast.LENGTH_LONG).show()
         return true
