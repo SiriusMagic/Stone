@@ -3,24 +3,28 @@ name = "stone-motor"
 version = "0.1.0"
 edition = "2021"
 publish = false
-description = "Núcleo de Stone en Rust: reproduce solo .mmpt2 y .mmpt5 (formatos propios). Sin recolector de basura."
+description = "Núcleo de Stone en Rust: leer audio, convertir a MPT4 e índice. Sin recolector de basura."
 
 [lib]
 name = "stone_motor"
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-# El convertidor: único lugar con formatos ajenos (MP3/AAC/FLAC/OGG/WAV → .mmpt2; MP4/MOV/3GP → .mmpt5). Sin LAME.
-convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "a85ab92f0db36abf37a5c113925825d7d2ec583d" }
-# Núcleo propio: contenedor, GSBI (audio) y GSBV (vídeo).
-mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "a85ab92f0db36abf37a5c113925825d7d2ec583d" }
+# Códec MPT4.5 (SiriusMagic/Motor-de-audio, rama ccr-decfb053-8qadv1): último commit con el códec completo.
+# Los siguientes empiezan MMPT2, aún con modos sin terminar; no subir hasta que tenga pruebas de ida y vuelta.
+motor-audio = { git = "https://github.com/SiriusMagic/Motor-de-audio", rev = "e48a50a0be2c72905072c867f98fc899bc6feff2", default-features = false }
+symphonia = { version = "0.5.4", default-features = false, features = ["mp3", "aac", "isomp4", "flac", "vorbis", "ogg", "wav", "pcm"] }
+# Convertidor a .mmpt2 (cualquier MP3/AAC/FLAC/OGG/WAV/MP4 de audio → contenedor propio). Solo la biblioteca; sin LAME.
+convertidor = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "f4f1d9fdb8a73a696bc2571245e2b2a6f506e990" }
+# Lector de .mmpt2 por partes (reproducción desde disco) y piezas del contenedor.
+mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "f4f1d9fdb8a73a696bc2571245e2b2a6f506e990" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 [target.'cfg(target_os = "android")'.dependencies]
 jni = { version = "0.21", default-features = false }
 # Salida de sonido nativa (AAudio, Android 8+).
-# Vídeo: se pinta en la superficie (ANativeWindow). AMediaCodec + AImageReader solo en el convertidor (leer la fuente).
+# Video (fase 3): decodificadores de hardware (AMediaCodec) que pintan directo en la superficie (ANativeWindow).
 ndk = { version = "0.9", default-features = false, features = ["audio", "media", "nativewindow", "api-level-26"] }
 # Reloj CLOCK_MONOTONIC para comparar con las marcas de tiempo de AAudio (sincronizar video y sonido).
 libc = "0.2"

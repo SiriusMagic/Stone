@@ -7,7 +7,6 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.notifications.NewFilesNotifier
-import com.zirakusa.stone.nativeapp.data.library.notifications.NewMusicOffer
 import com.zirakusa.stone.nativeapp.data.library.scan.LibraryRepository
 import com.zirakusa.stone.nativeapp.data.library.user.LibraryUserStore
 import com.zirakusa.stone.nativeapp.data.library.user.PlaylistCoverStore
@@ -23,14 +22,11 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 data class LibraryState(val songs: List<Song> = emptyList(), val scanning: Boolean = false,
-    /** Revisando la carpeta del convertidor (las `.mmpt2`): la barra de carga también se ve mientras tanto. */
-    val loadingMotor: Boolean = false,
     val hasFolder: Boolean = false, val failed: Boolean = false,
     val playlists: List<StonePlaylist> = emptyList(), val favoriteIds: Set<String> = emptySet(),
     val recentIds: List<String> = emptyList(), val playCounts: Map<String, Int> = emptyMap(),
     val deletedSongs: List<Song> = emptyList(),
-    val playlistCovers: Map<String, String> = emptyMap(),
-    val unreadableFolders: List<String> = emptyList())
+    val playlistCovers: Map<String, String> = emptyMap())
 
 class LibraryViewModel(application: Application) : AndroidViewModel(application) {
     private data class UserSnapshot(val playlists: List<StonePlaylist>, val favorites: Set<String>,
@@ -55,29 +51,6 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     }
 
     private var lyricsJob: Job? = null
-    private var motorJob: Job? = null
-
-    /**
-     * Revisa la carpeta del convertidor aparte del escaneo completo: no se corta al salir de Stone y cada pocas
-     * canciones nuevas las muestra (y las deja guardadas), así nunca hay que esperar a que termine todo.
-     */
-    private fun refreshMotor() {
-        if (motorJob?.isActive == true) return
-        motorJob = viewModelScope.launch {
-            loadJob.join()
-            mutable.update { it.copy(loadingMotor = true) }
-            val changed = try {
-                runCatching { repository.refreshMotor { viewModelScope.launch { showSaved() } } }.getOrDefault(false)
-            } finally { mutable.update { it.copy(loadingMotor = false) } }
-            if (changed) { showSaved(); indexLyrics() }
-        }
-    }
-
-    /** Vuelve a pintar lo guardado (rápido: no recorre carpetas). */
-    private suspend fun showSaved() {
-        val saved = repository.cached()
-        mutable.update { it.copy(songs = saved.songs, deletedSongs = saved.deletedSongs) }
-    }
 
     /** Refreshes which songs have lyrics (background, cached per file). */
     private fun indexLyrics() {
@@ -91,12 +64,21 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex.ensureLoaded(getApplication())
         runCatching { com.zirakusa.stone.nativeapp.data.library.notifications.NotificationScheduler.schedule(getApplication()) }
         viewModelScope.launch { loadJob.join(); indexLyrics() }
-        refreshMotor()
         viewModelScope.launch {
             com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.rescanRequests.collect {
                 mutable.update { it.copy(hasFolder = repository.hasSource) }
-                refreshMotor()
                 if (active) refresh(true)
+            }
+        }
+    }
+
+    /** «Cargar música de la carpeta» (o una conversión terminada) cambió las canciones del motor: se releen. */
+    init {
+        viewModelScope.launch {
+            com.zirakusa.stone.nativeapp.data.library.convert.MotorSongs.updates.collect {
+                loadJob.join()
+                val cached = repository.cached()
+                mutable.update { it.copy(songs = cached.songs, hasFolder = repository.hasSource) }
             }
         }
     }
@@ -116,8 +98,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         scanJob = viewModelScope.launch {
             previous?.join()
             loadJob.join()
-            repository.selectFolder(uri, mutable.value.unreadableFolders)
-            mutable.update { it.copy(hasFolder = true, failed = false, unreadableFolders = emptyList()) }
+            repository.selectFolder(uri)
+            mutable.update { it.copy(hasFolder = true, failed = false) }
             if (active) scan(true)
         }
     }
@@ -126,7 +108,6 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         if (!active || scanJob?.isActive == true) return
         val previous = scanJob
         scanJob = viewModelScope.launch { previous?.join(); loadJob.join(); scan(manual) }
-        if (manual) refreshMotor()
     }
 
     fun delete(song: Song) {
@@ -202,15 +183,13 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                 val songs = refreshed.songs
                 // Only after a first index exists, so a fresh install does not announce the whole library.
                 if (known.isNotEmpty() && settings.read().notifyNewFiles)
-                    runCatching { NewFilesNotifier.notify(getApplication(), songs.filter { it.id !in known }) }
+                    NewFilesNotifier.notify(getApplication(), songs.filter { it.id !in known })
                 val (favorites, counts) = withContext(Dispatchers.IO) {
                     userStore.favoriteIds() to userStore.playCounts(songs)
                 }
                 mutable.update { it.copy(songs = songs, deletedSongs = refreshed.deletedSongs,
-                    favoriteIds = favorites, playCounts = counts, unreadableFolders = refreshed.unreadable) }
+                    favoriteIds = favorites, playCounts = counts) }
                 indexLyrics()
-                // «Música nueva»: originales sin convertir en la carpeta de origen del convertidor.
-                viewModelScope.launch(Dispatchers.IO) { runCatching { NewMusicOffer.check(getApplication()) } }
             }
         } catch (cancelled: CancellationException) { throw cancelled }
         catch (_: Exception) { mutable.update { it.copy(failed = true) } }
