@@ -1,3 +1,14 @@
+# Stone Kotlin 1.8.27
+
+- **El gesto de Android ya te saca de Ajustes.** Si entrabas a un ajuste y volvías al menú, el gesto atrás no cerraba
+  Ajustes; ahora vuelve un paso dentro de un ajuste y cierra Ajustes desde el menú.
+- **Colores más simples** (Temas y personalización): el acento, el color de las letras y el de los iconos ofrecen
+  «Por defecto» (el color de la app) y «Paleta». Tocar «Paleta» abre la paleta y el campo de código; tocar su nombre de
+  nuevo la esconde. El color elegido en la paleta se guarda para las letras y para los iconos.
+- **Buscador de Ajustes más suave:** bordes totalmente redondeados y un borde discreto que solo se ilumina al escribir.
+- **Barra de selección:** «Compartir» ahora es una carta cuya solapa se abre al tocarla (y una vez al aparecer la barra);
+  el tacho es el mismo de siempre, pero se inclina al tocarlo.
+
 # Stone Kotlin 1.8.26
 
 - **La velocidad de reproducción ahora funciona.** Antes se guardaba pero nunca llegaba al motor, así que 1,25× no

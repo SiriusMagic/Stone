@@ -78,8 +78,8 @@ enum class StoneThemeSpec(val key: String, val background: Color, val surface: C
     StonePalette.Glow = spec.glow
     StonePalette.Textured = spec.textured
     StonePalette.Yellow = accent
-    StonePalette.Text = StoneLook.textInk.resolve(accent)
-    StonePalette.IconTint = StoneLook.iconInk.resolve(accent)
+    StonePalette.Text = StoneLook.textInk.resolve(accent, StoneLook.customText)
+    StonePalette.IconTint = StoneLook.iconInk.resolve(accent, StoneLook.customIcon)
     val density = LocalDensity.current
     CompositionLocalProvider(LocalDensity provides Density(density.density, density.fontScale * StoneLook.fontScale)) {
         MaterialTheme(colorScheme = darkColorScheme(

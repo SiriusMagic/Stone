@@ -34,29 +34,6 @@ import kotlin.math.roundToInt
         modifier = Modifier.padding(top = 20.dp, bottom = 8.dp))
 }
 
-/** Horizontal row of colour circles; [content] draws something inside a swatch (icon preview). */
-@Composable internal fun Swatches(colors: List<Pair<Color, Int>>, selected: Int,
-    content: (@Composable (Int) -> Unit)? = null, onSelect: (Int) -> Unit) {
-    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(end = 16.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        colors.forEachIndexed { index, (color, label) ->
-            Column(Modifier.width(72.dp).clickable { onSelect(index) }, horizontalAlignment = Alignment.CenterHorizontally) {
-                Box(Modifier.size(40.dp).clip(CircleShape).background(color)
-                    .border(2.dp, if (index == selected) Color.White else StonePalette.Border, CircleShape),
-                    contentAlignment = Alignment.Center) {
-                    if (content != null) content(index)
-                    else if (index == selected) Icon(Icons.Default.Check, null,
-                        tint = if (color.luminanceIsLight()) Color.Black else Color.White)
-                }
-                // Two short lines rather than a cut label ("Igual que el acento").
-                Text(stringResource(label), fontSize = 11.sp, lineHeight = 13.sp, maxLines = 2,
-                    textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp),
-                    color = if (index == selected) StonePalette.Text else StonePalette.Secondary)
-            }
-        }
-    }
-}
-
 internal fun Color.luminanceIsLight() = (red * .299f + green * .587f + blue * .114f) > .6f
 
 @Composable internal fun ScaleSlider(value: Float, range: ClosedFloatingPointRange<Float>, onChange: (Float) -> Unit) {

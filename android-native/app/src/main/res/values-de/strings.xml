@@ -585,4 +585,5 @@
     <string name="new_music_busy">Der Konverter arbeitet bereits. Siehe Einstellungen › Konverter.</string>
     <plurals name="new_music_title"><item quantity="one">%1$d neuer Song noch nicht umgewandelt</item><item quantity="other">%1$d neue Songs noch nicht umgewandelt</item></plurals>
     <plurals name="new_music_converting"><item quantity="one">%1$d neue Datei wird umgewandelt…</item><item quantity="other">%1$d neue Dateien werden umgewandelt…</item></plurals>
+    <string name="color_palette">Palette</string>
 </resources>

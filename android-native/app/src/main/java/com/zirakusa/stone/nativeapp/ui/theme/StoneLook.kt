@@ -34,9 +34,11 @@ enum class StoneInk(val key: String, val color: Color, val label: Int) {
     ACCENT("accent", Color.Unspecified, R.string.color_accent),
     BLUE("blue", Color(0xFF9ED3FF), R.string.color_blue),
     COFFEE("coffee", Color(0xFFE7CDB2), R.string.color_coffee),
-    GREEN("green", Color(0xFFB9F0C9), R.string.color_green);
+    GREEN("green", Color(0xFFB9F0C9), R.string.color_green),
+    /** Any colour picked on the palette; the value lives in [StoneLook.customText] / [StoneLook.customIcon]. */
+    CUSTOM("custom", Color.Unspecified, R.string.color_custom);
 
-    fun resolve(accent: Color) = if (this == ACCENT) accent else color
+    fun resolve(accent: Color, custom: Color = Color.White) = when (this) { ACCENT -> accent; CUSTOM -> custom; else -> color }
     companion object { fun from(key: String, fallback: StoneInk) = entries.firstOrNull { it.key == key } ?: fallback }
 }
 
@@ -50,6 +52,9 @@ object StoneLook {
     var customAccent by mutableStateOf(Color(0xFFC5A65C))
     var textInk by mutableStateOf(StoneInk.WHITE)
     var iconInk by mutableStateOf(StoneInk.WHITE)
+    /** Palette colours for letters and icons, used when the ink is [StoneInk.CUSTOM]. */
+    var customText by mutableStateOf(Color.White)
+    var customIcon by mutableStateOf(Color.White)
     var fontScale by mutableFloatStateOf(1f)
     var iconScale by mutableFloatStateOf(1f)
     /** App-private copy of the chosen background image, or null. */
@@ -86,6 +91,8 @@ object StoneLook {
         customAccent = parseHex(store.look("customAccent", "")) ?: Color(0xFFC5A65C)
         textInk = StoneInk.from(store.look("textInk", "white"), StoneInk.WHITE)
         iconInk = StoneInk.from(store.look("iconInk", "white"), StoneInk.WHITE)
+        customText = parseHex(store.look("customText", "")) ?: Color.White
+        customIcon = parseHex(store.look("customIcon", "")) ?: Color.White
         fontScale = store.look("fontScale", "1").toFloatOrNull()?.coerceIn(.8f, 1.4f) ?: 1f
         iconScale = store.look("iconScale", "1").toFloatOrNull()?.coerceIn(.8f, 1.5f) ?: 1f
         backgroundImage = store.look("backgroundImage", "").ifBlank { null }
@@ -102,6 +109,8 @@ object StoneLook {
         store.setLook("customAccent", hex(customAccent))
         store.setLook("textInk", textInk.key)
         store.setLook("iconInk", iconInk.key)
+        store.setLook("customText", hex(customText))
+        store.setLook("customIcon", hex(customIcon))
         store.setLook("fontScale", fontScale.toString())
         store.setLook("iconScale", iconScale.toString())
         store.setLook("backgroundImage", backgroundImage.orEmpty())
@@ -118,6 +127,7 @@ object StoneLook {
     /** Back to Stone's defaults; saved when a store was given. */
     fun resetDefaults() {
         accent = StoneAccent.GOLD; customAccent = Color(0xFFC5A65C); textInk = StoneInk.WHITE; iconInk = StoneInk.WHITE
+        customText = Color.White; customIcon = Color.White
         fontScale = 1f; iconScale = 1f; backgroundImage = null; avatarImage = null; appTitle = ""
         backgroundOpacity = DEFAULT_OPACITY; backgroundMode = "wallpaper"; artworkShape = "square"; fontStyle = "roman"
         persist()

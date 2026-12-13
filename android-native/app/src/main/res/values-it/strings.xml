@@ -585,4 +585,5 @@
     <string name="new_music_busy">Il convertitore sta già lavorando. Vedi Impostazioni › Convertitore.</string>
     <plurals name="new_music_title"><item quantity="one">%1$d nuovo brano da convertire</item><item quantity="many">%1$d nuovi brani da convertire</item><item quantity="other">%1$d nuovi brani da convertire</item></plurals>
     <plurals name="new_music_converting"><item quantity="one">Conversione di %1$d nuovo file…</item><item quantity="many">Conversione di %1$d nuovi file…</item><item quantity="other">Conversione di %1$d nuovi file…</item></plurals>
+    <string name="color_palette">Tavolozza</string>
 </resources>

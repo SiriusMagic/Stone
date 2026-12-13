@@ -487,4 +487,5 @@
     <string name="new_music_busy">The converter is already working. See Settings › Converter.</string>
     <plurals name="new_music_title"><item quantity="one">%1$d new song not converted yet</item><item quantity="other">%1$d new songs not converted yet</item></plurals>
     <plurals name="new_music_converting"><item quantity="one">Converting %1$d new file…</item><item quantity="other">Converting %1$d new files…</item></plurals>
+    <string name="color_palette">Palette</string>
 </resources>

@@ -125,7 +125,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibraryHeader.kt` (55) On top:
 - `LibraryLayoutFrame.kt` (27) One content call site keeps the library alive when its surrounding layout changes.
 - `LibrarySearch.kt` (44)
-- `LibrarySelection.kt` (87) "N seleccionado" header with back and select-all, shown after a long press.
+- `LibrarySelection.kt` (108) "N seleccionado" header with back and select-all, shown after a long press.
 - `LibrarySheets.kt` (59)
 - `LibrarySongRow.kt` (104) Songs sit straight on the background;
 - `LibraryTabs.kt` (86) Videos holds every video;
@@ -134,6 +134,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `QuickToolsSheet.kt` (87) The header's wave button:
 - `RecentlyDeletedSheet.kt` (172) Trash:
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
+- `SelectionIcons.kt` (54) "Compartir":
 - `SongGridCard.kt` (34) Song card of the "Grande" layout:
 
 ## app/feature/library/video
@@ -212,7 +213,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SettingsMiscDetails.kt` (74)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (190)
-- `SettingsScreens.kt` (263) Languages Stone ships complete translations for (names in their own language).
+- `SettingsScreens.kt` (270) Languages Stone ships complete translations for (names in their own language).
 - `SystemDiagnosticsDetail.kt` (227)
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
 - `VideoControlSettings.kt` (80)
@@ -226,11 +227,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/settings/look
 - `LookArtworkShape.kt` (64) The three shapes offered;
 - `LookBackgroundEditor.kt` (67) Background photo options:
+- `LookColorChoice.kt` (73) Two choices instead of a row of presets:
 - `LookColorEditor.kt` (58) Mixer for the free accent colour:
 - `LookColorPalette.kt` (51) Touch palette:
 - `LookPreview.kt` (69) Live preview at the top of Personalizado:
-- `LookSettings.kt` (191) Ajustes › Temas y personalización:
-- `LookSettingsParts.kt` (96) Small building blocks shared by the Personalizado screens.
+- `LookSettings.kt` (175) Ajustes › Temas y personalización:
+- `LookSettingsParts.kt` (73) Small building blocks shared by the Personalizado screens.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
@@ -294,7 +296,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/ui/theme
 - `LauncherIcon.kt` (73) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
-- `StoneLook.kt` (140) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
+- `StoneLook.kt` (150) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
 - `StoneTheme.kt` (108) Depth by tone:
 
 ## core/

@@ -81,7 +81,7 @@ private val lookTab = mutableIntStateOf(0)
     }
 }
 
-/** Theme, one accent block (quick colours + "Mío" opening the free picker), text and icon colours, background. */
+/** Theme, then accent, text and icon colours (each: default or palette), and the background. */
 @Composable private fun AppearanceTab(theme: String, onTheme: (String) -> Unit, persist: () -> Unit) {
     val context = LocalContext.current
     val backgroundPicker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
@@ -92,41 +92,25 @@ private val lookTab = mutableIntStateOf(0)
     ThemeGrid(theme, onTheme)
 
     LookSection(R.string.custom_accent)
-    val accent = StoneLook.accentColor
-    val custom = StoneAccent.CUSTOM.ordinal
-    Swatches(StoneAccent.entries.map { (if (it == StoneAccent.CUSTOM) StoneLook.customAccent else it.color) to it.label },
-        StoneLook.accent.ordinal, content = { index -> AccentMark(index, index == custom) }) {
-        StoneLook.accent = StoneAccent.entries[it]; persist()
-    }
-    if (StoneLook.accent == StoneAccent.CUSTOM) {
-        LookColorPalette(StoneLook.customAccent) { StoneLook.customAccent = it; persist() }
-        CustomAccentEditor(StoneLook.customAccent) { StoneLook.customAccent = it; persist() }
+    ColorChoice(StoneAccent.GOLD.color, StoneLook.accent == StoneAccent.GOLD, StoneLook.customAccent,
+        StoneLook.accent == StoneAccent.CUSTOM, { StoneLook.accent = StoneAccent.GOLD; persist() }) {
+        StoneLook.customAccent = it; StoneLook.accent = StoneAccent.CUSTOM; persist()
     }
     LookSection(R.string.custom_text_color)
-    Swatches(StoneInk.entries.map { it.resolve(accent) to it.label }, StoneLook.textInk.ordinal) {
-        StoneLook.textInk = StoneInk.entries[it]; persist()
+    ColorChoice(StoneInk.WHITE.color, StoneLook.textInk == StoneInk.WHITE, StoneLook.customText,
+        StoneLook.textInk == StoneInk.CUSTOM, { StoneLook.textInk = StoneInk.WHITE; persist() }) {
+        StoneLook.customText = it; StoneLook.textInk = StoneInk.CUSTOM; persist()
     }
     LookSection(R.string.custom_icon_color)
-    Swatches(StoneInk.entries.map { it.resolve(accent) to it.label }, StoneLook.iconInk.ordinal) {
-        StoneLook.iconInk = StoneInk.entries[it]; persist()
+    ColorChoice(StoneInk.WHITE.color, StoneLook.iconInk == StoneInk.WHITE, StoneLook.customIcon,
+        StoneLook.iconInk == StoneInk.CUSTOM, { StoneLook.iconInk = StoneInk.WHITE; persist() }) {
+        StoneLook.customIcon = it; StoneLook.iconInk = StoneInk.CUSTOM; persist()
     }
     LookSection(R.string.custom_background)
     ImageChoice(StoneLook.backgroundImage != null, { backgroundPicker.launch("image/*") }) {
         StoneLook.backgroundImage = null; persist()
     }
     if (StoneLook.backgroundImage != null) LookBackgroundEditor(persist)
-}
-
-/** Inside an accent circle: a check on the chosen one; "Mío" shows a colour wheel and + until chosen. */
-@Composable private fun AccentMark(index: Int, isCustom: Boolean) {
-    val selected = StoneLook.accent.ordinal == index
-    if (isCustom && !selected) Box(Modifier.fillMaxSize().clip(CircleShape).background(Brush.sweepGradient(
-        (0..6).map { Color.hsv(it * 60f % 360f, .85f, 1f) })), contentAlignment = Alignment.Center) {
-        Icon(Icons.Outlined.Add, null, tint = Color.White, modifier = Modifier.size(22.dp))
-    } else if (selected) {
-        val fill = if (isCustom) StoneLook.customAccent else StoneAccent.entries[index].color
-        Icon(Icons.Outlined.Check, null, tint = if (fill.luminanceIsLight()) Color.Black else Color.White)
-    }
 }
 
 /** Cover shape (with "Girar al reproducir"), letter size and style, icon size. */

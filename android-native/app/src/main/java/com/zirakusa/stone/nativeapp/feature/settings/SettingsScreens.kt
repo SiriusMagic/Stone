@@ -14,6 +14,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -62,15 +63,15 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
     shakeToReport: Boolean = true,
     onShakeToReportChange: (Boolean) -> Unit = {}) {
     var settingsQuery by rememberSaveable { mutableStateOf("") }
-    // In a sub-page the back gesture returns to the settings menu; on the menu it closes the sheet.
+    // Back gesture: in a sub-page it goes up one level; on the menu it closes the sheet. One always-enabled
+    // handler (the sheet's own back handling and its state can hold a stale `page` and swallow the gesture).
     ModalBottomSheet(onDismissRequest = { if (page != null) onPage(if (page in legalPages) "about" else null) else onClose() },
         containerColor = StonePalette.Surface,
-        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true,
-            confirmValueChange = { it != SheetValue.Hidden || page == null }),
-        properties = ModalBottomSheetProperties(shouldDismissOnBackPress = page == null),
-        // No swipe-down close: dragging only scrolls. Android's back gesture closes (or goes up a page).
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+        properties = ModalBottomSheetProperties(shouldDismissOnBackPress = false),
+        // No swipe-down close: dragging only scrolls.
         sheetGesturesEnabled = false, dragHandle = null) {
-        BackHandler(enabled = page != null, onBack = { onPage(if (page in legalPages) "about" else null) })
+        BackHandler { if (page != null) onPage(if (page in legalPages) "about" else null) else onClose() }
         ImmersiveWindowEffect()
         // "Push": a sub-page slides in from the right over the menu; going back slides it out.
         AnimatedContent(page, transitionSpec = {
@@ -84,6 +85,12 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                 Text(stringResource(R.string.settings), fontSize = 27.sp, fontWeight = FontWeight.Black)
                 OutlinedTextField(value = settingsQuery, onValueChange = { settingsQuery = it.take(60) },
                     modifier = Modifier.fillMaxWidth().padding(top = 14.dp), singleLine = true,
+                    // Soft pill: fully rounded ends and a quiet border that only lights up with the accent on focus.
+                    shape = RoundedCornerShape(28.dp),
+                    colors = OutlinedTextFieldDefaults.colors(unfocusedBorderColor = StonePalette.Border,
+                        focusedBorderColor = StonePalette.Yellow.copy(alpha = .55f),
+                        unfocusedContainerColor = StonePalette.Chip.copy(alpha = .5f),
+                        focusedContainerColor = StonePalette.Chip.copy(alpha = .5f)),
                     placeholder = { Text(stringResource(R.string.settings_search_hint)) },
                     leadingIcon = { Icon(Icons.Default.Search, null) },
                     trailingIcon = {

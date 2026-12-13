@@ -6,7 +6,16 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.Color
+import kotlinx.coroutines.delay
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -49,16 +58,28 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                 SelectionAction(Icons.Default.PlaylistAdd, R.string.selection_add_to, enabled, onAddTo)
                 SelectionAction(Icons.Default.QueuePlayNext, R.string.selection_play_next, enabled, onPlayNext)
             }
-            SelectionAction(Icons.Default.Share, R.string.share, enabled, onShare)
-            SelectionAction(Icons.Default.Delete, R.string.delete, enabled, onDelete)
+            SelectionAction(R.string.share, enabled, onShare) { pressed, tint ->
+                // Does one small open-and-close when the bar appears, then opens while pressed.
+                var hello by remember { mutableStateOf(true) }
+                LaunchedEffect(Unit) { delay(350); hello = false }
+                LetterEnvelopeIcon(pressed || hello, tint, StonePalette.Surface)
+            }
+            SelectionAction(R.string.delete, enabled, onDelete) { pressed, tint -> AnimatedBinIcon(pressed, tint) }
         }
     }
 }
 
-@Composable private fun RowScope.SelectionAction(icon: ImageVector, label: Int, enabled: Boolean, onClick: () -> Unit) {
-    Column(Modifier.weight(1f).clickable(enabled = enabled, onClick = onClick).padding(vertical = 6.dp),
+@Composable private fun RowScope.SelectionAction(icon: ImageVector, label: Int, enabled: Boolean, onClick: () -> Unit) =
+    SelectionAction(label, enabled, onClick) { _, tint -> Icon(icon, null, tint = tint, modifier = Modifier.size(28.dp)) }
+
+/** One bottom action; [icon] gets whether it is pressed and the colour to draw with. */
+@Composable private fun RowScope.SelectionAction(label: Int, enabled: Boolean, onClick: () -> Unit,
+    icon: @Composable (pressed: Boolean, tint: Color) -> Unit) {
+    val source = remember { MutableInteractionSource() }
+    val pressed by source.collectIsPressedAsState()
+    Column(Modifier.weight(1f).clickable(source, null, enabled = enabled, onClick = onClick).padding(vertical = 6.dp),
         horizontalAlignment = Alignment.CenterHorizontally) {
-        Icon(icon, null, tint = if (enabled) StonePalette.Yellow else StonePalette.Muted, modifier = Modifier.size(28.dp))
+        icon(pressed, if (enabled) StonePalette.Yellow else StonePalette.Muted)
         Text(stringResource(label), color = if (enabled) StonePalette.Secondary else StonePalette.Muted,
             fontSize = 12.sp, textAlign = TextAlign.Center, maxLines = 2, modifier = Modifier.padding(top = 4.dp))
     }
