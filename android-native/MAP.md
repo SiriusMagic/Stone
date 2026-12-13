@@ -234,7 +234,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
 ## app/motor
-- `MotorNative.kt` (84) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (86) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):

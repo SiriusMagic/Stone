@@ -1,3 +1,12 @@
+# Stone Kotlin 1.8.26
+
+- **La velocidad de reproducción ahora funciona.** Antes se guardaba pero nunca llegaba al motor, así que 1,25× no
+  cambiaba nada. Ahora el audio se estira sin cambiar el tono (WSOLA) y la posición y el reloj del video cuentan lo que
+  suena de verdad. A 1× todo suena igual que siempre.
+- **Temas suaves:** los temas beige y taupe pierden el azul y el acento pasa a un dorado apagado.
+- **Cambiar el tamaño de letra ya no te devuelve a Apariencia.**
+- Queda pendiente «Ordenar por idioma»: leía etiquetas de MP3 y FLAC, y la biblioteca ya es solo `.mmpt2`/`.mmpt5`.
+
 # Stone Kotlin 1.8.25
 
 - **Convertir a `.mmpt2` va más rápido en segundo plano.**
