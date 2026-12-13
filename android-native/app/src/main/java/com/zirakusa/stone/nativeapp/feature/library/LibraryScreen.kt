@@ -51,7 +51,7 @@ import kotlinx.coroutines.delay
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable fun LibraryScreen(state: LibraryState, canPlay: Boolean, onFolder: () -> Unit,
     onPlay: (Song, List<Song>) -> Unit, modifier: Modifier = Modifier,
-    currentId: String = "", onCreatePlaylist: (String) -> Unit = {},
+    currentId: String = "", playlistActions: PlaylistActions = PlaylistActions(),
     onRemoveFromPlaylist: (String, Song) -> Unit = { _, _ -> },
     onRestoreDeleted: (Song) -> Unit = {},
     onDeletePermanently: (List<Song>, (List<Song>) -> Unit) -> Unit = { _, _ -> },
@@ -200,7 +200,7 @@ import kotlinx.coroutines.delay
         }, label = "library-tab") { shownTab ->
         contentState.SaveableStateProvider("${shownTab.name}:${collection.orEmpty()}") {
         LibraryContent(state, songs, shownTab, collection, { collection = it }, query.isNotEmpty(),
-            canPlay, currentId, onPlay, onFolder, Modifier.fillMaxSize(), onCreatePlaylist,
+            canPlay, currentId, onPlay, onFolder, Modifier.fillMaxSize(), playlistActions,
             onRemoveFromPlaylist, onDelete, onAudioOnly, onOpenFolders = {
                 tab = LibraryTab.Folders
                 collection = null

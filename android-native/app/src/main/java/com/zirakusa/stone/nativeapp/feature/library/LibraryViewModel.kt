@@ -162,6 +162,11 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     fun syncFavorites() { mutable.update { it.copy(favoriteIds = userStore.favoriteIds()) } }
     fun createPlaylist(name: String) { if (name.isNotBlank()) { userStore.createPlaylist(name)
         mutable.update { it.copy(playlists = userStore.playlists()) } } }
+    /** Creates a playlist and returns its id (null when the name is blank). */
+    fun newPlaylist(name: String): String? = name.takeIf { it.isNotBlank() }?.let { userStore.createPlaylist(it).id }
+        ?.also { mutable.update { state -> state.copy(playlists = userStore.playlists()) } }
+    fun addSongsToPlaylist(playlistId: String, songs: List<Song>) { songs.forEach { userStore.add(playlistId, it.id) }
+        mutable.update { it.copy(playlists = userStore.playlists()) } }
     fun addToPlaylist(playlistId: String, song: Song) { userStore.add(playlistId, song.id)
         mutable.update { it.copy(playlists = userStore.playlists()) } }
     fun removeFromPlaylist(playlistId: String, song: Song) { userStore.remove(playlistId, song.id)

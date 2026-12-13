@@ -56,7 +56,6 @@
     <string name="eq_hiphop">HipHop</string><string name="eq_rock">Rock</string><string name="favorite_songs">Favorite songs</string>
     <string name="recently_played">Recently played</string><string name="most_played">Most played</string><string name="with_lyrics">With lyrics</string>
     <string name="new_playlist">New playlist</string><string name="playlist_name">Playlist name</string><string name="create">Create</string>
-    <string name="remove_from_playlist">Remove from playlist</string><string name="add_to_playlist_title">Add to playlist</string>
     <string name="no_playlists">Create a playlist first</string>
     <string name="recently_deleted">Recently deleted</string><string name="restore">Restore</string>
     <string name="recently_deleted_hint">Restore or permanently delete from the device.</string>
@@ -490,4 +489,13 @@
     <string name="color_palette">Palette</string>
     <string name="sort_language">Language</string>
     <string name="tags_language_hint">E.g. eng, spa, English</string>
+    <string name="playlist_edit">Edit</string>
+    <string name="playlist_change_image">Change image</string>
+    <string name="add_songs">Add songs</string>
+    <string name="add_action">Add</string>
+    <string name="delete_playlist">Delete playlist</string>
+    <string name="delete_playlist_message">The playlist is deleted; the songs stay in your library.</string>
+    <string name="sort_added">Order added</string>
+    <string name="rename">Rename</string>
+    <string name="playlist_remove_selected">Remove (%1$d)</string>
 </resources>

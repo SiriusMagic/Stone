@@ -35,7 +35,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
 @Composable fun LibraryContent(state: LibraryState, songs: List<Song>, tab: LibraryTab,
     collection: String?, select: (String?) -> Unit, searching: Boolean, canPlay: Boolean,
     currentId: String, onPlay: (Song, List<Song>) -> Unit, onFolder: () -> Unit,
-    modifier: Modifier = Modifier, onCreatePlaylist: (String) -> Unit = {},
+    modifier: Modifier = Modifier, playlistActions: PlaylistActions = PlaylistActions(),
     onRemoveFromPlaylist: (String, Song) -> Unit = { _, _ -> },
     onDelete: (Song) -> Unit = {}, onAudioOnly: (Song) -> Unit = {},
     onOpenFolders: () -> Unit = {}, compact: Boolean = false, onSort: (() -> Unit)? = null,
@@ -47,7 +47,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
     selectionActions: LibrarySelectionActions = LibrarySelectionActions()) {
     if (tab == LibraryTab.Playlists) {
         PlaylistLibrary(state, collection, select, canPlay, currentId, onPlay, modifier,
-            onCreatePlaylist, onRemoveFromPlaylist, compact,
+            playlistActions, onRemoveFromPlaylist, compact,
             onSetPlaylistCover, onRestorePlaylistCover)
         return
     }

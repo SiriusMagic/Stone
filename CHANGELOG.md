@@ -1,3 +1,15 @@
+# Stone Kotlin 1.8.29
+
+- **Crear una playlist, como en la referencia.** «Nueva playlist» abre una pantalla «Editar» con la portada (puedes
+  elegir una de tu galería), «Cambiar imagen» y el nombre con su contador. Al guardar aparece la lista de canciones con
+  «Seleccionar todos», buscar y «Agregar»; si das atrás, la playlist se crea vacía.
+- **Dentro de una playlist:** portada grande (tócala para cambiarla desde la galería), nombre con lápiz para renombrar,
+  botones **Reproducir** y **Aleatorio**, la lista de canciones y «Agregar canciones» al final.
+- **Arriba a la derecha:** botón de **ordenar** (orden de agregado, título, artista, álbum, duración) y los tres puntos
+  con **Agregar canciones**, **Administrar** (marcas varias canciones y las quitas de la lista) y **Eliminar lista de
+  reproducción** (pide confirmar; las canciones se quedan en la biblioteca).
+- Las playlists automáticas (favoritas, recientes, más reproducidas, con letras) no cambian.
+
 # Stone Kotlin 1.8.28
 
 - **Ordenar por Idioma.** Vuelve la opción en «Ordenar por»: primero las canciones sin idioma, luego cada idioma (el que

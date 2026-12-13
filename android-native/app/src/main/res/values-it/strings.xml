@@ -137,7 +137,6 @@
     <string name="new_playlist">Nuova playlist</string>
     <string name="playlist_name">Nome della playlist</string>
     <string name="create">Crea</string>
-    <string name="remove_from_playlist">Rimuovi dalla playlist</string>
     <string name="add_to_playlist_title">Aggiungi a playlist</string>
     <string name="no_playlists">Crea prima una playlist</string>
     <string name="recently_deleted">Eliminati di recente</string>
@@ -588,4 +587,13 @@
     <string name="color_palette">Tavolozza</string>
     <string name="sort_language">Lingua</string>
     <string name="tags_language_hint">Es.: ita, eng, Italiano</string>
+    <string name="playlist_edit">Modifica</string>
+    <string name="playlist_change_image">Cambia immagine</string>
+    <string name="add_songs">Aggiungi brani</string>
+    <string name="add_action">Aggiungi</string>
+    <string name="delete_playlist">Elimina playlist</string>
+    <string name="delete_playlist_message">La playlist viene eliminata; i brani restano nella tua libreria.</string>
+    <string name="sort_added">Ordine di aggiunta</string>
+    <string name="rename">Rinomina</string>
+    <string name="playlist_remove_selected">Rimuovi (%1$d)</string>
 </resources>

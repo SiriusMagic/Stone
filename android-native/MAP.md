@@ -108,7 +108,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/library
 - `LibraryOrdering.kt` (60) Ascending:
 - `LibraryScreen.kt` (256) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (220) Revisando la carpeta del convertidor (las `.mmpt2`):
+- `LibraryViewModel.kt` (225) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
 
@@ -130,7 +130,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibrarySongRow.kt` (104) Songs sit straight on the background;
 - `LibraryTabs.kt` (86) Videos holds every video;
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
-- `PlaylistLibrary.kt` (117)
+- `PlaylistDetail.kt` (184) How the songs of one playlist are listed (the order they were added in is the default).
+- `PlaylistEditor.kt` (157) What the playlist screens ask of the library (create returns the new id, or null when the name is blank).
+- `PlaylistLibrary.kt` (132)
 - `QuickToolsSheet.kt` (87) The header's wave button:
 - `RecentlyDeletedSheet.kt` (172) Trash:
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
@@ -278,7 +280,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (510) Mini player button:
+- `StoneApp.kt` (512) Mini player button:
 
 ## app/ui/components
 - `BurstHeart.kt` (133) Un corazoncito del estallido:

@@ -29,10 +29,14 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 
 @Composable internal fun PlaylistLibrary(state: LibraryState, collection: String?, select: (String?) -> Unit,
     canPlay: Boolean, currentId: String, onPlay: (Song, List<Song>) -> Unit, modifier: Modifier,
-    onCreate: (String) -> Unit, onRemove: (String, Song) -> Unit, compact: Boolean,
+    actions: PlaylistActions, onRemove: (String, Song) -> Unit, compact: Boolean,
     onSetPlaylistCover: (String, Uri) -> Unit, onRestorePlaylistCover: (String) -> Unit) {
     var createVisible by remember { mutableStateOf(false) }
-    var name by remember { mutableStateOf("") }
+    // The playlist whose «Agregar canciones» page is open (right after creating one, or from its ⋮ menu).
+    var pickerFor by rememberSaveable { mutableStateOf<String?>(null) }
+    var order by rememberSaveable { mutableStateOf(PlaylistOrder.Added) }
+    var managing by rememberSaveable { mutableStateOf(false) }
+    var picked by rememberSaveable { mutableStateOf(setOf<String>()) }
     var coverTarget by remember { mutableStateOf<String?>(null) }
     // Kept apart from the dialog target (and saved): closing the dialog must not forget which
     // playlist the gallery result belongs to.
@@ -69,6 +73,14 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
                 PlaylistCard(playlist.id, playlist.name, list, state.playlistCovers[playlist.id], list.any { it.id == currentId },
                     compact, open = { select(playlist.id) }, onCoverOptions = { coverTarget = playlist.id })
             }
+        } else if (collection.startsWith("custom-")) {
+            playlistDetail(collection, collectionTitle, currentTracks, state.playlistCovers[collection], currentId, canPlay, compact,
+                onBack = { managing = false; select(null) }, onPlay = onPlay,
+                onPickCover = { coverPickTarget = collection; coverPicker.launch("image/*") },
+                onAddSongs = { pickerFor = collection }, onRename = { actions.rename(collection, it) },
+                onDelete = { actions.delete(collection); select(null) }, onRemove = { onRemove(collection, it) },
+                order = order, onOrder = { order = it }, managing = managing, picked = picked,
+                onManaging = { managing = it }, onPicked = { picked = it })
         } else {
             item {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -80,20 +92,23 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
                 }
             }
             items(currentTracks, key = { it.id }) { song ->
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.weight(1f)) { LibrarySongRow(song, song.id == currentId, canPlay, compact = compact) { onPlay(song, currentTracks) } }
-                    if (collection.startsWith("custom-")) IconButton(onClick = { onRemove(collection, song) }) {
-                        Icon(Icons.Default.RemoveCircleOutline, stringResource(R.string.remove_from_playlist)) }
-                }
+                LibrarySongRow(song, song.id == currentId, canPlay, compact = compact) { onPlay(song, currentTracks) }
             }
         }
     }
-    if (createVisible) AlertDialog(onDismissRequest = { createVisible = false },
-        title = { ImmersiveWindowEffect(); Text(stringResource(R.string.new_playlist)) }, text = { OutlinedTextField(name, { name = it },
-            label = { Text(stringResource(R.string.playlist_name)) }, singleLine = true) },
-        confirmButton = { TextButton(enabled = name.isNotBlank(), onClick = { onCreate(name); name = ""; createVisible = false }) {
-            Text(stringResource(R.string.create)) } }, dismissButton = { TextButton(onClick = { createVisible = false }) {
-            Text(stringResource(R.string.cancel)) } })
+    if (createVisible) PlaylistEditor(onClose = { createVisible = false }) { name, cover ->
+        actions.create(name)?.let { id ->
+            if (cover != null) onSetPlaylistCover(id, cover)
+            createVisible = false
+            pickerFor = id   // back from the song list keeps the empty playlist
+        }
+    }
+    pickerFor?.let { id ->
+        val inside = state.playlists.find { it.id == id }?.songIds.orEmpty().toSet()
+        PlaylistSongPicker(audio.filter { it.id !in inside }, onClose = { pickerFor = null }) { songs ->
+            actions.add(id, songs); pickerFor = null
+        }
+    }
     if (coverTarget != null) {
         val target = coverTarget!!
         val hasCustom = state.playlistCovers[target].orEmpty().isNotBlank()

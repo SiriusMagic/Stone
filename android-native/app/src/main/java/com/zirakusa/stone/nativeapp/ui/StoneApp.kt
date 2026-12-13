@@ -272,7 +272,9 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                 })
             else libraryScreens.SaveableStateProvider("library") {
             LibraryScreen(state, player.ready, { picker.launch(null) },
-                playSong, Modifier.weight(1f), player.currentId, library::createPlaylist,
+                playSong, Modifier.weight(1f), player.currentId,
+                remember(library) { com.zirakusa.stone.nativeapp.feature.library.components.PlaylistActions(
+                    library::newPlaylist, library::addSongsToPlaylist, library::renamePlaylist, library::deletePlaylist) },
                 library::removeFromPlaylist, library::restoreDeleted,
                 onDeletePermanently = library::deletePermanently,
                 onMarkPurged = library::markPurged,
