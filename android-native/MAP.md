@@ -161,8 +161,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `MiniPlayerOptionsPanel.kt` (70) Right-side options panel used only by the horizontal mini player.
 - `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
+- `PlayerBarIcons.kt` (58) The two icons of the player's bottom bar, drawn to match the reference:
 - `PlayerProgress.kt` (107)
-- `PlayerScreen.kt` (233) Horizontal swipe changes tracks;
+- `PlayerScreen.kt` (227) Horizontal swipe changes tracks;
 - `PlayerTransport.kt` (78) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
