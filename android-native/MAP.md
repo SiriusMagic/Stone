@@ -175,7 +175,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricsSearchBrowser.kt` (118) Search engines offered as chips;
 - `LyricsSheet.kt` (227)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
-- `PlayerLyricChip.kt` (88) Compact lyric window under the player controls:
+- `PlayerLyricChip.kt` (86) Compact lyric window under the player controls:
 
 ## app/feature/player/sheets
 - `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
