@@ -25,6 +25,8 @@ import kotlinx.coroutines.withContext
 data class LibraryState(val songs: List<Song> = emptyList(), val scanning: Boolean = false,
     /** Revisando la carpeta del convertidor (las `.mmpt2`): la barra de carga también se ve mientras tanto. */
     val loadingMotor: Boolean = false,
+    /** Leyendo el índice guardado al abrir Stone: la lista muestra su silueta en vez de «No hay canciones». */
+    val loading: Boolean = false,
     val hasFolder: Boolean = false, val failed: Boolean = false,
     val playlists: List<StonePlaylist> = emptyList(), val favoriteIds: Set<String> = emptySet(),
     val recentIds: List<String> = emptyList(), val playCounts: Map<String, Int> = emptyMap(),
@@ -40,7 +42,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     private val userStore = LibraryUserStore(application)
     private val playlistCoverStore = PlaylistCoverStore(application)
     private val settings = StoneSettingsStore(application)
-    private val mutable = MutableStateFlow(LibraryState(hasFolder = repository.hasSource))
+    private val mutable = MutableStateFlow(LibraryState(hasFolder = repository.hasSource, loading = true))
     val state = mutable.asStateFlow()
     private var active = false
     private var scanJob: Job? = null
@@ -51,7 +53,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         mutable.update { it.copy(songs = songs, playlists = user.playlists,
             favoriteIds = user.favorites, recentIds = user.recent,
             playCounts = user.counts,
-            deletedSongs = cached.deletedSongs, playlistCovers = user.playlistCovers) }
+            deletedSongs = cached.deletedSongs, playlistCovers = user.playlistCovers, loading = false) }
     }
 
     private var lyricsJob: Job? = null

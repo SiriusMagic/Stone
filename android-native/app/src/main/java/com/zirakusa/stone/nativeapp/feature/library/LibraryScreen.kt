@@ -20,6 +20,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
@@ -81,7 +82,9 @@ import kotlinx.coroutines.delay
     immersiveEnabled: Boolean = true,
     onImmersiveEnabledChange: (Boolean) -> Unit = {},
     shakeToReport: Boolean = true,
-    onShakeToReportChange: (Boolean) -> Unit = {}) {
+    onShakeToReportChange: (Boolean) -> Unit = {},
+    // «Reintentar» after a failed library update; null hides the button.
+    onRetryScan: (() -> Unit)? = null) {
     var query by rememberSaveable { mutableStateOf("") }
     var tab by rememberSaveable { mutableStateOf(LibraryTab.Songs) }
     var collection by rememberSaveable { mutableStateOf<String?>(null) }
@@ -182,9 +185,12 @@ import kotlinx.coroutines.delay
         }
         Box(fixedChrome) { LibraryTabs(tab, landscape = layout.sidebar) { tab = it; collection = null } }
         if (state.scanning || state.loadingMotor) Box(fixedChrome) { SegmentBar(null, Modifier.padding(horizontal = 16.dp, vertical = 4.dp), height = 4.dp) }
-        if (state.failed) Box(fixedChrome) {
-            Text(stringResource(R.string.scan_failed), Modifier.padding(horizontal = 16.dp),
+        if (state.failed) Row(fixedChrome.padding(start = 16.dp, end = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.scan_failed), Modifier.weight(1f),
                 color = MaterialTheme.colorScheme.error)
+            if (onRetryScan != null) TextButton(onClick = onRetryScan, enabled = !state.scanning) {
+                Text(stringResource(R.string.state_retry), color = StonePalette.Yellow)
+            }
         } else if (state.unreadableFolders.isNotEmpty()) Box(fixedChrome.clickable(onClick = onFolder)) {
             // Dice qué carpeta falla y cómo arreglarlo; el resto de la biblioteca sí se actualizó.
             Text(stringResource(R.string.scan_folder_unreadable,

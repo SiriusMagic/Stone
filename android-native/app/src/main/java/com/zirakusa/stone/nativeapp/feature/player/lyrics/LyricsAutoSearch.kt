@@ -1,10 +1,11 @@
 package com.zirakusa.stone.nativeapp.feature.player.lyrics
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -16,6 +17,10 @@ import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LrcLibClient
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsCandidate
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsMatcher
+import com.zirakusa.stone.nativeapp.ui.components.StoneLoad
+import com.zirakusa.stone.nativeapp.ui.components.StoneLoadContent
+import com.zirakusa.stone.nativeapp.ui.components.StoneOfflineBanner
+import com.zirakusa.stone.nativeapp.ui.components.StoneSkeletonList
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -28,23 +33,28 @@ import kotlin.math.roundToInt
 @Composable internal fun LyricsAutoSearchDialog(song: Song, onPick: (String) -> Unit, onWeb: () -> Unit, onDismiss: () -> Unit) {
     var results by remember(song.id) { mutableStateOf<List<LyricsCandidate>?>(null) }
     var failed by remember(song.id) { mutableStateOf(false) }
-    LaunchedEffect(song.id) {
+    // «Reintentar» bumps it, so the same search runs again.
+    var attempt by remember(song.id) { mutableIntStateOf(0) }
+    LaunchedEffect(song.id, attempt) {
+        results = null; failed = false
         runCatching { withContext(Dispatchers.IO) {
             LrcLibClient.candidates(LyricsMatcher.query(song.title, song.artist, song.album, song.durationMs))
         } }.onSuccess { results = it }.onFailure { failed = true; results = emptyList() }
     }
+    val load = StoneLoad.of(results, failed, stringResource(R.string.lyrics_auto_offline))
     AlertDialog(onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.lyrics_auto_title)) },
         text = {
             Column(Modifier.heightIn(max = 420.dp)) {
-                when {
-                    results == null -> Row(verticalAlignment = Alignment.CenterVertically) {
-                        CircularProgressIndicator(Modifier.size(22.dp), strokeWidth = 2.dp)
-                        Text(stringResource(R.string.lyrics_auto_searching), Modifier.padding(start = 12.dp))
-                    }
-                    results!!.isEmpty() -> Text(stringResource(if (failed) R.string.lyrics_auto_offline else R.string.lyrics_auto_none))
-                    else -> Column(Modifier.weight(1f, fill = false)) {
-                        results!!.forEach { candidate -> CandidateRow(candidate) { onPick(candidate.text) } }
+                StoneOfflineBanner(Modifier.padding(bottom = 8.dp))
+                StoneLoadContent(load, onBack = onDismiss, onRetry = { attempt++ },
+                    loading = { Column {
+                        Text(stringResource(R.string.lyrics_auto_searching), color = StonePalette.Muted)
+                        StoneSkeletonList(rows = 3, avatar = 0.dp)
+                    } },
+                    empty = { Text(stringResource(R.string.lyrics_auto_none)) }) { found ->
+                    Column(Modifier.verticalScroll(rememberScrollState())) {
+                        found.forEach { candidate -> CandidateRow(candidate) { onPick(candidate.text) } }
                     }
                 }
             }

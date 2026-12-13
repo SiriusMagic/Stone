@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Un problème est survenu</string>
+    <string name="state_error_message">Impossible de terminer. Tu peux revenir en arrière ou réessayer.</string>
+    <string name="state_retry">Réessayer</string>
+    <string name="state_back">Retour</string>
+    <string name="state_offline">Pas de connexion. Ce qui a besoin d’internet se fera au retour de la connexion.</string>
+    <string name="state_loading">Chargement</string>
+    <string name="state_songs_message">Choisis le dossier où tu gardes ta musique et Stone l’affichera ici.</string>
+    <string name="state_songs_action">Choisir un dossier avec de la musique</string>
+    <string name="state_videos_message">Choisis le dossier où tu gardes tes vidéos et elles apparaîtront ici.</string>
+    <string name="state_videos_action">Choisir un dossier avec des vidéos</string>
+    <string name="state_search_message">Essaie d’autres mots ou efface la recherche.</string>
+    <string name="state_smart_empty_title">Pas encore de chansons ici</string>
+    <string name="state_favorites_message">Touche le cœur d’une chanson et elle apparaîtra ici.</string>
+    <string name="state_recent_message">Les chansons que tu écoutes apparaîtront ici.</string>
+    <string name="state_most_message">Écoute de la musique et tes chansons les plus jouées apparaîtront ici.</string>
+    <string name="state_lyrics_message">Les chansons avec des paroles enregistrées apparaîtront ici.</string>
+    <string name="state_picker_empty_title">Plus aucune chanson à ajouter</string>
+    <string name="state_picker_empty_message">Toutes tes chansons sont déjà dans cette playlist.</string>
+    <string name="state_playlist_name_required">Écris un nom pour la playlist.</string>
+    <string name="state_video_date_invalid">Utilise AAAA, AAAA-MM ou AAAA-MM-JJ avec une date qui existe.</string>
+    <string name="state_hex_invalid">Utilise le format #RRGGBB, par exemple #C5A65C.</string>
+    <string name="state_cover_download_failed">Impossible de télécharger la pochette. Vérifie internet ou choisis-en une dans ta galerie.</string>
+</resources>

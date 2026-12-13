@@ -41,6 +41,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneMcp.kt` (101) Stone's tools for Arka (Gateway Hub):
 
 ## app/data/library
+- `FieldRules.kt` (44) Pure rules (no Android) of the fields people type in Stone, so the error can show right under the field and the Guardar / Crear button stays off while
 - `NotificationAlarmReceiver.kt` (21) Fires the scheduled summary / reminder, and restores the alarms after a reboot or update.
 
 ## app/data/library/artwork
@@ -107,8 +108,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (60) Ascending:
-- `LibraryScreen.kt` (256) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (225) Revisando la carpeta del convertidor (las `.mmpt2`):
+- `LibraryScreen.kt` (262) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryViewModel.kt` (227) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
 
@@ -120,8 +121,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `HomeNavigationRail.kt` (75) Landscape rail, as clean as the portrait header:
 - `LandscapeLibraryHeading.kt` (35)
 - `LayoutSelector.kt` (68) Order of the single layout button:
-- `LibraryContent.kt` (241) Callbacks used by long-press selection in the library lists.
-- `LibraryEmptyState.kt` (23)
+- `LibraryContent.kt` (247) Callbacks used by long-press selection in the library lists.
+- `LibraryEmptyState.kt` (28) Nothing in the library yet:
 - `LibraryHeader.kt` (55) On top:
 - `LibraryLayoutFrame.kt` (27) One content call site keeps the library alive when its surrounding layout changes.
 - `LibrarySearch.kt` (44)
@@ -130,9 +131,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibrarySongRow.kt` (104) Songs sit straight on the background;
 - `LibraryTabs.kt` (86) Videos holds every video;
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
-- `PlaylistDetail.kt` (184) How the songs of one playlist are listed (the order they were added in is the default).
-- `PlaylistEditor.kt` (157) What the playlist screens ask of the library (create returns the new id, or null when the name is blank).
-- `PlaylistLibrary.kt` (132)
+- `PlaylistDetail.kt` (194) How the songs of one playlist are listed (the order they were added in is the default).
+- `PlaylistEditor.kt` (172) What the playlist screens ask of the library (create returns the new id, or null when the name is blank).
+- `PlaylistLibrary.kt` (147) How each automatic list fills up, for its empty state.
 - `QuickToolsSheet.kt` (87) The header's wave button:
 - `RecentlyDeletedSheet.kt` (172) Trash:
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
@@ -141,7 +142,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library/video
 - `VideoGridCard.kt` (208)
-- `VideoLibraryContent.kt` (129)
+- `VideoLibraryContent.kt` (131)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
 - `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
@@ -168,10 +169,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/player/lyrics
 - `LyricPhrase.kt` (45) One phrase on a single line, left aligned (or centred, in the player's glass pill).
-- `LyricsAutoSearch.kt` (67) "Buscar automáticamente":
+- `LyricsAutoSearch.kt` (77) "Buscar automáticamente":
 - `LyricsClock.kt` (90) The song's lyrics:
 - `LyricsFileSync.kt` (45) Copies saved lyrics into the song file itself (MP3 USLT, FLAC LYRICS, M4A ©lyr), so they travel with the file when it is shared or opened in another p
-- `LyricsSearchBrowser.kt` (118) Search engines offered as chips;
+- `LyricsSearchBrowser.kt` (128) Search engines offered as chips;
 - `LyricsSheet.kt` (227)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
 - `PlayerLyricChip.kt` (88) Compact lyric window under the player controls:
@@ -179,17 +180,17 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/player/sheets
 - `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
 - `PlayerSheetsState.kt` (37) Item whose shared options menu is open;
-- `PlayerToolsSheets.kt` (379) Song currently played as audio only;
+- `PlayerToolsSheets.kt` (391) Song currently played as audio only;
 - `QueueSheet.kt` (240) The library's small "LETRAS" badge, in front of the subtitle of songs that have lyrics.
 - `RecommendationsSheet.kt` (80) Songs to play after [current]:
 - `SleepTimerSheet.kt` (134) Preset durations offered in the sheet (0 = off).
 
 ## app/feature/player/tags
-- `AudioTagEditorSheet.kt` (158) "Editar etiquetas":
+- `AudioTagEditorSheet.kt` (159) "Editar etiquetas":
 - `MediaWriteGate.kt` (35) Runs a write action on a media file, first asking Android for write consent when the file comes from the device-wide MediaStore index (Android 11+).
-- `TagEditorParts.kt` (97) Full-screen editor frame:
-- `TagSuggestDialog.kt` (82) Results of "Completar etiquetas":
-- `VideoTagEditorSheet.kt` (156) "Editar información de video":
+- `TagEditorParts.kt` (100) Full-screen editor frame:
+- `TagSuggestDialog.kt` (91) Results of "Completar etiquetas":
+- `VideoTagEditorSheet.kt` (163) "Editar información de video":
 
 ## app/feature/player/video
 - `LandscapeVideoChrome.kt` (159) Which right-hand panel is open over the landscape video.
@@ -230,7 +231,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookArtworkShape.kt` (64) The three shapes offered;
 - `LookBackgroundEditor.kt` (67) Background photo options:
 - `LookColorChoice.kt` (73) Two choices instead of a row of presets:
-- `LookColorEditor.kt` (58) Mixer for the free accent colour:
+- `LookColorEditor.kt` (61) Mixer for the free accent colour:
 - `LookColorPalette.kt` (51) Touch palette:
 - `LookPreview.kt` (69) Live preview at the top of Personalizado:
 - `LookSettings.kt` (175) Ajustes › Temas y personalización:
@@ -280,7 +281,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (512) Mini player button:
+- `StoneApp.kt` (513) Mini player button:
 
 ## app/ui/components
 - `BurstHeart.kt` (133) Un corazoncito del estallido:
@@ -289,10 +290,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneArtwork.kt` (44) [seed] picks the placeholder's colours (usually the title), so each song keeps its own.
 - `StoneAvatar.kt` (17) The chosen mascot (same as the home-screen icon), or the image the user picked in Personalizado.
 - `StoneIcon.kt` (63) Stone's own icons, all from one family (Material Outlined:
+- `StoneStates.kt` (234) What a screen is showing:
 
 ## app/ui/system
 - `ImmersiveSystemBarsController.kt` (416) The single owner of system-bar visibility for Stone's Activity and Compose dialog windows.
 - `ShakeDetector.kt` (53) Detects a deliberate shake from linear acceleration, not from the constant pull of gravity.
+- `StoneConnectivity.kt` (58) Whether the phone has internet, for «Sin conexión» (copy of familia › Connectivity).
 - `VolumeOverlay.kt` (110) Compact volume card.
 
 ## app/ui/theme
