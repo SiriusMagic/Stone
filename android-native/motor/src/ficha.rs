@@ -1,4 +1,4 @@
-//! Editar la ficha (título, artista, álbum, género, portada, letra) de un `.mmpt2` sin tocar el audio. Es el único
+//! Editar la ficha (título, artista, álbum, género, idioma, portada, letra) de un `.mmpt2` sin tocar el audio. Es el único
 //! editor de etiquetas de Stone: los MP3, FLAC o M4A ya no se tocan; se convierten y se edita su `.mmpt2`.
 //!
 //! Lee lo que el archivo ya tiene (HEAD, TAGS, PICT, LYRC), cambia solo lo pedido y lo vuelve a escribir con
@@ -18,6 +18,8 @@ pub struct Cambio {
     pub artista: Option<String>,
     pub album: Option<String>,
     pub genero: Option<String>,
+    /// Idioma (etiqueta LANGUAGE); vacío la quita.
+    pub idioma: Option<String>,
     /// Letra (LRC o texto); vacía la quita.
     pub letra: Option<String>,
     /// Portada nueva (JPEG o PNG).
@@ -41,6 +43,12 @@ pub fn reetiqueta(datos: &[u8], cambio: &Cambio) -> Result<Vec<u8>, String> {
         etiquetas.retain(|(k, _)| !k.eq_ignore_ascii_case("GENRE"));
         if !g.trim().is_empty() {
             etiquetas.push(("GENRE".into(), g.trim().into()));
+        }
+    }
+    if let Some(i) = &cambio.idioma {
+        etiquetas.retain(|(k, _)| !k.eq_ignore_ascii_case("LANGUAGE"));
+        if !i.trim().is_empty() {
+            etiquetas.push(("LANGUAGE".into(), i.trim().into()));
         }
     }
     let portada_nueva = match &cambio.portada {
@@ -108,13 +116,16 @@ mod tests {
     #[test]
     fn cambia_solo_lo_pedido_y_el_audio_queda_igual() {
         let antes = cancion();
-        let cambio = Cambio { titulo: Some("Nuevo".into()), genero: Some("Jazz".into()), ..Default::default() };
+        let cambio = Cambio { titulo: Some("Nuevo".into()), genero: Some("Jazz".into()), idioma: Some("spa".into()), ..Default::default() };
         let despues = reetiqueta(&antes, &cambio).unwrap();
         let r = Mmpt2Reader::open(Cursor::new(&despues)).unwrap();
         assert_eq!(r.meta().title, "Nuevo");
         let extra = ficha_extra(Cursor::new(&despues)).unwrap();
         assert!(extra.tags.contains(&("GENRE".into(), "Jazz".into())));
         assert!(!extra.tags.iter().any(|(_, v)| v == "Rock"));
+        assert!(extra.tags.contains(&("LANGUAGE".into(), "spa".into())));
+        let sin_idioma = reetiqueta(&despues, &Cambio { idioma: Some(String::new()), ..Default::default() }).unwrap();
+        assert!(!ficha_extra(Cursor::new(&sin_idioma)).unwrap().tags.iter().any(|(k, _)| k == "LANGUAGE"));
         assert_eq!(extra.lyrics, vec![(1000, "Hola".into()), (2500, "Adiós".into())]);
         assert_eq!(audio(&antes), audio(&despues));
     }

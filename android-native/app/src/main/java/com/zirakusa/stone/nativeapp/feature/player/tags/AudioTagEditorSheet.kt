@@ -117,6 +117,7 @@ import java.io.ByteArrayOutputStream
         UnderlineField(R.string.artist, tags.artist, R.string.tags_artist_hint) { tags = tags.copy(artist = it) }
         UnderlineField(R.string.album, tags.album) { tags = tags.copy(album = it) }
         UnderlineField(R.string.genre, tags.genre) { tags = tags.copy(genre = it) }
+        UnderlineField(R.string.settings_language, tags.language, R.string.tags_language_hint) { tags = tags.copy(language = it) }
         Text(stringResource(R.string.cover), color = StonePalette.Muted, fontSize = 17.sp,
             modifier = Modifier.padding(top = 26.dp, bottom = 12.dp))
         Box(Modifier.size(120.dp).clip(RoundedCornerShape(18.dp)).clickable(enabled = supported) { picker.launch("image/*") }) {

@@ -10,6 +10,8 @@ import java.io.File
 
 data class AudioTags(val title: String = "", val artist: String = "", val album: String = "",
     val genre: String = "",
+    /** Idioma de la canción (etiqueta LANGUAGE: «spa», «eng»…); vacío lo quita. */
+    val language: String = "",
     /** New front cover (JPEG/PNG bytes) or null to keep the current one. */
     val cover: ByteArray? = null,
     val removeCover: Boolean = false,
@@ -28,14 +30,14 @@ class AudioTagEditor(private val context: Context) {
 
     fun read(value: String): AudioTags {
         val info = Mmpt2Songs(context).info(value.toUri()) ?: error("No es un .mmpt2 válido")
-        return AudioTags(info.title, info.artist, info.album, info.genre)
+        return AudioTags(info.title, info.artist, info.album, info.genre, info.language)
     }
 
     fun write(value: String, tags: AudioTags) {
         check(supports(value)) { "Stone solo edita las etiquetas de los .mmpt2." }
         val change = JSONObject()
         if (!tags.lyricsOnly) {
-            change.put("title", tags.title).put("artist", tags.artist).put("album", tags.album).put("genre", tags.genre)
+            change.put("title", tags.title).put("artist", tags.artist).put("album", tags.album).put("genre", tags.genre).put("language", tags.language)
             if (tags.removeCover && tags.cover == null) change.put("removeCover", true)
         }
         tags.lyrics?.let { change.put("lyrics", it) }

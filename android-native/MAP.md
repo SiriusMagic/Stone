@@ -51,7 +51,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ConvertService.kt` (130) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
 - `Mmpt2Converter.kt` (331) Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino, espejando las subcarpetas.
 - `Mmpt2Naming.kt` (62) Reglas puras del convertidor (sin Android):
-- `Mmpt2Songs.kt` (176) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
+- `Mmpt2Songs.kt` (178) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (44) Dada una canción o un video (su `content://`), abre lo que el motor reproduce:
 - `NewMusicRules.kt` (20) Reglas puras (sin Android) del aviso «Música nueva»:
 - `SafDir.kt` (100) Una carpeta de un árbol SAF leída con **una** consulta:
@@ -73,14 +73,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `DeviceMediaScanner.kt` (86) Runtime permission needed to read every song and video indexed by Android.
 - `FolderScanner.kt` (83) Uses Stone's selected SAF folder;
 - `ImportedLibraryStore.kt` (39) Legacy app-private media index kept so imports from older releases remain playable.
-- `LibraryCache.kt` (66) Disposable index only;
+- `LibraryCache.kt` (67) Disposable index only;
 - `LibraryFormats.kt` (27) Formatos que la biblioteca acepta (regla pura, sin Android):
 - `LibraryRepository.kt` (150) [unreadable]:
 - `NotMusic.kt` (16) Files other apps leave in Android's media index that are not music, such as their automatic backups ("AutoBackup_20261115_205503821", album "All data
-- `SongJson.kt` (57) Stable representation shared by the library cache and legacy app-private media index.
+- `SongJson.kt` (58) Stable representation shared by the library cache and legacy app-private media index.
 
 ## app/data/library/tags
-- `AudioTagEditor.kt` (60) New front cover (JPEG/PNG bytes) or null to keep the current one.
+- `AudioTagEditor.kt` (62) Idioma de la canción (etiqueta LANGUAGE:
 - `EditJournal.kt` (73) What a tag, lyrics or cover edit replaced, so it can be undone.
 - `MediaFileIo.kt` (138) Acceso a archivos para el editor de etiquetas (`.mmpt2`):
 - `TagSuggestions.kt` (34) A possible set of tags for a song, with how sure Stone is that it is the same song (0-1).
@@ -106,7 +106,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneSettings.kt` (136) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
-- `LibraryOrdering.kt` (35)
+- `LibraryOrdering.kt` (60) Ascending:
 - `LibraryScreen.kt` (256) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (220) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
@@ -183,7 +183,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SleepTimerSheet.kt` (134) Preset durations offered in the sheet (0 = off).
 
 ## app/feature/player/tags
-- `AudioTagEditorSheet.kt` (157) "Editar etiquetas":
+- `AudioTagEditorSheet.kt` (158) "Editar etiquetas":
 - `MediaWriteGate.kt` (35) Runs a write action on a media file, first asking Android for write consent when the file comes from the device-wide MediaStore index (Android 11+).
 - `TagEditorParts.kt` (97) Full-screen editor frame:
 - `TagSuggestDialog.kt` (82) Results of "Completar etiquetas":
@@ -303,8 +303,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `GenreOrder.kt` (37) The «Géneros» grid:
 - `HomeLayout.kt` (39) Pure window policy:
 - `HubSession.kt` (62) The signed IPC session with Arka (FAMILIA.md §3).
+- `Language.kt` (25) The language of a song, from its tag:
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
 - `RefreshPolicy.kt` (21) Event-triggered only.
-- `Song.kt` (28) Optional artwork extracted from a Stone package.
+- `Song.kt` (30) Optional artwork extracted from a Stone package.
 - `VoicePlay.kt` (82) What to play when an assistant asks:

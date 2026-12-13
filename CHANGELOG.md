@@ -1,3 +1,12 @@
+# Stone Kotlin 1.8.28
+
+- **Ordenar por Idioma.** Vuelve la opción en «Ordenar por»: primero las canciones sin idioma, luego cada idioma (el que
+  tiene más canciones va primero) y al final las etiquetas que Stone no reconoce. «Descendente» invierte el orden.
+  Entiende códigos y nombres (spa, es, Español, eng, English…).
+- **Editor de metadatos: campo «Idioma».** Se guarda dentro del `.mmpt2` (etiqueta LANGUAGE) sin tocar el audio; si lo
+  dejas vacío, se quita. La biblioteca lo lee al escanear, así que lo que escribas se ve al guardar.
+- Las canciones ya convertidas no traen idioma: asígnalo desde el editor. (Por MCP todavía no se puede editar el idioma.)
+
 # Stone Kotlin 1.8.27
 
 - **El gesto de Android ya te saca de Ajustes.** Si entrabas a un ajuste y volvías al menú, el gesto atrás no cerraba

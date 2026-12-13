@@ -586,4 +586,6 @@
     <plurals name="new_music_title"><item quantity="one">%1$d música nova sem converter</item><item quantity="many">%1$d músicas novas sem converter</item><item quantity="other">%1$d músicas novas sem converter</item></plurals>
     <plurals name="new_music_converting"><item quantity="one">Convertendo %1$d arquivo novo…</item><item quantity="many">Convertendo %1$d arquivos novos…</item><item quantity="other">Convertendo %1$d arquivos novos…</item></plurals>
     <string name="color_palette">Paleta</string>
+    <string name="sort_language">Idioma</string>
+    <string name="tags_language_hint">Ex.: por, eng, Português</string>
 </resources>

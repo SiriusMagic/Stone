@@ -160,7 +160,7 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt5
 }
 
 /// Cambia la ficha de un `.mmpt2` (`inFd`) y escribe el archivo entero en `outFd`; el audio no se toca. `change` es
-/// JSON con solo lo que cambia: `title`, `artist`, `album`, `genre`, `lyrics` (vacía la quita), `removeCover`;
+/// JSON con solo lo que cambia: `title`, `artist`, `album`, `genre`, `language`, `lyrics` (vacía la quita), `removeCover`;
 /// `cover` (JPEG/PNG) pone portada nueva. Devuelve `{"ok":true}` o `{"ok":false,"error"}`.
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2Retag(
@@ -180,6 +180,7 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_mmpt2
             artista: texto("artist"),
             album: texto("album"),
             genero: texto("genre"),
+            idioma: texto("language"),
             letra: texto("lyrics"),
             portada: cover,
             quitar_portada: c.get("removeCover").and_then(|v| v.as_bool()).unwrap_or(false),
