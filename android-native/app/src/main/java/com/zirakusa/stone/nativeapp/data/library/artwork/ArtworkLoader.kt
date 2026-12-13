@@ -5,12 +5,10 @@ import android.content.ComponentCallbacks2
 import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
-import android.media.MediaMetadataRetriever
 import android.net.Uri
-import android.os.Build
 import android.util.LruCache
-import androidx.core.graphics.scale
 import androidx.core.net.toUri
+import com.zirakusa.stone.nativeapp.motor.MotorNative
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
@@ -75,13 +73,10 @@ object ArtworkLoader {
                 else if (context.contentResolver.getType(source)?.startsWith("image/") == true) {
                     decodeArtworkContent(context, source)
                 }
-                else {
-                    val retriever = MediaMetadataRetriever()
-                    try {
-                        retriever.setDataSource(context, source)
-                        retriever.embeddedPicture?.let(::decodeArtworkBytes)
-                    } finally { retriever.release() }
-                }
+                // La portada que guarda el `.mmpt2`/`.mmpt5` (bloque PICT), leída por el motor.
+                else runCatching { context.contentResolver.openFileDescriptor(source, "r")?.detachFd() }.getOrNull()
+                    ?.let { if (MotorNative.available) MotorNative.mmpt2Cover(it) else null }
+                    ?.let(::decodeArtworkBytes)
             } catch (_: RuntimeException) { null }
             currentCoroutineContext().ensureActive()
             if (bitmap != null) cache.put(key, bitmap) else missing.put(key, true)
@@ -139,38 +134,17 @@ object ArtworkLoader {
             slots.withPermit {
                 currentCoroutineContext().ensureActive()
                 videoCache.get(key)?.let { return@withPermit it }
-                val retriever = MediaMetadataRetriever()
-                val frame = try {
-                    retriever.setDataSource(context, uri.toUri())
-                    val width = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH)
-                        ?.toIntOrNull() ?: 0
-                    val height = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)
-                        ?.toIntOrNull() ?: 0
-                    val timestampUs = safePosition * 1_000L
-                    val longest = maxOf(width, height)
-                    val scale = if (longest > safeDimension) safeDimension.toFloat() / longest else 1f
-                    // API 27+ can decode a scaled frame directly. This avoids a full-sized
-                    // 4K bitmap being held in native memory just to draw a small thumbnail.
-                    val scaled = if (Build.VERSION.SDK_INT >= 27 && width > 0 && height > 0) {
-                        runCatching { retriever.getScaledFrameAtTime(timestampUs,
-                            MediaMetadataRetriever.OPTION_CLOSEST_SYNC,
-                            (width * scale).toInt().coerceAtLeast(1),
-                            (height * scale).toInt().coerceAtLeast(1)) }.getOrNull()
-                    } else null
-                    val bitmap = scaled ?: retriever.getFrameAtTime(timestampUs,
-                        MediaMetadataRetriever.OPTION_CLOSEST_SYNC)?.let { source ->
-                        val sourceLongest = maxOf(source.width, source.height)
-                        if (sourceLongest <= safeDimension) source else {
-                            val fallbackScale = safeDimension.toFloat() / sourceLongest
-                            source.scale(
-                                (source.width * fallbackScale).toInt().coerceAtLeast(1),
-                                (source.height * fallbackScale).toInt().coerceAtLeast(1), true)
-                                .also { if (it !== source) source.recycle() }
-                        }
+                // El fotograma lo decodifica el motor desde el `.mmpt5`, ya reducido; nada de decodificadores ajenos.
+                val frame = runCatching {
+                    val fd = context.contentResolver.openFileDescriptor(uri.toUri(), "r")?.detachFd()
+                    val pixels = fd?.let { if (MotorNative.available) MotorNative.mmpt5Frame(it, safePosition, safeDimension) else null }
+                    if (pixels == null || pixels.size < 2) VideoFrame(null, 0, 0) else {
+                        val (width, height) = pixels[0] to pixels[1]
+                        val bitmap = if (width > 0 && height > 0 && pixels.size == 2 + width * height)
+                            Bitmap.createBitmap(pixels, 2, width, width, height, Bitmap.Config.ARGB_8888) else null
+                        VideoFrame(bitmap, width, height)
                     }
-                    VideoFrame(bitmap, width, height)
-                } catch (_: RuntimeException) { VideoFrame(null, 0, 0) }
-                finally { retriever.release() }
+                }.getOrDefault(VideoFrame(null, 0, 0))
                 currentCoroutineContext().ensureActive()
                 videoCache.put(key, frame)
                 frame

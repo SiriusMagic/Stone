@@ -8,8 +8,12 @@ import org.json.JSONObject
 import java.io.File
 import java.security.MessageDigest
 
-/** Disposable index only; user playlists and preferences must never live here. */
+/**
+ * Disposable index only; user playlists and preferences must never live here. [VERSION] 2: solo `.mmpt2`/`.mmpt5`;
+ * los índices anteriores (con MP3 o `.mpt4`) se descartan y el siguiente escaneo los rehace.
+ */
 class LibraryCache(context: Context) {
+    companion object { const val VERSION = 2 }
     private val cacheDirectory = File(context.filesDir, "library-indices").apply { mkdirs() }
     private val legacyFile = AtomicFile(File(context.filesDir, "library-index.json"))
 
@@ -24,7 +28,7 @@ class LibraryCache(context: Context) {
 
     private fun read(file: AtomicFile, tree: String): List<Song> = runCatching {
         val root = JSONObject(file.openRead().bufferedReader().use { it.readText() })
-        if (root.optString("tree") != tree) return emptyList()
+        if (root.optString("tree") != tree || root.optInt("version") < VERSION) return emptyList()
         val songs = root.getJSONArray("songs")
         List(songs.length()) { index ->
             val item = songs.getJSONObject(index)
@@ -36,8 +40,7 @@ class LibraryCache(context: Context) {
                 item.optJSONArray("syncedLyrics")?.let { values -> List(values.length()) {
                     SongJson.line(values.getJSONObject(it))
                 } } ?: emptyList(), item.optBoolean("isVideo", false))
-                .copy(artworkUri = item.optString("artworkUri", ""), genre = item.optString("genre", ""),
-                    language = item.optString("language", ""), languageChecked = item.optBoolean("languageChecked", false))
+                .copy(artworkUri = item.optString("artworkUri", ""), genre = item.optString("genre", ""))
         }
     }.getOrDefault(emptyList())
 
@@ -49,12 +52,11 @@ class LibraryCache(context: Context) {
                 .put("duration", song.durationMs).put("size", song.size).put("modified", song.modifiedMs)
                 .put("isVideo", song.isVideo)
                 .put("artworkUri", song.artworkUri).put("genre", song.genre)
-                .put("language", song.language).put("languageChecked", song.languageChecked)
                 .put("lyrics", JSONArray(song.lyrics)).put("syncedLyrics", JSONArray().apply {
                     song.syncedLyrics.forEach { line -> put(SongJson.lineJson(line)) }
                 }))
         }
-        val bytes = JSONObject().put("tree", tree).put("songs", entries).toString().toByteArray()
+        val bytes = JSONObject().put("tree", tree).put("version", VERSION).put("songs", entries).toString().toByteArray()
         val file = file(tree)
         val stream = file.startWrite()
         try { stream.write(bytes); file.finishWrite(stream) }

@@ -14,7 +14,7 @@ class ImportedLibraryStore(context: Context) {
 
     @Synchronized fun songs(): List<Song> = runCatching {
         val values = JSONArray(index.takeIf(File::exists)?.readText() ?: "[]")
-        List(values.length()) { SongJson.fromJson(values.getJSONObject(it)) }
+        List(values.length()) { SongJson.fromJson(values.getJSONObject(it)) }.filter { LibraryFormats.acceptsUri(it.uri) }
     }.getOrDefault(emptyList())
 
     @Synchronized fun remove(uri: String) {

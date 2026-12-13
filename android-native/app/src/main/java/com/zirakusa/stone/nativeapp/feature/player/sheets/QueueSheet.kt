@@ -215,7 +215,7 @@ private fun subtitle(item: com.zirakusa.stone.nativeapp.playback.control.QueueEn
 
 @Composable private fun QueueArtwork(uri: String?, modifier: Modifier) {
     val context = LocalContext.current.applicationContext
-    val isVideo = uri?.substringBefore('?')?.substringAfterLast('.')?.lowercase() in setOf("mp4", "mkv", "mov", "webm")
+    val isVideo = uri != null && com.zirakusa.stone.nativeapp.playback.motor.MotorVideo.isVideoUri(uri)
     var frame by remember(uri) { mutableStateOf<ArtworkLoader.VideoFrame?>(null) }
     LaunchedEffect(uri, isVideo) {
         frame = if (isVideo && uri != null) ArtworkLoader.loadVideoFrame(context, uri, 0L) else null

@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.activity.compose.BackHandler
+import com.zirakusa.stone.nativeapp.ui.components.BurstHeartButton
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -141,10 +142,8 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
                     modifier = Modifier.padding(top = 5.dp).clickable(
                         enabled = state.artist.isNotBlank(), onClick = onArtist), maxLines = 1)
             }
-            IconToggleButton(state.favorite, { playback.toggleFavorite() }) {
-                Icon(if (state.favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                    stringResource(R.string.favorite), tint = if (state.favorite) StonePalette.Yellow else Color(0xFFE8E6EE))
-            }
+            BurstHeartButton(state.favorite, { playback.toggleFavorite() }, stringResource(R.string.favorite),
+                inactiveColor = Color(0xFFE8E6EE))
             IconButton(onClick = { sheets.optionsSong = null; sheets.optionsVisible = true }) {
                 Icon(Icons.Default.MoreVert, stringResource(R.string.more_options))
             }

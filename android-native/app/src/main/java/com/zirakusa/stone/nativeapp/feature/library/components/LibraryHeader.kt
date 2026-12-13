@@ -22,12 +22,11 @@ import com.zirakusa.stone.nativeapp.ui.components.*
 import kotlinx.coroutines.launch
 
 /**
- * Only three things on top: the mascot, the quick tools button (it shows the active sound mode) and
- * Ajustes. The sound modes (battery, balance, cine, night) live in "Herramientas rápidas".
+ * On top: the mascot, ANC, the quick tools button (it shows the active sound mode) and Ajustes. The sound modes (battery, balance, cine, night) live in "Herramientas rápidas".
  */
 @Composable fun LibraryHeader(onSettings: () -> Unit, onPenguinClick: () -> Unit = {},
     quickActions: List<QuickActionDefinition> = emptyList(), activeQuickActionIds: Set<String> = emptySet(),
-    onQuickTools: () -> Unit = {}, compact: Boolean = false) {
+    onQuickTools: () -> Unit = {}, onAnc: (() -> Unit)? = null, compact: Boolean = false) {
     // "Encoger la cabecera": while the list scrolls down the bar gets shorter and the mascot smaller.
     val avatar by animateDpAsState(if (compact) 32.dp else 44.dp, tween(180), label = "header-avatar")
     val vertical by animateDpAsState(if (compact) 2.dp else 8.dp, tween(180), label = "header-padding")
@@ -48,6 +47,7 @@ import kotlinx.coroutines.launch
                 translationY = (kotlin.math.sin(penguinMotion.value * Math.PI) * -3.5f).toFloat()
             }, stringResource(R.string.stone))
         Spacer(Modifier.weight(1f))
+        onAnc?.let { AncButton(it) }
         if (quickActions.isNotEmpty()) QuickToolsButton(quickActions, activeQuickActionIds, onQuickTools)
         StoneIconButton(StoneGlyph.Settings, stringResource(R.string.settings), onSettings)
     }

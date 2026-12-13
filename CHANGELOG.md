@@ -1,3 +1,148 @@
+# Stone Kotlin 1.8.26
+
+- **La velocidad de reproducción ahora funciona.** Antes se guardaba pero nunca llegaba al motor, así que 1,25× no
+  cambiaba nada. Ahora el audio se estira sin cambiar el tono (WSOLA) y la posición y el reloj del video cuentan lo que
+  suena de verdad. A 1× todo suena igual que siempre.
+- **Temas suaves:** los temas beige y taupe pierden el azul y el acento pasa a un dorado apagado.
+- **Cambiar el tamaño de letra ya no te devuelve a Apariencia.**
+- Queda pendiente «Ordenar por idioma»: leía etiquetas de MP3 y FLAC, y la biblioteca ya es solo `.mmpt2`/`.mmpt5`.
+
+# Stone Kotlin 1.8.25
+
+- **Convertir a `.mmpt2` va más rápido en segundo plano.**
+  - Antes, por cada canción, Stone volvía a preguntar a Android por todos los archivos de la carpeta de destino: con
+    cientos de canciones, cada una tardaba más que la anterior. Ahora cada carpeta se lee una sola vez.
+  - En teléfonos con 4 núcleos o más y memoria libre de sobra, se convierten **dos canciones a la vez**: mientras una
+    se codifica, la otra se lee y se decodifica. Los videos siguen de uno en uno.
+- **Nuevo: Ajustes › Convertidor › «Convertir sin prisa»** (apagado de fábrica): una canción a la vez, con prioridad
+  baja y una pausa entre canciones. El teléfono va más fresco y el resto de apps más fluidas; tarda más. Se puede
+  encender o apagar a mitad de una conversión y vale desde la siguiente canción.
+- **Barras de carga nuevas:** al abrir Stone (mientras busca música y revisa las `.mmpt2`) y al convertir, una barra de
+  segmentos que se van fijando, con un pulso por delante. Al convertir, los segmentos fijos siguen el avance real;
+  al abrir, se llena despacio sin pasar del 90 % hasta que termina.
+- **Favorito con estallido:** el corazón del reproductor rebota al marcarlo y suelta corazoncitos.
+- Sin herramienta MCP nueva: la conversión no tiene herramienta (una IA no lanza trabajos de horas en el teléfono) y
+  la barra y el corazón son solo dibujo. Favorito ya tenía la suya.
+
+# Stone Kotlin 1.8.24
+
+- **Arreglo: tras 1.8.23 las canciones convertidas (`.mmpt2`) no aparecían al cerrar y volver a abrir.** Su lista solo
+  se guardaba al terminar el escaneo completo, y ese escaneo se corta al salir de Stone. Ahora la carpeta del
+  convertidor se revisa aparte, nada más abrir: no espera al escaneo completo, no se corta al salir, va mostrando las
+  canciones mientras las encuentra y guarda el avance cada 20 canciones nuevas. Al volver a abrir salen al instante.
+- Si la carpeta del convertidor no se puede leer, se conserva la lista anterior en vez de quedar vacía.
+- Sin herramienta MCP: cambia cuándo aparecen las canciones, no qué se puede hacer.
+- Pruebas: 191 en `:core` y `:app` y las del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.23
+
+- **Las canciones salen al instante al abrir Stone.** Antes tardaban unos 30 segundos: al abrir, Stone recorría la
+  carpeta del convertidor y abría cada `.mmpt2` para leer su ficha, y no mostraba nada hasta terminar. Ahora muestra
+  enseguida lo último que sabía (el índice guardado) y revisa la carpeta después, sin bloquear la lista.
+- **Revisar la carpeta también es más rápido:** cada carpeta se lee con una sola consulta, y una canción que no cambió
+  (mismo tamaño y fecha) ya no se vuelve a abrir.
+- La primera vez tras actualizar, las `.mmpt2` aparecen cuando termina esa primera revisión; desde entonces, al instante.
+- El índice guarda también el género de cada canción.
+- Sin herramienta MCP: cambia cuánto tarda, no qué se puede hacer.
+- Pruebas: 188 en `:core` y `:app` y las del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.22
+
+- **Nueva selección en la lista.** Al seleccionar canciones en la vista de lista, la esquina de la carátula se curva
+  alrededor del check, con un borde fino, y la fila marcada se vuelve tarjeta. Ya no hay un círculo suelto a la
+  izquierda de cada fila. El check va a la medida de la carátula (16 dp en la normal, 14 dp en la compacta), así que
+  el hueco ocupa más o menos la mitad, como en el diseño. La lista de videos hace lo mismo con su miniatura.
+- Sin herramienta MCP: es solo dibujo.
+- Pruebas: 186 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.21
+
+- **El convertidor es mucho más rápido.** Convertir 198 canciones tardaba un día entero. Había dos causas:
+  - Android congelaba Stone en cuanto salías de la app o se apagaba la pantalla, y la conversión solo avanzaba con
+    Stone abierta. Ahora corre en primer plano, con su notificación «Convirtiendo 3 de 12: canción» y el botón
+    «Detener», y sigue con la pantalla apagada. Al terminar deja el resumen en otra notificación.
+  - El códec GSBI usa todos los núcleos del teléfono y calcula mucho menos para lo mismo. En una canción de 3,5
+    minutos, codificar pasa de 7,7 s a 1,0 s en un procesador de 4 núcleos. El formato no cambia, sigue siendo sin
+    pérdida y Stone lee igual los `.mmpt2` de antes; los nuevos pueden salir un 0,5–2 % más grandes.
+- Sin herramienta MCP para convertir (igual que en la 1.8.20): lo decide la persona en el teléfono.
+- Pruebas: 184 en `:core` y `:app`, 43 del motor de Stone y 77 del códec (`mmpt-core`) sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.20
+
+- **Se acabó el aviso rojo «No se pudo leer la carpeta».** No era la carpeta. Tras escanear, Stone guarda una copia de
+  la biblioteca para Arka en `Descargas/model/gosbi/stone`. Si Android no dejaba escribirla, el escaneo entero se daba
+  por fallido: salía el aviso y había que volver a elegir la carpeta cada vez. Ahora esa copia es opcional y la
+  biblioteca se actualiza igual. Si algún día falla el escaneo de verdad, el aviso ya no pide elegir la carpeta otra vez.
+- **Aviso de música nueva.** Al abrir Stone, el convertidor mira su carpeta de origen (Ajustes › Convertidor). Si
+  encuentra música o videos sin convertir que no había avisado antes, sale una notificación: «N canciones nuevas sin
+  convertir», con sus nombres y el botón «Convertir». Ese botón convierte solo esos archivos, no toda la carpeta.
+  Nada se convierte sin ese toque. Al terminar, las canciones nuevas entran solas en la biblioteca.
+- El escaneo sigue leyendo solo `.mmpt2` y `.mmpt5`. Se corrigió el texto de «Escanear todo el dispositivo», que aún
+  hablaba de «música y vídeos» en general.
+- Sin herramienta MCP para convertir: escribe archivos y gasta batería, así que lo decide la persona en el teléfono.
+- Pruebas: 183 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.19
+
+- **Nuevo check de selección.** Al marcar una canción o un video en la cuadrícula, la esquina de la tarjeta se curva
+  hacia dentro alrededor del check y el borde amarillo sigue esa curva. Ya no hay un arco suelto alrededor del círculo.
+  Sin marcar, la tarjeta tiene sus cuatro esquinas redondas y el círculo vacío en el mismo sitio. Las miniaturas
+  pequeñas de la vista de lista conservan las esquinas redondas, porque el hueco no cabe.
+- Sin herramienta MCP: es solo dibujo.
+- Pruebas: 179 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.18
+
+- **Stone usa solo su propio motor.** Reproduce únicamente `.mmpt2` (audio) y `.mmpt5` (video), con el motor de Stone.
+  Ya no abre MP3, M4A, FLAC ni MP4 para sonar, ni usa los decodificadores del teléfono para reproducir. Un archivo de
+  otro formato muestra «conviértelo primero».
+- **Videos `.mmpt5` con el códec de video propio.** Ajustes › Convertidor convierte los videos MP4, MOV, M4V y 3GP a
+  `.mmpt5`: la imagen se codifica con el códec propio de Stone (GSBV) y el sonido como en `.mmpt2`. La barra avanza
+  dentro de cada video (tarda unos minutos por video) y «Detener» corta el que está en curso. Un MP4 sin imagen sale
+  como `.mmpt2`. Los MP4 que antes salieron solo como `.mmpt2` reciben ahora también su `.mmpt5`.
+- **El motor pinta los videos `.mmpt5`** al compás del sonido, y saca de ellos las miniaturas de la cola y de la barra
+  de avance. La biblioteca lee del `.mmpt5` su título, duración y portada.
+- **Editar etiquetas, portada y letra solo en `.mmpt2`.** Las escribe el motor dentro del `.mmpt2` sin tocar el audio.
+  Los cambios de un video `.mmpt5` se guardan en Stone. Stone ya no escribe etiquetas en MP3, FLAC ni M4A.
+- **Tono de llamada desde un `.mmpt2`:** el motor saca los 30 s elegidos en WAV, que es lo que Android sabe sonar.
+- **El convertidor es lo único que lee otros formatos** (MP3, M4A, AAC, FLAC, OGG, WAV y videos MP4). Para convertir
+  video usa una vez el decodificador del teléfono; para reproducir, nunca.
+- Sin herramienta MCP nueva: editar fichas ya sale por `metadata_update` y `metadata_set_lyrics` (sus descripciones
+  dicen ahora que el archivo solo se escribe en `.mmpt2`). Convertir videos no tiene herramienta: es un trabajo largo
+  que la persona empieza en el teléfono, con carpetas que elige en el selector de Android.
+- Sin verificar en un teléfono real: la conversión de video (decodificador del teléfono), la imagen del video en
+  pantalla y el tono de llamada.
+- Pruebas: 176 en `:core` y `:app` y 43 del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.17
+
+- **Portada, letra y etiquetas dentro del `.mmpt2`.** Al convertir un MP3, M4A, OGG o FLAC, el convertidor guarda su
+  portada, su letra (con o sin tiempos) y su título, artista, álbum, año y género. La biblioteca y el reproductor las
+  muestran.
+- **Las canciones ya convertidas se completan solas.** Al pulsar «Convertir» otra vez en Ajustes › Convertidor, las
+  que ya estaban convertidas reciben la portada y las etiquetas de su original sin volver a convertir el audio
+  (mucho más rápido). El mensaje final dice cuántas se completaron.
+- **Títulos más limpios.** Si el original no trae título, los guiones bajos del nombre pasan a espacios
+  («Let s raise a glass or two (MP3 320K)»).
+- **«No se pudo leer la carpeta» ya no bloquea la biblioteca.** Una carpeta sin permiso se salta y se nombra; tocando
+  el aviso la eliges de nuevo. El resto de la biblioteca se actualiza igual.
+- **Fuera los MP3 que quedaban de versiones anteriores.** La lista guardada y el escaneo del teléfono solo muestran
+  `.mmpt2` y `.mmpt5`.
+- **ANC tiene su propio botón** en la cabecera (y en la barra lateral en horizontal); ya no está en Herramientas
+  rápidas. Sigue avisando de que llegará con audífonos cableados.
+- Sin herramienta MCP nueva: la ficha (título, artista, álbum, género) ya sale por las herramientas de biblioteca; la
+  portada y la letra no salen del teléfono.
+- Pruebas: 183 en `:core` y `:app` y 49 del motor Rust sin fallos; lint sin errores.
+
+# Stone Kotlin 1.8.16
+
+- **La biblioteca solo muestra `.mmpt2` (audio) y `.mmpt5` (video).** Cualquier otro archivo de la carpeta se ignora:
+  Stone ya no busca ni lee MP3, M4A, FLAC u otros formatos en la biblioteca.
+- **`.mpt4` retirado.** Ya no aparece ni se reproduce; es el formato antiguo.
+- **El convertidor sigue en Ajustes › Convertidor.** Es el único lugar que lee MP3, M4A/MP4 de audio, AAC, FLAC, OGG y
+  WAV para convertirlos a `.mmpt2`. Se quitó el canal antiguo de conversión que había dentro de la biblioteca.
+- Pruebas: 179 en `:core` y `:app` sin fallos; lint sin errores.
+
 # Stone Kotlin 1.8.15
 
 - **Reproduce los `.mmpt2`.** Las canciones convertidas aparecen en la biblioteca desde la carpeta de destino del

@@ -1,7 +1,6 @@
 package com.zirakusa.stone.nativeapp.automation.actions
 
 import android.content.Context
-import android.media.MediaMetadataRetriever
 import androidx.core.net.toUri
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTagEditor
@@ -13,6 +12,7 @@ import com.zirakusa.stone.nativeapp.data.library.tags.EditJournal
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsOverrides
 import com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo
 import com.zirakusa.stone.nativeapp.data.library.tags.VideoMetadataEditor
+import com.zirakusa.stone.nativeapp.motor.MotorNative
 import org.json.JSONObject
 import java.io.File
 import java.util.UUID
@@ -105,8 +105,8 @@ internal class MetadataEdits(private val context: Context) {
         ?: song.lyrics.ifEmpty { song.syncedLyrics.map { it.text } }.joinToString("\n")
 
     /**
-     * Saves lyrics in Stone and, when the file allows it (MP3, FLAC, M4A already writable), also
-     * inside the file so they travel with it. Returns the backup id and whether the file got them.
+     * Saves lyrics in Stone and, when the file allows it (a writable `.mmpt2`), also inside the file
+     * so they travel with it. Returns the backup id and whether the file got them.
      */
     fun setLyrics(song: Song, text: String, batch: String): Pair<String, Boolean> {
         val id = UUID.randomUUID().toString().take(12)
@@ -156,16 +156,14 @@ internal class MetadataEdits(private val context: Context) {
     /** Code and message when an audio file cannot be written, else null. */
     private fun writeProblem(song: Song): Pair<String, String>? = when {
         song.isVideo -> null
-        !AudioTagEditor(context).supports(song.uri) -> "UNSUPPORTED_FORMAT" to "'${song.title}' cannot be tagged (MP3, FLAC, M4A only)."
+        !AudioTagEditor(context).supports(song.uri) -> "UNSUPPORTED_FORMAT" to "'${song.title}' cannot be tagged: Stone edits only .mmpt2 files."
         MediaFileIo.needsWriteConsent(context, song.uri) -> "ANDROID_CONSENT" to "Android has not allowed Stone to write '${song.title}' yet."
         else -> null
     }
 
-    private fun embeddedCover(uri: String): ByteArray? {
-        val retriever = MediaMetadataRetriever()
-        return try { retriever.setDataSource(context, uri.toUri()); retriever.embeddedPicture } catch (_: Exception) { null }
-        finally { retriever.release() }
-    }
+    private fun embeddedCover(uri: String): ByteArray? = runCatching {
+        context.contentResolver.openFileDescriptor(uri.toUri(), "r")?.detachFd()?.let(MotorNative::mmpt2Cover)
+    }.getOrNull()
 
     private fun List<Song>.ids() = map { it.id }.toSet()
 

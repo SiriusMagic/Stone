@@ -14,7 +14,8 @@
     <string name="artists">Artistas</string>
     <string name="albums">Álbuns</string>
     <string name="no_results">Nenhuma música encontrada.</string>
-    <string name="scan_failed">Não foi possível ler a pasta. Verifique o acesso ou escolha-a novamente. A biblioteca anterior foi mantida.</string>
+    <string name="scan_failed">Não foi possível atualizar a biblioteca. A anterior foi mantida; tente de novo daqui a pouco.</string>
+    <string name="scan_folder_unreadable">Não foi possível ler %1$s. Toque aqui para escolhê-la de novo; o resto da biblioteca está atualizado.</string>
     <string name="playback_failed">Não foi possível tocar esta música. Verifique o arquivo e o acesso à pasta.</string>
     <string name="playback_connect_failed">Não foi possível conectar ao player. Abra o Stone novamente.</string>
     <string name="play">Tocar</string>
@@ -46,7 +47,6 @@
     <string name="sort_size">Tamanho</string>
     <string name="sort_most_played">Mais ouvidas</string>
     <string name="sort_lyrics">Letras</string>
-    <string name="sort_language">Idioma</string>
     <string name="ascending">Crescente</string>
     <string name="descending">Decrescente</string>
     <plurals name="song_count"><item quantity="one">%1$d música</item><item quantity="many">%1$d músicas</item><item quantity="other">%1$d músicas</item></plurals>
@@ -314,8 +314,7 @@
     <string name="video_metadata_date">Data</string>
     <string name="video_metadata_genre">Gênero</string>
     <string name="video_metadata_frame">Usar quadro atual</string>
-    <string name="video_metadata_native_status">É gravado diretamente no arquivo MP4 sem recomprimir o vídeo.</string>
-    <string name="video_metadata_internal_status">Este formato ou local não permite gravação segura; será salvo no Stone.</string>
+    <string name="video_metadata_internal_status">As alterações de um vídeo .mmpt5 ficam salvas no Stone, sem reescrever o arquivo.</string>
     <string name="video_metadata_saved_native">Metadados gravados no arquivo e salvos no Stone.</string>
     <string name="video_metadata_saved_internal">Metadados salvos no Stone; o arquivo original não foi modificado.</string>
     <string name="video_metadata_native_failed">Não foi possível modificar o arquivo. As alterações foram salvas no Stone.</string>
@@ -326,7 +325,7 @@
     <string name="video_metadata_image_failed">Não foi possível salvar a imagem</string>
     <string name="video_metadata_save_failed">Não foi possível salvar os metadados</string>
     <string name="device_scan">Escanear todo o aparelho</string>
-    <string name="device_scan_subtitle">Busca músicas e vídeos em todo o telefone, como qualquer player.</string>
+    <string name="device_scan_subtitle">Busca seus .mmpt2 e .mmpt5 no índice do Android. Se não aparecerem, escolha a pasta deles.</string>
     <string name="device_scan_hint">O Stone usa o índice de mídia do Android: é rápido e não abre cada arquivo. As pastas escolhidas manualmente continuam funcionando.</string>
     <string name="auto_rescan">Escanear automaticamente</string>
     <string name="auto_rescan_subtitle">Atualiza a biblioteca ao abrir o Stone (no máximo a cada 15 minutos).</string>
@@ -335,12 +334,13 @@
     <string name="device_scan_grant">Conceder permissão</string>
     <string name="device_scan_open_settings">Abrir configurações do app</string>
     <string name="tags_saved_in_file">Tags salvas no arquivo original.</string>
-    <string name="tags_format_unsupported">Este formato ainda não permite editar tags (compatíveis: MP3, FLAC, M4A).</string>
+    <string name="tags_format_unsupported">Só os arquivos .mmpt2 podem ter tags editadas. Converte este arquivo primeiro.</string>
     <string name="audio_mode_sleepy">Dorminhoco</string>
     <string name="audio_mode_sleepy_info" formatted="false">Para ouvir na cama sem incomodar: o volume máximo fica em 10&#160;% e até o nível mais baixo soa suave. Economiza bateria.</string>
     <string name="audio_mode_sports">Esportes</string>
     <string name="audio_mode_sports_info" formatted="false">Para se concentrar em movimento: boa qualidade e reprodução estável. Pensado para cancelamento de ruído.</string>
     <string name="anc_coming_soon">O cancelamento de ruído chega com fones com fio. Ainda não está disponível.</string>
+    <string name="anc">Cancelamento de ruído (ANC)</string>
     <plurals name="folder_count"><item quantity="one">%1$d pasta</item><item quantity="many">%1$d pastas</item><item quantity="other">%1$d pastas</item></plurals>
     <string name="video_rotate">Girar tela</string>
     <string name="video_rewind_10">Voltar 10 s</string>
@@ -481,7 +481,7 @@
     <string name="lyrics_follow">Seguir a música</string>
     <string name="lyrics_file_saved">Letra salva também dentro do arquivo: ela vai junto com a música ao compartilhar.</string>
     <string name="lyrics_file_failed">Letra salva no Stone, mas não no arquivo: %1$s</string>
-    <string name="lyrics_file_unsupported">Letra salva no Stone. Este formato não aceita letra dentro do arquivo (MP3, FLAC e M4A aceitam).</string>
+    <string name="lyrics_file_unsupported">Letra salva no Stone. Só os .mmpt2 guardam a letra dentro do arquivo.</string>
     <string name="settings_section_audio">Áudio</string>
     <string name="settings_section_video">Vídeo</string>
     <string name="settings_section_notifications">Notificações</string>
@@ -559,51 +559,9 @@
 
     <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Pasta de destino</string>
-    <string name="motor_channel">Conversão para o motor</string>
-    <string name="motor_converting_count">Música %1$d de %2$d</string>
-    <string name="motor_compressing_count">Comprimindo %1$d de %2$d</string>
-    <string name="motor_pause">Pausar</string>
-    <string name="motor_indexing">Indexando…</string>
-    <string name="motor_pick_folder">Escolher pasta de destino</string>
-    <string name="motor_status_working">Convertendo %1$d de %2$d · %3$d %%</string>
-    <string name="motor_status_compressing">Comprimindo %1$d de %2$d · %3$d %%</string>
-    <string name="motor_status_stalled">Sem avanço há %1$d s: pode ser uma música muito longa. Se continuar assim, pause e continue.</string>
-    <string name="motor_status_paused">Conversão em pausa</string>
-    <string name="motor_status_failed">A conversão parou</string>
-    <string name="motor_status_problems">Com problemas: %1$d</string>
-    <string name="motor_status_now">Agora: %1$s</string>
-    <string name="motor_retry">Tentar de novo</string>
-    <string name="motor_resume">Continuar</string>
-    <string name="motor_hide">Ocultar</string>
-    <string name="motor_problems_title">Músicas com problemas</string>
-    <string name="motor_error_reason">Motivo: %1$s</string>
-    <string name="motor_error_unknown">Motivo desconhecido</string>
-    <string name="motor_status_empty">Nada para converter</string>
-    <string name="motor_empty_no_music">Ainda não há músicas na biblioteca. Analise uma pasta ou o dispositivo e tente de novo.</string>
-    <plurals name="motor_empty_unsupported">
-        <item quantity="one">%1$d arquivos num formato que o motor ainda não lê (%2$s).</item>
-        <item quantity="other">%1$d arquivos num formato que o motor ainda não lê (%2$s).</item>
-        <item quantity="many">%1$d arquivos num formato que o motor ainda não lê (%2$s).</item>
-    </plurals>
-    <plurals name="motor_empty_unreadable">
-        <item quantity="one">Nenhuma das %1$d músicas pôde ser aberta: verifique a permissão de música.</item>
-        <item quantity="other">Nenhuma das %1$d músicas pôde ser aberta: verifique a permissão de música.</item>
-        <item quantity="many">Nenhuma das %1$d músicas pôde ser aberta: verifique a permissão de música.</item>
-    </plurals>
-    <string name="motor_error_start">O Android não deixou a conversão começar. Abra o Stone e toque em «Tentar de novo».</string>
-    <string-array name="motor_phrases">
-        <item>Afinando as cordas…</item>
-        <item>Passando o disco pelo motor…</item>
-        <item>Contando colcheias…</item>
-        <item>Tirando o pó dos vinis…</item>
-        <item>Acordando o baixista…</item>
-        <item>Organizando as partituras…</item>
-        <item>Aquecendo os alto-falantes…</item>
-        <item>Polindo cada nota…</item>
-    </string-array>
-    <string name="conv_menu">Conversor de áudio</string>
-    <string name="conv_hint">Converte a tua música para o formato próprio do Stone, .mmpt2. Escolhe a pasta de origem e a de destino; os originais não são tocados nem recomprimidos.</string>
-    <string name="conv_formats">Aceita MP3, M4A/MP4 (áudio), AAC, FLAC, OGG e WAV.</string>
+    <string name="conv_menu">Conversor</string>
+    <string name="conv_hint">Converte a tua música para .mmpt2 e os teus vídeos para .mmpt5, os formatos próprios do Stone: ele só reproduz esses. Escolhe a pasta de origem e a de destino; os originais não são tocados.</string>
+    <string name="conv_formats">Aceita MP3, M4A, AAC, FLAC, OGG e WAV (para .mmpt2) e vídeos MP4, MOV, M4V e 3GP (para .mmpt5, com o codec de vídeo próprio do Stone; alguns minutos por vídeo).</string>
     <string name="conv_source">Pasta de origem</string>
     <string name="conv_destination">Pasta de destino</string>
     <string name="conv_no_folder">Não escolhida</string>
@@ -611,11 +569,20 @@
     <string name="conv_change">Alterar</string>
     <string name="conv_start">Iniciar conversão</string>
     <string name="conv_stop">Parar</string>
+    <string name="conv_slow">Converter sem pressa</string>
+    <string name="conv_slow_hint">Uma música de cada vez, com pausas: o telefone fica mais fresco e os outros apps fluidos. Demora mais.</string>
     <string name="conv_same_folder">A origem e o destino não podem ser a mesma pasta.</string>
     <string name="conv_progress">A converter %1$d de %2$d: %3$s</string>
     <string name="conv_done">Pronto: %1$d convertidos, %2$d já existiam, %3$d com erro.</string>
+    <plurals name="conv_completed"><item quantity="one">%1$d música já convertida recebeu capa e etiquetas do original.</item><item quantity="many">%1$d músicas já convertidas receberam capa e etiquetas do original.</item><item quantity="other">%1$d músicas já convertidas receberam capa e etiquetas do original.</item></plurals>
     <string name="conv_stopped">Parado: %1$d convertidos, %2$d já existiam, %3$d com erro. O resto pode ser retomado.</string>
-    <string name="conv_empty">Não há áudio num formato suportado na pasta de origem.</string>
+    <string name="conv_empty">Não há áudio nem vídeo num formato suportado na pasta de origem.</string>
     <string name="conv_no_engine">O motor do Stone não está disponível neste telefone.</string>
     <string name="conv_no_access">O Stone não consegue ler a pasta de origem nem escrever na de destino.</string>
+    <string name="new_music_channel">Música nova para converter</string>
+    <string name="new_music_text">Convertê-la para .mmpt2 / .mmpt5? Só esta música é convertida, não a pasta inteira.</string>
+    <string name="new_music_convert">Converter</string>
+    <string name="new_music_busy">O conversor já está trabalhando. Veja Ajustes › Conversor.</string>
+    <plurals name="new_music_title"><item quantity="one">%1$d música nova sem converter</item><item quantity="many">%1$d músicas novas sem converter</item><item quantity="other">%1$d músicas novas sem converter</item></plurals>
+    <plurals name="new_music_converting"><item quantity="one">Convertendo %1$d arquivo novo…</item><item quantity="many">Convertendo %1$d arquivos novos…</item><item quantity="other">Convertendo %1$d arquivos novos…</item></plurals>
 </resources>

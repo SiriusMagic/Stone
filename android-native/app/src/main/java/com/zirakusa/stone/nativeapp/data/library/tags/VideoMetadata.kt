@@ -3,10 +3,10 @@ package com.zirakusa.stone.nativeapp.data.library.tags
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
-import android.media.MediaMetadataRetriever
 import android.net.Uri
 import androidx.core.net.toUri
 import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
 import com.zirakusa.stone.nativeapp.data.persistence.StoneDatabase
 import org.json.JSONObject
 import java.io.File
@@ -14,20 +14,14 @@ import java.io.FileOutputStream
 import java.security.MessageDigest
 import java.util.Locale
 
+/** Contenedor de un video de la biblioteca: Stone solo reproduce `.mmpt5`. */
 enum class VideoContainer(val extension: String) {
-    MP4("mp4"), M4V("m4v"), MOV("mov"), MKV("mkv"), WEBM("webm"), OTHER("");
+    MMPT5("mmpt5"), OTHER("");
 
     companion object {
-        fun fromUri(value: String): VideoContainer = when (
-            value.substringBefore('?').substringAfterLast('.', "").lowercase(Locale.ROOT)
-        ) {
-            "mp4" -> MP4
-            "m4v" -> M4V
-            "mov" -> MOV
-            "mkv" -> MKV
-            "webm" -> WEBM
-            else -> OTHER
-        }
+        fun fromUri(value: String): VideoContainer =
+            if (Uri.decode(value).substringBefore('?').substringAfterLast('.', "").lowercase(Locale.ROOT) == "mmpt5") MMPT5
+            else OTHER
     }
 }
 
@@ -174,10 +168,8 @@ class VideoArtworkStore(context: Context) {
 }
 
 /**
- * Metadata facade used by the editor. Android exposes reliable metadata reading for all
- * common containers, but it does not expose a general metadata writer. MP4/M4V files are
- * edited in place by the no-reencode streaming writer (local files and SAF documents);
- * everything else is kept safely in Stone's database.
+ * Ficha de un video para el editor: lo que trae el `.mmpt5` (leído por el motor) y, encima, lo que la persona
+ * cambió, guardado en la base de datos de Stone. El archivo no se reescribe.
  */
 class VideoMetadataEditor(private val context: Context) {
     private val store = VideoMetadataStore(context)
@@ -200,31 +192,15 @@ class VideoMetadataEditor(private val context: Context) {
             ),
             container = VideoContainer.fromUri(value),
             nativeRead = native.read,
-            nativeWriteAvailable = Mp4MetadataWriter.canWrite(context, value),
+            nativeWriteAvailable = false,
             nativeFileWritten = stored?.nativeFileWritten == true,
         )
     }
 
     fun save(value: String, draft: VideoMetadataDraft): VideoMetadataSaveResult {
-        val nativeAvailable = Mp4MetadataWriter.canWrite(context, value)
-        var nativeWritten = false
-        var nativeFailure: String? = null
-        if (nativeAvailable) {
-            try {
-                val cover = if (draft.thumbnailChanged && draft.thumbnailUri.isNotBlank()) {
-                    context.contentResolver.openInputStream(draft.thumbnailUri.toUri())?.use { it.readBytes() }
-                } else null
-                Mp4MetadataWriter.writeAndRescan(context, value, draft, cover,
-                    removeCover = draft.thumbnailChanged && draft.thumbnailUri.isBlank())
-                nativeWritten = true
-            } catch (error: Exception) {
-                nativeFailure = error.message ?: "No se pudo escribir el archivo"
-            }
-        }
-        // Always keep a copy in the app database. This also preserves description and
-        // thumbnail choices for MKV/WebM/providers that cannot be edited in place.
-        store.save(value, draft, nativeWritten)
-        return VideoMetadataSaveResult(nativeWritten, nativeFailureMessage = nativeFailure)
+        // La ficha del `.mmpt5` aún no se reescribe: los cambios se guardan en Stone (sin tocar el archivo).
+        store.save(value, draft, nativeFileWritten = false)
+        return VideoMetadataSaveResult(false, nativeFailureMessage = null)
     }
 
     fun saveImageFromGallery(value: String, imageUri: Uri): String =
@@ -243,41 +219,10 @@ class VideoMetadataEditor(private val context: Context) {
         val keywords: String = "",
     )
 
+    /** Lo que el `.mmpt5` guarda en su ficha (HEAD y TAGS), leído por el motor. */
     private fun readNative(value: String): NativeFields {
-        val isoMedia = VideoContainer.fromUri(value) in setOf(VideoContainer.MP4, VideoContainer.M4V, VideoContainer.MOV)
-        val tags = if (isoMedia) Mp4MetadataWriter.readTags(context, value) else emptyMap()
-        val base = readRetriever(value)
-        if (tags.isEmpty()) return base
-        return base.copy(
-            title = tags["©nam"] ?: base.title,
-            author = tags["©ART"] ?: base.author,
-            date = tags["©day"] ?: base.date,
-            genre = tags["©gen"] ?: base.genre,
-            description = tags["desc"] ?: tags["©cmt"].orEmpty(),
-            album = tags["©alb"].orEmpty(),
-            keywords = tags["keyw"].orEmpty(),
-        )
-    }
-
-    private fun readRetriever(value: String): NativeFields {
-        val retriever = MediaMetadataRetriever()
-        return try {
-            retriever.setDataSource(context, value.toUri())
-            fun text(key: Int): String = retriever.extractMetadata(key).orEmpty()
-            NativeFields(
-                read = true,
-                title = text(MediaMetadataRetriever.METADATA_KEY_TITLE),
-                author = text(MediaMetadataRetriever.METADATA_KEY_AUTHOR).ifBlank {
-                    text(MediaMetadataRetriever.METADATA_KEY_ARTIST)
-                },
-                date = text(MediaMetadataRetriever.METADATA_KEY_DATE),
-                genre = text(MediaMetadataRetriever.METADATA_KEY_GENRE),
-                album = text(MediaMetadataRetriever.METADATA_KEY_ALBUM),
-            )
-        } catch (_: RuntimeException) {
-            NativeFields()
-        } finally {
-            retriever.release()
-        }
+        val info = Mmpt2Songs(context).info(value.toUri()) ?: return NativeFields()
+        return NativeFields(read = true, title = info.title, author = info.artist, album = info.album,
+            genre = info.genre, date = if (info.year > 0) info.year.toString() else "")
     }
 }

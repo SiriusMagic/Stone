@@ -71,8 +71,8 @@ internal object StoneMetadataActions {
             }
         },
         StoneAction("metadata.update", "Edit a song OR video: title, artist, album, genre, cover from an external URL; " +
-            "videos also description, date, keywords. Audio is written into the file (MP3, FLAC, M4A), MP4 videos too; " +
-            "other videos keep the change in Stone. Omitted fields keep their value. Backed up: metadata_undo reverts it.",
+            "videos also description, date, keywords. Songs (.mmpt2) are written into the file; " +
+            ".mmpt5 videos keep the change in Stone. Omitted fields keep their value. Backed up: metadata_undo reverts it.",
             ActionRisk.PERSISTENT, listOf(ActionParam("songId", "string", "Id returned by library_search.", true)) + editParams) { args ->
             val change = JSONObject(args.toString()).apply { remove("dryRun") }
             val item = BatchItem(args.getString("songId"), song(args.getString("songId")), change)
@@ -92,7 +92,7 @@ internal object StoneMetadataActions {
             updateItems("metadata_update_many", MetadataBatch.items(args.getString("changes"), editFields), args)
         },
         StoneAction("metadata.set_lyrics", "Save (or delete with empty text) the lyrics of a song or video in Stone and, " +
-            "for MP3/FLAC/M4A that Android lets Stone write, inside the file too (embeddedInFile), so they travel when shared. " +
+            "for .mmpt2 songs that Android lets Stone write, inside the file too (embeddedInFile), so they travel when shared. " +
             "Plain text or LRC with [mm:ss.xx] timestamps for synced lyrics. Backed up: metadata_undo reverts both.",
             ActionRisk.PERSISTENT, listOf(
                 ActionParam("songId", "string", "Id returned by library_search.", true),

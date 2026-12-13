@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.compose.foundation.BorderStroke
+import com.zirakusa.stone.nativeapp.ui.components.BurstHeartButton
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -73,10 +74,8 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                     Text(state.artist, Modifier.padding(top = 2.dp, bottom = 4.dp).testTag("compact-player-artist"), color = StonePalette.Secondary,
                         style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
-                IconToggleButton(state.favorite, { actions.favorite() }, Modifier.align(Alignment.TopStart), enabled = state.ready) {
-                    Icon(if (state.favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                        stringResource(R.string.favorite), tint = if (state.favorite) StonePalette.Yellow else StonePalette.Secondary)
-                }
+                BurstHeartButton(state.favorite, { actions.favorite() }, stringResource(R.string.favorite),
+                    Modifier.align(Alignment.TopStart), enabled = state.ready, inactiveColor = StonePalette.Secondary)
                 IconButton(onClick = actions.options, Modifier.align(Alignment.TopEnd)) {
                     Icon(Icons.Default.MoreVert, stringResource(R.string.more_options))
                 }

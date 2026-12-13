@@ -1,13 +1,12 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.foundation.Image
+import com.zirakusa.stone.nativeapp.ui.components.BurstHeartButton
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.SkipNext
@@ -143,17 +142,8 @@ import com.zirakusa.stone.nativeapp.feature.player.duration
     Column(Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 4.dp)) {
         if (controlsVisible) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                IconToggleButton(
-                    checked = active && state.favorite,
-                    onCheckedChange = { if (active) playback.toggleFavorite() },
-                    enabled = active,
-                ) {
-                    Icon(
-                        if (active && state.favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                        stringResource(R.string.favorite),
-                        tint = if (active && state.favorite) StonePalette.Yellow else StonePalette.Secondary,
-                    )
-                }
+                BurstHeartButton(active && state.favorite, { if (active) playback.toggleFavorite() },
+                    stringResource(R.string.favorite), enabled = active, inactiveColor = StonePalette.Secondary)
                 IconButton(onClick = onOptions, enabled = active) {
                     Icon(Icons.Default.MoreVert, stringResource(R.string.more_options))
                 }

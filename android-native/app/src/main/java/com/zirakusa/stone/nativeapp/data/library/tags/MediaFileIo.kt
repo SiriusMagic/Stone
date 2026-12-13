@@ -16,15 +16,10 @@ import android.provider.OpenableColumns
 import androidx.core.net.toUri
 import java.io.File
 import java.io.FileInputStream
-import java.io.FileOutputStream
 import java.io.RandomAccessFile
-import java.nio.ByteBuffer
 import java.nio.channels.FileChannel
 
-/**
- * Shared file access for the tag editors. Every edit changes the ORIGINAL file and then asks
- * Android to re-index it, so other players show the new title/artist/cover too.
- */
+/** Acceso a archivos para el editor de etiquetas (`.mmpt2`): permisos de Android, nombre, ruta y reescritura. */
 object MediaFileIo {
     /** MediaStore files (found by "scan whole device") need the user's consent on Android 11+. */
     fun needsWriteConsent(context: Context, value: String): Boolean {
@@ -76,50 +71,18 @@ object MediaFileIo {
         }
     }
 
-    fun readHead(context: Context, uri: Uri, length: Int): ByteArray = open(context, uri).use { input ->
-        val size = minOf(length.toLong(), input.channel.size()).toInt()
-        val buffer = ByteBuffer.allocate(size)
-        while (buffer.hasRemaining() && input.channel.read(buffer, buffer.position().toLong()) > 0) Unit
-        buffer.array().copyOf(buffer.position())
-    }
-
-    fun size(context: Context, uri: Uri): Long = open(context, uri).use { it.channel.size() }
-
     /**
-     * Replaces the first [oldHeadSize] bytes with [newHead]. Same size: written in place.
-     * Different size: the file is rebuilt in a temporary copy (media bytes streamed, never
-     * decoded) and then copied over the original.
+     * Sustituye el contenido de [uri] por el de [replacement] (ya escrito entero aparte), en el sitio: el archivo
+     * conserva su nombre, su carpeta y su dirección.
      */
-    fun replaceHead(context: Context, uri: Uri, oldHeadSize: Long, newHead: ByteArray) {
-        if (newHead.size.toLong() == oldHeadSize) {
-            openWritable(context, uri).use { output ->
-                val buffer = ByteBuffer.wrap(newHead)
-                while (buffer.hasRemaining()) output.write(buffer, buffer.position().toLong())
-                output.force(true)
-            }
-            return
-        }
-        val temporary = File.createTempFile(".stone-tags-", ".tmp", context.cacheDir)
-        try {
-            val expected = open(context, uri).use { input ->
-                val rest = input.channel.size() - oldHeadSize
-                require(rest >= 0) { "Archivo incompleto" }
-                FileOutputStream(temporary).use { output ->
-                    output.write(newHead)
-                    copy(input.channel, oldHeadSize, rest, output.channel)
-                    output.fd.sync()
-                }
-                newHead.size + rest
-            }
-            check(temporary.length() == expected) { "La copia temporal está incompleta" }
-            openWritable(context, uri).use { output ->
-                output.position(0)
-                FileInputStream(temporary).use { copy(it.channel, 0, expected, output) }
-                output.truncate(expected)
-                output.force(true)
-            }
-        } finally {
-            temporary.delete()
+    fun replaceWith(context: Context, uri: Uri, replacement: File) {
+        val expected = replacement.length()
+        check(expected > 0) { "La copia temporal está vacía" }
+        openWritable(context, uri).use { output ->
+            output.position(0)
+            FileInputStream(replacement).use { copy(it.channel, 0, expected, output) }
+            output.truncate(expected)
+            output.force(true)
         }
     }
 

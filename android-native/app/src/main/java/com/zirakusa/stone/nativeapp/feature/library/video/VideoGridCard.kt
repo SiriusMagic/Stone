@@ -2,16 +2,15 @@
 
 package com.zirakusa.stone.nativeapp.feature.library.video
 
-import com.zirakusa.stone.nativeapp.feature.library.components.SelectionCheck
+import com.zirakusa.stone.nativeapp.feature.library.components.HugSize
+import com.zirakusa.stone.nativeapp.feature.library.components.SelectableCard
+import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHug
 import androidx.core.net.toUri
 import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.Icon
@@ -21,7 +20,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -38,8 +36,6 @@ import com.zirakusa.stone.nativeapp.ui.components.StoneGlyph
 import com.zirakusa.stone.nativeapp.ui.components.StoneIcon
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.feature.library.components.EditTagsButton
-
-private val VideoShape = RoundedCornerShape(16.dp)
 
 @Composable
 private fun rememberVideoFrame(song: Song): ArtworkLoader.VideoFrame {
@@ -83,13 +79,12 @@ private fun qualityLabel(frame: ArtworkLoader.VideoFrame): String? {
 @Composable
 internal fun VideoThumbnail(song: Song, selected: Boolean, modifier: Modifier = Modifier,
     showPlay: Boolean = true, onOptions: (() -> Unit)? = null, fill: Boolean = false,
-    checked: Boolean? = null) {
+    checked: Boolean? = null, listHug: HugSize? = null) {
     val frame = rememberVideoFrame(song)
-    Box(modifier.clip(VideoShape).background(Color(0xFF17161D)).border(
-        if (selected) 2.dp else 0.dp,
-        if (selected) StonePalette.Yellow else Color.Transparent,
-        VideoShape
-    )) {
+    // En la lista, check a la medida de la miniatura y borde fino; al marcarse redondea menos para que el hueco quepa.
+    SelectableCard(checked, if (listHug != null && checked == true) 10.dp else 16.dp, selected, modifier,
+        background = Color(0xFF17161D), hug = listHug ?: SelectionHug.Card,
+        edgeWidth = if (listHug != null) 1.2.dp else 2.dp) {
         frame.bitmap?.let { bitmap ->
             Image(
                 bitmap.asImageBitmap(),
@@ -117,8 +112,7 @@ internal fun VideoThumbnail(song: Song, selected: Boolean, modifier: Modifier = 
                 Icon(Icons.Default.MoreVert, stringResource(R.string.more_options), tint = Color.White)
             }
         }
-        if (checked != null) SelectionCheck(checked, Modifier.align(Alignment.TopStart).padding(8.dp))
-        else qualityLabel(frame)?.let { quality ->
+        if (checked == null) qualityLabel(frame)?.let { quality ->
             Surface(
                 Modifier.align(Alignment.TopStart).padding(7.dp),
                 shape = RoundedCornerShape(6.dp),
@@ -185,7 +179,8 @@ fun VideoListRow(song: Song, selected: Boolean = false, play: () -> Unit,
             modifier = Modifier.width(if (dense) 84.dp else 132.dp).aspectRatio(16f / 9f),
             showPlay = !dense,
             onOptions = null,
-            checked = checked
+            checked = checked,
+            listHug = if (dense) SelectionHug.ListCompact else SelectionHug.Row
         )
         Column(Modifier.weight(1f).padding(start = 12.dp)) {
             Text(
