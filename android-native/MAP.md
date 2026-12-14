@@ -9,7 +9,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/automation/actions
 - `AutomationHost.kt` (71) What the running app offers to automation.
 - `MetadataBatch.kt` (127) One item of a batch:
-- `MetadataEdits.kt` (175) Tag, lyrics and cover edits made by agents.
+- `MetadataEdits.kt` (177) Tag, lyrics and cover edits made by agents.
 - `StoneAction.kt` (85) How dangerous an action is;
 - `StoneActions.kt` (179) Catalogue of Stone actions, grouped by domain:
 - `StoneAgentActions.kt` (41) Tools that help agents help themselves:
@@ -19,8 +19,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneJobs.kt` (127) Background batches for agents.
 - `StoneLibraryEditActions.kt` (161) Bulk tools:
 - `StoneLookActions.kt` (100) Appearance and settings actions:
-- `StoneMediaActions.kt` (218) Queue, equalizer, video and library-view actions (added in 1.6.7).
-- `StoneMetadataActions.kt` (143) Tags, lyrics and covers of songs and videos:
+- `StoneMediaActions.kt` (220) Queue, equalizer, video and library-view actions (added in 1.6.7).
+- `StoneMetadataActions.kt` (144) Tags, lyrics and covers of songs and videos:
 - `StoneSettingsActions.kt` (118) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
 

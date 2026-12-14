@@ -14,6 +14,13 @@
 - Las playlists automáticas vacías (favoritas, recientes, más reproducidas, con letras) dicen cómo se llenan; «Agregar
   canciones» avisa cuando ya no quedan canciones por agregar.
 
+# Stone Kotlin 1.8.30
+
+- **MCP: idioma.** `metadata_get` devuelve el idioma de la canción y `metadata_update` lo edita (`language`: spa, eng,
+  Español…; vacío lo quita). `library_sort` acepta `by=language`.
+- **MCP: `playlist_play` con `shuffle`** para reproducir una lista en orden aleatorio.
+- Arka entiende «ordena por idioma», «cambia el idioma de esta canción a spa» y «pon la lista X en aleatorio».
+
 # Stone Kotlin 1.8.29
 
 - **Crear una playlist, como en la referencia.** «Nueva playlist» abre una pantalla «Editar» con la portada (puedes

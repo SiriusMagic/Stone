@@ -32,7 +32,7 @@ internal object StoneMediaActions {
         "jazz" to ("Jazz" to listOf(3, 3, 2, 0, -1, -1, 0, 2, 3, 4)),
         "classical" to ("Clásico" to listOf(0, 1, -2, 0, -1, 0, 2, -2, -2, 3)),
         "latin" to ("Latín" to listOf(1, 3, 2, 0, 0, -1, 0, -1, 0, 3)))
-    private val sortKeys = listOf("title", "artist", "album", "duration", "size", "mostplayed", "lyrics")
+    private val sortKeys = listOf("title", "artist", "album", "duration", "size", "mostplayed", "lyrics", "language")
     private val repeatModes = listOf("off", "one", "all")
 
     private fun equalizer(): JSONObject {
@@ -204,14 +204,16 @@ internal object StoneMediaActions {
             targets.forEach { host().removeFromPlaylist(playlist.id, it) }
             ok("${targets.size} song(s) removed from '${playlist.name}'")
         },
-        StoneAction("playlist.play", "Play a playlist from its first song.", ActionRisk.REVERSIBLE,
-            listOf(ActionParam("playlistId", "string", "Id from playlist_list.", true))) { args ->
+        StoneAction("playlist.play", "Play a playlist from its first song, or shuffled (the «Aleatorio» button).", ActionRisk.REVERSIBLE, listOf(
+            ActionParam("playlistId", "string", "Id from playlist_list.", true),
+            ActionParam("shuffle", "boolean", "true plays it in random order."))) { args ->
             val playlist = host().playlists.firstOrNull { it.id == args.getString("playlistId") }
                 ?: throw ActionException("No playlist with that id. Use playlist_list.")
             val byId = host().songs.associateBy { it.id }
             val tracks = playlist.songIds.mapNotNull { byId[it] }
             if (tracks.isEmpty()) throw ActionException("That playlist is empty.")
-            host().play(tracks.first(), tracks); ok("Playing '${playlist.name}'")
+            val order = if (args.optBoolean("shuffle")) tracks.shuffled() else tracks
+            host().play(order.first(), order); ok("Playing '${playlist.name}'" + if (args.optBoolean("shuffle")) " (shuffled)" else "")
         },
     )
 }
