@@ -15,6 +15,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.ui.components.StoneFieldError
 import com.zirakusa.stone.nativeapp.ui.theme.StoneLook
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
@@ -28,7 +29,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     var saturation by remember(color) { mutableFloatStateOf(hsv[1]) }
     var value by remember(color) { mutableFloatStateOf(hsv[2]) }
     var hexText by remember(color) { mutableStateOf(StoneLook.hex(color)) }
-    var hexError by remember { mutableStateOf(false) }
+    var hexError by remember(color) { mutableStateOf(false) }
     fun emit() = onChange(Color(android.graphics.Color.HSVToColor(floatArrayOf(hue, saturation, value))))
 
     Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically,
@@ -43,6 +44,8 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             label = { Text(stringResource(R.string.custom_hex)) },
             textStyle = LocalTextStyle.current.copy(fontFamily = FontFamily.Monospace))
     }
+    // Why the field is red, right under it (the colour keeps the last valid value meanwhile).
+    StoneFieldError(if (hexError) stringResource(R.string.state_hex_invalid) else null, Modifier.padding(start = 68.dp))
     HueSlider(R.string.custom_hue, hue, 0f..360f, { hue = it; emit() })
     HueSlider(R.string.custom_saturation, saturation, 0f..1f, { saturation = it; emit() })
     HueSlider(R.string.custom_brightness, value, .25f..1f, { value = it; emit() })

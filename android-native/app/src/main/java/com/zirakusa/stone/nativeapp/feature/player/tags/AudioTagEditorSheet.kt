@@ -108,6 +108,7 @@ import java.io.ByteArrayOutputStream
                         runCatching { com.zirakusa.stone.nativeapp.data.library.artwork.CoverDownloader.download(pick.coverUrl) }.getOrNull()
                     }
                     if (cover != null) { tags = tags.copy(cover = cover, removeCover = false); preview = BitmapFactory.decodeByteArray(cover, 0, cover.size) }
+                    else error = stoneResources.getString(R.string.state_cover_download_failed)
                 }
             })
         error?.let { Text(it, color = MaterialTheme.colorScheme.error, modifier = Modifier.padding(top = 12.dp)) }

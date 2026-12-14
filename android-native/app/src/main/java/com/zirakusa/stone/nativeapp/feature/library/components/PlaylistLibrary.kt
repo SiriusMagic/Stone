@@ -11,6 +11,7 @@ import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.material3.Text
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.QueueMusic
 import androidx.compose.material.icons.filled.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -95,6 +96,12 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
             items(currentTracks, key = { it.id }) { song ->
                 LibrarySongRow(song, song.id == currentId, canPlay, compact = compact) { onPlay(song, currentTracks) }
             }
+            // An automatic list with nothing yet: say how it fills up.
+            if (currentTracks.isEmpty()) item {
+                StoneEmptyState(smartPlaylistIcon(collection)?.first ?: Icons.AutoMirrored.Filled.QueueMusic,
+                    stringResource(R.string.state_smart_empty_title),
+                    stringResource(smartListMessage(collection)))
+            }
         }
     }
     if (createVisible) PlaylistEditor(onClose = { createVisible = false }) { name, cover ->
@@ -129,4 +136,12 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
             }
         )
     }
+}
+
+/** How each automatic list fills up, for its empty state. */
+@androidx.annotation.StringRes private fun smartListMessage(key: String): Int = when (key) {
+    "favorites" -> R.string.state_favorites_message
+    "recent" -> R.string.state_recent_message
+    "most" -> R.string.state_most_message
+    else -> R.string.state_lyrics_message
 }

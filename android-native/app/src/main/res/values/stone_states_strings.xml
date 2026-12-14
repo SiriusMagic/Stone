@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Estados y errores» de Stone (ui/components/StoneStates.kt): copia adaptada de familia › States.kt. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="es">
+    <string name="state_error_title">Algo salió mal</string>
+    <string name="state_error_message">No se pudo completar. Puedes volver o intentarlo otra vez.</string>
+    <string name="state_retry">Reintentar</string>
+    <string name="state_back">Volver</string>
+    <string name="state_offline">Sin conexión. Lo que necesite internet se hará al volver.</string>
+    <string name="state_loading">Cargando</string>
+    <string name="state_songs_message">Elige la carpeta donde guardas tu música y Stone la mostrará aquí.</string>
+    <string name="state_songs_action">Elegir carpeta con música</string>
+    <string name="state_videos_message">Elige la carpeta donde guardas tus videos y aparecerán aquí.</string>
+    <string name="state_videos_action">Elegir carpeta con videos</string>
+    <string name="state_search_message">Prueba con otras palabras o borra la búsqueda.</string>
+    <string name="state_smart_empty_title">Todavía no hay canciones aquí</string>
+    <string name="state_favorites_message">Toca el corazón de una canción y aparecerá aquí.</string>
+    <string name="state_recent_message">Las canciones que escuches aparecerán aquí.</string>
+    <string name="state_most_message">Escucha música y aquí verás lo que más suena.</string>
+    <string name="state_lyrics_message">Las canciones con letra guardada aparecerán aquí.</string>
+    <string name="state_picker_empty_title">No quedan canciones por agregar</string>
+    <string name="state_picker_empty_message">Todas tus canciones ya están en esta playlist.</string>
+    <string name="state_playlist_name_required">Escribe un nombre para la playlist.</string>
+    <string name="state_video_date_invalid">Usa AAAA, AAAA-MM o AAAA-MM-DD con una fecha que exista.</string>
+    <string name="state_hex_invalid">Usa el formato #RRGGBB, por ejemplo #C5A65C.</string>
+    <string name="state_cover_download_failed">No se pudo descargar la portada. Revisa internet o elige una de tu galería.</string>
+</resources>

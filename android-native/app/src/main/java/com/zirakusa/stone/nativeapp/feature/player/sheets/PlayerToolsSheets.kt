@@ -36,11 +36,13 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.data.library.FieldRules
 import com.zirakusa.stone.nativeapp.data.library.user.SongActions
 import com.zirakusa.stone.nativeapp.data.library.user.StonePlaylist
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
 import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
+import com.zirakusa.stone.nativeapp.ui.components.StoneFieldError
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -356,6 +358,7 @@ private fun verticalBandValue(y: Float, height: Float): Int =
     create: (String) -> Unit, add: (String, Song) -> Unit, close: () -> Unit) {
     var creating by remember { mutableStateOf(false) }
     var name by remember { mutableStateOf("") }
+    var nameTouched by remember { mutableStateOf(false) }
     ModalBottomSheet(onDismissRequest = close, containerColor = Color(0xFF17151B)) {
         ImmersiveWindowEffect()
         Column(Modifier.padding(24.dp).padding(bottom = 28.dp)) {
@@ -373,8 +376,17 @@ private fun verticalBandValue(y: Float, height: Float): Int =
         }
     }
     if (creating) AlertDialog(onDismissRequest = { creating = false }, title = { ImmersiveWindowEffect(); Text(stringResource(R.string.new_playlist)) },
-        text = { OutlinedTextField(name, { name = it }, label = { Text(stringResource(R.string.playlist_name)) }) },
-        confirmButton = { TextButton(enabled = name.isNotBlank(), onClick = { create(name); creating = false; name = "" }) {
+        text = {
+            // Red only after the person typed and left it empty.
+            val nameError = FieldRules.playlistName(name, touched = nameTouched)
+                ?.let { stringResource(R.string.state_playlist_name_required) }
+            Column {
+                OutlinedTextField(name, { name = it; nameTouched = true }, isError = nameError != null,
+                    label = { Text(stringResource(R.string.playlist_name)) })
+                StoneFieldError(nameError)
+            }
+        },
+        confirmButton = { TextButton(enabled = name.isNotBlank(), onClick = { create(name); creating = false; name = ""; nameTouched = false }) {
             Text(stringResource(R.string.create)) } }, dismissButton = { TextButton(onClick = { creating = false }) {
             Text(stringResource(R.string.cancel)) } })
 }

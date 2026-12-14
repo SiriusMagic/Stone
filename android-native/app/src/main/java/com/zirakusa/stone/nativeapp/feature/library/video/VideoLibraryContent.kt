@@ -121,7 +121,9 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHeader
                 }
             else -> LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 16.dp)) {
                 item {
-                    if (!state.scanning) LibraryEmptyState(videos = true)
+                    // The silhouette of the thumbnails while Stone is still reading them, else what to do.
+                    if (state.loading || state.scanning || state.loadingMotor) StoneSkeletonGrid()
+                    else LibraryEmptyState(videos = true, onFolder = onFolder)
                 }
             }
         }

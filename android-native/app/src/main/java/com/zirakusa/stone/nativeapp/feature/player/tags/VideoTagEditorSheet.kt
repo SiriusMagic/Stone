@@ -24,6 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.data.library.FieldRules
 import com.zirakusa.stone.nativeapp.data.library.artwork.ArtworkLoader
 import com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo
 import com.zirakusa.stone.nativeapp.data.library.tags.VideoMetadataDocument
@@ -89,7 +90,11 @@ import java.util.Locale
         busy = false
     }
     fun save() = writeGate(song.uri) { saveNow() }
-    TagEditorScreen(R.string.video_edit_title, canSave = draft != original, busy = busy, onBack = close, onSave = ::save) {
+    // «Fecha» is checked only once the person changes it, so an old odd date never blocks saving the rest.
+    val dateError = if (draft.date == original.date) null
+        else FieldRules.videoDate(draft.date)?.let { stringResource(R.string.state_video_date_invalid) }
+    TagEditorScreen(R.string.video_edit_title, canSave = draft != original && dateError == null, busy = busy,
+        onBack = close, onSave = ::save) {
         Box(Modifier.padding(top = 16.dp).fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(16.dp))
             .clickable { imagePicker.launch("image/*") }) {
             val bitmap = frame?.bitmap
@@ -125,11 +130,13 @@ import java.util.Locale
                 fontWeight = FontWeight.Bold)
             Icon(if (details) Icons.Default.ExpandLess else Icons.Default.ExpandMore, null, tint = StonePalette.Yellow)
         }
-        if (details) {
+        if (details || dateError != null) {
             UnderlineField(R.string.video_metadata_author, draft.author) { draft = draft.copy(author = it) }
             UnderlineField(R.string.album, draft.album) { draft = draft.copy(album = it) }
             UnderlineField(R.string.video_metadata_genre, draft.genre) { draft = draft.copy(genre = it) }
-            UnderlineField(R.string.video_metadata_date, draft.date, R.string.video_metadata_date_hint) { draft = draft.copy(date = it) }
+            UnderlineField(R.string.video_metadata_date, draft.date, R.string.video_metadata_date_hint, error = dateError) {
+                draft = draft.copy(date = it)
+            }
             UnderlineField(R.string.video_metadata_keywords, draft.keywords, R.string.video_metadata_keywords_hint) {
                 draft = draft.copy(keywords = it)
             }

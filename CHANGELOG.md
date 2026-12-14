@@ -1,3 +1,19 @@
+## Sin publicar
+
+- **Biblioteca vacía con salida:** dice qué va ahí y trae el botón «Elegir carpeta con música» (o «con videos»); una
+  búsqueda sin resultados explica cómo ampliarla.
+- **Silueta de carga:** al abrir Stone y mientras actualiza la biblioteca, la lista (y los videos) muestran la forma de
+  lo que viene en vez de «No hay canciones»; también al buscar letras o etiquetas en internet.
+- **«Reintentar»** junto al aviso «No se pudo actualizar la biblioteca», en la búsqueda automática de letras y de
+  etiquetas, y en el buscador web de letras (con «Volver»), cuando la página no carga.
+- **Aviso «Sin conexión»** arriba de lo que usa internet: búsqueda automática de letras (lrclib.net), «Completar
+  etiquetas» (iTunes) y el buscador web de letras.
+- **Errores bajo el campo:** nombre de playlist vacío (crear, renombrar y «Nueva playlist»), fecha de video que no
+  existe o sin formato AAAA / AAAA-MM / AAAA-MM-DD (y no deja guardar) y color Hex inválido en Personalizado.
+- Si la portada elegida en «Completar etiquetas» no se puede descargar, el editor lo dice en vez de callar.
+- Las playlists automáticas vacías (favoritas, recientes, más reproducidas, con letras) dicen cómo se llenan; «Agregar
+  canciones» avisa cuando ya no quedan canciones por agregar.
+
 # Stone Kotlin 1.8.29
 
 - **Crear una playlist, como en la referencia.** «Nueva playlist» abre una pantalla «Editar» con la portada (puedes

@@ -17,6 +17,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -38,7 +39,10 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.data.library.FieldRules
 import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
+import com.zirakusa.stone.nativeapp.ui.components.StoneEmptyState
+import com.zirakusa.stone.nativeapp.ui.components.StoneFieldError
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import kotlinx.coroutines.Dispatchers
@@ -73,6 +77,9 @@ class PlaylistActions(
 /** «Nueva playlist»: cover (from the gallery) and name; Guardar creates it. */
 @Composable internal fun PlaylistEditor(onClose: () -> Unit, onSave: (String, Uri?) -> Unit) {
     var name by rememberSaveable { mutableStateOf("") }
+    // Red only after the person typed and left it empty, never on a fresh page.
+    var touched by rememberSaveable { mutableStateOf(false) }
+    val nameError = FieldRules.playlistName(name, touched)?.let { stringResource(R.string.state_playlist_name_required) }
     var cover by rememberSaveable { mutableStateOf<String?>(null) }
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri -> if (uri != null) cover = uri.toString() }
     val context = LocalContext.current
@@ -96,12 +103,15 @@ class PlaylistActions(
             FilledTonalButton(onClick = { picker.launch("image/*") }, Modifier.padding(top = 16.dp)) {
                 Text(stringResource(R.string.playlist_change_image))
             }
-            TextField(name, { name = it.take(200) }, Modifier.fillMaxWidth().padding(top = 36.dp), singleLine = true,
+            TextField(name, { name = it.take(200); touched = true }, Modifier.fillMaxWidth().padding(top = 36.dp), singleLine = true,
+                isError = nameError != null,
                 textStyle = LocalTextStyle.current.copy(textAlign = TextAlign.Center, fontSize = 22.sp, fontWeight = FontWeight.Bold),
                 placeholder = { Text(stringResource(R.string.playlist_name), Modifier.fillMaxWidth(), textAlign = TextAlign.Center) },
                 keyboardOptions = KeyboardOptions(capitalization = androidx.compose.ui.text.input.KeyboardCapitalization.Sentences),
                 colors = TextFieldDefaults.colors(focusedContainerColor = Color.Transparent, unfocusedContainerColor = Color.Transparent,
-                    focusedIndicatorColor = StonePalette.Yellow, unfocusedIndicatorColor = StonePalette.Border, cursorColor = StonePalette.Yellow))
+                    focusedIndicatorColor = StonePalette.Yellow, unfocusedIndicatorColor = StonePalette.Border, cursorColor = StonePalette.Yellow,
+                    errorContainerColor = Color.Transparent, errorIndicatorColor = StonePalette.Danger))
+            StoneFieldError(nameError, Modifier.fillMaxWidth())
             Text("${name.length} / 200", Modifier.fillMaxWidth().padding(top = 8.dp), textAlign = TextAlign.End,
                 color = StonePalette.Muted, fontSize = 13.sp)
         }
@@ -124,7 +134,12 @@ class PlaylistActions(
             shape = RoundedCornerShape(28.dp), placeholder = { Text(stringResource(R.string.search)) })
         val allPicked = shown.isNotEmpty() && shown.all { it.id in picked }
         LazyColumn(Modifier.weight(1f).fillMaxWidth(), contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)) {
-            item {
+            // Nothing to pick: the search found nothing, or every song is already in the playlist.
+            if (shown.isEmpty()) item {
+                if (query.isNotBlank()) LibraryNoResults()
+                else StoneEmptyState(Icons.Default.LibraryMusic, stringResource(R.string.state_picker_empty_title),
+                    stringResource(R.string.state_picker_empty_message))
+            } else item {
                 Row(Modifier.fillMaxWidth().clickable {
                     picked = if (allPicked) picked - shown.map { it.id }.toSet() else picked + shown.map { it.id }
                 }.padding(vertical = 10.dp, horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {

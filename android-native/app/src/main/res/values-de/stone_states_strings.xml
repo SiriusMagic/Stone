@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Etwas ist schiefgelaufen</string>
+    <string name="state_error_message">Das konnte nicht abgeschlossen werden. Du kannst zurückgehen oder es erneut versuchen.</string>
+    <string name="state_retry">Erneut versuchen</string>
+    <string name="state_back">Zurück</string>
+    <string name="state_offline">Keine Verbindung. Was Internet braucht, passiert, sobald du wieder online bist.</string>
+    <string name="state_loading">Wird geladen</string>
+    <string name="state_songs_message">Wähle den Ordner, in dem deine Musik liegt, und Stone zeigt sie hier.</string>
+    <string name="state_songs_action">Ordner mit Musik wählen</string>
+    <string name="state_videos_message">Wähle den Ordner, in dem deine Videos liegen, und sie erscheinen hier.</string>
+    <string name="state_videos_action">Ordner mit Videos wählen</string>
+    <string name="state_search_message">Versuche andere Wörter oder lösche die Suche.</string>
+    <string name="state_smart_empty_title">Hier gibt es noch keine Songs</string>
+    <string name="state_favorites_message">Tippe auf das Herz eines Songs, dann erscheint er hier.</string>
+    <string name="state_recent_message">Songs, die du hörst, erscheinen hier.</string>
+    <string name="state_most_message">Hör Musik, und hier siehst du, was am meisten läuft.</string>
+    <string name="state_lyrics_message">Songs mit gespeichertem Songtext erscheinen hier.</string>
+    <string name="state_picker_empty_title">Keine Songs mehr zum Hinzufügen</string>
+    <string name="state_picker_empty_message">Alle deine Songs sind schon in dieser Playlist.</string>
+    <string name="state_playlist_name_required">Gib einen Namen für die Playlist ein.</string>
+    <string name="state_video_date_invalid">Nutze JJJJ, JJJJ-MM oder JJJJ-MM-TT mit einem Datum, das es gibt.</string>
+    <string name="state_hex_invalid">Nutze das Format #RRGGBB, zum Beispiel #C5A65C.</string>
+    <string name="state_cover_download_failed">Das Cover konnte nicht geladen werden. Prüfe das Internet oder wähle eins aus deiner Galerie.</string>
+</resources>

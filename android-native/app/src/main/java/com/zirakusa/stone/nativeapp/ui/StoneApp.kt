@@ -294,6 +294,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                 },
                 onSetPlaylistCover = library::setPlaylistCoverFromUri,
                 onRestorePlaylistCover = library::restorePlaylistCover,
+                onRetryScan = { library.refresh() },
                 shakeToReport = shakeToReport,
                 onShakeToReportChange = {
                     shakeToReport = it
