@@ -90,7 +90,7 @@ class StoneWidgetProvider : AppWidgetProvider() {
                     // Play/pause in a circle of Stone's accent, icon in dark ink.
                     setInt(R.id.widget_play_circle, "setColorFilter", accent)
                     setInt(R.id.widget_play, "setColorFilter", WidgetLook.OnAccent)
-                    val playing = !idle && player?.isPlaying == true
+                    val playing = !idle && player.isPlaying == true
                     setImageViewResource(R.id.widget_play, if (playing) R.drawable.ic_widget_pause else R.drawable.ic_widget_play)
                     setContentDescription(R.id.widget_play, app.getString(if (playing) R.string.pause else R.string.play))
                     // Idle: one play button that opens Stone; nothing that would do nothing.

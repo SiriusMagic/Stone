@@ -52,9 +52,9 @@ internal fun coverBackgroundColor(bitmap: android.graphics.Bitmap): Color {
         blue += android.graphics.Color.blue(pixel); count++
     }
     val darken = .52f
-    return Color((red / count / 255f * darken).toFloat().coerceIn(.035f, .25f),
-        (green / count / 255f * darken).toFloat().coerceIn(.035f, .25f),
-        (blue / count / 255f * darken).toFloat().coerceIn(.035f, .25f))
+    return Color((red / count / 255f * darken).coerceIn(.035f, .25f),
+        (green / count / 255f * darken).coerceIn(.035f, .25f),
+        (blue / count / 255f * darken).coerceIn(.035f, .25f))
 }
 
 /**

@@ -12,7 +12,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bedtime
-import androidx.compose.material.icons.filled.VolumeDown
+import androidx.compose.material.icons.automirrored.filled.VolumeDown
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -65,7 +65,7 @@ import kotlin.math.roundToInt
                 Icon(when {
                     StonePlaybackService.currentMode == com.zirakusa.stone.nativeapp.playback.control.AudioMode.SLEEPY -> Icons.Default.Bedtime
                     percent == 0 -> Icons.AutoMirrored.Filled.VolumeMute
-                    percent < 50 -> Icons.Default.VolumeDown
+                    percent < 50 -> Icons.AutoMirrored.Filled.VolumeDown
                     else -> Icons.AutoMirrored.Filled.VolumeUp
                 }, stringResource(R.string.volume), tint = if (boosted) accent else Color(0xFFDADAE0),
                     modifier = Modifier.size(26.dp))

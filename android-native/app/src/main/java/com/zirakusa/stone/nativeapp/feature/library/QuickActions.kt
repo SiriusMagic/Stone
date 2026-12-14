@@ -3,7 +3,7 @@ package com.zirakusa.stone.nativeapp.feature.library
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Balance
 import androidx.compose.material.icons.outlined.BatterySaver
-import androidx.compose.material.icons.outlined.DirectionsRun
+import androidx.compose.material.icons.automirrored.outlined.DirectionsRun
 import androidx.compose.material.icons.outlined.Bedtime
 import androidx.compose.material.icons.outlined.GraphicEq
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -26,6 +26,6 @@ object QuickActionRegistry {
         QuickActionDefinition("audio_mode_sleepy", "Dormilón",
             "Volumen máximo al 10 % para dormir", Icons.Outlined.Bedtime),
         QuickActionDefinition("audio_mode_sports", "Deportes",
-            "Concentración y calidad buena al moverse", Icons.Outlined.DirectionsRun),
+            "Concentración y calidad buena al moverse", Icons.AutoMirrored.Outlined.DirectionsRun),
     )
 }

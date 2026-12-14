@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Chat
 import androidx.compose.material.icons.automirrored.outlined.Send
 import androidx.compose.material.icons.outlined.BugReport
 import androidx.compose.material.icons.outlined.Chat
@@ -37,7 +38,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 internal enum class FeedbackKind(val label: Int, val icon: ImageVector, val send: Int) {
     BUG(R.string.feedback_report_bug, Icons.Outlined.BugReport, R.string.feedback_send_report),
     FEATURE(R.string.feedback_suggest_feature, Icons.Outlined.Lightbulb, R.string.feedback_send_suggestion),
-    OPINION(R.string.feedback_send_opinion, Icons.Outlined.Chat, R.string.feedback_send_opinion),
+    OPINION(R.string.feedback_send_opinion, Icons.AutoMirrored.Outlined.Chat, R.string.feedback_send_opinion),
 }
 
 @Composable

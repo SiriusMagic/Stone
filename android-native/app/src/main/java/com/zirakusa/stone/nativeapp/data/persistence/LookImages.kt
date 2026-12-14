@@ -30,12 +30,12 @@ object LookImages {
         return target.toUri().toString()
     }
 
-    fun load(value: String?, maxSide: Int): Bitmap? = runCatching {
+    fun load(value: String?, maxSide: Int, config: Bitmap.Config = Bitmap.Config.ARGB_8888): Bitmap? = runCatching {
         val path = value?.toUri()?.path ?: return null
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         BitmapFactory.decodeFile(path, bounds)
         var sample = 1
         while (maxOf(bounds.outWidth, bounds.outHeight) / sample > maxSide * 2) sample *= 2
-        BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })
+        BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample; inPreferredConfig = config })
     }.getOrNull()
 }

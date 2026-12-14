@@ -48,7 +48,7 @@ internal object StoneJobs {
         val entry = Entry(UUID.randomUUID().toString().take(8), tool, items, locked, work, owner)
         synchronized(jobs) {
             jobs[entry.id] = entry
-            while (jobs.size > MAX_JOBS) jobs.remove(jobs.keys.first { jobs[it]?.status != "running" } ?: break)
+            while (jobs.size > MAX_JOBS) jobs.remove(jobs.keys.firstOrNull { jobs[it]?.status != "running" } ?: break)
         }
         launch(entry)
         return status(entry.id, 0, owner).put("message", "Running in the background. Poll stone_job_status jobId=${entry.id} " +

@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.feature.settings.look
 
+import android.graphics.Bitmap
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
@@ -33,7 +34,7 @@ import kotlin.math.roundToInt
 /** Background photo options: Fondo de pantalla / Foco, a live preview and the opacity slider. */
 @Composable internal fun LookBackgroundEditor(persist: () -> Unit) {
     val image by produceState<ImageBitmap?>(null, StoneLook.backgroundImage) {
-        value = withContext(Dispatchers.IO) { LookImages.load(StoneLook.backgroundImage, 800)?.asImageBitmap() }
+        value = withContext(Dispatchers.IO) { LookImages.load(StoneLook.backgroundImage, 800, Bitmap.Config.RGB_565)?.asImageBitmap() }
     }
     val modes = listOf("wallpaper" to R.string.custom_background_wallpaper, "focus" to R.string.custom_background_focus)
     SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(top = 10.dp)) {

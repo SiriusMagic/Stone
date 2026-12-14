@@ -235,7 +235,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
         com.zirakusa.stone.nativeapp.ui.theme.StoneLook.backgroundImage) {
         value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
             com.zirakusa.stone.nativeapp.data.persistence.LookImages.load(
-                com.zirakusa.stone.nativeapp.ui.theme.StoneLook.backgroundImage, 1600)?.asImageBitmap()
+                com.zirakusa.stone.nativeapp.ui.theme.StoneLook.backgroundImage, 1600, android.graphics.Bitmap.Config.RGB_565)?.asImageBitmap()
         }
     }
     Box(Modifier.fillMaxSize().stoneBackdrop(backgroundImage).then(appContentModifier)) {

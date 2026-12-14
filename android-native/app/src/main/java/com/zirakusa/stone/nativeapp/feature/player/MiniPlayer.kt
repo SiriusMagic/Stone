@@ -56,7 +56,7 @@ import kotlin.math.abs
     // merely because its file extension is still .mp4/.mkv.
     val hasVideoSource = song?.isVideo == true
     LaunchedEffect(song?.uri, song?.modifiedMs, hasVideoSource) {
-        videoFrame = if (hasVideoSource) ArtworkLoader.loadVideoFrame(context, song!!.uri, song.modifiedMs) else null
+        videoFrame = if (hasVideoSource) ArtworkLoader.loadVideoFrame(context, song.uri, song.modifiedMs) else null
     }
     // Floating card: off the edges, cover colour fading into the card, a 2 dp progress line at the bottom.
     val tint = rememberSongTint(song, StonePalette.Yellow.copy(alpha = .16f).compositeOver(StonePalette.Surface))

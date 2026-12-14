@@ -30,7 +30,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
     val window = androidx.compose.ui.platform.LocalWindowInfo.current.containerSize
     val videoMenu = targetSong?.isVideo == true && targetSong.id != AudioOnlySelection.id
     if (sheets.optionsVisible && !sheets.optionsSidePanel && videoMenu) VideoOptionsSheet(
-        state, targetSong!!, playback, landscape = window.width > window.height,
+        state, targetSong, playback, landscape = window.width > window.height,
         videoScale = videoScale, onVideoScaleChange = onVideoScaleChange,
         onSelect = { selected ->
             val selectedSong = sheets.actionSong ?: sheets.optionsSong ?: song

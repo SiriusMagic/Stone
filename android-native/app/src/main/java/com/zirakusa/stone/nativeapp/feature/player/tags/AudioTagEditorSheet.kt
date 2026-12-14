@@ -70,7 +70,7 @@ import java.io.ByteArrayOutputStream
         if (uri != null) scope.launch {
             val cover = withContext(Dispatchers.IO) { runCatching { coverBytes(context, uri) }.getOrNull() }
             if (cover == null) error = stoneResources.getString(R.string.video_metadata_image_failed)
-            else { tags = tags.copy(cover = cover, removeCover = false); preview = BitmapFactory.decodeByteArray(cover, 0, cover.size) }
+            else { tags = tags.copy(cover = cover, removeCover = false); preview = previewBitmap(cover) }
         }
     }
     fun save() = writeGate(song.uri) {
@@ -107,7 +107,7 @@ import java.io.ByteArrayOutputStream
                     val cover = withContext(Dispatchers.IO) {
                         runCatching { com.zirakusa.stone.nativeapp.data.library.artwork.CoverDownloader.download(pick.coverUrl) }.getOrNull()
                     }
-                    if (cover != null) { tags = tags.copy(cover = cover, removeCover = false); preview = BitmapFactory.decodeByteArray(cover, 0, cover.size) }
+                    if (cover != null) { tags = tags.copy(cover = cover, removeCover = false); preview = previewBitmap(cover) }
                     else error = stoneResources.getString(R.string.state_cover_download_failed)
                 }
             })
@@ -141,6 +141,15 @@ import java.io.ByteArrayOutputStream
         }
         InfoRow(R.string.tags_path, path)
     }
+}
+
+/** Vista previa de una portada: reducida a 512 px para no gastar RAM en el editor. */
+private fun previewBitmap(cover: ByteArray): Bitmap? {
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeByteArray(cover, 0, cover.size, bounds)
+    var sample = 1
+    while (maxOf(bounds.outWidth, bounds.outHeight) / sample > 512) sample *= 2
+    return BitmapFactory.decodeByteArray(cover, 0, cover.size, BitmapFactory.Options().apply { inSampleSize = sample })
 }
 
 /** Gallery image → JPEG of at most 1000 px, a size every player handles. */

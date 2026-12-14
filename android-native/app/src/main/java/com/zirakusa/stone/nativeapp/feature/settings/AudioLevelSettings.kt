@@ -53,7 +53,7 @@ private val cards = listOf(
     var revision by remember { mutableIntStateOf(0) }
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(stringResource(R.string.audio_levels_pick), Modifier.weight(1f), color = StonePalette.Secondary)
-        IconButton(onClick = { AudioLevels.reset(store); revision++; active?.let { playback?.setAudioMode(it) } }) {
+        IconButton(onClick = { AudioLevels.reset(store); revision++; active?.let { playback.setAudioMode(it) } }) {
             Icon(Icons.Default.Restore, stringResource(R.string.audio_levels_reset))
         }
     }
@@ -84,7 +84,7 @@ private val cards = listOf(
         fun apply() {
             AudioLevels.set(store, selected, max, gain / 100f)
             // Re-applying the active mode pushes the new ceiling and gain to the player.
-            if (active == selected) playback?.setAudioMode(selected)
+            if (active == selected) playback.setAudioMode(selected)
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(cards.first { it.mode == selected }.label), Modifier.weight(1f), fontSize = 24.sp, fontWeight = FontWeight.Black)

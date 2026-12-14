@@ -218,9 +218,10 @@ private fun subtitle(item: com.zirakusa.stone.nativeapp.playback.control.QueueEn
     val isVideo = uri != null && com.zirakusa.stone.nativeapp.playback.motor.MotorVideo.isVideoUri(uri)
     var frame by remember(uri) { mutableStateOf<ArtworkLoader.VideoFrame?>(null) }
     LaunchedEffect(uri, isVideo) {
-        frame = if (isVideo && uri != null) ArtworkLoader.loadVideoFrame(context, uri, 0L) else null
+        frame = if (isVideo) ArtworkLoader.loadVideoFrame(context, uri, 0L) else null
     }
-    if (frame?.bitmap != null) Image(frame!!.bitmap!!.asImageBitmap(), null, modifier, contentScale = ContentScale.Crop)
+    val bitmap = frame?.bitmap
+    if (bitmap != null) Image(bitmap.asImageBitmap(), null, modifier, contentScale = ContentScale.Crop)
     else StoneArtwork(uri, 0L, modifier)
 }
 

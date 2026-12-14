@@ -45,9 +45,12 @@ object ArtworkLoader {
             videoCache.resize(totalCacheMb * 1024 * 1024 / 2)
             context.applicationContext.registerComponentCallbacks(object : ComponentCallbacks2 {
                 override fun onConfigurationChanged(newConfig: Configuration) = Unit
+                // onLowMemory exige la interfaz de ComponentCallbacks; equivale a TRIM_MEMORY_COMPLETE.
+                @Suppress("OVERRIDE_DEPRECATION")
                 override fun onLowMemory() = trimMemory()
+                // Al salir de Stone (UI oculta) o con poca memoria, se libera la caché de portadas.
                 override fun onTrimMemory(level: Int) {
-                    if (level >= ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) trimMemory()
+                    if (level >= ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN) trimMemory()
                 }
             })
             configured = true
