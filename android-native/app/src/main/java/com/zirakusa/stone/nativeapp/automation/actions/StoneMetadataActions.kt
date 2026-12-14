@@ -27,6 +27,7 @@ internal object StoneMetadataActions {
         ActionParam("title", "string", "New title (songs and videos)."),
         ActionParam("artist", "string", "New artist (for videos: author/channel)."),
         ActionParam("album", "string", "New album."), ActionParam("genre", "string", "New genre."),
+        ActionParam("language", "string", "Songs only: language of the song (spa, eng, Español…); empty removes it. Used by «Ordenar por Idioma»."),
         ActionParam("description", "string", "Videos only: description."),
         ActionParam("date", "string", "Videos only: date or year."),
         ActionParam("keywords", "string", "Videos only: comma separated keywords."),
@@ -57,7 +58,7 @@ internal object StoneMetadataActions {
     }
 
     fun all(): List<StoneAction> = listOf(
-        StoneAction("metadata.get", "Read the tags of a song or video: title, artist, album, genre, lyrics " +
+        StoneAction("metadata.get", "Read the tags of a song or video: title, artist, album, genre, language (songs), lyrics " +
             "(and description, date, keywords for videos), and whether the file can be written.", ActionRisk.READ,
             listOf(ActionParam("songId", "string", "Id returned by library_search (audio or video).", true))) { args ->
             val target = song(args.getString("songId"))
@@ -70,7 +71,7 @@ internal object StoneMetadataActions {
                     .put("androidConsentNeeded", MediaFileIo.needsWriteConsent(context, target.uri))
             }
         },
-        StoneAction("metadata.update", "Edit a song OR video: title, artist, album, genre, cover from an external URL; " +
+        StoneAction("metadata.update", "Edit a song OR video: title, artist, album, genre, language (songs only), cover from an external URL; " +
             "videos also description, date, keywords. Songs (.mmpt2) are written into the file; " +
             ".mmpt5 videos keep the change in Stone. Omitted fields keep their value. Backed up: metadata_undo reverts it.",
             ActionRisk.PERSISTENT, listOf(ActionParam("songId", "string", "Id returned by library_search.", true)) + editParams) { args ->

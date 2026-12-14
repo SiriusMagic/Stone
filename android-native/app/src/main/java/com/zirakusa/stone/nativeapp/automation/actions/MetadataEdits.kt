@@ -33,6 +33,7 @@ internal class MetadataEdits(private val context: Context) {
     } else {
         val tags = AudioTagEditor(context).read(song.uri)
         JSONObject().put("title", tags.title).put("artist", tags.artist).put("album", tags.album).put("genre", tags.genre)
+            .put("language", tags.language)
     }
 
     /** What [change] would do, without touching anything (dryRun). */
@@ -66,6 +67,7 @@ internal class MetadataEdits(private val context: Context) {
         val id = UUID.randomUUID().toString().take(12)
         val before = current(song)
         return if (song.isVideo) {
+            if (change.has("language")) throw ActionException("language is only for songs.", "INVALID_PARAM")
             val editor = VideoMetadataEditor(context)
             val draft = editor.read(song.uri).draft
             before.put("thumbnailUri", draft.thumbnailUri)
@@ -87,14 +89,14 @@ internal class MetadataEdits(private val context: Context) {
             writeProblem(song)?.let { (code, message) ->
                 throw ActionException(message, code, if (code == "ANDROID_CONSENT") ANDROID_HINT else null)
             }
-            if (FIELDS.drop(4).any(change::has))
+            if (FIELDS.drop(5).any(change::has))
                 throw ActionException("description, date and keywords are only for videos.", "INVALID_PARAM")
             val editor = AudioTagEditor(context)
             val previousCover = if (coverChanged) embeddedCover(song.uri) else null
             editor.write(song.uri, AudioTags(
                 title = change.optString("title", before.optString("title")), artist = change.optString("artist", before.optString("artist")),
                 album = change.optString("album", before.optString("album")), genre = change.optString("genre", before.optString("genre")),
-                cover = cover, removeCover = removeCover))
+                language = change.optString("language", before.optString("language")), cover = cover, removeCover = removeCover))
             journal.add(EditBackup(id, System.currentTimeMillis(), batch, song.id, song.uri, song.title, "audio", before,
                 coverChanged, previousCover?.let { journal.saveCover(id, it) }))
             JSONObject().put("id", song.id).put("backupId", id).put("writtenToFile", true)
@@ -147,7 +149,7 @@ internal class MetadataEdits(private val context: Context) {
                 if (MediaFileIo.needsWriteConsent(context, backup.uri)) throw ActionException(
                     "Android has not allowed Stone to write '${backup.title}'.", "ANDROID_CONSENT", ANDROID_HINT)
                 AudioTagEditor(context).write(backup.uri, AudioTags(before.optString("title"), before.optString("artist"),
-                    before.optString("album"), before.optString("genre"),
+                    before.optString("album"), before.optString("genre"), before.optString("language"),
                     cover = if (backup.coverChanged) oldCover else null, removeCover = backup.coverChanged && oldCover == null))
             }
         }
@@ -168,7 +170,7 @@ internal class MetadataEdits(private val context: Context) {
     private fun List<Song>.ids() = map { it.id }.toSet()
 
     companion object {
-        val FIELDS = listOf("title", "artist", "album", "genre", "description", "date", "keywords")
+        val FIELDS = listOf("title", "artist", "album", "genre", "language", "description", "date", "keywords")
         const val ANDROID_HINT = "Turn on Stone > Ajustes > Modo MCP > Seguridad > 'Acceso a todos los archivos' so Android stops asking."
     }
 }

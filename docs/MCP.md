@@ -46,9 +46,9 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
 - **equalizer**: `get`, `set_enabled`, `set_band` (una barra: banda 0-9, valor -10..10),
   `set_bands` (las diez), `set_preset`.
 - **video**: `get`, `set_scale`, `set_brightness`, `set_orientation`.
-- **library**: `search`, `stats`, `rescan`, `get_sort`, `sort`, `browse`, `favorites`, `lyrics`.
-- **playlist**: `list`, `create`, `add_songs`, `songs`, `remove_songs`, `play`.
-- **metadata**: `get` (canciones y vídeos, con letra), `update` (título, artista, álbum, género, portada desde
+- **library**: `search`, `stats`, `rescan`, `get_sort`, `sort` (también por `language`), `browse`, `favorites`, `lyrics`.
+- **playlist**: `list`, `create`, `add_songs`, `songs`, `remove_songs`, `play` (con `shuffle=true` es el botón «Aleatorio»).
+- **metadata**: `get` (canciones y vídeos, con letra), `update` (título, artista, álbum, género, idioma de la canción, portada desde
   `coverUrl`; en vídeos también descripción, fecha y palabras clave), `update_many` (muchos elementos con una sola
   aprobación; `changes` es un array JSON) y `set_lyrics` (texto o LRC; vacío borra). Todas piden aprobación en el teléfono.
 - **appearance**: `get`, `set_theme`, `set_accent`, `set_look`, `reset_look`.

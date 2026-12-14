@@ -199,6 +199,20 @@ class McpTest {
         assertTrue(AccessMode.READ.permits(ActionRisk.READ))
     }
 
+    @Test fun languageAndShuffleAreInTheToolSchemas() {
+        val tools = rpc("tools/list").getJSONObject("result").getJSONArray("tools")
+        fun props(name: String) = (0 until tools.length()).map { tools.getJSONObject(it) }.first { it.getString("name") == name }
+            .getJSONObject("inputSchema").getJSONObject("properties")
+        assertTrue(props("metadata_update").has("language"))
+        assertTrue(props("playlist_play").has("shuffle"))
+        assertTrue(props("library_sort").getJSONObject("by").toString().contains("language"))
+    }
+
+    @Test fun unknownPlaylistAndBadLanguageAreToolErrors() {
+        assertTrue(tool("playlist_play", JSONObject().put("playlistId", "nope").put("shuffle", true)).getBoolean("isError"))
+        assertTrue(tool("metadata_update", JSONObject().put("songId", "local:missing").put("language", "spa")).getBoolean("isError"))
+    }
+
     @Test fun likesAnySong() {
         assertFalse(tool("library_set_favorite", JSONObject().put("songIds", songs[1].id).put("favorite", true)).getBoolean("isError"))
         assertEquals(setOf(songs[1].id), liked)
