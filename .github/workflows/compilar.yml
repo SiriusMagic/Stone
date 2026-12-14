@@ -63,6 +63,23 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug testDebugUnitTest lintDebug --stacktrace
+      - name: Avisos de lint (la regla es no sumar avisos nuevos)
+        if: always()
+        shell: bash
+        working-directory: ${{ steps.dir.outputs.dir }}
+        run: |
+          python3 - <<'PY'
+          import glob, collections, xml.etree.ElementTree as ET
+          for f in sorted(glob.glob('**/build/reports/lint-results-*.xml', recursive=True)):
+              issues = ET.parse(f).getroot().findall('issue')
+              print(f'== {f}: {len(issues)} avisos')
+              for (i, sev), n in sorted(collections.Counter((x.get('id'), x.get('severity')) for x in issues).items()):
+                  print(f'   {n:4d}  {sev:8s} {i}')
+              for x in issues:
+                  loc = x.find('location')
+                  where = f"{loc.get('file','')}:{loc.get('line','')}" if loc is not None else ''
+                  print(f"   - {x.get('id')}: {where.split('/src/')[-1]}  {x.get('message')}")
+          PY
       - name: Guardar APK de depuración
         if: success()
         uses: actions/upload-artifact@v4
