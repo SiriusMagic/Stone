@@ -1,0 +1,608 @@
+home	Beranda
+choose_song_to_play	Pilih lagu untuk diputar
+open_player	Buka pemutar
+open_video	Buka video
+playback_channel	Pemutaran
+choose_folder	Tambah folder
+search	Cari lagu, artis, album…
+songs	Lagu
+folders	Folder
+artists	Artis
+albums	Album
+no_results	Lagu tidak ditemukan.
+scan_failed	Pustaka tidak dapat diperbarui. Pustaka sebelumnya tetap disimpan; coba lagi nanti.
+scan_folder_unreadable	%1$s tidak dapat dibaca. Ketuk di sini untuk memilihnya lagi; sisa pustaka sudah terbaru.
+playback_failed	Lagu ini tidak dapat diputar. Periksa file dan izin foldernya.
+playback_connect_failed	Tidak dapat terhubung ke pemutar. Buka Stone lagi.
+play	Putar
+pause	Jeda
+next	Berikutnya
+previous	Sebelumnya
+back	Kembali
+shuffle	Acak
+repeat	Ulangi
+volume	Volume
+queue	Berikutnya
+now_playing	Sedang diputar
+seek	Posisi pemutaran
+search_toggle	Cari
+clear_search	Hapus pencarian
+no_songs	Belum ada lagu
+videos	Video
+video_count#other	%1$d video
+audio_only	Hanya audio
+video_folders	Folder video
+video_layout_grid	Ganti ke kisi
+video_layout_list	Ganti ke daftar
+playlists	Playlist
+sort	Urutkan
+settings	Pengaturan
+sort_title	Judul (A-Z)
+sort_duration	Durasi
+sort_size	Ukuran
+sort_most_played	Paling sering didengar
+sort_lyrics	Lirik
+ascending	Naik
+descending	Turun
+song_count#other	%1$d lagu
+tap_to_play	Ketuk untuk memutar
+player_now	Sedang diputar
+close_player	Tutup pemutar
+favorite	Favorit
+more_options	Opsi lainnya
+equalizer	Equalizer
+analyze_audio	Analisis audio
+compare_original	Bandingkan dengan asli
+lyrics	Lirik
+lyrics_badge	Lirik
+lyrics_add	Tambah lirik
+lyrics_edit	Edit lirik
+lyrics_paste	Tempel
+save	Simpan
+lyrics_placeholder	Tempel lirik atau konten LRC…
+no_lyrics	Tidak ada lirik
+search_lyrics	Cari lirik
+lyrics_browser_title	Cari lirik
+lyrics_browser_copy	Salin
+lyrics_select_to_copy	Pilih teks lirik terlebih dahulu.
+go_to_current_song	Ke lagu saat ini
+clear_queue	Kosongkan antrean
+clear_queue_title	Kosongkan antrean putar
+clear_queue_message	Kosongkan antrean putar saat ini?
+hold_to_reorder	Tahan untuk mengubah urutan
+repeat_one	Ulangi satu
+repeat_all	Ulangi semua
+tag_editor	Editor tag
+cover	Sampul
+add_to_playlist	Tambah ke playlist
+share	Bagikan
+speed	Kecepatan
+set_ringtone	Jadikan nada dering
+sleep_timer	Timer tidur
+sleep_timer_active	Timer aktif
+delete	Hapus
+manage	Kelola
+delete_album	Hapus album
+select_all	Pilih semua
+selected_count#other	%1$d dipilih
+delete_selected_message#other	Hapus %1$d lagu yang dipilih?
+video_scale	Sesuaikan skala
+default_value	Default
+off	Matikan
+minutes_later#other	Dalam %1$d menit
+finish_current_track	Selesaikan lagu terakhir
+custom_sleep_time	Waktu khusus
+hours	jam
+minutes_short	mnt
+set_sleep_timer	Atur timer
+custom	Khusus
+set_custom	Atur
+artist	Artis
+album	Album
+genre	Genre
+ringtone_start	Awal potongan: %1$s
+ringtone_ready	Nada dering diatur
+ringtone_failed	Nada dering tidak dapat diatur
+allow_and_continue	Izinkan dan lanjutkan
+delete_song_title	Hapus lagu?
+delete_song_message	Lagu ini akan dipindahkan ke "Baru dihapus". File aslinya belum dihapus.
+cancel	Batal
+eq_normal	Normal
+eq_bass	Penguat bass
+eq_voice	Penguat vokal
+eq_treble	Penguat treble
+eq_pop	Pop
+eq_custom	Khusus
+eq_by_genre	Menurut genre
+eq_by_genre_hint	Saat lagu berganti, pengaturan genrenya (elektronik, rock, latin…) diterapkan. Jika tidak ada genre, pengaturan Anda yang digunakan.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Elektronik
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klasik
+eq_latin	Latin
+favorite_songs	Lagu favorit
+recently_played	Baru diputar
+most_played	Paling sering diputar
+with_lyrics	Dengan lirik
+new_playlist	Playlist baru
+playlist_name	Nama playlist
+create	Buat
+add_to_playlist_title	Tambah ke playlist
+no_playlists	Buat playlist terlebih dahulu
+recently_deleted	Baru dihapus
+restore	Pulihkan
+recently_deleted_hint	Pulihkan atau hapus permanen dari perangkat.
+trash_empty	Sampah kosong.
+empty_trash	Kosongkan
+delete_forever	Hapus permanen
+delete_forever_title	Hapus permanen?
+delete_forever_message#other	File dari %1$d lagu akan dihapus dari perangkat. Tindakan ini tidak dapat dibatalkan.
+delete_forever_failed#other	%1$d file tidak dapat dihapus. Periksa izin folder.
+video_media	Video
+no_videos	Belum ada video
+choose_video_folder	Pilih folder video
+hardware_acceleration	Akselerasi hardware
+hardware_acceleration_intro	Ketersediaan bergantung pada perangkat, output audio, dan format.
+accel_automatic	Otomatis
+accel_disabled	Nonaktif
+accel_decoding	Akselerasi decoding
+accel_full	Akselerasi penuh
+accel_adaptive	Hemat baterai ultra
+accel_automatic_info	Android memilih jalur yang kompatibel.
+accel_disabled_info	Tidak meminta akselerasi tambahan.
+accel_decoding_info	Mengutamakan decoding hardware jika tersedia.
+accel_full_info	Mengutamakan offload audio jika hardware kompatibel.
+accel_adaptive_info	Meminimalkan kerja terus-menerus: membebaskan CPU bila output audio mengizinkan dan tetap menyediakan cadangan yang aman.
+hardware_acceleration_note	Akselerasi decoding dan offload audio tidak sama. Android dapat memakai jalur normal sebagai cadangan.
+settings_theme	Tema
+immersive_screen	Layar imersif
+immersive_screen_hint	Menyembunyikan bilah sistem di seluruh aplikasi: beranda, pustaka, pemutar, video, playlist, dan pengaturan. Android dapat menampilkannya sementara dengan gestur.
+settings_language	Bahasa
+settings_playback	Pengaturan pemutaran
+video_settings	Video
+video_settings_hint	Video horizontal dibuka dalam mode imersif dan memenuhi layar tanpa distorsi. Anda dapat mengubah pembingkaian dari kontrol pemutar.
+video_controls	Kontrol video
+video_controls_hint	Pilih dan atur urutan ikon yang muncul di bawah pratinjau dan di pemutar video.
+video_preview_empty	Pratinjau video
+video_preview_empty_hint	Pilih video untuk memulai. Stone akan menyimpan video terakhir yang Anda putar di sini.
+move_up	Pindah ke atas
+move_down	Pindah ke bawah
+video_scale_auto	Otomatis (ZOOM saat horizontal, FIT saat vertikal)
+video_scale_fit	Pas (FIT, tanpa dipotong)
+video_scale_zoom	Penuhi (ZOOM, menjaga proporsi)
+video_scale_fill	Regangkan (FILL, bisa terdistorsi)
+video_scale_toggle	Ubah pembingkaian
+settings_search_hint	Cari pengaturan…
+settings_no_results	Tidak ada pengaturan untuk pencarian ini.
+settings_section_library	Pustaka
+settings_section_system	Sistem
+settings_section_appearance	Personalisasi
+settings_section_about	Bantuan dan tentang Stone
+playback_section_mode	Mode dan kualitas
+playback_section_behavior	Perilaku
+audio_mode	Mode pemutaran
+system_diagnostics	Diagnostik sistem lanjutan
+system_diagnostics_hint	Status Stone, memori, CPU, audio, baterai, dan suhu sesuai permintaan.
+diagnostics_system_status	Status sistem
+diagnostics_device	Perangkat
+diagnostics_device_model	Model
+diagnostics_api_level	Level API
+audio_diagnostics_intro	Metrik ini hanya dibaca saat layar ini dibuka. Stone tidak menjalankan pemantauan di latar belakang.
+refresh_metrics	Segarkan metrik
+device_ram_used	RAM perangkat terpakai
+ram_available	RAM tersedia
+process_heap	Memori Stone
+battery_level	Baterai
+diagnostics_running	Menganalisis…
+start_diagnostics	Mulai diagnostik
+diagnostics_summary	Ringkasan
+device_memory	Memori perangkat
+diagnostics_audio	Audio
+audio_ab_title	Uji A/B audio (hanya diagnostik)
+audio_ab_hint	A mempertahankan perilaku saat ini. B melewati LoudnessEnhancer tanpa mengubah volume Android atau Stone.
+audio_ab_mode_a	Mode A: perilaku saat ini
+audio_ab_mode_b	Mode B: LoudnessEnhancer dilewati
+audio_ab_mark_loud	Tandai penguatan
+audio_ab_mark_normal	Tandai normalisasi
+diagnostics_energy	Energi
+diagnostics_advanced	Diagnostik lanjutan
+diagnostic_status	Status
+cpu_stone	CPU Stone
+cpu_threads	Thread aktif
+pss_total	PSS total
+pss_native	PSS native
+pss_dalvik	PSS terkelola
+native_heap	Heap native
+audio_route	Rute audio
+audio_errors	Kesalahan pemutaran
+audio_latency	Latensi
+battery_temperature	Suhu baterai
+charging_state	Pengisian
+charging	Sedang mengisi
+not_charging	Tidak mengisi
+thermal_status	Status termal
+low_memory	Memori rendah
+low_memory_threshold	Ambang memori rendah
+session_samples	Sampel sesi
+not_available	Tidak tersedia
+stone_consumption	Konsumsi Stone
+stone_consumption_hint	Metrik hanya untuk proses Stone; tidak menunjukkan konsumsi total ponsel.
+diagnostics_limitations	Latensi nyata, konsumsi tepat dalam mAh, dan beberapa karakteristik perangkat tidak tersedia melalui API normal Android. Tidak ditampilkan sebagai pengukuran nyata.
+export_diagnostics	Bagikan laporan JSON
+audio_mode_intro	Pilih cara Anda ingin mendengarkan musik.
+audio_mode_battery	Hemat baterai
+audio_mode_balanced	Seimbang
+audio_mode_hifi	Bioskop
+audio_mode_battery_info	Untuk mengutamakan daya tahan baterai, mode ini mengurangi kerja prosesor dan menjeda efek audio selama aktif.
+audio_mode_balanced_info	Keseimbangan antara konsumsi daya, stabilitas, dan kualitas.
+audio_mode_hifi_info	Mengutamakan kualitas dan akselerasi penuh bila perangkat mengizinkan.
+quick_action_activated	%1$s diaktifkan
+about_stone	Tentang Stone
+feedback_title	Masukan dan saran
+feedback_report_bug	Laporkan kesalahan
+feedback_suggest_feature	Usulkan fitur
+feedback_send_opinion	Kirim pendapat
+feedback_category	Kategori
+feedback_add_attachment	Tambah tangkapan layar
+feedback_remove_attachment	Hapus lampiran
+feedback_include_technical	Sertakan versi, Android, dan layar saat ini (opsional)
+feedback_review_before_share	Tidak ada yang dikirim otomatis. Anda yang memilih aplikasi untuk berbagi.
+feedback_share_title	Bagikan laporan Stone
+feedback_subject	Laporan Stone
+feedback_no_share_app	Tidak ada aplikasi untuk membagikan laporan.
+feedback_type_line	Jenis: %1$s
+feedback_category_line	Kategori: %1$s
+feedback_technical_header	Informasi teknis yang diizinkan
+feedback_app_version	Versi Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Layar: %1$s
+feedback_shake_title	Goyangkan untuk melapor
+feedback_shake_hint	Membuka formulir saat goyangan yang disengaja terdeteksi.
+feedback_lyrics	Lirik
+feedback_ads	Iklan
+feedback_missing_file	File tidak ditemukan
+feedback_unplayable	File tidak dapat diputar
+feedback_stops	Musik berhenti
+feedback_slow	Aplikasi lambat
+feedback_other	Lainnya
+feedback_details	Detail *
+feedback_details_hint	Ceritakan pendapat, ide, atau masalah Anda…
+feedback_attachments	Tangkapan layar atau video (opsional)
+music_reminders	Pengingat musik
+version_label	Versi %1$s
+rate_stone	Beri kami nilai
+privacy_policy	Kebijakan privasi
+terms_service	Ketentuan layanan
+open_source_licenses	Lisensi sumber terbuka
+theme_dark	Arang
+theme_gray	Abu-abu
+theme_midnight	Tengah malam
+theme_amoled	Hitam AMOLED
+theme_light	Terang
+play_with_others	Putar bersama aplikasi lain
+play_with_others_hint	Memungkinkan audio Stone bercampur dengan aplikasi lain.
+gapless	Pemutaran tanpa jeda
+gapless_hint	Menyambung lagu tanpa hening di antaranya dan melewati hening yang terekam di awal dan akhir setiap file.
+crossfade	Crossfade
+crossfade_hint	Memelankan akhir setiap lagu dan menaikkan volume saat lagu berikutnya dimulai.
+notify_new_files	Beri tahu file baru
+audio_output_intro	Lihat output yang sedang dipakai Android. Pilihan lanjutan bergantung pada sistem dan perangkat yang terhubung.
+audio_output_current	Output saat ini
+audio_output_open_settings	Buka pengaturan suara sistem
+restore_defaults	Pulihkan pengaturan default
+playlist_cover_title	Sampul playlist
+playlist_cover_message	Pilih sampul khusus atau kembali ke mosaik sampul otomatis.
+choose_cover	Pilih sampul
+restore_automatic_cover	Kembalikan otomatis
+playing	Diputar
+empty_playlist	Playlist kosong
+video_metadata_description	Deskripsi atau komentar
+video_metadata_author	Penulis atau pembuat
+video_metadata_date	Tanggal
+video_metadata_genre	Genre
+video_metadata_frame	Gunakan frame saat ini
+video_metadata_internal_status	Perubahan video .mmpt5 disimpan di Stone tanpa menulis ulang file.
+video_metadata_saved_native	Metadata ditulis ke file dan disimpan di Stone.
+video_metadata_saved_internal	Metadata disimpan di Stone; file asli tidak diubah.
+video_metadata_native_failed	File tidak dapat diubah. Perubahan disimpan di Stone.
+video_metadata_keywords	Tag (kata kunci)
+video_metadata_keywords_hint	konser, live, 2024
+video_metadata_date_hint	YYYY atau YYYY-MM-DD
+video_metadata_remove_cover	Hapus thumbnail
+video_metadata_image_failed	Gambar tidak dapat disimpan
+video_metadata_save_failed	Metadata tidak dapat disimpan
+device_scan	Pindai seluruh perangkat
+device_scan_subtitle	Mencari file .mmpt2 dan .mmpt5 Anda di indeks Android. Jika tidak muncul, pilih foldernya.
+device_scan_hint	Stone memakai indeks media Android: cepat dan tidak membuka setiap file. Folder yang dipilih manual tetap berfungsi.
+auto_rescan	Pindai otomatis
+auto_rescan_subtitle	Memperbarui pustaka saat Stone dibuka (paling sering setiap 15 menit).
+device_scan_granted	Akses diberikan: memindai seluruh perangkat.
+device_scan_missing	Izin musik dan video belum ada.
+device_scan_grant	Izinkan akses
+device_scan_open_settings	Buka pengaturan aplikasi
+tags_saved_in_file	Tag disimpan di file asli.
+tags_format_unsupported	Hanya tag file .mmpt2 yang dapat diedit. Konversikan file ini terlebih dahulu.
+audio_mode_sleepy	Tidur
+audio_mode_sleepy_info	Untuk mendengarkan di tempat tidur tanpa mengganggu siapa pun: volume maksimum tetap 10 % dan level terendah pun terdengar lembut. Hemat baterai.
+audio_mode_sports	Olahraga
+audio_mode_sports_info	Untuk fokus sambil bergerak: kualitas baik dan pemutaran stabil. Dirancang untuk digunakan dengan peredam bising.
+anc_coming_soon	Peredam bising akan hadir untuk headphone kabel. Belum tersedia.
+anc	Peredam bising (ANC)
+folder_count#other	%1$d folder
+video_rotate	Putar layar
+video_rewind_10	Mundur 10 dtk
+video_forward_10	Maju 10 dtk
+video_mute	Bisukan
+play_mode	Mode pemutaran
+information	Informasi
+video_scale_short_auto	Otomatis
+video_scale_short_fit	Asli
+video_scale_short_zoom	Penuhi
+video_scale_short_fill	Regangkan
+repeat_off	Ulangi nonaktif
+hold_speed_banner	Kecepatan pemutaran
+selection_add_to	Tambahkan ke
+selection_play_next	Putar berikutnya
+selection_no_playlists	Anda belum punya daftar. Buat di tab Playlist.
+close	Tutup
+tags_edit_title	Edit tag
+video_edit_title	Edit info video
+tags_suggestion	Info lagu yang disarankan
+tags_suggestion_name	Nama: %1$s
+tags_suggestion_artist	Artis: %1$s
+tags_replace	Ganti
+tags_name	Nama
+tags_artist_hint	Ketik nama artis
+tags_change	Ubah
+tags_path	Jalur file
+tags_duration	Durasi
+tags_size	Ukuran
+video_more_details	Detail lainnya
+color_gold	Emas
+color_blue	Biru
+color_white	Putih
+color_coffee	Kopi
+color_green	Hijau
+color_red	Merah
+color_purple	Ungu
+color_pink	Merah muda
+color_soft	Abu-abu lembut
+color_accent	Sama dengan aksen
+theme_coffee	Kopi
+theme_golden	Emas gelap
+custom_intro	Ubah warna, ukuran, gambar, dan nama Stone. Perubahan langsung terlihat.
+custom_accent	Warna aksen (garis, pilihan, ikon aktif)
+custom_text_color	Warna huruf
+custom_icon_color	Warna ikon
+custom_font_size	Ukuran huruf
+custom_icon_size	Ukuran ikon
+custom_background	Gambar latar
+custom_avatar	Gambar Anda sendiri (hanya di dalam Stone)
+custom_pick_image	Pilih dari galeri
+custom_remove_image	Hapus
+custom_app_name	Nama aplikasi
+custom_app_name_hint	Muncul di dalam Stone dan di pintasan.
+custom_shortcut	Buat pintasan dengan nama dan gambar ini
+custom_shortcut_hint	Android tidak mengizinkan aplikasi mengubah ikon atau namanya di laci aplikasi; pintasan muncul di layar utama dengan gambar dan nama pilihan Anda.
+custom_shortcut_unsupported	Launcher Anda tidak mendukung pintasan yang disematkan.
+custom_reset	Atur ulang personalisasi
+audio_mode_custom	Khusus
+audio_mode_custom_info	Volume maksimum dan gain milik Anda sendiri (Pengaturan › Level audio).
+audio_levels_title	Level audio
+audio_levels_intro	Atur volume maksimum dan gain untuk setiap mode. Gain mengurangi atau menaikkan suara di atas volume Android.
+audio_levels_battery	Hemat baterai selalu memakai 100 % Android, tanpa efek.
+audio_levels_reset	Atur ulang level
+layout_compact_action	Ganti ke daftar ringkas
+theme_ocean	Samudra
+theme_forest	Hutan
+theme_wine	Anggur
+theme_violet	Violet
+theme_slate	Batu tulis
+api_copied	Disalin
+api_confirm_title	Sebuah agen ingin membuat perubahan
+api_confirm_allow	Izinkan
+api_confirm_deny	Tolak
+color_orange	Oranye
+color_teal	Hijau toska
+color_custom	Milikku
+custom_hue	Rona
+custom_saturation	Saturasi
+custom_brightness	Kecerahan
+custom_color_hint	Geser slider atau ketik warna seperti #3FA7FF.
+custom_launcher_icon	Maskot dan ikon beranda
+custom_launcher_icon_hint	Maskot yang dipilih muncul di dalam Stone dan sebagai ikon di layar utama. Beberapa launcher butuh beberapa detik untuk memperbaruinya.
+sleep_timer_remaining	Sisa %1$s · sampai %2$s
+sleep_add_minutes	+%1$d mnt
+sleep_fade_out	Turunkan volume perlahan di akhir
+sleep_fade_out_hint	Suara memudar perlahan di setengah menit terakhir.
+sleep_end_of_track	Di akhir lagu ini
+crossfade_seconds	%1$d dtk
+mascot_penguin	Penguin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Berang-berang
+feedback_header_hint	Ceritakan saran, ide, atau masalah Anda untuk membantu kami meningkatkan aplikasi.
+feedback_send_report	Kirim laporan
+feedback_send_suggestion	Kirim saran
+onboarding_choose_language	Pilih bahasa Anda
+onboarding_start	Mulai
+onboarding_permission_title	Untuk memutar musik dan video Anda
+onboarding_permission_hint	Izinkan Stone mengakses musik dan video di ponsel ini. Pencarian dimulai begitu Anda mengizinkan, sehingga semuanya siap saat Anda masuk.
+lyrics_auto_title	Cari otomatis
+lyrics_auto_searching	Mencari di lrclib.net…
+lyrics_auto_none	Lagu ini tidak ditemukan. Coba di web.
+lyrics_auto_offline	Tidak ada koneksi ke lrclib.net. Coba di web.
+lyrics_auto_web	Cari di web
+lyrics_auto_synced	Tersinkron
+lyrics_auto_plain	Teks
+lyrics_auto_match	Kecocokan: %1$d%%
+lyrics_browser_select_hint	Tekan Salin: Stone mendeteksi lirik dan memindahkannya ke editor. Jika tidak ditemukan, pilih di halaman.
+custom_background_wallpaper	Wallpaper
+custom_background_focus	Fokus
+custom_background_opacity	Opasitas: %1$d%%
+custom_background_hint	Opasitas lebih tinggi membuat foto lebih terlihat, tetapi teks lebih sulit dibaca. Fokus mencerahkan tengah dan menggelapkan tepi.
+lyrics_browser_failed	Halaman tidak dimuat. Periksa koneksi atau coba sumber lain di atas.
+new_files_split	Lagu: %1$d · Video: %2$d
+notify_new_files_hint	Memberi tahu saat pemindaian menemukan lagu atau video baru.
+new_files_title#other	%1$d file baru di Stone
+play_mode_all	Ulangi semua
+play_mode_one	Ulangi satu lagu
+play_mode_shuffle	Acak semua
+playlist_no_songs_yet	Belum ada lagu
+artwork_shape	Bentuk sampul
+artwork_round	Bentuk bulat
+artwork_square	Bentuk persegi
+artwork_fullscreen	Layar penuh
+artwork_fullscreen_hint	Sampul memenuhi seluruh pemutar, di belakang kontrol
+genres	Genre
+genre_unknown	Tanpa genre
+genre_count#other	%1$d genre
+custom_font_style	Gaya huruf
+custom_font_roman	Normal
+custom_font_italic	Miring
+widget_idle	Ketuk untuk membuka Stone
+widget_description	Kendalikan musik dari layar utama
+recommendations_title	Rekomendasi untuk Anda
+recommendations_empty	Tambahkan lebih banyak musik untuk mendapat rekomendasi.
+lyrics_follow	Ikuti lagu
+lyrics_file_saved	Lirik juga disimpan di dalam file: ikut terkirim bersama lagu saat dibagikan.
+lyrics_file_failed	Lirik disimpan di Stone, tetapi tidak di file: %1$s
+lyrics_file_unsupported	Lirik disimpan di Stone. Hanya file .mmpt2 yang menyimpan lirik di dalam file.
+settings_section_audio	Audio
+settings_section_video	Video
+settings_section_notifications	Notifikasi
+personalization_title	Tema dan personalisasi
+notify_songs	Lagu baru
+notify_videos	Video baru
+notify_when	Kapan memberi tahu
+notify_instant	Segera
+notify_scheduled	Dalam ringkasan harian terjadwal
+notify_time	Jam ringkasan
+reminder_time	Jam pengingat
+music_reminders_hint	Ajakan harian untuk mendengarkan musik pada jam pilihan Anda.
+reminder_title	Saatnya untuk musik Anda
+reminder_text	Ketuk untuk membuka Stone dan lanjut mendengarkan.
+notify_inexact	Untuk menghemat baterai, Android dapat menampilkan notifikasi terjadwal beberapa menit lebih awal atau lebih lambat.
+settings_output_and_alerts	Output audio
+audio_levels_pick	Pilih mode untuk mengatur suaranya.
+audio_levels_sleepy_hint	Suara lembut
+audio_levels_balanced_hint	Penggunaan sehari-hari
+audio_levels_hifi_hint	Lebih bertenaga
+audio_levels_custom_hint	Sesuai selera
+audio_levels_active	Aktif
+audio_levels_independent	Pengaturan khusus mode ini
+audio_levels_max	Volume maksimum
+audio_levels_gain	Gain
+audio_levels_saved	Perubahan disimpan di mode ini saja.
+tags_auto_title	Isi otomatis
+tags_auto_searching	Mencari lagu…
+tags_auto_none	Lagu ini tidak ditemukan.
+tags_auto_offline	Tidak ada koneksi ke katalog. Periksa internet.
+video_unlock	Buka kunci
+video_lock	Kunci layar
+video_size	Ukuran
+video_background_play	Putar di latar belakang
+video_night_mode	Mode malam
+video_brightness	Kecerahan
+video_volume	Volume
+video_properties	Properti
+video_duration	Durasi
+video_resolution	Resolusi
+video_file_size	Ukuran file
+video_modified	Diubah
+crash_last_title	Penutupan tak terduga terakhir
+crash_last_hint	Salin atau bagikan agar kami bisa memperbaikinya. Hanya disimpan di ponsel ini.
+crash_copy	Salin
+hub_link_permission	Koneksi ke Gateway Hub
+act_permission	Perintah antar aplikasi keluarga
+quick_tools	Alat cepat
+mode_on	Aktif
+mode_off	Nonaktif
+look_tab_appearance	Tampilan
+look_tab_player	Pemutar
+look_tab_identity	Identitas
+artwork_spin	Berputar saat diputar
+look_preview	Pratinjau
+look_preview_song	Lagu contoh
+genre_sort_name	Nama (A–Z)
+genre_sort_name_reverse	Nama (Z–A)
+genre_sort_most	Lagu terbanyak dulu
+genre_sort_least	Lagu tersedikit dulu
+hub_ipc_title	Koneksi IPC dengan Gateway Hub
+hub_ipc_intro	Stone tidak membuka port dan tidak punya tautan publik: alatnya hanya bisa dijangkau Arka (Gateway Hub) melalui IPC native Android. Arka yang menentukan apa yang dipakai lewat suara, chat, atau jembatan eksternalnya.
+hub_ipc_on	Arka dapat memakai alat Stone
+hub_ipc_off	Tidak ada pihak di luar Stone yang dapat memakai alatnya
+hub_ipc_secure	Tanda tangan terverifikasi · kanal IPC terautentikasi
+hub_ipc_secure_hint	Hanya paket resmi Arka dengan tanda tangan Anda sendiri. Setiap permintaan ditandatangani (HMAC-SHA256 per sesi). 0 port terbuka.
+hub_ipc_go	Ke Hub
+hub_ipc_activity	Aktivitas terbaru
+hub_ipc_none	Arka belum melakukan panggilan.
+hub_ipc_denied	ditolak
+hub_ipc_no_arka	Pasang Arka (Gateway Hub) untuk menghubungkan Stone.
+hub_ipc_status_on	Terhubung lewat IPC
+hub_ipc_status_off	Nonaktif
+motor_folder	Folder tujuan
+conv_menu	Konverter
+conv_hint	Konversikan musik Anda ke .mmpt2 dan video ke .mmpt5, format milik Stone: Stone hanya memutar format ini. Pilih folder sumber dan tujuan; file asli tidak disentuh.
+conv_formats	Menerima MP3, M4A, AAC, FLAC, OGG, dan WAV (ke .mmpt2) serta video MP4, MOV, M4V, dan 3GP (ke .mmpt5, dengan codec video sendiri; setiap video butuh beberapa menit).
+conv_source	Folder sumber
+conv_destination	Folder tujuan
+conv_no_folder	Belum dipilih
+conv_pick	Pilih folder
+conv_change	Ubah
+conv_start	Mulai konversi
+conv_stop	Hentikan
+conv_slow	Konversi santai
+conv_slow_hint	Satu lagu sekali, dengan jeda: ponsel tetap dingin dan aplikasi lain berjalan lancar. Butuh waktu lebih lama.
+conv_same_folder	Folder sumber dan tujuan tidak boleh sama.
+conv_progress	Mengonversi %1$d dari %2$d: %3$s
+conv_done	Selesai: %1$d dikonversi, %2$d sudah ada, %3$d gagal.
+conv_completed#other	%1$d lagu yang sudah dikonversi mendapat sampul dan tag dari file aslinya.
+conv_stopped	Dihentikan: %1$d dikonversi, %2$d sudah ada, %3$d gagal. Sisanya bisa dilanjutkan.
+conv_empty	Folder sumber tidak berisi audio atau video dalam format yang didukung.
+conv_no_engine	Mesin Stone tidak tersedia di ponsel ini.
+conv_no_access	Stone tidak dapat membaca folder sumber atau menulis ke folder tujuan.
+new_music_channel	Musik baru untuk dikonversi
+new_music_text	Konversi ke .mmpt2 / .mmpt5? Hanya musik ini yang dikonversi, bukan seluruh folder.
+new_music_convert	Konversi
+new_music_busy	Konverter sedang bekerja. Lihat di Pengaturan › Konverter.
+new_music_title#other	%1$d lagu baru belum dikonversi
+new_music_converting#other	Mengonversi %1$d file baru…
+color_palette	Palet
+sort_language	Bahasa
+tags_language_hint	Mis.: ind, eng, Indonesia
+playlist_edit	Edit
+playlist_change_image	Ganti gambar
+add_songs	Tambah lagu
+add_action	Tambah
+delete_playlist	Hapus playlist
+delete_playlist_message	Daftar dihapus; lagu tetap ada di pustaka Anda.
+sort_added	Urutan ditambahkan
+rename	Ganti nama
+playlist_remove_selected	Hapus (%1$d)
+state_error_title	Terjadi kesalahan
+state_error_message	Tidak dapat diselesaikan. Anda bisa kembali atau mencoba lagi.
+state_retry	Coba lagi
+state_back	Kembali
+state_offline	Tidak ada koneksi. Hal yang butuh internet akan dilakukan saat tersambung lagi.
+state_loading	Memuat
+state_songs_message	Pilih folder tempat Anda menyimpan musik dan Stone akan menampilkannya di sini.
+state_songs_action	Pilih folder musik
+state_videos_message	Pilih folder tempat Anda menyimpan video dan video akan muncul di sini.
+state_videos_action	Pilih folder video
+state_search_message	Coba kata lain atau hapus pencarian.
+state_smart_empty_title	Belum ada lagu di sini
+state_favorites_message	Ketuk hati pada lagu dan lagu itu akan muncul di sini.
+state_recent_message	Lagu yang Anda dengarkan akan muncul di sini.
+state_most_message	Dengarkan musik dan di sini Anda akan melihat yang paling sering diputar.
+state_lyrics_message	Lagu dengan lirik tersimpan akan muncul di sini.
+state_picker_empty_title	Tidak ada lagu lagi untuk ditambahkan
+state_picker_empty_message	Semua lagu Anda sudah ada di playlist ini.
+state_playlist_name_required	Tulis nama untuk playlist.
+state_video_date_invalid	Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD dengan tanggal yang ada.
+state_hex_invalid	Gunakan format #RRGGBB, misalnya #C5A65C.
+state_cover_download_failed	Sampul tidak dapat diunduh. Periksa internet atau pilih dari galeri Anda.

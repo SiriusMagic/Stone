@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">የሆነ ችግር ተፈጥሯል</string>
+    <string name="state_error_message">ማጠናቀቅ አልተቻለም። መመለስ ወይም እንደገና መሞከር ይችላሉ።</string>
+    <string name="state_retry">እንደገና ሞክር</string>
+    <string name="state_back">ተመለስ</string>
+    <string name="state_offline">ግንኙነት የለም። ኢንተርኔት የሚያስፈልጋቸው ነገሮች ግንኙነት ሲመለስ ይከናወናሉ።</string>
+    <string name="state_loading">በመጫን ላይ</string>
+    <string name="state_songs_message">ሙዚቃ የሚያስቀምጡበትን አቃፊ ይምረጡ፣ Stone እዚህ ያሳየዋል።</string>
+    <string name="state_songs_action">የሙዚቃ አቃፊ ምረጥ</string>
+    <string name="state_videos_message">ቪዲዮዎችን የሚያስቀምጡበትን አቃፊ ይምረጡ፣ እዚህ ይታያሉ።</string>
+    <string name="state_videos_action">የቪዲዮ አቃፊ ምረጥ</string>
+    <string name="state_search_message">ሌሎች ቃላትን ይሞክሩ ወይም ፍለጋውን ያጽዱ።</string>
+    <string name="state_smart_empty_title">እዚህ ገና ዘፈኖች የሉም</string>
+    <string name="state_favorites_message">የአንድ ዘፈን ልብ ይንኩ፣ እዚህ ይታያል።</string>
+    <string name="state_recent_message">የሚያዳምጧቸው ዘፈኖች እዚህ ይታያሉ።</string>
+    <string name="state_most_message">ሙዚቃ ያዳምጡ፣ በብዛት የሚጫወተውን እዚህ ያያሉ።</string>
+    <string name="state_lyrics_message">የተቀመጠ ግጥም ያላቸው ዘፈኖች እዚህ ይታያሉ።</string>
+    <string name="state_picker_empty_title">የሚታከል ዘፈን አልቀረም</string>
+    <string name="state_picker_empty_message">ሁሉም ዘፈኖችዎ አስቀድመው በዚህ የአጫዋች ዝርዝር ውስጥ ናቸው።</string>
+    <string name="state_playlist_name_required">ለአጫዋች ዝርዝሩ ስም ይጻፉ።</string>
+    <string name="state_video_date_invalid">ያለ ቀን በመጠቀም 2024፣ 2024-05 ወይም 2024-05-31 ይጠቀሙ።</string>
+    <string name="state_hex_invalid">#RRGGBB ቅርጸትን ይጠቀሙ፣ ለምሳሌ #C5A65C።</string>
+    <string name="state_cover_download_failed">ሽፋኑን ማውረድ አልተቻለም። ኢንተርኔትን ያረጋግጡ ወይም ከማዕከለ-ስዕላትዎ አንዱን ይምረጡ።</string>
+</resources>

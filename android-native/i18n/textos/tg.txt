@@ -1,0 +1,621 @@
+home	Саҳифаи асосӣ
+choose_song_to_play	Барои пахш суруд интихоб кунед
+open_player	Кушодани плеер
+open_video	Кушодани видео
+playback_channel	Пахш
+choose_folder	Илова кардани ҷузвдон
+search	Ҷустуҷӯи сурудҳо, иҷрокунандагон, албомҳо…
+songs	Сурудҳо
+folders	Ҷузвдонҳо
+artists	Иҷрокунандагон
+albums	Албомҳо
+no_results	Ягон суруд ёфт нашуд.
+scan_failed	Китобхонаро навсозӣ карда нашуд. Китобхонаи пешина нигоҳ дошта шуд; баъдтар боз кӯшиш кунед.
+scan_folder_unreadable	%1$s хонда нашуд. Барои аз нав интихоб кардан ин ҷо пахш кунед; қисми боқимондаи китобхона навсозӣ шуд.
+playback_failed	Ин сурудро пахш кардан ғайриимкон аст. Файл ва иҷозати ҷузвдонро санҷед.
+playback_connect_failed	Ба плеер пайваст шудан нашуд. Stone-ро аз нав кушоед.
+play	Пахш
+pause	Таваққуф
+next	Навбатӣ
+previous	Қаблӣ
+back	Бозгашт
+shuffle	Омехта
+repeat	Такрор
+volume	Баландии садо
+queue	Навбат
+now_playing	Ҳозир пахш мешавад
+seek	Мавқеи пахш
+search_toggle	Ҷустуҷӯ
+clear_search	Тоза кардани ҷустуҷӯ
+no_songs	Ҳоло суруд нест
+videos	Видеоҳо
+video_count#one	%1$d видео
+video_count#other	%1$d видео
+audio_only	Танҳо аудио
+video_folders	Ҷузвдонҳои видео
+video_layout_grid	Ба шакли шабака
+video_layout_list	Ба шакли рӯйхат
+playlists	Плейлистҳо
+sort	Мураттабсозӣ
+settings	Танзимот
+sort_title	Ном (А–Я)
+sort_duration	Давомнокӣ
+sort_size	Андоза
+sort_most_played	Бештар шунидашуда
+sort_lyrics	Матни сурудҳо
+ascending	Афзуншаванда
+descending	Камшаванда
+song_count#one	%1$d суруд
+song_count#other	%1$d суруд
+tap_to_play	Барои пахш ламс кунед
+player_now	Ҳозир пахш мешавад
+close_player	Пӯшидани плеер
+favorite	Дӯстдошта
+more_options	Амалҳои дигар
+equalizer	Эквалайзер
+analyze_audio	Таҳлили аудио
+compare_original	Муқоиса бо асл
+lyrics	Матни суруд
+lyrics_badge	Матн
+lyrics_add	Илова кардани матн
+lyrics_edit	Таҳрири матн
+lyrics_paste	Гузоштан
+save	Нигоҳ доштан
+lyrics_placeholder	Матни суруд ё мундариҷаи LRC-ро гузоред…
+no_lyrics	Матн нест
+search_lyrics	Ҷустуҷӯи матн
+lyrics_browser_title	Ҷустуҷӯи матн
+lyrics_browser_copy	Нусхабардорӣ
+lyrics_select_to_copy	Аввал матнро интихоб кунед.
+go_to_current_song	Ба суруди ҷорӣ гузаштан
+clear_queue	Тоза кардани навбат
+clear_queue_title	Тоза кардани навбати пахш
+clear_queue_message	Навбати ҷории пахш тоза карда шавад?
+hold_to_reorder	Барои тағйири тартиб нигоҳ доред
+repeat_one	Такрори яке
+repeat_all	Такрори ҳама
+tag_editor	Муҳаррири тегҳо
+cover	Муқова
+add_to_playlist	Ба плейлист илова кардан
+share	Мубодила
+speed	Суръат
+set_ringtone	Ҳамчун оҳанги занг гузоштан
+sleep_timer	Таймери хоб
+sleep_timer_active	Таймери хоб фаъол аст
+delete	Нест кардан
+manage	Идора кардан
+delete_album	Нест кардани албом
+select_all	Ҳамаро интихоб кардан
+selected_count#one	%1$d интихоб шуд
+selected_count#other	%1$d интихоб шуд
+delete_selected_message#one	%1$d суруди интихобшуда нест карда шавад?
+delete_selected_message#other	%1$d суруди интихобшуда нест карда шаванд?
+video_scale	Миқёс
+default_value	Пешфарз
+off	Хомӯш
+minutes_later#one	Пас аз %1$d дақиқа
+minutes_later#other	Пас аз %1$d дақиқа
+finish_current_track	Тамом кардани треки охирин
+custom_sleep_time	Вақти дигар
+hours	соат
+minutes_short	дақ
+set_sleep_timer	Гузоштани таймери хоб
+custom	Шахсӣ
+set_custom	Гузоштан
+artist	Иҷрокунанда
+album	Албом
+genre	Жанр
+ringtone_start	Оғози порча: %1$s
+ringtone_ready	Оҳанги занг гузошта шуд
+ringtone_failed	Оҳанги зангро гузоштан нашуд
+allow_and_continue	Иҷозат додан ва идома додан
+delete_song_title	Суруд нест карда шавад?
+delete_song_message	Суруд ба «Ба наздикӣ нестшуда» мегузарад. Худи файл ҳоло нест карда намешавад.
+cancel	Бекор кардан
+eq_normal	Муқаррарӣ
+eq_bass	Тақвияти бас
+eq_voice	Тақвияти овоз
+eq_treble	Тақвияти басомадҳои баланд
+eq_pop	Поп
+eq_custom	Шахсӣ
+eq_by_genre	Аз рӯи жанр
+eq_by_genre_hint	Ҳангоми иваз шудани суруд танзими жанри он истифода мешавад (электронӣ, рок, лотинӣ…). Агар жанр надошта бошад, танзими шумо боқӣ мемонад.
+eq_hiphop	Хип-хоп
+eq_rock	Рок
+eq_electronic	Электронӣ
+eq_heavy_metal	Хеви-метал
+eq_folk	Мусиқии халқӣ
+eq_dance	Рақсӣ
+eq_jazz	Ҷаз
+eq_classical	Классикӣ
+eq_latin	Лотинӣ
+favorite_songs	Сурудҳои дӯстдошта
+recently_played	Ба наздикӣ шунидашуда
+most_played	Бештар шунидашуда
+with_lyrics	Бо матн
+new_playlist	Плейлисти нав
+playlist_name	Номи плейлист
+create	Эҷод кардан
+add_to_playlist_title	Ба плейлист илова кардан
+no_playlists	Аввал плейлист эҷод кунед
+recently_deleted	Ба наздикӣ нестшуда
+restore	Барқарор кардан
+recently_deleted_hint	Барқарор кунед ё аз дастгоҳ комилан нест кунед.
+trash_empty	Сабад холӣ аст.
+empty_trash	Холӣ кардан
+delete_forever	Комилан нест кардан
+delete_forever_title	Комилан нест карда шавад?
+delete_forever_message#one	Файли %1$d суруд аз дастгоҳ нест карда мешавад. Инро бозгардонидан ғайриимкон аст.
+delete_forever_message#other	Файлҳои %1$d суруд аз дастгоҳ нест карда мешаванд. Инро бозгардонидан ғайриимкон аст.
+delete_forever_failed#one	%1$d файлро нест кардан нашуд. Иҷозати ҷузвдонро санҷед.
+delete_forever_failed#other	%1$d файлро нест кардан нашуд. Иҷозати ҷузвдонро санҷед.
+video_media	Видеоҳо
+no_videos	Ҳоло видео нест
+choose_video_folder	Ҷузвдони видеоро интихоб кунед
+hardware_acceleration	Суръатбахшии сахтафзорӣ
+hardware_acceleration_intro	Дастрасӣ аз дастгоҳ, баромади аудио ва формат вобаста аст.
+accel_automatic	Худкор
+accel_disabled	Хомӯш
+accel_decoding	Суръатбахшии рамзкушоӣ
+accel_full	Суръатбахшии пурра
+accel_adaptive	Сарфаи ҳадди аксари батарея
+accel_automatic_info	Android роҳи мувофиқро интихоб мекунад.
+accel_disabled_info	Суръатбахшии иловагӣ дархост намешавад.
+accel_decoding_info	Агар имкон бошад, рамзкушоии сахтафзориро афзалтар медонад.
+accel_full_info	Агар сахтафзор дастгирӣ кунад, offload-и аудиоро афзалтар медонад.
+accel_adaptive_info	Кори доимиро кам мекунад: агар баромади аудио иҷозат диҳад, протсессорро озод мекунад ва роҳи эҳтиётии бехатарро нигоҳ медорад.
+hardware_acceleration_note	Суръатбахшии рамзкушоӣ бо offload-и аудио як нест. Android метавонад ба роҳи муқаррарӣ баргардад.
+settings_theme	Мавзӯъ
+immersive_screen	Экрани пурра
+immersive_screen_hint	Дар тамоми барнома панелҳои системаро пинҳон мекунад: саҳифаи асосӣ, китобхона, плеер, видеоҳо, плейлистҳо ва танзимот. Android метавонад онҳоро бо ишора муваққатан нишон диҳад.
+settings_language	Забон
+settings_playback	Танзимоти пахш
+video_settings	Видео
+video_settings_hint	Видеоҳои уфуқӣ дар экрани пурра кушода мешаванд ва онро бе вайроншавӣ пур мекунанд. Буриданро дар идоракунии плеер иваз карда метавонед.
+video_controls	Идоракунии видео
+video_controls_hint	Нишонаҳои зери пешнамоиш ва плеери видеоро интихоб ва мураттаб кунед.
+video_preview_empty	Пешнамоиши видео
+video_preview_empty_hint	Аввал видео интихоб кунед. Stone дар ин ҷо охирин пахшшударо нигоҳ медорад.
+move_up	Ба боло
+move_down	Ба поён
+video_scale_auto	Худкор (уфуқӣ ZOOM, амудӣ FIT)
+video_scale_fit	Мувофиқ кардан (FIT, бе буридан)
+video_scale_zoom	Пур кардан (ZOOM, таносубро нигоҳ медорад)
+video_scale_fill	Кашидан (FILL, метавонад вайрон кунад)
+video_scale_toggle	Иваз кардани буриш
+settings_search_hint	Ҷустуҷӯи танзимот…
+settings_no_results	Барои ин ҷустуҷӯ танзимот нест.
+settings_section_library	Китобхона
+settings_section_system	Система
+settings_section_appearance	Фардикунонӣ
+settings_section_about	Кумак ва дар бораи Stone
+playback_section_mode	Реҷа ва сифат
+playback_section_behavior	Рафтор
+audio_mode	Реҷаи пахш
+system_diagnostics	Ташхиси васеи система
+system_diagnostics_hint	Ҳолати Stone, хотира, CPU, аудио, батарея ва ҳарорат — ҳангоми зарурат.
+diagnostics_system_status	Ҳолати система
+diagnostics_device	Дастгоҳ
+diagnostics_device_model	Модел
+diagnostics_api_level	Сатҳи API
+audio_diagnostics_intro	Ин маълумот танҳо ҳангоми кушодани ин экран хонда мешавад. Stone дар замина ҳеҷ чизро назорат намекунад.
+refresh_metrics	Навсозии маълумот
+device_ram_used	RAM-и истифодашудаи дастгоҳ
+ram_available	RAM-и дастрас
+process_heap	Хотираи Stone
+battery_level	Батарея
+diagnostics_running	Таҳлил шуда истодааст…
+start_diagnostics	Оғози ташхис
+diagnostics_summary	Хулоса
+device_memory	Хотираи дастгоҳ
+diagnostics_audio	Аудио
+audio_ab_title	Санҷиши аудиои A/B (танҳо ташхис)
+audio_ab_hint	A рафтори ҷориро нигоҳ медорад. B бе тағйир додани баландии садои Android ё Stone аз LoudnessEnhancer мегузарад.
+audio_ab_mode_a	Реҷаи A: рафтори ҷорӣ
+audio_ab_mode_b	Реҷаи B: бе LoudnessEnhancer
+audio_ab_mark_loud	Қайди тақвият
+audio_ab_mark_normal	Қайди баробарӣ
+diagnostics_energy	Энергия
+diagnostics_advanced	Ташхиси васеъ
+diagnostic_status	Ҳолат
+cpu_stone	CPU-и Stone
+cpu_threads	Ҷараёнҳои фаъол
+pss_total	PSS-и умумӣ
+pss_native	PSS-и маҳаллӣ
+pss_dalvik	PSS-и идорашаванда
+native_heap	Heap-и маҳаллӣ
+audio_route	Роҳи аудио
+audio_errors	Хатоҳои пахш
+audio_latency	Таъхир
+battery_temperature	Ҳарорати батарея
+charging_state	Пуркунӣ
+charging	Пур шуда истодааст
+not_charging	Пур намешавад
+thermal_status	Ҳолати гармӣ
+low_memory	Хотира кам аст
+low_memory_threshold	Ҳадди хотираи кам
+session_samples	Намунаҳо дар сеанс
+not_available	Дастрас нест
+stone_consumption	Масрафи Stone
+stone_consumption_hint	Танҳо маълумоти раванди Stone; масрафи умумии телефон нест.
+diagnostics_limitations	Таъхири воқеӣ, масрафи дақиқ бо mAh ва баъзе хусусиятҳои дастгоҳ тавассути API-ҳои умумии Android дастрас нестанд. Онҳо ҳамчун ченаки воқеӣ нишон дода намешаванд.
+export_diagnostics	Мубодилаи ҳисоботи JSON
+audio_mode_intro	Интихоб кунед, ки мусиқиро чӣ тавр шунидан мехоҳед.
+audio_mode_battery	Сарфаи батарея
+audio_mode_balanced	Мутавозин
+audio_mode_hifi	Кино
+audio_mode_battery_info	Барои он ки батарея дарозтар кор кунад, ҳангоми фаъол будан бори CPU-ро кам мекунад ва эффектҳои аудиоро хомӯш мекунад.
+audio_mode_balanced_info	Тавозуни масраф, устуворӣ ва сифат.
+audio_mode_hifi_info	Агар дастгоҳ иҷозат диҳад, сифат ва суръатбахшии пурраро афзалтар медонад.
+quick_action_activated	%1$s фаъол шуд
+about_stone	Дар бораи Stone
+feedback_title	Фикру мулоҳиза ва пешниҳодҳо
+feedback_report_bug	Гузориш дар бораи хато
+feedback_suggest_feature	Пешниҳоди имконият
+feedback_send_opinion	Фиристодани фикр
+feedback_category	Категория
+feedback_add_attachment	Илова кардани скриншот
+feedback_remove_attachment	Хориҷ кардани замима
+feedback_include_technical	Илова кардани версия, Android ва экрани ҷорӣ (ихтиёрӣ)
+feedback_review_before_share	Ҳеҷ чиз худкор фиристода намешавад. Барномаи фиристодашавандаро худатон интихоб мекунед.
+feedback_share_title	Мубодилаи ҳисоботи Stone
+feedback_subject	Ҳисоботи Stone
+feedback_no_share_app	Барномае барои мубодилаи ҳисобот нест.
+feedback_type_line	Навъ: %1$s
+feedback_category_line	Категория: %1$s
+feedback_technical_header	Маълумоти техникии иҷозатдодашуда
+feedback_app_version	Версияи Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Экран: %1$s
+feedback_shake_title	Барои гузориш ҷунбонед
+feedback_shake_hint	Вақте ки телефонро қасдан меҷунбонед, шаклро мекушояд.
+feedback_lyrics	Матни сурудҳо
+feedback_ads	Реклама
+feedback_missing_file	Файл ёфт нашуд
+feedback_unplayable	Файл пахш намешавад
+feedback_stops	Мусиқӣ қатъ мешавад
+feedback_slow	Барнома суст кор мекунад
+feedback_other	Дигар
+feedback_details	Тафсилот *
+feedback_details_hint	Фикр, ғоя ё мушкилоти худро нависед…
+feedback_attachments	Скриншотҳо ё видеоҳо (ихтиёрӣ)
+music_reminders	Ёдраскуниҳои мусиқӣ
+version_label	Версияи %1$s
+rate_stone	Ба мо баҳо диҳед
+privacy_policy	Сиёсати махфият
+terms_service	Шартҳои хизматрасонӣ
+open_source_licenses	Иҷозатномаҳои кодаш кушода
+theme_dark	Графит
+theme_gray	Хокистарӣ
+theme_midnight	Нисфи шаб
+theme_amoled	Сиёҳи AMOLED
+theme_light	Равшан
+play_with_others	Пахш бо барномаҳои дигар
+play_with_others_hint	Ба садои Stone иҷозат медиҳад, ки бо барномаҳои дигар омехта шавад.
+gapless	Пахши бефосила
+gapless_hint	Сурудҳоро бе хомӯшӣ дар байн мепайвандад ва хомӯшии сабтшудаи аввал ва охири ҳар файлро мегузарад.
+crossfade	Гузариши ҳамвор
+crossfade_hint	Дар охири ҳар суруд садоро паст мекунад, дар ҳоле ки суруди навбатӣ ворид мешавад.
+notify_new_files	Огоҳиҳо дар бораи файлҳои нав
+audio_output_intro	Бинед, ки Android ҳоло кадом баромадро истифода мебарад. Интихоби васеъ аз система ва дастгоҳҳои пайвастшуда вобаста аст.
+audio_output_current	Баромади ҷорӣ
+audio_output_open_settings	Кушодани танзимоти аудиои система
+restore_defaults	Барқарор кардани пешфарзҳо
+playlist_cover_title	Муқоваи плейлист
+playlist_cover_message	Муқоваи худро интихоб кунед ё ба мозаикаи муқоваҳои худкор баргардед.
+choose_cover	Интихоби муқова
+restore_automatic_cover	Барқарор кардани худкор
+playing	Пахш мешавад
+empty_playlist	Плейлисти холӣ
+video_metadata_description	Тавсиф ё шарҳ
+video_metadata_author	Муаллиф ё эҷодкунанда
+video_metadata_date	Сана
+video_metadata_genre	Жанр
+video_metadata_frame	Истифодаи кадри ҷорӣ
+video_metadata_internal_status	Тағйирот дар видеоҳои .mmpt5 бе аз нав навиштани файл дар Stone нигоҳ дошта мешаванд.
+video_metadata_saved_native	Метамаълумот ба файл навишта шуд ва дар Stone нигоҳ дошта шуд.
+video_metadata_saved_internal	Метамаълумот дар Stone нигоҳ дошта шуд; файли аслӣ тағйир наёфт.
+video_metadata_native_failed	Файлро тағйир додан нашуд. Тағйирот дар Stone нигоҳ дошта шуданд.
+video_metadata_keywords	Тегҳо (калимаҳои калидӣ)
+video_metadata_keywords_hint	консерт, зинда, 2024
+video_metadata_date_hint	2024 ё 2024-05-31
+video_metadata_remove_cover	Хориҷ кардани миниатюра
+video_metadata_image_failed	Тасвирро нигоҳ доштан нашуд
+video_metadata_save_failed	Метамаълумотро нигоҳ доштан нашуд
+device_scan	Скан кардани тамоми дастгоҳ
+device_scan_subtitle	Файлҳои .mmpt2 ва .mmpt5-и шуморо дар индекси Android ҷустуҷӯ мекунад. Агар пайдо нашаванд, ҷузвдони онҳоро интихоб кунед.
+device_scan_hint	Stone индекси медиаи Android-ро истифода мебарад: зуд аст ва ҳар файлро намекушояд. Ҷузвдонҳои дастӣ интихобшуда низ кор мекунанд.
+auto_rescan	Скани худкор
+auto_rescan_subtitle	Ҳангоми кушодани Stone китобхонаро навсозӣ мекунад (на зиёда аз як бор дар 15 дақиқа).
+device_scan_granted	Дастрасӣ дода шуд: тамоми дастгоҳ скан мешавад.
+device_scan_missing	Иҷозати мусиқӣ ва видео нест.
+device_scan_grant	Додани дастрасӣ
+device_scan_open_settings	Кушодани танзимоти барнома
+tags_saved_in_file	Тегҳо дар файли аслӣ нигоҳ дошта шуданд.
+tags_format_unsupported	Тегҳоро танҳо дар файлҳои .mmpt2 таҳрир кардан мумкин аст. Аввал ин файлро табдил диҳед.
+audio_mode_sleepy	Хоб
+audio_mode_sleepy_info	Барои шунидан дар бистар бе халал: баландии ҳадди аксар дар 10 % мемонад ва сатҳҳои хеле паст нарм шунида мешаванд. Батареяро сарфа мекунад.
+audio_mode_sports	Варзиш
+audio_mode_sports_info	Тамаркуз ҳангоми ҳаракат: сифати хуб ва пахши устувор. Барои пасткунии садо омода аст.
+anc_coming_soon	Пасткунии садо бо гӯшмонакҳои симдор меояд. Ҳоло дастрас нест.
+anc	Пасткунии садо (ANC)
+folder_count#one	%1$d ҷузвдон
+folder_count#other	%1$d ҷузвдон
+video_rotate	Гардондани экран
+video_rewind_10	10 с ба қафо
+video_forward_10	10 с ба пеш
+video_mute	Хомӯш кардани садо
+play_mode	Реҷаи пахш
+information	Маълумот
+video_scale_short_auto	Худкор
+video_scale_short_fit	Асл
+video_scale_short_zoom	Пур
+video_scale_short_fill	Кашида
+repeat_off	Такрор хомӯш
+hold_speed_banner	Суръати пахш
+selection_add_to	Илова ба…
+selection_play_next	Баъдӣ пахш кардан
+selection_no_playlists	Ҳоло плейлист нест. Дар бахши Плейлистҳо эҷод кунед.
+close	Пӯшидан
+tags_edit_title	Таҳрири тегҳо
+video_edit_title	Таҳрири маълумоти видео
+tags_suggestion	Маълумоти пешниҳодшудаи суруд
+tags_suggestion_name	Ном: %1$s
+tags_suggestion_artist	Иҷрокунанда: %1$s
+tags_replace	Иваз кардан
+tags_name	Ном
+tags_artist_hint	Номи иҷрокунандаро нависед
+tags_change	Тағйир додан
+tags_path	Роҳи файл
+tags_duration	Давомнокӣ
+tags_size	Андоза
+video_more_details	Тафсилоти бештар
+color_gold	Тиллоӣ
+color_blue	Кабуд
+color_white	Сафед
+color_coffee	Қаҳваранг
+color_green	Сабз
+color_red	Сурх
+color_purple	Арғувонӣ
+color_pink	Гулобӣ
+color_soft	Хокистарии нарм
+color_accent	Мисли ранги таъкид
+theme_coffee	Қаҳва
+theme_golden	Тиллоии торик
+custom_intro	Рангҳо, андозаҳо, тасвирҳо ва номи Stone-ро иваз кунед. Тағйиротро фавран мебинед.
+custom_accent	Ранги таъкид (хатҳо, интихоб, нишонаҳои фаъол)
+custom_text_color	Ранги матн
+custom_icon_color	Ранги нишонаҳо
+custom_font_size	Андозаи ҳуруф
+custom_icon_size	Андозаи нишонаҳо
+custom_background	Тасвири замина
+custom_avatar	Акси шумо (танҳо дар Stone)
+custom_pick_image	Интихоб аз галерея
+custom_remove_image	Хориҷ кардан
+custom_app_name	Номи барнома
+custom_app_name_hint	Дар Stone ва дар миёнбур намоён аст.
+custom_shortcut	Эҷоди миёнбур бо ин ном ва тасвир
+custom_shortcut_hint	Android ба барнома иҷозат намедиҳад, ки нишона ё номи худро дар рӯйхати барномаҳо иваз кунад; миёнбур дар экрани асосӣ бо тасвир ва номи интихобкардаи шумо пайдо мешавад.
+custom_shortcut_unsupported	Лончери шумо миёнбурҳои часпондашударо дастгирӣ намекунад.
+custom_reset	Аз нав танзим кардани фардикунонӣ
+audio_mode_custom	Шахсӣ
+audio_mode_custom_info	Баландии ҳадди аксар ва тақвияти шумо (Танзимот › Сатҳҳои аудио).
+audio_levels_title	Сатҳҳои аудио
+audio_levels_intro	Баландии ҳадди аксар ва тақвиятро барои ҳар реҷа танзим кунед. Тақвият садоро болотар аз баландии Android паст ё баланд мекунад.
+audio_levels_battery	Сарфаи батарея ҳамеша 100 % -и Android-ро бе эффектҳо истифода мебарад.
+audio_levels_reset	Барқарор кардани сатҳҳо
+layout_compact_action	Ба шакли рӯйхати фишурда
+theme_ocean	Уқёнус
+theme_forest	Ҷангал
+theme_wine	Шароб
+theme_violet	Бунафш
+theme_slate	Шифер
+api_copied	Нусхабардорӣ шуд
+api_confirm_title	Агент мехоҳад тағйир ворид кунад
+api_confirm_allow	Иҷозат додан
+api_confirm_deny	Рад кардан
+color_orange	Норинҷӣ
+color_teal	Сабзи кабудтоб
+color_custom	Шахсӣ
+custom_hue	Тобиш
+custom_saturation	Сериқӣ
+custom_brightness	Равшанӣ
+custom_color_hint	Лағжандаҳоро ҳаракат диҳед ё рангро нависед, масалан #3FA7FF.
+custom_launcher_icon	Маскот ва нишонаи экрани асосӣ
+custom_launcher_icon_hint	Маскоти интихобшуда дар Stone ва ҳамчун нишонаи экрани асосӣ намоён мешавад. Баъзе лончерҳо барои навсозӣ чанд сония вақт мегиранд.
+sleep_timer_remaining	%1$s монд · то %2$s
+sleep_add_minutes	+%1$d дақ
+sleep_fade_out	Дар охир оҳиста паст кардан
+sleep_fade_out_hint	Дар дақиқаи охир садо оҳиста хомӯш мешавад.
+sleep_end_of_track	Дар охири ин суруд
+crossfade_seconds	%1$d с
+mascot_penguin	Пингвин
+mascot_panda	Панда
+mascot_koala	Коала
+mascot_otter	Сагобӣ
+feedback_header_hint	Пешниҳод, ғоя ё мушкилоти худро нависед ва ба беҳтар кардани барнома кумак кунед.
+feedback_send_report	Фиристодани ҳисобот
+feedback_send_suggestion	Фиристодани пешниҳод
+onboarding_choose_language	Забони худро интихоб кунед
+onboarding_start	Оғоз
+onboarding_permission_title	Барои пахши мусиқӣ ва видеоҳои шумо
+onboarding_permission_hint	Ба Stone иҷозат диҳед, ки ба мусиқӣ ва видеоҳои ин телефон дастрасӣ дошта бошад. Ҷустуҷӯ дарҳол пас аз иҷозат оғоз мешавад, то ҳангоми воридшавӣ ҳама чиз омода бошад.
+lyrics_auto_title	Ёфтани худкор
+lyrics_auto_searching	Дар lrclib.net ҷустуҷӯ мешавад…
+lyrics_auto_none	Ин суруд ёфт нашуд. Дар интернет ҷустуҷӯ кунед.
+lyrics_auto_offline	Пайвастшавӣ бо lrclib.net нест. Дар интернет ҷустуҷӯ кунед.
+lyrics_auto_web	Ҷустуҷӯ дар интернет
+lyrics_auto_synced	Ҳамоҳангшуда
+lyrics_auto_plain	Матн
+lyrics_auto_match	Мутобиқат: %1$d %%
+lyrics_browser_select_hint	Нусхабардориро пахш кунед: Stone матнро ёфта ба муҳаррир меорад. Агар наёбад, онро дар саҳифа интихоб кунед.
+custom_background_wallpaper	Замина
+custom_background_focus	Фокус
+custom_background_opacity	Ношаффофӣ: %1$d %%
+custom_background_hint	Бо ношаффофии баланд тасвир беҳтар намоён аст, вале хондани матн душвортар мешавад. Фокус марказро равшан ва канорҳоро торик мекунад.
+lyrics_browser_failed	Саҳифа бор нашуд. Пайвастро санҷед ё дар боло манбаи дигарро интихоб кунед.
+new_files_split	Сурудҳо: %1$d · Видеоҳо: %2$d
+notify_new_files_hint	Вақте ки скан сурудҳо ё видеоҳои нав меёбад, огоҳ мекунад.
+new_files_title#one	%1$d файли нав дар Stone
+new_files_title#other	%1$d файли нав дар Stone
+play_mode_all	Такрори ҳама
+play_mode_one	Такрори як суруд
+play_mode_shuffle	Пахши омехтаи ҳама
+playlist_no_songs_yet	Ҳоло суруд нест
+artwork_shape	Шакли муқова
+artwork_round	Шакли мудаввар
+artwork_square	Шакли мураббаъ
+artwork_fullscreen	Экрани пурра
+artwork_fullscreen_hint	Муқова тамоми плеерро дар паси идоракунӣ пур мекунад
+genres	Жанрҳо
+genre_unknown	Бе жанр
+genre_count#one	%1$d жанр
+genre_count#other	%1$d жанр
+custom_font_style	Услуби ҳуруф
+custom_font_roman	Муқаррарӣ
+custom_font_italic	Курсив
+widget_idle	Барои кушодани Stone ламс кунед
+widget_description	Мусиқии худро аз экрани асосӣ идора кунед
+recommendations_title	Тавсияҳо барои шумо
+recommendations_empty	Барои гирифтани тавсияҳо мусиқии бештар илова кунед.
+lyrics_follow	Пайравӣ аз суруд
+lyrics_file_saved	Матн инчунин дар файл нигоҳ дошта шуд: ҳангоми фиристодани суруд бо он меравад.
+lyrics_file_failed	Матн дар Stone нигоҳ дошта шуд, вале на дар файл: %1$s
+lyrics_file_unsupported	Матн дар Stone нигоҳ дошта шуд. Танҳо файлҳои .mmpt2 метавонанд матнро дар дохили худ нигоҳ доранд.
+settings_section_audio	Аудио
+settings_section_video	Видео
+settings_section_notifications	Огоҳиҳо
+personalization_title	Мавзӯъ ва фардикунонӣ
+notify_songs	Сурудҳои нав
+notify_videos	Видеоҳои нав
+notify_when	Кай огоҳ кардан
+notify_instant	Фавран
+notify_scheduled	Дар хулосаи ҳаррӯзаи банақшагирифта
+notify_time	Вақти хулоса
+reminder_time	Вақти ёдраскунӣ
+music_reminders_hint	Даъвати ҳаррӯза барои шунидани мусиқӣ дар вақти интихобкардаи шумо.
+reminder_title	Вақти мусиқии шумост
+reminder_text	Барои кушодани Stone ва идомаи шунидан ламс кунед.
+notify_inexact	Барои сарфаи батарея Android метавонад огоҳиҳои банақшагирифтаро чанд дақиқа пеш ё баъд нишон диҳад.
+settings_output_and_alerts	Баромади аудио
+audio_levels_pick	Реҷаро интихоб кунед ва садоро танзим кунед.
+audio_levels_sleepy_hint	Садои нарм
+audio_levels_balanced_hint	Ҳаррӯза
+audio_levels_hifi_hint	Қуввати бештар
+audio_levels_custom_hint	Ба таври худ
+audio_levels_active	Фаъол
+audio_levels_independent	Танзимоти алоҳида барои ин реҷа
+audio_levels_max	Баландии ҳадди аксар
+audio_levels_gain	Тақвият
+audio_levels_saved	Тағйирот танҳо дар ин реҷа нигоҳ дошта мешаванд.
+tags_auto_title	Пуркунии худкор
+tags_auto_searching	Суруд ҷустуҷӯ мешавад…
+tags_auto_none	Ин суруд ёфт нашуд.
+tags_auto_offline	Пайвастшавӣ бо каталог нест. Интернетро санҷед.
+video_unlock	Кушодани қулф
+video_lock	Қулф кардани экран
+video_size	Андоза
+video_background_play	Пахш дар замина
+video_night_mode	Реҷаи шабона
+video_brightness	Равшанӣ
+video_volume	Баландии садо
+video_properties	Хусусиятҳо
+video_duration	Давомнокӣ
+video_resolution	Возеҳият
+video_file_size	Андозаи файл
+video_modified	Тағйир ёфт
+crash_last_title	Пӯшидашавии ғайричашмдошти охирин
+crash_last_hint	Нусхабардорӣ кунед ё мубодила кунед, то мо онро ислоҳ кунем. Танҳо дар ин телефон нигоҳ дошта мешавад.
+crash_copy	Нусхабардорӣ
+hub_link_permission	Пайвастшавӣ бо Gateway Hub
+act_permission	Фармонҳо байни барномаҳои оила
+quick_tools	Абзорҳои зуд
+mode_on	Фаъол
+mode_off	Хомӯш
+look_tab_appearance	Намуд
+look_tab_player	Плеер
+look_tab_identity	Шахсият
+artwork_spin	Ҳангоми пахш давр задан
+look_preview	Пешнамоиш
+look_preview_song	Суруди намунавӣ
+genre_sort_name	Ном (А–Я)
+genre_sort_name_reverse	Ном (Я–А)
+genre_sort_most	Аввал бо сурудҳои бештар
+genre_sort_least	Аввал бо сурудҳои камтар
+hub_ipc_title	Пайвасти IPC бо Gateway Hub
+hub_ipc_intro	Stone портҳо намекушояд ва суроғаи оммавӣ надорад: абзорҳояш танҳо барои Arka (Gateway Hub) тавассути IPC-и маҳаллии Android дастрасанд. Arka худ ҳал мекунад, ки бо овоз, дар чат ё тавассути пули берунааш чиро истифода барад.
+hub_ipc_on	Arka метавонад абзорҳои Stone-ро истифода барад
+hub_ipc_off	Ҳеҷ кас берун аз Stone абзорҳои онро истифода бурда наметавонад
+hub_ipc_secure	Имзо санҷида шуд · канали тасдиқшудаи IPC
+hub_ipc_secure_hint	Танҳо бастаи расмии Arka бо имзои шумо. Ҳар дархост имзо мешавад (HMAC-SHA256 барои ҳар сеанс). Портҳои кушода: 0.
+hub_ipc_go	Гузаштан ба Hub
+hub_ipc_activity	Фаъолияти охирин
+hub_ipc_none	Arka ҳанӯз ҳеҷ чизро даъват накардааст.
+hub_ipc_denied	рад шуд
+hub_ipc_no_arka	Барои пайваст кардани Stone, Arka (Gateway Hub)-ро насб кунед.
+hub_ipc_status_on	Тавассути IPC пайваст аст
+hub_ipc_status_off	Хомӯш
+motor_folder	Ҷузвдони таъинот
+conv_menu	Табдилдиҳанда
+conv_hint	Мусиқиро ба .mmpt2 ва видеоро ба .mmpt5 — форматҳои худи Stone — табдил диҳед: он танҳо онҳоро пахш мекунад. Ҷузвдони манбаъ ва таъинотро интихоб кунед; файлҳои аслӣ бетағйир мемонанд.
+conv_formats	MP3, M4A, AAC, FLAC, OGG ва WAV (ба .mmpt2) ва видеоҳои MP4, MOV, M4V ва 3GP-ро (ба .mmpt5, бо кодеки видеоии худ; ҳар видео чанд дақиқа вақт мегирад) қабул мекунад.
+conv_source	Ҷузвдони манбаъ
+conv_destination	Ҷузвдони таъинот
+conv_no_folder	Интихоб нашудааст
+conv_pick	Интихоби ҷузвдон
+conv_change	Иваз кардан
+conv_start	Оғози табдил
+conv_stop	Қатъ кардан
+conv_slow	Табдили оҳиста
+conv_slow_hint	Як суруд дар як вақт, бо танаффус: телефон гарм намешавад ва барномаҳои дигар ҳамвор кор мекунанд. Вақти бештар мегирад.
+conv_same_folder	Манбаъ ва таъинот наметавонанд як ҷузвдон бошанд.
+conv_progress	Табдили %1$d аз %2$d: %3$s
+conv_done	Тайёр: %1$d табдил шуд, %2$d аллакай буданд, %3$d бо хато.
+conv_completed#one	%1$d суруди аллакай табдилшуда муқова ва тегҳои аслиро гирифт.
+conv_completed#other	%1$d суруди аллакай табдилшуда муқова ва тегҳои аслиро гирифтанд.
+conv_stopped	Қатъ шуд: %1$d табдил шуд, %2$d аллакай буданд, %3$d бо хато. Метавонед боқимондаро идома диҳед.
+conv_empty	Ҷузвдони манбаъ аудио ё видео бо формати дастгиришаванда надорад.
+conv_no_engine	Муҳаррики Stone дар ин телефон дастрас нест.
+conv_no_access	Stone ҷузвдони манбаъро хонда ё ба ҷузвдони таъинот навишта наметавонад.
+new_music_channel	Мусиқии нав барои табдил
+new_music_text	Ба .mmpt2 / .mmpt5 табдил дода шавад? Танҳо ин мусиқӣ табдил дода мешавад, на тамоми ҷузвдон.
+new_music_convert	Табдил додан
+new_music_busy	Табдилдиҳанда аллакай кор мекунад. Ба Танзимот › Табдилдиҳанда нигаред.
+new_music_title#one	%1$d суруди нави табдилнашуда
+new_music_title#other	%1$d суруди нави табдилнашуда
+new_music_converting#one	%1$d файли нав табдил мешавад…
+new_music_converting#other	%1$d файли нав табдил мешаванд…
+color_palette	Палитра
+sort_language	Забон
+tags_language_hint	Масалан: tgk, eng, тоҷикӣ
+playlist_edit	Таҳрир
+playlist_change_image	Иваз кардани тасвир
+add_songs	Илова кардани сурудҳо
+add_action	Илова кардан
+delete_playlist	Нест кардани плейлист
+delete_playlist_message	Плейлист нест карда мешавад; сурудҳо дар китобхонаи шумо мемонанд.
+sort_added	Аз рӯи тартиби илова
+rename	Иваз кардани ном
+playlist_remove_selected	Хориҷ кардан (%1$d)
+state_error_title	Чизе хато шуд
+state_error_message	Анҷом додан нашуд. Метавонед бозгардед ё бори дигар кӯшиш кунед.
+state_retry	Боз кӯшиш кардан
+state_back	Бозгашт
+state_offline	Пайваст нест. Он чи интернет талаб мекунад, ҳангоми пайвастшавӣ иҷро мешавад.
+state_loading	Бор шуда истодааст
+state_songs_message	Ҷузвдонеро, ки мусиқиатонро дар он нигоҳ медоред, интихоб кунед ва Stone онро дар ин ҷо нишон медиҳад.
+state_songs_action	Интихоби ҷузвдони мусиқӣ
+state_videos_message	Ҷузвдонеро, ки видеоҳоятонро дар он нигоҳ медоред, интихоб кунед ва онҳо дар ин ҷо пайдо мешаванд.
+state_videos_action	Интихоби ҷузвдони видео
+state_search_message	Калимаҳои дигарро санҷед ё ҷустуҷӯро тоза кунед.
+state_smart_empty_title	Дар ин ҷо ҳоло суруд нест
+state_favorites_message	Ба дили суруд зер кунед ва он дар ин ҷо пайдо мешавад.
+state_recent_message	Сурудҳое, ки гӯш мекунед, дар ин ҷо пайдо мешаванд.
+state_most_message	Мусиқӣ гӯш кунед ва дар ин ҷо бештар садододаҳоро мебинед.
+state_lyrics_message	Сурудҳои дорои матни захирашуда дар ин ҷо пайдо мешаванд.
+state_picker_empty_title	Суруде барои илова кардан намонд
+state_picker_empty_message	Ҳамаи сурудҳои шумо аллакай дар ин рӯйхати пахш ҳастанд.
+state_playlist_name_required	Барои рӯйхати пахш ном нависед.
+state_video_date_invalid	Бо санаи воқеӣ 2024, 2024-05 ё 2024-05-31-ро истифода баред.
+state_hex_invalid	Формати #RRGGBB-ро истифода баред, масалан #C5A65C.
+state_cover_download_failed	Муқоваро боргирӣ кардан нашуд. Интернетро санҷед ё яктоашро аз галерея интихоб кунед.

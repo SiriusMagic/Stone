@@ -1,0 +1,621 @@
+home	హోమ్
+choose_song_to_play	ప్లే చేయడానికి పాటను ఎంచుకోండి
+open_player	ప్లేయర్‌ను తెరవండి
+open_video	వీడియోను తెరవండి
+playback_channel	ప్లేబ్యాక్
+choose_folder	ఫోల్డర్‌ను జోడించండి
+search	పాటలు, కళాకారులు, ఆల్బమ్‌లను వెతకండి…
+songs	పాటలు
+folders	ఫోల్డర్‌లు
+artists	కళాకారులు
+albums	ఆల్బమ్‌లు
+no_results	పాటలు ఏవీ కనుగొనబడలేదు.
+scan_failed	లైబ్రరీని అప్‌డేట్ చేయలేకపోయాము. మునుపటి లైబ్రరీ భద్రంగా ఉంది; తర్వాత మళ్లీ ప్రయత్నించండి.
+scan_folder_unreadable	%1$s చదవలేకపోయాము. మళ్లీ ఎంచుకోవడానికి ఇక్కడ నొక్కండి; మిగతా లైబ్రరీ అప్‌డేట్ అయింది.
+playback_failed	ఈ పాటను ప్లే చేయలేము. ఫైల్‌ను, దాని ఫోల్డర్ అనుమతిని తనిఖీ చేయండి.
+playback_connect_failed	ప్లేయర్‌తో కనెక్ట్ కాలేకపోయాము. Stone ను మళ్లీ తెరవండి.
+play	ప్లే చేయండి
+pause	పాజ్ చేయండి
+next	తర్వాతిది
+previous	మునుపటిది
+back	వెనుకకు
+shuffle	షఫుల్
+repeat	రిపీట్
+volume	వాల్యూమ్
+queue	క్యూ
+now_playing	ఇప్పుడు ప్లే అవుతోంది
+seek	ప్లేబ్యాక్ స్థానం
+search_toggle	వెతకండి
+clear_search	శోధనను క్లియర్ చేయండి
+no_songs	ఇంకా పాటలు లేవు
+videos	వీడియోలు
+video_count#one	%1$d వీడియో
+video_count#other	%1$d వీడియోలు
+audio_only	ఆడియో మాత్రమే
+video_folders	వీడియో ఫోల్డర్‌లు
+video_layout_grid	గ్రిడ్‌గా చూపించండి
+video_layout_list	జాబితాగా చూపించండి
+playlists	ప్లేలిస్ట్‌లు
+sort	క్రమబద్ధీకరించండి
+settings	సెట్టింగ్‌లు
+sort_title	శీర్షిక (A–Z)
+sort_duration	వ్యవధి
+sort_size	పరిమాణం
+sort_most_played	ఎక్కువగా విన్నవి
+sort_lyrics	పాట సాహిత్యం
+ascending	ఆరోహణ క్రమం
+descending	అవరోహణ క్రమం
+song_count#one	%1$d పాట
+song_count#other	%1$d పాటలు
+tap_to_play	ప్లే చేయడానికి నొక్కండి
+player_now	ఇప్పుడు ప్లే అవుతోంది
+close_player	ప్లేయర్‌ను మూసివేయండి
+favorite	ఇష్టమైనవి
+more_options	మరిన్ని చర్యలు
+equalizer	ఈక్వలైజర్
+analyze_audio	ఆడియోను విశ్లేషించండి
+compare_original	అసలుతో పోల్చండి
+lyrics	సాహిత్యం
+lyrics_badge	సాహిత్యం
+lyrics_add	సాహిత్యం జోడించండి
+lyrics_edit	సాహిత్యం సవరించండి
+lyrics_paste	అతికించండి
+save	సేవ్ చేయండి
+lyrics_placeholder	పాట సాహిత్యాన్ని లేదా LRC కంటెంట్‌ను అతికించండి…
+no_lyrics	సాహిత్యం లేదు
+search_lyrics	సాహిత్యం వెతకండి
+lyrics_browser_title	సాహిత్యం వెతకండి
+lyrics_browser_copy	కాపీ చేయండి
+lyrics_select_to_copy	ముందుగా టెక్స్ట్‌ను ఎంచుకోండి.
+go_to_current_song	ప్రస్తుత పాటకు వెళ్లండి
+clear_queue	క్యూను క్లియర్ చేయండి
+clear_queue_title	ప్లేబ్యాక్ క్యూను క్లియర్ చేయండి
+clear_queue_message	ప్రస్తుత ప్లేబ్యాక్ క్యూను క్లియర్ చేయాలా?
+hold_to_reorder	క్రమం మార్చడానికి నొక్కి పట్టుకోండి
+repeat_one	ఒకదాన్ని రిపీట్ చేయండి
+repeat_all	అన్నీ రిపీట్ చేయండి
+tag_editor	ట్యాగ్ ఎడిటర్
+cover	కవర్
+add_to_playlist	ప్లేలిస్ట్‌కు జోడించండి
+share	షేర్ చేయండి
+speed	వేగం
+set_ringtone	రింగ్‌టోన్‌గా సెట్ చేయండి
+sleep_timer	స్లీప్ టైమర్
+sleep_timer_active	స్లీప్ టైమర్ ఆన్‌లో ఉంది
+delete	తొలగించండి
+manage	నిర్వహించండి
+delete_album	ఆల్బమ్‌ను తొలగించండి
+select_all	అన్నీ ఎంచుకోండి
+selected_count#one	%1$d ఎంచుకోబడింది
+selected_count#other	%1$d ఎంచుకోబడ్డాయి
+delete_selected_message#one	ఎంచుకున్న %1$d పాటను తొలగించాలా?
+delete_selected_message#other	ఎంచుకున్న %1$d పాటలను తొలగించాలా?
+video_scale	స్కేల్
+default_value	డిఫాల్ట్
+off	ఆఫ్
+minutes_later#one	%1$d నిమిషంలో
+minutes_later#other	%1$d నిమిషాల్లో
+finish_current_track	చివరి ట్రాక్‌ను పూర్తి చేయండి
+custom_sleep_time	వేరే సమయం
+hours	గం
+minutes_short	ని
+set_sleep_timer	స్లీప్ టైమర్ సెట్ చేయండి
+custom	అనుకూలం
+set_custom	సెట్ చేయండి
+artist	కళాకారుడు
+album	ఆల్బమ్
+genre	శైలి
+ringtone_start	భాగం ప్రారంభం: %1$s
+ringtone_ready	రింగ్‌టోన్ సెట్ అయింది
+ringtone_failed	రింగ్‌టోన్ సెట్ చేయలేకపోయాము
+allow_and_continue	అనుమతించి కొనసాగండి
+delete_song_title	పాటను తొలగించాలా?
+delete_song_message	పాట «ఇటీవల తొలగించినవి» కి వెళ్తుంది. ఫైల్ ఇంకా తొలగించబడదు.
+cancel	రద్దు చేయండి
+eq_normal	సాధారణం
+eq_bass	బాస్ పెంచండి
+eq_voice	గొంతు పెంచండి
+eq_treble	ట్రెబుల్ పెంచండి
+eq_pop	పాప్
+eq_custom	అనుకూలం
+eq_by_genre	శైలి ప్రకారం
+eq_by_genre_hint	పాట మారినప్పుడు దాని శైలి సెట్టింగ్ వర్తిస్తుంది (ఎలక్ట్రానిక్, రాక్, లాటిన్…). శైలి లేకపోతే మీ సెట్టింగ్ అలాగే ఉంటుంది.
+eq_hiphop	హిప్-హాప్
+eq_rock	రాక్
+eq_electronic	ఎలక్ట్రానిక్
+eq_heavy_metal	హెవీ మెటల్
+eq_folk	జానపదం
+eq_dance	నృత్యం
+eq_jazz	జాజ్
+eq_classical	శాస్త్రీయం
+eq_latin	లాటిన్
+favorite_songs	ఇష్టమైన పాటలు
+recently_played	ఇటీవల విన్నవి
+most_played	ఎక్కువగా విన్నవి
+with_lyrics	సాహిత్యంతో
+new_playlist	కొత్త ప్లేలిస్ట్
+playlist_name	ప్లేలిస్ట్ పేరు
+create	సృష్టించండి
+add_to_playlist_title	ప్లేలిస్ట్‌కు జోడించండి
+no_playlists	ముందుగా ఒక ప్లేలిస్ట్ సృష్టించండి
+recently_deleted	ఇటీవల తొలగించినవి
+restore	పునరుద్ధరించండి
+recently_deleted_hint	పునరుద్ధరించండి లేదా పరికరం నుండి శాశ్వతంగా తొలగించండి.
+trash_empty	ట్రాష్ ఖాళీగా ఉంది.
+empty_trash	ఖాళీ చేయండి
+delete_forever	శాశ్వతంగా తొలగించండి
+delete_forever_title	శాశ్వతంగా తొలగించాలా?
+delete_forever_message#one	%1$d పాట ఫైల్ పరికరం నుండి తొలగించబడుతుంది. దీన్ని రద్దు చేయలేము.
+delete_forever_message#other	%1$d పాటల ఫైల్‌లు పరికరం నుండి తొలగించబడతాయి. దీన్ని రద్దు చేయలేము.
+delete_forever_failed#one	%1$d ఫైల్‌ను తొలగించలేకపోయాము. ఫోల్డర్ అనుమతిని తనిఖీ చేయండి.
+delete_forever_failed#other	%1$d ఫైల్‌లను తొలగించలేకపోయాము. ఫోల్డర్ అనుమతిని తనిఖీ చేయండి.
+video_media	వీడియోలు
+no_videos	ఇంకా వీడియోలు లేవు
+choose_video_folder	వీడియో ఫోల్డర్‌ను ఎంచుకోండి
+hardware_acceleration	హార్డ్‌వేర్ వేగవర్ధనం
+hardware_acceleration_intro	లభ్యత పరికరం, ఆడియో అవుట్‌పుట్, ఫార్మాట్‌పై ఆధారపడి ఉంటుంది.
+accel_automatic	ఆటోమేటిక్
+accel_disabled	నిలిపివేయబడింది
+accel_decoding	డీకోడింగ్ వేగవర్ధనం
+accel_full	పూర్తి వేగవర్ధనం
+accel_adaptive	గరిష్ఠ బ్యాటరీ ఆదా
+accel_automatic_info	Android అనుకూల మార్గాన్ని ఎంచుకుంటుంది.
+accel_disabled_info	అదనపు వేగవర్ధనం అభ్యర్థించబడదు.
+accel_decoding_info	సాధ్యమైనప్పుడు హార్డ్‌వేర్ డీకోడింగ్‌కు ప్రాధాన్యం.
+accel_full_info	హార్డ్‌వేర్ మద్దతిస్తే ఆడియో offload కు ప్రాధాన్యం.
+accel_adaptive_info	నిరంతర పనిని తగ్గిస్తుంది: ఆడియో అవుట్‌పుట్ అనుమతిస్తే ప్రాసెసర్‌ను ఖాళీ చేసి, సురక్షిత ప్రత్యామ్నాయ మార్గాన్ని ఉంచుతుంది.
+hardware_acceleration_note	డీకోడింగ్ వేగవర్ధనం, ఆడియో offload ఒకటి కాదు. Android సాధారణ మార్గానికి తిరిగి వెళ్లవచ్చు.
+settings_theme	థీమ్
+immersive_screen	పూర్తి స్క్రీన్
+immersive_screen_hint	యాప్ అంతటా సిస్టమ్ బార్‌లను దాచిపెడుతుంది: హోమ్, లైబ్రరీ, ప్లేయర్, వీడియో, ప్లేలిస్ట్‌లు, సెట్టింగ్‌లు. Android సంజ్ఞతో వాటిని కొద్దిసేపు చూపవచ్చు.
+settings_language	భాష
+settings_playback	ప్లేబ్యాక్ సెట్టింగ్‌లు
+video_settings	వీడియో
+video_settings_hint	అడ్డ వీడియోలు పూర్తి స్క్రీన్‌లో తెరుచుకుని, వక్రీకరణ లేకుండా దాన్ని నింపుతాయి. కత్తిరింపును ప్లేయర్ నియంత్రణల్లో మార్చవచ్చు.
+video_controls	వీడియో నియంత్రణలు
+video_controls_hint	ప్రివ్యూ, వీడియో ప్లేయర్ కింద ఉండే ఐకాన్‌లను ఎంచుకుని, క్రమం ఇవ్వండి.
+video_preview_empty	వీడియో ప్రివ్యూ
+video_preview_empty_hint	ముందుగా ఒక వీడియోను ఎంచుకోండి. చివరగా ప్లే చేసినదాన్ని Stone ఇక్కడ సేవ్ చేస్తుంది.
+move_up	పైకి జరపండి
+move_down	కిందికి జరపండి
+video_scale_auto	ఆటోమేటిక్ (అడ్డంగా ఉంటే ZOOM, నిలువుగా ఉంటే FIT)
+video_scale_fit	సరిపెట్టండి (FIT, కత్తిరించకుండా)
+video_scale_zoom	నింపండి (ZOOM, నిష్పత్తి మారదు)
+video_scale_fill	సాగదీయండి (FILL, వక్రీకరించవచ్చు)
+video_scale_toggle	కత్తిరింపు మార్చండి
+settings_search_hint	సెట్టింగ్‌లను వెతకండి…
+settings_no_results	ఈ శోధనకు సెట్టింగ్‌లు లేవు.
+settings_section_library	లైబ్రరీ
+settings_section_system	సిస్టమ్
+settings_section_appearance	వ్యక్తిగతీకరణ
+settings_section_about	సహాయం, Stone గురించి
+playback_section_mode	మోడ్, నాణ్యత
+playback_section_behavior	ప్రవర్తన
+audio_mode	ప్లేబ్యాక్ మోడ్
+system_diagnostics	అధునాతన సిస్టమ్ నిర్ధారణ
+system_diagnostics_hint	Stone స్థితి, మెమరీ, CPU, ఆడియో, బ్యాటరీ, ఉష్ణోగ్రత — అవసరమైనప్పుడు.
+diagnostics_system_status	సిస్టమ్ స్థితి
+diagnostics_device	పరికరం
+diagnostics_device_model	మోడల్
+diagnostics_api_level	API స్థాయి
+audio_diagnostics_intro	ఈ స్క్రీన్‌ను తెరిచినప్పుడే ఈ డేటా చదవబడుతుంది. Stone బ్యాక్‌గ్రౌండ్‌లో దేనినీ పర్యవేక్షించదు.
+refresh_metrics	డేటాను రిఫ్రెష్ చేయండి
+device_ram_used	పరికరంలో వాడిన RAM
+ram_available	అందుబాటులో ఉన్న RAM
+process_heap	Stone మెమరీ
+battery_level	బ్యాటరీ
+diagnostics_running	విశ్లేషిస్తోంది…
+start_diagnostics	నిర్ధారణ ప్రారంభించండి
+diagnostics_summary	సారాంశం
+device_memory	పరికర మెమరీ
+diagnostics_audio	ఆడియో
+audio_ab_title	ఆడియో A/B పరీక్ష (నిర్ధారణకు మాత్రమే)
+audio_ab_hint	A ప్రస్తుత ప్రవర్తనను ఉంచుతుంది. B Android లేదా Stone వాల్యూమ్ మార్చకుండా LoudnessEnhancer ను దాటవేస్తుంది.
+audio_ab_mode_a	మోడ్ A: ప్రస్తుత ప్రవర్తన
+audio_ab_mode_b	మోడ్ B: LoudnessEnhancer లేకుండా
+audio_ab_mark_loud	పెరుగుదలను గుర్తించండి
+audio_ab_mark_normal	సమానతను గుర్తించండి
+diagnostics_energy	శక్తి
+diagnostics_advanced	అధునాతన నిర్ధారణ
+diagnostic_status	స్థితి
+cpu_stone	Stone CPU
+cpu_threads	సక్రియ థ్రెడ్‌లు
+pss_total	మొత్తం PSS
+pss_native	నేటివ్ PSS
+pss_dalvik	నిర్వహించబడిన PSS
+native_heap	నేటివ్ heap
+audio_route	ఆడియో మార్గం
+audio_errors	ప్లేబ్యాక్ లోపాలు
+audio_latency	ఆలస్యం
+battery_temperature	బ్యాటరీ ఉష్ణోగ్రత
+charging_state	ఛార్జింగ్
+charging	ఛార్జ్ అవుతోంది
+not_charging	ఛార్జ్ కావడం లేదు
+thermal_status	ఉష్ణ స్థితి
+low_memory	మెమరీ తక్కువగా ఉంది
+low_memory_threshold	తక్కువ మెమరీ పరిమితి
+session_samples	సెషన్‌లో నమూనాలు
+not_available	అందుబాటులో లేదు
+stone_consumption	Stone వినియోగం
+stone_consumption_hint	Stone ప్రాసెస్ డేటా మాత్రమే; ఫోన్ మొత్తం వినియోగం కాదు.
+diagnostics_limitations	నిజమైన ఆలస్యం, mAh లో ఖచ్చితమైన వినియోగం, పరికరం యొక్క కొన్ని లక్షణాలు పబ్లిక్ Android API ద్వారా అందుబాటులో లేవు. వాటిని నిజమైన కొలతలుగా చూపించము.
+export_diagnostics	JSON నివేదికను షేర్ చేయండి
+audio_mode_intro	మీరు సంగీతాన్ని ఎలా వినాలనుకుంటున్నారో ఎంచుకోండి.
+audio_mode_battery	బ్యాటరీ ఆదా
+audio_mode_balanced	సమతుల్యం
+audio_mode_hifi	సినిమా
+audio_mode_battery_info	బ్యాటరీ ఎక్కువసేపు ఉండేలా, ఆన్‌లో ఉన్నప్పుడు CPU భారాన్ని తగ్గించి ఆడియో ప్రభావాలను ఆపివేస్తుంది.
+audio_mode_balanced_info	వినియోగం, స్థిరత్వం, నాణ్యత మధ్య సమతుల్యం.
+audio_mode_hifi_info	పరికరం అనుమతిస్తే నాణ్యతకు, పూర్తి వేగవర్ధనానికి ప్రాధాన్యం.
+quick_action_activated	%1$s ఆన్ చేయబడింది
+about_stone	Stone గురించి
+feedback_title	అభిప్రాయం, సూచనలు
+feedback_report_bug	లోపాన్ని నివేదించండి
+feedback_suggest_feature	ఫీచర్ సూచించండి
+feedback_send_opinion	అభిప్రాయం పంపండి
+feedback_category	వర్గం
+feedback_add_attachment	స్క్రీన్‌షాట్ జోడించండి
+feedback_remove_attachment	జోడింపును తీసివేయండి
+feedback_include_technical	వెర్షన్, Android, ప్రస్తుత స్క్రీన్ జోడించండి (ఐచ్ఛికం)
+feedback_review_before_share	ఏదీ ఆటోమేటిక్‌గా పంపబడదు. ఏ యాప్‌తో పంపాలో మీరే ఎంచుకుంటారు.
+feedback_share_title	Stone నివేదికను షేర్ చేయండి
+feedback_subject	Stone నివేదిక
+feedback_no_share_app	నివేదికను షేర్ చేయడానికి యాప్ ఏదీ లేదు.
+feedback_type_line	రకం: %1$s
+feedback_category_line	వర్గం: %1$s
+feedback_technical_header	అనుమతించిన సాంకేతిక డేటా
+feedback_app_version	Stone వెర్షన్: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	స్క్రీన్: %1$s
+feedback_shake_title	నివేదించడానికి కదిలించండి
+feedback_shake_hint	మీరు ఫోన్‌ను ఉద్దేశపూర్వకంగా కదిలించినప్పుడు ఫారం తెరుచుకుంటుంది.
+feedback_lyrics	పాట సాహిత్యం
+feedback_ads	ప్రకటనలు
+feedback_missing_file	ఫైల్ కనుగొనబడలేదు
+feedback_unplayable	ఫైల్ ప్లే కావడం లేదు
+feedback_stops	సంగీతం ఆగిపోతోంది
+feedback_slow	యాప్ నెమ్మదిగా ఉంది
+feedback_other	ఇతరం
+feedback_details	వివరాలు *
+feedback_details_hint	మీ అభిప్రాయం, ఆలోచన లేదా సమస్యను వివరించండి…
+feedback_attachments	స్క్రీన్‌షాట్ లేదా వీడియో (ఐచ్ఛికం)
+music_reminders	సంగీత రిమైండర్‌లు
+version_label	వెర్షన్ %1$s
+rate_stone	మాకు రేటింగ్ ఇవ్వండి
+privacy_policy	గోప్యతా విధానం
+terms_service	సేవా నిబంధనలు
+open_source_licenses	ఓపెన్ సోర్స్ లైసెన్స్‌లు
+theme_dark	గ్రాఫైట్
+theme_gray	బూడిద
+theme_midnight	అర్ధరాత్రి
+theme_amoled	AMOLED నలుపు
+theme_light	లేత
+play_with_others	ఇతర యాప్‌లతో ప్లే చేయండి
+play_with_others_hint	Stone శబ్దాన్ని ఇతర యాప్‌లతో కలవడానికి అనుమతిస్తుంది.
+gapless	విరామం లేని ప్లేబ్యాక్
+gapless_hint	పాటల మధ్య నిశ్శబ్దం లేకుండా కలుపుతుంది, ప్రతి ఫైల్ ప్రారంభం, ముగింపులో రికార్డ్ అయిన నిశ్శబ్దాన్ని దాటవేస్తుంది.
+crossfade	మృదువైన మార్పు
+crossfade_hint	తర్వాతి పాట ప్రారంభమయ్యేటప్పుడు ప్రతి పాట చివర వాల్యూమ్‌ను తగ్గిస్తుంది.
+notify_new_files	కొత్త ఫైల్‌ల నోటిఫికేషన్‌లు
+audio_output_intro	Android ఇప్పుడు ఏ అవుట్‌పుట్ వాడుతోందో చూడండి. అధునాతన ఎంపిక సిస్టమ్, కనెక్ట్ చేసిన పరికరాలపై ఆధారపడి ఉంటుంది.
+audio_output_current	ప్రస్తుత అవుట్‌పుట్
+audio_output_open_settings	సిస్టమ్ ఆడియో సెట్టింగ్‌లను తెరవండి
+restore_defaults	డిఫాల్ట్‌లను పునరుద్ధరించండి
+playlist_cover_title	ప్లేలిస్ట్ కవర్
+playlist_cover_message	మీ కవర్‌ను ఎంచుకోండి లేదా ఆటోమేటిక్ కవర్‌ల మొజాయిక్‌కు తిరిగి వెళ్లండి.
+choose_cover	కవర్ ఎంచుకోండి
+restore_automatic_cover	ఆటోమేటిక్‌ను పునరుద్ధరించండి
+playing	ప్లే అవుతోంది
+empty_playlist	ఖాళీ ప్లేలిస్ట్
+video_metadata_description	వివరణ లేదా వ్యాఖ్య
+video_metadata_author	రచయిత లేదా సృష్టికర్త
+video_metadata_date	తేదీ
+video_metadata_genre	శైలి
+video_metadata_frame	ప్రస్తుత ఫ్రేమ్‌ను వాడండి
+video_metadata_internal_status	.mmpt5 వీడియోలలో మార్పులు ఫైల్‌ను తిరిగి రాయకుండా Stone లో సేవ్ అవుతాయి.
+video_metadata_saved_native	మెటాడేటా ఫైల్‌లో రాయబడి Stone లో సేవ్ అయింది.
+video_metadata_saved_internal	మెటాడేటా Stone లో సేవ్ అయింది; అసలు ఫైల్ మారలేదు.
+video_metadata_native_failed	ఫైల్‌ను మార్చలేకపోయాము. మార్పులు Stone లో సేవ్ అయ్యాయి.
+video_metadata_keywords	ట్యాగ్‌లు (కీవర్డ్‌లు)
+video_metadata_keywords_hint	కచేరీ, లైవ్, 2024
+video_metadata_date_hint	2024 లేదా 2024-05-31
+video_metadata_remove_cover	థంబ్‌నెయిల్ తీసివేయండి
+video_metadata_image_failed	చిత్రాన్ని సేవ్ చేయలేకపోయాము
+video_metadata_save_failed	మెటాడేటాను సేవ్ చేయలేకపోయాము
+device_scan	మొత్తం పరికరాన్ని స్కాన్ చేయండి
+device_scan_subtitle	మీ .mmpt2, .mmpt5 ఫైల్‌లను Android సూచికలో వెతుకుతుంది. కనిపించకపోతే వాటి ఫోల్డర్‌ను ఎంచుకోండి.
+device_scan_hint	Stone Android మీడియా సూచికను వాడుతుంది: వేగంగా ఉంటుంది, ప్రతి ఫైల్‌నూ తెరవదు. మాన్యువల్‌గా ఎంచుకున్న ఫోల్డర్‌లు కూడా పని చేస్తాయి.
+auto_rescan	ఆటోమేటిక్ స్కాన్
+auto_rescan_subtitle	Stone ను తెరిచినప్పుడు లైబ్రరీని అప్‌డేట్ చేస్తుంది (గరిష్ఠంగా ప్రతి 15 నిమిషాలకు ఒకసారి).
+device_scan_granted	యాక్సెస్ ఇవ్వబడింది: మొత్తం పరికరం స్కాన్ అవుతోంది.
+device_scan_missing	సంగీతం, వీడియో అనుమతి లేదు.
+device_scan_grant	యాక్సెస్ ఇవ్వండి
+device_scan_open_settings	యాప్ సెట్టింగ్‌లను తెరవండి
+tags_saved_in_file	ట్యాగ్‌లు అసలు ఫైల్‌లో సేవ్ అయ్యాయి.
+tags_format_unsupported	ట్యాగ్‌లను .mmpt2 ఫైల్‌లలో మాత్రమే సవరించవచ్చు. ముందుగా ఈ ఫైల్‌ను మార్చండి.
+audio_mode_sleepy	నిద్ర
+audio_mode_sleepy_info	పడకపై ఇబ్బంది లేకుండా వినడానికి: గరిష్ఠ వాల్యూమ్ 10 % వద్ద ఉంటుంది, చాలా తక్కువ స్థాయిలు మృదువుగా వినిపిస్తాయి. బ్యాటరీ ఆదా చేస్తుంది.
+audio_mode_sports	క్రీడలు
+audio_mode_sports_info	కదులుతున్నప్పుడు దృష్టి: మంచి నాణ్యత, స్థిరమైన ప్లేబ్యాక్. నాయిస్ క్యాన్సిలేషన్‌కు సిద్ధం.
+anc_coming_soon	నాయిస్ క్యాన్సిలేషన్ వైర్డ్ హెడ్‌ఫోన్‌లతో వస్తుంది. ఇంకా అందుబాటులో లేదు.
+anc	నాయిస్ క్యాన్సిలేషన్ (ANC)
+folder_count#one	%1$d ఫోల్డర్
+folder_count#other	%1$d ఫోల్డర్‌లు
+video_rotate	స్క్రీన్ తిప్పండి
+video_rewind_10	10 సె వెనక్కి
+video_forward_10	10 సె ముందుకు
+video_mute	మ్యూట్ చేయండి
+play_mode	ప్లేబ్యాక్ మోడ్
+information	సమాచారం
+video_scale_short_auto	ఆటో
+video_scale_short_fit	అసలు
+video_scale_short_zoom	నింపు
+video_scale_short_fill	సాగదీయి
+repeat_off	రిపీట్ ఆఫ్
+hold_speed_banner	ప్లేబ్యాక్ వేగం
+selection_add_to	దీనికి జోడించండి…
+selection_play_next	తర్వాత ప్లే చేయండి
+selection_no_playlists	ఇంకా ప్లేలిస్ట్‌లు లేవు. ప్లేలిస్ట్‌లు ట్యాబ్‌లో ఒకటి సృష్టించండి.
+close	మూసివేయండి
+tags_edit_title	ట్యాగ్‌లను సవరించండి
+video_edit_title	వీడియో డేటాను సవరించండి
+tags_suggestion	సూచించిన పాట డేటా
+tags_suggestion_name	పేరు: %1$s
+tags_suggestion_artist	కళాకారుడు: %1$s
+tags_replace	భర్తీ చేయండి
+tags_name	పేరు
+tags_artist_hint	కళాకారుడి పేరు రాయండి
+tags_change	మార్చండి
+tags_path	ఫైల్ మార్గం
+tags_duration	వ్యవధి
+tags_size	పరిమాణం
+video_more_details	మరిన్ని వివరాలు
+color_gold	బంగారు
+color_blue	నీలం
+color_white	తెలుపు
+color_coffee	కాఫీ
+color_green	ఆకుపచ్చ
+color_red	ఎరుపు
+color_purple	ఊదా
+color_pink	గులాబీ
+color_soft	మృదువైన బూడిద
+color_accent	యాక్సెంట్ రంగులా
+theme_coffee	కాఫీ
+theme_golden	ముదురు బంగారు
+custom_intro	రంగులు, పరిమాణాలు, చిత్రాలు, Stone పేరును మార్చండి. మార్పులు వెంటనే కనిపిస్తాయి.
+custom_accent	యాక్సెంట్ రంగు (గీతలు, ఎంపిక, సక్రియ ఐకాన్‌లు)
+custom_text_color	టెక్స్ట్ రంగు
+custom_icon_color	ఐకాన్ రంగు
+custom_font_size	ఫాంట్ పరిమాణం
+custom_icon_size	ఐకాన్ పరిమాణం
+custom_background	నేపథ్య చిత్రం
+custom_avatar	మీ ఫోటో (Stone లో మాత్రమే)
+custom_pick_image	గ్యాలరీ నుండి ఎంచుకోండి
+custom_remove_image	తీసివేయండి
+custom_app_name	యాప్ పేరు
+custom_app_name_hint	Stone లో, షార్ట్‌కట్‌పై కనిపిస్తుంది.
+custom_shortcut	ఈ పేరు, చిత్రంతో షార్ట్‌కట్ సృష్టించండి
+custom_shortcut_hint	యాప్ జాబితాలో యాప్ తన ఐకాన్‌ను లేదా పేరును మార్చడానికి Android అనుమతించదు; షార్ట్‌కట్ హోమ్ స్క్రీన్‌పై మీరు ఎంచుకున్న చిత్రం, పేరుతో కనిపిస్తుంది.
+custom_shortcut_unsupported	మీ లాంచర్ పిన్ చేసిన షార్ట్‌కట్‌లకు మద్దతు ఇవ్వదు.
+custom_reset	వ్యక్తిగతీకరణను రీసెట్ చేయండి
+audio_mode_custom	అనుకూలం
+audio_mode_custom_info	మీ గరిష్ఠ వాల్యూమ్, పెరుగుదల (సెట్టింగ్‌లు › ఆడియో స్థాయిలు).
+audio_levels_title	ఆడియో స్థాయిలు
+audio_levels_intro	ప్రతి మోడ్‌కు గరిష్ఠ వాల్యూమ్‌ను, పెరుగుదలను సర్దుబాటు చేయండి. పెరుగుదల Android వాల్యూమ్ పైన శబ్దాన్ని తగ్గిస్తుంది లేదా పెంచుతుంది.
+audio_levels_battery	బ్యాటరీ ఆదా ఎల్లప్పుడూ Android యొక్క 100 % ను ప్రభావాలు లేకుండా వాడుతుంది.
+audio_levels_reset	స్థాయిలను పునరుద్ధరించండి
+layout_compact_action	కుదించిన జాబితాగా చూపించండి
+theme_ocean	సముద్రం
+theme_forest	అడవి
+theme_wine	వైన్
+theme_violet	వంకాయ రంగు
+theme_slate	స్లేట్
+api_copied	కాపీ అయింది
+api_confirm_title	ఒక ఏజెంట్ మార్పు చేయాలనుకుంటోంది
+api_confirm_allow	అనుమతించండి
+api_confirm_deny	తిరస్కరించండి
+color_orange	నారింజ
+color_teal	నీలి ఆకుపచ్చ
+color_custom	నాది
+custom_hue	వర్ణం
+custom_saturation	సంతృప్తత
+custom_brightness	ప్రకాశం
+custom_color_hint	స్లైడర్‌లను జరపండి లేదా #3FA7FF లాంటి రంగును రాయండి.
+custom_launcher_icon	మస్కట్, హోమ్ స్క్రీన్ ఐకాన్
+custom_launcher_icon_hint	ఎంచుకున్న మస్కట్ Stone లో, హోమ్ స్క్రీన్ ఐకాన్‌గా కనిపిస్తుంది. కొన్ని లాంచర్‌లు రిఫ్రెష్ కావడానికి కొన్ని సెకన్లు పడతాయి.
+sleep_timer_remaining	%1$s మిగిలింది · %2$s వరకు
+sleep_add_minutes	+%1$d ని
+sleep_fade_out	చివర్లో నెమ్మదిగా తగ్గించండి
+sleep_fade_out_hint	చివరి నిమిషంలో వాల్యూమ్ క్రమంగా తగ్గిపోతుంది.
+sleep_end_of_track	ఈ పాట చివరలో
+crossfade_seconds	%1$d సె
+mascot_penguin	పెంగ్విన్
+mascot_panda	పాండా
+mascot_koala	కోఆలా
+mascot_otter	నీటి కుక్క
+feedback_header_hint	మీ సూచన, ఆలోచన లేదా సమస్యను చెప్పి యాప్‌ను మెరుగుపరచడంలో సహాయపడండి.
+feedback_send_report	నివేదిక పంపండి
+feedback_send_suggestion	సూచన పంపండి
+onboarding_choose_language	మీ భాషను ఎంచుకోండి
+onboarding_start	ప్రారంభించండి
+onboarding_permission_title	మీ సంగీతం, వీడియోలను ప్లే చేయడానికి
+onboarding_permission_hint	ఈ ఫోన్‌లోని మీ సంగీతానికి, వీడియోలకు Stone కు యాక్సెస్ ఇవ్వండి. అనుమతించిన వెంటనే శోధన ప్రారంభమవుతుంది, లోపలికి వచ్చేసరికి అంతా సిద్ధంగా ఉంటుంది.
+lyrics_auto_title	ఆటోమేటిక్‌గా వెతకండి
+lyrics_auto_searching	lrclib.net లో వెతుకుతోంది…
+lyrics_auto_none	ఈ పాట కనుగొనబడలేదు. వెబ్‌లో ప్రయత్నించండి.
+lyrics_auto_offline	lrclib.net తో కనెక్షన్ లేదు. వెబ్‌లో ప్రయత్నించండి.
+lyrics_auto_web	వెబ్‌లో వెతకండి
+lyrics_auto_synced	సమకాలీకరించినవి
+lyrics_auto_plain	టెక్స్ట్
+lyrics_auto_match	సరిపోలిక: %1$d %%
+lyrics_browser_select_hint	కాపీ నొక్కండి: Stone సాహిత్యాన్ని కనుగొని ఎడిటర్‌లోకి తెస్తుంది. కనుగొనకపోతే పేజీలో ఎంచుకోండి.
+custom_background_wallpaper	నేపథ్యం
+custom_background_focus	ఫోకస్
+custom_background_opacity	అపారదర్శకత: %1$d %%
+custom_background_hint	ఎక్కువ అపారదర్శకతతో చిత్రం బాగా కనిపిస్తుంది కానీ టెక్స్ట్ చదవడం కష్టమవుతుంది. ఫోకస్ మధ్య భాగాన్ని వెలిగించి అంచులను ముదురు చేస్తుంది.
+lyrics_browser_failed	పేజీ లోడ్ కాలేదు. కనెక్షన్‌ను తనిఖీ చేయండి లేదా పైన వేరే మూలాన్ని ఎంచుకోండి.
+new_files_split	పాటలు: %1$d · వీడియోలు: %2$d
+notify_new_files_hint	స్కాన్‌లో కొత్త పాటలు లేదా వీడియోలు కనిపిస్తే తెలియజేస్తుంది.
+new_files_title#one	Stone లో %1$d కొత్త ఫైల్
+new_files_title#other	Stone లో %1$d కొత్త ఫైల్‌లు
+play_mode_all	అన్నీ రిపీట్ చేయండి
+play_mode_one	ఒక పాటను రిపీట్ చేయండి
+play_mode_shuffle	అన్నీ షఫుల్ చేసి ప్లే చేయండి
+playlist_no_songs_yet	ఇంకా పాటలు లేవు
+artwork_shape	కవర్ ఆకారం
+artwork_round	గుండ్రని ఆకారం
+artwork_square	చతురస్ర ఆకారం
+artwork_fullscreen	పూర్తి స్క్రీన్
+artwork_fullscreen_hint	కవర్ నియంత్రణల వెనుక మొత్తం ప్లేయర్‌ను నింపుతుంది
+genres	శైలులు
+genre_unknown	శైలి లేదు
+genre_count#one	%1$d శైలి
+genre_count#other	%1$d శైలులు
+custom_font_style	ఫాంట్ శైలి
+custom_font_roman	సాధారణం
+custom_font_italic	ఇటాలిక్
+widget_idle	Stone తెరవడానికి నొక్కండి
+widget_description	హోమ్ స్క్రీన్ నుండి మీ సంగీతాన్ని నియంత్రించండి
+recommendations_title	మీ కోసం సిఫార్సులు
+recommendations_empty	సిఫార్సుల కోసం మరింత సంగీతం జోడించండి.
+lyrics_follow	పాటతో అనుసరించండి
+lyrics_file_saved	సాహిత్యం ఫైల్‌లో కూడా సేవ్ అయింది: పాటను పంపినప్పుడు దానితో వెళ్తుంది.
+lyrics_file_failed	సాహిత్యం Stone లో సేవ్ అయింది కానీ ఫైల్‌లో కాదు: %1$s
+lyrics_file_unsupported	సాహిత్యం Stone లో సేవ్ అయింది. .mmpt2 ఫైల్‌లు మాత్రమే సాహిత్యాన్ని లోపల ఉంచుకోగలవు.
+settings_section_audio	ఆడియో
+settings_section_video	వీడియో
+settings_section_notifications	నోటిఫికేషన్‌లు
+personalization_title	థీమ్, వ్యక్తిగతీకరణ
+notify_songs	కొత్త పాటలు
+notify_videos	కొత్త వీడియోలు
+notify_when	ఎప్పుడు తెలియజేయాలి
+notify_instant	వెంటనే
+notify_scheduled	షెడ్యూల్ చేసిన రోజువారీ సారాంశంలో
+notify_time	సారాంశ సమయం
+reminder_time	రిమైండర్ సమయం
+music_reminders_hint	మీరు ఎంచుకున్న సమయంలో సంగీతం వినడానికి రోజువారీ ఆహ్వానం.
+reminder_title	మీ సంగీత సమయం
+reminder_text	Stone తెరిచి వినడం కొనసాగించడానికి నొక్కండి.
+notify_inexact	బ్యాటరీ ఆదా కోసం Android షెడ్యూల్ చేసిన నోటిఫికేషన్‌లను కొన్ని నిమిషాలు ముందు లేదా తర్వాత చూపవచ్చు.
+settings_output_and_alerts	ఆడియో అవుట్‌పుట్
+audio_levels_pick	మోడ్‌ను ఎంచుకుని వాల్యూమ్ సర్దుబాటు చేయండి.
+audio_levels_sleepy_hint	మృదువైన వాల్యూమ్
+audio_levels_balanced_hint	రోజువారీ
+audio_levels_hifi_hint	ఎక్కువ శక్తి
+audio_levels_custom_hint	మీ ఇష్టం ప్రకారం
+audio_levels_active	సక్రియం
+audio_levels_independent	ఈ మోడ్‌కు వేర్వేరు సెట్టింగ్‌లు
+audio_levels_max	గరిష్ఠ వాల్యూమ్
+audio_levels_gain	పెరుగుదల
+audio_levels_saved	మార్పులు ఈ మోడ్‌లో మాత్రమే సేవ్ అవుతాయి.
+tags_auto_title	ఆటోమేటిక్‌గా నింపండి
+tags_auto_searching	పాటను వెతుకుతోంది…
+tags_auto_none	ఈ పాట కనుగొనబడలేదు.
+tags_auto_offline	కేటలాగ్‌తో కనెక్షన్ లేదు. ఇంటర్నెట్‌ను తనిఖీ చేయండి.
+video_unlock	అన్‌లాక్ చేయండి
+video_lock	స్క్రీన్‌ను లాక్ చేయండి
+video_size	పరిమాణం
+video_background_play	బ్యాక్‌గ్రౌండ్‌లో ప్లే చేయండి
+video_night_mode	నైట్ మోడ్
+video_brightness	ప్రకాశం
+video_volume	వాల్యూమ్
+video_properties	లక్షణాలు
+video_duration	వ్యవధి
+video_resolution	రిజల్యూషన్
+video_file_size	ఫైల్ పరిమాణం
+video_modified	మార్చబడింది
+crash_last_title	చివరి అనుకోని మూసివేత
+crash_last_hint	మేము సరిచేయడానికి కాపీ చేయండి లేదా షేర్ చేయండి. ఈ ఫోన్‌లో మాత్రమే సేవ్ అవుతుంది.
+crash_copy	కాపీ చేయండి
+hub_link_permission	Gateway Hub తో కనెక్షన్
+act_permission	కుటుంబ యాప్‌ల మధ్య ఆదేశాలు
+quick_tools	త్వరిత సాధనాలు
+mode_on	ఆన్
+mode_off	ఆఫ్
+look_tab_appearance	రూపం
+look_tab_player	ప్లేయర్
+look_tab_identity	గుర్తింపు
+artwork_spin	ప్లే అవుతున్నప్పుడు తిప్పండి
+look_preview	ప్రివ్యూ
+look_preview_song	నమూనా పాట
+genre_sort_name	పేరు (A–Z)
+genre_sort_name_reverse	పేరు (Z–A)
+genre_sort_most	ఎక్కువ పాటలున్నవి ముందు
+genre_sort_least	తక్కువ పాటలున్నవి ముందు
+hub_ipc_title	Gateway Hub తో IPC కనెక్షన్
+hub_ipc_intro	Stone పోర్ట్‌లు తెరవదు, పబ్లిక్ చిరునామా లేదు: దాని సాధనాలు Android నేటివ్ IPC ద్వారా Arka (Gateway Hub) కు మాత్రమే అందుబాటులో ఉంటాయి. గొంతుతో, చాట్‌లో లేదా మీ బాహ్య వంతెన ద్వారా ఏమి వాడాలో Arka నిర్ణయిస్తుంది.
+hub_ipc_on	Arka Stone సాధనాలను వాడగలదు
+hub_ipc_off	Stone బయట ఎవరూ దాని సాధనాలను వాడలేరు
+hub_ipc_secure	సంతకం ధృవీకరించబడింది · ప్రామాణీకరించిన IPC ఛానెల్
+hub_ipc_secure_hint	మీ సంతకం ఉన్న అధికారిక Arka ప్యాకేజీ మాత్రమే. ప్రతి అభ్యర్థనపై సంతకం ఉంటుంది (ప్రతి సెషన్‌కు HMAC-SHA256). తెరిచిన పోర్ట్‌లు: 0.
+hub_ipc_go	Hub కు వెళ్లండి
+hub_ipc_activity	ఇటీవలి కార్యకలాపం
+hub_ipc_none	Arka ఇంకా దేనినీ పిలవలేదు.
+hub_ipc_denied	తిరస్కరించబడింది
+hub_ipc_no_arka	Stone ను కనెక్ట్ చేయడానికి Arka (Gateway Hub) ను ఇన్‌స్టాల్ చేయండి.
+hub_ipc_status_on	IPC ద్వారా కనెక్ట్ అయింది
+hub_ipc_status_off	ఆఫ్
+motor_folder	గమ్య ఫోల్డర్
+conv_menu	మార్పిడి సాధనం
+conv_hint	సంగీతాన్ని .mmpt2 కు, వీడియోలను .mmpt5 కు — Stone స్వంత ఫార్మాట్‌లకు — మార్చండి: ఇది వాటిని మాత్రమే ప్లే చేస్తుంది. మూల, గమ్య ఫోల్డర్‌లను ఎంచుకోండి; అసలు ఫైల్‌లు మారవు.
+conv_formats	MP3, M4A, AAC, FLAC, OGG, WAV (.mmpt2 కు), MP4, MOV, M4V, 3GP వీడియోలను (.mmpt5 కు, స్వంత వీడియో కోడెక్‌తో; ప్రతి వీడియోకు కొన్ని నిమిషాలు) అంగీకరిస్తుంది.
+conv_source	మూల ఫోల్డర్
+conv_destination	గమ్య ఫోల్డర్
+conv_no_folder	ఎంచుకోలేదు
+conv_pick	ఫోల్డర్ ఎంచుకోండి
+conv_change	మార్చండి
+conv_start	మార్పిడి ప్రారంభించండి
+conv_stop	ఆపండి
+conv_slow	నెమ్మదిగా మార్చండి
+conv_slow_hint	ఒకేసారి ఒక పాట, విరామాలతో: ఫోన్ వేడెక్కదు, ఇతర యాప్‌లు సాఫీగా నడుస్తాయి. ఎక్కువ సమయం పడుతుంది.
+conv_same_folder	మూలం, గమ్యం ఒకే ఫోల్డర్ కాకూడదు.
+conv_progress	%2$d లో %1$d మార్చుతోంది: %3$s
+conv_done	పూర్తయింది: %1$d మార్చబడ్డాయి, %2$d ఇప్పటికే ఉన్నాయి, %3$d లో లోపం.
+conv_completed#one	మునుపు మార్చిన %1$d పాటకు అసలు కవర్, ట్యాగ్‌లు వచ్చాయి.
+conv_completed#other	మునుపు మార్చిన %1$d పాటలకు అసలు కవర్, ట్యాగ్‌లు వచ్చాయి.
+conv_stopped	ఆపబడింది: %1$d మార్చబడ్డాయి, %2$d ఇప్పటికే ఉన్నాయి, %3$d లో లోపం. మిగతావి కొనసాగించవచ్చు.
+conv_empty	మూల ఫోల్డర్‌లో మద్దతున్న ఫార్మాట్ ఆడియో లేదా వీడియో లేదు.
+conv_no_engine	Stone ఇంజిన్ ఈ ఫోన్‌లో అందుబాటులో లేదు.
+conv_no_access	Stone మూల ఫోల్డర్‌ను చదవలేదు లేదా గమ్య ఫోల్డర్‌లో రాయలేదు.
+new_music_channel	మార్చాల్సిన కొత్త సంగీతం
+new_music_text	.mmpt2 / .mmpt5 కు మార్చాలా? ఈ సంగీతం మాత్రమే మారుతుంది, మొత్తం ఫోల్డర్ కాదు.
+new_music_convert	మార్చండి
+new_music_busy	మార్పిడి సాధనం ఇప్పటికే నడుస్తోంది. సెట్టింగ్‌లు › మార్పిడి సాధనం చూడండి.
+new_music_title#one	మార్చని %1$d కొత్త పాట
+new_music_title#other	మార్చని %1$d కొత్త పాటలు
+new_music_converting#one	%1$d కొత్త ఫైల్ మారుతోంది…
+new_music_converting#other	%1$d కొత్త ఫైల్‌లు మారుతున్నాయి…
+color_palette	రంగుల పాలెట్
+sort_language	భాష
+tags_language_hint	ఉదా.: tel, eng, తెలుగు
+playlist_edit	సవరించండి
+playlist_change_image	చిత్రం మార్చండి
+add_songs	పాటలు జోడించండి
+add_action	జోడించండి
+delete_playlist	ప్లేలిస్ట్‌ను తొలగించండి
+delete_playlist_message	ప్లేలిస్ట్ తొలగించబడుతుంది; పాటలు మీ లైబ్రరీలోనే ఉంటాయి.
+sort_added	జోడించిన క్రమంలో
+rename	పేరు మార్చండి
+playlist_remove_selected	తీసివేయండి (%1$d)
+state_error_title	ఏదో తప్పు జరిగింది
+state_error_message	పూర్తి చేయడం సాధ్యం కాలేదు. మీరు వెనక్కి వెళ్లవచ్చు లేదా మళ్లీ ప్రయత్నించవచ్చు.
+state_retry	మళ్లీ ప్రయత్నించండి
+state_back	వెనుకకు
+state_offline	కనెక్షన్ లేదు. ఇంటర్నెట్ అవసరమైనవి కనెక్షన్ తిరిగి వచ్చినప్పుడు జరుగుతాయి.
+state_loading	లోడ్ అవుతోంది
+state_songs_message	మీరు సంగీతం ఉంచే ఫోల్డర్‌ను ఎంచుకోండి, Stone దాన్ని ఇక్కడ చూపిస్తుంది.
+state_songs_action	సంగీత ఫోల్డర్‌ను ఎంచుకోండి
+state_videos_message	మీరు వీడియోలు ఉంచే ఫోల్డర్‌ను ఎంచుకోండి, అవి ఇక్కడ కనిపిస్తాయి.
+state_videos_action	వీడియో ఫోల్డర్‌ను ఎంచుకోండి
+state_search_message	వేరే పదాలు ప్రయత్నించండి లేదా శోధనను క్లియర్ చేయండి.
+state_smart_empty_title	ఇక్కడ ఇంకా పాటలు లేవు
+state_favorites_message	పాట హృదయాన్ని నొక్కండి, అది ఇక్కడ కనిపిస్తుంది.
+state_recent_message	మీరు వినే పాటలు ఇక్కడ కనిపిస్తాయి.
+state_most_message	సంగీతం వినండి, ఎక్కువగా ఏది మోగుతుందో ఇక్కడ చూస్తారు.
+state_lyrics_message	సేవ్ చేసిన సాహిత్యం ఉన్న పాటలు ఇక్కడ కనిపిస్తాయి.
+state_picker_empty_title	జోడించడానికి పాటలు ఏవీ మిగలలేదు
+state_picker_empty_message	మీ పాటలన్నీ ఇప్పటికే ఈ ప్లేలిస్ట్‌లో ఉన్నాయి.
+state_playlist_name_required	ప్లేలిస్ట్‌కు ఒక పేరు రాయండి.
+state_video_date_invalid	ఉన్న తేదీతో 2024, 2024-05 లేదా 2024-05-31 ఉపయోగించండి.
+state_hex_invalid	#RRGGBB ఫార్మాట్ ఉపయోగించండి, ఉదా. #C5A65C.
+state_cover_download_failed	కవర్‌ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. ఇంటర్నెట్ చూడండి లేదా మీ గ్యాలరీ నుండి ఒకటి ఎంచుకోండి.

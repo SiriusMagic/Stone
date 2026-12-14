@@ -1,0 +1,621 @@
+home	হোম
+choose_song_to_play	চালানোর জন্য একটি গান বেছে নিন
+open_player	প্লেয়ার খুলুন
+open_video	ভিডিও খুলুন
+playback_channel	প্লেব্যাক
+choose_folder	ফোল্ডার যোগ করুন
+search	গান, শিল্পী, অ্যালবাম খুঁজুন…
+songs	গান
+folders	ফোল্ডার
+artists	শিল্পী
+albums	অ্যালবাম
+no_results	কোনো গান পাওয়া যায়নি।
+scan_failed	লাইব্রেরি হালনাগাদ করা যায়নি। আগের লাইব্রেরি রাখা আছে; পরে আবার চেষ্টা করুন।
+scan_folder_unreadable	%1$s পড়া যাচ্ছে না। আবার বেছে নিতে এখানে ট্যাপ করুন; লাইব্রেরির বাকি অংশ হালনাগাদ আছে।
+playback_failed	এই গানটি চালানো যাচ্ছে না। ফাইল এবং এর ফোল্ডারের অনুমতি দেখুন।
+playback_connect_failed	প্লেয়ারের সাথে সংযোগ করা যায়নি। Stone আবার খুলুন।
+play	চালান
+pause	বিরতি
+next	পরবর্তী
+previous	পূর্ববর্তী
+back	ফিরে যান
+shuffle	এলোমেলো
+repeat	পুনরাবৃত্তি
+volume	ভলিউম
+queue	সারিতে পরবর্তী
+now_playing	এখন বাজছে
+seek	প্লেব্যাকের অবস্থান
+search_toggle	খুঁজুন
+clear_search	খোঁজা মুছুন
+no_songs	এখনো কোনো গান নেই
+videos	ভিডিও
+video_count#one	%1$dটি ভিডিও
+video_count#other	%1$dটি ভিডিও
+audio_only	শুধু অডিও
+video_folders	ভিডিও ফোল্ডার
+video_layout_grid	গ্রিডে দেখান
+video_layout_list	তালিকায় দেখান
+playlists	প্লেলিস্ট
+sort	সাজান
+settings	সেটিংস
+sort_title	শিরোনাম (A-Z)
+sort_duration	সময়কাল
+sort_size	আকার
+sort_most_played	সবচেয়ে বেশি শোনা
+sort_lyrics	গানের কথা
+ascending	ঊর্ধ্বক্রম
+descending	অধঃক্রম
+song_count#one	%1$dটি গান
+song_count#other	%1$dটি গান
+tap_to_play	চালাতে ট্যাপ করুন
+player_now	এখন বাজছে
+close_player	প্লেয়ার বন্ধ করুন
+favorite	প্রিয়
+more_options	আরও
+equalizer	ইকুয়ালাইজার
+analyze_audio	অডিও বিশ্লেষণ
+compare_original	মূলের সাথে তুলনা
+lyrics	গানের কথা
+lyrics_badge	কথা
+lyrics_add	গানের কথা যোগ করুন
+lyrics_edit	গানের কথা সম্পাদনা
+lyrics_paste	পেস্ট করুন
+save	সংরক্ষণ
+lyrics_placeholder	গানের কথা বা LRC-এর বিষয়বস্তু পেস্ট করুন…
+no_lyrics	গানের কথা নেই
+search_lyrics	গানের কথা খুঁজুন
+lyrics_browser_title	গানের কথা খুঁজুন
+lyrics_browser_copy	কপি করুন
+lyrics_select_to_copy	আগে গানের কথা নির্বাচন করুন।
+go_to_current_song	বর্তমান গানে যান
+clear_queue	সারি মুছুন
+clear_queue_title	প্লেব্যাক সারি মুছুন
+clear_queue_message	বর্তমান প্লেব্যাক সারি মুছবেন?
+hold_to_reorder	ক্রম বদলাতে চেপে ধরুন
+repeat_one	একটি পুনরাবৃত্তি
+repeat_all	সব পুনরাবৃত্তি
+tag_editor	ট্যাগ সম্পাদক
+cover	কভার
+add_to_playlist	প্লেলিস্টে যোগ করুন
+share	শেয়ার করুন
+speed	গতি
+set_ringtone	রিংটোন হিসেবে সেট করুন
+sleep_timer	স্লিপ টাইমার
+sleep_timer_active	স্লিপ টাইমার চালু
+delete	মুছুন
+manage	পরিচালনা
+delete_album	অ্যালবাম মুছুন
+select_all	সব নির্বাচন করুন
+selected_count#one	%1$dটি নির্বাচিত
+selected_count#other	%1$dটি নির্বাচিত
+delete_selected_message#one	নির্বাচিত %1$dটি গান মুছবেন?
+delete_selected_message#other	নির্বাচিত %1$dটি গান মুছবেন?
+video_scale	স্কেল
+default_value	ডিফল্ট
+off	বন্ধ করুন
+minutes_later#one	%1$d মিনিট পরে
+minutes_later#other	%1$d মিনিট পরে
+finish_current_track	শেষ গানটি শেষ করুন
+custom_sleep_time	নিজের সময়
+hours	ঘণ্টা
+minutes_short	মিনিট
+set_sleep_timer	স্লিপ টাইমার সেট করুন
+custom	নিজের মতো
+set_custom	সেট করুন
+artist	শিল্পী
+album	অ্যালবাম
+genre	ধরন
+ringtone_start	অংশের শুরু: %1$s
+ringtone_ready	রিংটোন সেট হয়েছে
+ringtone_failed	রিংটোন সেট করা যায়নি
+allow_and_continue	অনুমতি দিন ও চালিয়ে যান
+delete_song_title	গানটি মুছবেন?
+delete_song_message	গানটি "সম্প্রতি মোছা"-তে চলে যাবে। ফাইলটি এখনই মোছা হবে না।
+cancel	বাতিল
+eq_normal	স্বাভাবিক
+eq_bass	বেস বাড়ান
+eq_voice	কণ্ঠ বাড়ান
+eq_treble	ট্রেবল বাড়ান
+eq_pop	পপ
+eq_custom	নিজের মতো
+eq_by_genre	ধরন অনুযায়ী
+eq_by_genre_hint	গান বদলালে তার ধরনের সেটিং প্রয়োগ হয় (ইলেকট্রনিক, রক, ল্যাটিন…)। ধরন না থাকলে আপনার সেটিং ব্যবহার হয়।
+eq_hiphop	হিপ-হপ
+eq_rock	রক
+eq_electronic	ইলেকট্রনিক
+eq_heavy_metal	হেভি মেটাল
+eq_folk	লোকগীতি
+eq_dance	ড্যান্স
+eq_jazz	জ্যাজ
+eq_classical	শাস্ত্রীয়
+eq_latin	ল্যাটিন
+favorite_songs	প্রিয় গান
+recently_played	সম্প্রতি বাজানো
+most_played	সবচেয়ে বেশি বাজানো
+with_lyrics	কথাসহ
+new_playlist	নতুন প্লেলিস্ট
+playlist_name	প্লেলিস্টের নাম
+create	তৈরি করুন
+add_to_playlist_title	প্লেলিস্টে যোগ করুন
+no_playlists	আগে একটি প্লেলিস্ট তৈরি করুন
+recently_deleted	সম্প্রতি মোছা
+restore	পুনরুদ্ধার
+recently_deleted_hint	পুনরুদ্ধার করুন বা ডিভাইস থেকে স্থায়ীভাবে মুছুন।
+trash_empty	ট্র্যাশ খালি।
+empty_trash	খালি করুন
+delete_forever	স্থায়ীভাবে মুছুন
+delete_forever_title	স্থায়ীভাবে মুছবেন?
+delete_forever_message#one	%1$dটি গানের ফাইল ডিভাইস থেকে মুছে যাবে। এটি আর ফেরানো যাবে না।
+delete_forever_message#other	%1$dটি গানের ফাইল ডিভাইস থেকে মুছে যাবে। এটি আর ফেরানো যাবে না।
+delete_forever_failed#one	%1$dটি ফাইল মোছা যায়নি। ফোল্ডারের অনুমতি দেখুন।
+delete_forever_failed#other	%1$dটি ফাইল মোছা যায়নি। ফোল্ডারের অনুমতি দেখুন।
+video_media	ভিডিও
+no_videos	এখনো কোনো ভিডিও নেই
+choose_video_folder	ভিডিও ফোল্ডার বেছে নিন
+hardware_acceleration	হার্ডওয়্যার অ্যাক্সেলারেশন
+hardware_acceleration_intro	এটি পাওয়া যাবে কিনা তা ডিভাইস, অডিও আউটপুট ও ফরম্যাটের উপর নির্ভর করে।
+accel_automatic	স্বয়ংক্রিয়
+accel_disabled	বন্ধ
+accel_decoding	ডিকোডিং অ্যাক্সেলারেশন
+accel_full	পূর্ণ অ্যাক্সেলারেশন
+accel_adaptive	চরম ব্যাটারি সাশ্রয়
+accel_automatic_info	Android একটি সামঞ্জস্যপূর্ণ পথ বেছে নেয়।
+accel_disabled_info	অতিরিক্ত অ্যাক্সেলারেশন চায় না।
+accel_decoding_info	সম্ভব হলে হার্ডওয়্যার ডিকোডিং পছন্দ করে।
+accel_full_info	হার্ডওয়্যার সামঞ্জস্যপূর্ণ হলে অডিও অফলোড পছন্দ করে।
+accel_adaptive_info	ক্রমাগত কাজ কমায়: অডিও আউটপুট অনুমতি দিলে প্রসেসর মুক্ত করে এবং একটি নিরাপদ বিকল্প পথ রাখে।
+hardware_acceleration_note	ডিকোডিং অ্যাক্সেলারেশন আর অডিও অফলোড এক জিনিস নয়। Android সাধারণ পথে ফিরে যেতে পারে।
+settings_theme	থিম
+immersive_screen	পূর্ণ স্ক্রিন
+immersive_screen_hint	পুরো অ্যাপে সিস্টেম বার লুকায়: হোম, লাইব্রেরি, প্লেয়ার, ভিডিও, প্লেলিস্ট ও সেটিংস। Android অঙ্গভঙ্গিতে এগুলো সাময়িকভাবে দেখাতে পারে।
+settings_language	ভাষা
+settings_playback	প্লেব্যাক সেটিংস
+video_settings	ভিডিও
+video_settings_hint	আড়াআড়ি ভিডিও পূর্ণ স্ক্রিনে খোলে এবং বিকৃতি ছাড়াই স্ক্রিন ভরায়। প্লেয়ারের নিয়ন্ত্রণ থেকে ক্রপ বদলাতে পারেন।
+video_controls	ভিডিও নিয়ন্ত্রণ
+video_controls_hint	প্রিভিউয়ের নিচে ও ভিডিও প্লেয়ারে আইকন বেছে নিন ও সাজান।
+video_preview_empty	ভিডিও প্রিভিউ
+video_preview_empty_hint	শুরু করতে একটি ভিডিও বেছে নিন। Stone শেষ দেখা ভিডিওটি এখানে রাখবে।
+move_up	উপরে সরান
+move_down	নিচে সরান
+video_scale_auto	স্বয়ংক্রিয় (আড়াআড়িতে ZOOM, খাড়ায় FIT)
+video_scale_fit	মানানসই (FIT, কাটা ছাড়া)
+video_scale_zoom	ভরাট (ZOOM, অনুপাত বজায় রাখে)
+video_scale_fill	প্রসারিত (FILL, বিকৃত হতে পারে)
+video_scale_toggle	ক্রপ বদলান
+settings_search_hint	সেটিংস খুঁজুন…
+settings_no_results	এই খোঁজার জন্য কোনো সেটিং নেই।
+settings_section_library	লাইব্রেরি
+settings_section_system	সিস্টেম
+settings_section_appearance	ব্যক্তিগতকরণ
+settings_section_about	সহায়তা ও Stone সম্পর্কে
+playback_section_mode	মোড ও মান
+playback_section_behavior	আচরণ
+audio_mode	প্লেব্যাক মোড
+system_diagnostics	উন্নত সিস্টেম ডায়াগনস্টিকস
+system_diagnostics_hint	চাইলে Stone-এর অবস্থা, মেমরি, CPU, অডিও, ব্যাটারি ও তাপমাত্রা।
+diagnostics_system_status	সিস্টেমের অবস্থা
+diagnostics_device	ডিভাইস
+diagnostics_device_model	মডেল
+diagnostics_api_level	API স্তর
+audio_diagnostics_intro	এই তথ্য শুধু এই স্ক্রিন খুললে পড়া হয়। Stone পটভূমিতে কিছু নজরদারি করে না।
+refresh_metrics	তথ্য রিফ্রেশ করুন
+device_ram_used	ডিভাইসের ব্যবহৃত RAM
+ram_available	উপলব্ধ RAM
+process_heap	Stone-এর মেমরি
+battery_level	ব্যাটারি
+diagnostics_running	বিশ্লেষণ চলছে…
+start_diagnostics	ডায়াগনস্টিকস শুরু করুন
+diagnostics_summary	সারাংশ
+device_memory	ডিভাইসের মেমরি
+diagnostics_audio	অডিও
+audio_ab_title	A/B অডিও পরীক্ষা (শুধু ডায়াগনস্টিকস)
+audio_ab_hint	A বর্তমান আচরণ রাখে। B, Android বা Stone-এর ভলিউম না বদলে LoudnessEnhancer এড়িয়ে যায়।
+audio_ab_mode_a	মোড A: বর্তমান আচরণ
+audio_ab_mode_b	মোড B: LoudnessEnhancer ছাড়া
+audio_ab_mark_loud	বুস্ট চিহ্নিত করুন
+audio_ab_mark_normal	নর্মালাইজেশন চিহ্নিত করুন
+diagnostics_energy	শক্তি
+diagnostics_advanced	উন্নত ডায়াগনস্টিকস
+diagnostic_status	অবস্থা
+cpu_stone	Stone-এর CPU
+cpu_threads	সক্রিয় থ্রেড
+pss_total	মোট PSS
+pss_native	নেটিভ PSS
+pss_dalvik	ম্যানেজড PSS
+native_heap	নেটিভ হিপ
+audio_route	অডিও রুট
+audio_errors	প্লেব্যাক ত্রুটি
+audio_latency	লেটেন্সি
+battery_temperature	ব্যাটারির তাপমাত্রা
+charging_state	চার্জিং
+charging	চার্জ হচ্ছে
+not_charging	চার্জ হচ্ছে না
+thermal_status	তাপীয় অবস্থা
+low_memory	কম মেমরি
+low_memory_threshold	কম মেমরির সীমা
+session_samples	সেশনের পরিমাপ
+not_available	উপলব্ধ নয়
+stone_consumption	Stone-এর ব্যবহার
+stone_consumption_hint	শুধু Stone প্রক্রিয়ার তথ্য; এটি ফোনের মোট ব্যবহার নয়।
+diagnostics_limitations	প্রকৃত লেটেন্সি, mAh-এ সঠিক ব্যবহার এবং ডিভাইসের কিছু বৈশিষ্ট্য সাধারণ Android API দিয়ে পাওয়া যায় না। এগুলো প্রকৃত পরিমাপ হিসেবে দেখানো হয় না।
+export_diagnostics	JSON রিপোর্ট শেয়ার করুন
+audio_mode_intro	আপনি কীভাবে গান শুনতে চান তা বেছে নিন।
+audio_mode_battery	ব্যাটারি সাশ্রয়
+audio_mode_balanced	ভারসাম্যপূর্ণ
+audio_mode_hifi	সিনেমা
+audio_mode_battery_info	চালু থাকা অবস্থায় ব্যাটারি বাঁচাতে CPU-এর চাপ কমায় এবং সাউন্ড ইফেক্ট বিরতি দেয়।
+audio_mode_balanced_info	ব্যবহার, স্থিতিশীলতা ও মানের মধ্যে ভারসাম্য।
+audio_mode_hifi_info	ডিভাইস অনুমতি দিলে মান ও পূর্ণ অ্যাক্সেলারেশনকে অগ্রাধিকার।
+quick_action_activated	%1$s চালু হয়েছে
+about_stone	Stone সম্পর্কে
+feedback_title	মতামত ও পরামর্শ
+feedback_report_bug	ত্রুটি জানান
+feedback_suggest_feature	ফিচার প্রস্তাব করুন
+feedback_send_opinion	মতামত পাঠান
+feedback_category	বিভাগ
+feedback_add_attachment	স্ক্রিনশট যোগ করুন
+feedback_remove_attachment	সংযুক্তি সরান
+feedback_include_technical	সংস্করণ, Android ও বর্তমান স্ক্রিন যোগ করুন (ঐচ্ছিক)
+feedback_review_before_share	কিছুই নিজে থেকে পাঠানো হয় না। কোন অ্যাপ দিয়ে পাঠাবেন তা আপনি বেছে নেন।
+feedback_share_title	Stone রিপোর্ট শেয়ার করুন
+feedback_subject	Stone রিপোর্ট
+feedback_no_share_app	রিপোর্ট শেয়ার করার মতো কোনো অ্যাপ নেই।
+feedback_type_line	ধরন: %1$s
+feedback_category_line	বিভাগ: %1$s
+feedback_technical_header	অনুমোদিত প্রযুক্তিগত তথ্য
+feedback_app_version	Stone সংস্করণ: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	স্ক্রিন: %1$s
+feedback_shake_title	জানাতে ঝাঁকান
+feedback_shake_hint	ইচ্ছাকৃত ঝাঁকানো ধরা পড়লে ফর্ম খোলে।
+feedback_lyrics	গানের কথা
+feedback_ads	বিজ্ঞাপন
+feedback_missing_file	ফাইল পাওয়া যায়নি
+feedback_unplayable	ফাইল চলছে না
+feedback_stops	গান থেমে যায়
+feedback_slow	অ্যাপ ধীর
+feedback_other	অন্যান্য
+feedback_details	বিস্তারিত *
+feedback_details_hint	আপনার মতামত, ধারণা বা সমস্যা লিখুন…
+feedback_attachments	স্ক্রিনশট বা ভিডিও (ঐচ্ছিক)
+music_reminders	গানের রিমাইন্ডার
+version_label	সংস্করণ %1$s
+rate_stone	আমাদের রেটিং দিন
+privacy_policy	গোপনীয়তা নীতি
+terms_service	ব্যবহারের শর্তাবলি
+open_source_licenses	ওপেন সোর্স লাইসেন্স
+theme_dark	কয়লা
+theme_gray	ধূসর
+theme_midnight	মধ্যরাত
+theme_amoled	AMOLED কালো
+theme_light	হালকা
+play_with_others	অন্য অ্যাপের সাথে চালান
+play_with_others_hint	Stone-এর শব্দ অন্য অ্যাপের সাথে মিশতে দেয়।
+gapless	বিরতিহীন প্লেব্যাক
+gapless_hint	গানগুলোর মাঝে নীরবতা ছাড়াই জোড়া দেয় এবং প্রতিটি ফাইলের শুরু ও শেষে রেকর্ড করা নীরবতা বাদ দেয়।
+crossfade	মসৃণ রূপান্তর
+crossfade_hint	প্রতিটি গানের শেষ ধীরে কমায় এবং পরের গানটি ধীরে আনে।
+notify_new_files	নতুন ফাইলের বিজ্ঞপ্তি দিন
+audio_output_intro	Android এখন কোন আউটপুট ব্যবহার করছে দেখুন। উন্নত নির্বাচন সিস্টেম ও সংযুক্ত ডিভাইসের উপর নির্ভর করে।
+audio_output_current	বর্তমান আউটপুট
+audio_output_open_settings	সিস্টেমের সাউন্ড সেটিংস খুলুন
+restore_defaults	ডিফল্টে ফিরিয়ে আনুন
+playlist_cover_title	প্লেলিস্টের কভার
+playlist_cover_message	নিজের কভার বেছে নিন বা কভারের স্বয়ংক্রিয় মোজাইকে ফিরে যান।
+choose_cover	কভার বেছে নিন
+restore_automatic_cover	স্বয়ংক্রিয়তে ফিরুন
+playing	বাজছে
+empty_playlist	খালি প্লেলিস্ট
+video_metadata_description	বিবরণ বা মন্তব্য
+video_metadata_author	লেখক বা নির্মাতা
+video_metadata_date	তারিখ
+video_metadata_genre	ধরন
+video_metadata_frame	বর্তমান ফ্রেম ব্যবহার করুন
+video_metadata_internal_status	.mmpt5 ভিডিওর পরিবর্তন ফাইল না বদলে Stone-এ সংরক্ষিত হয়।
+video_metadata_saved_native	মেটাডেটা ফাইলে লেখা হয়েছে এবং Stone-এ সংরক্ষিত হয়েছে।
+video_metadata_saved_internal	মেটাডেটা Stone-এ সংরক্ষিত হয়েছে; মূল ফাইল বদলানো হয়নি।
+video_metadata_native_failed	ফাইল বদলানো যায়নি। পরিবর্তনগুলো Stone-এ সংরক্ষিত আছে।
+video_metadata_keywords	লেবেল (কিওয়ার্ড)
+video_metadata_keywords_hint	কনসার্ট, লাইভ, 2024
+video_metadata_date_hint	YYYY বা YYYY-MM-DD
+video_metadata_remove_cover	থাম্বনেইল সরান
+video_metadata_image_failed	ছবি সংরক্ষণ করা যায়নি
+video_metadata_save_failed	মেটাডেটা সংরক্ষণ করা যায়নি
+device_scan	পুরো ডিভাইস স্ক্যান করুন
+device_scan_subtitle	Android-এর ইনডেক্সে আপনার .mmpt2 ও .mmpt5 ফাইল খোঁজে। না থাকলে তাদের ফোল্ডার বেছে নিন।
+device_scan_hint	Stone Android-এর মিডিয়া ইনডেক্স ব্যবহার করে: দ্রুত, প্রতিটি ফাইল না খুলেই। হাতে বেছে নেওয়া ফোল্ডারও কাজ করতে থাকে।
+auto_rescan	স্বয়ংক্রিয় স্ক্যান
+auto_rescan_subtitle	Stone খুললে লাইব্রেরি হালনাগাদ করে (সর্বোচ্চ প্রতি ১৫ মিনিটে)।
+device_scan_granted	অনুমতি দেওয়া হয়েছে: পুরো ডিভাইস স্ক্যান হচ্ছে।
+device_scan_missing	গান ও ভিডিওর অনুমতি নেই।
+device_scan_grant	অনুমতি দিন
+device_scan_open_settings	অ্যাপ সেটিংস খুলুন
+tags_saved_in_file	ট্যাগ মূল ফাইলে সংরক্ষিত হয়েছে।
+tags_format_unsupported	ট্যাগ শুধু .mmpt2 ফাইলে সম্পাদনা করা যায়। আগে এই ফাইলটি রূপান্তর করুন।
+audio_mode_sleepy	ঘুম
+audio_mode_sleepy_info	কাউকে বিরক্ত না করে বিছানায় শোনার জন্য: সর্বোচ্চ ভলিউম ১০%-এ থাকে এবং সবচেয়ে নিচের স্তরগুলো নরম শোনায়। ব্যাটারি বাঁচায়।
+audio_mode_sports	খেলাধুলা
+audio_mode_sports_info	চলাফেরার সময় মনোযোগের জন্য: ভালো মান ও স্থিতিশীল প্লেব্যাক। নয়েজ ক্যান্সেলেশনের জন্য প্রস্তুত।
+anc_coming_soon	নয়েজ ক্যান্সেলেশন তারযুক্ত হেডফোনের সাথে আসবে। এখনো উপলব্ধ নয়।
+anc	নয়েজ ক্যান্সেলেশন (ANC)
+folder_count#one	%1$dটি ফোল্ডার
+folder_count#other	%1$dটি ফোল্ডার
+video_rotate	স্ক্রিন ঘোরান
+video_rewind_10	১০ সেকেন্ড পিছনে
+video_forward_10	১০ সেকেন্ড সামনে
+video_mute	নিঃশব্দ
+play_mode	প্লে মোড
+information	তথ্য
+video_scale_short_auto	স্বয়ংক্রিয়
+video_scale_short_fit	মূল
+video_scale_short_zoom	ভরাট
+video_scale_short_fill	প্রসারিত
+repeat_off	পুনরাবৃত্তি বন্ধ
+hold_speed_banner	প্লেব্যাকের গতি
+selection_add_to	যোগ করুন
+selection_play_next	পরবর্তীতে চালান
+selection_no_playlists	আপনার এখনো কোনো তালিকা নেই। প্লেলিস্ট ট্যাবে একটি তৈরি করুন।
+close	বন্ধ করুন
+tags_edit_title	ট্যাগ সম্পাদনা
+video_edit_title	ভিডিওর তথ্য সম্পাদনা
+tags_suggestion	প্রস্তাবিত গানের তথ্য
+tags_suggestion_name	নাম: %1$s
+tags_suggestion_artist	শিল্পী: %1$s
+tags_replace	প্রতিস্থাপন
+tags_name	নাম
+tags_artist_hint	শিল্পীর নাম লিখুন
+tags_change	পরিবর্তন
+tags_path	ফাইলের পথ
+tags_duration	সময়কাল
+tags_size	আকার
+video_more_details	আরও বিস্তারিত
+color_gold	সোনালি
+color_blue	নীল
+color_white	সাদা
+color_coffee	কফি
+color_green	সবুজ
+color_red	লাল
+color_purple	বেগুনি
+color_pink	গোলাপি
+color_soft	নরম ধূসর
+color_accent	অ্যাকসেন্টের মতো
+theme_coffee	কফি
+theme_golden	গাঢ় সোনালি
+custom_intro	Stone-এর রং, আকার, ছবি ও নাম বদলান। পরিবর্তন সঙ্গে সঙ্গে দেখা যায়।
+custom_accent	অ্যাকসেন্ট রং (রেখা, নির্বাচন, সক্রিয় আইকন)
+custom_text_color	লেখার রং
+custom_icon_color	আইকনের রং
+custom_font_size	ফন্টের আকার
+custom_icon_size	আইকনের আকার
+custom_background	পটভূমির ছবি
+custom_avatar	নিজের ছবি (শুধু Stone-এর ভেতরে)
+custom_pick_image	গ্যালারি থেকে বেছে নিন
+custom_remove_image	সরান
+custom_app_name	অ্যাপের নাম
+custom_app_name_hint	Stone-এর ভেতরে ও শর্টকাটে দেখানো হয়।
+custom_shortcut	এই নাম ও ছবি দিয়ে শর্টকাট তৈরি করুন
+custom_shortcut_hint	Android কোনো অ্যাপকে অ্যাপ ড্রয়ারে তার আইকন বা নাম বদলাতে দেয় না; শর্টকাটটি আপনার বেছে নেওয়া ছবি ও নাম নিয়ে হোম স্ক্রিনে দেখা যাবে।
+custom_shortcut_unsupported	আপনার লঞ্চার পিন করা শর্টকাট সমর্থন করে না।
+custom_reset	ব্যক্তিগতকরণ রিসেট করুন
+audio_mode_custom	নিজের মতো
+audio_mode_custom_info	আপনার নিজের সর্বোচ্চ ভলিউম ও গেইন (সেটিংস › অডিও স্তর)।
+audio_levels_title	অডিও স্তর
+audio_levels_intro	প্রতিটি মোডের সর্বোচ্চ ভলিউম ও গেইন ঠিক করুন। গেইন Android-এর ভলিউমের উপর শব্দ কমায় বা বাড়ায়।
+audio_levels_battery	ব্যাটারি সাশ্রয় সবসময় Android-এর ১০০% ব্যবহার করে, কোনো ইফেক্ট ছাড়া।
+audio_levels_reset	স্তর রিসেট করুন
+layout_compact_action	সংক্ষিপ্ত তালিকায় দেখান
+theme_ocean	সমুদ্র
+theme_forest	বন
+theme_wine	ওয়াইন
+theme_violet	ভায়োলেট
+theme_slate	স্লেট
+api_copied	কপি হয়েছে
+api_confirm_title	একটি এজেন্ট পরিবর্তন করতে চায়
+api_confirm_allow	অনুমতি দিন
+api_confirm_deny	প্রত্যাখ্যান করুন
+color_orange	কমলা
+color_teal	টিল
+color_custom	আমার
+custom_hue	রঙের আভা
+custom_saturation	স্যাচুরেশন
+custom_brightness	উজ্জ্বলতা
+custom_color_hint	স্লাইডার সরান বা একটি রং লিখুন, যেমন #3FA7FF।
+custom_launcher_icon	হোম স্ক্রিনে মাসকট ও আইকন
+custom_launcher_icon_hint	বেছে নেওয়া মাসকট Stone-এর ভেতরে ও হোম স্ক্রিনের আইকন হিসেবে দেখা যায়। কিছু লঞ্চারের রিফ্রেশ হতে কয়েক সেকেন্ড লাগে।
+sleep_timer_remaining	%1$s বাকি · %2$s পর্যন্ত
+sleep_add_minutes	+%1$d মিনিট
+sleep_fade_out	শেষে ধীরে ভলিউম কমান
+sleep_fade_out_hint	শেষ আধা মিনিটে শব্দ ধীরে ধীরে কমে যায়।
+sleep_end_of_track	এই গানের শেষে
+crossfade_seconds	%1$d সে
+mascot_penguin	পেঙ্গুইন
+mascot_panda	পান্ডা
+mascot_koala	কোয়ালা
+mascot_otter	ভোঁদড়
+feedback_header_hint	অ্যাপ উন্নত করতে সাহায্যের জন্য আপনার পরামর্শ, ধারণা বা সমস্যার কথা বলুন।
+feedback_send_report	রিপোর্ট পাঠান
+feedback_send_suggestion	পরামর্শ পাঠান
+onboarding_choose_language	আপনার ভাষা বেছে নিন
+onboarding_start	শুরু করুন
+onboarding_permission_title	আপনার গান ও ভিডিও চালাতে
+onboarding_permission_hint	Stone-কে এই ফোনের গান ও ভিডিওতে প্রবেশের অনুমতি দিন। অনুমতি দিলেই খোঁজা শুরু হবে, যাতে আপনি ঢুকলেই সব প্রস্তুত থাকে।
+lyrics_auto_title	স্বয়ংক্রিয়ভাবে খুঁজুন
+lyrics_auto_searching	lrclib.net-এ খোঁজা হচ্ছে…
+lyrics_auto_none	এই গানটি পাওয়া যায়নি। ওয়েবে চেষ্টা করুন।
+lyrics_auto_offline	lrclib.net-এর সাথে সংযোগ নেই। ওয়েবে চেষ্টা করুন।
+lyrics_auto_web	ওয়েবে খুঁজুন
+lyrics_auto_synced	সিঙ্ক করা
+lyrics_auto_plain	লেখা
+lyrics_auto_match	মিল: %1$d%%
+lyrics_browser_select_hint	কপি চাপুন: Stone গানের কথা খুঁজে সম্পাদকে নিয়ে যাবে। না পেলে পেজে সেগুলো নির্বাচন করুন।
+custom_background_wallpaper	ওয়ালপেপার
+custom_background_focus	ফোকাস
+custom_background_opacity	অস্বচ্ছতা: %1$d%%
+custom_background_hint	অস্বচ্ছতা যত বেশি, ছবি তত বেশি দেখা যায় কিন্তু লেখা পড়া কঠিন হয়। ফোকাস মাঝখান উজ্জ্বল ও কিনারা অন্ধকার করে।
+lyrics_browser_failed	পেজ লোড হয়নি। সংযোগ দেখুন বা উপরে অন্য উৎস বেছে নিন।
+new_files_split	গান: %1$d · ভিডিও: %2$d
+notify_new_files_hint	স্ক্যানে নতুন গান বা ভিডিও পেলে জানায়।
+new_files_title#one	Stone-এ %1$dটি নতুন ফাইল
+new_files_title#other	Stone-এ %1$dটি নতুন ফাইল
+play_mode_all	সব পুনরাবৃত্তি
+play_mode_one	একটি গান পুনরাবৃত্তি
+play_mode_shuffle	সব এলোমেলো চালান
+playlist_no_songs_yet	এখনো কোনো গান নেই
+artwork_shape	কভারের আকৃতি
+artwork_round	গোল আকৃতি
+artwork_square	বর্গাকার আকৃতি
+artwork_fullscreen	পূর্ণ স্ক্রিন
+artwork_fullscreen_hint	কভার নিয়ন্ত্রণের পিছনে পুরো প্লেয়ার ভরিয়ে দেয়
+genres	ধরন
+genre_unknown	ধরনহীন
+genre_count#one	%1$dটি ধরন
+genre_count#other	%1$dটি ধরন
+custom_font_style	ফন্টের শৈলী
+custom_font_roman	সাধারণ
+custom_font_italic	তির্যক
+widget_idle	Stone খুলতে ট্যাপ করুন
+widget_description	হোম স্ক্রিন থেকে গান নিয়ন্ত্রণ করুন
+recommendations_title	আপনার জন্য সুপারিশ
+recommendations_empty	সুপারিশ পেতে আরও গান যোগ করুন।
+lyrics_follow	গান অনুসরণ করুন
+lyrics_file_saved	গানের কথা ফাইলের ভেতরেও সংরক্ষিত হয়েছে: গান পাঠালে সাথে যাবে।
+lyrics_file_failed	গানের কথা Stone-এ সংরক্ষিত হয়েছে, কিন্তু ফাইলে নয়: %1$s
+lyrics_file_unsupported	গানের কথা Stone-এ সংরক্ষিত হয়েছে। শুধু .mmpt2 ফাইল কথা নিজের ভেতরে রাখতে পারে।
+settings_section_audio	অডিও
+settings_section_video	ভিডিও
+settings_section_notifications	বিজ্ঞপ্তি
+personalization_title	থিম ও ব্যক্তিগতকরণ
+notify_songs	নতুন গান
+notify_videos	নতুন ভিডিও
+notify_when	কখন জানাবে
+notify_instant	সঙ্গে সঙ্গে
+notify_scheduled	নির্ধারিত দৈনিক সারাংশে
+notify_time	সারাংশের সময়
+reminder_time	রিমাইন্ডারের সময়
+music_reminders_hint	আপনার বেছে নেওয়া সময়ে গান শোনার দৈনিক আমন্ত্রণ।
+reminder_title	আপনার গানের সময়
+reminder_text	Stone খুলে শোনা চালিয়ে যেতে ট্যাপ করুন।
+notify_inexact	ব্যাটারি বাঁচাতে Android নির্ধারিত বিজ্ঞপ্তি কয়েক মিনিট আগে বা পরে দেখাতে পারে।
+settings_output_and_alerts	অডিও আউটপুট
+audio_levels_pick	শব্দ ঠিক করতে একটি মোড বেছে নিন।
+audio_levels_sleepy_hint	নরম শব্দ
+audio_levels_balanced_hint	প্রতিদিনের জন্য
+audio_levels_hifi_hint	আরও শক্তি
+audio_levels_custom_hint	আপনার মতো করে
+audio_levels_active	সক্রিয়
+audio_levels_independent	এই মোডের আলাদা সেটিংস
+audio_levels_max	সর্বোচ্চ ভলিউম
+audio_levels_gain	গেইন
+audio_levels_saved	পরিবর্তন শুধু এই মোডে সংরক্ষিত হয়।
+tags_auto_title	স্বয়ংক্রিয়ভাবে পূরণ করুন
+tags_auto_searching	গান খোঁজা হচ্ছে…
+tags_auto_none	এই গানটি পাওয়া যায়নি।
+tags_auto_offline	ক্যাটালগের সাথে সংযোগ নেই। ইন্টারনেট দেখুন।
+video_unlock	আনলক করুন
+video_lock	স্ক্রিন লক করুন
+video_size	আকার
+video_background_play	পটভূমিতে চালান
+video_night_mode	রাতের মোড
+video_brightness	উজ্জ্বলতা
+video_volume	ভলিউম
+video_properties	বৈশিষ্ট্য
+video_duration	সময়কাল
+video_resolution	রেজোলিউশন
+video_file_size	ফাইলের আকার
+video_modified	পরিবর্তিত
+crash_last_title	শেষ অপ্রত্যাশিত বন্ধ
+crash_last_hint	কপি বা শেয়ার করুন যাতে আমরা ঠিক করতে পারি। শুধু এই ফোনে রাখা হয়।
+crash_copy	কপি করুন
+hub_link_permission	Gateway Hub-এর সাথে সংযোগ
+act_permission	পরিবারের অ্যাপগুলোর মধ্যে কমান্ড
+quick_tools	দ্রুত টুল
+mode_on	চালু
+mode_off	বন্ধ
+look_tab_appearance	চেহারা
+look_tab_player	প্লেয়ার
+look_tab_identity	পরিচয়
+artwork_spin	চলার সময় ঘোরান
+look_preview	প্রিভিউ
+look_preview_song	নমুনা গান
+genre_sort_name	নাম (A–Z)
+genre_sort_name_reverse	নাম (Z–A)
+genre_sort_most	বেশি গানওয়ালা আগে
+genre_sort_least	কম গানওয়ালা আগে
+hub_ipc_title	Gateway Hub-এর সাথে IPC সংযোগ
+hub_ipc_intro	Stone কোনো পোর্ট খোলে না এবং কোনো পাবলিক লিংক নেই: এর টুল শুধু Android-এর নেটিভ IPC দিয়ে Arka (Gateway Hub)-এর কাছে পৌঁছায়। Arka ঠিক করে ভয়েস, চ্যাট বা তার বাইরের ব্রিজ দিয়ে কী ব্যবহার করবে।
+hub_ipc_on	Arka, Stone-এর টুল ব্যবহার করতে পারে
+hub_ipc_off	Stone-এর বাইরে কেউ এর টুল ব্যবহার করতে পারে না
+hub_ipc_secure	স্বাক্ষর যাচাই হয়েছে · প্রমাণীকৃত IPC চ্যানেল
+hub_ipc_secure_hint	শুধু আপনার নিজের স্বাক্ষরসহ Arka-এর অফিসিয়াল প্যাকেজ। প্রতিটি অনুরোধ স্বাক্ষরিত (প্রতি সেশনে HMAC-SHA256)। ০টি পোর্ট খোলা।
+hub_ipc_go	Hub-এ যান
+hub_ipc_activity	সাম্প্রতিক কার্যকলাপ
+hub_ipc_none	Arka এখনো কিছু কল করেনি।
+hub_ipc_denied	প্রত্যাখ্যাত
+hub_ipc_no_arka	Stone সংযুক্ত করতে Arka (Gateway Hub) ইনস্টল করুন।
+hub_ipc_status_on	IPC দিয়ে সংযুক্ত
+hub_ipc_status_off	বন্ধ
+motor_folder	গন্তব্য ফোল্ডার
+conv_menu	রূপান্তরকারী
+conv_hint	গানকে .mmpt2 এবং ভিডিওকে .mmpt5-এ রূপান্তর করুন, যা Stone-এর নিজস্ব ফরম্যাট: এটি শুধু এগুলোই চালায়। উৎস ও গন্তব্য ফোল্ডার বেছে নিন; মূল ফাইল অপরিবর্তিত থাকে।
+conv_formats	MP3, M4A, AAC, FLAC, OGG ও WAV (.mmpt2-তে) এবং MP4, MOV, M4V ও 3GP ভিডিও (.mmpt5-এ, Stone-এর নিজস্ব ভিডিও কোডেকে; প্রতিটি ভিডিওতে কয়েক মিনিট লাগে) গ্রহণ করে।
+conv_source	উৎস ফোল্ডার
+conv_destination	গন্তব্য ফোল্ডার
+conv_no_folder	বেছে নেওয়া হয়নি
+conv_pick	ফোল্ডার বেছে নিন
+conv_change	পরিবর্তন
+conv_start	রূপান্তর শুরু করুন
+conv_stop	থামান
+conv_slow	ধীরে রূপান্তর
+conv_slow_hint	বিরতি দিয়ে একবারে একটি গান: ফোন গরম হয় না এবং অন্য অ্যাপ মসৃণ থাকে। বেশি সময় লাগে।
+conv_same_folder	উৎস ও গন্তব্য একই ফোল্ডার হতে পারে না।
+conv_progress	%2$dটির মধ্যে %1$dটি রূপান্তর হচ্ছে: %3$s
+conv_done	সম্পন্ন: %1$dটি রূপান্তরিত, %2$dটি আগেই ছিল, %3$dটিতে ত্রুটি।
+conv_completed#one	আগে রূপান্তরিত %1$dটি গান মূল থেকে কভার ও ট্যাগ পেয়েছে।
+conv_completed#other	আগে রূপান্তরিত %1$dটি গান মূল থেকে কভার ও ট্যাগ পেয়েছে।
+conv_stopped	থামানো হয়েছে: %1$dটি রূপান্তরিত, %2$dটি আগেই ছিল, %3$dটিতে ত্রুটি। বাকিগুলো আবার শুরু করতে পারেন।
+conv_empty	উৎস ফোল্ডারে সমর্থিত ফরম্যাটের কোনো অডিও বা ভিডিও নেই।
+conv_no_engine	এই ফোনে Stone-এর ইঞ্জিন উপলব্ধ নয়।
+conv_no_access	Stone উৎস ফোল্ডার পড়তে বা গন্তব্যে লিখতে পারছে না।
+new_music_channel	রূপান্তরের জন্য নতুন গান
+new_music_text	.mmpt2 / .mmpt5-এ রূপান্তর করবেন? শুধু এই গানগুলো রূপান্তর হবে, পুরো ফোল্ডার নয়।
+new_music_convert	রূপান্তর করুন
+new_music_busy	রূপান্তরকারী এখন চলছে। সেটিংস › রূপান্তরকারী-তে দেখুন।
+new_music_title#one	%1$dটি নতুন গান রূপান্তর হয়নি
+new_music_title#other	%1$dটি নতুন গান রূপান্তর হয়নি
+new_music_converting#one	%1$dটি নতুন ফাইল রূপান্তর হচ্ছে…
+new_music_converting#other	%1$dটি নতুন ফাইল রূপান্তর হচ্ছে…
+color_palette	রঙের প্যালেট
+sort_language	ভাষা
+tags_language_hint	যেমন: ben, eng, বাংলা
+playlist_edit	সম্পাদনা
+playlist_change_image	ছবি বদলান
+add_songs	গান যোগ করুন
+add_action	যোগ করুন
+delete_playlist	প্লেলিস্ট মুছুন
+delete_playlist_message	তালিকাটি মুছে যাবে; গানগুলো আপনার লাইব্রেরিতে থাকবে।
+sort_added	যোগ করার ক্রম
+rename	নাম বদলান
+playlist_remove_selected	সরান (%1$d)
+state_error_title	কিছু ভুল হয়েছে
+state_error_message	সম্পূর্ণ করা যায়নি। আপনি ফিরে যেতে বা আবার চেষ্টা করতে পারেন।
+state_retry	আবার চেষ্টা করুন
+state_back	ফিরে যান
+state_offline	সংযোগ নেই। যা ইন্টারনেট দরকার তা সংযোগ ফিরলে করা হবে।
+state_loading	লোড হচ্ছে
+state_songs_message	যে ফোল্ডারে আপনি গান রাখেন সেটি বেছে নিন, Stone সেগুলো এখানে দেখাবে।
+state_songs_action	গানের ফোল্ডার বেছে নিন
+state_videos_message	যে ফোল্ডারে আপনি ভিডিও রাখেন সেটি বেছে নিন, সেগুলো এখানে দেখাবে।
+state_videos_action	ভিডিওর ফোল্ডার বেছে নিন
+state_search_message	অন্য শব্দ দিয়ে চেষ্টা করুন বা খোঁজ মুছুন।
+state_smart_empty_title	এখানে এখনো কোনো গান নেই
+state_favorites_message	গানের হার্টে ট্যাপ করুন, সেটি এখানে দেখাবে।
+state_recent_message	আপনি যে গান শোনেন সেগুলো এখানে দেখাবে।
+state_most_message	গান শুনুন, এখানে দেখবেন কোনটি সবচেয়ে বেশি বাজে।
+state_lyrics_message	সংরক্ষিত লিরিক্সসহ গান এখানে দেখাবে।
+state_picker_empty_title	যোগ করার মতো আর কোনো গান নেই
+state_picker_empty_message	আপনার সব গান ইতিমধ্যে এই প্লেলিস্টে আছে।
+state_playlist_name_required	প্লেলিস্টের একটি নাম লিখুন।
+state_video_date_invalid	বাস্তব তারিখসহ YYYY, YYYY-MM বা YYYY-MM-DD ব্যবহার করুন।
+state_hex_invalid	#RRGGBB ফরম্যাট ব্যবহার করুন, যেমন #C5A65C।
+state_cover_download_failed	কভার ডাউনলোড করা যায়নি। ইন্টারনেট দেখুন বা আপনার গ্যালারি থেকে একটি বেছে নিন।

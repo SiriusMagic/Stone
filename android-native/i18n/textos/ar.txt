@@ -1,0 +1,673 @@
+home	الرئيسية
+choose_song_to_play	اختر أغنية لتشغيلها
+open_player	فتح المشغّل
+open_video	فتح الفيديو
+playback_channel	التشغيل
+choose_folder	إضافة مجلد
+search	ابحث عن أغانٍ وفنانين وألبومات…
+songs	الأغاني
+folders	المجلدات
+artists	الفنانون
+albums	الألبومات
+no_results	لم يتم العثور على أغانٍ.
+scan_failed	تعذّر تحديث المكتبة. تم الاحتفاظ بالمكتبة السابقة؛ حاول مرة أخرى بعد قليل.
+scan_folder_unreadable	تعذّرت قراءة %1$s. انقر هنا لاختياره من جديد؛ باقي المكتبة محدَّث.
+playback_failed	تعذّر تشغيل هذه الأغنية. تحقّق من الملف ومن إذن الوصول إلى مجلده.
+playback_connect_failed	تعذّر الاتصال بالمشغّل. افتح Stone من جديد.
+play	تشغيل
+pause	إيقاف مؤقت
+next	التالي
+previous	السابق
+back	رجوع
+shuffle	عشوائي
+repeat	تكرار
+volume	مستوى الصوت
+queue	التالي في القائمة
+now_playing	قيد التشغيل
+seek	موضع التشغيل
+search_toggle	بحث
+clear_search	مسح البحث
+no_songs	لا توجد أغانٍ بعد
+videos	الفيديوهات
+video_count#zero	لا فيديوهات
+video_count#one	فيديو واحد
+video_count#two	فيديوهان
+video_count#few	%1$d فيديوهات
+video_count#many	%1$d فيديو
+video_count#other	%1$d فيديو
+audio_only	صوت فقط
+video_folders	مجلدات الفيديو
+video_layout_grid	التبديل إلى الشبكة
+video_layout_list	التبديل إلى القائمة
+playlists	قوائم التشغيل
+sort	ترتيب
+settings	الإعدادات
+sort_title	العنوان (أ-ي)
+sort_duration	المدة
+sort_size	الحجم
+sort_most_played	الأكثر استماعًا
+sort_lyrics	الكلمات
+ascending	تصاعدي
+descending	تنازلي
+song_count#zero	لا أغانٍ
+song_count#one	أغنية واحدة
+song_count#two	أغنيتان
+song_count#few	%1$d أغانٍ
+song_count#many	%1$d أغنية
+song_count#other	%1$d أغنية
+tap_to_play	انقر للتشغيل
+player_now	قيد التشغيل الآن
+close_player	إغلاق المشغّل
+favorite	المفضلة
+more_options	خيارات أخرى
+equalizer	المعادل الصوتي
+analyze_audio	تحليل الصوت
+compare_original	مقارنة بالأصل
+lyrics	الكلمات
+lyrics_badge	كلمات
+lyrics_add	إضافة كلمات
+lyrics_edit	تعديل الكلمات
+lyrics_paste	لصق
+save	حفظ
+lyrics_placeholder	الصق الكلمات أو محتوى LRC…
+no_lyrics	بلا كلمات
+search_lyrics	البحث عن الكلمات
+lyrics_browser_title	البحث عن الكلمات
+lyrics_browser_copy	نسخ
+lyrics_select_to_copy	حدّد نص الكلمات أولًا.
+go_to_current_song	الانتقال إلى الأغنية الحالية
+clear_queue	مسح قائمة الانتظار
+clear_queue_title	مسح قائمة انتظار التشغيل
+clear_queue_message	هل تريد مسح قائمة انتظار التشغيل الحالية؟
+hold_to_reorder	اضغط مطولًا لإعادة الترتيب
+repeat_one	تكرار أغنية واحدة
+repeat_all	تكرار الكل
+tag_editor	محرر الوسوم
+cover	الغلاف
+add_to_playlist	إضافة إلى قائمة تشغيل
+share	مشاركة
+speed	السرعة
+set_ringtone	تعيين كنغمة رنين
+sleep_timer	مؤقت النوم
+sleep_timer_active	المؤقت يعمل
+delete	حذف
+manage	إدارة
+delete_album	حذف الألبوم
+select_all	تحديد الكل
+selected_count#zero	لم يُحدَّد شيء
+selected_count#one	تم تحديد واحدة
+selected_count#two	تم تحديد اثنتين
+selected_count#few	تم تحديد %1$d
+selected_count#many	تم تحديد %1$d
+selected_count#other	تم تحديد %1$d
+delete_selected_message#zero	هل تريد حذف %1$d أغنية محددة؟
+delete_selected_message#one	هل تريد حذف الأغنية المحددة؟
+delete_selected_message#two	هل تريد حذف الأغنيتين المحددتين؟
+delete_selected_message#few	هل تريد حذف %1$d أغانٍ محددة؟
+delete_selected_message#many	هل تريد حذف %1$d أغنية محددة؟
+delete_selected_message#other	هل تريد حذف %1$d أغنية محددة؟
+video_scale	ضبط الحجم
+default_value	افتراضي
+off	إيقاف
+minutes_later#zero	بعد %1$d دقيقة
+minutes_later#one	بعد دقيقة واحدة
+minutes_later#two	بعد دقيقتين
+minutes_later#few	بعد %1$d دقائق
+minutes_later#many	بعد %1$d دقيقة
+minutes_later#other	بعد %1$d دقيقة
+finish_current_track	تشغيل الأغنية الأخيرة حتى النهاية
+custom_sleep_time	وقت مخصص
+hours	ساعة
+minutes_short	دقيقة
+set_sleep_timer	ضبط المؤقت
+custom	مخصص
+set_custom	ضبط
+artist	الفنان
+album	الألبوم
+genre	النوع
+ringtone_start	بداية المقطع: %1$s
+ringtone_ready	تم تعيين نغمة الرنين
+ringtone_failed	تعذّر تعيين نغمة الرنين
+allow_and_continue	السماح والمتابعة
+delete_song_title	حذف الأغنية؟
+delete_song_message	ستُنقل هذه الأغنية إلى «المحذوفة مؤخرًا». لن يُحذف الملف الفعلي الآن.
+cancel	إلغاء
+eq_normal	عادي
+eq_bass	تعزيز الجهير
+eq_voice	تعزيز الصوت البشري
+eq_treble	تعزيز الحدّة
+eq_pop	بوب
+eq_custom	مخصص
+eq_by_genre	حسب النوع
+eq_by_genre_hint	عند تغيير الأغنية يطبّق إعداد نوعها (إلكترونية، روك، لاتينية…). إذا لم يكن لها نوع، يستخدم إعدادك.
+eq_hiphop	هيب هوب
+eq_rock	روك
+eq_electronic	إلكترونية
+eq_heavy_metal	هيفي ميتال
+eq_folk	فولك
+eq_dance	رقص
+eq_jazz	جاز
+eq_classical	كلاسيكية
+eq_latin	لاتينية
+favorite_songs	الأغاني المفضلة
+recently_played	المشغَّلة مؤخرًا
+most_played	الأكثر تشغيلًا
+with_lyrics	مع كلمات
+new_playlist	قائمة تشغيل جديدة
+playlist_name	اسم قائمة التشغيل
+create	إنشاء
+add_to_playlist_title	إضافة إلى قائمة تشغيل
+no_playlists	أنشئ قائمة تشغيل أولًا
+recently_deleted	المحذوفة مؤخرًا
+restore	استعادة
+recently_deleted_hint	استعِدها أو احذفها نهائيًا من الجهاز.
+trash_empty	سلة المحذوفات فارغة.
+empty_trash	إفراغ
+delete_forever	حذف نهائي
+delete_forever_title	حذف نهائيًا؟
+delete_forever_message#zero	سيُحذف ملف %1$d أغنية من الجهاز. لا يمكن التراجع.
+delete_forever_message#one	سيُحذف ملف أغنية واحدة من الجهاز. لا يمكن التراجع.
+delete_forever_message#two	سيُحذف ملفا أغنيتين من الجهاز. لا يمكن التراجع.
+delete_forever_message#few	ستُحذف ملفات %1$d أغانٍ من الجهاز. لا يمكن التراجع.
+delete_forever_message#many	ستُحذف ملفات %1$d أغنية من الجهاز. لا يمكن التراجع.
+delete_forever_message#other	ستُحذف ملفات %1$d أغنية من الجهاز. لا يمكن التراجع.
+delete_forever_failed#zero	تعذّر حذف %1$d ملف. تحقّق من إذن المجلد.
+delete_forever_failed#one	تعذّر حذف ملف واحد. تحقّق من إذن المجلد.
+delete_forever_failed#two	تعذّر حذف ملفين. تحقّق من إذن المجلد.
+delete_forever_failed#few	تعذّر حذف %1$d ملفات. تحقّق من إذن المجلد.
+delete_forever_failed#many	تعذّر حذف %1$d ملفًا. تحقّق من إذن المجلد.
+delete_forever_failed#other	تعذّر حذف %1$d ملف. تحقّق من إذن المجلد.
+video_media	فيديو
+no_videos	لا توجد فيديوهات بعد
+choose_video_folder	اختيار مجلد الفيديو
+hardware_acceleration	تسريع الأجهزة
+hardware_acceleration_intro	يعتمد التوفّر على الجهاز ومخرج الصوت والتنسيق.
+accel_automatic	تلقائي
+accel_disabled	معطّل
+accel_decoding	تسريع فك الترميز
+accel_full	تسريع كامل
+accel_adaptive	توفير فائق للبطارية
+accel_automatic_info	يختار Android المسار المتوافق.
+accel_disabled_info	لا يطلب أي تسريع إضافي.
+accel_decoding_info	يفضّل فك الترميز بالأجهزة عند توفّره.
+accel_full_info	يعطي الأولوية لتفريغ الصوت (offload) عندما يكون العتاد متوافقًا.
+accel_adaptive_info	يقلّل العمل المستمر إلى أقصى حد: يحرّر المعالج عندما يسمح مخرج الصوت بذلك ويحتفظ بمسار احتياطي آمن.
+hardware_acceleration_note	تسريع فك الترميز وتفريغ الصوت (offload) ليسا الشيء نفسه. قد يستخدم Android مسارًا تقليديًا كبديل.
+settings_theme	السمة
+immersive_screen	شاشة غامرة
+immersive_screen_hint	يخفي أشرطة النظام في التطبيق كله: الرئيسية والمكتبة والمشغّلات والفيديوهات وقوائم التشغيل والإعدادات. يمكن لـ Android إظهارها مؤقتًا بإيماءة.
+settings_language	اللغة
+settings_playback	إعدادات التشغيل
+video_settings	الفيديو
+video_settings_hint	تُفتح الفيديوهات الأفقية في الوضع الغامر وتملأ الشاشة دون تشويه. يمكنك تغيير الإطار من عناصر تحكم المشغّل.
+video_controls	عناصر تحكم الفيديو
+video_controls_hint	اختر الأيقونات التي تظهر أسفل المعاينة وفي مشغّل الفيديو ورتّبها.
+video_preview_empty	معاينة الفيديو
+video_preview_empty_hint	اختر فيديو للبدء. سيحتفظ Stone هنا بآخر فيديو شغّلته.
+move_up	نقل لأعلى
+move_down	نقل لأسفل
+video_scale_auto	تلقائي (ZOOM أفقي، FIT عمودي)
+video_scale_fit	ملاءمة (FIT، دون قص)
+video_scale_zoom	ملء (ZOOM، مع الحفاظ على النسبة)
+video_scale_fill	تمديد (FILL، قد يشوّه)
+video_scale_toggle	تغيير الإطار
+settings_search_hint	ابحث عن إعداد…
+settings_no_results	لم يتم العثور على إعدادات بهذا البحث.
+settings_section_library	المكتبة
+settings_section_system	النظام
+settings_section_appearance	التخصيص
+settings_section_about	المساعدة وحول Stone
+playback_section_mode	الوضع والجودة
+playback_section_behavior	السلوك
+audio_mode	وضع التشغيل
+system_diagnostics	تشخيص متقدم للنظام
+system_diagnostics_hint	حالة Stone والذاكرة والمعالج والصوت والبطارية ودرجة الحرارة عند الطلب.
+diagnostics_system_status	حالة النظام
+diagnostics_device	الجهاز
+diagnostics_device_model	الطراز
+diagnostics_api_level	مستوى API
+audio_diagnostics_intro	تُقرأ هذه المقاييس فقط عند فتح هذه الشاشة. لا يُبقي Stone أي مراقبة في الخلفية.
+refresh_metrics	تحديث المقاييس
+device_ram_used	ذاكرة الجهاز المستخدمة
+ram_available	الذاكرة المتاحة
+process_heap	ذاكرة Stone
+battery_level	البطارية
+diagnostics_running	جارٍ التحليل…
+start_diagnostics	بدء التشخيص
+diagnostics_summary	الملخص
+device_memory	ذاكرة الجهاز
+diagnostics_audio	الصوت
+audio_ab_title	اختبار A/B للصوت (للتشخيص فقط)
+audio_ab_hint	A يحافظ على السلوك الحالي. B يحرّر LoudnessEnhancer دون تغيير مستوى صوت Android أو Stone.
+audio_ab_mode_a	الوضع A: السلوك الحالي
+audio_ab_mode_b	الوضع B: تحرير LoudnessEnhancer
+audio_ab_mark_loud	تعليم كزيادة
+audio_ab_mark_normal	تعليم كتسوية
+diagnostics_energy	الطاقة
+diagnostics_advanced	تشخيص متقدم
+diagnostic_status	الحالة
+cpu_stone	معالج Stone
+cpu_threads	الخيوط النشطة
+pss_total	PSS الإجمالي
+pss_native	PSS الأصلي
+pss_dalvik	PSS المُدار
+native_heap	الكومة الأصلية
+audio_route	مسار الصوت
+audio_errors	أخطاء التشغيل
+audio_latency	زمن الاستجابة
+battery_temperature	حرارة البطارية
+charging_state	الشحن
+charging	جارٍ الشحن
+not_charging	لا يشحن
+thermal_status	الحالة الحرارية
+low_memory	ذاكرة منخفضة
+low_memory_threshold	حدّ الذاكرة المنخفضة
+session_samples	عينات الجلسة
+not_available	غير متاح
+stone_consumption	استهلاك Stone
+stone_consumption_hint	مقاييس عملية Stone فقط؛ لا تمثّل الاستهلاك الكلي للهاتف.
+diagnostics_limitations	زمن الاستجابة الفعلي والاستهلاك الدقيق بالـ mAh وبعض خصائص الجهاز غير متاحة عبر واجهات Android العامة. لا تُعامل كقياسات حقيقية.
+export_diagnostics	مشاركة تقرير JSON
+audio_mode_intro	اختر كيف تريد الاستماع إلى موسيقاك.
+audio_mode_battery	توفير البطارية
+audio_mode_balanced	متوازن
+audio_mode_hifi	سينما
+audio_mode_battery_info	يقلّل عمل المعالج ويوقف المؤثرات الصوتية أثناء تفعيل هذا الوضع لإعطاء الأولوية لعمر البطارية.
+audio_mode_balanced_info	توازن بين الاستهلاك والاستقرار والجودة.
+audio_mode_hifi_info	الأولوية للجودة وتسريع كامل عندما يسمح الجهاز بذلك.
+quick_action_activated	تم تفعيل %1$s
+about_stone	حول Stone
+feedback_title	الآراء والاقتراحات
+feedback_report_bug	الإبلاغ عن خطأ
+feedback_suggest_feature	اقتراح ميزة
+feedback_send_opinion	إرسال رأي
+feedback_category	الفئة
+feedback_add_attachment	إضافة لقطة شاشة
+feedback_remove_attachment	إزالة المرفق
+feedback_include_technical	تضمين الإصدار وAndroid والشاشة الحالية (اختياري)
+feedback_review_before_share	لا يُرسل أي شيء تلقائيًا. أنت تختار التطبيق للمشاركة.
+feedback_share_title	مشاركة تقرير Stone
+feedback_subject	تقرير Stone
+feedback_no_share_app	لا يوجد تطبيق متاح لمشاركة التقرير.
+feedback_type_line	النوع: %1$s
+feedback_category_line	الفئة: %1$s
+feedback_technical_header	معلومات تقنية مصرّح بها
+feedback_app_version	إصدار Stone: ‏%1$s
+feedback_android_version	Android: ‏%1$s (API %2$d)
+feedback_current_screen	الشاشة: %1$s
+feedback_shake_title	الهزّ للإبلاغ
+feedback_shake_hint	يفتح النموذج عند اكتشاف هزّة متعمَّدة.
+feedback_lyrics	الكلمات
+feedback_ads	الإعلانات
+feedback_missing_file	الملف غير موجود
+feedback_unplayable	لا يمكن تشغيل الملف
+feedback_stops	تتوقف الموسيقى
+feedback_slow	التطبيق بطيء
+feedback_other	أخرى
+feedback_details	التفاصيل *
+feedback_details_hint	صِف رأيك أو اقتراحك أو مشكلتك…
+feedback_attachments	لقطات شاشة أو فيديوهات (اختياري)
+music_reminders	تذكيرات موسيقية
+version_label	الإصدار %1$s
+rate_stone	قيّمنا
+privacy_policy	سياسة الخصوصية
+terms_service	شروط الخدمة
+open_source_licenses	تراخيص المصادر المفتوحة
+theme_dark	فحمي
+theme_gray	رمادي
+theme_midnight	منتصف الليل
+theme_amoled	أسود AMOLED
+theme_light	فاتح
+play_with_others	التشغيل مع التطبيقات الأخرى
+play_with_others_hint	يسمح بمزج صوت Stone مع التطبيقات الأخرى.
+gapless	تشغيل دون فواصل
+gapless_hint	يصل الأغاني دون صمت بينها ويتخطى الصمت المسجَّل في بداية كل ملف ونهايته.
+crossfade	تلاشي متقاطع
+crossfade_hint	يخفض الصوت في نهاية كل أغنية ويرفعه عند بدء التالية.
+notify_new_files	إشعار بالملفات الجديدة
+audio_output_intro	اطّلع على المخرج الذي يستخدمه Android حاليًا. يعتمد الاختيار المتقدم على النظام والجهاز المتصل.
+audio_output_current	المخرج الحالي
+audio_output_open_settings	فتح إعدادات صوت النظام
+restore_defaults	استعادة الإعدادات الافتراضية
+playlist_cover_title	غلاف قائمة التشغيل
+playlist_cover_message	اختر غلافًا مخصصًا أو عُد إلى فسيفساء الأغلفة التلقائية.
+choose_cover	اختيار غلاف
+restore_automatic_cover	استعادة التلقائي
+playing	قيد التشغيل
+empty_playlist	قائمة تشغيل فارغة
+video_metadata_description	الوصف أو التعليق
+video_metadata_author	المؤلف أو المنشئ
+video_metadata_date	التاريخ
+video_metadata_genre	النوع
+video_metadata_frame	استخدام الإطار الحالي
+video_metadata_internal_status	تُحفظ تغييرات فيديو ‎.mmpt5 في Stone دون إعادة كتابة الملف.
+video_metadata_saved_native	كُتبت البيانات الوصفية في الملف وحُفظت في Stone.
+video_metadata_saved_internal	حُفظت البيانات الوصفية في Stone؛ لم يُعدَّل الملف الأصلي.
+video_metadata_native_failed	تعذّر تعديل الملف. حُفظت التغييرات في Stone.
+video_metadata_keywords	الوسوم (كلمات مفتاحية)
+video_metadata_keywords_hint	حفلة، مباشر، 2024
+video_metadata_date_hint	YYYY أو YYYY-MM-DD
+video_metadata_remove_cover	إزالة الصورة المصغّرة
+video_metadata_image_failed	تعذّر حفظ الصورة
+video_metadata_save_failed	تعذّر حفظ البيانات الوصفية
+device_scan	فحص الجهاز بالكامل
+device_scan_subtitle	يبحث عن ملفات ‎.mmpt2 و‎.mmpt5 في فهرس Android. إن لم تظهر، اختر مجلدها.
+device_scan_hint	يستخدم Stone فهرس الوسائط في Android: إنه سريع ولا يفتح كل ملف. تظل المجلدات المختارة يدويًا تعمل.
+auto_rescan	فحص تلقائي
+auto_rescan_subtitle	يحدّث المكتبة عند فتح Stone (مرة كل 15 دقيقة على الأكثر).
+device_scan_granted	تم منح الإذن: يتم فحص الجهاز بالكامل.
+device_scan_missing	إذن الموسيقى والفيديو غير ممنوح.
+device_scan_grant	منح الإذن
+device_scan_open_settings	فتح إعدادات التطبيق
+tags_saved_in_file	حُفظت الوسوم في الملف الأصلي.
+tags_format_unsupported	لا تُعدَّل إلا وسوم ملفات ‎.mmpt2. حوّل هذا الملف أولًا.
+audio_mode_sleepy	وضع النوم
+audio_mode_sleepy_info	للاستماع في السرير دون إزعاج: يبقى الحد الأقصى للصوت عند 10% وحتى أدنى مستوى يكون ناعمًا. يوفّر البطارية.
+audio_mode_sports	الرياضة
+audio_mode_sports_info	للتركيز أثناء الحركة: جودة جيدة وتشغيل مستقر. مصمم للاستخدام مع إلغاء الضوضاء.
+anc_coming_soon	سيأتي إلغاء الضوضاء مع السماعات السلكية. غير متاح بعد.
+anc	إلغاء الضوضاء (ANC)
+folder_count#zero	لا مجلدات
+folder_count#one	مجلد واحد
+folder_count#two	مجلدان
+folder_count#few	%1$d مجلدات
+folder_count#many	%1$d مجلدًا
+folder_count#other	%1$d مجلد
+video_rotate	تدوير الشاشة
+video_rewind_10	ترجيع 10 ث
+video_forward_10	تقديم 10 ث
+video_mute	كتم الصوت
+play_mode	وضع التشغيل
+information	معلومات
+video_scale_short_auto	تلقائي
+video_scale_short_fit	أصلي
+video_scale_short_zoom	ملء
+video_scale_short_fill	تمديد
+repeat_off	دون تكرار
+hold_speed_banner	سرعة التشغيل
+selection_add_to	إضافة إلى
+selection_play_next	تشغيل التالي
+selection_no_playlists	ليست لديك قوائم بعد. أنشئها في تبويب قوائم التشغيل.
+close	إغلاق
+tags_edit_title	تعديل الوسوم
+video_edit_title	تعديل معلومات الفيديو
+tags_suggestion	معلومات الأغنية المقترحة
+tags_suggestion_name	الاسم: %1$s
+tags_suggestion_artist	الفنان: %1$s
+tags_replace	استبدال
+tags_name	الاسم
+tags_artist_hint	اكتب اسم الفنان
+tags_change	تغيير
+tags_path	مسار الملف
+tags_duration	المدة
+tags_size	الحجم
+video_more_details	تفاصيل أكثر
+color_gold	ذهبي
+color_blue	أزرق
+color_white	أبيض
+color_coffee	بنّي
+color_green	أخضر
+color_red	أحمر
+color_purple	بنفسجي
+color_pink	وردي
+color_soft	رمادي ناعم
+color_accent	مثل لون التمييز
+theme_coffee	قهوة
+theme_golden	ذهبي داكن
+custom_intro	غيّر ألوان Stone وأحجامه وصوره واسمه. تظهر التغييرات فورًا.
+custom_accent	لون التمييز (الخطوط، العناصر المحددة، الأيقونات النشطة)
+custom_text_color	لون النص
+custom_icon_color	لون الأيقونات
+custom_font_size	حجم الخط
+custom_icon_size	حجم الأيقونات
+custom_background	صورة الخلفية
+custom_avatar	صورتك الخاصة (داخل Stone فقط)
+custom_pick_image	اختيار من المعرض
+custom_remove_image	إزالة
+custom_app_name	اسم التطبيق
+custom_app_name_hint	يظهر داخل Stone وفي الاختصار.
+custom_shortcut	إنشاء اختصار بهذا الاسم وهذه الصورة
+custom_shortcut_hint	لا يسمح Android للتطبيق بتغيير أيقونته أو اسمه في درج التطبيقات؛ يظهر الاختصار على شاشتك الرئيسية بالصورة والاسم اللذين تختارهما.
+custom_shortcut_unsupported	المشغّل لديك لا يدعم الاختصارات المثبّتة.
+custom_reset	إعادة ضبط التخصيص
+audio_mode_custom	مخصص
+audio_mode_custom_info	الحد الأقصى للصوت والكسب الخاصان بك (الإعدادات › مستويات الصوت).
+audio_levels_title	مستويات الصوت
+audio_levels_intro	اضبط الحد الأقصى للصوت والكسب لكل وضع. الكسب يخفض الصوت أو يرفعه فوق مستوى صوت Android.
+audio_levels_battery	يستخدم توفير البطارية دائمًا 100% من صوت Android، دون مؤثرات.
+audio_levels_reset	إعادة ضبط المستويات
+layout_compact_action	التبديل إلى قائمة مضغوطة
+theme_ocean	محيط
+theme_forest	غابة
+theme_wine	نبيذي
+theme_violet	بنفسجي
+theme_slate	أردوازي
+api_copied	تم النسخ
+api_confirm_title	وكيل يريد إجراء تغيير
+api_confirm_allow	سماح
+api_confirm_deny	رفض
+color_orange	برتقالي
+color_teal	فيروزي
+color_custom	خاص بي
+custom_hue	الصبغة
+custom_saturation	التشبّع
+custom_brightness	السطوع
+custom_color_hint	حرّك المنزلقات أو اكتب لونًا مثل ‎#3FA7FF.
+custom_launcher_icon	التميمة وأيقونة الشاشة الرئيسية
+custom_launcher_icon_hint	تظهر التميمة المختارة داخل Stone وكأيقونة على شاشتك الرئيسية. تستغرق بعض المشغّلات بضع ثوانٍ لتحديثها.
+sleep_timer_remaining	متبقٍ %1$s · حتى %2$s
+sleep_add_minutes	+%1$d د
+sleep_fade_out	خفض الصوت تدريجيًا في النهاية
+sleep_fade_out_hint	خلال آخر نصف دقيقة يخفت الصوت بهدوء.
+sleep_end_of_track	عند انتهاء هذه الأغنية
+crossfade_seconds	%1$d ث
+mascot_penguin	بطريق
+mascot_panda	باندا
+mascot_koala	كوالا
+mascot_otter	قضاعة
+feedback_header_hint	أخبرنا باقتراحك أو فكرتك أو مشكلتك لمساعدتنا على تحسين التطبيق.
+feedback_send_report	إرسال التقرير
+feedback_send_suggestion	إرسال الاقتراح
+onboarding_choose_language	اختر لغتك
+onboarding_start	ابدأ
+onboarding_permission_title	لتشغيل موسيقاك وفيديوهاتك
+onboarding_permission_hint	اسمح لـ Stone بالوصول إلى الموسيقى والفيديوهات على هذا الهاتف. يبدأ البحث فور السماح، لتكون جاهزة عند دخولك.
+lyrics_auto_title	بحث تلقائي
+lyrics_auto_searching	جارٍ البحث في lrclib.net…
+lyrics_auto_none	لم يتم العثور على هذه الأغنية. جرّب البحث على الويب.
+lyrics_auto_offline	لا اتصال بـ lrclib.net. جرّب البحث على الويب.
+lyrics_auto_web	البحث على الويب
+lyrics_auto_synced	متزامنة
+lyrics_auto_plain	نص
+lyrics_auto_match	التطابق: %1$d%%
+lyrics_browser_select_hint	اضغط نسخ: يكتشف Stone الكلمات وينقلها إلى المحرر. إن لم يجدها، حدّدها في الصفحة.
+custom_background_wallpaper	خلفية الشاشة
+custom_background_focus	تركيز
+custom_background_opacity	العتامة: %1$d%%
+custom_background_hint	مع عتامة أكبر تظهر الصورة أكثر لكن يصعب قراءة النص. التركيز يُفتّح الوسط ويُعتّم الحواف.
+lyrics_browser_failed	لم يتم تحميل الصفحة. تحقّق من الاتصال أو جرّب مصدرًا آخر بالأعلى.
+new_files_split	الأغاني: %1$d · الفيديوهات: %2$d
+notify_new_files_hint	ينبّهك عندما يجد الفحص أغاني أو فيديوهات جديدة.
+new_files_title#zero	%1$d ملف جديد في Stone
+new_files_title#one	ملف جديد واحد في Stone
+new_files_title#two	ملفان جديدان في Stone
+new_files_title#few	%1$d ملفات جديدة في Stone
+new_files_title#many	%1$d ملفًا جديدًا في Stone
+new_files_title#other	%1$d ملف جديد في Stone
+play_mode_all	تكرار الكل
+play_mode_one	تكرار أغنية واحدة
+play_mode_shuffle	خلط الكل
+playlist_no_songs_yet	لا أغاني بعد
+artwork_shape	شكل الغلاف
+artwork_round	شكل دائري
+artwork_square	شكل مربع
+artwork_fullscreen	ملء الشاشة
+artwork_fullscreen_hint	يملأ الغلاف المشغّل بالكامل خلف عناصر التحكم
+genres	الأنواع
+genre_unknown	بلا نوع
+genre_count#zero	لا أنواع
+genre_count#one	نوع واحد
+genre_count#two	نوعان
+genre_count#few	%1$d أنواع
+genre_count#many	%1$d نوعًا
+genre_count#other	%1$d نوع
+custom_font_style	نوع الخط
+custom_font_roman	عادي
+custom_font_italic	مائل
+widget_idle	انقر لفتح Stone
+widget_description	تحكّم بالموسيقى من الشاشة الرئيسية
+recommendations_title	توصيات لك
+recommendations_empty	أضف المزيد من الموسيقى لتصلك توصيات.
+lyrics_follow	متابعة الأغنية
+lyrics_file_saved	حُفظت الكلمات أيضًا داخل الملف: ترافق الأغنية عند مشاركتها.
+lyrics_file_failed	حُفظت الكلمات في Stone وليس في الملف: %1$s
+lyrics_file_unsupported	حُفظت الكلمات في Stone. ملفات ‎.mmpt2 فقط تحفظ الكلمات داخل الملف.
+settings_section_audio	الصوت
+settings_section_video	الفيديو
+settings_section_notifications	الإشعارات
+personalization_title	السمات والتخصيص
+notify_songs	أغانٍ جديدة
+notify_videos	فيديوهات جديدة
+notify_when	متى يتم التنبيه
+notify_instant	فورًا
+notify_scheduled	في ملخص يومي في ساعة محددة
+notify_time	وقت الملخص
+reminder_time	وقت التذكير
+music_reminders_hint	دعوة يومية للاستماع إلى الموسيقى في الوقت الذي تختاره.
+reminder_title	حان وقت موسيقاك
+reminder_text	انقر لفتح Stone ومتابعة الاستماع.
+notify_inexact	قد يقدّم Android التنبيهات المجدولة أو يؤخرها بضع دقائق لتوفير البطارية.
+settings_output_and_alerts	مخرج الصوت
+audio_levels_pick	اختر وضعًا لضبط صوته.
+audio_levels_sleepy_hint	صوت ناعم
+audio_levels_balanced_hint	استخدام يومي
+audio_levels_hifi_hint	شدّة أعلى
+audio_levels_custom_hint	على مقاسك
+audio_levels_active	نشط
+audio_levels_independent	إعداد مستقل لهذا الوضع
+audio_levels_max	الحد الأقصى للصوت
+audio_levels_gain	الكسب
+audio_levels_saved	تُحفظ التغييرات في هذا الوضع.
+tags_auto_title	إكمال تلقائي
+tags_auto_searching	جارٍ البحث عن الأغنية…
+tags_auto_none	لم يتم العثور على هذه الأغنية.
+tags_auto_offline	لا اتصال بالكتالوج. تحقّق من الإنترنت.
+video_unlock	إلغاء القفل
+video_lock	قفل الشاشة
+video_size	الحجم
+video_background_play	التشغيل في الخلفية
+video_night_mode	الوضع الليلي
+video_brightness	السطوع
+video_volume	مستوى الصوت
+video_properties	الخصائص
+video_duration	المدة
+video_resolution	الدقة
+video_file_size	حجم الملف
+video_modified	آخر تعديل
+crash_last_title	آخر إغلاق غير متوقع
+crash_last_hint	انسخه أو شاركه لنتمكّن من إصلاحه. محفوظ على هذا الهاتف فقط.
+crash_copy	نسخ
+hub_link_permission	الربط مع Gateway Hub
+act_permission	أوامر بين تطبيقات العائلة
+quick_tools	أدوات سريعة
+mode_on	مفعّل
+mode_off	معطّل
+look_tab_appearance	المظهر
+look_tab_player	المشغّل
+look_tab_identity	الهوية
+artwork_spin	التدوير أثناء التشغيل
+look_preview	معاينة
+look_preview_song	أغنية نموذجية
+genre_sort_name	الاسم (أ–ي)
+genre_sort_name_reverse	الاسم (ي–أ)
+genre_sort_most	الأكثر أغانيَ أولًا
+genre_sort_least	الأقل أغانيَ أولًا
+hub_ipc_title	اتصال IPC مع Gateway Hub
+hub_ipc_intro	لا يفتح Stone منافذ وليس له رابط عام: أدواته تصل فقط إلى Arka (Gateway Hub) عبر IPC الأصلي في Android. يقرر Arka ما يُستخدم بالصوت أو بالدردشة أو عبر جسره الخارجي.
+hub_ipc_on	يمكن لـ Arka استخدام أدوات Stone
+hub_ipc_off	لا أحد خارج Stone يمكنه استخدام أدواته
+hub_ipc_secure	توقيع موثّق · قناة IPC مصادَق عليها
+hub_ipc_secure_hint	فقط حزمة Arka الرسمية بتوقيعك نفسه. كل طلب موقَّع (HMAC-SHA256 لكل جلسة). 0 منافذ مفتوحة.
+hub_ipc_go	الذهاب إلى Hub
+hub_ipc_activity	النشاط الأخير
+hub_ipc_none	لا توجد استدعاءات من Arka بعد.
+hub_ipc_denied	مرفوض
+hub_ipc_no_arka	ثبّت Arka (Gateway Hub) لربط Stone.
+hub_ipc_status_on	متصل عبر IPC
+hub_ipc_status_off	متوقف
+motor_folder	مجلد الوجهة
+conv_menu	المحوّل
+conv_hint	حوّل موسيقاك إلى ‎.mmpt2 وفيديوهاتك إلى ‎.mmpt5، وهما تنسيقا Stone الخاصان: فهو يشغّلهما فقط. اختر مجلد المصدر ومجلد الوجهة؛ لا تُمسّ الملفات الأصلية.
+conv_formats	يقبل MP3 وM4A وAAC وFLAC وOGG وWAV (إلى ‎.mmpt2) وفيديوهات MP4 وMOV وM4V و3GP (إلى ‎.mmpt5 بترميز الفيديو الخاص؛ يستغرق بضع دقائق لكل فيديو).
+conv_source	مجلد المصدر
+conv_destination	مجلد الوجهة
+conv_no_folder	لم يُختر
+conv_pick	اختيار مجلد
+conv_change	تغيير
+conv_start	بدء التحويل
+conv_stop	إيقاف
+conv_slow	تحويل بلا عجلة
+conv_slow_hint	أغنية واحدة في كل مرة مع فترات توقف: يبقى الهاتف أبرد والتطبيقات الأخرى سلسة. يستغرق وقتًا أطول.
+conv_same_folder	لا يمكن أن يكون المصدر والوجهة المجلد نفسه.
+conv_progress	جارٍ تحويل %1$d من %2$d: %3$s
+conv_done	تم: %1$d محوَّلة، %2$d كانت موجودة، %3$d بها أخطاء.
+conv_completed#zero	%1$d أغنية محوَّلة سابقًا حصلت على الغلاف والوسوم من الأصل.
+conv_completed#one	أغنية محوَّلة سابقًا حصلت على الغلاف والوسوم من الأصل.
+conv_completed#two	أغنيتان محوَّلتان سابقًا حصلتا على الغلاف والوسوم من الأصل.
+conv_completed#few	%1$d أغانٍ محوَّلة سابقًا حصلت على الغلاف والوسوم من الأصل.
+conv_completed#many	%1$d أغنية محوَّلة سابقًا حصلت على الغلاف والوسوم من الأصل.
+conv_completed#other	%1$d أغنية محوَّلة سابقًا حصلت على الغلاف والوسوم من الأصل.
+conv_stopped	توقّف: %1$d محوَّلة، %2$d كانت موجودة، %3$d بها أخطاء. يمكن استئناف الباقي.
+conv_empty	لا يوجد صوت أو فيديو بتنسيق مدعوم في مجلد المصدر.
+conv_no_engine	محرك Stone غير متاح على هذا الهاتف.
+conv_no_access	لا يستطيع Stone قراءة مجلد المصدر أو الكتابة في مجلد الوجهة.
+new_music_channel	موسيقى جديدة للتحويل
+new_music_text	تحويلها إلى ‎.mmpt2 / ‎.mmpt5؟ تُحوَّل هذه الموسيقى فقط، لا المجلد كله.
+new_music_convert	تحويل
+new_music_busy	المحوّل يعمل بالفعل. تابعه في الإعدادات › المحوّل.
+new_music_title#zero	%1$d أغنية جديدة غير محوَّلة
+new_music_title#one	أغنية جديدة غير محوَّلة
+new_music_title#two	أغنيتان جديدتان غير محوَّلتين
+new_music_title#few	%1$d أغانٍ جديدة غير محوَّلة
+new_music_title#many	%1$d أغنية جديدة غير محوَّلة
+new_music_title#other	%1$d أغنية جديدة غير محوَّلة
+new_music_converting#zero	جارٍ تحويل %1$d ملف جديد…
+new_music_converting#one	جارٍ تحويل ملف جديد…
+new_music_converting#two	جارٍ تحويل ملفين جديدين…
+new_music_converting#few	جارٍ تحويل %1$d ملفات جديدة…
+new_music_converting#many	جارٍ تحويل %1$d ملفًا جديدًا…
+new_music_converting#other	جارٍ تحويل %1$d ملف جديد…
+color_palette	لوحة الألوان
+sort_language	اللغة
+tags_language_hint	مثال: ara، eng، العربية
+playlist_edit	تعديل
+playlist_change_image	تغيير الصورة
+add_songs	إضافة أغانٍ
+add_action	إضافة
+delete_playlist	حذف قائمة التشغيل
+delete_playlist_message	تُحذف القائمة؛ تبقى الأغاني في مكتبتك.
+sort_added	ترتيب الإضافة
+rename	إعادة التسمية
+playlist_remove_selected	إزالة (%1$d)
+state_error_title	حدث خطأ ما
+state_error_message	تعذّر الإكمال. يمكنك الرجوع أو المحاولة مرة أخرى.
+state_retry	إعادة المحاولة
+state_back	رجوع
+state_offline	لا يوجد اتصال. ما يحتاج إلى الإنترنت سيتم عند عودة الاتصال.
+state_loading	جارٍ التحميل
+state_songs_message	اختر المجلد الذي تحفظ فيه موسيقاك وسيعرضها Stone هنا.
+state_songs_action	اختيار مجلد الموسيقى
+state_videos_message	اختر المجلد الذي تحفظ فيه مقاطع الفيديو وستظهر هنا.
+state_videos_action	اختيار مجلد الفيديو
+state_search_message	جرّب كلمات أخرى أو امسح البحث.
+state_smart_empty_title	لا توجد أغانٍ هنا بعد
+state_favorites_message	اضغط على قلب الأغنية وستظهر هنا.
+state_recent_message	ستظهر هنا الأغاني التي تستمع إليها.
+state_most_message	استمع إلى الموسيقى وسترى هنا الأكثر تشغيلًا.
+state_lyrics_message	ستظهر هنا الأغاني التي لها كلمات محفوظة.
+state_picker_empty_title	لم تتبقَّ أغانٍ لإضافتها
+state_picker_empty_message	جميع أغانيك موجودة بالفعل في قائمة التشغيل هذه.
+state_playlist_name_required	اكتب اسمًا لقائمة التشغيل.
+state_video_date_invalid	استخدم YYYY أو YYYY-MM أو YYYY-MM-DD بتاريخ موجود.
+state_hex_invalid	استخدم التنسيق ‎#RRGGBB، مثلًا ‎#C5A65C.
+state_cover_download_failed	تعذّر تنزيل الغلاف. تحقق من الإنترنت أو اختر واحدًا من معرضك.

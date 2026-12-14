@@ -1,0 +1,621 @@
+home	ਮੁੱਖ ਪੰਨਾ
+choose_song_to_play	ਚਲਾਉਣ ਲਈ ਗੀਤ ਚੁਣੋ
+open_player	ਪਲੇਅਰ ਖੋਲ੍ਹੋ
+open_video	ਵੀਡੀਓ ਖੋਲ੍ਹੋ
+playback_channel	ਪਲੇਬੈਕ
+choose_folder	ਫੋਲਡਰ ਸ਼ਾਮਲ ਕਰੋ
+search	ਗੀਤ, ਕਲਾਕਾਰ, ਐਲਬਮ ਲੱਭੋ…
+songs	ਗੀਤ
+folders	ਫੋਲਡਰ
+artists	ਕਲਾਕਾਰ
+albums	ਐਲਬਮ
+no_results	ਕੋਈ ਗੀਤ ਨਹੀਂ ਮਿਲਿਆ।
+scan_failed	ਲਾਇਬ੍ਰੇਰੀ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੀ। ਪਿਛਲੀ ਲਾਇਬ੍ਰੇਰੀ ਸੰਭਾਲੀ ਗਈ ਹੈ; ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+scan_folder_unreadable	%1$s ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਚੁਣਨ ਲਈ ਇੱਥੇ ਟੈਪ ਕਰੋ; ਬਾਕੀ ਲਾਇਬ੍ਰੇਰੀ ਅੱਪਡੇਟ ਹੋ ਗਈ ਹੈ।
+playback_failed	ਇਹ ਗੀਤ ਨਹੀਂ ਚੱਲ ਸਕਦਾ। ਫ਼ਾਈਲ ਅਤੇ ਉਸਦੇ ਫੋਲਡਰ ਦੀ ਇਜਾਜ਼ਤ ਜਾਂਚੋ।
+playback_connect_failed	ਪਲੇਅਰ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੋ ਸਕਿਆ। Stone ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।
+play	ਚਲਾਓ
+pause	ਰੋਕੋ
+next	ਅਗਲਾ
+previous	ਪਿਛਲਾ
+back	ਵਾਪਸ
+shuffle	ਸ਼ਫ਼ਲ
+repeat	ਦੁਹਰਾਓ
+volume	ਆਵਾਜ਼
+queue	ਕਤਾਰ
+now_playing	ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ
+seek	ਪਲੇਬੈਕ ਸਥਿਤੀ
+search_toggle	ਲੱਭੋ
+clear_search	ਖੋਜ ਸਾਫ਼ ਕਰੋ
+no_songs	ਹਾਲੇ ਕੋਈ ਗੀਤ ਨਹੀਂ
+videos	ਵੀਡੀਓ
+video_count#one	%1$d ਵੀਡੀਓ
+video_count#other	%1$d ਵੀਡੀਓ
+audio_only	ਸਿਰਫ਼ ਆਡੀਓ
+video_folders	ਵੀਡੀਓ ਫੋਲਡਰ
+video_layout_grid	ਗ੍ਰਿਡ ਵਜੋਂ ਦਿਖਾਓ
+video_layout_list	ਸੂਚੀ ਵਜੋਂ ਦਿਖਾਓ
+playlists	ਪਲੇਲਿਸਟਾਂ
+sort	ਕ੍ਰਮਬੱਧ ਕਰੋ
+settings	ਸੈਟਿੰਗਾਂ
+sort_title	ਸਿਰਲੇਖ (A–Z)
+sort_duration	ਮਿਆਦ
+sort_size	ਆਕਾਰ
+sort_most_played	ਸਭ ਤੋਂ ਵੱਧ ਸੁਣੇ
+sort_lyrics	ਗੀਤਾਂ ਦੇ ਬੋਲ
+ascending	ਵਧਦੇ ਕ੍ਰਮ ਵਿੱਚ
+descending	ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ
+song_count#one	%1$d ਗੀਤ
+song_count#other	%1$d ਗੀਤ
+tap_to_play	ਚਲਾਉਣ ਲਈ ਟੈਪ ਕਰੋ
+player_now	ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ
+close_player	ਪਲੇਅਰ ਬੰਦ ਕਰੋ
+favorite	ਮਨਪਸੰਦ
+more_options	ਹੋਰ ਕਾਰਵਾਈਆਂ
+equalizer	ਇਕੁਅਲਾਈਜ਼ਰ
+analyze_audio	ਆਡੀਓ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ
+compare_original	ਮੂਲ ਨਾਲ ਤੁਲਨਾ ਕਰੋ
+lyrics	ਗੀਤ ਦੇ ਬੋਲ
+lyrics_badge	ਬੋਲ
+lyrics_add	ਬੋਲ ਸ਼ਾਮਲ ਕਰੋ
+lyrics_edit	ਬੋਲ ਸੰਪਾਦਿਤ ਕਰੋ
+lyrics_paste	ਪੇਸਟ ਕਰੋ
+save	ਸੰਭਾਲੋ
+lyrics_placeholder	ਗੀਤ ਦੇ ਬੋਲ ਜਾਂ LRC ਸਮੱਗਰੀ ਪੇਸਟ ਕਰੋ…
+no_lyrics	ਕੋਈ ਬੋਲ ਨਹੀਂ
+search_lyrics	ਬੋਲ ਲੱਭੋ
+lyrics_browser_title	ਬੋਲ ਲੱਭੋ
+lyrics_browser_copy	ਕਾਪੀ ਕਰੋ
+lyrics_select_to_copy	ਪਹਿਲਾਂ ਲਿਖਤ ਚੁਣੋ।
+go_to_current_song	ਮੌਜੂਦਾ ਗੀਤ 'ਤੇ ਜਾਓ
+clear_queue	ਕਤਾਰ ਸਾਫ਼ ਕਰੋ
+clear_queue_title	ਪਲੇਬੈਕ ਕਤਾਰ ਸਾਫ਼ ਕਰੋ
+clear_queue_message	ਕੀ ਮੌਜੂਦਾ ਪਲੇਬੈਕ ਕਤਾਰ ਸਾਫ਼ ਕਰਨੀ ਹੈ?
+hold_to_reorder	ਕ੍ਰਮ ਬਦਲਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ
+repeat_one	ਇੱਕ ਦੁਹਰਾਓ
+repeat_all	ਸਾਰੇ ਦੁਹਰਾਓ
+tag_editor	ਟੈਗ ਸੰਪਾਦਕ
+cover	ਕਵਰ
+add_to_playlist	ਪਲੇਲਿਸਟ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ
+share	ਸਾਂਝਾ ਕਰੋ
+speed	ਗਤੀ
+set_ringtone	ਰਿੰਗਟੋਨ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
+sleep_timer	ਸਲੀਪ ਟਾਈਮਰ
+sleep_timer_active	ਸਲੀਪ ਟਾਈਮਰ ਚਾਲੂ ਹੈ
+delete	ਮਿਟਾਓ
+manage	ਪ੍ਰਬੰਧਿਤ ਕਰੋ
+delete_album	ਐਲਬਮ ਮਿਟਾਓ
+select_all	ਸਾਰੇ ਚੁਣੋ
+selected_count#one	%1$d ਚੁਣਿਆ
+selected_count#other	%1$d ਚੁਣੇ
+delete_selected_message#one	ਕੀ ਚੁਣਿਆ %1$d ਗੀਤ ਮਿਟਾਉਣਾ ਹੈ?
+delete_selected_message#other	ਕੀ ਚੁਣੇ %1$d ਗੀਤ ਮਿਟਾਉਣੇ ਹਨ?
+video_scale	ਪੈਮਾਨਾ
+default_value	ਪੂਰਵ-ਨਿਰਧਾਰਤ
+off	ਬੰਦ
+minutes_later#one	%1$d ਮਿੰਟ ਬਾਅਦ
+minutes_later#other	%1$d ਮਿੰਟ ਬਾਅਦ
+finish_current_track	ਆਖਰੀ ਟਰੈਕ ਪੂਰਾ ਕਰੋ
+custom_sleep_time	ਹੋਰ ਸਮਾਂ
+hours	ਘੰ
+minutes_short	ਮਿੰ
+set_sleep_timer	ਸਲੀਪ ਟਾਈਮਰ ਸੈੱਟ ਕਰੋ
+custom	ਆਪਣੀ ਮਰਜ਼ੀ
+set_custom	ਸੈੱਟ ਕਰੋ
+artist	ਕਲਾਕਾਰ
+album	ਐਲਬਮ
+genre	ਸ਼ੈਲੀ
+ringtone_start	ਟੁਕੜੇ ਦੀ ਸ਼ੁਰੂਆਤ: %1$s
+ringtone_ready	ਰਿੰਗਟੋਨ ਸੈੱਟ ਹੋ ਗਈ
+ringtone_failed	ਰਿੰਗਟੋਨ ਸੈੱਟ ਨਹੀਂ ਹੋ ਸਕੀ
+allow_and_continue	ਇਜਾਜ਼ਤ ਦਿਓ ਅਤੇ ਜਾਰੀ ਰੱਖੋ
+delete_song_title	ਕੀ ਗੀਤ ਮਿਟਾਉਣਾ ਹੈ?
+delete_song_message	ਗੀਤ «ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਏ» ਵਿੱਚ ਭੇਜਿਆ ਜਾਵੇਗਾ। ਫ਼ਾਈਲ ਖੁਦ ਹਾਲੇ ਨਹੀਂ ਮਿਟਾਈ ਜਾਂਦੀ।
+cancel	ਰੱਦ ਕਰੋ
+eq_normal	ਸਧਾਰਨ
+eq_bass	ਬਾਸ ਵਧਾਓ
+eq_voice	ਆਵਾਜ਼ ਵਧਾਓ
+eq_treble	ਟ੍ਰੈਬਲ ਵਧਾਓ
+eq_pop	ਪੌਪ
+eq_custom	ਆਪਣੀ ਮਰਜ਼ੀ
+eq_by_genre	ਸ਼ੈਲੀ ਅਨੁਸਾਰ
+eq_by_genre_hint	ਗੀਤ ਬਦਲਣ 'ਤੇ ਉਸਦੀ ਸ਼ੈਲੀ ਦੀ ਸੈਟਿੰਗ ਲਾਗੂ ਹੁੰਦੀ ਹੈ (ਇਲੈਕਟ੍ਰਾਨਿਕ, ਰੌਕ, ਲਾਤੀਨੀ…)। ਜੇ ਸ਼ੈਲੀ ਨਾ ਹੋਵੇ, ਤਾਂ ਤੁਹਾਡੀ ਸੈਟਿੰਗ ਬਣੀ ਰਹਿੰਦੀ ਹੈ।
+eq_hiphop	ਹਿੱਪ-ਹੌਪ
+eq_rock	ਰੌਕ
+eq_electronic	ਇਲੈਕਟ੍ਰਾਨਿਕ
+eq_heavy_metal	ਹੈਵੀ ਮੈਟਲ
+eq_folk	ਲੋਕ ਸੰਗੀਤ
+eq_dance	ਨਾਚ
+eq_jazz	ਜੈਜ਼
+eq_classical	ਸ਼ਾਸਤਰੀ
+eq_latin	ਲਾਤੀਨੀ
+favorite_songs	ਮਨਪਸੰਦ ਗੀਤ
+recently_played	ਹਾਲ ਹੀ ਵਿੱਚ ਸੁਣੇ
+most_played	ਸਭ ਤੋਂ ਵੱਧ ਸੁਣੇ
+with_lyrics	ਬੋਲਾਂ ਵਾਲੇ
+new_playlist	ਨਵੀਂ ਪਲੇਲਿਸਟ
+playlist_name	ਪਲੇਲਿਸਟ ਦਾ ਨਾਮ
+create	ਬਣਾਓ
+add_to_playlist_title	ਪਲੇਲਿਸਟ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ
+no_playlists	ਪਹਿਲਾਂ ਪਲੇਲਿਸਟ ਬਣਾਓ
+recently_deleted	ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਏ
+restore	ਮੁੜ-ਬਹਾਲ ਕਰੋ
+recently_deleted_hint	ਮੁੜ-ਬਹਾਲ ਕਰੋ ਜਾਂ ਡਿਵਾਈਸ ਤੋਂ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾਓ।
+trash_empty	ਰੱਦੀ ਖਾਲੀ ਹੈ।
+empty_trash	ਖਾਲੀ ਕਰੋ
+delete_forever	ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾਓ
+delete_forever_title	ਕੀ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾਉਣਾ ਹੈ?
+delete_forever_message#one	%1$d ਗੀਤ ਦੀ ਫ਼ਾਈਲ ਡਿਵਾਈਸ ਤੋਂ ਮਿਟਾਈ ਜਾਵੇਗੀ। ਇਸਨੂੰ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।
+delete_forever_message#other	%1$d ਗੀਤਾਂ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਡਿਵਾਈਸ ਤੋਂ ਮਿਟਾਈਆਂ ਜਾਣਗੀਆਂ। ਇਸਨੂੰ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।
+delete_forever_failed#one	%1$d ਫ਼ਾਈਲ ਮਿਟਾਈ ਨਹੀਂ ਜਾ ਸਕੀ। ਫੋਲਡਰ ਦੀ ਇਜਾਜ਼ਤ ਜਾਂਚੋ।
+delete_forever_failed#other	%1$d ਫ਼ਾਈਲਾਂ ਮਿਟਾਈਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ। ਫੋਲਡਰ ਦੀ ਇਜਾਜ਼ਤ ਜਾਂਚੋ।
+video_media	ਵੀਡੀਓ
+no_videos	ਹਾਲੇ ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ
+choose_video_folder	ਵੀਡੀਓ ਫੋਲਡਰ ਚੁਣੋ
+hardware_acceleration	ਹਾਰਡਵੇਅਰ ਪ੍ਰਵੇਗ
+hardware_acceleration_intro	ਉਪਲਬਧਤਾ ਡਿਵਾਈਸ, ਆਡੀਓ ਆਊਟਪੁੱਟ ਅਤੇ ਫਾਰਮੈਟ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
+accel_automatic	ਸਵੈਚਲਿਤ
+accel_disabled	ਬੰਦ
+accel_decoding	ਡੀਕੋਡਿੰਗ ਪ੍ਰਵੇਗ
+accel_full	ਪੂਰਾ ਪ੍ਰਵੇਗ
+accel_adaptive	ਵੱਧ ਤੋਂ ਵੱਧ ਬੈਟਰੀ ਬੱਚਤ
+accel_automatic_info	Android ਅਨੁਕੂਲ ਰਸਤਾ ਚੁਣਦਾ ਹੈ।
+accel_disabled_info	ਵਾਧੂ ਪ੍ਰਵੇਗ ਦੀ ਬੇਨਤੀ ਨਹੀਂ ਕੀਤੀ ਜਾਂਦੀ।
+accel_decoding_info	ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਹਾਰਡਵੇਅਰ ਡੀਕੋਡਿੰਗ ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ।
+accel_full_info	ਜੇ ਹਾਰਡਵੇਅਰ ਸਮਰਥਨ ਕਰੇ ਤਾਂ ਆਡੀਓ offload ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ।
+accel_adaptive_info	ਲਗਾਤਾਰ ਕੰਮ ਘਟਾਉਂਦਾ ਹੈ: ਜਦੋਂ ਆਡੀਓ ਆਊਟਪੁੱਟ ਇਜਾਜ਼ਤ ਦੇਵੇ ਤਾਂ ਪ੍ਰੋਸੈਸਰ ਖਾਲੀ ਕਰਦਾ ਹੈ ਅਤੇ ਸੁਰੱਖਿਅਤ ਬਦਲਵਾਂ ਰਸਤਾ ਰੱਖਦਾ ਹੈ।
+hardware_acceleration_note	ਡੀਕੋਡਿੰਗ ਪ੍ਰਵੇਗ ਅਤੇ ਆਡੀਓ offload ਇੱਕੋ ਚੀਜ਼ ਨਹੀਂ ਹਨ। Android ਸਧਾਰਨ ਰਸਤੇ 'ਤੇ ਵਾਪਸ ਜਾ ਸਕਦਾ ਹੈ।
+settings_theme	ਥੀਮ
+immersive_screen	ਪੂਰੀ ਸਕ੍ਰੀਨ
+immersive_screen_hint	ਪੂਰੀ ਐਪ ਵਿੱਚ ਸਿਸਟਮ ਬਾਰਾਂ ਲੁਕਾਉਂਦਾ ਹੈ: ਮੁੱਖ ਪੰਨਾ, ਲਾਇਬ੍ਰੇਰੀ, ਪਲੇਅਰ, ਵੀਡੀਓ, ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਸੈਟਿੰਗਾਂ। Android ਇਸ਼ਾਰੇ ਨਾਲ ਇਹਨਾਂ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਦਿਖਾ ਸਕਦਾ ਹੈ।
+settings_language	ਭਾਸ਼ਾ
+settings_playback	ਪਲੇਬੈਕ ਸੈਟਿੰਗਾਂ
+video_settings	ਵੀਡੀਓ
+video_settings_hint	ਲੇਟਵੇਂ ਵੀਡੀਓ ਪੂਰੀ ਸਕ੍ਰੀਨ ਵਿੱਚ ਖੁੱਲ੍ਹਦੇ ਹਨ ਅਤੇ ਬਿਨਾਂ ਵਿਗਾੜ ਦੇ ਇਸਨੂੰ ਭਰਦੇ ਹਨ। ਕਟਾਈ ਪਲੇਅਰ ਦੇ ਕੰਟਰੋਲਾਂ ਵਿੱਚ ਬਦਲੀ ਜਾ ਸਕਦੀ ਹੈ।
+video_controls	ਵੀਡੀਓ ਕੰਟਰੋਲ
+video_controls_hint	ਝਲਕ ਅਤੇ ਵੀਡੀਓ ਪਲੇਅਰ ਹੇਠਾਂ ਦੇ ਆਈਕਨ ਚੁਣੋ ਅਤੇ ਵਿਵਸਥਿਤ ਕਰੋ।
+video_preview_empty	ਵੀਡੀਓ ਝਲਕ
+video_preview_empty_hint	ਪਹਿਲਾਂ ਵੀਡੀਓ ਚੁਣੋ। Stone ਇੱਥੇ ਆਖਰੀ ਚਲਾਇਆ ਗਿਆ ਸੰਭਾਲੇਗਾ।
+move_up	ਉੱਪਰ ਲਿਜਾਓ
+move_down	ਹੇਠਾਂ ਲਿਜਾਓ
+video_scale_auto	ਸਵੈਚਲਿਤ (ਲੇਟਵੇਂ ਹੋਣ 'ਤੇ ZOOM, ਖੜ੍ਹਵੇਂ ਹੋਣ 'ਤੇ FIT)
+video_scale_fit	ਫਿੱਟ ਕਰੋ (FIT, ਬਿਨਾਂ ਕਟਾਈ)
+video_scale_zoom	ਭਰੋ (ZOOM, ਅਨੁਪਾਤ ਕਾਇਮ ਰੱਖਦਾ ਹੈ)
+video_scale_fill	ਖਿੱਚੋ (FILL, ਵਿਗਾੜ ਸਕਦਾ ਹੈ)
+video_scale_toggle	ਕਟਾਈ ਬਦਲੋ
+settings_search_hint	ਸੈਟਿੰਗਾਂ ਲੱਭੋ…
+settings_no_results	ਇਸ ਖੋਜ ਲਈ ਕੋਈ ਸੈਟਿੰਗ ਨਹੀਂ।
+settings_section_library	ਲਾਇਬ੍ਰੇਰੀ
+settings_section_system	ਸਿਸਟਮ
+settings_section_appearance	ਨਿੱਜੀਕਰਨ
+settings_section_about	ਮਦਦ ਅਤੇ Stone ਬਾਰੇ
+playback_section_mode	ਮੋਡ ਅਤੇ ਗੁਣਵੱਤਾ
+playback_section_behavior	ਵਿਵਹਾਰ
+audio_mode	ਪਲੇਬੈਕ ਮੋਡ
+system_diagnostics	ਉੱਨਤ ਸਿਸਟਮ ਨਿਦਾਨ
+system_diagnostics_hint	Stone ਦੀ ਸਥਿਤੀ, ਮੈਮੋਰੀ, CPU, ਆਡੀਓ, ਬੈਟਰੀ ਅਤੇ ਤਾਪਮਾਨ — ਲੋੜ ਪੈਣ 'ਤੇ।
+diagnostics_system_status	ਸਿਸਟਮ ਸਥਿਤੀ
+diagnostics_device	ਡਿਵਾਈਸ
+diagnostics_device_model	ਮਾਡਲ
+diagnostics_api_level	API ਪੱਧਰ
+audio_diagnostics_intro	ਇਹ ਡਾਟਾ ਸਿਰਫ਼ ਇਹ ਸਕ੍ਰੀਨ ਖੋਲ੍ਹਣ 'ਤੇ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। Stone ਪਿਛੋਕੜ ਵਿੱਚ ਕੁਝ ਵੀ ਨਿਗਰਾਨੀ ਨਹੀਂ ਕਰਦਾ।
+refresh_metrics	ਡਾਟਾ ਤਾਜ਼ਾ ਕਰੋ
+device_ram_used	ਡਿਵਾਈਸ ਦੀ ਵਰਤੀ RAM
+ram_available	ਉਪਲਬਧ RAM
+process_heap	Stone ਦੀ ਮੈਮੋਰੀ
+battery_level	ਬੈਟਰੀ
+diagnostics_running	ਵਿਸ਼ਲੇਸ਼ਣ ਹੋ ਰਿਹਾ ਹੈ…
+start_diagnostics	ਨਿਦਾਨ ਸ਼ੁਰੂ ਕਰੋ
+diagnostics_summary	ਸਾਰ
+device_memory	ਡਿਵਾਈਸ ਮੈਮੋਰੀ
+diagnostics_audio	ਆਡੀਓ
+audio_ab_title	ਆਡੀਓ A/B ਜਾਂਚ (ਸਿਰਫ਼ ਨਿਦਾਨ)
+audio_ab_hint	A ਮੌਜੂਦਾ ਵਿਵਹਾਰ ਰੱਖਦਾ ਹੈ। B Android ਜਾਂ Stone ਦੀ ਆਵਾਜ਼ ਬਦਲੇ ਬਿਨਾਂ LoudnessEnhancer ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ।
+audio_ab_mode_a	ਮੋਡ A: ਮੌਜੂਦਾ ਵਿਵਹਾਰ
+audio_ab_mode_b	ਮੋਡ B: LoudnessEnhancer ਤੋਂ ਬਿਨਾਂ
+audio_ab_mark_loud	ਵਾਧਾ ਨਿਸ਼ਾਨਬੱਧ ਕਰੋ
+audio_ab_mark_normal	ਬਰਾਬਰੀ ਨਿਸ਼ਾਨਬੱਧ ਕਰੋ
+diagnostics_energy	ਊਰਜਾ
+diagnostics_advanced	ਉੱਨਤ ਨਿਦਾਨ
+diagnostic_status	ਸਥਿਤੀ
+cpu_stone	Stone CPU
+cpu_threads	ਸਰਗਰਮ ਥ੍ਰੈੱਡ
+pss_total	ਕੁੱਲ PSS
+pss_native	ਨੇਟਿਵ PSS
+pss_dalvik	ਪ੍ਰਬੰਧਿਤ PSS
+native_heap	ਨੇਟਿਵ heap
+audio_route	ਆਡੀਓ ਰਸਤਾ
+audio_errors	ਪਲੇਬੈਕ ਗਲਤੀਆਂ
+audio_latency	ਦੇਰੀ
+battery_temperature	ਬੈਟਰੀ ਤਾਪਮਾਨ
+charging_state	ਚਾਰਜਿੰਗ
+charging	ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ
+not_charging	ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ
+thermal_status	ਤਾਪ ਸਥਿਤੀ
+low_memory	ਮੈਮੋਰੀ ਘੱਟ ਹੈ
+low_memory_threshold	ਘੱਟ ਮੈਮੋਰੀ ਦੀ ਸੀਮਾ
+session_samples	ਸੈਸ਼ਨ ਵਿੱਚ ਨਮੂਨੇ
+not_available	ਉਪਲਬਧ ਨਹੀਂ
+stone_consumption	Stone ਦੀ ਖਪਤ
+stone_consumption_hint	ਸਿਰਫ਼ Stone ਪ੍ਰਕਿਰਿਆ ਦਾ ਡਾਟਾ; ਫ਼ੋਨ ਦੀ ਕੁੱਲ ਖਪਤ ਨਹੀਂ।
+diagnostics_limitations	ਅਸਲ ਦੇਰੀ, mAh ਵਿੱਚ ਸਹੀ ਖਪਤ ਅਤੇ ਡਿਵਾਈਸ ਦੀਆਂ ਕੁਝ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਜਨਤਕ Android API ਰਾਹੀਂ ਉਪਲਬਧ ਨਹੀਂ ਹਨ। ਇਹਨਾਂ ਨੂੰ ਅਸਲ ਮਾਪ ਵਜੋਂ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ।
+export_diagnostics	JSON ਰਿਪੋਰਟ ਸਾਂਝੀ ਕਰੋ
+audio_mode_intro	ਚੁਣੋ ਕਿ ਤੁਸੀਂ ਸੰਗੀਤ ਕਿਵੇਂ ਸੁਣਨਾ ਚਾਹੁੰਦੇ ਹੋ।
+audio_mode_battery	ਬੈਟਰੀ ਬੱਚਤ
+audio_mode_balanced	ਸੰਤੁਲਿਤ
+audio_mode_hifi	ਸਿਨੇਮਾ
+audio_mode_battery_info	ਬੈਟਰੀ ਵੱਧ ਦੇਰ ਚੱਲੇ, ਇਸ ਲਈ ਚਾਲੂ ਹੋਣ 'ਤੇ CPU ਭਾਰ ਘਟਾਉਂਦਾ ਹੈ ਅਤੇ ਆਡੀਓ ਪ੍ਰਭਾਵ ਬੰਦ ਕਰਦਾ ਹੈ।
+audio_mode_balanced_info	ਖਪਤ, ਸਥਿਰਤਾ ਅਤੇ ਗੁਣਵੱਤਾ ਵਿੱਚ ਸੰਤੁਲਨ।
+audio_mode_hifi_info	ਜੇ ਡਿਵਾਈਸ ਇਜਾਜ਼ਤ ਦੇਵੇ ਤਾਂ ਗੁਣਵੱਤਾ ਅਤੇ ਪੂਰੇ ਪ੍ਰਵੇਗ ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ।
+quick_action_activated	%1$s ਚਾਲੂ ਕੀਤਾ
+about_stone	Stone ਬਾਰੇ
+feedback_title	ਫੀਡਬੈਕ ਅਤੇ ਸੁਝਾਅ
+feedback_report_bug	ਗਲਤੀ ਦੀ ਰਿਪੋਰਟ ਕਰੋ
+feedback_suggest_feature	ਵਿਸ਼ੇਸ਼ਤਾ ਸੁਝਾਓ
+feedback_send_opinion	ਰਾਇ ਭੇਜੋ
+feedback_category	ਸ਼੍ਰੇਣੀ
+feedback_add_attachment	ਸਕ੍ਰੀਨਸ਼ਾਟ ਸ਼ਾਮਲ ਕਰੋ
+feedback_remove_attachment	ਅਟੈਚਮੈਂਟ ਹਟਾਓ
+feedback_include_technical	ਵਰਜ਼ਨ, Android ਅਤੇ ਮੌਜੂਦਾ ਸਕ੍ਰੀਨ ਸ਼ਾਮਲ ਕਰੋ (ਵਿਕਲਪਿਕ)
+feedback_review_before_share	ਕੁਝ ਵੀ ਆਪਣੇ-ਆਪ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਕਿਹੜੀ ਐਪ ਨਾਲ ਭੇਜਣਾ ਹੈ, ਇਹ ਤੁਸੀਂ ਚੁਣਦੇ ਹੋ।
+feedback_share_title	Stone ਰਿਪੋਰਟ ਸਾਂਝੀ ਕਰੋ
+feedback_subject	Stone ਰਿਪੋਰਟ
+feedback_no_share_app	ਰਿਪੋਰਟ ਸਾਂਝੀ ਕਰਨ ਲਈ ਕੋਈ ਐਪ ਨਹੀਂ।
+feedback_type_line	ਕਿਸਮ: %1$s
+feedback_category_line	ਸ਼੍ਰੇਣੀ: %1$s
+feedback_technical_header	ਇਜਾਜ਼ਤਸ਼ੁਦਾ ਤਕਨੀਕੀ ਡਾਟਾ
+feedback_app_version	Stone ਵਰਜ਼ਨ: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	ਸਕ੍ਰੀਨ: %1$s
+feedback_shake_title	ਰਿਪੋਰਟ ਕਰਨ ਲਈ ਹਿਲਾਓ
+feedback_shake_hint	ਜਦੋਂ ਤੁਸੀਂ ਫ਼ੋਨ ਜਾਣ-ਬੁੱਝ ਕੇ ਹਿਲਾਉਂਦੇ ਹੋ ਤਾਂ ਫਾਰਮ ਖੋਲ੍ਹਦਾ ਹੈ।
+feedback_lyrics	ਗੀਤਾਂ ਦੇ ਬੋਲ
+feedback_ads	ਇਸ਼ਤਿਹਾਰ
+feedback_missing_file	ਫ਼ਾਈਲ ਨਹੀਂ ਮਿਲੀ
+feedback_unplayable	ਫ਼ਾਈਲ ਨਹੀਂ ਚੱਲਦੀ
+feedback_stops	ਸੰਗੀਤ ਰੁਕ ਜਾਂਦਾ ਹੈ
+feedback_slow	ਐਪ ਹੌਲੀ ਚੱਲਦੀ ਹੈ
+feedback_other	ਹੋਰ
+feedback_details	ਵੇਰਵੇ *
+feedback_details_hint	ਆਪਣੀ ਰਾਇ, ਵਿਚਾਰ ਜਾਂ ਸਮੱਸਿਆ ਦੱਸੋ…
+feedback_attachments	ਸਕ੍ਰੀਨਸ਼ਾਟ ਜਾਂ ਵੀਡੀਓ (ਵਿਕਲਪਿਕ)
+music_reminders	ਸੰਗੀਤ ਯਾਦ-ਦਹਾਨੀਆਂ
+version_label	ਵਰਜ਼ਨ %1$s
+rate_stone	ਸਾਨੂੰ ਰੇਟ ਕਰੋ
+privacy_policy	ਪਰਦੇਦਾਰੀ ਨੀਤੀ
+terms_service	ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ
+open_source_licenses	ਓਪਨ ਸੋਰਸ ਲਾਇਸੰਸ
+theme_dark	ਗ੍ਰੇਫਾਈਟ
+theme_gray	ਸਲੇਟੀ
+theme_midnight	ਅੱਧੀ ਰਾਤ
+theme_amoled	AMOLED ਕਾਲਾ
+theme_light	ਹਲਕਾ
+play_with_others	ਹੋਰ ਐਪਾਂ ਨਾਲ ਚਲਾਓ
+play_with_others_hint	Stone ਦੀ ਆਵਾਜ਼ ਨੂੰ ਹੋਰ ਐਪਾਂ ਨਾਲ ਰਲਣ ਦਿੰਦਾ ਹੈ।
+gapless	ਬਿਨਾਂ ਰੁਕਾਵਟ ਪਲੇਬੈਕ
+gapless_hint	ਗੀਤਾਂ ਨੂੰ ਵਿਚਕਾਰ ਚੁੱਪ ਤੋਂ ਬਿਨਾਂ ਜੋੜਦਾ ਹੈ ਅਤੇ ਹਰ ਫ਼ਾਈਲ ਦੇ ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦੀ ਰਿਕਾਰਡ ਕੀਤੀ ਚੁੱਪ ਛੱਡ ਦਿੰਦਾ ਹੈ।
+crossfade	ਹੌਲੀ ਤਬਦੀਲੀ
+crossfade_hint	ਹਰ ਗੀਤ ਦੇ ਅੰਤ 'ਤੇ ਆਵਾਜ਼ ਘਟਾਉਂਦਾ ਹੈ ਜਦੋਂ ਅਗਲਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।
+notify_new_files	ਨਵੀਆਂ ਫ਼ਾਈਲਾਂ ਬਾਰੇ ਸੂਚਨਾਵਾਂ
+audio_output_intro	ਦੇਖੋ ਕਿ Android ਹੁਣ ਕਿਹੜਾ ਆਊਟਪੁੱਟ ਵਰਤ ਰਿਹਾ ਹੈ। ਉੱਨਤ ਚੋਣ ਸਿਸਟਮ ਅਤੇ ਜੁੜੀਆਂ ਡਿਵਾਈਸਾਂ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
+audio_output_current	ਮੌਜੂਦਾ ਆਊਟਪੁੱਟ
+audio_output_open_settings	ਸਿਸਟਮ ਆਡੀਓ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ
+restore_defaults	ਪੂਰਵ-ਨਿਰਧਾਰਤ ਮੁੜ-ਬਹਾਲ ਕਰੋ
+playlist_cover_title	ਪਲੇਲਿਸਟ ਕਵਰ
+playlist_cover_message	ਆਪਣਾ ਕਵਰ ਚੁਣੋ ਜਾਂ ਸਵੈਚਲਿਤ ਕਵਰਾਂ ਦੇ ਮੋਜ਼ੇਕ 'ਤੇ ਵਾਪਸ ਜਾਓ।
+choose_cover	ਕਵਰ ਚੁਣੋ
+restore_automatic_cover	ਸਵੈਚਲਿਤ ਮੁੜ-ਬਹਾਲ ਕਰੋ
+playing	ਚੱਲ ਰਿਹਾ ਹੈ
+empty_playlist	ਖਾਲੀ ਪਲੇਲਿਸਟ
+video_metadata_description	ਵੇਰਵਾ ਜਾਂ ਟਿੱਪਣੀ
+video_metadata_author	ਲੇਖਕ ਜਾਂ ਸਿਰਜਕ
+video_metadata_date	ਤਾਰੀਖ
+video_metadata_genre	ਸ਼ੈਲੀ
+video_metadata_frame	ਮੌਜੂਦਾ ਫ੍ਰੇਮ ਵਰਤੋ
+video_metadata_internal_status	.mmpt5 ਵੀਡੀਓ ਵਿੱਚ ਬਦਲਾਅ ਫ਼ਾਈਲ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੇ ਬਿਨਾਂ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ।
+video_metadata_saved_native	ਮੈਟਾਡਾਟਾ ਫ਼ਾਈਲ ਵਿੱਚ ਲਿਖਿਆ ਗਿਆ ਅਤੇ Stone ਵਿੱਚ ਸੰਭਾਲਿਆ ਗਿਆ।
+video_metadata_saved_internal	ਮੈਟਾਡਾਟਾ Stone ਵਿੱਚ ਸੰਭਾਲਿਆ ਗਿਆ; ਮੂਲ ਫ਼ਾਈਲ ਨਹੀਂ ਬਦਲੀ ਗਈ।
+video_metadata_native_failed	ਫ਼ਾਈਲ ਨਹੀਂ ਬਦਲੀ ਜਾ ਸਕੀ। ਬਦਲਾਅ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ।
+video_metadata_keywords	ਟੈਗ (ਮੁੱਖ ਸ਼ਬਦ)
+video_metadata_keywords_hint	ਸਮਾਰੋਹ, ਲਾਈਵ, 2024
+video_metadata_date_hint	2024 ਜਾਂ 2024-05-31
+video_metadata_remove_cover	ਥੰਬਨੇਲ ਹਟਾਓ
+video_metadata_image_failed	ਚਿੱਤਰ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ
+video_metadata_save_failed	ਮੈਟਾਡਾਟਾ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ
+device_scan	ਪੂਰੀ ਡਿਵਾਈਸ ਸਕੈਨ ਕਰੋ
+device_scan_subtitle	ਤੁਹਾਡੀਆਂ .mmpt2 ਅਤੇ .mmpt5 ਫ਼ਾਈਲਾਂ Android ਸੂਚਕਾਂਕ ਵਿੱਚ ਲੱਭਦਾ ਹੈ। ਜੇ ਨਾ ਦਿਸਣ, ਤਾਂ ਉਹਨਾਂ ਦਾ ਫੋਲਡਰ ਚੁਣੋ।
+device_scan_hint	Stone Android ਮੀਡੀਆ ਸੂਚਕਾਂਕ ਵਰਤਦਾ ਹੈ: ਤੇਜ਼ ਹੈ ਅਤੇ ਹਰ ਫ਼ਾਈਲ ਨਹੀਂ ਖੋਲ੍ਹਦਾ। ਹੱਥੀਂ ਚੁਣੇ ਫੋਲਡਰ ਵੀ ਕੰਮ ਕਰਦੇ ਹਨ।
+auto_rescan	ਸਵੈਚਲਿਤ ਸਕੈਨ
+auto_rescan_subtitle	Stone ਖੋਲ੍ਹਣ 'ਤੇ ਲਾਇਬ੍ਰੇਰੀ ਅੱਪਡੇਟ ਕਰਦਾ ਹੈ (ਵੱਧ ਤੋਂ ਵੱਧ ਹਰ 15 ਮਿੰਟ ਵਿੱਚ ਇੱਕ ਵਾਰ)।
+device_scan_granted	ਪਹੁੰਚ ਦਿੱਤੀ ਗਈ: ਪੂਰੀ ਡਿਵਾਈਸ ਸਕੈਨ ਹੋ ਰਹੀ ਹੈ।
+device_scan_missing	ਸੰਗੀਤ ਅਤੇ ਵੀਡੀਓ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।
+device_scan_grant	ਪਹੁੰਚ ਦਿਓ
+device_scan_open_settings	ਐਪ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ
+tags_saved_in_file	ਟੈਗ ਮੂਲ ਫ਼ਾਈਲ ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ।
+tags_format_unsupported	ਟੈਗ ਸਿਰਫ਼ .mmpt2 ਫ਼ਾਈਲਾਂ ਵਿੱਚ ਸੰਪਾਦਿਤ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ। ਪਹਿਲਾਂ ਇਸ ਫ਼ਾਈਲ ਨੂੰ ਬਦਲੋ।
+audio_mode_sleepy	ਨੀਂਦ
+audio_mode_sleepy_info	ਬਿਸਤਰੇ ਵਿੱਚ ਬਿਨਾਂ ਖਲਲ ਸੁਣਨ ਲਈ: ਵੱਧ ਤੋਂ ਵੱਧ ਆਵਾਜ਼ 10 % 'ਤੇ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਬਹੁਤ ਨੀਵੇਂ ਪੱਧਰ ਨਰਮ ਸੁਣਾਈ ਦਿੰਦੇ ਹਨ। ਬੈਟਰੀ ਬਚਾਉਂਦਾ ਹੈ।
+audio_mode_sports	ਖੇਡਾਂ
+audio_mode_sports_info	ਚੱਲਦੇ ਸਮੇਂ ਧਿਆਨ: ਚੰਗੀ ਗੁਣਵੱਤਾ ਅਤੇ ਸਥਿਰ ਪਲੇਬੈਕ। ਸ਼ੋਰ ਰੱਦ ਕਰਨ ਲਈ ਤਿਆਰ।
+anc_coming_soon	ਸ਼ੋਰ ਰੱਦ ਕਰਨਾ ਤਾਰ ਵਾਲੇ ਹੈੱਡਫ਼ੋਨਾਂ ਨਾਲ ਆਵੇਗਾ। ਹਾਲੇ ਉਪਲਬਧ ਨਹੀਂ।
+anc	ਸ਼ੋਰ ਰੱਦ ਕਰਨਾ (ANC)
+folder_count#one	%1$d ਫੋਲਡਰ
+folder_count#other	%1$d ਫੋਲਡਰ
+video_rotate	ਸਕ੍ਰੀਨ ਘੁਮਾਓ
+video_rewind_10	10 ਸ ਪਿੱਛੇ
+video_forward_10	10 ਸ ਅੱਗੇ
+video_mute	ਮਿਊਟ ਕਰੋ
+play_mode	ਪਲੇਬੈਕ ਮੋਡ
+information	ਜਾਣਕਾਰੀ
+video_scale_short_auto	ਆਟੋ
+video_scale_short_fit	ਮੂਲ
+video_scale_short_zoom	ਭਰੋ
+video_scale_short_fill	ਖਿੱਚੋ
+repeat_off	ਦੁਹਰਾਓ ਬੰਦ
+hold_speed_banner	ਪਲੇਬੈਕ ਗਤੀ
+selection_add_to	ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ…
+selection_play_next	ਅੱਗੇ ਚਲਾਓ
+selection_no_playlists	ਹਾਲੇ ਕੋਈ ਪਲੇਲਿਸਟ ਨਹੀਂ। ਪਲੇਲਿਸਟਾਂ ਟੈਬ ਵਿੱਚ ਇੱਕ ਬਣਾਓ।
+close	ਬੰਦ ਕਰੋ
+tags_edit_title	ਟੈਗ ਸੰਪਾਦਿਤ ਕਰੋ
+video_edit_title	ਵੀਡੀਓ ਡਾਟਾ ਸੰਪਾਦਿਤ ਕਰੋ
+tags_suggestion	ਸੁਝਾਇਆ ਗੀਤ ਡਾਟਾ
+tags_suggestion_name	ਨਾਮ: %1$s
+tags_suggestion_artist	ਕਲਾਕਾਰ: %1$s
+tags_replace	ਬਦਲੋ
+tags_name	ਨਾਮ
+tags_artist_hint	ਕਲਾਕਾਰ ਦਾ ਨਾਮ ਲਿਖੋ
+tags_change	ਬਦਲੋ
+tags_path	ਫ਼ਾਈਲ ਮਾਰਗ
+tags_duration	ਮਿਆਦ
+tags_size	ਆਕਾਰ
+video_more_details	ਹੋਰ ਵੇਰਵੇ
+color_gold	ਸੁਨਹਿਰੀ
+color_blue	ਨੀਲਾ
+color_white	ਚਿੱਟਾ
+color_coffee	ਕੌਫ਼ੀ
+color_green	ਹਰਾ
+color_red	ਲਾਲ
+color_purple	ਜਾਮਨੀ
+color_pink	ਗੁਲਾਬੀ
+color_soft	ਨਰਮ ਸਲੇਟੀ
+color_accent	ਐਕਸੈਂਟ ਰੰਗ ਵਾਂਗ
+theme_coffee	ਕੌਫ਼ੀ
+theme_golden	ਗੂੜ੍ਹਾ ਸੁਨਹਿਰੀ
+custom_intro	ਰੰਗ, ਆਕਾਰ, ਚਿੱਤਰ ਅਤੇ Stone ਦਾ ਨਾਮ ਬਦਲੋ। ਬਦਲਾਅ ਤੁਰੰਤ ਦਿਸਦੇ ਹਨ।
+custom_accent	ਐਕਸੈਂਟ ਰੰਗ (ਲਾਈਨਾਂ, ਚੋਣ, ਸਰਗਰਮ ਆਈਕਨ)
+custom_text_color	ਲਿਖਤ ਦਾ ਰੰਗ
+custom_icon_color	ਆਈਕਨਾਂ ਦਾ ਰੰਗ
+custom_font_size	ਫੌਂਟ ਆਕਾਰ
+custom_icon_size	ਆਈਕਨ ਆਕਾਰ
+custom_background	ਪਿਛੋਕੜ ਚਿੱਤਰ
+custom_avatar	ਤੁਹਾਡੀ ਫ਼ੋਟੋ (ਸਿਰਫ਼ Stone ਵਿੱਚ)
+custom_pick_image	ਗੈਲਰੀ ਤੋਂ ਚੁਣੋ
+custom_remove_image	ਹਟਾਓ
+custom_app_name	ਐਪ ਦਾ ਨਾਮ
+custom_app_name_hint	Stone ਵਿੱਚ ਅਤੇ ਸ਼ਾਰਟਕੱਟ 'ਤੇ ਦਿਸਦਾ ਹੈ।
+custom_shortcut	ਇਸ ਨਾਮ ਅਤੇ ਚਿੱਤਰ ਨਾਲ ਸ਼ਾਰਟਕੱਟ ਬਣਾਓ
+custom_shortcut_hint	Android ਐਪ ਨੂੰ ਐਪ ਸੂਚੀ ਵਿੱਚ ਆਪਣਾ ਆਈਕਨ ਜਾਂ ਨਾਮ ਬਦਲਣ ਨਹੀਂ ਦਿੰਦਾ; ਸ਼ਾਰਟਕੱਟ ਮੁੱਖ ਸਕ੍ਰੀਨ 'ਤੇ ਤੁਹਾਡੇ ਚੁਣੇ ਚਿੱਤਰ ਅਤੇ ਨਾਮ ਨਾਲ ਦਿਸਦਾ ਹੈ।
+custom_shortcut_unsupported	ਤੁਹਾਡਾ ਲਾਂਚਰ ਪਿੰਨ ਕੀਤੇ ਸ਼ਾਰਟਕੱਟਾਂ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ।
+custom_reset	ਨਿੱਜੀਕਰਨ ਰੀਸੈੱਟ ਕਰੋ
+audio_mode_custom	ਆਪਣੀ ਮਰਜ਼ੀ
+audio_mode_custom_info	ਤੁਹਾਡੀ ਵੱਧ ਤੋਂ ਵੱਧ ਆਵਾਜ਼ ਅਤੇ ਵਾਧਾ (ਸੈਟਿੰਗਾਂ › ਆਡੀਓ ਪੱਧਰ)।
+audio_levels_title	ਆਡੀਓ ਪੱਧਰ
+audio_levels_intro	ਹਰ ਮੋਡ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਆਵਾਜ਼ ਅਤੇ ਵਾਧਾ ਵਿਵਸਥਿਤ ਕਰੋ। ਵਾਧਾ Android ਦੀ ਆਵਾਜ਼ ਤੋਂ ਉੱਪਰ ਆਵਾਜ਼ ਘਟਾਉਂਦਾ ਜਾਂ ਵਧਾਉਂਦਾ ਹੈ।
+audio_levels_battery	ਬੈਟਰੀ ਬੱਚਤ ਹਮੇਸ਼ਾ Android ਦਾ 100 % ਬਿਨਾਂ ਪ੍ਰਭਾਵਾਂ ਦੇ ਵਰਤਦੀ ਹੈ।
+audio_levels_reset	ਪੱਧਰ ਮੁੜ-ਬਹਾਲ ਕਰੋ
+layout_compact_action	ਸੰਖੇਪ ਸੂਚੀ ਵਜੋਂ ਦਿਖਾਓ
+theme_ocean	ਸਮੁੰਦਰ
+theme_forest	ਜੰਗਲ
+theme_wine	ਵਾਈਨ
+theme_violet	ਬੈਂਗਣੀ
+theme_slate	ਸਲੇਟ
+api_copied	ਕਾਪੀ ਕੀਤਾ
+api_confirm_title	ਏਜੰਟ ਬਦਲਾਅ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹੈ
+api_confirm_allow	ਇਜਾਜ਼ਤ ਦਿਓ
+api_confirm_deny	ਇਨਕਾਰ ਕਰੋ
+color_orange	ਸੰਤਰੀ
+color_teal	ਨੀਲਾ-ਹਰਾ
+color_custom	ਮੇਰਾ
+custom_hue	ਰੰਗਤ
+custom_saturation	ਸੰਤ੍ਰਿਪਤਾ
+custom_brightness	ਚਮਕ
+custom_color_hint	ਸਲਾਈਡਰ ਹਿਲਾਓ ਜਾਂ ਰੰਗ ਲਿਖੋ, ਜਿਵੇਂ #3FA7FF।
+custom_launcher_icon	ਮਾਸਕੋਟ ਅਤੇ ਮੁੱਖ ਸਕ੍ਰੀਨ ਆਈਕਨ
+custom_launcher_icon_hint	ਚੁਣਿਆ ਮਾਸਕੋਟ Stone ਵਿੱਚ ਅਤੇ ਮੁੱਖ ਸਕ੍ਰੀਨ ਆਈਕਨ ਵਜੋਂ ਦਿਸਦਾ ਹੈ। ਕੁਝ ਲਾਂਚਰਾਂ ਨੂੰ ਤਾਜ਼ਾ ਹੋਣ ਲਈ ਕੁਝ ਸਕਿੰਟ ਲੱਗਦੇ ਹਨ।
+sleep_timer_remaining	%1$s ਬਾਕੀ · %2$s ਤੱਕ
+sleep_add_minutes	+%1$d ਮਿੰ
+sleep_fade_out	ਅੰਤ ਵਿੱਚ ਹੌਲੀ-ਹੌਲੀ ਘਟਾਓ
+sleep_fade_out_hint	ਆਖਰੀ ਮਿੰਟ ਵਿੱਚ ਆਵਾਜ਼ ਹੌਲੀ-ਹੌਲੀ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ।
+sleep_end_of_track	ਇਸ ਗੀਤ ਦੇ ਅੰਤ 'ਤੇ
+crossfade_seconds	%1$d ਸ
+mascot_penguin	ਪੈਂਗੁਇਨ
+mascot_panda	ਪਾਂਡਾ
+mascot_koala	ਕੋਆਲਾ
+mascot_otter	ਊਦ-ਬਿਲਾਵ
+feedback_header_hint	ਆਪਣਾ ਸੁਝਾਅ, ਵਿਚਾਰ ਜਾਂ ਸਮੱਸਿਆ ਦੱਸੋ ਅਤੇ ਐਪ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰੋ।
+feedback_send_report	ਰਿਪੋਰਟ ਭੇਜੋ
+feedback_send_suggestion	ਸੁਝਾਅ ਭੇਜੋ
+onboarding_choose_language	ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ
+onboarding_start	ਸ਼ੁਰੂ ਕਰੋ
+onboarding_permission_title	ਤੁਹਾਡਾ ਸੰਗੀਤ ਅਤੇ ਵੀਡੀਓ ਚਲਾਉਣ ਲਈ
+onboarding_permission_hint	Stone ਨੂੰ ਇਸ ਫ਼ੋਨ ਦੇ ਤੁਹਾਡੇ ਸੰਗੀਤ ਅਤੇ ਵੀਡੀਓ ਤੱਕ ਪਹੁੰਚ ਦਿਓ। ਇਜਾਜ਼ਤ ਦਿੰਦੇ ਹੀ ਖੋਜ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਜੋ ਅੰਦਰ ਆਉਣ 'ਤੇ ਸਭ ਤਿਆਰ ਹੋਵੇ।
+lyrics_auto_title	ਆਪਣੇ-ਆਪ ਲੱਭੋ
+lyrics_auto_searching	lrclib.net 'ਤੇ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…
+lyrics_auto_none	ਇਹ ਗੀਤ ਨਹੀਂ ਮਿਲਿਆ। ਵੈੱਬ 'ਤੇ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+lyrics_auto_offline	lrclib.net ਨਾਲ ਕਨੈਕਸ਼ਨ ਨਹੀਂ। ਵੈੱਬ 'ਤੇ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+lyrics_auto_web	ਵੈੱਬ 'ਤੇ ਲੱਭੋ
+lyrics_auto_synced	ਸਿੰਕ ਕੀਤੇ
+lyrics_auto_plain	ਲਿਖਤ
+lyrics_auto_match	ਮੇਲ: %1$d %%
+lyrics_browser_select_hint	ਕਾਪੀ ਦਬਾਓ: Stone ਬੋਲ ਲੱਭ ਕੇ ਸੰਪਾਦਕ ਵਿੱਚ ਲਿਆਏਗਾ। ਨਾ ਲੱਭੇ ਤਾਂ ਪੰਨੇ 'ਤੇ ਚੁਣੋ।
+custom_background_wallpaper	ਪਿਛੋਕੜ
+custom_background_focus	ਫੋਕਸ
+custom_background_opacity	ਧੁੰਦਲਾਪਨ: %1$d %%
+custom_background_hint	ਵੱਧ ਧੁੰਦਲੇਪਨ ਨਾਲ ਚਿੱਤਰ ਚੰਗਾ ਦਿਸਦਾ ਹੈ ਪਰ ਲਿਖਤ ਪੜ੍ਹਨੀ ਔਖੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਫੋਕਸ ਵਿਚਕਾਰਲਾ ਹਿੱਸਾ ਰੌਸ਼ਨ ਅਤੇ ਕਿਨਾਰੇ ਗੂੜ੍ਹੇ ਕਰਦਾ ਹੈ।
+lyrics_browser_failed	ਪੰਨਾ ਲੋਡ ਨਹੀਂ ਹੋਇਆ। ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ ਜਾਂ ਉੱਪਰ ਹੋਰ ਸਰੋਤ ਚੁਣੋ।
+new_files_split	ਗੀਤ: %1$d · ਵੀਡੀਓ: %2$d
+notify_new_files_hint	ਜਦੋਂ ਸਕੈਨ ਨਵੇਂ ਗੀਤ ਜਾਂ ਵੀਡੀਓ ਲੱਭੇ ਤਾਂ ਸੂਚਿਤ ਕਰਦਾ ਹੈ।
+new_files_title#one	Stone ਵਿੱਚ %1$d ਨਵੀਂ ਫ਼ਾਈਲ
+new_files_title#other	Stone ਵਿੱਚ %1$d ਨਵੀਆਂ ਫ਼ਾਈਲਾਂ
+play_mode_all	ਸਾਰੇ ਦੁਹਰਾਓ
+play_mode_one	ਇੱਕ ਗੀਤ ਦੁਹਰਾਓ
+play_mode_shuffle	ਸਾਰੇ ਸ਼ਫ਼ਲ ਕਰਕੇ ਚਲਾਓ
+playlist_no_songs_yet	ਹਾਲੇ ਕੋਈ ਗੀਤ ਨਹੀਂ
+artwork_shape	ਕਵਰ ਦੀ ਸ਼ਕਲ
+artwork_round	ਗੋਲ ਸ਼ਕਲ
+artwork_square	ਵਰਗਾਕਾਰ ਸ਼ਕਲ
+artwork_fullscreen	ਪੂਰੀ ਸਕ੍ਰੀਨ
+artwork_fullscreen_hint	ਕਵਰ ਕੰਟਰੋਲਾਂ ਦੇ ਪਿੱਛੇ ਪੂਰਾ ਪਲੇਅਰ ਭਰਦਾ ਹੈ
+genres	ਸ਼ੈਲੀਆਂ
+genre_unknown	ਬਿਨਾਂ ਸ਼ੈਲੀ
+genre_count#one	%1$d ਸ਼ੈਲੀ
+genre_count#other	%1$d ਸ਼ੈਲੀਆਂ
+custom_font_style	ਫੌਂਟ ਸ਼ੈਲੀ
+custom_font_roman	ਸਧਾਰਨ
+custom_font_italic	ਤਿਰਛਾ
+widget_idle	Stone ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ
+widget_description	ਮੁੱਖ ਸਕ੍ਰੀਨ ਤੋਂ ਆਪਣਾ ਸੰਗੀਤ ਕੰਟਰੋਲ ਕਰੋ
+recommendations_title	ਤੁਹਾਡੇ ਲਈ ਸਿਫ਼ਾਰਸ਼ਾਂ
+recommendations_empty	ਸਿਫ਼ਾਰਸ਼ਾਂ ਲਈ ਹੋਰ ਸੰਗੀਤ ਸ਼ਾਮਲ ਕਰੋ।
+lyrics_follow	ਗੀਤ ਦੇ ਨਾਲ ਚੱਲੋ
+lyrics_file_saved	ਬੋਲ ਫ਼ਾਈਲ ਵਿੱਚ ਵੀ ਸੰਭਾਲੇ ਗਏ: ਗੀਤ ਭੇਜਣ 'ਤੇ ਨਾਲ ਜਾਂਦੇ ਹਨ।
+lyrics_file_failed	ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ ਪਰ ਫ਼ਾਈਲ ਵਿੱਚ ਨਹੀਂ: %1$s
+lyrics_file_unsupported	ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ। ਸਿਰਫ਼ .mmpt2 ਫ਼ਾਈਲਾਂ ਬੋਲਾਂ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਰੱਖ ਸਕਦੀਆਂ ਹਨ।
+settings_section_audio	ਆਡੀਓ
+settings_section_video	ਵੀਡੀਓ
+settings_section_notifications	ਸੂਚਨਾਵਾਂ
+personalization_title	ਥੀਮ ਅਤੇ ਨਿੱਜੀਕਰਨ
+notify_songs	ਨਵੇਂ ਗੀਤ
+notify_videos	ਨਵੇਂ ਵੀਡੀਓ
+notify_when	ਕਦੋਂ ਸੂਚਿਤ ਕਰਨਾ ਹੈ
+notify_instant	ਤੁਰੰਤ
+notify_scheduled	ਨਿਯਤ ਰੋਜ਼ਾਨਾ ਸਾਰ ਵਿੱਚ
+notify_time	ਸਾਰ ਦਾ ਸਮਾਂ
+reminder_time	ਯਾਦ-ਦਹਾਨੀ ਦਾ ਸਮਾਂ
+music_reminders_hint	ਤੁਹਾਡੇ ਚੁਣੇ ਸਮੇਂ 'ਤੇ ਸੰਗੀਤ ਸੁਣਨ ਦਾ ਰੋਜ਼ਾਨਾ ਸੱਦਾ।
+reminder_title	ਤੁਹਾਡੇ ਸੰਗੀਤ ਦਾ ਸਮਾਂ ਹੈ
+reminder_text	Stone ਖੋਲ੍ਹਣ ਅਤੇ ਸੁਣਨਾ ਜਾਰੀ ਰੱਖਣ ਲਈ ਟੈਪ ਕਰੋ।
+notify_inexact	ਬੈਟਰੀ ਬਚਾਉਣ ਲਈ Android ਨਿਯਤ ਸੂਚਨਾਵਾਂ ਕੁਝ ਮਿੰਟ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ ਦਿਖਾ ਸਕਦਾ ਹੈ।
+settings_output_and_alerts	ਆਡੀਓ ਆਊਟਪੁੱਟ
+audio_levels_pick	ਮੋਡ ਚੁਣੋ ਅਤੇ ਆਵਾਜ਼ ਵਿਵਸਥਿਤ ਕਰੋ।
+audio_levels_sleepy_hint	ਨਰਮ ਆਵਾਜ਼
+audio_levels_balanced_hint	ਰੋਜ਼ਾਨਾ
+audio_levels_hifi_hint	ਵੱਧ ਤਾਕਤ
+audio_levels_custom_hint	ਆਪਣੇ ਢੰਗ ਨਾਲ
+audio_levels_active	ਸਰਗਰਮ
+audio_levels_independent	ਇਸ ਮੋਡ ਲਈ ਵੱਖਰੀਆਂ ਸੈਟਿੰਗਾਂ
+audio_levels_max	ਵੱਧ ਤੋਂ ਵੱਧ ਆਵਾਜ਼
+audio_levels_gain	ਵਾਧਾ
+audio_levels_saved	ਬਦਲਾਅ ਸਿਰਫ਼ ਇਸ ਮੋਡ ਵਿੱਚ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ।
+tags_auto_title	ਆਪਣੇ-ਆਪ ਭਰੋ
+tags_auto_searching	ਗੀਤ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…
+tags_auto_none	ਇਹ ਗੀਤ ਨਹੀਂ ਮਿਲਿਆ।
+tags_auto_offline	ਕੈਟਾਲਾਗ ਨਾਲ ਕਨੈਕਸ਼ਨ ਨਹੀਂ। ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ।
+video_unlock	ਅਨਲੌਕ ਕਰੋ
+video_lock	ਸਕ੍ਰੀਨ ਲੌਕ ਕਰੋ
+video_size	ਆਕਾਰ
+video_background_play	ਪਿਛੋਕੜ ਵਿੱਚ ਚਲਾਓ
+video_night_mode	ਰਾਤ ਮੋਡ
+video_brightness	ਚਮਕ
+video_volume	ਆਵਾਜ਼
+video_properties	ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
+video_duration	ਮਿਆਦ
+video_resolution	ਰੈਜ਼ੋਲਿਊਸ਼ਨ
+video_file_size	ਫ਼ਾਈਲ ਆਕਾਰ
+video_modified	ਸੋਧਿਆ
+crash_last_title	ਆਖਰੀ ਅਚਾਨਕ ਬੰਦ ਹੋਣਾ
+crash_last_hint	ਕਾਪੀ ਕਰੋ ਜਾਂ ਸਾਂਝਾ ਕਰੋ ਤਾਂ ਜੋ ਅਸੀਂ ਠੀਕ ਕਰ ਸਕੀਏ। ਸਿਰਫ਼ ਇਸ ਫ਼ੋਨ 'ਤੇ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ।
+crash_copy	ਕਾਪੀ ਕਰੋ
+hub_link_permission	Gateway Hub ਨਾਲ ਕਨੈਕਸ਼ਨ
+act_permission	ਪਰਿਵਾਰ ਦੀਆਂ ਐਪਾਂ ਵਿਚਕਾਰ ਹੁਕਮ
+quick_tools	ਤੇਜ਼ ਟੂਲ
+mode_on	ਚਾਲੂ
+mode_off	ਬੰਦ
+look_tab_appearance	ਦਿੱਖ
+look_tab_player	ਪਲੇਅਰ
+look_tab_identity	ਪਛਾਣ
+artwork_spin	ਚੱਲਦੇ ਸਮੇਂ ਘੁਮਾਓ
+look_preview	ਝਲਕ
+look_preview_song	ਨਮੂਨਾ ਗੀਤ
+genre_sort_name	ਨਾਮ (A–Z)
+genre_sort_name_reverse	ਨਾਮ (Z–A)
+genre_sort_most	ਪਹਿਲਾਂ ਵੱਧ ਗੀਤਾਂ ਵਾਲੀਆਂ
+genre_sort_least	ਪਹਿਲਾਂ ਘੱਟ ਗੀਤਾਂ ਵਾਲੀਆਂ
+hub_ipc_title	Gateway Hub ਨਾਲ IPC ਕਨੈਕਸ਼ਨ
+hub_ipc_intro	Stone ਪੋਰਟ ਨਹੀਂ ਖੋਲ੍ਹਦਾ ਅਤੇ ਇਸਦਾ ਕੋਈ ਜਨਤਕ ਪਤਾ ਨਹੀਂ: ਇਸਦੇ ਟੂਲ ਸਿਰਫ਼ Arka (Gateway Hub) ਲਈ Android ਦੇ ਨੇਟਿਵ IPC ਰਾਹੀਂ ਉਪਲਬਧ ਹਨ। ਆਵਾਜ਼ ਨਾਲ, ਚੈਟ ਵਿੱਚ ਜਾਂ ਆਪਣੇ ਬਾਹਰੀ ਪੁਲ ਰਾਹੀਂ ਕੀ ਵਰਤਣਾ ਹੈ, ਇਹ Arka ਤੈਅ ਕਰਦਾ ਹੈ।
+hub_ipc_on	Arka Stone ਦੇ ਟੂਲ ਵਰਤ ਸਕਦਾ ਹੈ
+hub_ipc_off	Stone ਤੋਂ ਬਾਹਰ ਕੋਈ ਵੀ ਇਸਦੇ ਟੂਲ ਨਹੀਂ ਵਰਤ ਸਕਦਾ
+hub_ipc_secure	ਦਸਤਖ਼ਤ ਜਾਂਚੇ ਗਏ · ਪ੍ਰਮਾਣਿਤ IPC ਚੈਨਲ
+hub_ipc_secure_hint	ਸਿਰਫ਼ ਤੁਹਾਡੇ ਦਸਤਖ਼ਤ ਵਾਲਾ ਅਧਿਕਾਰਤ Arka ਪੈਕੇਜ। ਹਰ ਬੇਨਤੀ 'ਤੇ ਦਸਤਖ਼ਤ ਹੁੰਦੇ ਹਨ (ਹਰ ਸੈਸ਼ਨ ਲਈ HMAC-SHA256)। ਖੁੱਲ੍ਹੇ ਪੋਰਟ: 0।
+hub_ipc_go	Hub 'ਤੇ ਜਾਓ
+hub_ipc_activity	ਹਾਲੀਆ ਗਤੀਵਿਧੀ
+hub_ipc_none	Arka ਨੇ ਹਾਲੇ ਕੁਝ ਵੀ ਨਹੀਂ ਬੁਲਾਇਆ।
+hub_ipc_denied	ਇਨਕਾਰ ਕੀਤਾ
+hub_ipc_no_arka	Stone ਨੂੰ ਜੋੜਨ ਲਈ Arka (Gateway Hub) ਇੰਸਟਾਲ ਕਰੋ।
+hub_ipc_status_on	IPC ਰਾਹੀਂ ਜੁੜਿਆ
+hub_ipc_status_off	ਬੰਦ
+motor_folder	ਮੰਜ਼ਿਲ ਫੋਲਡਰ
+conv_menu	ਪਰਿਵਰਤਕ
+conv_hint	ਸੰਗੀਤ ਨੂੰ .mmpt2 ਅਤੇ ਵੀਡੀਓ ਨੂੰ .mmpt5 ਵਿੱਚ — Stone ਦੇ ਆਪਣੇ ਫਾਰਮੈਟਾਂ ਵਿੱਚ — ਬਦਲੋ: ਇਹ ਸਿਰਫ਼ ਇਹੀ ਚਲਾਉਂਦਾ ਹੈ। ਸਰੋਤ ਅਤੇ ਮੰਜ਼ਿਲ ਫੋਲਡਰ ਚੁਣੋ; ਮੂਲ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਬਦਲਦੀਆਂ।
+conv_formats	MP3, M4A, AAC, FLAC, OGG ਅਤੇ WAV (.mmpt2 ਵਿੱਚ) ਅਤੇ MP4, MOV, M4V ਅਤੇ 3GP ਵੀਡੀਓ (.mmpt5 ਵਿੱਚ, ਆਪਣੇ ਵੀਡੀਓ ਕੋਡੇਕ ਨਾਲ; ਹਰ ਵੀਡੀਓ ਕੁਝ ਮਿੰਟ ਲੈਂਦਾ ਹੈ) ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ।
+conv_source	ਸਰੋਤ ਫੋਲਡਰ
+conv_destination	ਮੰਜ਼ਿਲ ਫੋਲਡਰ
+conv_no_folder	ਨਹੀਂ ਚੁਣਿਆ
+conv_pick	ਫੋਲਡਰ ਚੁਣੋ
+conv_change	ਬਦਲੋ
+conv_start	ਬਦਲਣਾ ਸ਼ੁਰੂ ਕਰੋ
+conv_stop	ਰੋਕੋ
+conv_slow	ਹੌਲੀ ਬਦਲੋ
+conv_slow_hint	ਇੱਕ ਸਮੇਂ ਇੱਕ ਗੀਤ, ਵਿਰਾਮਾਂ ਨਾਲ: ਫ਼ੋਨ ਗਰਮ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਹੋਰ ਐਪਾਂ ਸੁਚਾਰੂ ਚੱਲਦੀਆਂ ਹਨ। ਵੱਧ ਸਮਾਂ ਲੱਗਦਾ ਹੈ।
+conv_same_folder	ਸਰੋਤ ਅਤੇ ਮੰਜ਼ਿਲ ਇੱਕੋ ਫੋਲਡਰ ਨਹੀਂ ਹੋ ਸਕਦੇ।
+conv_progress	%2$d ਵਿੱਚੋਂ %1$d ਬਦਲਿਆ ਜਾ ਰਿਹਾ ਹੈ: %3$s
+conv_done	ਪੂਰਾ: %1$d ਬਦਲੇ, %2$d ਪਹਿਲਾਂ ਹੀ ਸਨ, %3$d ਵਿੱਚ ਗਲਤੀ।
+conv_completed#one	ਪਹਿਲਾਂ ਬਦਲੇ %1$d ਗੀਤ ਨੂੰ ਮੂਲ ਕਵਰ ਅਤੇ ਟੈਗ ਮਿਲੇ।
+conv_completed#other	ਪਹਿਲਾਂ ਬਦਲੇ %1$d ਗੀਤਾਂ ਨੂੰ ਮੂਲ ਕਵਰ ਅਤੇ ਟੈਗ ਮਿਲੇ।
+conv_stopped	ਰੋਕਿਆ: %1$d ਬਦਲੇ, %2$d ਪਹਿਲਾਂ ਹੀ ਸਨ, %3$d ਵਿੱਚ ਗਲਤੀ। ਬਾਕੀ ਜਾਰੀ ਰੱਖ ਸਕਦੇ ਹੋ।
+conv_empty	ਸਰੋਤ ਫੋਲਡਰ ਵਿੱਚ ਸਮਰਥਿਤ ਫਾਰਮੈਟ ਦਾ ਆਡੀਓ ਜਾਂ ਵੀਡੀਓ ਨਹੀਂ ਹੈ।
+conv_no_engine	Stone ਇੰਜਣ ਇਸ ਫ਼ੋਨ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ।
+conv_no_access	Stone ਸਰੋਤ ਫੋਲਡਰ ਨਹੀਂ ਪੜ੍ਹ ਸਕਦਾ ਜਾਂ ਮੰਜ਼ਿਲ ਫੋਲਡਰ ਵਿੱਚ ਨਹੀਂ ਲਿਖ ਸਕਦਾ।
+new_music_channel	ਬਦਲਣ ਲਈ ਨਵਾਂ ਸੰਗੀਤ
+new_music_text	ਕੀ .mmpt2 / .mmpt5 ਵਿੱਚ ਬਦਲਣਾ ਹੈ? ਸਿਰਫ਼ ਇਹ ਸੰਗੀਤ ਬਦਲਿਆ ਜਾਵੇਗਾ, ਪੂਰਾ ਫੋਲਡਰ ਨਹੀਂ।
+new_music_convert	ਬਦਲੋ
+new_music_busy	ਪਰਿਵਰਤਕ ਪਹਿਲਾਂ ਹੀ ਚੱਲ ਰਿਹਾ ਹੈ। ਸੈਟਿੰਗਾਂ › ਪਰਿਵਰਤਕ ਦੇਖੋ।
+new_music_title#one	%1$d ਨਵਾਂ ਨਾ-ਬਦਲਿਆ ਗੀਤ
+new_music_title#other	%1$d ਨਵੇਂ ਨਾ-ਬਦਲੇ ਗੀਤ
+new_music_converting#one	%1$d ਨਵੀਂ ਫ਼ਾਈਲ ਬਦਲੀ ਜਾ ਰਹੀ ਹੈ…
+new_music_converting#other	%1$d ਨਵੀਆਂ ਫ਼ਾਈਲਾਂ ਬਦਲੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ…
+color_palette	ਰੰਗ-ਪੱਟੀ
+sort_language	ਭਾਸ਼ਾ
+tags_language_hint	ਜਿਵੇਂ: pan, eng, ਪੰਜਾਬੀ
+playlist_edit	ਸੰਪਾਦਿਤ ਕਰੋ
+playlist_change_image	ਚਿੱਤਰ ਬਦਲੋ
+add_songs	ਗੀਤ ਸ਼ਾਮਲ ਕਰੋ
+add_action	ਸ਼ਾਮਲ ਕਰੋ
+delete_playlist	ਪਲੇਲਿਸਟ ਮਿਟਾਓ
+delete_playlist_message	ਪਲੇਲਿਸਟ ਮਿਟਾਈ ਜਾਵੇਗੀ; ਗੀਤ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਰਹਿਣਗੇ।
+sort_added	ਸ਼ਾਮਲ ਕਰਨ ਦੇ ਕ੍ਰਮ ਵਿੱਚ
+rename	ਨਾਮ ਬਦਲੋ
+playlist_remove_selected	ਹਟਾਓ (%1$d)
+state_error_title	ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ
+state_error_message	ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਤੁਸੀਂ ਪਿੱਛੇ ਜਾ ਸਕਦੇ ਹੋ ਜਾਂ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰ ਸਕਦੇ ਹੋ।
+state_retry	ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ
+state_back	ਪਿੱਛੇ
+state_offline	ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਹੈ। ਜਿਨ੍ਹਾਂ ਕੰਮਾਂ ਨੂੰ ਇੰਟਰਨੈੱਟ ਚਾਹੀਦਾ ਹੈ ਉਹ ਕਨੈਕਸ਼ਨ ਵਾਪਸ ਆਉਣ ਤੇ ਹੋਣਗੇ।
+state_loading	ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ
+state_songs_message	ਉਹ ਫੋਲਡਰ ਚੁਣੋ ਜਿੱਥੇ ਤੁਸੀਂ ਸੰਗੀਤ ਰੱਖਦੇ ਹੋ ਅਤੇ Stone ਉਸਨੂੰ ਇੱਥੇ ਦਿਖਾਏਗਾ।
+state_songs_action	ਸੰਗੀਤ ਵਾਲਾ ਫੋਲਡਰ ਚੁਣੋ
+state_videos_message	ਉਹ ਫੋਲਡਰ ਚੁਣੋ ਜਿੱਥੇ ਤੁਸੀਂ ਵੀਡੀਓ ਰੱਖਦੇ ਹੋ ਅਤੇ ਉਹ ਇੱਥੇ ਦਿਖਣਗੀਆਂ।
+state_videos_action	ਵੀਡੀਓ ਵਾਲਾ ਫੋਲਡਰ ਚੁਣੋ
+state_search_message	ਹੋਰ ਸ਼ਬਦ ਅਜ਼ਮਾਓ ਜਾਂ ਖੋਜ ਸਾਫ਼ ਕਰੋ।
+state_smart_empty_title	ਇੱਥੇ ਅਜੇ ਕੋਈ ਗੀਤ ਨਹੀਂ
+state_favorites_message	ਕਿਸੇ ਗੀਤ ਦੇ ਦਿਲ ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਉਹ ਇੱਥੇ ਦਿਖੇਗਾ।
+state_recent_message	ਜੋ ਗੀਤ ਤੁਸੀਂ ਸੁਣਦੇ ਹੋ ਉਹ ਇੱਥੇ ਦਿਖਣਗੇ।
+state_most_message	ਸੰਗੀਤ ਸੁਣੋ ਅਤੇ ਇੱਥੇ ਦੇਖੋ ਕਿ ਸਭ ਤੋਂ ਵੱਧ ਕੀ ਵੱਜਦਾ ਹੈ।
+state_lyrics_message	ਸੰਭਾਲੇ ਬੋਲਾਂ ਵਾਲੇ ਗੀਤ ਇੱਥੇ ਦਿਖਣਗੇ।
+state_picker_empty_title	ਜੋੜਨ ਲਈ ਕੋਈ ਗੀਤ ਨਹੀਂ ਬਚਿਆ
+state_picker_empty_message	ਤੁਹਾਡੇ ਸਾਰੇ ਗੀਤ ਪਹਿਲਾਂ ਹੀ ਇਸ ਪਲੇਲਿਸਟ ਵਿੱਚ ਹਨ।
+state_playlist_name_required	ਪਲੇਲਿਸਟ ਦਾ ਨਾਮ ਲਿਖੋ।
+state_video_date_invalid	ਕਿਸੇ ਅਸਲ ਮਿਤੀ ਨਾਲ 2024, 2024-05 ਜਾਂ 2024-05-31 ਵਰਤੋ।
+state_hex_invalid	#RRGGBB ਫਾਰਮੈਟ ਵਰਤੋ, ਜਿਵੇਂ #C5A65C।
+state_cover_download_failed	ਕਵਰ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਦੇਖੋ ਜਾਂ ਆਪਣੀ ਗੈਲਰੀ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ।

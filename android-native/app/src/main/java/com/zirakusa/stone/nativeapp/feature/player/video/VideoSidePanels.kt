@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.foundation.Image
+import com.zirakusa.stone.nativeapp.ui.components.mirrorInRtl
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -115,7 +116,7 @@ private val PanelColor = Color(0xF0232328)
     val list = rememberLazyListState(initialFirstVisibleItemIndex = state.index.coerceAtLeast(0))
     Panel {
         Row(Modifier.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = onClose) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back), tint = Color.White) }
+            IconButton(onClick = onClose) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back), tint = Color.White, modifier = Modifier.mirrorInRtl()) }
             Text(stringResource(R.string.queue), color = Color.White, fontSize = 20.sp)
             Text(" (${state.queue.size})", color = Color.White.copy(alpha = .6f), fontSize = 16.sp)
         }

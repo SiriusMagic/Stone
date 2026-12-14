@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">حدث خطأ ما</string>
+    <string name="state_error_message">تعذّر الإكمال. يمكنك الرجوع أو المحاولة مرة أخرى.</string>
+    <string name="state_retry">إعادة المحاولة</string>
+    <string name="state_back">رجوع</string>
+    <string name="state_offline">لا يوجد اتصال. ما يحتاج إلى الإنترنت سيتم عند عودة الاتصال.</string>
+    <string name="state_loading">جارٍ التحميل</string>
+    <string name="state_songs_message">اختر المجلد الذي تحفظ فيه موسيقاك وسيعرضها Stone هنا.</string>
+    <string name="state_songs_action">اختيار مجلد الموسيقى</string>
+    <string name="state_videos_message">اختر المجلد الذي تحفظ فيه مقاطع الفيديو وستظهر هنا.</string>
+    <string name="state_videos_action">اختيار مجلد الفيديو</string>
+    <string name="state_search_message">جرّب كلمات أخرى أو امسح البحث.</string>
+    <string name="state_smart_empty_title">لا توجد أغانٍ هنا بعد</string>
+    <string name="state_favorites_message">اضغط على قلب الأغنية وستظهر هنا.</string>
+    <string name="state_recent_message">ستظهر هنا الأغاني التي تستمع إليها.</string>
+    <string name="state_most_message">استمع إلى الموسيقى وسترى هنا الأكثر تشغيلًا.</string>
+    <string name="state_lyrics_message">ستظهر هنا الأغاني التي لها كلمات محفوظة.</string>
+    <string name="state_picker_empty_title">لم تتبقَّ أغانٍ لإضافتها</string>
+    <string name="state_picker_empty_message">جميع أغانيك موجودة بالفعل في قائمة التشغيل هذه.</string>
+    <string name="state_playlist_name_required">اكتب اسمًا لقائمة التشغيل.</string>
+    <string name="state_video_date_invalid">استخدم YYYY أو YYYY-MM أو YYYY-MM-DD بتاريخ موجود.</string>
+    <string name="state_hex_invalid">استخدم التنسيق ‎#RRGGBB، مثلًا ‎#C5A65C.</string>
+    <string name="state_cover_download_failed">تعذّر تنزيل الغلاف. تحقق من الإنترنت أو اختر واحدًا من معرضك.</string>
+</resources>

@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import android.content.pm.ActivityInfo
+import com.zirakusa.stone.nativeapp.ui.components.mirrorInRtl
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
 import androidx.compose.foundation.basicMarquee
@@ -64,7 +65,7 @@ import com.zirakusa.stone.nativeapp.feature.player.findActivity
                 Column(Modifier.fillMaxWidth().align(Alignment.TopCenter).background(Brush.verticalGradient(
                     listOf(Color(0xCC000000), Color.Transparent))).windowInsetsPadding(WindowInsets.statusBars).padding(vertical = 8.dp)) {
                     Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                        IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.close_player), tint = Color.White) }
+                        IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.close_player), tint = Color.White, modifier = Modifier.mirrorInRtl()) }
                         Text(song.title, Modifier.weight(1f).basicMarquee(), color = Color.White, fontSize = 18.sp, maxLines = 1)
                         IconButton(onClick = onQueue) { Icon(Icons.AutoMirrored.Filled.PlaylistPlay, stringResource(R.string.queue), tint = Color.White) }
                         IconButton(onClick = onOptions) { Icon(Icons.Default.MoreVert, stringResource(R.string.more_options), tint = Color.White) }

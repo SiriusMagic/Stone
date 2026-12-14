@@ -32,23 +32,12 @@ data class StoneSettings(
     val shakeToReport: Boolean = true,
 )
 
-/** Languages with a complete translation in res/values-xx (Spanish is the default). */
-object StoneLanguages {
-    val all = listOf("es" to "Español", "en" to "English", "pt" to "Português",
-        "fr" to "Français", "it" to "Italiano", "de" to "Deutsch")
-    val codes = all.map { it.first }.toSet()
-
-    /** Phone language when Stone has it, else Spanish; used until the user picks one. */
-    fun deviceDefault(): String = runCatching {
-        android.content.res.Resources.getSystem().configuration.locales[0].language
-    }.getOrNull()?.takeIf { it in codes } ?: "es"
-}
-
 class StoneSettingsStore(context: Context) {
+    private val appContext = context.applicationContext ?: context
     private val db = StoneDatabase.get(context)
     fun read() = StoneSettings(
         theme = db.setting("theme", "dark").takeIf { it in StoneThemeSpec.keys } ?: "dark",
-        language = db.setting("language", StoneLanguages.deviceDefault()).takeIf { it in StoneLanguages.codes } ?: "es",
+        language = StoneLanguages.normalize(db.setting("language", StoneLanguages.deviceDefault())) ?: "es",
         playWithOthers = db.setting("playWithOthers", "false").toBoolean(),
         gapless = db.setting("gapless", "true").toBoolean(),
         crossfade = db.setting("crossfade", "false").toBoolean(),
@@ -75,7 +64,18 @@ class StoneSettingsStore(context: Context) {
     )
     fun setTheme(value: String) = db.setSetting("theme", value.takeIf { it in StoneThemeSpec.keys } ?: "dark")
     fun setLandscapeLayoutMode(value: LandscapeLayoutMode) = db.setSetting("landscapeLayoutMode", value.key)
-    fun setLanguage(value: String) = db.setSetting("language", value.takeIf { it in StoneLanguages.codes } ?: "es")
+    /** Saved, and on Android 13+ also told to the system so its «Idioma de la app» screen shows the same. */
+    fun setLanguage(value: String) {
+        val code = StoneLanguages.normalize(value) ?: "es"
+        db.setSetting("language", code)
+        StoneLanguages.tellSystem(appContext, code)
+    }
+
+    /** Android 13+: a language picked in the system's «Idioma de la app» screen wins over the saved one. */
+    fun adoptSystemLanguage() {
+        val picked = StoneLanguages.fromSystem(appContext) ?: return
+        if (picked != db.setting("language", "")) db.setSetting("language", picked)
+    }
     fun setBoolean(key: String, value: Boolean) = db.setSetting(key, value.toString())
     /** Free-form setting (notification times, delivery mode…). */
     fun text(key: String, fallback: String) = db.setting(key, fallback)

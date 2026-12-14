@@ -1,0 +1,634 @@
+home	בית
+choose_song_to_play	בחרו שיר להשמעה
+open_player	פתיחת הנגן
+open_video	פתיחת הסרטון
+playback_channel	השמעה
+choose_folder	הוספת תיקייה
+search	חיפוש שירים, אמנים, אלבומים…
+songs	שירים
+folders	תיקיות
+artists	אמנים
+albums	אלבומים
+no_results	לא נמצאו שירים.
+scan_failed	לא ניתן היה לעדכן את הספרייה. הספרייה הקודמת נשמרה; נסו שוב מאוחר יותר.
+scan_folder_unreadable	לא ניתן לקרוא את %1$s. הקישו כאן כדי לבחור אותה שוב; שאר הספרייה מעודכנת.
+playback_failed	לא ניתן להשמיע את השיר הזה. בדקו את הקובץ ואת ההרשאה לתיקייה שלו.
+playback_connect_failed	לא ניתן להתחבר לנגן. פתחו שוב את Stone.
+play	הפעלה
+pause	השהיה
+next	הבא
+previous	הקודם
+back	חזרה
+shuffle	ערבוב
+repeat	חזרה על השמעה
+volume	עוצמת קול
+queue	הבא בתור
+now_playing	מושמע עכשיו
+seek	מיקום ההשמעה
+search_toggle	חיפוש
+clear_search	ניקוי החיפוש
+no_songs	אין עדיין שירים
+videos	סרטונים
+video_count#one	סרטון אחד
+video_count#two	%1$d סרטונים
+video_count#other	%1$d סרטונים
+audio_only	שמע בלבד
+video_folders	תיקיות סרטונים
+video_layout_grid	הצגה כרשת
+video_layout_list	הצגה כרשימה
+playlists	פלייליסטים
+sort	מיון
+settings	הגדרות
+sort_title	שם (א-ת)
+sort_duration	משך
+sort_size	גודל
+sort_most_played	הכי מושמעים
+sort_lyrics	מילים
+ascending	בסדר עולה
+descending	בסדר יורד
+song_count#one	שיר אחד
+song_count#two	%1$d שירים
+song_count#other	%1$d שירים
+tap_to_play	הקישו להשמעה
+player_now	מושמע עכשיו
+close_player	סגירת הנגן
+favorite	מועדף
+more_options	עוד
+equalizer	אקולייזר
+analyze_audio	ניתוח השמע
+compare_original	השוואה למקור
+lyrics	מילים
+lyrics_badge	מילים
+lyrics_add	הוספת מילים
+lyrics_edit	עריכת המילים
+lyrics_paste	הדבקה
+save	שמירה
+lyrics_placeholder	הדביקו את מילות השיר או את תוכן ה-LRC…
+no_lyrics	אין מילים
+search_lyrics	חיפוש מילים
+lyrics_browser_title	חיפוש מילים
+lyrics_browser_copy	העתקה
+lyrics_select_to_copy	קודם בחרו את מילות השיר.
+go_to_current_song	מעבר לשיר הנוכחי
+clear_queue	ניקוי התור
+clear_queue_title	ניקוי תור ההשמעה
+clear_queue_message	לנקות את תור ההשמעה הנוכחי?
+hold_to_reorder	לחיצה ארוכה לשינוי הסדר
+repeat_one	חזרה על אחד
+repeat_all	חזרה על הכול
+tag_editor	עורך תגים
+cover	עטיפה
+add_to_playlist	הוספה לפלייליסט
+share	שיתוף
+speed	מהירות
+set_ringtone	הגדרה כרינגטון
+sleep_timer	טיימר שינה
+sleep_timer_active	טיימר השינה פעיל
+delete	מחיקה
+manage	ניהול
+delete_album	מחיקת האלבום
+select_all	בחירת הכול
+selected_count#one	נבחר %1$d
+selected_count#two	נבחרו %1$d
+selected_count#other	נבחרו %1$d
+delete_selected_message#one	למחוק את השיר שנבחר?
+delete_selected_message#two	למחוק %1$d שירים שנבחרו?
+delete_selected_message#other	למחוק %1$d שירים שנבחרו?
+video_scale	קנה מידה
+default_value	ברירת מחדל
+off	כיבוי
+minutes_later#one	בעוד דקה
+minutes_later#two	בעוד %1$d דקות
+minutes_later#other	בעוד %1$d דקות
+finish_current_track	לסיים את השיר האחרון
+custom_sleep_time	זמן מותאם
+hours	שע׳
+minutes_short	דק׳
+set_sleep_timer	הגדרת טיימר שינה
+custom	מותאם אישית
+set_custom	הגדרה
+artist	אמן
+album	אלבום
+genre	ז׳אנר
+ringtone_start	תחילת הקטע: %1$s
+ringtone_ready	הרינגטון הוגדר
+ringtone_failed	לא ניתן היה להגדיר את הרינגטון
+allow_and_continue	לאשר ולהמשיך
+delete_song_title	למחוק את השיר?
+delete_song_message	השיר יעבור ל"נמחקו לאחרונה". הקובץ עצמו עדיין לא נמחק.
+cancel	ביטול
+eq_normal	רגיל
+eq_bass	הגברת בסים
+eq_voice	הגברת קול
+eq_treble	הגברת גבוהים
+eq_pop	פופ
+eq_custom	מותאם אישית
+eq_by_genre	לפי ז׳אנר
+eq_by_genre_hint	כשהשיר מתחלף, מוחלת ההגדרה של הז׳אנר שלו (אלקטרוני, רוק, לטיני…). אם אין ז׳אנר, נעשה שימוש בהגדרה שלכם.
+eq_hiphop	היפ הופ
+eq_rock	רוק
+eq_electronic	אלקטרוני
+eq_heavy_metal	הבי מטאל
+eq_folk	פולק
+eq_dance	דאנס
+eq_jazz	ג׳אז
+eq_classical	קלאסי
+eq_latin	לטיני
+favorite_songs	שירים מועדפים
+recently_played	הושמעו לאחרונה
+most_played	הכי מושמעים
+with_lyrics	עם מילים
+new_playlist	פלייליסט חדש
+playlist_name	שם הפלייליסט
+create	יצירה
+add_to_playlist_title	הוספה לפלייליסט
+no_playlists	קודם צרו פלייליסט
+recently_deleted	נמחקו לאחרונה
+restore	שחזור
+recently_deleted_hint	שחזרו או מחקו לצמיתות מהמכשיר.
+trash_empty	האשפה ריקה.
+empty_trash	ריקון
+delete_forever	מחיקה לצמיתות
+delete_forever_title	למחוק לצמיתות?
+delete_forever_message#one	הקובץ של השיר יימחק מהמכשיר. אי אפשר לבטל את הפעולה.
+delete_forever_message#two	הקבצים של %1$d שירים יימחקו מהמכשיר. אי אפשר לבטל את הפעולה.
+delete_forever_message#other	הקבצים של %1$d שירים יימחקו מהמכשיר. אי אפשר לבטל את הפעולה.
+delete_forever_failed#one	לא ניתן היה למחוק קובץ אחד. בדקו את ההרשאה לתיקייה.
+delete_forever_failed#two	לא ניתן היה למחוק %1$d קבצים. בדקו את ההרשאה לתיקייה.
+delete_forever_failed#other	לא ניתן היה למחוק %1$d קבצים. בדקו את ההרשאה לתיקייה.
+video_media	סרטונים
+no_videos	אין עדיין סרטונים
+choose_video_folder	בחירת תיקיית סרטונים
+hardware_acceleration	האצת חומרה
+hardware_acceleration_intro	הזמינות תלויה במכשיר, ביציאת השמע ובפורמט.
+accel_automatic	אוטומטי
+accel_disabled	מושבת
+accel_decoding	האצת פענוח
+accel_full	האצה מלאה
+accel_adaptive	חיסכון קיצוני בסוללה
+accel_automatic_info	Android בוחרת נתיב תואם.
+accel_disabled_info	לא מבקש האצה נוספת.
+accel_decoding_info	מעדיף פענוח בחומרה כשאפשר.
+accel_full_info	מעדיף העברת שמע לחומרה (offload) כשהחומרה תואמת.
+accel_adaptive_info	מצמצם עבודה רציפה: משחרר את המעבד כשיציאת השמע מאפשרת זאת ושומר נתיב גיבוי בטוח.
+hardware_acceleration_note	האצת פענוח אינה זהה להעברת שמע לחומרה. Android עשויה לחזור לנתיב הרגיל.
+settings_theme	ערכת נושא
+immersive_screen	מסך מלא
+immersive_screen_hint	מסתיר את סרגלי המערכת בכל האפליקציה: בית, ספרייה, נגן, סרטונים, פלייליסטים והגדרות. Android עשויה להציג אותם זמנית בתנועה.
+settings_language	שפה
+settings_playback	הגדרות השמעה
+video_settings	וידאו
+video_settings_hint	סרטונים לרוחב נפתחים במסך מלא וממלאים אותו בלי עיוות. אפשר לשנות את החיתוך בפקדי הנגן.
+video_controls	פקדי וידאו
+video_controls_hint	בחרו וסדרו את הסמלים מתחת לתצוגה המקדימה ובנגן הווידאו.
+video_preview_empty	תצוגה מקדימה של סרטון
+video_preview_empty_hint	בחרו סרטון כדי להתחיל. Stone ישמור כאן את האחרון שצפיתם בו.
+move_up	הזזה למעלה
+move_down	הזזה למטה
+video_scale_auto	אוטומטי (ZOOM לרוחב, FIT לאורך)
+video_scale_fit	התאמה (FIT, בלי חיתוך)
+video_scale_zoom	מילוי (ZOOM, שומר יחס)
+video_scale_fill	מתיחה (FILL, עלול לעוות)
+video_scale_toggle	שינוי החיתוך
+settings_search_hint	חיפוש הגדרות…
+settings_no_results	אין הגדרות לחיפוש הזה.
+settings_section_library	ספרייה
+settings_section_system	מערכת
+settings_section_appearance	התאמה אישית
+settings_section_about	עזרה ומידע על Stone
+playback_section_mode	מצב ואיכות
+playback_section_behavior	התנהגות
+audio_mode	מצב השמעה
+system_diagnostics	אבחון מערכת מתקדם
+system_diagnostics_hint	מצב Stone, זיכרון, מעבד, שמע, סוללה וטמפרטורה לפי בקשה.
+diagnostics_system_status	מצב המערכת
+diagnostics_device	מכשיר
+diagnostics_device_model	דגם
+diagnostics_api_level	רמת API
+audio_diagnostics_intro	הנתונים האלה נקראים רק כשפותחים את המסך הזה. Stone לא מנטר שום דבר ברקע.
+refresh_metrics	רענון הנתונים
+device_ram_used	RAM בשימוש במכשיר
+ram_available	RAM זמין
+process_heap	הזיכרון של Stone
+battery_level	סוללה
+diagnostics_running	מנתח…
+start_diagnostics	התחלת האבחון
+diagnostics_summary	סיכום
+device_memory	זיכרון המכשיר
+diagnostics_audio	שמע
+audio_ab_title	בדיקת שמע A/B (לאבחון בלבד)
+audio_ab_hint	A שומר על ההתנהגות הנוכחית. B מדלג על LoudnessEnhancer בלי לשנות את עוצמת הקול של Android או של Stone.
+audio_ab_mode_a	מצב A: ההתנהגות הנוכחית
+audio_ab_mode_b	מצב B: בלי LoudnessEnhancer
+audio_ab_mark_loud	סימון הגברה
+audio_ab_mark_normal	סימון נרמול
+diagnostics_energy	אנרגיה
+diagnostics_advanced	אבחון מתקדם
+diagnostic_status	מצב
+cpu_stone	מעבד של Stone
+cpu_threads	תהליכונים פעילים
+pss_total	PSS כולל
+pss_native	PSS מקורי
+pss_dalvik	PSS מנוהל
+native_heap	ערימה מקורית
+audio_route	נתיב השמע
+audio_errors	שגיאות השמעה
+audio_latency	השהיה
+battery_temperature	טמפרטורת הסוללה
+charging_state	טעינה
+charging	בטעינה
+not_charging	לא בטעינה
+thermal_status	מצב תרמי
+low_memory	זיכרון נמוך
+low_memory_threshold	סף זיכרון נמוך
+session_samples	מדידות בהפעלה
+not_available	לא זמין
+stone_consumption	הצריכה של Stone
+stone_consumption_hint	נתונים של תהליך Stone בלבד; זו לא הצריכה הכוללת של הטלפון.
+diagnostics_limitations	השהיה אמיתית, צריכה מדויקת ב-mAh וחלק ממאפייני המכשיר אינם זמינים דרך ממשקי ה-API הרגילים של Android. הם לא מוצגים כמדידות אמיתיות.
+export_diagnostics	שיתוף דוח JSON
+audio_mode_intro	בחרו איך אתם רוצים להאזין למוזיקה.
+audio_mode_battery	חיסכון בסוללה
+audio_mode_balanced	מאוזן
+audio_mode_hifi	קולנוע
+audio_mode_battery_info	כדי להאריך את חיי הסוללה כל עוד הוא פעיל, מפחית את עומס המעבד ומשהה אפקטים קוליים.
+audio_mode_balanced_info	איזון בין צריכה, יציבות ואיכות.
+audio_mode_hifi_info	עדיפות לאיכות ולהאצה מלאה אם המכשיר מאפשר.
+quick_action_activated	%1$s הופעל
+about_stone	על Stone
+feedback_title	משוב והצעות
+feedback_report_bug	דיווח על תקלה
+feedback_suggest_feature	הצעת תכונה
+feedback_send_opinion	שליחת דעה
+feedback_category	קטגוריה
+feedback_add_attachment	הוספת צילום מסך
+feedback_remove_attachment	הסרת הקובץ המצורף
+feedback_include_technical	לכלול גרסה, Android ומסך נוכחי (אופציונלי)
+feedback_review_before_share	שום דבר לא נשלח אוטומטית. אתם בוחרים באיזו אפליקציה לשלוח.
+feedback_share_title	שיתוף דוח Stone
+feedback_subject	דוח Stone
+feedback_no_share_app	אין אפליקציה לשיתוף הדוח.
+feedback_type_line	סוג: %1$s
+feedback_category_line	קטגוריה: %1$s
+feedback_technical_header	נתונים טכניים מאושרים
+feedback_app_version	גרסת Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	מסך: %1$s
+feedback_shake_title	ניעור לדיווח
+feedback_shake_hint	פותח את הטופס כשמזוהה ניעור מכוון.
+feedback_lyrics	מילים
+feedback_ads	פרסומות
+feedback_missing_file	הקובץ לא נמצא
+feedback_unplayable	הקובץ לא מושמע
+feedback_stops	המוזיקה נעצרת
+feedback_slow	האפליקציה איטית
+feedback_other	אחר
+feedback_details	פרטים *
+feedback_details_hint	ספרו לנו על הדעה, הרעיון או הבעיה שלכם…
+feedback_attachments	צילומי מסך או סרטונים (אופציונלי)
+music_reminders	תזכורות מוזיקה
+version_label	גרסה %1$s
+rate_stone	דרגו אותנו
+privacy_policy	מדיניות פרטיות
+terms_service	תנאי שימוש
+open_source_licenses	רישיונות קוד פתוח
+theme_dark	פחם
+theme_gray	אפור
+theme_midnight	חצות
+theme_amoled	שחור AMOLED
+theme_light	בהיר
+play_with_others	השמעה יחד עם אפליקציות אחרות
+play_with_others_hint	מאפשר לשמע של Stone להתערבב עם אפליקציות אחרות.
+gapless	השמעה ללא הפסקות
+gapless_hint	מחבר שירים בלי שקט ביניהם ומדלג על השקט שהוקלט בתחילת כל קובץ ובסופו.
+crossfade	מעבר רך
+crossfade_hint	מנמיך את סוף כל שיר ומעלה בהדרגה את הבא.
+notify_new_files	התראה על קבצים חדשים
+audio_output_intro	בדקו באיזו יציאה Android משתמשת עכשיו. בחירה מתקדמת תלויה במערכת ובמכשירים המחוברים.
+audio_output_current	היציאה הנוכחית
+audio_output_open_settings	פתיחת הגדרות השמע של המערכת
+restore_defaults	שחזור ברירות המחדל
+playlist_cover_title	עטיפת הפלייליסט
+playlist_cover_message	בחרו עטיפה משלכם או חזרו לפסיפס העטיפות האוטומטי.
+choose_cover	בחירת עטיפה
+restore_automatic_cover	חזרה לאוטומטי
+playing	מושמע
+empty_playlist	פלייליסט ריק
+video_metadata_description	תיאור או הערה
+video_metadata_author	מחבר או יוצר
+video_metadata_date	תאריך
+video_metadata_genre	ז׳אנר
+video_metadata_frame	שימוש בפריים הנוכחי
+video_metadata_internal_status	שינויים בסרטוני .mmpt5 נשמרים ב-Stone בלי לדרוס את הקובץ.
+video_metadata_saved_native	המטא-נתונים נכתבו לקובץ ונשמרו ב-Stone.
+video_metadata_saved_internal	המטא-נתונים נשמרו ב-Stone; הקובץ המקורי לא שונה.
+video_metadata_native_failed	לא ניתן היה לשנות את הקובץ. השינויים נשמרו ב-Stone.
+video_metadata_keywords	תוויות (מילות מפתח)
+video_metadata_keywords_hint	הופעה, לייב, 2024
+video_metadata_date_hint	YYYY או YYYY-MM-DD
+video_metadata_remove_cover	הסרת התמונה הממוזערת
+video_metadata_image_failed	לא ניתן היה לשמור את התמונה
+video_metadata_save_failed	לא ניתן היה לשמור את המטא-נתונים
+device_scan	סריקת כל המכשיר
+device_scan_subtitle	מחפש את קובצי ה-.mmpt2 וה-.mmpt5 שלכם באינדקס של Android. אם הם לא שם, בחרו את התיקייה שלהם.
+device_scan_hint	Stone משתמש באינדקס המדיה של Android: מהיר ובלי לפתוח כל קובץ. תיקיות שבחרתם ידנית ממשיכות לעבוד.
+auto_rescan	סריקה אוטומטית
+auto_rescan_subtitle	מעדכן את הספרייה כשפותחים את Stone (לכל היותר כל 15 דקות).
+device_scan_granted	ניתנה גישה: כל המכשיר נסרק.
+device_scan_missing	אין הרשאה למוזיקה ולווידאו.
+device_scan_grant	מתן גישה
+device_scan_open_settings	פתיחת הגדרות האפליקציה
+tags_saved_in_file	התגים נשמרו בקובץ המקורי.
+tags_format_unsupported	אפשר לערוך תגים רק בקובצי .mmpt2. קודם המירו את הקובץ הזה.
+audio_mode_sleepy	שינה
+audio_mode_sleepy_info	להאזנה במיטה בלי להפריע לאף אחד: עוצמת הקול המרבית נשארת על 10% והרמות הנמוכות ביותר נשמעות רכות. חוסך סוללה.
+audio_mode_sports	ספורט
+audio_mode_sports_info	לריכוז בזמן תנועה: איכות טובה והשמעה יציבה. מוכן לביטול רעשים.
+anc_coming_soon	ביטול רעשים יגיע עם אוזניות חוטיות. עדיין לא זמין.
+anc	ביטול רעשים (ANC)
+folder_count#one	תיקייה אחת
+folder_count#two	%1$d תיקיות
+folder_count#other	%1$d תיקיות
+video_rotate	סיבוב המסך
+video_rewind_10	10 שניות אחורה
+video_forward_10	10 שניות קדימה
+video_mute	השתקה
+play_mode	מצב השמעה
+information	מידע
+video_scale_short_auto	אוטומטי
+video_scale_short_fit	מקורי
+video_scale_short_zoom	מילוי
+video_scale_short_fill	מתיחה
+repeat_off	חזרה כבויה
+hold_speed_banner	מהירות ההשמעה
+selection_add_to	הוספה אל
+selection_play_next	השמעה בהמשך
+selection_no_playlists	עדיין אין לכם רשימות. צרו אחת בכרטיסייה פלייליסטים.
+close	סגירה
+tags_edit_title	עריכת תגים
+video_edit_title	עריכת נתוני הסרטון
+tags_suggestion	נתוני שיר מוצעים
+tags_suggestion_name	שם: %1$s
+tags_suggestion_artist	אמן: %1$s
+tags_replace	החלפה
+tags_name	שם
+tags_artist_hint	הזינו את שם האמן
+tags_change	שינוי
+tags_path	נתיב הקובץ
+tags_duration	משך
+tags_size	גודל
+video_more_details	פרטים נוספים
+color_gold	זהב
+color_blue	כחול
+color_white	לבן
+color_coffee	קפה
+color_green	ירוק
+color_red	אדום
+color_purple	סגול
+color_pink	ורוד
+color_soft	אפור רך
+color_accent	כמו צבע ההדגשה
+theme_coffee	קפה
+theme_golden	זהב כהה
+custom_intro	שנו את הצבעים, הגדלים, התמונות והשם של Stone. השינויים נראים מיד.
+custom_accent	צבע הדגשה (קווים, בחירה, סמלים פעילים)
+custom_text_color	צבע הטקסט
+custom_icon_color	צבע הסמלים
+custom_font_size	גודל הגופן
+custom_icon_size	גודל הסמלים
+custom_background	תמונת רקע
+custom_avatar	תמונה אישית (רק בתוך Stone)
+custom_pick_image	בחירה מהגלריה
+custom_remove_image	הסרה
+custom_app_name	שם האפליקציה
+custom_app_name_hint	מוצג בתוך Stone ובקיצור הדרך.
+custom_shortcut	יצירת קיצור דרך עם השם והתמונה האלה
+custom_shortcut_hint	Android לא מאפשרת לאפליקציה לשנות את הסמל או השם שלה במגירת האפליקציות; קיצור הדרך יופיע במסך הבית עם התמונה והשם שבחרתם.
+custom_shortcut_unsupported	מפעיל האפליקציות שלכם לא תומך בקיצורי דרך מוצמדים.
+custom_reset	איפוס ההתאמה האישית
+audio_mode_custom	מותאם אישית
+audio_mode_custom_info	עוצמת הקול המרבית וההגבר שלכם (הגדרות › רמות שמע).
+audio_levels_title	רמות שמע
+audio_levels_intro	כווננו את עוצמת הקול המרבית ואת ההגבר לכל מצב. ההגבר מנמיך או מגביר את הצליל מעל עוצמת הקול של Android.
+audio_levels_battery	חיסכון בסוללה משתמש תמיד ב-100% של Android, בלי אפקטים.
+audio_levels_reset	איפוס הרמות
+layout_compact_action	הצגה כרשימה צפופה
+theme_ocean	אוקיינוס
+theme_forest	יער
+theme_wine	יין
+theme_violet	סיגלית
+theme_slate	צפחה
+api_copied	הועתק
+api_confirm_title	סוכן רוצה לבצע שינוי
+api_confirm_allow	אישור
+api_confirm_deny	דחייה
+color_orange	כתום
+color_teal	טורקיז
+color_custom	שלי
+custom_hue	גוון
+custom_saturation	רוויה
+custom_brightness	בהירות
+custom_color_hint	הזיזו את המחוונים או הקלידו צבע, למשל #3FA7FF.
+custom_launcher_icon	קמע וסמל במסך הבית
+custom_launcher_icon_hint	הקמע שבחרתם מוצג בתוך Stone וכסמל במסך הבית. חלק ממפעילי האפליקציות צריכים כמה שניות כדי לרענן אותו.
+sleep_timer_remaining	נותרו %1$s · עד %2$s
+sleep_add_minutes	‎+%1$d דק׳
+sleep_fade_out	הנמכה הדרגתית בסוף
+sleep_fade_out_hint	הצליל דועך בעדינות בחצי הדקה האחרונה.
+sleep_end_of_track	בסוף השיר הזה
+crossfade_seconds	%1$d שנ׳
+mascot_penguin	פינגווין
+mascot_panda	פנדה
+mascot_koala	קואלה
+mascot_otter	לוטרה
+feedback_header_hint	ספרו לנו על ההצעה, הרעיון או הבעיה שלכם כדי לעזור לשפר את האפליקציה.
+feedback_send_report	שליחת דוח
+feedback_send_suggestion	שליחת הצעה
+onboarding_choose_language	בחרו את השפה שלכם
+onboarding_start	מתחילים
+onboarding_permission_title	כדי להשמיע את המוזיקה והסרטונים שלכם
+onboarding_permission_hint	אפשרו ל-Stone לגשת למוזיקה ולסרטונים בטלפון הזה. החיפוש יתחיל מיד אחרי האישור, כדי שהכול יהיה מוכן כשתיכנסו.
+lyrics_auto_title	חיפוש אוטומטי
+lyrics_auto_searching	מחפש ב-lrclib.net…
+lyrics_auto_none	השיר הזה לא נמצא. נסו באינטרנט.
+lyrics_auto_offline	אין חיבור ל-lrclib.net. נסו באינטרנט.
+lyrics_auto_web	חיפוש באינטרנט
+lyrics_auto_synced	מסונכרן
+lyrics_auto_plain	טקסט
+lyrics_auto_match	התאמה: %1$d%%
+lyrics_browser_select_hint	הקישו על העתקה: Stone ימצא את המילים ויעביר אותן לעורך. אם לא ימצא, סמנו אותן בדף.
+custom_background_wallpaper	טפט
+custom_background_focus	מיקוד
+custom_background_opacity	אטימות: %1$d%%
+custom_background_hint	ככל שהאטימות גבוהה יותר, התמונה בולטת יותר אבל קשה יותר לקרוא את הטקסט. מיקוד מבהיר את המרכז ומכהה את הקצוות.
+lyrics_browser_failed	הדף לא נטען. בדקו את החיבור או בחרו מקור אחר למעלה.
+new_files_split	שירים: %1$d · סרטונים: %2$d
+notify_new_files_hint	מודיע כשסריקה מוצאת שירים או סרטונים חדשים.
+new_files_title#one	קובץ חדש אחד ב-Stone
+new_files_title#two	%1$d קבצים חדשים ב-Stone
+new_files_title#other	%1$d קבצים חדשים ב-Stone
+play_mode_all	חזרה על הכול
+play_mode_one	חזרה על שיר אחד
+play_mode_shuffle	השמעה אקראית של הכול
+playlist_no_songs_yet	אין עדיין שירים
+artwork_shape	צורת העטיפה
+artwork_round	צורה עגולה
+artwork_square	צורה מרובעת
+artwork_fullscreen	מסך מלא
+artwork_fullscreen_hint	העטיפה ממלאת את כל הנגן, מאחורי הפקדים
+genres	ז׳אנרים
+genre_unknown	ללא ז׳אנר
+genre_count#one	ז׳אנר אחד
+genre_count#two	%1$d ז׳אנרים
+genre_count#other	%1$d ז׳אנרים
+custom_font_style	סגנון הגופן
+custom_font_roman	רגיל
+custom_font_italic	נטוי
+widget_idle	הקישו כדי לפתוח את Stone
+widget_description	שליטה במוזיקה ממסך הבית
+recommendations_title	המלצות בשבילכם
+recommendations_empty	הוסיפו עוד מוזיקה כדי לקבל המלצות.
+lyrics_follow	מעקב אחר השיר
+lyrics_file_saved	המילים נשמרו גם בתוך הקובץ: הן עוברות עם השיר כשאתם שולחים אותו.
+lyrics_file_failed	המילים נשמרו ב-Stone, אבל לא בקובץ: %1$s
+lyrics_file_unsupported	המילים נשמרו ב-Stone. רק קובצי .mmpt2 יכולים לשמור מילים בתוך הקובץ.
+settings_section_audio	שמע
+settings_section_video	וידאו
+settings_section_notifications	התראות
+personalization_title	ערכת נושא והתאמה אישית
+notify_songs	שירים חדשים
+notify_videos	סרטונים חדשים
+notify_when	מתי להודיע
+notify_instant	מיד
+notify_scheduled	בסיכום יומי מתוזמן
+notify_time	שעת הסיכום
+reminder_time	שעת התזכורת
+music_reminders_hint	הזמנה יומית להאזין למוזיקה בשעה שתבחרו.
+reminder_title	הגיע הזמן למוזיקה שלכם
+reminder_text	הקישו כדי לפתוח את Stone ולהמשיך להאזין.
+notify_inexact	כדי לחסוך בסוללה, Android עשויה להציג התראות מתוזמנות כמה דקות לפני או אחרי.
+settings_output_and_alerts	יציאת שמע
+audio_levels_pick	בחרו מצב כדי לכוונן את הצליל.
+audio_levels_sleepy_hint	צליל רך
+audio_levels_balanced_hint	ליום-יום
+audio_levels_hifi_hint	יותר עוצמה
+audio_levels_custom_hint	בדרך שלכם
+audio_levels_active	פעיל
+audio_levels_independent	הגדרות נפרדות למצב הזה
+audio_levels_max	עוצמת קול מרבית
+audio_levels_gain	הגבר
+audio_levels_saved	השינויים נשמרים רק במצב הזה.
+tags_auto_title	מילוי אוטומטי
+tags_auto_searching	מחפש את השיר…
+tags_auto_none	השיר הזה לא נמצא.
+tags_auto_offline	אין חיבור לקטלוג. בדקו את האינטרנט.
+video_unlock	ביטול נעילה
+video_lock	נעילת המסך
+video_size	גודל
+video_background_play	השמעה ברקע
+video_night_mode	מצב לילה
+video_brightness	בהירות
+video_volume	עוצמת קול
+video_properties	מאפיינים
+video_duration	משך
+video_resolution	רזולוציה
+video_file_size	גודל הקובץ
+video_modified	שונה
+crash_last_title	הסגירה הבלתי צפויה האחרונה
+crash_last_hint	העתיקו או שתפו כדי שנוכל לתקן. נשמר רק בטלפון הזה.
+crash_copy	העתקה
+hub_link_permission	חיבור ל-Gateway Hub
+act_permission	פקודות בין אפליקציות המשפחה
+quick_tools	כלים מהירים
+mode_on	פועל
+mode_off	כבוי
+look_tab_appearance	מראה
+look_tab_player	נגן
+look_tab_identity	זהות
+artwork_spin	סיבוב בזמן השמעה
+look_preview	תצוגה מקדימה
+look_preview_song	שיר לדוגמה
+genre_sort_name	שם (א–ת)
+genre_sort_name_reverse	שם (ת–א)
+genre_sort_most	עם הכי הרבה שירים קודם
+genre_sort_least	עם הכי מעט שירים קודם
+hub_ipc_title	חיבור IPC עם Gateway Hub
+hub_ipc_intro	Stone לא פותח פורטים ואין לו קישור ציבורי: הכלים שלו זמינים רק ל-Arka (Gateway Hub) דרך ה-IPC המקורי של Android. Arka מחליט במה להשתמש בקול, בצ׳אט או דרך הגשר החיצוני שלו.
+hub_ipc_on	Arka יכול להשתמש בכלים של Stone
+hub_ipc_off	אף אחד מחוץ ל-Stone לא יכול להשתמש בכלים שלו
+hub_ipc_secure	החתימה אומתה · ערוץ IPC מאומת
+hub_ipc_secure_hint	רק החבילה הרשמית של Arka עם החתימה שלכם. כל בקשה חתומה (HMAC-SHA256 לכל הפעלה). 0 פורטים פתוחים.
+hub_ipc_go	מעבר ל-Hub
+hub_ipc_activity	פעילות אחרונה
+hub_ipc_none	Arka עוד לא הפעיל שום דבר.
+hub_ipc_denied	נדחה
+hub_ipc_no_arka	התקינו את Arka (Gateway Hub) כדי לחבר את Stone.
+hub_ipc_status_on	מחובר דרך IPC
+hub_ipc_status_off	מושבת
+motor_folder	תיקיית יעד
+conv_menu	ממיר
+conv_hint	המירו מוזיקה ל-.mmpt2 ווידאו ל-.mmpt5, הפורמטים של Stone עצמו: רק אותם הוא משמיע. בחרו תיקיית מקור ותיקיית יעד; הקבצים המקוריים לא משתנים.
+conv_formats	מקבל MP3, M4A, AAC, FLAC, OGG ו-WAV (ל-.mmpt2) ווידאו MP4, MOV, M4V ו-3GP (ל-.mmpt5, עם קודק וידאו של Stone; כל סרטון לוקח כמה דקות).
+conv_source	תיקיית מקור
+conv_destination	תיקיית יעד
+conv_no_folder	לא נבחרה
+conv_pick	בחירת תיקייה
+conv_change	שינוי
+conv_start	התחלת ההמרה
+conv_stop	עצירה
+conv_slow	המרה רגועה
+conv_slow_hint	שיר אחד בכל פעם עם הפסקות: הטלפון לא מתחמם ואפליקציות אחרות נשארות חלקות. לוקח יותר זמן.
+conv_same_folder	המקור והיעד לא יכולים להיות אותה תיקייה.
+conv_progress	ממיר %1$d מתוך %2$d: %3$s
+conv_done	הסתיים: %1$d הומרו, %2$d כבר היו, %3$d עם שגיאה.
+conv_completed#one	שיר אחד שכבר הומר קיבל עטיפה ותגים מהמקור.
+conv_completed#two	%1$d שירים שכבר הומרו קיבלו עטיפה ותגים מהמקור.
+conv_completed#other	%1$d שירים שכבר הומרו קיבלו עטיפה ותגים מהמקור.
+conv_stopped	נעצר: %1$d הומרו, %2$d כבר היו, %3$d עם שגיאה. אפשר להמשיך את השאר.
+conv_empty	בתיקיית המקור אין שמע או וידאו בפורמט נתמך.
+conv_no_engine	המנוע של Stone לא זמין בטלפון הזה.
+conv_no_access	Stone לא יכול לקרוא את תיקיית המקור או לכתוב לתיקיית היעד.
+new_music_channel	מוזיקה חדשה להמרה
+new_music_text	להמיר ל-.mmpt2 / .mmpt5? רק המוזיקה הזאת תומר, לא כל התיקייה.
+new_music_convert	המרה
+new_music_busy	הממיר כבר פועל. אפשר לראות בהגדרות › ממיר.
+new_music_title#one	שיר חדש אחד לא הומר
+new_music_title#two	%1$d שירים חדשים לא הומרו
+new_music_title#other	%1$d שירים חדשים לא הומרו
+new_music_converting#one	ממיר קובץ חדש אחד…
+new_music_converting#two	ממיר %1$d קבצים חדשים…
+new_music_converting#other	ממיר %1$d קבצים חדשים…
+color_palette	פלטה
+sort_language	שפה
+tags_language_hint	לדוגמה: heb,‏ eng, עברית
+playlist_edit	עריכה
+playlist_change_image	שינוי התמונה
+add_songs	הוספת שירים
+add_action	הוספה
+delete_playlist	מחיקת הפלייליסט
+delete_playlist_message	הרשימה נמחקת; השירים נשארים בספרייה שלכם.
+sort_added	סדר ההוספה
+rename	שינוי שם
+playlist_remove_selected	הסרה (%1$d)
+state_error_title	משהו השתבש
+state_error_message	לא ניתן היה להשלים. אפשר לחזור או לנסות שוב.
+state_retry	ניסיון חוזר
+state_back	חזרה
+state_offline	אין חיבור. מה שדורש אינטרנט יתבצע כשהחיבור יחזור.
+state_loading	בטעינה
+state_songs_message	בחרו את התיקייה שבה אתם שומרים מוזיקה ו־Stone יציג אותה כאן.
+state_songs_action	בחירת תיקייה עם מוזיקה
+state_videos_message	בחרו את התיקייה שבה אתם שומרים סרטונים והם יופיעו כאן.
+state_videos_action	בחירת תיקייה עם סרטונים
+state_search_message	נסו מילים אחרות או נקו את החיפוש.
+state_smart_empty_title	עדיין אין כאן שירים
+state_favorites_message	הקישו על הלב של שיר והוא יופיע כאן.
+state_recent_message	השירים שאתם מאזינים להם יופיעו כאן.
+state_most_message	האזינו למוזיקה וכאן תראו מה מתנגן הכי הרבה.
+state_lyrics_message	שירים עם מילים שמורות יופיעו כאן.
+state_picker_empty_title	לא נשארו שירים להוספה
+state_picker_empty_message	כל השירים שלכם כבר ברשימת ההשמעה הזו.
+state_playlist_name_required	כתבו שם לרשימת ההשמעה.
+state_video_date_invalid	השתמשו ב־YYYY, ‏YYYY-MM או YYYY-MM-DD עם תאריך שקיים.
+state_hex_invalid	השתמשו בפורמט ‎#RRGGBB, לדוגמה ‎#C5A65C.
+state_cover_download_failed	לא ניתן היה להוריד את העטיפה. בדקו את האינטרנט או בחרו אחת מהגלריה.

@@ -1,0 +1,608 @@
+home	ໜ້າຫຼັກ
+choose_song_to_play	ເລືອກເພງເພື່ອຫຼິ້ນ
+open_player	ເປີດເຄື່ອງຫຼິ້ນ
+open_video	ເປີດວິດີໂອ
+playback_channel	ການຫຼິ້ນ
+choose_folder	ເພີ່ມໂຟນເດີ
+search	ຊອກຫາເພງ, ສິລະປິນ, ອັນລະບັ້ມ…
+songs	ເພງ
+folders	ໂຟນເດີ
+artists	ສິລະປິນ
+albums	ອັນລະບັ້ມ
+no_results	ບໍ່ພົບເພງ.
+scan_failed	ບໍ່ສາມາດອັບເດດຄັງເພງໄດ້. ຄັງເພງເກົ່າຍັງປອດໄພ; ລອງໃໝ່ພາຍຫຼັງ.
+scan_folder_unreadable	ບໍ່ສາມາດອ່ານ %1$s ໄດ້. ແຕະທີ່ນີ້ເພື່ອເລືອກໃໝ່; ຄັງເພງສ່ວນທີ່ເຫຼືອອັບເດດແລ້ວ.
+playback_failed	ບໍ່ສາມາດຫຼິ້ນເພງນີ້ໄດ້. ກວດສອບໄຟລ໌ ແລະ ການອະນຸຍາດໂຟນເດີຂອງມັນ.
+playback_connect_failed	ບໍ່ສາມາດເຊື່ອມຕໍ່ກັບເຄື່ອງຫຼິ້ນໄດ້. ເປີດ Stone ໃໝ່.
+play	ຫຼິ້ນ
+pause	ຢຸດຊົ່ວຄາວ
+next	ຖັດໄປ
+previous	ກ່ອນໜ້າ
+back	ກັບຄືນ
+shuffle	ສຸ່ມ
+repeat	ຫຼິ້ນຊ້ຳ
+volume	ສຽງ
+queue	ຄິວ
+now_playing	ກຳລັງຫຼິ້ນ
+seek	ຕຳແໜ່ງການຫຼິ້ນ
+search_toggle	ຊອກຫາ
+clear_search	ລຶບການຊອກຫາ
+no_songs	ຍັງບໍ່ມີເພງ
+videos	ວິດີໂອ
+video_count#other	%1$d ວິດີໂອ
+audio_only	ສຽງເທົ່ານັ້ນ
+video_folders	ໂຟນເດີວິດີໂອ
+video_layout_grid	ສະແດງເປັນຕາລາງ
+video_layout_list	ສະແດງເປັນລາຍການ
+playlists	ລາຍການເພງ
+sort	ຈັດລຽງ
+settings	ການຕັ້ງຄ່າ
+sort_title	ຊື່ (A–Z)
+sort_duration	ໄລຍະເວລາ
+sort_size	ຂະໜາດ
+sort_most_played	ຟັງຫຼາຍທີ່ສຸດ
+sort_lyrics	ເນື້ອເພງ
+ascending	ນ້ອຍຫາໃຫຍ່
+descending	ໃຫຍ່ຫານ້ອຍ
+song_count#other	%1$d ເພງ
+tap_to_play	ແຕະເພື່ອຫຼິ້ນ
+player_now	ກຳລັງຫຼິ້ນ
+close_player	ປິດເຄື່ອງຫຼິ້ນ
+favorite	ລາຍການທີ່ມັກ
+more_options	ຄຳສັ່ງເພີ່ມເຕີມ
+equalizer	ອີຄວໍໄລເຊີ
+analyze_audio	ວິເຄາະສຽງ
+compare_original	ປຽບທຽບກັບຕົ້ນສະບັບ
+lyrics	ເນື້ອເພງ
+lyrics_badge	ເນື້ອເພງ
+lyrics_add	ເພີ່ມເນື້ອເພງ
+lyrics_edit	ແກ້ໄຂເນື້ອເພງ
+lyrics_paste	ວາງ
+save	ບັນທຶກ
+lyrics_placeholder	ວາງເນື້ອເພງ ຫຼື ເນື້ອຫາ LRC…
+no_lyrics	ບໍ່ມີເນື້ອເພງ
+search_lyrics	ຊອກຫາເນື້ອເພງ
+lyrics_browser_title	ຊອກຫາເນື້ອເພງ
+lyrics_browser_copy	ສຳເນົາ
+lyrics_select_to_copy	ເລືອກຂໍ້ຄວາມກ່ອນ.
+go_to_current_song	ໄປຫາເພງປັດຈຸບັນ
+clear_queue	ລຶບຄິວ
+clear_queue_title	ລຶບຄິວການຫຼິ້ນ
+clear_queue_message	ລຶບຄິວການຫຼິ້ນປັດຈຸບັນບໍ?
+hold_to_reorder	ກົດຄ້າງເພື່ອປ່ຽນລຳດັບ
+repeat_one	ຫຼິ້ນຊ້ຳໜຶ່ງເພງ
+repeat_all	ຫຼິ້ນຊ້ຳທັງໝົດ
+tag_editor	ແກ້ໄຂແທັກ
+cover	ໜ້າປົກ
+add_to_playlist	ເພີ່ມໃສ່ລາຍການເພງ
+share	ແບ່ງປັນ
+speed	ຄວາມໄວ
+set_ringtone	ຕັ້ງເປັນສຽງໂທເຂົ້າ
+sleep_timer	ໂມງນອນ
+sleep_timer_active	ໂມງນອນເປີດຢູ່
+delete	ລຶບ
+manage	ຈັດການ
+delete_album	ລຶບອັນລະບັ້ມ
+select_all	ເລືອກທັງໝົດ
+selected_count#other	ເລືອກແລ້ວ %1$d
+delete_selected_message#other	ລຶບ %1$d ເພງທີ່ເລືອກບໍ?
+video_scale	ຂະໜາດ
+default_value	ຄ່າເລີ່ມຕົ້ນ
+off	ປິດ
+minutes_later#other	ໃນ %1$d ນາທີ
+finish_current_track	ຈົບເພງສຸດທ້າຍ
+custom_sleep_time	ເວລາອື່ນ
+hours	ຊມ
+minutes_short	ນທ
+set_sleep_timer	ຕັ້ງໂມງນອນ
+custom	ກຳນົດເອງ
+set_custom	ຕັ້ງ
+artist	ສິລະປິນ
+album	ອັນລະບັ້ມ
+genre	ປະເພດ
+ringtone_start	ເລີ່ມທ່ອນ: %1$s
+ringtone_ready	ຕັ້ງສຽງໂທເຂົ້າແລ້ວ
+ringtone_failed	ບໍ່ສາມາດຕັ້ງສຽງໂທເຂົ້າໄດ້
+allow_and_continue	ອະນຸຍາດ ແລະ ສືບຕໍ່
+delete_song_title	ລຶບເພງບໍ?
+delete_song_message	ເພງຈະຖືກຍ້າຍໄປ «ລຶບຫຼ້າສຸດ». ໄຟລ໌ຈະບໍ່ຖືກລຶບດຽວນີ້.
+cancel	ຍົກເລີກ
+eq_normal	ປົກກະຕິ
+eq_bass	ເພີ່ມສຽງເບສ
+eq_voice	ເພີ່ມສຽງຮ້ອງ
+eq_treble	ເພີ່ມສຽງແຫຼມ
+eq_pop	ປັອບ
+eq_custom	ກຳນົດເອງ
+eq_by_genre	ຕາມປະເພດ
+eq_by_genre_hint	ເມື່ອປ່ຽນເພງ ຈະໃຊ້ການຕັ້ງຄ່າຕາມປະເພດຂອງເພງ (ອີເລັກໂທຣນິກ, ຣັອກ, ລາຕິນ…). ຖ້າບໍ່ມີປະເພດ ຈະໃຊ້ການຕັ້ງຄ່າຂອງທ່ານ.
+eq_hiphop	ຮິບຮັອບ
+eq_rock	ຣັອກ
+eq_electronic	ອີເລັກໂທຣນິກ
+eq_heavy_metal	ເຮວີເມທັລ
+eq_folk	ພື້ນເມືອງ
+eq_dance	ແດນ
+eq_jazz	ແຈສ
+eq_classical	ຄລາສສິກ
+eq_latin	ລາຕິນ
+favorite_songs	ເພງທີ່ມັກ
+recently_played	ຟັງຫຼ້າສຸດ
+most_played	ຟັງຫຼາຍທີ່ສຸດ
+with_lyrics	ມີເນື້ອເພງ
+new_playlist	ລາຍການເພງໃໝ່
+playlist_name	ຊື່ລາຍການເພງ
+create	ສ້າງ
+add_to_playlist_title	ເພີ່ມໃສ່ລາຍການເພງ
+no_playlists	ສ້າງລາຍການເພງກ່ອນ
+recently_deleted	ລຶບຫຼ້າສຸດ
+restore	ກູ້ຄືນ
+recently_deleted_hint	ກູ້ຄືນ ຫຼື ລຶບຖາວອນອອກຈາກອຸປະກອນ.
+trash_empty	ຖັງຂີ້ເຫຍື້ອຫວ່າງເປົ່າ.
+empty_trash	ລ້າງຖັງ
+delete_forever	ລຶບຖາວອນ
+delete_forever_title	ລຶບຖາວອນບໍ?
+delete_forever_message#other	ໄຟລ໌ຂອງ %1$d ເພງຈະຖືກລຶບອອກຈາກອຸປະກອນ. ບໍ່ສາມາດຍົກເລີກໄດ້.
+delete_forever_failed#other	ບໍ່ສາມາດລຶບ %1$d ໄຟລ໌ໄດ້. ກວດສອບການອະນຸຍາດໂຟນເດີ.
+video_media	ວິດີໂອ
+no_videos	ຍັງບໍ່ມີວິດີໂອ
+choose_video_folder	ເລືອກໂຟນເດີວິດີໂອ
+hardware_acceleration	ການເລັ່ງດ້ວຍຮາດແວ
+hardware_acceleration_intro	ການໃຊ້ງານຂຶ້ນກັບອຸປະກອນ, ຊ່ອງສຽງອອກ ແລະ ຮູບແບບໄຟລ໌.
+accel_automatic	ອັດຕະໂນມັດ
+accel_disabled	ປິດໃຊ້ງານ
+accel_decoding	ເລັ່ງການຖອດລະຫັດ
+accel_full	ເລັ່ງເຕັມທີ່
+accel_adaptive	ປະຢັດແບັດເຕີຣີສູງສຸດ
+accel_automatic_info	Android ເລືອກເສັ້ນທາງທີ່ເໝາະສົມ.
+accel_disabled_info	ບໍ່ຂໍການເລັ່ງເພີ່ມເຕີມ.
+accel_decoding_info	ໃຫ້ຄວາມສຳຄັນກັບການຖອດລະຫັດດ້ວຍຮາດແວເມື່ອເປັນໄປໄດ້.
+accel_full_info	ໃຫ້ຄວາມສຳຄັນກັບ offload ສຽງ ຖ້າຮາດແວຮອງຮັບ.
+accel_adaptive_info	ຫຼຸດວຽກຕໍ່ເນື່ອງ: ປ່ອຍໂປຣເຊັດເຊີເມື່ອຊ່ອງສຽງອອກອະນຸຍາດ ແລະ ຮັກສາເສັ້ນທາງສຳຮອງທີ່ປອດໄພ.
+hardware_acceleration_note	ການເລັ່ງການຖອດລະຫັດ ແລະ offload ສຽງບໍ່ແມ່ນອັນດຽວກັນ. Android ອາດກັບໄປໃຊ້ເສັ້ນທາງປົກກະຕິ.
+settings_theme	ທີມ
+immersive_screen	ເຕັມຈໍ
+immersive_screen_hint	ເຊື່ອງແຖບລະບົບທົ່ວແອັບ: ໜ້າຫຼັກ, ຄັງເພງ, ເຄື່ອງຫຼິ້ນ, ວິດີໂອ, ລາຍການເພງ ແລະ ການຕັ້ງຄ່າ. Android ອາດສະແດງມັນຊົ່ວຄາວດ້ວຍທ່າທາງ.
+settings_language	ພາສາ
+settings_playback	ການຕັ້ງຄ່າການຫຼິ້ນ
+video_settings	ວິດີໂອ
+video_settings_hint	ເປີດວິດີໂອແນວນອນເຕັມຈໍ ແລະ ເຕີມເຕັມໂດຍບໍ່ບິດເບືອນ. ປ່ຽນການຕັດໄດ້ໃນການຄວບຄຸມຂອງເຄື່ອງຫຼິ້ນ.
+video_controls	ການຄວບຄຸມວິດີໂອ
+video_controls_hint	ເລືອກ ແລະ ຈັດລຽງໄອຄອນທີ່ຢູ່ລຸ່ມຕົວຢ່າງ ແລະ ເຄື່ອງຫຼິ້ນວິດີໂອ.
+video_preview_empty	ຕົວຢ່າງວິດີໂອ
+video_preview_empty_hint	ເລືອກວິດີໂອກ່ອນ. Stone ຈະເກັບວິດີໂອທີ່ຫຼິ້ນຫຼ້າສຸດໄວ້ທີ່ນີ້.
+move_up	ຍ້າຍຂຶ້ນ
+move_down	ຍ້າຍລົງ
+video_scale_auto	ອັດຕະໂນມັດ (ZOOM ຖ້າແນວນອນ, FIT ຖ້າແນວຕັ້ງ)
+video_scale_fit	ພໍດີ (FIT, ບໍ່ຕັດ)
+video_scale_zoom	ເຕີມເຕັມ (ZOOM, ຮັກສາສັດສ່ວນ)
+video_scale_fill	ຢືດ (FILL, ອາດບິດເບືອນ)
+video_scale_toggle	ປ່ຽນການຕັດ
+settings_search_hint	ຊອກຫາການຕັ້ງຄ່າ…
+settings_no_results	ບໍ່ມີການຕັ້ງຄ່າສຳລັບການຊອກຫານີ້.
+settings_section_library	ຄັງເພງ
+settings_section_system	ລະບົບ
+settings_section_appearance	ປັບແຕ່ງ
+settings_section_about	ຊ່ວຍເຫຼືອ ແລະ ກ່ຽວກັບ Stone
+playback_section_mode	ໂໝດ ແລະ ຄຸນນະພາບ
+playback_section_behavior	ພຶດຕິກຳ
+audio_mode	ໂໝດການຫຼິ້ນ
+system_diagnostics	ການວິນິດໄສລະບົບຂັ້ນສູງ
+system_diagnostics_hint	ສະຖານະຂອງ Stone, ໜ່ວຍຄວາມຈຳ, CPU, ສຽງ, ແບັດເຕີຣີ ແລະ ອຸນຫະພູມ — ເມື່ອທ່ານຕ້ອງການ.
+diagnostics_system_status	ສະຖານະລະບົບ
+diagnostics_device	ອຸປະກອນ
+diagnostics_device_model	ລຸ້ນ
+diagnostics_api_level	ລະດັບ API
+audio_diagnostics_intro	ຂໍ້ມູນນີ້ອ່ານສະເພາະເມື່ອເປີດໜ້ານີ້ເທົ່ານັ້ນ. Stone ບໍ່ຕິດຕາມຫຍັງຢູ່ເບື້ອງຫຼັງ.
+refresh_metrics	ອັບເດດຂໍ້ມູນ
+device_ram_used	RAM ທີ່ໃຊ້ໃນອຸປະກອນ
+ram_available	RAM ທີ່ວ່າງ
+process_heap	ໜ່ວຍຄວາມຈຳຂອງ Stone
+battery_level	ແບັດເຕີຣີ
+diagnostics_running	ກຳລັງວິເຄາະ…
+start_diagnostics	ເລີ່ມການວິນິດໄສ
+diagnostics_summary	ສະຫຼຸບ
+device_memory	ໜ່ວຍຄວາມຈຳອຸປະກອນ
+diagnostics_audio	ສຽງ
+audio_ab_title	ການທົດສອບສຽງ A/B (ສຳລັບການວິນິດໄສເທົ່ານັ້ນ)
+audio_ab_hint	A ຮັກສາພຶດຕິກຳປັດຈຸບັນ. B ຂ້າມ LoudnessEnhancer ໂດຍບໍ່ປ່ຽນສຽງຂອງ Android ຫຼື Stone.
+audio_ab_mode_a	ໂໝດ A: ພຶດຕິກຳປັດຈຸບັນ
+audio_ab_mode_b	ໂໝດ B: ບໍ່ມີ LoudnessEnhancer
+audio_ab_mark_loud	ໝາຍວ່າດັງຂຶ້ນ
+audio_ab_mark_normal	ໝາຍວ່າເທົ່າກັນ
+diagnostics_energy	ພະລັງງານ
+diagnostics_advanced	ການວິນິດໄສຂັ້ນສູງ
+diagnostic_status	ສະຖານະ
+cpu_stone	CPU ຂອງ Stone
+cpu_threads	ເທຣດທີ່ເຮັດວຽກ
+pss_total	PSS ທັງໝົດ
+pss_native	PSS ເນທີຟ
+pss_dalvik	PSS ທີ່ຈັດການ
+native_heap	heap ເນທີຟ
+audio_route	ເສັ້ນທາງສຽງ
+audio_errors	ຂໍ້ຜິດພາດການຫຼິ້ນ
+audio_latency	ຄວາມໜ່ວງ
+battery_temperature	ອຸນຫະພູມແບັດເຕີຣີ
+charging_state	ການສາກ
+charging	ກຳລັງສາກ
+not_charging	ບໍ່ໄດ້ສາກ
+thermal_status	ສະຖານະຄວາມຮ້ອນ
+low_memory	ໜ່ວຍຄວາມຈຳຕ່ຳ
+low_memory_threshold	ເກນໜ່ວຍຄວາມຈຳຕ່ຳ
+session_samples	ຕົວຢ່າງໃນເຊດຊັນ
+not_available	ບໍ່ມີ
+stone_consumption	ການໃຊ້ຂອງ Stone
+stone_consumption_hint	ຂໍ້ມູນສະເພາະຂະບວນການຂອງ Stone; ບໍ່ແມ່ນການໃຊ້ທັງໝົດຂອງໂທລະສັບ.
+diagnostics_limitations	ຄວາມໜ່ວງຕົວຈິງ, ການໃຊ້ທີ່ແນ່ນອນເປັນ mAh ແລະ ລາຍລະອຽດບາງຢ່າງຂອງອຸປະກອນບໍ່ມີໃຫ້ຜ່ານ API ສາທາລະນະຂອງ Android. ຈຶ່ງບໍ່ສະແດງເປັນການວັດແທກຈິງ.
+export_diagnostics	ແບ່ງປັນລາຍງານ JSON
+audio_mode_intro	ເລືອກວິທີທີ່ທ່ານຕ້ອງການຟັງເພງ.
+audio_mode_battery	ປະຢັດແບັດເຕີຣີ
+audio_mode_balanced	ສົມດຸນ
+audio_mode_hifi	ໂຮງໜັງ
+audio_mode_battery_info	ປິດເອັບເຟັກສຽງ ແລະ ຫຼຸດພາລະ CPU ໃນຂະນະໃຊ້ງານ ເພື່ອໃຫ້ແບັດເຕີຣີໃຊ້ໄດ້ດົນຂຶ້ນ.
+audio_mode_balanced_info	ສົມດຸນລະຫວ່າງການໃຊ້ພະລັງງານ, ຄວາມສະຖຽນ ແລະ ຄຸນນະພາບ.
+audio_mode_hifi_info	ໃຫ້ຄວາມສຳຄັນກັບຄຸນນະພາບ ແລະ ການເລັ່ງເຕັມທີ່ ຖ້າອຸປະກອນອະນຸຍາດ.
+quick_action_activated	ເປີດ %1$s ແລ້ວ
+about_stone	ກ່ຽວກັບ Stone
+feedback_title	ຄຳຕິຊົມ ແລະ ຄຳແນະນຳ
+feedback_report_bug	ລາຍງານຂໍ້ຜິດພາດ
+feedback_suggest_feature	ແນະນຳຄຸນສົມບັດ
+feedback_send_opinion	ສົ່ງຄວາມຄິດເຫັນ
+feedback_category	ໝວດໝູ່
+feedback_add_attachment	ແນບພາບໜ້າຈໍ
+feedback_remove_attachment	ລຶບໄຟລ໌ແນບ
+feedback_include_technical	ລວມເວີຊັນ, Android ແລະ ໜ້າຈໍປັດຈຸບັນ (ບໍ່ບັງຄັບ)
+feedback_review_before_share	ບໍ່ມີຫຍັງຖືກສົ່ງອັດຕະໂນມັດ. ທ່ານເລືອກແອັບທີ່ຈະໃຊ້ສົ່ງເອງ.
+feedback_share_title	ແບ່ງປັນລາຍງານ Stone
+feedback_subject	ລາຍງານ Stone
+feedback_no_share_app	ບໍ່ມີແອັບສຳລັບແບ່ງປັນລາຍງານ.
+feedback_type_line	ປະເພດ: %1$s
+feedback_category_line	ໝວດໝູ່: %1$s
+feedback_technical_header	ຂໍ້ມູນເຕັກນິກທີ່ອະນຸຍາດ
+feedback_app_version	ເວີຊັນ Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	ໜ້າຈໍ: %1$s
+feedback_shake_title	ສັ່ນເພື່ອລາຍງານ
+feedback_shake_hint	ເປີດແບບຟອມເມື່ອທ່ານສັ່ນໂທລະສັບໂດຍເຈດຕະນາ.
+feedback_lyrics	ເນື້ອເພງ
+feedback_ads	ໂຄສະນາ
+feedback_missing_file	ບໍ່ພົບໄຟລ໌
+feedback_unplayable	ໄຟລ໌ຫຼິ້ນບໍ່ໄດ້
+feedback_stops	ເພງຢຸດເອງ
+feedback_slow	ແອັບຊ້າ
+feedback_other	ອື່ນໆ
+feedback_details	ລາຍລະອຽດ *
+feedback_details_hint	ອະທິບາຍຄວາມຄິດເຫັນ, ແນວຄິດ ຫຼື ບັນຫາຂອງທ່ານ…
+feedback_attachments	ພາບໜ້າຈໍ ຫຼື ວິດີໂອ (ບໍ່ບັງຄັບ)
+music_reminders	ການແຈ້ງເຕືອນຟັງເພງ
+version_label	ເວີຊັນ %1$s
+rate_stone	ໃຫ້ຄະແນນພວກເຮົາ
+privacy_policy	ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ
+terms_service	ເງື່ອນໄຂການບໍລິການ
+open_source_licenses	ໃບອະນຸຍາດໂອເພນຊອດ
+theme_dark	ກຣາໄຟທ໌
+theme_gray	ສີເທົາ
+theme_midnight	ທ່ຽງຄືນ
+theme_amoled	ດຳ AMOLED
+theme_light	ສະຫວ່າງ
+play_with_others	ຫຼິ້ນພ້ອມແອັບອື່ນ
+play_with_others_hint	ໃຫ້ສຽງຂອງ Stone ປະສົມກັບແອັບອື່ນ.
+gapless	ຫຼິ້ນບໍ່ມີຊ່ອງວ່າງ
+gapless_hint	ຕໍ່ເພງເຂົ້າກັນໂດຍບໍ່ມີຄວາມງຽບລະຫວ່າງກາງ ແລະ ຂ້າມຄວາມງຽບທີ່ບັນທຶກໄວ້ຕອນເລີ່ມ ແລະ ຕອນຈົບຂອງແຕ່ລະໄຟລ໌.
+crossfade	ການປ່ຽນແບບນຸ່ມນວນ
+crossfade_hint	ຫຼຸດສຽງຕອນທ້າຍຂອງແຕ່ລະເພງ ໃນຂະນະທີ່ເພງຕໍ່ໄປເລີ່ມ.
+notify_new_files	ແຈ້ງເຕືອນໄຟລ໌ໃໝ່
+audio_output_intro	ເບິ່ງວ່າ Android ກຳລັງໃຊ້ຊ່ອງສຽງອອກໃດ. ການເລືອກຂັ້ນສູງຂຶ້ນກັບລະບົບ ແລະ ອຸປະກອນທີ່ເຊື່ອມຕໍ່.
+audio_output_current	ຊ່ອງສຽງອອກປັດຈຸບັນ
+audio_output_open_settings	ເປີດການຕັ້ງຄ່າສຽງຂອງລະບົບ
+restore_defaults	ກູ້ຄືນຄ່າເລີ່ມຕົ້ນ
+playlist_cover_title	ໜ້າປົກລາຍການເພງ
+playlist_cover_message	ເລືອກໜ້າປົກຂອງທ່ານ ຫຼື ກັບໄປໃຊ້ໂມເຊອິກໜ້າປົກອັດຕະໂນມັດ.
+choose_cover	ເລືອກໜ້າປົກ
+restore_automatic_cover	ກູ້ຄືນແບບອັດຕະໂນມັດ
+playing	ກຳລັງຫຼິ້ນ
+empty_playlist	ລາຍການເພງຫວ່າງ
+video_metadata_description	ຄຳອະທິບາຍ ຫຼື ຄຳເຫັນ
+video_metadata_author	ຜູ້ຂຽນ ຫຼື ຜູ້ສ້າງ
+video_metadata_date	ວັນທີ
+video_metadata_genre	ປະເພດ
+video_metadata_frame	ໃຊ້ເຟຣມປັດຈຸບັນ
+video_metadata_internal_status	ໃນວິດີໂອ .mmpt5 ການປ່ຽນແປງຈະຖືກບັນທຶກໃນ Stone ໂດຍບໍ່ຂຽນທັບໄຟລ໌.
+video_metadata_saved_native	ຂຽນເມຕາດາຕາລົງໄຟລ໌ ແລະ ບັນທຶກໃນ Stone ແລ້ວ.
+video_metadata_saved_internal	ບັນທຶກເມຕາດາຕາໃນ Stone ແລ້ວ; ໄຟລ໌ຕົ້ນສະບັບບໍ່ຖືກປ່ຽນ.
+video_metadata_native_failed	ບໍ່ສາມາດປ່ຽນໄຟລ໌ໄດ້. ການປ່ຽນແປງຖືກບັນທຶກໃນ Stone.
+video_metadata_keywords	ແທັກ (ຄຳສຳຄັນ)
+video_metadata_keywords_hint	ຄອນເສີດ, ສົດ, 2024
+video_metadata_date_hint	2024 ຫຼື 2024-05-31
+video_metadata_remove_cover	ລຶບຮູບຫຍໍ້
+video_metadata_image_failed	ບໍ່ສາມາດບັນທຶກຮູບໄດ້
+video_metadata_save_failed	ບໍ່ສາມາດບັນທຶກເມຕາດາຕາໄດ້
+device_scan	ສະແກນທັງອຸປະກອນ
+device_scan_subtitle	ຊອກຫາໄຟລ໌ .mmpt2 ແລະ .mmpt5 ຂອງທ່ານໃນດັດຊະນີ Android. ຖ້າບໍ່ພົບ, ເລືອກໂຟນເດີຂອງມັນ.
+device_scan_hint	Stone ໃຊ້ດັດຊະນີສື່ຂອງ Android: ໄວ ແລະ ບໍ່ຕ້ອງເປີດແຕ່ລະໄຟລ໌. ໂຟນເດີທີ່ເລືອກເອງກໍໃຊ້ໄດ້ເຊັ່ນກັນ.
+auto_rescan	ສະແກນອັດຕະໂນມັດ
+auto_rescan_subtitle	ອັບເດດຄັງເພງເມື່ອເປີດ Stone (ສູງສຸດທຸກ 15 ນາທີ).
+device_scan_granted	ອະນຸຍາດແລ້ວ: ກຳລັງສະແກນທັງອຸປະກອນ.
+device_scan_missing	ບໍ່ມີການອະນຸຍາດສຳລັບເພງ ແລະ ວິດີໂອ.
+device_scan_grant	ອະນຸຍາດການເຂົ້າເຖິງ
+device_scan_open_settings	ເປີດການຕັ້ງຄ່າແອັບ
+tags_saved_in_file	ບັນທຶກແທັກລົງໃນໄຟລ໌ຕົ້ນສະບັບແລ້ວ.
+tags_format_unsupported	ແກ້ໄຂແທັກໄດ້ສະເພາະໄຟລ໌ .mmpt2 ເທົ່ານັ້ນ. ແປງໄຟລ໌ນີ້ກ່ອນ.
+audio_mode_sleepy	ນອນ
+audio_mode_sleepy_info	ສຳລັບຟັງເທິງຕຽງໂດຍບໍ່ລົບກວນ: ສຽງສູງສຸດຢູ່ທີ່ 10 % ແລະ ລະດັບຕ່ຳຫຼາຍໄດ້ຍິນນຸ່ມນວນ. ປະຢັດແບັດເຕີຣີ.
+audio_mode_sports	ກິລາ
+audio_mode_sports_info	ສຸມໃສ່ການເຄື່ອນໄຫວ: ຄຸນນະພາບດີ ແລະ ການຫຼິ້ນທີ່ໝັ້ນຄົງ. ພ້ອມສຳລັບການຕັດສຽງລົບກວນ.
+anc_coming_soon	ການຕັດສຽງລົບກວນຈະມາພ້ອມຫູຟັງແບບມີສາຍ. ຍັງບໍ່ທັນມີ.
+anc	ການຕັດສຽງລົບກວນ (ANC)
+folder_count#other	%1$d ໂຟນເດີ
+video_rotate	ໝຸນໜ້າຈໍ
+video_rewind_10	ຖອຍຫຼັງ 10 ວິ
+video_forward_10	ໄປໜ້າ 10 ວິ
+video_mute	ປິດສຽງ
+play_mode	ໂໝດການຫຼິ້ນ
+information	ຂໍ້ມູນ
+video_scale_short_auto	ອັດຕະໂນມັດ
+video_scale_short_fit	ຕົ້ນສະບັບ
+video_scale_short_zoom	ເຕີມເຕັມ
+video_scale_short_fill	ຢືດ
+repeat_off	ປິດການຫຼິ້ນຊ້ຳ
+hold_speed_banner	ຄວາມໄວການຫຼິ້ນ
+selection_add_to	ເພີ່ມໃສ່…
+selection_play_next	ຫຼິ້ນຕໍ່ໄປ
+selection_no_playlists	ຍັງບໍ່ມີລາຍການເພງ. ສ້າງໜຶ່ງລາຍການໃນແຖບລາຍການເພງ.
+close	ປິດ
+tags_edit_title	ແກ້ໄຂແທັກ
+video_edit_title	ແກ້ໄຂຂໍ້ມູນວິດີໂອ
+tags_suggestion	ຂໍ້ມູນເພງທີ່ແນະນຳ
+tags_suggestion_name	ຊື່: %1$s
+tags_suggestion_artist	ສິລະປິນ: %1$s
+tags_replace	ແທນທີ່
+tags_name	ຊື່
+tags_artist_hint	ພິມຊື່ສິລະປິນ
+tags_change	ປ່ຽນ
+tags_path	ເສັ້ນທາງໄຟລ໌
+tags_duration	ໄລຍະເວລາ
+tags_size	ຂະໜາດ
+video_more_details	ລາຍລະອຽດເພີ່ມເຕີມ
+color_gold	ຄຳ
+color_blue	ຟ້າ
+color_white	ຂາວ
+color_coffee	ກາເຟ
+color_green	ຂຽວ
+color_red	ແດງ
+color_purple	ມ່ວງ
+color_pink	ບົວ
+color_soft	ເທົາອ່ອນ
+color_accent	ຄືກັບສີເນັ້ນ
+theme_coffee	ກາເຟ
+theme_golden	ຄຳເຂັ້ມ
+custom_intro	ປ່ຽນສີ, ຂະໜາດ, ຮູບ ແລະ ຊື່ຂອງ Stone. ເຫັນການປ່ຽນແປງທັນທີ.
+custom_accent	ສີເນັ້ນ (ເສັ້ນ, ການເລືອກ ແລະ ໄອຄອນທີ່ເຮັດວຽກ)
+custom_text_color	ສີຂໍ້ຄວາມ
+custom_icon_color	ສີໄອຄອນ
+custom_font_size	ຂະໜາດຕົວອັກສອນ
+custom_icon_size	ຂະໜາດໄອຄອນ
+custom_background	ຮູບພື້ນຫຼັງ
+custom_avatar	ຮູບຂອງທ່ານ (ໃນ Stone ເທົ່ານັ້ນ)
+custom_pick_image	ເລືອກຈາກຄັງຮູບ
+custom_remove_image	ລຶບ
+custom_app_name	ຊື່ແອັບ
+custom_app_name_hint	ເຫັນໃນ Stone ແລະ ທາງລັດ.
+custom_shortcut	ສ້າງທາງລັດດ້ວຍຊື່ ແລະ ຮູບນີ້
+custom_shortcut_hint	Android ບໍ່ອະນຸຍາດໃຫ້ແອັບປ່ຽນໄອຄອນ ຫຼື ຊື່ຂອງຕົນເອງໃນລາຍການແອັບ; ທາງລັດຈະປາກົດຢູ່ໜ້າຈໍຫຼັກດ້ວຍຮູບ ແລະ ຊື່ທີ່ທ່ານເລືອກ.
+custom_shortcut_unsupported	ລັອນເຊີຂອງທ່ານບໍ່ຮອງຮັບທາງລັດທີ່ປັກໝຸດ.
+custom_reset	ຣີເຊັດການປັບແຕ່ງ
+audio_mode_custom	ກຳນົດເອງ
+audio_mode_custom_info	ສຽງສູງສຸດ ແລະ ການເພີ່ມສຽງຂອງທ່ານ (ການຕັ້ງຄ່າ › ລະດັບສຽງ).
+audio_levels_title	ລະດັບສຽງ
+audio_levels_intro	ປັບສຽງສູງສຸດ ແລະ ການເພີ່ມສຽງຂອງແຕ່ລະໂໝດ. ການເພີ່ມສຽງຈະຫຼຸດ ຫຼື ເພີ່ມສຽງເໜືອສຽງຂອງ Android.
+audio_levels_battery	ປະຢັດແບັດເຕີຣີໃຊ້ 100 % ຂອງ Android ໂດຍບໍ່ມີເອັບເຟັກສະເໝີ.
+audio_levels_reset	ກູ້ຄືນລະດັບ
+layout_compact_action	ສະແດງເປັນລາຍການກະທັດຮັດ
+theme_ocean	ມະຫາສະໝຸດ
+theme_forest	ປ່າໄມ້
+theme_wine	ໄວນ໌
+theme_violet	ສີໝາກເຂືອ
+theme_slate	ຫີນຊະນວນ
+api_copied	ສຳເນົາແລ້ວ
+api_confirm_title	ມີຕົວແທນຕ້ອງການປ່ຽນແປງ
+api_confirm_allow	ອະນຸຍາດ
+api_confirm_deny	ປະຕິເສດ
+color_orange	ສົ້ມ
+color_teal	ຂຽວອົມຟ້າ
+color_custom	ຂອງຂ້ອຍ
+custom_hue	ໂທນສີ
+custom_saturation	ຄວາມອີ່ມຕົວ
+custom_brightness	ຄວາມສະຫວ່າງ
+custom_color_hint	ເລື່ອນແຖບ ຫຼື ພິມສີເຊັ່ນ #3FA7FF.
+custom_launcher_icon	ສັນຍາລັກ ແລະ ໄອຄອນໜ້າຈໍຫຼັກ
+custom_launcher_icon_hint	ສັນຍາລັກທີ່ເລືອກຈະປາກົດໃນ Stone ແລະ ເປັນໄອຄອນໃນໜ້າຈໍຫຼັກ. ລັອນເຊີບາງຕົວໃຊ້ເວລາສອງສາມວິນາທີເພື່ອອັບເດດ.
+sleep_timer_remaining	ເຫຼືອ %1$s · ຈົນຮອດ %2$s
+sleep_add_minutes	+%1$d ນທ
+sleep_fade_out	ຄ່ອຍໆຫຼຸດສຽງຕອນທ້າຍ
+sleep_fade_out_hint	ສຽງຈະຄ່ອຍໆຈາງລົງໃນນາທີສຸດທ້າຍ.
+sleep_end_of_track	ຕອນທ້າຍຂອງເພງນີ້
+crossfade_seconds	%1$d ວິ
+mascot_penguin	ນົກເພັນກວິນ
+mascot_panda	ໝີແພນດ້າ
+mascot_koala	ໂຄອາລາ
+mascot_otter	ນາກ
+feedback_header_hint	ຊ່ວຍພວກເຮົາປັບປຸງແອັບໂດຍບອກຄຳແນະນຳ, ແນວຄິດ ຫຼື ບັນຫາຂອງທ່ານ.
+feedback_send_report	ສົ່ງລາຍງານ
+feedback_send_suggestion	ສົ່ງຄຳແນະນຳ
+onboarding_choose_language	ເລືອກພາສາຂອງທ່ານ
+onboarding_start	ເລີ່ມຕົ້ນ
+onboarding_permission_title	ເພື່ອຫຼິ້ນເພງ ແລະ ວິດີໂອຂອງທ່ານ
+onboarding_permission_hint	ອະນຸຍາດໃຫ້ Stone ເຂົ້າເຖິງເພງ ແລະ ວິດີໂອໃນໂທລະສັບນີ້. ການຊອກຫາຈະເລີ່ມທັນທີທີ່ທ່ານອະນຸຍາດ ແລະ ທຸກຢ່າງຈະພ້ອມເມື່ອທ່ານເຂົ້າ.
+lyrics_auto_title	ຊອກຫາອັດຕະໂນມັດ
+lyrics_auto_searching	ກຳລັງຊອກໃນ lrclib.net…
+lyrics_auto_none	ບໍ່ພົບເພງນີ້. ລອງຊອກໃນເວັບ.
+lyrics_auto_offline	ບໍ່ສາມາດເຊື່ອມຕໍ່ກັບ lrclib.net. ລອງຊອກໃນເວັບ.
+lyrics_auto_web	ຊອກໃນເວັບ
+lyrics_auto_synced	ຊິງຄ໌ແລ້ວ
+lyrics_auto_plain	ຂໍ້ຄວາມ
+lyrics_auto_match	ກົງກັນ: %1$d %%
+lyrics_browser_select_hint	ກົດສຳເນົາ: Stone ຈະຊອກຫາເນື້ອເພງ ແລະ ນຳມາໃສ່ຕົວແກ້ໄຂ. ຖ້າບໍ່ພົບ, ເລືອກມັນໃນໜ້າເວັບ.
+custom_background_wallpaper	ພື້ນຫຼັງ
+custom_background_focus	ຈຸດໂຟກັສ
+custom_background_opacity	ຄວາມທຶບ: %1$d %%
+custom_background_hint	ຄວາມທຶບສູງຂຶ້ນເຮັດໃຫ້ເຫັນຮູບຊັດຂຶ້ນ ແຕ່ອ່ານຂໍ້ຄວາມຍາກຂຶ້ນ. ໂຟກັສເຮັດໃຫ້ກາງສະຫວ່າງ ແລະ ຂອບມືດລົງ.
+lyrics_browser_failed	ໂຫຼດໜ້າບໍ່ໄດ້. ກວດສອບການເຊື່ອມຕໍ່ ຫຼື ເລືອກແຫຼ່ງອື່ນຂ້າງເທິງ.
+new_files_split	ເພງ: %1$d · ວິດີໂອ: %2$d
+notify_new_files_hint	ແຈ້ງເມື່ອການສະແກນພົບເພງ ຫຼື ວິດີໂອໃໝ່.
+new_files_title#other	%1$d ໄຟລ໌ໃໝ່ໃນ Stone
+play_mode_all	ຫຼິ້ນຊ້ຳທັງໝົດ
+play_mode_one	ຫຼິ້ນຊ້ຳໜຶ່ງເພງ
+play_mode_shuffle	ຫຼິ້ນສຸ່ມທັງໝົດ
+playlist_no_songs_yet	ຍັງບໍ່ມີເພງ
+artwork_shape	ຮູບຮ່າງໜ້າປົກ
+artwork_round	ມົນ
+artwork_square	ສີ່ຫຼ່ຽມ
+artwork_fullscreen	ເຕັມຈໍ
+artwork_fullscreen_hint	ໜ້າປົກຈະເຕັມເຄື່ອງຫຼິ້ນທັງໝົດຢູ່ຫຼັງປຸ່ມຄວບຄຸມ
+genres	ປະເພດ
+genre_unknown	ບໍ່ມີປະເພດ
+genre_count#other	%1$d ປະເພດ
+custom_font_style	ຮູບແບບຕົວອັກສອນ
+custom_font_roman	ປົກກະຕິ
+custom_font_italic	ຕົວອຽງ
+widget_idle	ແຕະເພື່ອເປີດ Stone
+widget_description	ຄວບຄຸມເພງຂອງທ່ານຈາກໜ້າຈໍຫຼັກ
+recommendations_title	ແນະນຳສຳລັບທ່ານ
+recommendations_empty	ເພີ່ມເພງອີກເພື່ອຮັບຄຳແນະນຳ.
+lyrics_follow	ຕິດຕາມເພງ
+lyrics_file_saved	ບັນທຶກເນື້ອເພງລົງໃນໄຟລ໌ນຳແລ້ວ: ຈະໄປພ້ອມເພງເມື່ອທ່ານສົ່ງມັນ.
+lyrics_file_failed	ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ ແຕ່ບໍ່ແມ່ນໃນໄຟລ໌: %1$s
+lyrics_file_unsupported	ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ. ມີແຕ່ໄຟລ໌ .mmpt2 ທີ່ເກັບເນື້ອເພງໄວ້ພາຍໃນໄດ້.
+settings_section_audio	ສຽງ
+settings_section_video	ວິດີໂອ
+settings_section_notifications	ການແຈ້ງເຕືອນ
+personalization_title	ທີມ ແລະ ການປັບແຕ່ງ
+notify_songs	ເພງໃໝ່
+notify_videos	ວິດີໂອໃໝ່
+notify_when	ແຈ້ງເຕືອນເມື່ອໃດ
+notify_instant	ທັນທີ
+notify_scheduled	ໃນສະຫຼຸບປະຈຳວັນຕາມເວລາ
+notify_time	ເວລາສະຫຼຸບ
+reminder_time	ເວລາແຈ້ງເຕືອນ
+music_reminders_hint	ການເຊີນຟັງເພງປະຈຳວັນໃນເວລາທີ່ທ່ານເລືອກ.
+reminder_title	ເຖິງເວລາຟັງເພງແລ້ວ
+reminder_text	ແຕະເພື່ອເປີດ Stone ແລະ ຟັງຕໍ່.
+notify_inexact	Android ອາດສະແດງການແຈ້ງເຕືອນຕາມເວລາໄວ ຫຼື ຊ້າສອງສາມນາທີ ເພື່ອປະຢັດແບັດເຕີຣີ.
+settings_output_and_alerts	ຊ່ອງສຽງອອກ
+audio_levels_pick	ເລືອກໂໝດ ແລະ ປັບສຽງ.
+audio_levels_sleepy_hint	ສຽງນຸ່ມນວນ
+audio_levels_balanced_hint	ປະຈຳວັນ
+audio_levels_hifi_hint	ພະລັງຫຼາຍຂຶ້ນ
+audio_levels_custom_hint	ແບບຂອງທ່ານ
+audio_levels_active	ເຮັດວຽກຢູ່
+audio_levels_independent	ການຕັ້ງຄ່າແຍກສຳລັບໂໝດນີ້
+audio_levels_max	ສຽງສູງສຸດ
+audio_levels_gain	ການເພີ່ມສຽງ
+audio_levels_saved	ການປ່ຽນແປງບັນທຶກສະເພາະໂໝດນີ້.
+tags_auto_title	ຕື່ມອັດຕະໂນມັດ
+tags_auto_searching	ກຳລັງຊອກຫາເພງ…
+tags_auto_none	ບໍ່ພົບເພງນີ້.
+tags_auto_offline	ບໍ່ສາມາດເຊື່ອມຕໍ່ກັບລາຍການ. ກວດສອບອິນເຕີເນັດ.
+video_unlock	ປົດລັອກ
+video_lock	ລັອກໜ້າຈໍ
+video_size	ຂະໜາດ
+video_background_play	ຫຼິ້ນຢູ່ເບື້ອງຫຼັງ
+video_night_mode	ໂໝດກາງຄືນ
+video_brightness	ຄວາມສະຫວ່າງ
+video_volume	ສຽງ
+video_properties	ຄຸນສົມບັດ
+video_duration	ໄລຍະເວລາ
+video_resolution	ຄວາມລະອຽດ
+video_file_size	ຂະໜາດໄຟລ໌
+video_modified	ແກ້ໄຂເມື່ອ
+crash_last_title	ການປິດກະທັນຫັນຄັ້ງຫຼ້າສຸດ
+crash_last_hint	ສຳເນົາ ຫຼື ແບ່ງປັນເພື່ອໃຫ້ພວກເຮົາແກ້ໄຂ. ບັນທຶກໄວ້ໃນໂທລະສັບນີ້ເທົ່ານັ້ນ.
+crash_copy	ສຳເນົາ
+hub_link_permission	ການເຊື່ອມຕໍ່ກັບ Gateway Hub
+act_permission	ຄຳສັ່ງລະຫວ່າງແອັບໃນຄອບຄົວ
+quick_tools	ເຄື່ອງມືດ່ວນ
+mode_on	ເປີດ
+mode_off	ປິດ
+look_tab_appearance	ຮູບລັກສະນະ
+look_tab_player	ເຄື່ອງຫຼິ້ນ
+look_tab_identity	ເອກະລັກ
+artwork_spin	ໝຸນເມື່ອຫຼິ້ນ
+look_preview	ຕົວຢ່າງ
+look_preview_song	ເພງຕົວຢ່າງ
+genre_sort_name	ຊື່ (A–Z)
+genre_sort_name_reverse	ຊື່ (Z–A)
+genre_sort_most	ເພງຫຼາຍສຸດກ່ອນ
+genre_sort_least	ເພງໜ້ອຍສຸດກ່ອນ
+hub_ipc_title	ການເຊື່ອມຕໍ່ IPC ກັບ Gateway Hub
+hub_ipc_intro	Stone ບໍ່ເປີດພອດ ແລະ ບໍ່ມີທີ່ຢູ່ສາທາລະນະ: ເຄື່ອງມືຂອງມັນມີໃຫ້ສະເພາະ Arka (Gateway Hub) ຜ່ານ IPC ເນທີຟຂອງ Android. Arka ເປັນຜູ້ຕັດສິນວ່າຈະໃຊ້ຫຍັງດ້ວຍສຽງ, ແຊັດ ຫຼື ຂົວເຊື່ອມພາຍນອກຂອງທ່ານ.
+hub_ipc_on	Arka ສາມາດໃຊ້ເຄື່ອງມືຂອງ Stone
+hub_ipc_off	ບໍ່ມີໃຜນອກ Stone ໃຊ້ເຄື່ອງມືຂອງມັນໄດ້
+hub_ipc_secure	ກວດສອບລາຍເຊັນແລ້ວ · ຊ່ອງທາງ IPC ທີ່ຢືນຢັນແລ້ວ
+hub_ipc_secure_hint	ສະເພາະແພັກເກດ Arka ທາງການທີ່ມີລາຍເຊັນຂອງທ່ານ. ແຕ່ລະຄຳຂໍມີລາຍເຊັນ (HMAC-SHA256 ຕໍ່ເຊດຊັນ). ພອດທີ່ເປີດ: 0.
+hub_ipc_go	ໄປທີ່ Hub
+hub_ipc_activity	ກິດຈະກຳຫຼ້າສຸດ
+hub_ipc_none	Arka ຍັງບໍ່ໄດ້ເອີ້ນຫຍັງເທື່ອ.
+hub_ipc_denied	ຖືກປະຕິເສດ
+hub_ipc_no_arka	ຕິດຕັ້ງ Arka (Gateway Hub) ເພື່ອເຊື່ອມຕໍ່ Stone.
+hub_ipc_status_on	ເຊື່ອມຕໍ່ຜ່ານ IPC
+hub_ipc_status_off	ປິດ
+motor_folder	ໂຟນເດີປາຍທາງ
+conv_menu	ຕົວແປງ
+conv_hint	ແປງເພງເປັນ .mmpt2 ແລະ ວິດີໂອເປັນ .mmpt5 — ຮູບແບບຂອງ Stone ເອງ: ມັນຫຼິ້ນໄດ້ແຕ່ຮູບແບບເຫຼົ່ານີ້. ເລືອກໂຟນເດີຕົ້ນທາງ ແລະ ປາຍທາງ; ໄຟລ໌ຕົ້ນສະບັບບໍ່ປ່ຽນ.
+conv_formats	ຮັບ MP3, M4A, AAC, FLAC, OGG, WAV (ເປັນ .mmpt2) ແລະ ວິດີໂອ MP4, MOV, M4V, 3GP (ເປັນ .mmpt5 ດ້ວຍໂຄເດັກວິດີໂອຂອງຕົນເອງ; ສອງສາມນາທີຕໍ່ວິດີໂອ).
+conv_source	ໂຟນເດີຕົ້ນທາງ
+conv_destination	ໂຟນເດີປາຍທາງ
+conv_no_folder	ຍັງບໍ່ໄດ້ເລືອກ
+conv_pick	ເລືອກໂຟນເດີ
+conv_change	ປ່ຽນ
+conv_start	ເລີ່ມແປງ
+conv_stop	ຢຸດ
+conv_slow	ແປງແບບຊ້າໆ
+conv_slow_hint	ເທື່ອລະເພງ ມີການພັກ: ໂທລະສັບບໍ່ຮ້ອນ ແລະ ແອັບອື່ນເຮັດວຽກລື່ນ. ໃຊ້ເວລາດົນກວ່າ.
+conv_same_folder	ຕົ້ນທາງ ແລະ ປາຍທາງເປັນໂຟນເດີດຽວກັນບໍ່ໄດ້.
+conv_progress	ກຳລັງແປງ %1$d ຈາກ %2$d: %3$s
+conv_done	ສຳເລັດ: ແປງແລ້ວ %1$d, ມີຢູ່ແລ້ວ %2$d, ຜິດພາດ %3$d.
+conv_completed#other	%1$d ເພງທີ່ແປງກ່ອນໜ້ານີ້ໄດ້ຮັບໜ້າປົກ ແລະ ແທັກຕົ້ນສະບັບແລ້ວ.
+conv_stopped	ຢຸດແລ້ວ: ແປງແລ້ວ %1$d, ມີຢູ່ແລ້ວ %2$d, ຜິດພາດ %3$d. ສືບຕໍ່ສ່ວນທີ່ເຫຼືອໄດ້.
+conv_empty	ໂຟນເດີຕົ້ນທາງບໍ່ມີສຽງ ຫຼື ວິດີໂອໃນຮູບແບບທີ່ຮອງຮັບ.
+conv_no_engine	ເຄື່ອງຈັກຂອງ Stone ບໍ່ມີໃນໂທລະສັບນີ້.
+conv_no_access	Stone ບໍ່ສາມາດອ່ານໂຟນເດີຕົ້ນທາງ ຫຼື ຂຽນລົງໂຟນເດີປາຍທາງໄດ້.
+new_music_channel	ເພງໃໝ່ທີ່ຕ້ອງແປງ
+new_music_text	ແປງເປັນ .mmpt2 / .mmpt5 ບໍ? ຈະແປງສະເພາະເພງນີ້ ບໍ່ແມ່ນທັງໂຟນເດີ.
+new_music_convert	ແປງ
+new_music_busy	ຕົວແປງກຳລັງເຮັດວຽກຢູ່ແລ້ວ. ເບິ່ງ ການຕັ້ງຄ່າ › ຕົວແປງ.
+new_music_title#other	%1$d ເພງໃໝ່ທີ່ຍັງບໍ່ໄດ້ແປງ
+new_music_converting#other	ກຳລັງແປງ %1$d ໄຟລ໌ໃໝ່…
+color_palette	ຈານສີ
+sort_language	ພາສາ
+tags_language_hint	ເຊັ່ນ: lao, eng, ລາວ
+playlist_edit	ແກ້ໄຂ
+playlist_change_image	ປ່ຽນຮູບ
+add_songs	ເພີ່ມເພງ
+add_action	ເພີ່ມ
+delete_playlist	ລຶບລາຍການເພງ
+delete_playlist_message	ລາຍການເພງຈະຖືກລຶບ; ເພງຍັງຢູ່ໃນຄັງເພງຂອງທ່ານ.
+sort_added	ຕາມລຳດັບທີ່ເພີ່ມ
+rename	ປ່ຽນຊື່
+playlist_remove_selected	ລຶບ (%1$d)
+state_error_title	ມີບາງຢ່າງຜິດພາດ
+state_error_message	ບໍ່ສາມາດເຮັດໃຫ້ສຳເລັດໄດ້. ທ່ານສາມາດກັບຄືນ ຫຼື ລອງໃໝ່ໄດ້.
+state_retry	ລອງໃໝ່
+state_back	ກັບຄືນ
+state_offline	ບໍ່ມີການເຊື່ອມຕໍ່. ສິ່ງທີ່ຕ້ອງໃຊ້ອິນເຕີເນັດຈະເຮັດເມື່ອເຊື່ອມຕໍ່ໄດ້ຄືນ.
+state_loading	ກຳລັງໂຫຼດ
+state_songs_message	ເລືອກໂຟນເດີທີ່ທ່ານເກັບເພງໄວ້ ແລ້ວ Stone ຈະສະແດງຢູ່ບ່ອນນີ້.
+state_songs_action	ເລືອກໂຟນເດີເພງ
+state_videos_message	ເລືອກໂຟນເດີທີ່ທ່ານເກັບວິດີໂອໄວ້ ແລ້ວວິດີໂອຈະສະແດງຢູ່ບ່ອນນີ້.
+state_videos_action	ເລືອກໂຟນເດີວິດີໂອ
+state_search_message	ລອງໃຊ້ຄຳອື່ນ ຫຼື ລຶບການຊອກຫາ.
+state_smart_empty_title	ຍັງບໍ່ມີເພງຢູ່ບ່ອນນີ້
+state_favorites_message	ແຕະຫົວໃຈຂອງເພງ ແລ້ວເພງຈະສະແດງຢູ່ບ່ອນນີ້.
+state_recent_message	ເພງທີ່ທ່ານຟັງຈະສະແດງຢູ່ບ່ອນນີ້.
+state_most_message	ຟັງເພງ ແລ້ວທ່ານຈະເຫັນເພງທີ່ຫຼິ້ນຫຼາຍທີ່ສຸດຢູ່ບ່ອນນີ້.
+state_lyrics_message	ເພງທີ່ມີເນື້ອເພງບັນທຶກໄວ້ຈະສະແດງຢູ່ບ່ອນນີ້.
+state_picker_empty_title	ບໍ່ມີເພງເຫຼືອໃຫ້ເພີ່ມແລ້ວ
+state_picker_empty_message	ເພງທັງໝົດຂອງທ່ານຢູ່ໃນເພລລິສນີ້ແລ້ວ.
+state_playlist_name_required	ຂຽນຊື່ໃຫ້ເພລລິສ.
+state_video_date_invalid	ໃຊ້ 2024, 2024-05 ຫຼື 2024-05-31 ກັບວັນທີທີ່ມີຢູ່ແທ້.
+state_hex_invalid	ໃຊ້ຮູບແບບ #RRGGBB ເຊັ່ນ #C5A65C.
+state_cover_download_failed	ດາວໂຫຼດໜ້າປົກບໍ່ໄດ້. ກວດອິນເຕີເນັດ ຫຼື ເລືອກຮູບຈາກຄັງຮູບຂອງທ່ານ.

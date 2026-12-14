@@ -1,0 +1,621 @@
+home	Mwanzo
+choose_song_to_play	Chagua wimbo wa kucheza
+open_player	Fungua kicheza
+open_video	Fungua video
+playback_channel	Uchezaji
+choose_folder	Ongeza folda
+search	Tafuta nyimbo, wasanii, albamu…
+songs	Nyimbo
+folders	Folda
+artists	Wasanii
+albums	Albamu
+no_results	Hakuna nyimbo zilizopatikana.
+scan_failed	Imeshindwa kusasisha maktaba. Maktaba ya awali imehifadhiwa; jaribu tena baadaye.
+scan_folder_unreadable	Imeshindwa kusoma %1$s. Gusa hapa ili uichague tena; maktaba iliyobaki imesasishwa.
+playback_failed	Wimbo huu hauwezi kuchezwa. Kagua faili na ruhusa ya folda yake.
+playback_connect_failed	Imeshindwa kuunganisha na kicheza. Fungua Stone tena.
+play	Cheza
+pause	Sitisha
+next	Unaofuata
+previous	Uliotangulia
+back	Rudi
+shuffle	Changanya
+repeat	Rudia
+volume	Sauti
+queue	Inayofuata
+now_playing	Unachezwa sasa
+seek	Mahali pa uchezaji
+search_toggle	Tafuta
+clear_search	Futa utafutaji
+no_songs	Bado hakuna nyimbo
+videos	Video
+video_count#one	Video %1$d
+video_count#other	Video %1$d
+audio_only	Sauti pekee
+video_folders	Folda za video
+video_layout_grid	Onyesha kama gridi
+video_layout_list	Onyesha kama orodha
+playlists	Orodha za kucheza
+sort	Panga
+settings	Mipangilio
+sort_title	Kichwa (A–Z)
+sort_duration	Muda
+sort_size	Ukubwa
+sort_most_played	Zinazosikilizwa zaidi
+sort_lyrics	Maneno ya nyimbo
+ascending	Kupanda
+descending	Kushuka
+song_count#one	Wimbo %1$d
+song_count#other	Nyimbo %1$d
+tap_to_play	Gusa ili kucheza
+player_now	Unachezwa sasa
+close_player	Funga kicheza
+favorite	Kipendwa
+more_options	Zaidi
+equalizer	Kisawazisha
+analyze_audio	Chambua sauti
+compare_original	Linganisha na asili
+lyrics	Maneno ya wimbo
+lyrics_badge	Maneno
+lyrics_add	Ongeza maneno
+lyrics_edit	Hariri maneno
+lyrics_paste	Bandika
+save	Hifadhi
+lyrics_placeholder	Bandika maneno ya wimbo au maudhui ya LRC…
+no_lyrics	Hakuna maneno
+search_lyrics	Tafuta maneno
+lyrics_browser_title	Tafuta maneno
+lyrics_browser_copy	Nakili
+lyrics_select_to_copy	Chagua maandishi kwanza.
+go_to_current_song	Nenda kwenye wimbo wa sasa
+clear_queue	Futa foleni
+clear_queue_title	Futa foleni ya kucheza
+clear_queue_message	Ungependa kufuta foleni ya sasa ya kucheza?
+hold_to_reorder	Shikilia ili kubadilisha mpangilio
+repeat_one	Rudia mmoja
+repeat_all	Rudia zote
+tag_editor	Kihariri cha lebo
+cover	Jalada
+add_to_playlist	Ongeza kwenye orodha
+share	Shiriki
+speed	Kasi
+set_ringtone	Weka kama mlio wa simu
+sleep_timer	Kipima muda cha kulala
+sleep_timer_active	Kipima muda cha kulala kimewashwa
+delete	Futa
+manage	Dhibiti
+delete_album	Futa albamu
+select_all	Chagua zote
+selected_count#one	%1$d imechaguliwa
+selected_count#other	%1$d zimechaguliwa
+delete_selected_message#one	Ungependa kufuta wimbo %1$d uliochaguliwa?
+delete_selected_message#other	Ungependa kufuta nyimbo %1$d zilizochaguliwa?
+video_scale	Kipimo
+default_value	Chaguomsingi
+off	Zima
+minutes_later#one	Baada ya dakika %1$d
+minutes_later#other	Baada ya dakika %1$d
+finish_current_track	Maliza wimbo wa mwisho
+custom_sleep_time	Muda maalum
+hours	saa
+minutes_short	dak
+set_sleep_timer	Weka kipima muda cha kulala
+custom	Maalum
+set_custom	Weka
+artist	Msanii
+album	Albamu
+genre	Aina
+ringtone_start	Mwanzo wa kipande: %1$s
+ringtone_ready	Mlio wa simu umewekwa
+ringtone_failed	Imeshindwa kuweka mlio wa simu
+allow_and_continue	Ruhusu na uendelee
+delete_song_title	Ungependa kufuta wimbo?
+delete_song_message	Wimbo utahamishiwa kwenye Vilivyofutwa hivi karibuni. Faili yenyewe bado haifutwi.
+cancel	Ghairi
+eq_normal	Kawaida
+eq_bass	Kuongeza besi
+eq_voice	Kuongeza sauti ya mtu
+eq_treble	Kuongeza sauti za juu
+eq_pop	Pop
+eq_custom	Maalum
+eq_by_genre	Kwa aina
+eq_by_genre_hint	Wimbo unapobadilika, mpangilio wa aina yake hutumika (kielektroniki, rock, Kilatini…). Usipokuwa na aina, mpangilio wako unabaki.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Kielektroniki
+eq_heavy_metal	Heavy metal
+eq_folk	Muziki wa asili
+eq_dance	Dansi
+eq_jazz	Jazz
+eq_classical	Klasiki
+eq_latin	Kilatini
+favorite_songs	Nyimbo uzipendazo
+recently_played	Zilizochezwa hivi karibuni
+most_played	Zilizochezwa zaidi
+with_lyrics	Zenye maneno
+new_playlist	Orodha mpya ya kucheza
+playlist_name	Jina la orodha
+create	Unda
+add_to_playlist_title	Ongeza kwenye orodha
+no_playlists	Unda orodha ya kucheza kwanza
+recently_deleted	Vilivyofutwa hivi karibuni
+restore	Rejesha
+recently_deleted_hint	Rejesha au futa kabisa kutoka kwenye kifaa.
+trash_empty	Pipa la taka ni tupu.
+empty_trash	Safisha
+delete_forever	Futa kabisa
+delete_forever_title	Ungependa kufuta kabisa?
+delete_forever_message#one	Faili ya wimbo %1$d itafutwa kwenye kifaa. Hili haliwezi kutenduliwa.
+delete_forever_message#other	Faili za nyimbo %1$d zitafutwa kwenye kifaa. Hili haliwezi kutenduliwa.
+delete_forever_failed#one	Imeshindwa kufuta faili %1$d. Kagua ruhusa ya folda.
+delete_forever_failed#other	Imeshindwa kufuta faili %1$d. Kagua ruhusa ya folda.
+video_media	Video
+no_videos	Bado hakuna video
+choose_video_folder	Chagua folda ya video
+hardware_acceleration	Uharakishaji wa maunzi
+hardware_acceleration_intro	Upatikanaji unategemea kifaa, utoaji wa sauti na muundo.
+accel_automatic	Kiotomatiki
+accel_disabled	Imezimwa
+accel_decoding	Uharakishaji wa usimbuaji
+accel_full	Uharakishaji kamili
+accel_adaptive	Kuokoa betri zaidi
+accel_automatic_info	Android huchagua njia inayooana.
+accel_disabled_info	Haiombi uharakishaji wa ziada.
+accel_decoding_info	Hupendelea usimbuaji wa maunzi inapowezekana.
+accel_full_info	Hupendelea offload ya sauti ikiwa maunzi yanaoana.
+accel_adaptive_info	Hupunguza kazi ya kila mara: huachilia kichakataji utoaji wa sauti unaporuhusu na hubaki na njia salama ya akiba.
+hardware_acceleration_note	Uharakishaji wa usimbuaji si sawa na offload ya sauti. Android inaweza kurudi kwenye njia ya kawaida.
+settings_theme	Mandhari
+immersive_screen	Skrini nzima
+immersive_screen_hint	Huficha upau wa mfumo katika programu nzima: mwanzo, maktaba, kicheza, video, orodha na mipangilio. Android inaweza kuzionyesha kwa muda kwa ishara.
+settings_language	Lugha
+settings_playback	Mipangilio ya uchezaji
+video_settings	Video
+video_settings_hint	Video za mlalo hufunguka kwenye skrini nzima na kuijaza bila kupotoshwa. Unaweza kubadilisha ukataji kwenye vidhibiti vya kicheza.
+video_controls	Vidhibiti vya video
+video_controls_hint	Chagua na upange aikoni zilizo chini ya onyesho la kukagua na kwenye kicheza video.
+video_preview_empty	Onyesho la kukagua video
+video_preview_empty_hint	Anza kwa kuchagua video. Stone itaweka hapa ile iliyochezwa mwisho.
+move_up	Sogeza juu
+move_down	Sogeza chini
+video_scale_auto	Otomatiki (ZOOM kwa mlalo, FIT kwa wima)
+video_scale_fit	Toshea (FIT, bila kukata)
+video_scale_zoom	Jaza (ZOOM, huhifadhi uwiano)
+video_scale_fill	Nyoosha (FILL, inaweza kupotosha)
+video_scale_toggle	Badilisha ukataji
+settings_search_hint	Tafuta kwenye mipangilio…
+settings_no_results	Hakuna mipangilio kwa utafutaji huu.
+settings_section_library	Maktaba
+settings_section_system	Mfumo
+settings_section_appearance	Kubinafsisha
+settings_section_about	Usaidizi na kuhusu Stone
+playback_section_mode	Hali na ubora
+playback_section_behavior	Tabia
+audio_mode	Hali ya uchezaji
+system_diagnostics	Uchunguzi wa kina wa mfumo
+system_diagnostics_hint	Hali ya Stone, kumbukumbu, CPU, sauti, betri na joto unapohitaji.
+diagnostics_system_status	Hali ya mfumo
+diagnostics_device	Kifaa
+diagnostics_device_model	Muundo
+diagnostics_api_level	Kiwango cha API
+audio_diagnostics_intro	Data hii husomwa tu unapofungua skrini hii. Stone haifuatilii chochote chinichini.
+refresh_metrics	Onyesha upya data
+device_ram_used	RAM ya kifaa iliyotumika
+ram_available	RAM inayopatikana
+process_heap	Kumbukumbu ya Stone
+battery_level	Betri
+diagnostics_running	Inachambua…
+start_diagnostics	Anza uchunguzi
+diagnostics_summary	Muhtasari
+device_memory	Kumbukumbu ya kifaa
+diagnostics_audio	Sauti
+audio_ab_title	Jaribio la sauti A/B (uchunguzi pekee)
+audio_ab_hint	A huhifadhi tabia ya sasa. B huruka LoudnessEnhancer bila kubadilisha sauti ya Android wala ya Stone.
+audio_ab_mode_a	Hali A: tabia ya sasa
+audio_ab_mode_b	Hali B: bila LoudnessEnhancer
+audio_ab_mark_loud	Weka alama ya kuongeza
+audio_ab_mark_normal	Weka alama ya kusawazisha
+diagnostics_energy	Nishati
+diagnostics_advanced	Uchunguzi wa kina
+diagnostic_status	Hali
+cpu_stone	CPU ya Stone
+cpu_threads	Nyuzi zinazotumika
+pss_total	Jumla ya PSS
+pss_native	PSS asili
+pss_dalvik	PSS inayodhibitiwa
+native_heap	Hifadhi asili
+audio_route	Njia ya sauti
+audio_errors	Hitilafu za uchezaji
+audio_latency	Ucheleweshaji
+battery_temperature	Joto la betri
+charging_state	Kuchaji
+charging	Inachaji
+not_charging	Haichaji
+thermal_status	Hali ya joto
+low_memory	Kumbukumbu chache
+low_memory_threshold	Kiwango cha kumbukumbu chache
+session_samples	Vipimo katika kipindi
+not_available	Haipatikani
+stone_consumption	Matumizi ya Stone
+stone_consumption_hint	Data ya mchakato wa Stone pekee; si matumizi yote ya simu.
+diagnostics_limitations	Ucheleweshaji halisi, matumizi kamili kwa mAh na baadhi ya sifa za kifaa hazipatikani kupitia API za kawaida za Android. Hazionyeshwi kama vipimo halisi.
+export_diagnostics	Shiriki ripoti ya JSON
+audio_mode_intro	Chagua jinsi unavyotaka kusikiliza muziki.
+audio_mode_battery	Kuokoa betri
+audio_mode_balanced	Uwiano
+audio_mode_hifi	Sinema
+audio_mode_battery_info	Ili betri idumu zaidi, ikiwa imewashwa hupunguza mzigo wa CPU na husitisha madoido ya sauti.
+audio_mode_balanced_info	Uwiano kati ya matumizi, uthabiti na ubora.
+audio_mode_hifi_info	Hupendelea ubora na uharakishaji kamili ikiwa kifaa kinaruhusu.
+quick_action_activated	%1$s imewashwa
+about_stone	Kuhusu Stone
+feedback_title	Maoni na mapendekezo
+feedback_report_bug	Ripoti hitilafu
+feedback_suggest_feature	Pendekeza kipengele
+feedback_send_opinion	Tuma maoni
+feedback_category	Aina
+feedback_add_attachment	Ongeza picha ya skrini
+feedback_remove_attachment	Ondoa kiambatisho
+feedback_include_technical	Jumuisha toleo, Android na skrini ya sasa (si lazima)
+feedback_review_before_share	Hakuna kinachotumwa kiotomatiki. Wewe huchagua programu ya kutuma.
+feedback_share_title	Shiriki ripoti ya Stone
+feedback_subject	Ripoti ya Stone
+feedback_no_share_app	Hakuna programu ya kushiriki ripoti.
+feedback_type_line	Aina: %1$s
+feedback_category_line	Kundi: %1$s
+feedback_technical_header	Data ya kiufundi iliyoruhusiwa
+feedback_app_version	Toleo la Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Skrini: %1$s
+feedback_shake_title	Tikisa ili kuripoti
+feedback_shake_hint	Hufungua fomu unapotikisa simu kwa makusudi.
+feedback_lyrics	Maneno ya nyimbo
+feedback_ads	Matangazo
+feedback_missing_file	Faili haijapatikana
+feedback_unplayable	Faili haiwezi kuchezwa
+feedback_stops	Muziki unasimama
+feedback_slow	Programu ni ya polepole
+feedback_other	Nyingine
+feedback_details	Maelezo *
+feedback_details_hint	Tuambie maoni yako, wazo au tatizo…
+feedback_attachments	Picha za skrini au video (si lazima)
+music_reminders	Vikumbusho vya muziki
+version_label	Toleo %1$s
+rate_stone	Tukadirie
+privacy_policy	Sera ya faragha
+terms_service	Sheria na masharti
+open_source_licenses	Leseni za programu huria
+theme_dark	Mkaa
+theme_gray	Kijivu
+theme_midnight	Usiku wa manane
+theme_amoled	Nyeusi ya AMOLED
+theme_light	Angavu
+play_with_others	Cheza pamoja na programu nyingine
+play_with_others_hint	Huruhusu sauti ya Stone ichanganyike na programu nyingine.
+gapless	Uchezaji bila mapumziko
+gapless_hint	Huunganisha nyimbo bila kimya kati yake na huruka kimya kilichorekodiwa mwanzoni na mwishoni mwa kila faili.
+crossfade	Mpito
+crossfade_hint	Hupunguza sauti ya mwisho wa kila wimbo unaofuata unapoanza.
+notify_new_files	Arifa za faili mpya
+audio_output_intro	Angalia ni utoaji upi Android inatumia sasa. Uchaguzi wa kina unategemea mfumo na vifaa vilivyounganishwa.
+audio_output_current	Utoaji wa sasa
+audio_output_open_settings	Fungua mipangilio ya sauti ya mfumo
+restore_defaults	Rejesha chaguomsingi
+playlist_cover_title	Jalada la orodha
+playlist_cover_message	Chagua jalada lako au rudi kwenye mchanganyiko wa majalada wa kiotomatiki.
+choose_cover	Chagua jalada
+restore_automatic_cover	Rejesha la kiotomatiki
+playing	Inacheza
+empty_playlist	Orodha tupu
+video_metadata_description	Maelezo au maoni
+video_metadata_author	Mwandishi au mtayarishaji
+video_metadata_date	Tarehe
+video_metadata_genre	Aina
+video_metadata_frame	Tumia fremu ya sasa
+video_metadata_internal_status	Mabadiliko ya video za .mmpt5 huhifadhiwa kwenye Stone bila kuandika upya faili.
+video_metadata_saved_native	Metadata imeandikwa kwenye faili na kuhifadhiwa kwenye Stone.
+video_metadata_saved_internal	Metadata imehifadhiwa kwenye Stone; faili asili haijabadilishwa.
+video_metadata_native_failed	Imeshindwa kubadilisha faili. Mabadiliko yamehifadhiwa kwenye Stone.
+video_metadata_keywords	Lebo (maneno muhimu)
+video_metadata_keywords_hint	tamasha, moja kwa moja, 2024
+video_metadata_date_hint	2024 au 2024-05-31
+video_metadata_remove_cover	Ondoa kijipicha
+video_metadata_image_failed	Imeshindwa kuhifadhi picha
+video_metadata_save_failed	Imeshindwa kuhifadhi metadata
+device_scan	Changanua kifaa chote
+device_scan_subtitle	Hutafuta faili zako za .mmpt2 na .mmpt5 kwenye faharasa ya Android. Zisipoonekana, chagua folda yake.
+device_scan_hint	Stone hutumia faharasa ya midia ya Android: ni ya haraka na haifungui kila faili. Folda ulizochagua mwenyewe bado zinafanya kazi.
+auto_rescan	Kuchanganua kiotomatiki
+auto_rescan_subtitle	Husasisha maktaba Stone inapofunguliwa (mara moja kila dakika 15 zaidi).
+device_scan_granted	Ufikiaji umetolewa: kifaa chote kinachanganuliwa.
+device_scan_missing	Ruhusa ya muziki na video haipo.
+device_scan_grant	Toa ufikiaji
+device_scan_open_settings	Fungua mipangilio ya programu
+tags_saved_in_file	Lebo zimehifadhiwa kwenye faili asili.
+tags_format_unsupported	Lebo zinaweza kuhaririwa tu katika faili za .mmpt2. Badilisha faili hii kwanza.
+audio_mode_sleepy	Kulala
+audio_mode_sleepy_info	Kusikiliza kitandani bila usumbufu: sauti ya juu kabisa inabaki 10 % na viwango vya chini kabisa husikika kwa upole. Huokoa betri.
+audio_mode_sports	Michezo
+audio_mode_sports_info	Kwa umakini ukiwa unatembea: ubora mzuri na uchezaji thabiti. Imeandaliwa kwa kuzuia kelele.
+anc_coming_soon	Kuzuia kelele kunakuja na vipokea sauti vyenye waya. Bado hakupatikani.
+anc	Kuzuia kelele (ANC)
+folder_count#one	Folda %1$d
+folder_count#other	Folda %1$d
+video_rotate	Zungusha skrini
+video_rewind_10	Rudi nyuma sek 10
+video_forward_10	Songa mbele sek 10
+video_mute	Zima sauti
+play_mode	Hali ya uchezaji
+information	Maelezo
+video_scale_short_auto	Otomatiki
+video_scale_short_fit	Asili
+video_scale_short_zoom	Jaza
+video_scale_short_fill	Nyoosha
+repeat_off	Kurudia kumezimwa
+hold_speed_banner	Kasi ya uchezaji
+selection_add_to	Ongeza kwenye
+selection_play_next	Cheza unaofuata
+selection_no_playlists	Bado huna orodha. Unda moja kwenye kichupo cha Orodha za kucheza.
+close	Funga
+tags_edit_title	Hariri lebo
+video_edit_title	Hariri data ya video
+tags_suggestion	Data ya wimbo inayopendekezwa
+tags_suggestion_name	Jina: %1$s
+tags_suggestion_artist	Msanii: %1$s
+tags_replace	Badilisha
+tags_name	Jina
+tags_artist_hint	Andika jina la msanii
+tags_change	Badilisha
+tags_path	Njia ya faili
+tags_duration	Muda
+tags_size	Ukubwa
+video_more_details	Maelezo zaidi
+color_gold	Dhahabu
+color_blue	Bluu
+color_white	Nyeupe
+color_coffee	Kahawa
+color_green	Kijani
+color_red	Nyekundu
+color_purple	Zambarau
+color_pink	Waridi
+color_soft	Kijivu laini
+color_accent	Kama rangi ya msisitizo
+theme_coffee	Kahawa
+theme_golden	Dhahabu iliyokolea
+custom_intro	Badilisha rangi, ukubwa, picha na jina la Stone. Unaona mabadiliko papo hapo.
+custom_accent	Rangi ya msisitizo (mistari, uteuzi, aikoni zinazotumika)
+custom_text_color	Rangi ya maandishi
+custom_icon_color	Rangi ya aikoni
+custom_font_size	Ukubwa wa fonti
+custom_icon_size	Ukubwa wa aikoni
+custom_background	Picha ya mandharinyuma
+custom_avatar	Picha yako (ndani ya Stone pekee)
+custom_pick_image	Chagua kutoka kwenye matunzio
+custom_remove_image	Ondoa
+custom_app_name	Jina la programu
+custom_app_name_hint	Huonyeshwa kwenye Stone na kwenye njia ya mkato.
+custom_shortcut	Unda njia ya mkato yenye jina na picha hii
+custom_shortcut_hint	Android hairuhusu programu kubadilisha aikoni au jina lake kwenye orodha ya programu; njia ya mkato huonekana kwenye skrini ya kwanza na picha na jina ulilochagua.
+custom_shortcut_unsupported	Kizindua chako hakitumii njia za mkato zilizobandikwa.
+custom_reset	Weka upya ubinafsishaji
+audio_mode_custom	Maalum
+audio_mode_custom_info	Sauti yako ya juu kabisa na ukuzaji (Mipangilio › Viwango vya sauti).
+audio_levels_title	Viwango vya sauti
+audio_levels_intro	Rekebisha sauti ya juu kabisa na ukuzaji kwa kila hali. Ukuzaji hupunguza au huongeza sauti juu ya sauti ya Android.
+audio_levels_battery	Kuokoa betri hutumia daima 100 % ya Android, bila madoido.
+audio_levels_reset	Rejesha viwango
+layout_compact_action	Onyesha kama orodha fupi
+theme_ocean	Bahari
+theme_forest	Msitu
+theme_wine	Divai
+theme_violet	Urujuani
+theme_slate	Jiwe la slate
+api_copied	Imenakiliwa
+api_confirm_title	Wakala anataka kufanya mabadiliko
+api_confirm_allow	Ruhusu
+api_confirm_deny	Kataa
+color_orange	Machungwa
+color_teal	Kijani-bluu
+color_custom	Yangu
+custom_hue	Rangi
+custom_saturation	Ukolezaji
+custom_brightness	Mwangaza
+custom_color_hint	Sogeza vitelezi au andika rangi, kwa mfano #3FA7FF.
+custom_launcher_icon	Mnyama wa nembo na aikoni ya skrini ya kwanza
+custom_launcher_icon_hint	Mnyama wa nembo uliyemchagua huonekana kwenye Stone na kama aikoni ya skrini ya kwanza. Baadhi ya vizindua huchukua sekunde chache kuonyesha upya.
+sleep_timer_remaining	Zimebaki %1$s · hadi %2$s
+sleep_add_minutes	+dak %1$d
+sleep_fade_out	Punguza sauti polepole mwishoni
+sleep_fade_out_hint	Sauti hufifia polepole katika nusu dakika ya mwisho.
+sleep_end_of_track	Mwishoni mwa wimbo huu
+crossfade_seconds	sek %1$d
+mascot_penguin	Pengwini
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Fisi maji
+feedback_header_hint	Tuambie pendekezo lako, wazo au tatizo na utusaidie kuboresha programu.
+feedback_send_report	Tuma ripoti
+feedback_send_suggestion	Tuma pendekezo
+onboarding_choose_language	Chagua lugha yako
+onboarding_start	Anza
+onboarding_permission_title	Ili kucheza muziki na video zako
+onboarding_permission_hint	Ruhusu Stone ifikie muziki na video kwenye simu hii. Utafutaji huanza mara tu unaporuhusu, ili kila kitu kiwe tayari unapoingia.
+lyrics_auto_title	Tafuta kiotomatiki
+lyrics_auto_searching	Inatafuta kwenye lrclib.net…
+lyrics_auto_none	Wimbo huu haukupatikana. Jaribu kwenye wavuti.
+lyrics_auto_offline	Hakuna muunganisho na lrclib.net. Jaribu kwenye wavuti.
+lyrics_auto_web	Tafuta kwenye wavuti
+lyrics_auto_synced	Imesawazishwa
+lyrics_auto_plain	Maandishi
+lyrics_auto_match	Ulinganifu: %1$d %%
+lyrics_browser_select_hint	Bonyeza Nakili: Stone hupata maneno na kuyaleta kwenye kihariri. Isipoyapata, yachague kwenye ukurasa.
+custom_background_wallpaper	Mandharinyuma
+custom_background_focus	Kulenga
+custom_background_opacity	Uangavu: %1$d %%
+custom_background_hint	Kadiri uangavu unavyokuwa juu, ndivyo picha inavyoonekana vizuri lakini maandishi ni magumu kusoma. Kulenga huangaza katikati na kufifisha kingo.
+lyrics_browser_failed	Ukurasa haukupakia. Kagua muunganisho wako au chagua chanzo kingine hapo juu.
+new_files_split	Nyimbo: %1$d · Video: %2$d
+notify_new_files_hint	Hukuarifu uchanganuzi unapopata nyimbo au video mpya.
+new_files_title#one	Faili %1$d mpya kwenye Stone
+new_files_title#other	Faili %1$d mpya kwenye Stone
+play_mode_all	Rudia zote
+play_mode_one	Rudia wimbo mmoja
+play_mode_shuffle	Cheza zote kwa kuchanganya
+playlist_no_songs_yet	Bado hakuna nyimbo
+artwork_shape	Umbo la jalada
+artwork_round	Umbo la duara
+artwork_square	Umbo la mraba
+artwork_fullscreen	Skrini nzima
+artwork_fullscreen_hint	Jalada hujaza kicheza chote, nyuma ya vidhibiti
+genres	Aina za muziki
+genre_unknown	Bila aina
+genre_count#one	Aina %1$d
+genre_count#other	Aina %1$d
+custom_font_style	Mtindo wa fonti
+custom_font_roman	Kawaida
+custom_font_italic	Italiki
+widget_idle	Gusa ili kufungua Stone
+widget_description	Dhibiti muziki wako kutoka skrini ya kwanza
+recommendations_title	Zinazopendekezwa kwako
+recommendations_empty	Ongeza muziki zaidi upate mapendekezo.
+lyrics_follow	Fuata wimbo
+lyrics_file_saved	Maneno yamehifadhiwa pia kwenye faili: husafiri na wimbo unapoutuma.
+lyrics_file_failed	Maneno yamehifadhiwa kwenye Stone lakini si kwenye faili: %1$s
+lyrics_file_unsupported	Maneno yamehifadhiwa kwenye Stone. Faili za .mmpt2 pekee zinaweza kuhifadhi maneno ndani yake.
+settings_section_audio	Sauti
+settings_section_video	Video
+settings_section_notifications	Arifa
+personalization_title	Mandhari na ubinafsishaji
+notify_songs	Nyimbo mpya
+notify_videos	Video mpya
+notify_when	Wakati wa kuarifu
+notify_instant	Papo hapo
+notify_scheduled	Katika muhtasari wa kila siku ulioratibiwa
+notify_time	Saa ya muhtasari
+reminder_time	Saa ya kikumbusho
+music_reminders_hint	Mwaliko wa kila siku wa kusikiliza muziki kwa saa unayochagua.
+reminder_title	Ni wakati wa muziki wako
+reminder_text	Gusa ili kufungua Stone na kuendelea kusikiliza.
+notify_inexact	Ili kuokoa betri, Android inaweza kuonyesha arifa zilizoratibiwa dakika chache mapema au baadaye.
+settings_output_and_alerts	Utoaji wa sauti
+audio_levels_pick	Chagua hali na urekebishe sauti.
+audio_levels_sleepy_hint	Sauti laini
+audio_levels_balanced_hint	Kwa kila siku
+audio_levels_hifi_hint	Nguvu zaidi
+audio_levels_custom_hint	Upendavyo
+audio_levels_active	Inatumika
+audio_levels_independent	Mipangilio tofauti ya hali hii
+audio_levels_max	Sauti ya juu kabisa
+audio_levels_gain	Ukuzaji
+audio_levels_saved	Mabadiliko huhifadhiwa katika hali hii pekee.
+tags_auto_title	Jaza kiotomatiki
+tags_auto_searching	Inatafuta wimbo…
+tags_auto_none	Wimbo huu haukupatikana.
+tags_auto_offline	Hakuna muunganisho na katalogi. Kagua intaneti.
+video_unlock	Fungua
+video_lock	Funga skrini
+video_size	Ukubwa
+video_background_play	Cheza chinichini
+video_night_mode	Hali ya usiku
+video_brightness	Mwangaza
+video_volume	Sauti
+video_properties	Sifa
+video_duration	Muda
+video_resolution	Ubora wa picha
+video_file_size	Ukubwa wa faili
+video_modified	Ilibadilishwa
+crash_last_title	Kufungwa kwa ghafla kwa mwisho
+crash_last_hint	Nakili au shiriki ili tuweze kurekebisha. Imehifadhiwa kwenye simu hii pekee.
+crash_copy	Nakili
+hub_link_permission	Muunganisho na Gateway Hub
+act_permission	Amri kati ya programu za familia
+quick_tools	Zana za haraka
+mode_on	Imewashwa
+mode_off	Imezimwa
+look_tab_appearance	Mwonekano
+look_tab_player	Kicheza
+look_tab_identity	Utambulisho
+artwork_spin	Zungusha wakati wa kucheza
+look_preview	Onyesho la kukagua
+look_preview_song	Mfano wa wimbo
+genre_sort_name	Jina (A–Z)
+genre_sort_name_reverse	Jina (Z–A)
+genre_sort_most	Zenye nyimbo nyingi kwanza
+genre_sort_least	Zenye nyimbo chache kwanza
+hub_ipc_title	Muunganisho wa IPC na Gateway Hub
+hub_ipc_intro	Stone haifungui milango na haina anwani ya umma: zana zake zinapatikana kwa Arka (Gateway Hub) pekee kupitia IPC asili ya Android. Arka huamua cha kutumia kwa sauti, kwenye gumzo au kupitia daraja lake la nje.
+hub_ipc_on	Arka inaweza kutumia zana za Stone
+hub_ipc_off	Hakuna mtu nje ya Stone anayeweza kutumia zana zake
+hub_ipc_secure	Sahihi imethibitishwa · chaneli ya IPC iliyothibitishwa
+hub_ipc_secure_hint	Kifurushi rasmi cha Arka pekee, chenye sahihi yako. Kila ombi limetiwa sahihi (HMAC-SHA256 kwa kila kipindi). Milango 0 iliyo wazi.
+hub_ipc_go	Nenda kwenye Hub
+hub_ipc_activity	Shughuli za hivi karibuni
+hub_ipc_none	Arka bado haijaita chochote.
+hub_ipc_denied	imekataliwa
+hub_ipc_no_arka	Sakinisha Arka (Gateway Hub) ili kuunganisha Stone.
+hub_ipc_status_on	Imeunganishwa kupitia IPC
+hub_ipc_status_off	Imezimwa
+motor_folder	Folda lengwa
+conv_menu	Kibadilishaji
+conv_hint	Badilisha muziki kuwa .mmpt2 na video kuwa .mmpt5, miundo ya Stone yenyewe: inacheza hiyo pekee. Chagua folda chanzo na folda lengwa; faili asili hubaki bila kubadilika.
+conv_formats	Inakubali MP3, M4A, AAC, FLAC, OGG na WAV (kuwa .mmpt2) na video MP4, MOV, M4V na 3GP (kuwa .mmpt5, na kodeki yake ya video; kila video huchukua dakika chache).
+conv_source	Folda chanzo
+conv_destination	Folda lengwa
+conv_no_folder	Haijachaguliwa
+conv_pick	Chagua folda
+conv_change	Badilisha
+conv_start	Anza kubadilisha
+conv_stop	Simamisha
+conv_slow	Badilisha polepole
+conv_slow_hint	Wimbo mmoja kwa wakati, kwa mapumziko: simu haipati joto na programu nyingine zinaenda vizuri. Huchukua muda mrefu zaidi.
+conv_same_folder	Chanzo na lengo haviwezi kuwa folda moja.
+conv_progress	Inabadilisha %1$d kati ya %2$d: %3$s
+conv_done	Imekamilika: %1$d zimebadilishwa, %2$d tayari zipo, %3$d zina hitilafu.
+conv_completed#one	Wimbo %1$d uliokwisha badilishwa umepata jalada na lebo za asili.
+conv_completed#other	Nyimbo %1$d zilizokwisha badilishwa zimepata jalada na lebo za asili.
+conv_stopped	Imesimamishwa: %1$d zimebadilishwa, %2$d tayari zipo, %3$d zina hitilafu. Unaweza kuendelea na zilizobaki.
+conv_empty	Folda chanzo haina sauti wala video katika muundo unaotumika.
+conv_no_engine	Injini ya Stone haipatikani kwenye simu hii.
+conv_no_access	Stone haiwezi kusoma folda chanzo au kuandika kwenye folda lengwa.
+new_music_channel	Muziki mpya wa kubadilisha
+new_music_text	Ungependa kubadilisha kuwa .mmpt2 / .mmpt5? Muziki huu pekee ndio utabadilishwa, si folda nzima.
+new_music_convert	Badilisha
+new_music_busy	Kibadilishaji tayari kinaendelea. Angalia Mipangilio › Kibadilishaji.
+new_music_title#one	Wimbo %1$d mpya haujabadilishwa
+new_music_title#other	Nyimbo %1$d mpya hazijabadilishwa
+new_music_converting#one	Inabadilisha faili %1$d mpya…
+new_music_converting#other	Inabadilisha faili %1$d mpya…
+color_palette	Paleti
+sort_language	Lugha
+tags_language_hint	Mf.: swa, eng, Kiswahili
+playlist_edit	Hariri
+playlist_change_image	Badilisha picha
+add_songs	Ongeza nyimbo
+add_action	Ongeza
+delete_playlist	Futa orodha
+delete_playlist_message	Orodha itafutwa; nyimbo zitabaki kwenye maktaba yako.
+sort_added	Mpangilio wa kuongezwa
+rename	Badilisha jina
+playlist_remove_selected	Ondoa (%1$d)
+state_error_title	Hitilafu imetokea
+state_error_message	Haikuweza kukamilika. Unaweza kurudi nyuma au kujaribu tena.
+state_retry	Jaribu tena
+state_back	Rudi
+state_offline	Hakuna muunganisho. Kinachohitaji intaneti kitafanywa utakapounganishwa tena.
+state_loading	Inapakia
+state_songs_message	Chagua folda unayohifadhi muziki wako na Stone itauonyesha hapa.
+state_songs_action	Chagua folda ya muziki
+state_videos_message	Chagua folda unayohifadhi video zako na zitaonekana hapa.
+state_videos_action	Chagua folda ya video
+state_search_message	Jaribu maneno mengine au futa utafutaji.
+state_smart_empty_title	Bado hakuna nyimbo hapa
+state_favorites_message	Gusa moyo wa wimbo na utaonekana hapa.
+state_recent_message	Nyimbo unazosikiliza zitaonekana hapa.
+state_most_message	Sikiliza muziki na hapa utaona kinachochezwa zaidi.
+state_lyrics_message	Nyimbo zenye maneno yaliyohifadhiwa zitaonekana hapa.
+state_picker_empty_title	Hakuna nyimbo zaidi za kuongeza
+state_picker_empty_message	Nyimbo zako zote tayari ziko kwenye orodha hii ya kucheza.
+state_playlist_name_required	Andika jina la orodha ya kucheza.
+state_video_date_invalid	Tumia 2024, 2024-05 au 2024-05-31 na tarehe iliyopo.
+state_hex_invalid	Tumia muundo #RRGGBB, kwa mfano #C5A65C.
+state_cover_download_failed	Jalada halikuweza kupakuliwa. Kagua intaneti au chagua moja kutoka kwenye matunzio yako.

@@ -1,0 +1,621 @@
+home	Αρχική
+choose_song_to_play	Επιλέξτε ένα τραγούδι για αναπαραγωγή
+open_player	Άνοιγμα προγράμματος αναπαραγωγής
+open_video	Άνοιγμα βίντεο
+playback_channel	Αναπαραγωγή
+choose_folder	Προσθήκη φακέλου
+search	Αναζήτηση τραγουδιών, καλλιτεχνών, άλμπουμ…
+songs	Τραγούδια
+folders	Φάκελοι
+artists	Καλλιτέχνες
+albums	Άλμπουμ
+no_results	Δεν βρέθηκαν τραγούδια.
+scan_failed	Δεν ήταν δυνατή η ενημέρωση της βιβλιοθήκης. Η προηγούμενη βιβλιοθήκη διατηρήθηκε· δοκιμάστε ξανά αργότερα.
+scan_folder_unreadable	Το %1$s δεν μπορεί να διαβαστεί. Πατήστε εδώ για να το επιλέξετε ξανά· η υπόλοιπη βιβλιοθήκη είναι ενημερωμένη.
+playback_failed	Αυτό το τραγούδι δεν μπορεί να αναπαραχθεί. Ελέγξτε το αρχείο και την άδεια του φακέλου του.
+playback_connect_failed	Δεν ήταν δυνατή η σύνδεση με το πρόγραμμα αναπαραγωγής. Ανοίξτε ξανά το Stone.
+play	Αναπαραγωγή
+pause	Παύση
+next	Επόμενο
+previous	Προηγούμενο
+back	Πίσω
+shuffle	Τυχαία σειρά
+repeat	Επανάληψη
+volume	Ένταση
+queue	Επόμενα
+now_playing	Παίζει τώρα
+seek	Θέση αναπαραγωγής
+search_toggle	Αναζήτηση
+clear_search	Απαλοιφή αναζήτησης
+no_songs	Δεν υπάρχουν ακόμη τραγούδια
+videos	Βίντεο
+video_count#one	%1$d βίντεο
+video_count#other	%1$d βίντεο
+audio_only	Μόνο ήχος
+video_folders	Φάκελοι βίντεο
+video_layout_grid	Προβολή ως πλέγμα
+video_layout_list	Προβολή ως λίστα
+playlists	Λίστες αναπαραγωγής
+sort	Ταξινόμηση
+settings	Ρυθμίσεις
+sort_title	Τίτλος (Α-Ω)
+sort_duration	Διάρκεια
+sort_size	Μέγεθος
+sort_most_played	Πιο πολυακουσμένα
+sort_lyrics	Στίχοι
+ascending	Αύξουσα
+descending	Φθίνουσα
+song_count#one	%1$d τραγούδι
+song_count#other	%1$d τραγούδια
+tap_to_play	Πατήστε για αναπαραγωγή
+player_now	Παίζει τώρα
+close_player	Κλείσιμο προγράμματος αναπαραγωγής
+favorite	Αγαπημένο
+more_options	Περισσότερα
+equalizer	Ισοσταθμιστής
+analyze_audio	Ανάλυση ήχου
+compare_original	Σύγκριση με το πρωτότυπο
+lyrics	Στίχοι
+lyrics_badge	Στίχοι
+lyrics_add	Προσθήκη στίχων
+lyrics_edit	Επεξεργασία στίχων
+lyrics_paste	Επικόλληση
+save	Αποθήκευση
+lyrics_placeholder	Επικολλήστε τους στίχους ή το περιεχόμενο LRC…
+no_lyrics	Χωρίς στίχους
+search_lyrics	Αναζήτηση στίχων
+lyrics_browser_title	Αναζήτηση στίχων
+lyrics_browser_copy	Αντιγραφή
+lyrics_select_to_copy	Επιλέξτε πρώτα τους στίχους.
+go_to_current_song	Μετάβαση στο τρέχον τραγούδι
+clear_queue	Απαλοιφή ουράς
+clear_queue_title	Απαλοιφή ουράς αναπαραγωγής
+clear_queue_message	Απαλοιφή της τρέχουσας ουράς αναπαραγωγής;
+hold_to_reorder	Κρατήστε πατημένο για αναδιάταξη
+repeat_one	Επανάληψη ενός
+repeat_all	Επανάληψη όλων
+tag_editor	Επεξεργαστής ετικετών
+cover	Εξώφυλλο
+add_to_playlist	Προσθήκη σε λίστα αναπαραγωγής
+share	Κοινοποίηση
+speed	Ταχύτητα
+set_ringtone	Ορισμός ως ήχος κλήσης
+sleep_timer	Χρονόμετρο ύπνου
+sleep_timer_active	Το χρονόμετρο ύπνου είναι ενεργό
+delete	Διαγραφή
+manage	Διαχείριση
+delete_album	Διαγραφή άλμπουμ
+select_all	Επιλογή όλων
+selected_count#one	%1$d επιλεγμένο
+selected_count#other	%1$d επιλεγμένα
+delete_selected_message#one	Διαγραφή %1$d επιλεγμένου τραγουδιού;
+delete_selected_message#other	Διαγραφή %1$d επιλεγμένων τραγουδιών;
+video_scale	Κλίμακα
+default_value	Προεπιλογή
+off	Απενεργοποίηση
+minutes_later#one	Σε %1$d λεπτό
+minutes_later#other	Σε %1$d λεπτά
+finish_current_track	Ολοκλήρωση του τελευταίου τραγουδιού
+custom_sleep_time	Προσαρμοσμένος χρόνος
+hours	ώ
+minutes_short	λ
+set_sleep_timer	Ορισμός χρονομέτρου ύπνου
+custom	Προσαρμοσμένο
+set_custom	Ορισμός
+artist	Καλλιτέχνης
+album	Άλμπουμ
+genre	Είδος
+ringtone_start	Έναρξη αποσπάσματος: %1$s
+ringtone_ready	Ο ήχος κλήσης ορίστηκε
+ringtone_failed	Δεν ήταν δυνατός ο ορισμός του ήχου κλήσης
+allow_and_continue	Να επιτρέπεται και συνέχεια
+delete_song_title	Διαγραφή τραγουδιού;
+delete_song_message	Το τραγούδι θα μετακινηθεί στα Πρόσφατα διαγραμμένα. Το ίδιο το αρχείο δεν διαγράφεται ακόμη.
+cancel	Ακύρωση
+eq_normal	Κανονικό
+eq_bass	Ενίσχυση μπάσων
+eq_voice	Ενίσχυση φωνής
+eq_treble	Ενίσχυση πρίμων
+eq_pop	Ποπ
+eq_custom	Προσαρμοσμένο
+eq_by_genre	Ανά είδος
+eq_by_genre_hint	Όταν αλλάζει το τραγούδι, εφαρμόζεται η ρύθμιση του είδους του (ηλεκτρονική, ροκ, λάτιν…). Αν δεν έχει είδος, διατηρείται η δική σας ρύθμιση.
+eq_hiphop	Χιπ χοπ
+eq_rock	Ροκ
+eq_electronic	Ηλεκτρονική
+eq_heavy_metal	Χέβι μέταλ
+eq_folk	Φολκ
+eq_dance	Ντανς
+eq_jazz	Τζαζ
+eq_classical	Κλασική
+eq_latin	Λάτιν
+favorite_songs	Αγαπημένα τραγούδια
+recently_played	Αναπαράχθηκαν πρόσφατα
+most_played	Πιο συχνά αναπαραγόμενα
+with_lyrics	Με στίχους
+new_playlist	Νέα λίστα αναπαραγωγής
+playlist_name	Όνομα λίστας αναπαραγωγής
+create	Δημιουργία
+add_to_playlist_title	Προσθήκη σε λίστα αναπαραγωγής
+no_playlists	Δημιουργήστε πρώτα μια λίστα αναπαραγωγής
+recently_deleted	Πρόσφατα διαγραμμένα
+restore	Επαναφορά
+recently_deleted_hint	Επαναφέρετε ή διαγράψτε οριστικά από τη συσκευή.
+trash_empty	Ο κάδος είναι άδειος.
+empty_trash	Άδειασμα
+delete_forever	Οριστική διαγραφή
+delete_forever_title	Οριστική διαγραφή;
+delete_forever_message#one	Το αρχείο %1$d τραγουδιού θα διαγραφεί από τη συσκευή. Αυτό δεν αναιρείται.
+delete_forever_message#other	Τα αρχεία %1$d τραγουδιών θα διαγραφούν από τη συσκευή. Αυτό δεν αναιρείται.
+delete_forever_failed#one	Δεν ήταν δυνατή η διαγραφή %1$d αρχείου. Ελέγξτε την άδεια του φακέλου.
+delete_forever_failed#other	Δεν ήταν δυνατή η διαγραφή %1$d αρχείων. Ελέγξτε την άδεια του φακέλου.
+video_media	Βίντεο
+no_videos	Δεν υπάρχουν ακόμη βίντεο
+choose_video_folder	Επιλογή φακέλου βίντεο
+hardware_acceleration	Επιτάχυνση υλικού
+hardware_acceleration_intro	Η διαθεσιμότητα εξαρτάται από τη συσκευή, την έξοδο ήχου και τη μορφή.
+accel_automatic	Αυτόματη
+accel_disabled	Απενεργοποιημένη
+accel_decoding	Επιτάχυνση αποκωδικοποίησης
+accel_full	Πλήρης επιτάχυνση
+accel_adaptive	Ακραία εξοικονόμηση μπαταρίας
+accel_automatic_info	Το Android επιλέγει τη συμβατή διαδρομή.
+accel_disabled_info	Δεν ζητά επιπλέον επιτάχυνση.
+accel_decoding_info	Προτιμά αποκωδικοποίηση υλικού όταν είναι δυνατό.
+accel_full_info	Προτιμά το audio offload αν το υλικό είναι συμβατό.
+accel_adaptive_info	Μειώνει τη συνεχή εργασία: ελευθερώνει τον επεξεργαστή όταν το επιτρέπει η έξοδος ήχου και διατηρεί μια ασφαλή εναλλακτική διαδρομή.
+hardware_acceleration_note	Η επιτάχυνση αποκωδικοποίησης δεν είναι το ίδιο με το audio offload. Το Android μπορεί να επιστρέψει στη συνήθη διαδρομή.
+settings_theme	Θέμα
+immersive_screen	Πλήρης οθόνη
+immersive_screen_hint	Αποκρύπτει τις γραμμές συστήματος σε όλη την εφαρμογή: αρχική, βιβλιοθήκη, πρόγραμμα αναπαραγωγής, βίντεο, λίστες και ρυθμίσεις. Το Android μπορεί να τις εμφανίσει προσωρινά με μια χειρονομία.
+settings_language	Γλώσσα
+settings_playback	Ρυθμίσεις αναπαραγωγής
+video_settings	Βίντεο
+video_settings_hint	Τα οριζόντια βίντεο ανοίγουν σε πλήρη οθόνη και τη γεμίζουν χωρίς παραμόρφωση. Μπορείτε να αλλάξετε την περικοπή από τα χειριστήρια.
+video_controls	Χειριστήρια βίντεο
+video_controls_hint	Επιλέξτε και ταξινομήστε τα εικονίδια κάτω από την προεπισκόπηση και στο πρόγραμμα αναπαραγωγής βίντεο.
+video_preview_empty	Προεπισκόπηση βίντεο
+video_preview_empty_hint	Ξεκινήστε επιλέγοντας ένα βίντεο. Το Stone θα κρατήσει εδώ το τελευταίο που παίξατε.
+move_up	Μετακίνηση πάνω
+move_down	Μετακίνηση κάτω
+video_scale_auto	Αυτόματο (ZOOM οριζόντια, FIT κατακόρυφα)
+video_scale_fit	Προσαρμογή (FIT, χωρίς περικοπή)
+video_scale_zoom	Γέμισμα (ZOOM, διατηρεί την αναλογία)
+video_scale_fill	Τέντωμα (FILL, μπορεί να παραμορφώσει)
+video_scale_toggle	Αλλαγή περικοπής
+settings_search_hint	Αναζήτηση στις ρυθμίσεις…
+settings_no_results	Δεν υπάρχουν ρυθμίσεις για αυτή την αναζήτηση.
+settings_section_library	Βιβλιοθήκη
+settings_section_system	Σύστημα
+settings_section_appearance	Εξατομίκευση
+settings_section_about	Βοήθεια και πληροφορίες για το Stone
+playback_section_mode	Λειτουργία και ποιότητα
+playback_section_behavior	Συμπεριφορά
+audio_mode	Λειτουργία αναπαραγωγής
+system_diagnostics	Προηγμένα διαγνωστικά συστήματος
+system_diagnostics_hint	Κατάσταση του Stone, μνήμη, CPU, ήχος, μπαταρία και θερμοκρασία κατ' απαίτηση.
+diagnostics_system_status	Κατάσταση συστήματος
+diagnostics_device	Συσκευή
+diagnostics_device_model	Μοντέλο
+diagnostics_api_level	Επίπεδο API
+audio_diagnostics_intro	Αυτά τα δεδομένα διαβάζονται μόνο όταν ανοίγετε αυτή την οθόνη. Το Stone δεν παρακολουθεί τίποτα στο παρασκήνιο.
+refresh_metrics	Ανανέωση δεδομένων
+device_ram_used	Χρησιμοποιούμενη RAM συσκευής
+ram_available	Διαθέσιμη RAM
+process_heap	Μνήμη του Stone
+battery_level	Μπαταρία
+diagnostics_running	Ανάλυση…
+start_diagnostics	Έναρξη διαγνωστικών
+diagnostics_summary	Σύνοψη
+device_memory	Μνήμη συσκευής
+diagnostics_audio	Ήχος
+audio_ab_title	Δοκιμή ήχου A/B (μόνο διαγνωστικά)
+audio_ab_hint	Το A διατηρεί την τρέχουσα συμπεριφορά. Το B παραλείπει το LoudnessEnhancer χωρίς να αλλάζει την ένταση του Android ή του Stone.
+audio_ab_mode_a	Λειτουργία A: τρέχουσα συμπεριφορά
+audio_ab_mode_b	Λειτουργία B: χωρίς LoudnessEnhancer
+audio_ab_mark_loud	Σήμανση ενίσχυσης
+audio_ab_mark_normal	Σήμανση κανονικοποίησης
+diagnostics_energy	Ενέργεια
+diagnostics_advanced	Προηγμένα διαγνωστικά
+diagnostic_status	Κατάσταση
+cpu_stone	CPU του Stone
+cpu_threads	Ενεργά νήματα
+pss_total	Συνολικό PSS
+pss_native	Εγγενές PSS
+pss_dalvik	Διαχειριζόμενο PSS
+native_heap	Εγγενής σωρός
+audio_route	Διαδρομή ήχου
+audio_errors	Σφάλματα αναπαραγωγής
+audio_latency	Καθυστέρηση
+battery_temperature	Θερμοκρασία μπαταρίας
+charging_state	Φόρτιση
+charging	Φορτίζει
+not_charging	Δεν φορτίζει
+thermal_status	Θερμική κατάσταση
+low_memory	Χαμηλή μνήμη
+low_memory_threshold	Όριο χαμηλής μνήμης
+session_samples	Μετρήσεις στη συνεδρία
+not_available	Μη διαθέσιμο
+stone_consumption	Κατανάλωση του Stone
+stone_consumption_hint	Δεδομένα μόνο της διεργασίας Stone· όχι η συνολική κατανάλωση του τηλεφώνου.
+diagnostics_limitations	Η πραγματική καθυστέρηση, η ακριβής κατανάλωση σε mAh και ορισμένες ιδιότητες της συσκευής δεν είναι διαθέσιμες μέσω των συνήθων API του Android. Δεν εμφανίζονται ως πραγματικές μετρήσεις.
+export_diagnostics	Κοινοποίηση αναφοράς JSON
+audio_mode_intro	Επιλέξτε πώς θέλετε να ακούτε μουσική.
+audio_mode_battery	Εξοικονόμηση μπαταρίας
+audio_mode_balanced	Ισορροπημένη
+audio_mode_hifi	Κινηματογράφος
+audio_mode_battery_info	Για να διαρκεί περισσότερο η μπαταρία, μειώνει το φορτίο της CPU και σταματά τα ηχητικά εφέ όσο είναι ενεργή.
+audio_mode_balanced_info	Ισορροπία μεταξύ κατανάλωσης, σταθερότητας και ποιότητας.
+audio_mode_hifi_info	Δίνει προτεραιότητα στην ποιότητα και στην πλήρη επιτάχυνση, αν το επιτρέπει η συσκευή.
+quick_action_activated	%1$s ενεργό
+about_stone	Πληροφορίες για το Stone
+feedback_title	Σχόλια και προτάσεις
+feedback_report_bug	Αναφορά σφάλματος
+feedback_suggest_feature	Πρόταση λειτουργίας
+feedback_send_opinion	Αποστολή γνώμης
+feedback_category	Κατηγορία
+feedback_add_attachment	Προσθήκη στιγμιότυπου οθόνης
+feedback_remove_attachment	Αφαίρεση συνημμένου
+feedback_include_technical	Συμπερίληψη έκδοσης, Android και τρέχουσας οθόνης (προαιρετικό)
+feedback_review_before_share	Τίποτα δεν αποστέλλεται αυτόματα. Εσείς επιλέγετε την εφαρμογή αποστολής.
+feedback_share_title	Κοινοποίηση αναφοράς Stone
+feedback_subject	Αναφορά Stone
+feedback_no_share_app	Δεν υπάρχει εφαρμογή για κοινοποίηση της αναφοράς.
+feedback_type_line	Τύπος: %1$s
+feedback_category_line	Κατηγορία: %1$s
+feedback_technical_header	Επιτρεπόμενα τεχνικά δεδομένα
+feedback_app_version	Έκδοση Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Οθόνη: %1$s
+feedback_shake_title	Κουνήστε για αναφορά
+feedback_shake_hint	Ανοίγει τη φόρμα όταν κουνάτε σκόπιμα.
+feedback_lyrics	Στίχοι
+feedback_ads	Διαφημίσεις
+feedback_missing_file	Το αρχείο δεν βρέθηκε
+feedback_unplayable	Το αρχείο δεν αναπαράγεται
+feedback_stops	Η μουσική σταματά
+feedback_slow	Η εφαρμογή είναι αργή
+feedback_other	Άλλο
+feedback_details	Λεπτομέρειες *
+feedback_details_hint	Πείτε μας τη γνώμη, την ιδέα ή το πρόβλημά σας…
+feedback_attachments	Στιγμιότυπα οθόνης ή βίντεο (προαιρετικό)
+music_reminders	Υπενθυμίσεις μουσικής
+version_label	Έκδοση %1$s
+rate_stone	Αξιολογήστε μας
+privacy_policy	Πολιτική απορρήτου
+terms_service	Όροι χρήσης
+open_source_licenses	Άδειες ανοιχτού κώδικα
+theme_dark	Κάρβουνο
+theme_gray	Γκρι
+theme_midnight	Μεσάνυχτα
+theme_amoled	Μαύρο AMOLED
+theme_light	Φωτεινό
+play_with_others	Αναπαραγωγή μαζί με άλλες εφαρμογές
+play_with_others_hint	Επιτρέπει στον ήχο του Stone να αναμειγνύεται με άλλες εφαρμογές.
+gapless	Αναπαραγωγή χωρίς κενά
+gapless_hint	Ενώνει τα τραγούδια χωρίς σιωπή ανάμεσά τους και παραλείπει τη σιωπή που έχει ηχογραφηθεί στην αρχή και στο τέλος κάθε αρχείου.
+crossfade	Σταδιακή μετάβαση
+crossfade_hint	Χαμηλώνει το τέλος κάθε τραγουδιού ενώ μπαίνει το επόμενο.
+notify_new_files	Ειδοποίηση για νέα αρχεία
+audio_output_intro	Δείτε ποια έξοδο χρησιμοποιεί τώρα το Android. Η προηγμένη επιλογή εξαρτάται από το σύστημα και τις συνδεδεμένες συσκευές.
+audio_output_current	Τρέχουσα έξοδος
+audio_output_open_settings	Άνοιγμα ρυθμίσεων ήχου συστήματος
+restore_defaults	Επαναφορά προεπιλογών
+playlist_cover_title	Εξώφυλλο λίστας
+playlist_cover_message	Επιλέξτε δικό σας εξώφυλλο ή επιστρέψτε στο αυτόματο μωσαϊκό εξωφύλλων.
+choose_cover	Επιλογή εξωφύλλου
+restore_automatic_cover	Επαναφορά αυτόματου
+playing	Παίζει
+empty_playlist	Κενή λίστα αναπαραγωγής
+video_metadata_description	Περιγραφή ή σχόλιο
+video_metadata_author	Συντάκτης ή δημιουργός
+video_metadata_date	Ημερομηνία
+video_metadata_genre	Είδος
+video_metadata_frame	Χρήση τρέχοντος καρέ
+video_metadata_internal_status	Οι αλλαγές στα βίντεο .mmpt5 αποθηκεύονται στο Stone χωρίς επανεγγραφή του αρχείου.
+video_metadata_saved_native	Τα μεταδεδομένα γράφτηκαν στο αρχείο και αποθηκεύτηκαν στο Stone.
+video_metadata_saved_internal	Τα μεταδεδομένα αποθηκεύτηκαν στο Stone· το αρχικό αρχείο δεν άλλαξε.
+video_metadata_native_failed	Δεν ήταν δυνατή η αλλαγή του αρχείου. Οι αλλαγές αποθηκεύτηκαν στο Stone.
+video_metadata_keywords	Ετικέτες (λέξεις-κλειδιά)
+video_metadata_keywords_hint	συναυλία, ζωντανά, 2024
+video_metadata_date_hint	ΕΕΕΕ ή ΕΕΕΕ-ΜΜ-ΗΗ
+video_metadata_remove_cover	Αφαίρεση μικρογραφίας
+video_metadata_image_failed	Δεν ήταν δυνατή η αποθήκευση της εικόνας
+video_metadata_save_failed	Δεν ήταν δυνατή η αποθήκευση των μεταδεδομένων
+device_scan	Σάρωση ολόκληρης της συσκευής
+device_scan_subtitle	Αναζητά τα αρχεία σας .mmpt2 και .mmpt5 στο ευρετήριο του Android. Αν δεν εμφανίζονται, επιλέξτε τον φάκελό τους.
+device_scan_hint	Το Stone χρησιμοποιεί το ευρετήριο πολυμέσων του Android: είναι γρήγορο και δεν ανοίγει κάθε αρχείο. Οι φάκελοι που επιλέξατε χειροκίνητα συνεχίζουν να λειτουργούν.
+auto_rescan	Αυτόματη σάρωση
+auto_rescan_subtitle	Ενημερώνει τη βιβλιοθήκη όταν ανοίγει το Stone (το πολύ μία φορά κάθε 15 λεπτά).
+device_scan_granted	Δόθηκε πρόσβαση: γίνεται σάρωση όλης της συσκευής.
+device_scan_missing	Λείπει η άδεια για μουσική και βίντεο.
+device_scan_grant	Παροχή πρόσβασης
+device_scan_open_settings	Άνοιγμα ρυθμίσεων εφαρμογής
+tags_saved_in_file	Οι ετικέτες αποθηκεύτηκαν στο αρχικό αρχείο.
+tags_format_unsupported	Οι ετικέτες επεξεργάζονται μόνο σε αρχεία .mmpt2. Μετατρέψτε πρώτα αυτό το αρχείο.
+audio_mode_sleepy	Ύπνος
+audio_mode_sleepy_info	Για ακρόαση στο κρεβάτι χωρίς να ενοχλείτε: η μέγιστη ένταση μένει στο 10% και τα χαμηλότερα επίπεδα ακούγονται απαλά. Εξοικονομεί μπαταρία.
+audio_mode_sports	Άθληση
+audio_mode_sports_info	Για συγκέντρωση εν κινήσει: καλή ποιότητα και σταθερή αναπαραγωγή. Έτοιμο για ακύρωση θορύβου.
+anc_coming_soon	Η ακύρωση θορύβου θα έρθει με τα ενσύρματα ακουστικά. Δεν είναι ακόμη διαθέσιμη.
+anc	Ακύρωση θορύβου (ANC)
+folder_count#one	%1$d φάκελος
+folder_count#other	%1$d φάκελοι
+video_rotate	Περιστροφή οθόνης
+video_rewind_10	Πίσω 10 δ
+video_forward_10	Μπροστά 10 δ
+video_mute	Σίγαση
+play_mode	Λειτουργία αναπαραγωγής
+information	Πληροφορίες
+video_scale_short_auto	Αυτόματο
+video_scale_short_fit	Αρχικό
+video_scale_short_zoom	Γέμισμα
+video_scale_short_fill	Τέντωμα
+repeat_off	Επανάληψη ανενεργή
+hold_speed_banner	Ταχύτητα αναπαραγωγής
+selection_add_to	Προσθήκη σε
+selection_play_next	Αναπαραγωγή ως επόμενο
+selection_no_playlists	Δεν έχετε ακόμη λίστες. Δημιουργήστε μία στην καρτέλα Λίστες αναπαραγωγής.
+close	Κλείσιμο
+tags_edit_title	Επεξεργασία ετικετών
+video_edit_title	Επεξεργασία στοιχείων βίντεο
+tags_suggestion	Προτεινόμενα στοιχεία τραγουδιού
+tags_suggestion_name	Όνομα: %1$s
+tags_suggestion_artist	Καλλιτέχνης: %1$s
+tags_replace	Αντικατάσταση
+tags_name	Όνομα
+tags_artist_hint	Πληκτρολογήστε το όνομα του καλλιτέχνη
+tags_change	Αλλαγή
+tags_path	Διαδρομή αρχείου
+tags_duration	Διάρκεια
+tags_size	Μέγεθος
+video_more_details	Περισσότερες λεπτομέρειες
+color_gold	Χρυσό
+color_blue	Μπλε
+color_white	Λευκό
+color_coffee	Καφέ
+color_green	Πράσινο
+color_red	Κόκκινο
+color_purple	Μωβ
+color_pink	Ροζ
+color_soft	Απαλό γκρι
+color_accent	Όπως η έμφαση
+theme_coffee	Καφές
+theme_golden	Σκούρο χρυσό
+custom_intro	Αλλάξτε χρώματα, μεγέθη, εικόνες και το όνομα του Stone. Βλέπετε τις αλλαγές αμέσως.
+custom_accent	Χρώμα έμφασης (γραμμές, επιλογή, ενεργά εικονίδια)
+custom_text_color	Χρώμα κειμένου
+custom_icon_color	Χρώμα εικονιδίων
+custom_font_size	Μέγεθος γραμματοσειράς
+custom_icon_size	Μέγεθος εικονιδίων
+custom_background	Εικόνα φόντου
+custom_avatar	Δική σας εικόνα (μόνο στο Stone)
+custom_pick_image	Επιλογή από τη συλλογή
+custom_remove_image	Αφαίρεση
+custom_app_name	Όνομα εφαρμογής
+custom_app_name_hint	Εμφανίζεται στο Stone και στη συντόμευση.
+custom_shortcut	Δημιουργία συντόμευσης με αυτό το όνομα και την εικόνα
+custom_shortcut_hint	Το Android δεν επιτρέπει σε μια εφαρμογή να αλλάξει το εικονίδιο ή το όνομά της στη λίστα εφαρμογών· η συντόμευση εμφανίζεται στην αρχική οθόνη με την εικόνα και το όνομα που επιλέξατε.
+custom_shortcut_unsupported	Η εφαρμογή εκκίνησης δεν υποστηρίζει καρφιτσωμένες συντομεύσεις.
+custom_reset	Επαναφορά εξατομίκευσης
+audio_mode_custom	Προσαρμοσμένη
+audio_mode_custom_info	Η δική σας μέγιστη ένταση και ενίσχυση (Ρυθμίσεις › Επίπεδα ήχου).
+audio_levels_title	Επίπεδα ήχου
+audio_levels_intro	Ρυθμίστε τη μέγιστη ένταση και την ενίσχυση για κάθε λειτουργία. Η ενίσχυση χαμηλώνει ή δυναμώνει τον ήχο πέρα από την ένταση του Android.
+audio_levels_battery	Η εξοικονόμηση μπαταρίας χρησιμοποιεί πάντα το 100% του Android, χωρίς εφέ.
+audio_levels_reset	Επαναφορά επιπέδων
+layout_compact_action	Προβολή ως συμπαγής λίστα
+theme_ocean	Ωκεανός
+theme_forest	Δάσος
+theme_wine	Κρασί
+theme_violet	Βιολέτα
+theme_slate	Σχιστόλιθος
+api_copied	Αντιγράφηκε
+api_confirm_title	Ένας πράκτορας θέλει να κάνει μια αλλαγή
+api_confirm_allow	Να επιτρέπεται
+api_confirm_deny	Απόρριψη
+color_orange	Πορτοκαλί
+color_teal	Γαλαζοπράσινο
+color_custom	Δικό μου
+custom_hue	Απόχρωση
+custom_saturation	Κορεσμός
+custom_brightness	Φωτεινότητα
+custom_color_hint	Μετακινήστε τα ρυθμιστικά ή πληκτρολογήστε ένα χρώμα, για παράδειγμα #3FA7FF.
+custom_launcher_icon	Μασκότ και εικονίδιο αρχικής οθόνης
+custom_launcher_icon_hint	Η μασκότ που επιλέγετε εμφανίζεται στο Stone και ως εικονίδιο στην αρχική οθόνη. Ορισμένες εφαρμογές εκκίνησης χρειάζονται λίγα δευτερόλεπτα για ανανέωση.
+sleep_timer_remaining	Απομένουν %1$s · έως %2$s
+sleep_add_minutes	+%1$d λ
+sleep_fade_out	Σταδιακό χαμήλωμα στο τέλος
+sleep_fade_out_hint	Ο ήχος σβήνει αργά στο τελευταίο μισό λεπτό.
+sleep_end_of_track	Στο τέλος αυτού του τραγουδιού
+crossfade_seconds	%1$d δ
+mascot_penguin	Πιγκουίνος
+mascot_panda	Πάντα
+mascot_koala	Κοάλα
+mascot_otter	Βίδρα
+feedback_header_hint	Πείτε μας την πρόταση, την ιδέα ή το πρόβλημά σας και βοηθήστε μας να βελτιώσουμε την εφαρμογή.
+feedback_send_report	Αποστολή αναφοράς
+feedback_send_suggestion	Αποστολή πρότασης
+onboarding_choose_language	Επιλέξτε γλώσσα
+onboarding_start	Έναρξη
+onboarding_permission_title	Για αναπαραγωγή της μουσικής και των βίντεό σας
+onboarding_permission_hint	Επιτρέψτε στο Stone να έχει πρόσβαση στη μουσική και τα βίντεο αυτού του τηλεφώνου. Η αναζήτηση ξεκινά μόλις το επιτρέψετε, ώστε όλα να είναι έτοιμα όταν μπείτε.
+lyrics_auto_title	Αυτόματη εύρεση
+lyrics_auto_searching	Αναζήτηση στο lrclib.net…
+lyrics_auto_none	Αυτό το τραγούδι δεν βρέθηκε. Δοκιμάστε στο διαδίκτυο.
+lyrics_auto_offline	Χωρίς σύνδεση στο lrclib.net. Δοκιμάστε στο διαδίκτυο.
+lyrics_auto_web	Αναζήτηση στο διαδίκτυο
+lyrics_auto_synced	Συγχρονισμένοι
+lyrics_auto_plain	Κείμενο
+lyrics_auto_match	Αντιστοιχία: %1$d%%
+lyrics_browser_select_hint	Πατήστε Αντιγραφή: το Stone βρίσκει τους στίχους και τους μεταφέρει στον επεξεργαστή. Αν δεν τους βρει, επιλέξτε τους στη σελίδα.
+custom_background_wallpaper	Ταπετσαρία
+custom_background_focus	Εστίαση
+custom_background_opacity	Αδιαφάνεια: %1$d%%
+custom_background_hint	Όσο μεγαλύτερη η αδιαφάνεια, τόσο περισσότερο φαίνεται η φωτογραφία, αλλά τόσο δυσκολότερα διαβάζεται το κείμενο. Η εστίαση φωτίζει το κέντρο και σκουραίνει τις άκρες.
+lyrics_browser_failed	Η σελίδα δεν φορτώθηκε. Ελέγξτε τη σύνδεση ή επιλέξτε άλλη πηγή παραπάνω.
+new_files_split	Τραγούδια: %1$d · Βίντεο: %2$d
+notify_new_files_hint	Ειδοποιεί όταν η σάρωση βρίσκει νέα τραγούδια ή βίντεο.
+new_files_title#one	%1$d νέο αρχείο στο Stone
+new_files_title#other	%1$d νέα αρχεία στο Stone
+play_mode_all	Επανάληψη όλων
+play_mode_one	Επανάληψη ενός τραγουδιού
+play_mode_shuffle	Τυχαία αναπαραγωγή όλων
+playlist_no_songs_yet	Δεν υπάρχουν ακόμη τραγούδια
+artwork_shape	Σχήμα εξωφύλλου
+artwork_round	Στρογγυλό σχήμα
+artwork_square	Τετράγωνο σχήμα
+artwork_fullscreen	Πλήρης οθόνη
+artwork_fullscreen_hint	Το εξώφυλλο γεμίζει όλο το πρόγραμμα αναπαραγωγής, πίσω από τα χειριστήρια
+genres	Είδη
+genre_unknown	Χωρίς είδος
+genre_count#one	%1$d είδος
+genre_count#other	%1$d είδη
+custom_font_style	Στυλ γραμματοσειράς
+custom_font_roman	Κανονικά
+custom_font_italic	Πλάγια
+widget_idle	Πατήστε για άνοιγμα του Stone
+widget_description	Ελέγξτε τη μουσική από την αρχική οθόνη
+recommendations_title	Προτάσεις για εσάς
+recommendations_empty	Προσθέστε περισσότερη μουσική για να λάβετε προτάσεις.
+lyrics_follow	Παρακολούθηση τραγουδιού
+lyrics_file_saved	Οι στίχοι αποθηκεύτηκαν και στο αρχείο: ταξιδεύουν με το τραγούδι όταν το στέλνετε.
+lyrics_file_failed	Οι στίχοι αποθηκεύτηκαν στο Stone αλλά όχι στο αρχείο: %1$s
+lyrics_file_unsupported	Οι στίχοι αποθηκεύτηκαν στο Stone. Μόνο τα αρχεία .mmpt2 μπορούν να κρατούν τους στίχους μέσα στο αρχείο.
+settings_section_audio	Ήχος
+settings_section_video	Βίντεο
+settings_section_notifications	Ειδοποιήσεις
+personalization_title	Θέμα και εξατομίκευση
+notify_songs	Νέα τραγούδια
+notify_videos	Νέα βίντεο
+notify_when	Πότε να ειδοποιεί
+notify_instant	Αμέσως
+notify_scheduled	Σε προγραμματισμένη ημερήσια σύνοψη
+notify_time	Ώρα σύνοψης
+reminder_time	Ώρα υπενθύμισης
+music_reminders_hint	Μια καθημερινή πρόσκληση να ακούσετε μουσική την ώρα που επιλέγετε.
+reminder_title	Ώρα για τη μουσική σας
+reminder_text	Πατήστε για να ανοίξετε το Stone και να συνεχίσετε να ακούτε.
+notify_inexact	Για εξοικονόμηση μπαταρίας, το Android μπορεί να εμφανίσει τις προγραμματισμένες ειδοποιήσεις λίγα λεπτά νωρίτερα ή αργότερα.
+settings_output_and_alerts	Έξοδος ήχου
+audio_levels_pick	Επιλέξτε λειτουργία και ρυθμίστε τον ήχο.
+audio_levels_sleepy_hint	Απαλός ήχος
+audio_levels_balanced_hint	Για κάθε μέρα
+audio_levels_hifi_hint	Περισσότερη δύναμη
+audio_levels_custom_hint	Όπως σας αρέσει
+audio_levels_active	Ενεργή
+audio_levels_independent	Ανεξάρτητες ρυθμίσεις αυτής της λειτουργίας
+audio_levels_max	Μέγιστη ένταση
+audio_levels_gain	Ενίσχυση
+audio_levels_saved	Οι αλλαγές αποθηκεύονται μόνο σε αυτή τη λειτουργία.
+tags_auto_title	Αυτόματη συμπλήρωση
+tags_auto_searching	Αναζήτηση τραγουδιού…
+tags_auto_none	Αυτό το τραγούδι δεν βρέθηκε.
+tags_auto_offline	Χωρίς σύνδεση στον κατάλογο. Ελέγξτε το διαδίκτυο.
+video_unlock	Ξεκλείδωμα
+video_lock	Κλείδωμα οθόνης
+video_size	Μέγεθος
+video_background_play	Αναπαραγωγή στο παρασκήνιο
+video_night_mode	Νυχτερινή λειτουργία
+video_brightness	Φωτεινότητα
+video_volume	Ένταση
+video_properties	Ιδιότητες
+video_duration	Διάρκεια
+video_resolution	Ανάλυση
+video_file_size	Μέγεθος αρχείου
+video_modified	Τροποποιήθηκε
+crash_last_title	Τελευταίο απρόσμενο κλείσιμο
+crash_last_hint	Αντιγράψτε ή κοινοποιήστε για να το διορθώσουμε. Αποθηκεύεται μόνο σε αυτό το τηλέφωνο.
+crash_copy	Αντιγραφή
+hub_link_permission	Σύνδεση με το Gateway Hub
+act_permission	Εντολές μεταξύ των εφαρμογών της οικογένειας
+quick_tools	Γρήγορα εργαλεία
+mode_on	Ενεργό
+mode_off	Ανενεργό
+look_tab_appearance	Εμφάνιση
+look_tab_player	Πρόγραμμα αναπαραγωγής
+look_tab_identity	Ταυτότητα
+artwork_spin	Περιστροφή κατά την αναπαραγωγή
+look_preview	Προεπισκόπηση
+look_preview_song	Δείγμα τραγουδιού
+genre_sort_name	Όνομα (Α–Ω)
+genre_sort_name_reverse	Όνομα (Ω–Α)
+genre_sort_most	Πρώτα με περισσότερα τραγούδια
+genre_sort_least	Πρώτα με λιγότερα τραγούδια
+hub_ipc_title	Σύνδεση IPC με το Gateway Hub
+hub_ipc_intro	Το Stone δεν ανοίγει θύρες ούτε έχει δημόσιο σύνδεσμο: τα εργαλεία του είναι διαθέσιμα μόνο για το Arka (Gateway Hub) μέσω του εγγενούς IPC του Android. Το Arka αποφασίζει τι θα χρησιμοποιήσει με φωνή, στη συνομιλία ή μέσω της εξωτερικής του γέφυρας.
+hub_ipc_on	Το Arka μπορεί να χρησιμοποιεί τα εργαλεία του Stone
+hub_ipc_off	Κανείς εκτός του Stone δεν μπορεί να χρησιμοποιήσει τα εργαλεία του
+hub_ipc_secure	Επαληθευμένη υπογραφή · πιστοποιημένο κανάλι IPC
+hub_ipc_secure_hint	Μόνο το επίσημο πακέτο Arka, με τη δική σας υπογραφή. Κάθε αίτημα είναι υπογεγραμμένο (HMAC-SHA256 ανά συνεδρία). 0 ανοιχτές θύρες.
+hub_ipc_go	Μετάβαση στο Hub
+hub_ipc_activity	Πρόσφατη δραστηριότητα
+hub_ipc_none	Το Arka δεν έχει καλέσει ακόμη τίποτα.
+hub_ipc_denied	απορρίφθηκε
+hub_ipc_no_arka	Εγκαταστήστε το Arka (Gateway Hub) για να συνδέσετε το Stone.
+hub_ipc_status_on	Συνδεδεμένο μέσω IPC
+hub_ipc_status_off	Ανενεργό
+motor_folder	Φάκελος προορισμού
+conv_menu	Μετατροπέας
+conv_hint	Μετατρέψτε τη μουσική σε .mmpt2 και το βίντεο σε .mmpt5, τις δικές μορφές του Stone: μόνο αυτές αναπαράγει. Επιλέξτε φάκελο προέλευσης και προορισμού· τα πρωτότυπα μένουν αμετάβλητα.
+conv_formats	Δέχεται MP3, M4A, AAC, FLAC, OGG και WAV (σε .mmpt2) και βίντεο MP4, MOV, M4V και 3GP (σε .mmpt5, με δικό του κωδικοποιητή βίντεο· κάθε βίντεο διαρκεί λίγα λεπτά).
+conv_source	Φάκελος προέλευσης
+conv_destination	Φάκελος προορισμού
+conv_no_folder	Δεν επιλέχθηκε
+conv_pick	Επιλογή φακέλου
+conv_change	Αλλαγή
+conv_start	Έναρξη μετατροπής
+conv_stop	Διακοπή
+conv_slow	Ήρεμη μετατροπή
+conv_slow_hint	Ένα τραγούδι τη φορά, με παύσεις: το τηλέφωνο δεν ζεσταίνεται και οι άλλες εφαρμογές λειτουργούν ομαλά. Διαρκεί περισσότερο.
+conv_same_folder	Η προέλευση και ο προορισμός δεν μπορούν να είναι ο ίδιος φάκελος.
+conv_progress	Μετατροπή %1$d από %2$d: %3$s
+conv_done	Ολοκληρώθηκε: %1$d μετατράπηκαν, %2$d υπήρχαν ήδη, %3$d με σφάλμα.
+conv_completed#one	%1$d ήδη μετατρεπόμενο τραγούδι πήρε το εξώφυλλο και τις ετικέτες του πρωτοτύπου.
+conv_completed#other	%1$d ήδη μετατρεπόμενα τραγούδια πήραν το εξώφυλλο και τις ετικέτες του πρωτοτύπου.
+conv_stopped	Διακόπηκε: %1$d μετατράπηκαν, %2$d υπήρχαν ήδη, %3$d με σφάλμα. Μπορείτε να συνεχίσετε τα υπόλοιπα.
+conv_empty	Ο φάκελος προέλευσης δεν περιέχει ήχο ή βίντεο σε υποστηριζόμενη μορφή.
+conv_no_engine	Η μηχανή του Stone δεν είναι διαθέσιμη σε αυτό το τηλέφωνο.
+conv_no_access	Το Stone δεν μπορεί να διαβάσει τον φάκελο προέλευσης ή να γράψει στον προορισμό.
+new_music_channel	Νέα μουσική για μετατροπή
+new_music_text	Μετατροπή σε .mmpt2 / .mmpt5; Μετατρέπεται μόνο αυτή η μουσική, όχι όλος ο φάκελος.
+new_music_convert	Μετατροπή
+new_music_busy	Ο μετατροπέας εκτελείται ήδη. Δείτε Ρυθμίσεις › Μετατροπέας.
+new_music_title#one	%1$d νέο τραγούδι χωρίς μετατροπή
+new_music_title#other	%1$d νέα τραγούδια χωρίς μετατροπή
+new_music_converting#one	Μετατροπή %1$d νέου αρχείου…
+new_music_converting#other	Μετατροπή %1$d νέων αρχείων…
+color_palette	Παλέτα
+sort_language	Γλώσσα
+tags_language_hint	Π.χ.: ell, eng, ελληνικά
+playlist_edit	Επεξεργασία
+playlist_change_image	Αλλαγή εικόνας
+add_songs	Προσθήκη τραγουδιών
+add_action	Προσθήκη
+delete_playlist	Διαγραφή λίστας αναπαραγωγής
+delete_playlist_message	Η λίστα θα διαγραφεί· τα τραγούδια μένουν στη βιβλιοθήκη σας.
+sort_added	Σειρά προσθήκης
+rename	Μετονομασία
+playlist_remove_selected	Αφαίρεση (%1$d)
+state_error_title	Κάτι πήγε στραβά
+state_error_message	Δεν ήταν δυνατή η ολοκλήρωση. Μπορείτε να επιστρέψετε ή να δοκιμάσετε ξανά.
+state_retry	Δοκιμή ξανά
+state_back	Πίσω
+state_offline	Χωρίς σύνδεση. Ό,τι χρειάζεται internet θα γίνει όταν συνδεθείτε ξανά.
+state_loading	Φόρτωση
+state_songs_message	Επιλέξτε τον φάκελο όπου κρατάτε τη μουσική σας και το Stone θα τη δείξει εδώ.
+state_songs_action	Επιλογή φακέλου μουσικής
+state_videos_message	Επιλέξτε τον φάκελο όπου κρατάτε τα βίντεό σας και θα εμφανιστούν εδώ.
+state_videos_action	Επιλογή φακέλου βίντεο
+state_search_message	Δοκιμάστε άλλες λέξεις ή διαγράψτε την αναζήτηση.
+state_smart_empty_title	Δεν υπάρχουν ακόμα τραγούδια εδώ
+state_favorites_message	Πατήστε την καρδιά ενός τραγουδιού και θα εμφανιστεί εδώ.
+state_recent_message	Τα τραγούδια που ακούτε θα εμφανίζονται εδώ.
+state_most_message	Ακούστε μουσική και εδώ θα βλέπετε τι παίζει περισσότερο.
+state_lyrics_message	Τα τραγούδια με αποθηκευμένους στίχους θα εμφανίζονται εδώ.
+state_picker_empty_title	Δεν έμειναν τραγούδια για προσθήκη
+state_picker_empty_message	Όλα τα τραγούδια σας είναι ήδη σε αυτή τη λίστα αναπαραγωγής.
+state_playlist_name_required	Γράψτε ένα όνομα για τη λίστα αναπαραγωγής.
+state_video_date_invalid	Χρησιμοποιήστε ΕΕΕΕ, ΕΕΕΕ-ΜΜ ή ΕΕΕΕ-ΜΜ-ΗΗ με ημερομηνία που υπάρχει.
+state_hex_invalid	Χρησιμοποιήστε τη μορφή #RRGGBB, για παράδειγμα #C5A65C.
+state_cover_download_failed	Δεν ήταν δυνατή η λήψη του εξωφύλλου. Ελέγξτε το internet ή επιλέξτε ένα από τη συλλογή σας.

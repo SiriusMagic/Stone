@@ -1,0 +1,634 @@
+home	Sākums
+choose_song_to_play	Izvēlieties dziesmu atskaņošanai
+open_player	Atvērt atskaņotāju
+open_video	Atvērt video
+playback_channel	Atskaņošana
+choose_folder	Pievienot mapi
+search	Meklēt dziesmas, izpildītājus, albumus…
+songs	Dziesmas
+folders	Mapes
+artists	Izpildītāji
+albums	Albumi
+no_results	Dziesmas netika atrastas.
+scan_failed	Bibliotēku neizdevās atjaunināt. Iepriekšējā bibliotēka ir saglabāta; mēģiniet vēlāk.
+scan_folder_unreadable	Nevar nolasīt %1$s. Pieskarieties šeit, lai to izvēlētos vēlreiz; pārējā bibliotēka ir atjaunināta.
+playback_failed	Šo dziesmu nevar atskaņot. Pārbaudiet failu un tā mapes atļauju.
+playback_connect_failed	Neizdevās izveidot savienojumu ar atskaņotāju. Atveriet Stone vēlreiz.
+play	Atskaņot
+pause	Pauze
+next	Nākamā
+previous	Iepriekšējā
+back	Atpakaļ
+shuffle	Jaukt
+repeat	Atkārtot
+volume	Skaļums
+queue	Tālāk
+now_playing	Tagad skan
+seek	Atskaņošanas pozīcija
+search_toggle	Meklēt
+clear_search	Notīrīt meklēšanu
+no_songs	Vēl nav dziesmu
+videos	Video
+video_count#zero	%1$d video
+video_count#one	%1$d video
+video_count#other	%1$d video
+audio_only	Tikai audio
+video_folders	Video mapes
+video_layout_grid	Rādīt kā režģi
+video_layout_list	Rādīt kā sarakstu
+playlists	Atskaņošanas saraksti
+sort	Kārtot
+settings	Iestatījumi
+sort_title	Nosaukums (A–Ž)
+sort_duration	Ilgums
+sort_size	Lielums
+sort_most_played	Visvairāk klausītās
+sort_lyrics	Dziesmu vārdi
+ascending	Augošā secībā
+descending	Dilstošā secībā
+song_count#zero	%1$d dziesmu
+song_count#one	%1$d dziesma
+song_count#other	%1$d dziesmas
+tap_to_play	Pieskarieties, lai atskaņotu
+player_now	Tagad skan
+close_player	Aizvērt atskaņotāju
+favorite	Izlase
+more_options	Vairāk
+equalizer	Ekvalaizers
+analyze_audio	Analizēt audio
+compare_original	Salīdzināt ar oriģinālu
+lyrics	Dziesmas vārdi
+lyrics_badge	Vārdi
+lyrics_add	Pievienot vārdus
+lyrics_edit	Rediģēt vārdus
+lyrics_paste	Ielīmēt
+save	Saglabāt
+lyrics_placeholder	Ielīmējiet dziesmas vārdus vai LRC saturu…
+no_lyrics	Nav vārdu
+search_lyrics	Meklēt vārdus
+lyrics_browser_title	Meklēt vārdus
+lyrics_browser_copy	Kopēt
+lyrics_select_to_copy	Vispirms atlasiet tekstu.
+go_to_current_song	Pāriet uz pašreizējo dziesmu
+clear_queue	Notīrīt rindu
+clear_queue_title	Notīrīt atskaņošanas rindu
+clear_queue_message	Vai notīrīt pašreizējo atskaņošanas rindu?
+hold_to_reorder	Turiet, lai mainītu secību
+repeat_one	Atkārtot vienu
+repeat_all	Atkārtot visas
+tag_editor	Tagu redaktors
+cover	Vāciņš
+add_to_playlist	Pievienot sarakstam
+share	Kopīgot
+speed	Ātrums
+set_ringtone	Iestatīt kā zvana signālu
+sleep_timer	Miega taimeris
+sleep_timer_active	Miega taimeris ir aktīvs
+delete	Dzēst
+manage	Pārvaldīt
+delete_album	Dzēst albumu
+select_all	Atlasīt visu
+selected_count#zero	Atlasītas %1$d
+selected_count#one	Atlasīta %1$d
+selected_count#other	Atlasītas %1$d
+delete_selected_message#zero	Vai dzēst %1$d atlasītās dziesmas?
+delete_selected_message#one	Vai dzēst %1$d atlasīto dziesmu?
+delete_selected_message#other	Vai dzēst %1$d atlasītās dziesmas?
+video_scale	Mērogs
+default_value	Noklusējums
+off	Izslēgt
+minutes_later#zero	Pēc %1$d minūtēm
+minutes_later#one	Pēc %1$d minūtes
+minutes_later#other	Pēc %1$d minūtēm
+finish_current_track	Pabeigt pēdējo dziesmu
+custom_sleep_time	Pielāgots laiks
+hours	h
+minutes_short	min
+set_sleep_timer	Iestatīt miega taimeri
+custom	Pielāgots
+set_custom	Iestatīt
+artist	Izpildītājs
+album	Albums
+genre	Žanrs
+ringtone_start	Fragmenta sākums: %1$s
+ringtone_ready	Zvana signāls iestatīts
+ringtone_failed	Zvana signālu neizdevās iestatīt
+allow_and_continue	Atļaut un turpināt
+delete_song_title	Vai dzēst dziesmu?
+delete_song_message	Dziesma tiks pārvietota uz Nesen dzēstie. Pats fails vēl netiek dzēsts.
+cancel	Atcelt
+eq_normal	Normāls
+eq_bass	Basu pastiprinājums
+eq_voice	Balss pastiprinājums
+eq_treble	Augsto pastiprinājums
+eq_pop	Pops
+eq_custom	Pielāgots
+eq_by_genre	Pēc žanra
+eq_by_genre_hint	Mainot dziesmu, tiek lietots tās žanra iestatījums (elektroniskā, roks, latīņamerikāņu…). Ja žanra nav, saglabājas jūsu iestatījums.
+eq_hiphop	Hiphops
+eq_rock	Roks
+eq_electronic	Elektroniskā
+eq_heavy_metal	Smagais metāls
+eq_folk	Folks
+eq_dance	Deju
+eq_jazz	Džezs
+eq_classical	Klasiskā
+eq_latin	Latīņamerikāņu
+favorite_songs	Iecienītās dziesmas
+recently_played	Nesen atskaņotās
+most_played	Visvairāk atskaņotās
+with_lyrics	Ar vārdiem
+new_playlist	Jauns atskaņošanas saraksts
+playlist_name	Saraksta nosaukums
+create	Izveidot
+add_to_playlist_title	Pievienot sarakstam
+no_playlists	Vispirms izveidojiet atskaņošanas sarakstu
+recently_deleted	Nesen dzēstie
+restore	Atjaunot
+recently_deleted_hint	Atjaunojiet vai neatgriezeniski dzēsiet no ierīces.
+trash_empty	Atkritne ir tukša.
+empty_trash	Iztukšot
+delete_forever	Dzēst neatgriezeniski
+delete_forever_title	Vai dzēst neatgriezeniski?
+delete_forever_message#zero	%1$d dziesmu faili tiks dzēsti no ierīces. To nevar atsaukt.
+delete_forever_message#one	%1$d dziesmas fails tiks dzēsts no ierīces. To nevar atsaukt.
+delete_forever_message#other	%1$d dziesmu faili tiks dzēsti no ierīces. To nevar atsaukt.
+delete_forever_failed#zero	Neizdevās dzēst %1$d failus. Pārbaudiet mapes atļauju.
+delete_forever_failed#one	Neizdevās dzēst %1$d failu. Pārbaudiet mapes atļauju.
+delete_forever_failed#other	Neizdevās dzēst %1$d failus. Pārbaudiet mapes atļauju.
+video_media	Video
+no_videos	Vēl nav video
+choose_video_folder	Izvēlēties video mapi
+hardware_acceleration	Aparatūras paātrinājums
+hardware_acceleration_intro	Pieejamība ir atkarīga no ierīces, audio izvades un formāta.
+accel_automatic	Automātiski
+accel_disabled	Izslēgts
+accel_decoding	Dekodēšanas paātrinājums
+accel_full	Pilns paātrinājums
+accel_adaptive	Maksimāls akumulatora taupīšanas režīms
+accel_automatic_info	Android izvēlas saderīgu ceļu.
+accel_disabled_info	Nepieprasa papildu paātrinājumu.
+accel_decoding_info	Ja iespējams, dod priekšroku aparatūras dekodēšanai.
+accel_full_info	Dod priekšroku audio offload, ja aparatūra ir saderīga.
+accel_adaptive_info	Samazina nepārtrauktu darbu: atbrīvo procesoru, kad audio izvade to atļauj, un saglabā drošu rezerves ceļu.
+hardware_acceleration_note	Dekodēšanas paātrinājums nav tas pats, kas audio offload. Android var atgriezties pie parastā ceļa.
+settings_theme	Motīvs
+immersive_screen	Pilnekrāna režīms
+immersive_screen_hint	Paslēpj sistēmas joslas visā lietotnē: sākums, bibliotēka, atskaņotājs, video, saraksti un iestatījumi. Android tās var īslaicīgi parādīt ar žestu.
+settings_language	Valoda
+settings_playback	Atskaņošanas iestatījumi
+video_settings	Video
+video_settings_hint	Horizontālie video tiek atvērti pilnekrānā un aizpilda to bez kropļojumiem. Apgriešanu var mainīt atskaņotāja vadīklās.
+video_controls	Video vadīklas
+video_controls_hint	Izvēlieties un sakārtojiet ikonas zem priekšskatījuma un video atskaņotājā.
+video_preview_empty	Video priekšskatījums
+video_preview_empty_hint	Sāciet, izvēloties video. Stone šeit saglabās pēdējo atskaņoto.
+move_up	Pārvietot uz augšu
+move_down	Pārvietot uz leju
+video_scale_auto	Automātiski (ZOOM horizontāli, FIT vertikāli)
+video_scale_fit	Ietilpināt (FIT, bez apgriešanas)
+video_scale_zoom	Aizpildīt (ZOOM, saglabā proporcijas)
+video_scale_fill	Izstiept (FILL, var kropļot)
+video_scale_toggle	Mainīt apgriešanu
+settings_search_hint	Meklēt iestatījumos…
+settings_no_results	Šim meklējumam nav iestatījumu.
+settings_section_library	Bibliotēka
+settings_section_system	Sistēma
+settings_section_appearance	Pielāgošana
+settings_section_about	Palīdzība un par Stone
+playback_section_mode	Režīms un kvalitāte
+playback_section_behavior	Darbība
+audio_mode	Atskaņošanas režīms
+system_diagnostics	Papildu sistēmas diagnostika
+system_diagnostics_hint	Stone stāvoklis, atmiņa, CPU, audio, akumulators un temperatūra pēc pieprasījuma.
+diagnostics_system_status	Sistēmas stāvoklis
+diagnostics_device	Ierīce
+diagnostics_device_model	Modelis
+diagnostics_api_level	API līmenis
+audio_diagnostics_intro	Šie dati tiek nolasīti tikai tad, kad atverat šo ekrānu. Stone fonā neko neuzrauga.
+refresh_metrics	Atsvaidzināt datus
+device_ram_used	Izmantotā ierīces RAM
+ram_available	Pieejamā RAM
+process_heap	Stone atmiņa
+battery_level	Akumulators
+diagnostics_running	Analizē…
+start_diagnostics	Sākt diagnostiku
+diagnostics_summary	Kopsavilkums
+device_memory	Ierīces atmiņa
+diagnostics_audio	Audio
+audio_ab_title	Audio A/B tests (tikai diagnostika)
+audio_ab_hint	A saglabā pašreizējo darbību. B izlaiž LoudnessEnhancer, nemainot Android vai Stone skaļumu.
+audio_ab_mode_a	Režīms A: pašreizējā darbība
+audio_ab_mode_b	Režīms B: bez LoudnessEnhancer
+audio_ab_mark_loud	Atzīmēt pastiprinājumu
+audio_ab_mark_normal	Atzīmēt normalizāciju
+diagnostics_energy	Enerģija
+diagnostics_advanced	Papildu diagnostika
+diagnostic_status	Stāvoklis
+cpu_stone	Stone CPU
+cpu_threads	Aktīvie pavedieni
+pss_total	Kopējais PSS
+pss_native	Vietējais PSS
+pss_dalvik	Pārvaldītais PSS
+native_heap	Vietējā kaudze
+audio_route	Audio ceļš
+audio_errors	Atskaņošanas kļūdas
+audio_latency	Latentums
+battery_temperature	Akumulatora temperatūra
+charging_state	Uzlāde
+charging	Notiek uzlāde
+not_charging	Netiek uzlādēts
+thermal_status	Termiskais stāvoklis
+low_memory	Maz atmiņas
+low_memory_threshold	Zemas atmiņas slieksnis
+session_samples	Mērījumi sesijā
+not_available	Nav pieejams
+stone_consumption	Stone patēriņš
+stone_consumption_hint	Dati tikai par Stone procesu; tas nav kopējais tālruņa patēriņš.
+diagnostics_limitations	Faktiskais latentums, precīzs patēriņš mAh un dažas ierīces īpašības nav pieejamas ar parastajiem Android API. Tās netiek rādītas kā faktiski mērījumi.
+export_diagnostics	Kopīgot JSON pārskatu
+audio_mode_intro	Izvēlieties, kā vēlaties klausīties mūziku.
+audio_mode_battery	Akumulatora taupīšana
+audio_mode_balanced	Līdzsvarots
+audio_mode_hifi	Kino
+audio_mode_battery_info	Lai akumulators kalpotu ilgāk, darbības laikā samazina CPU noslodzi un aptur skaņas efektus.
+audio_mode_balanced_info	Līdzsvars starp patēriņu, stabilitāti un kvalitāti.
+audio_mode_hifi_info	Dod priekšroku kvalitātei un pilnam paātrinājumam, ja ierīce to atļauj.
+quick_action_activated	%1$s ieslēgts
+about_stone	Par Stone
+feedback_title	Atsauksmes un ieteikumi
+feedback_report_bug	Ziņot par kļūdu
+feedback_suggest_feature	Ieteikt funkciju
+feedback_send_opinion	Nosūtīt viedokli
+feedback_category	Kategorija
+feedback_add_attachment	Pievienot ekrānuzņēmumu
+feedback_remove_attachment	Noņemt pielikumu
+feedback_include_technical	Iekļaut versiju, Android un pašreizējo ekrānu (nav obligāti)
+feedback_review_before_share	Nekas netiek nosūtīts automātiski. Jūs izvēlaties lietotni sūtīšanai.
+feedback_share_title	Kopīgot Stone pārskatu
+feedback_subject	Stone pārskats
+feedback_no_share_app	Nav lietotnes pārskata kopīgošanai.
+feedback_type_line	Veids: %1$s
+feedback_category_line	Kategorija: %1$s
+feedback_technical_header	Atļautie tehniskie dati
+feedback_app_version	Stone versija: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Ekrāns: %1$s
+feedback_shake_title	Sakratiet, lai ziņotu
+feedback_shake_hint	Atver veidlapu, kad apzināti sakratāt tālruni.
+feedback_lyrics	Dziesmu vārdi
+feedback_ads	Reklāmas
+feedback_missing_file	Fails nav atrasts
+feedback_unplayable	Failu nevar atskaņot
+feedback_stops	Mūzika apstājas
+feedback_slow	Lietotne ir lēna
+feedback_other	Cits
+feedback_details	Sīkāka informācija *
+feedback_details_hint	Pastāstiet savu viedokli, ideju vai problēmu…
+feedback_attachments	Ekrānuzņēmumi vai video (nav obligāti)
+music_reminders	Mūzikas atgādinājumi
+version_label	Versija %1$s
+rate_stone	Novērtējiet mūs
+privacy_policy	Privātuma politika
+terms_service	Lietošanas noteikumi
+open_source_licenses	Atvērtā pirmkoda licences
+theme_dark	Ogle
+theme_gray	Pelēks
+theme_midnight	Pusnakts
+theme_amoled	AMOLED melns
+theme_light	Gaišs
+play_with_others	Atskaņot kopā ar citām lietotnēm
+play_with_others_hint	Ļauj Stone skaņu sajaukt ar citām lietotnēm.
+gapless	Atskaņošana bez pauzēm
+gapless_hint	Savieno dziesmas bez klusuma starp tām un izlaiž klusumu, kas ierakstīts katra faila sākumā un beigās.
+crossfade	Pārejas efekts
+crossfade_hint	Klusina katras dziesmas beigas, kamēr sākas nākamā.
+notify_new_files	Paziņojumi par jauniem failiem
+audio_output_intro	Skatiet, kuru izvadi Android pašlaik izmanto. Papildu izvēle ir atkarīga no sistēmas un pievienotajām ierīcēm.
+audio_output_current	Pašreizējā izvade
+audio_output_open_settings	Atvērt sistēmas skaņas iestatījumus
+restore_defaults	Atjaunot noklusējumu
+playlist_cover_title	Saraksta vāciņš
+playlist_cover_message	Izvēlieties savu vāciņu vai atgriezieties pie automātiskās vāciņu mozaīkas.
+choose_cover	Izvēlēties vāciņu
+restore_automatic_cover	Atjaunot automātisko
+playing	Skan
+empty_playlist	Tukšs saraksts
+video_metadata_description	Apraksts vai komentārs
+video_metadata_author	Autors vai veidotājs
+video_metadata_date	Datums
+video_metadata_genre	Žanrs
+video_metadata_frame	Izmantot pašreizējo kadru
+video_metadata_internal_status	.mmpt5 video izmaiņas tiek saglabātas Stone, nepārrakstot failu.
+video_metadata_saved_native	Metadati ierakstīti failā un saglabāti Stone.
+video_metadata_saved_internal	Metadati saglabāti Stone; oriģinālais fails netika mainīts.
+video_metadata_native_failed	Failu neizdevās mainīt. Izmaiņas saglabātas Stone.
+video_metadata_keywords	Tagi (atslēgvārdi)
+video_metadata_keywords_hint	koncerts, dzīvajā, 2024
+video_metadata_date_hint	GGGG vai GGGG-MM-DD
+video_metadata_remove_cover	Noņemt sīktēlu
+video_metadata_image_failed	Attēlu neizdevās saglabāt
+video_metadata_save_failed	Metadatus neizdevās saglabāt
+device_scan	Skenēt visu ierīci
+device_scan_subtitle	Meklē jūsu .mmpt2 un .mmpt5 failus Android indeksā. Ja tie neparādās, izvēlieties to mapi.
+device_scan_hint	Stone izmanto Android multivides indeksu: tas ir ātrs un neatver katru failu. Manuāli izvēlētās mapes joprojām darbojas.
+auto_rescan	Automātiska skenēšana
+auto_rescan_subtitle	Atjaunina bibliotēku, atverot Stone (ne biežāk kā reizi 15 minūtēs).
+device_scan_granted	Piekļuve piešķirta: tiek skenēta visa ierīce.
+device_scan_missing	Trūkst mūzikas un video atļaujas.
+device_scan_grant	Piešķirt piekļuvi
+device_scan_open_settings	Atvērt lietotnes iestatījumus
+tags_saved_in_file	Tagi saglabāti oriģinālajā failā.
+tags_format_unsupported	Tagus var rediģēt tikai .mmpt2 failos. Vispirms konvertējiet šo failu.
+audio_mode_sleepy	Miegs
+audio_mode_sleepy_info	Klausīšanās gultā bez traucējumiem: maksimālais skaļums paliek 10 %, un zemākie līmeņi skan maigi. Taupa akumulatoru.
+audio_mode_sports	Sports
+audio_mode_sports_info	Koncentrēšanās kustībā: laba kvalitāte un stabila atskaņošana. Sagatavots trokšņu slāpēšanai.
+anc_coming_soon	Trokšņu slāpēšana būs pieejama ar vadu austiņām. Vēl nav pieejama.
+anc	Trokšņu slāpēšana (ANC)
+folder_count#zero	%1$d mapju
+folder_count#one	%1$d mape
+folder_count#other	%1$d mapes
+video_rotate	Pagriezt ekrānu
+video_rewind_10	Atpakaļ 10 s
+video_forward_10	Uz priekšu 10 s
+video_mute	Izslēgt skaņu
+play_mode	Atskaņošanas režīms
+information	Informācija
+video_scale_short_auto	Auto
+video_scale_short_fit	Oriģināls
+video_scale_short_zoom	Aizpildīt
+video_scale_short_fill	Izstiept
+repeat_off	Atkārtošana izslēgta
+hold_speed_banner	Atskaņošanas ātrums
+selection_add_to	Pievienot
+selection_play_next	Atskaņot nākamo
+selection_no_playlists	Jums vēl nav sarakstu. Izveidojiet to cilnē Atskaņošanas saraksti.
+close	Aizvērt
+tags_edit_title	Rediģēt tagus
+video_edit_title	Rediģēt video datus
+tags_suggestion	Ieteiktie dziesmas dati
+tags_suggestion_name	Nosaukums: %1$s
+tags_suggestion_artist	Izpildītājs: %1$s
+tags_replace	Aizstāt
+tags_name	Nosaukums
+tags_artist_hint	Ievadiet izpildītāja vārdu
+tags_change	Mainīt
+tags_path	Faila ceļš
+tags_duration	Ilgums
+tags_size	Lielums
+video_more_details	Vairāk informācijas
+color_gold	Zelta
+color_blue	Zils
+color_white	Balts
+color_coffee	Kafijas
+color_green	Zaļš
+color_red	Sarkans
+color_purple	Violets
+color_pink	Rozā
+color_soft	Maigi pelēks
+color_accent	Kā akcents
+theme_coffee	Kafija
+theme_golden	Tumši zelta
+custom_intro	Mainiet Stone krāsas, izmērus, attēlus un nosaukumu. Izmaiņas redzat uzreiz.
+custom_accent	Akcenta krāsa (līnijas, atlase, aktīvās ikonas)
+custom_text_color	Teksta krāsa
+custom_icon_color	Ikonu krāsa
+custom_font_size	Fonta lielums
+custom_icon_size	Ikonu lielums
+custom_background	Fona attēls
+custom_avatar	Savs attēls (tikai Stone)
+custom_pick_image	Izvēlēties no galerijas
+custom_remove_image	Noņemt
+custom_app_name	Lietotnes nosaukums
+custom_app_name_hint	Tiek rādīts Stone un īsceļā.
+custom_shortcut	Izveidot īsceļu ar šo nosaukumu un attēlu
+custom_shortcut_hint	Android neļauj lietotnei mainīt savu ikonu vai nosaukumu lietotņu sarakstā; īsceļš parādās sākuma ekrānā ar jūsu izvēlēto attēlu un nosaukumu.
+custom_shortcut_unsupported	Jūsu palaidējs neatbalsta piespraustus īsceļus.
+custom_reset	Atiestatīt pielāgojumus
+audio_mode_custom	Pielāgots
+audio_mode_custom_info	Jūsu maksimālais skaļums un pastiprinājums (Iestatījumi › Audio līmeņi).
+audio_levels_title	Audio līmeņi
+audio_levels_intro	Pielāgojiet maksimālo skaļumu un pastiprinājumu katram režīmam. Pastiprinājums klusina vai pastiprina skaņu virs Android skaļuma.
+audio_levels_battery	Akumulatora taupīšana vienmēr izmanto 100 % no Android, bez efektiem.
+audio_levels_reset	Atjaunot līmeņus
+layout_compact_action	Rādīt kā kompaktu sarakstu
+theme_ocean	Okeāns
+theme_forest	Mežs
+theme_wine	Vīns
+theme_violet	Vijolīte
+theme_slate	Slāneklis
+api_copied	Nokopēts
+api_confirm_title	Aģents vēlas veikt izmaiņas
+api_confirm_allow	Atļaut
+api_confirm_deny	Noraidīt
+color_orange	Oranžs
+color_teal	Zilganzaļš
+color_custom	Mans
+custom_hue	Tonis
+custom_saturation	Piesātinājums
+custom_brightness	Spilgtums
+custom_color_hint	Pabīdiet slīdņus vai ievadiet krāsu, piemēram, #3FA7FF.
+custom_launcher_icon	Talismans un sākuma ekrāna ikona
+custom_launcher_icon_hint	Izvēlētais talismans tiek rādīts Stone un kā sākuma ekrāna ikona. Dažiem palaidējiem atsvaidzināšana aizņem dažas sekundes.
+sleep_timer_remaining	Atlicis %1$s · līdz %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Pakāpeniska klusināšana beigās
+sleep_fade_out_hint	Skaņa lēnām izzūd pēdējās pusminūtes laikā.
+sleep_end_of_track	Šīs dziesmas beigās
+crossfade_seconds	%1$d s
+mascot_penguin	Pingvīns
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Ūdrs
+feedback_header_hint	Pastāstiet mums savu ieteikumu, ideju vai problēmu un palīdziet uzlabot lietotni.
+feedback_send_report	Nosūtīt pārskatu
+feedback_send_suggestion	Nosūtīt ieteikumu
+onboarding_choose_language	Izvēlieties valodu
+onboarding_start	Sākt
+onboarding_permission_title	Lai atskaņotu jūsu mūziku un video
+onboarding_permission_hint	Atļaujiet Stone piekļūt mūzikai un video šajā tālrunī. Meklēšana sākas, tiklīdz atļaujat, lai viss būtu gatavs, kad ieejat.
+lyrics_auto_title	Atrast automātiski
+lyrics_auto_searching	Meklē vietnē lrclib.net…
+lyrics_auto_none	Šī dziesma netika atrasta. Mēģiniet tīmeklī.
+lyrics_auto_offline	Nav savienojuma ar lrclib.net. Mēģiniet tīmeklī.
+lyrics_auto_web	Meklēt tīmeklī
+lyrics_auto_synced	Sinhronizēti
+lyrics_auto_plain	Teksts
+lyrics_auto_match	Atbilstība: %1$d %%
+lyrics_browser_select_hint	Nospiediet Kopēt: Stone atrod vārdus un pārnes tos uz redaktoru. Ja neatrod, atlasiet tos lapā.
+custom_background_wallpaper	Fons
+custom_background_focus	Fokuss
+custom_background_opacity	Necaurredzamība: %1$d %%
+custom_background_hint	Jo lielāka necaurredzamība, jo labāk redzams foto, bet grūtāk lasīt tekstu. Fokuss izgaismo centru un aptumšo malas.
+lyrics_browser_failed	Lapa netika ielādēta. Pārbaudiet savienojumu vai izvēlieties citu avotu augstāk.
+new_files_split	Dziesmas: %1$d · Video: %2$d
+notify_new_files_hint	Paziņo, kad skenēšana atrod jaunas dziesmas vai video.
+new_files_title#zero	%1$d jaunu failu Stone
+new_files_title#one	%1$d jauns fails Stone
+new_files_title#other	%1$d jauni faili Stone
+play_mode_all	Atkārtot visas
+play_mode_one	Atkārtot vienu dziesmu
+play_mode_shuffle	Atskaņot visas jauktā secībā
+playlist_no_songs_yet	Vēl nav dziesmu
+artwork_shape	Vāciņa forma
+artwork_round	Apaļa forma
+artwork_square	Kvadrātveida forma
+artwork_fullscreen	Pilnekrāns
+artwork_fullscreen_hint	Vāciņš aizpilda visu atskaņotāju aiz vadīklām
+genres	Žanri
+genre_unknown	Bez žanra
+genre_count#zero	%1$d žanru
+genre_count#one	%1$d žanrs
+genre_count#other	%1$d žanri
+custom_font_style	Fonta stils
+custom_font_roman	Parasts
+custom_font_italic	Slīpraksts
+widget_idle	Pieskarieties, lai atvērtu Stone
+widget_description	Vadiet mūziku no sākuma ekrāna
+recommendations_title	Ieteikts jums
+recommendations_empty	Pievienojiet vairāk mūzikas, lai saņemtu ieteikumus.
+lyrics_follow	Sekot dziesmai
+lyrics_file_saved	Vārdi saglabāti arī failā: tie ceļo kopā ar dziesmu, kad to nosūtāt.
+lyrics_file_failed	Vārdi saglabāti Stone, bet ne failā: %1$s
+lyrics_file_unsupported	Vārdi saglabāti Stone. Tikai .mmpt2 faili var glabāt vārdus faila iekšpusē.
+settings_section_audio	Audio
+settings_section_video	Video
+settings_section_notifications	Paziņojumi
+personalization_title	Motīvs un pielāgošana
+notify_songs	Jaunas dziesmas
+notify_videos	Jauni video
+notify_when	Kad paziņot
+notify_instant	Nekavējoties
+notify_scheduled	Plānotajā dienas kopsavilkumā
+notify_time	Kopsavilkuma laiks
+reminder_time	Atgādinājuma laiks
+music_reminders_hint	Ikdienas aicinājums klausīties mūziku jūsu izvēlētajā laikā.
+reminder_title	Laiks jūsu mūzikai
+reminder_text	Pieskarieties, lai atvērtu Stone un turpinātu klausīties.
+notify_inexact	Lai taupītu akumulatoru, Android var parādīt plānotos paziņojumus dažas minūtes agrāk vai vēlāk.
+settings_output_and_alerts	Audio izvade
+audio_levels_pick	Izvēlieties režīmu un pielāgojiet skaņu.
+audio_levels_sleepy_hint	Maiga skaņa
+audio_levels_balanced_hint	Ikdienai
+audio_levels_hifi_hint	Vairāk jaudas
+audio_levels_custom_hint	Pēc jūsu gaumes
+audio_levels_active	Aktīvs
+audio_levels_independent	Atsevišķi šī režīma iestatījumi
+audio_levels_max	Maksimālais skaļums
+audio_levels_gain	Pastiprinājums
+audio_levels_saved	Izmaiņas tiek saglabātas tikai šajā režīmā.
+tags_auto_title	Aizpildīt automātiski
+tags_auto_searching	Meklē dziesmu…
+tags_auto_none	Šī dziesma netika atrasta.
+tags_auto_offline	Nav savienojuma ar katalogu. Pārbaudiet internetu.
+video_unlock	Atbloķēt
+video_lock	Bloķēt ekrānu
+video_size	Lielums
+video_background_play	Atskaņošana fonā
+video_night_mode	Nakts režīms
+video_brightness	Spilgtums
+video_volume	Skaļums
+video_properties	Rekvizīti
+video_duration	Ilgums
+video_resolution	Izšķirtspēja
+video_file_size	Faila lielums
+video_modified	Mainīts
+crash_last_title	Pēdējā negaidītā aizvēršanās
+crash_last_hint	Nokopējiet vai kopīgojiet, lai mēs to varētu salabot. Saglabāts tikai šajā tālrunī.
+crash_copy	Kopēt
+hub_link_permission	Savienojums ar Gateway Hub
+act_permission	Komandas starp ģimenes lietotnēm
+quick_tools	Ātrie rīki
+mode_on	Iesl.
+mode_off	Izsl.
+look_tab_appearance	Izskats
+look_tab_player	Atskaņotājs
+look_tab_identity	Identitāte
+artwork_spin	Griezt atskaņošanas laikā
+look_preview	Priekšskatījums
+look_preview_song	Dziesmas piemērs
+genre_sort_name	Nosaukums (A–Ž)
+genre_sort_name_reverse	Nosaukums (Ž–A)
+genre_sort_most	Vispirms ar vairāk dziesmām
+genre_sort_least	Vispirms ar mazāk dziesmām
+hub_ipc_title	IPC savienojums ar Gateway Hub
+hub_ipc_intro	Stone neatver portus un tam nav publiskas adreses: tā rīki ir pieejami tikai Arka (Gateway Hub), izmantojot Android vietējo IPC. Arka izlemj, ko izmantot ar balsi, tērzēšanā vai caur savu ārējo tiltu.
+hub_ipc_on	Arka var izmantot Stone rīkus
+hub_ipc_off	Neviens ārpus Stone nevar izmantot tās rīkus
+hub_ipc_secure	Paraksts pārbaudīts · autentificēts IPC kanāls
+hub_ipc_secure_hint	Tikai oficiālā Arka pakotne ar jūsu parakstu. Katrs pieprasījums ir parakstīts (HMAC-SHA256 katrai sesijai). 0 atvērtu portu.
+hub_ipc_go	Pāriet uz Hub
+hub_ipc_activity	Nesenās darbības
+hub_ipc_none	Arka vēl neko nav izsaukusi.
+hub_ipc_denied	noraidīts
+hub_ipc_no_arka	Instalējiet Arka (Gateway Hub), lai savienotu Stone.
+hub_ipc_status_on	Savienots caur IPC
+hub_ipc_status_off	Izslēgts
+motor_folder	Mērķa mape
+conv_menu	Pārveidotājs
+conv_hint	Pārveidojiet mūziku uz .mmpt2 un video uz .mmpt5 — Stone pašas formātiem: tā atskaņo tikai tos. Izvēlieties avota un mērķa mapi; oriģināli paliek nemainīti.
+conv_formats	Pieņem MP3, M4A, AAC, FLAC, OGG un WAV (uz .mmpt2) un video MP4, MOV, M4V un 3GP (uz .mmpt5, ar savu video kodeku; katrs video aizņem dažas minūtes).
+conv_source	Avota mape
+conv_destination	Mērķa mape
+conv_no_folder	Nav izvēlēta
+conv_pick	Izvēlēties mapi
+conv_change	Mainīt
+conv_start	Sākt pārveidošanu
+conv_stop	Apturēt
+conv_slow	Pārveidot lēni
+conv_slow_hint	Pa vienai dziesmai, ar pauzēm: tālrunis nesakarst, un citas lietotnes darbojas raiti. Aizņem ilgāku laiku.
+conv_same_folder	Avots un mērķis nevar būt viena un tā pati mape.
+conv_progress	Pārveido %1$d no %2$d: %3$s
+conv_done	Gatavs: %1$d pārveidoti, %2$d jau eksistē, %3$d ar kļūdu.
+conv_completed#zero	%1$d jau pārveidotās dziesmas saņēma oriģināla vāciņu un tagus.
+conv_completed#one	%1$d jau pārveidotā dziesma saņēma oriģināla vāciņu un tagus.
+conv_completed#other	%1$d jau pārveidotās dziesmas saņēma oriģināla vāciņu un tagus.
+conv_stopped	Apturēts: %1$d pārveidoti, %2$d jau eksistē, %3$d ar kļūdu. Pārējo varat turpināt.
+conv_empty	Avota mapē nav audio vai video atbalstītā formātā.
+conv_no_engine	Stone dzinējs šajā tālrunī nav pieejams.
+conv_no_access	Stone nevar nolasīt avota mapi vai rakstīt mērķa mapē.
+new_music_channel	Jauna mūzika pārveidošanai
+new_music_text	Vai pārveidot uz .mmpt2 / .mmpt5? Tiek pārveidota tikai šī mūzika, nevis visa mape.
+new_music_convert	Pārveidot
+new_music_busy	Pārveidotājs jau darbojas. Skatiet Iestatījumi › Pārveidotājs.
+new_music_title#zero	%1$d jaunu nepārveidotu dziesmu
+new_music_title#one	%1$d jauna nepārveidota dziesma
+new_music_title#other	%1$d jaunas nepārveidotas dziesmas
+new_music_converting#zero	Pārveido %1$d jaunus failus…
+new_music_converting#one	Pārveido %1$d jaunu failu…
+new_music_converting#other	Pārveido %1$d jaunus failus…
+color_palette	Palete
+sort_language	Valoda
+tags_language_hint	Piem.: lav, eng, latviešu
+playlist_edit	Rediģēt
+playlist_change_image	Mainīt attēlu
+add_songs	Pievienot dziesmas
+add_action	Pievienot
+delete_playlist	Dzēst sarakstu
+delete_playlist_message	Saraksts tiks dzēsts; dziesmas paliks jūsu bibliotēkā.
+sort_added	Pievienošanas secība
+rename	Pārdēvēt
+playlist_remove_selected	Noņemt (%1$d)
+state_error_title	Kaut kas nogāja greizi
+state_error_message	To neizdevās pabeigt. Vari atgriezties vai mēģināt vēlreiz.
+state_retry	Mēģināt vēlreiz
+state_back	Atpakaļ
+state_offline	Nav savienojuma. Tas, kam vajag internetu, notiks, kad savienojums atjaunosies.
+state_loading	Ielādē
+state_songs_message	Izvēlies mapi, kurā glabā mūziku, un Stone to parādīs šeit.
+state_songs_action	Izvēlēties mapi ar mūziku
+state_videos_message	Izvēlies mapi, kurā glabā video, un tie parādīsies šeit.
+state_videos_action	Izvēlēties mapi ar video
+state_search_message	Mēģini citus vārdus vai notīri meklēšanu.
+state_smart_empty_title	Šeit vēl nav dziesmu
+state_favorites_message	Pieskaries dziesmas sirsniņai, un tā parādīsies šeit.
+state_recent_message	Dziesmas, ko klausies, parādīsies šeit.
+state_most_message	Klausies mūziku, un šeit redzēsi, kas skan visvairāk.
+state_lyrics_message	Dziesmas ar saglabātiem vārdiem parādīsies šeit.
+state_picker_empty_title	Nav vairs dziesmu, ko pievienot
+state_picker_empty_message	Visas tavas dziesmas jau ir šajā atskaņošanas sarakstā.
+state_playlist_name_required	Ieraksti atskaņošanas saraksta nosaukumu.
+state_video_date_invalid	Izmanto GGGG, GGGG-MM vai GGGG-MM-DD ar datumu, kas pastāv.
+state_hex_invalid	Izmanto formātu #RRGGBB, piemēram, #C5A65C.
+state_cover_download_failed	Vāciņu neizdevās lejupielādēt. Pārbaudi internetu vai izvēlies kādu no galerijas.

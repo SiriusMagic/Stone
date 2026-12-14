@@ -1,0 +1,621 @@
+home	Kezdőlap
+choose_song_to_play	Válasszon egy dalt a lejátszáshoz
+open_player	Lejátszó megnyitása
+open_video	Videó megnyitása
+playback_channel	Lejátszás
+choose_folder	Mappa hozzáadása
+search	Dalok, előadók, albumok keresése…
+songs	Dalok
+folders	Mappák
+artists	Előadók
+albums	Albumok
+no_results	Nem található dal.
+scan_failed	A könyvtárat nem sikerült frissíteni. Az előző könyvtár megmaradt; próbálja újra később.
+scan_folder_unreadable	A(z) %1$s nem olvasható. Koppintson ide az újbóli kiválasztáshoz; a könyvtár többi része naprakész.
+playback_failed	Ez a dal nem játszható le. Ellenőrizze a fájlt és a mappájához tartozó engedélyt.
+playback_connect_failed	Nem sikerült csatlakozni a lejátszóhoz. Nyissa meg újra a Stone-t.
+play	Lejátszás
+pause	Szünet
+next	Következő
+previous	Előző
+back	Vissza
+shuffle	Keverés
+repeat	Ismétlés
+volume	Hangerő
+queue	Következik
+now_playing	Most szól
+seek	Lejátszási pozíció
+search_toggle	Keresés
+clear_search	Keresés törlése
+no_songs	Még nincsenek dalok
+videos	Videók
+video_count#one	%1$d videó
+video_count#other	%1$d videó
+audio_only	Csak hang
+video_folders	Videómappák
+video_layout_grid	Megjelenítés rácsként
+video_layout_list	Megjelenítés listaként
+playlists	Lejátszási listák
+sort	Rendezés
+settings	Beállítások
+sort_title	Cím (A-Z)
+sort_duration	Időtartam
+sort_size	Méret
+sort_most_played	Legtöbbet hallgatott
+sort_lyrics	Dalszövegek
+ascending	Növekvő
+descending	Csökkenő
+song_count#one	%1$d dal
+song_count#other	%1$d dal
+tap_to_play	Koppintson a lejátszáshoz
+player_now	Most szól
+close_player	Lejátszó bezárása
+favorite	Kedvenc
+more_options	Továbbiak
+equalizer	Hangszínszabályzó
+analyze_audio	Hang elemzése
+compare_original	Összehasonlítás az eredetivel
+lyrics	Dalszöveg
+lyrics_badge	Szöveg
+lyrics_add	Dalszöveg hozzáadása
+lyrics_edit	Dalszöveg szerkesztése
+lyrics_paste	Beillesztés
+save	Mentés
+lyrics_placeholder	Illessze be a dalszöveget vagy az LRC tartalmát…
+no_lyrics	Nincs dalszöveg
+search_lyrics	Dalszöveg keresése
+lyrics_browser_title	Dalszöveg keresése
+lyrics_browser_copy	Másolás
+lyrics_select_to_copy	Először jelölje ki a dalszöveget.
+go_to_current_song	Ugrás az aktuális dalra
+clear_queue	Sor törlése
+clear_queue_title	Lejátszási sor törlése
+clear_queue_message	Törli az aktuális lejátszási sort?
+hold_to_reorder	Tartsa lenyomva az átrendezéshez
+repeat_one	Egy ismétlése
+repeat_all	Összes ismétlése
+tag_editor	Címkeszerkesztő
+cover	Borító
+add_to_playlist	Hozzáadás lejátszási listához
+share	Megosztás
+speed	Sebesség
+set_ringtone	Beállítás csengőhangként
+sleep_timer	Elalvási időzítő
+sleep_timer_active	Az elalvási időzítő aktív
+delete	Törlés
+manage	Kezelés
+delete_album	Album törlése
+select_all	Összes kijelölése
+selected_count#one	%1$d kijelölve
+selected_count#other	%1$d kijelölve
+delete_selected_message#one	Törli a kijelölt %1$d dalt?
+delete_selected_message#other	Törli a kijelölt %1$d dalt?
+video_scale	Méretezés
+default_value	Alapértelmezett
+off	Kikapcsolás
+minutes_later#one	%1$d perc múlva
+minutes_later#other	%1$d perc múlva
+finish_current_track	Utolsó dal befejezése
+custom_sleep_time	Egyéni idő
+hours	ó
+minutes_short	p
+set_sleep_timer	Elalvási időzítő beállítása
+custom	Egyéni
+set_custom	Beállítás
+artist	Előadó
+album	Album
+genre	Műfaj
+ringtone_start	A részlet kezdete: %1$s
+ringtone_ready	Csengőhang beállítva
+ringtone_failed	A csengőhangot nem sikerült beállítani
+allow_and_continue	Engedélyezés és folytatás
+delete_song_title	Törli a dalt?
+delete_song_message	A dal a Nemrég törölt elemek közé kerül. Maga a fájl még nem törlődik.
+cancel	Mégse
+eq_normal	Normál
+eq_bass	Basszuskiemelés
+eq_voice	Hangkiemelés
+eq_treble	Magaskiemelés
+eq_pop	Pop
+eq_custom	Egyéni
+eq_by_genre	Műfaj szerint
+eq_by_genre_hint	Dalváltáskor a műfajához tartozó beállítás érvényes (elektronikus, rock, latin…). Ha nincs műfaja, az Ön beállítása marad.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Elektronikus
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klasszikus
+eq_latin	Latin
+favorite_songs	Kedvenc dalok
+recently_played	Nemrég lejátszott
+most_played	Legtöbbet lejátszott
+with_lyrics	Dalszöveggel
+new_playlist	Új lejátszási lista
+playlist_name	Lejátszási lista neve
+create	Létrehozás
+add_to_playlist_title	Hozzáadás lejátszási listához
+no_playlists	Először hozzon létre egy lejátszási listát
+recently_deleted	Nemrég törölt
+restore	Visszaállítás
+recently_deleted_hint	Állítsa vissza, vagy törölje véglegesen az eszközről.
+trash_empty	A kuka üres.
+empty_trash	Ürítés
+delete_forever	Végleges törlés
+delete_forever_title	Végleg törli?
+delete_forever_message#one	%1$d dal fájlja törlődik az eszközről. Ez nem vonható vissza.
+delete_forever_message#other	%1$d dal fájljai törlődnek az eszközről. Ez nem vonható vissza.
+delete_forever_failed#one	%1$d fájlt nem sikerült törölni. Ellenőrizze a mappa engedélyét.
+delete_forever_failed#other	%1$d fájlt nem sikerült törölni. Ellenőrizze a mappa engedélyét.
+video_media	Videók
+no_videos	Még nincsenek videók
+choose_video_folder	Videómappa kiválasztása
+hardware_acceleration	Hardveres gyorsítás
+hardware_acceleration_intro	Az elérhetőség az eszköztől, a hangkimenettől és a formátumtól függ.
+accel_automatic	Automatikus
+accel_disabled	Kikapcsolva
+accel_decoding	Dekódolás gyorsítása
+accel_full	Teljes gyorsítás
+accel_adaptive	Extrém akkumulátorkímélés
+accel_automatic_info	Az Android választja ki a kompatibilis utat.
+accel_disabled_info	Nem kér további gyorsítást.
+accel_decoding_info	Ha lehet, a hardveres dekódolást részesíti előnyben.
+accel_full_info	Az audio offloadot részesíti előnyben, ha a hardver kompatibilis.
+accel_adaptive_info	Csökkenti a folyamatos munkát: felszabadítja a processzort, ha a hangkimenet engedi, és megtart egy biztonságos tartalékutat.
+hardware_acceleration_note	A dekódolás gyorsítása nem azonos az audio offloaddal. Az Android visszatérhet a szokásos úthoz.
+settings_theme	Téma
+immersive_screen	Teljes képernyő
+immersive_screen_hint	Elrejti a rendszersávokat az egész alkalmazásban: kezdőlap, könyvtár, lejátszó, videók, lejátszási listák és beállítások. Az Android egy kézmozdulattal ideiglenesen megjelenítheti őket.
+settings_language	Nyelv
+settings_playback	Lejátszási beállítások
+video_settings	Videó
+video_settings_hint	A fekvő videók teljes képernyőn nyílnak meg, és torzítás nélkül kitöltik. A vágást a lejátszó vezérlőiben módosíthatja.
+video_controls	Videóvezérlők
+video_controls_hint	Válassza ki és rendezze az előnézet alatti és a videólejátszóban lévő ikonokat.
+video_preview_empty	Videó-előnézet
+video_preview_empty_hint	Kezdje egy videó kiválasztásával. A Stone itt tartja az utoljára lejátszottat.
+move_up	Mozgatás fel
+move_down	Mozgatás le
+video_scale_auto	Auto (ZOOM fekvő, FIT álló)
+video_scale_fit	Illesztés (FIT, vágás nélkül)
+video_scale_zoom	Kitöltés (ZOOM, arány megtartva)
+video_scale_fill	Nyújtás (FILL, torzíthat)
+video_scale_toggle	Vágás módosítása
+settings_search_hint	Keresés a beállításokban…
+settings_no_results	Nincs beállítás ehhez a kereséshez.
+settings_section_library	Könyvtár
+settings_section_system	Rendszer
+settings_section_appearance	Testreszabás
+settings_section_about	Súgó és a Stone névjegye
+playback_section_mode	Mód és minőség
+playback_section_behavior	Működés
+audio_mode	Lejátszási mód
+system_diagnostics	Speciális rendszerdiagnosztika
+system_diagnostics_hint	A Stone állapota, memória, CPU, hang, akkumulátor és hőmérséklet igény szerint.
+diagnostics_system_status	Rendszerállapot
+diagnostics_device	Eszköz
+diagnostics_device_model	Modell
+diagnostics_api_level	API-szint
+audio_diagnostics_intro	Ezeket az adatokat csak a képernyő megnyitásakor olvassa be. A Stone semmit nem figyel a háttérben.
+refresh_metrics	Adatok frissítése
+device_ram_used	Az eszköz felhasznált RAM-ja
+ram_available	Szabad RAM
+process_heap	A Stone memóriája
+battery_level	Akkumulátor
+diagnostics_running	Elemzés…
+start_diagnostics	Diagnosztika indítása
+diagnostics_summary	Összegzés
+device_memory	Az eszköz memóriája
+diagnostics_audio	Hang
+audio_ab_title	A/B hangteszt (csak diagnosztika)
+audio_ab_hint	Az A megtartja a jelenlegi működést. A B kihagyja a LoudnessEnhancert az Android vagy a Stone hangerejének módosítása nélkül.
+audio_ab_mode_a	A mód: jelenlegi működés
+audio_ab_mode_b	B mód: LoudnessEnhancer nélkül
+audio_ab_mark_loud	Erősítés megjelölése
+audio_ab_mark_normal	Normalizálás megjelölése
+diagnostics_energy	Energia
+diagnostics_advanced	Speciális diagnosztika
+diagnostic_status	Állapot
+cpu_stone	Stone CPU
+cpu_threads	Aktív szálak
+pss_total	Összes PSS
+pss_native	Natív PSS
+pss_dalvik	Kezelt PSS
+native_heap	Natív kupac
+audio_route	Hangútvonal
+audio_errors	Lejátszási hibák
+audio_latency	Késleltetés
+battery_temperature	Akkumulátor-hőmérséklet
+charging_state	Töltés
+charging	Töltődik
+not_charging	Nem töltődik
+thermal_status	Hőállapot
+low_memory	Kevés memória
+low_memory_threshold	Kevés memória küszöbe
+session_samples	Mérések a munkamenetben
+not_available	Nem érhető el
+stone_consumption	A Stone fogyasztása
+stone_consumption_hint	Csak a Stone folyamat adatai; nem a telefon teljes fogyasztása.
+diagnostics_limitations	A valós késleltetés, a pontos mAh-fogyasztás és egyes eszköztulajdonságok nem érhetők el a szokásos Android API-kon keresztül. Ezek nem jelennek meg valós mérésként.
+export_diagnostics	JSON-jelentés megosztása
+audio_mode_intro	Válassza ki, hogyan szeretne zenét hallgatni.
+audio_mode_battery	Akkumulátorkímélés
+audio_mode_balanced	Kiegyensúlyozott
+audio_mode_hifi	Mozi
+audio_mode_battery_info	Hogy az akkumulátor tovább bírja, bekapcsolt állapotban csökkenti a CPU-terhelést és szünetelteti a hangeffektusokat.
+audio_mode_balanced_info	Egyensúly a fogyasztás, a stabilitás és a minőség között.
+audio_mode_hifi_info	A minőséget és a teljes gyorsítást részesíti előnyben, ha az eszköz engedi.
+quick_action_activated	%1$s bekapcsolva
+about_stone	A Stone névjegye
+feedback_title	Visszajelzés és javaslatok
+feedback_report_bug	Hiba bejelentése
+feedback_suggest_feature	Funkció javaslata
+feedback_send_opinion	Vélemény küldése
+feedback_category	Kategória
+feedback_add_attachment	Képernyőkép hozzáadása
+feedback_remove_attachment	Melléklet eltávolítása
+feedback_include_technical	Verzió, Android és aktuális képernyő csatolása (nem kötelező)
+feedback_review_before_share	Semmi sem megy el automatikusan. Ön választja ki a küldéshez használt alkalmazást.
+feedback_share_title	Stone-jelentés megosztása
+feedback_subject	Stone-jelentés
+feedback_no_share_app	Nincs alkalmazás a jelentés megosztásához.
+feedback_type_line	Típus: %1$s
+feedback_category_line	Kategória: %1$s
+feedback_technical_header	Engedélyezett műszaki adatok
+feedback_app_version	Stone-verzió: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Képernyő: %1$s
+feedback_shake_title	Rázza meg a bejelentéshez
+feedback_shake_hint	Szándékos rázásra megnyitja az űrlapot.
+feedback_lyrics	Dalszövegek
+feedback_ads	Hirdetések
+feedback_missing_file	A fájl nem található
+feedback_unplayable	A fájl nem játszható le
+feedback_stops	A zene megáll
+feedback_slow	Az alkalmazás lassú
+feedback_other	Egyéb
+feedback_details	Részletek *
+feedback_details_hint	Írja meg véleményét, ötletét vagy problémáját…
+feedback_attachments	Képernyőképek vagy videók (nem kötelező)
+music_reminders	Zenei emlékeztetők
+version_label	%1$s verzió
+rate_stone	Értékeljen minket
+privacy_policy	Adatvédelmi irányelvek
+terms_service	Felhasználási feltételek
+open_source_licenses	Nyílt forráskódú licencek
+theme_dark	Szén
+theme_gray	Szürke
+theme_midnight	Éjfél
+theme_amoled	AMOLED fekete
+theme_light	Világos
+play_with_others	Lejátszás más alkalmazásokkal együtt
+play_with_others_hint	Lehetővé teszi a Stone hangjának keverését más alkalmazásokkal.
+gapless	Szünet nélküli lejátszás
+gapless_hint	Csend nélkül fűzi össze a dalokat, és átugorja az egyes fájlok elején és végén rögzített csendet.
+crossfade	Áttűnés
+crossfade_hint	Minden dal végét elhalkítja, miközben a következő belép.
+notify_new_files	Értesítés új fájlokról
+audio_output_intro	Nézze meg, melyik kimenetet használja most az Android. A speciális választás a rendszertől és a csatlakoztatott eszközöktől függ.
+audio_output_current	Aktuális kimenet
+audio_output_open_settings	Rendszer hangbeállításainak megnyitása
+restore_defaults	Alapértékek visszaállítása
+playlist_cover_title	Lejátszási lista borítója
+playlist_cover_message	Válasszon saját borítót, vagy térjen vissza az automatikus borítómozaikhoz.
+choose_cover	Borító kiválasztása
+restore_automatic_cover	Automatikus visszaállítása
+playing	Szól
+empty_playlist	Üres lejátszási lista
+video_metadata_description	Leírás vagy megjegyzés
+video_metadata_author	Szerző vagy alkotó
+video_metadata_date	Dátum
+video_metadata_genre	Műfaj
+video_metadata_frame	Aktuális képkocka használata
+video_metadata_internal_status	A .mmpt5 videók módosításai a Stone-ban mentődnek, a fájl felülírása nélkül.
+video_metadata_saved_native	A metaadatok a fájlba írva és a Stone-ban mentve.
+video_metadata_saved_internal	A metaadatok a Stone-ban mentve; az eredeti fájl nem változott.
+video_metadata_native_failed	A fájlt nem sikerült módosítani. A módosítások a Stone-ban mentve vannak.
+video_metadata_keywords	Címkék (kulcsszavak)
+video_metadata_keywords_hint	koncert, élő, 2024
+video_metadata_date_hint	ÉÉÉÉ vagy ÉÉÉÉ-HH-NN
+video_metadata_remove_cover	Bélyegkép eltávolítása
+video_metadata_image_failed	A képet nem sikerült menteni
+video_metadata_save_failed	A metaadatokat nem sikerült menteni
+device_scan	Teljes eszköz átvizsgálása
+device_scan_subtitle	Megkeresi .mmpt2 és .mmpt5 fájljait az Android indexében. Ha nem jelennek meg, válassza ki a mappájukat.
+device_scan_hint	A Stone az Android médiaindexét használja: gyors, és nem nyit meg minden fájlt. A kézzel választott mappák továbbra is működnek.
+auto_rescan	Automatikus átvizsgálás
+auto_rescan_subtitle	Frissíti a könyvtárat a Stone megnyitásakor (legfeljebb 15 percenként egyszer).
+device_scan_granted	Hozzáférés megadva: a teljes eszköz átvizsgálása folyik.
+device_scan_missing	Hiányzik a zene- és videóengedély.
+device_scan_grant	Hozzáférés megadása
+device_scan_open_settings	Alkalmazásbeállítások megnyitása
+tags_saved_in_file	A címkék az eredeti fájlba mentve.
+tags_format_unsupported	A címkék csak .mmpt2 fájlokban szerkeszthetők. Először konvertálja ezt a fájlt.
+audio_mode_sleepy	Alvás
+audio_mode_sleepy_info	Ágyban hallgatáshoz, mások zavarása nélkül: a maximális hangerő 10% marad, a legalacsonyabb szintek lágyan szólnak. Kíméli az akkumulátort.
+audio_mode_sports	Sport
+audio_mode_sports_info	Koncentráláshoz mozgás közben: jó minőség és stabil lejátszás. Felkészítve a zajszűrésre.
+anc_coming_soon	A zajszűrés a vezetékes fülhallgatókkal érkezik. Még nem érhető el.
+anc	Zajszűrés (ANC)
+folder_count#one	%1$d mappa
+folder_count#other	%1$d mappa
+video_rotate	Képernyő elforgatása
+video_rewind_10	Vissza 10 mp-et
+video_forward_10	Előre 10 mp-et
+video_mute	Némítás
+play_mode	Lejátszási mód
+information	Információ
+video_scale_short_auto	Auto
+video_scale_short_fit	Eredeti
+video_scale_short_zoom	Kitöltés
+video_scale_short_fill	Nyújtás
+repeat_off	Ismétlés kikapcsolva
+hold_speed_banner	Lejátszási sebesség
+selection_add_to	Hozzáadás ehhez
+selection_play_next	Lejátszás következőként
+selection_no_playlists	Még nincsenek listái. Hozzon létre egyet a Lejátszási listák lapon.
+close	Bezárás
+tags_edit_title	Címkék szerkesztése
+video_edit_title	Videóadatok szerkesztése
+tags_suggestion	Javasolt daladatok
+tags_suggestion_name	Név: %1$s
+tags_suggestion_artist	Előadó: %1$s
+tags_replace	Csere
+tags_name	Név
+tags_artist_hint	Adja meg az előadó nevét
+tags_change	Módosítás
+tags_path	Fájl elérési útja
+tags_duration	Időtartam
+tags_size	Méret
+video_more_details	További részletek
+color_gold	Arany
+color_blue	Kék
+color_white	Fehér
+color_coffee	Kávé
+color_green	Zöld
+color_red	Piros
+color_purple	Lila
+color_pink	Rózsaszín
+color_soft	Lágy szürke
+color_accent	Mint a kiemelés
+theme_coffee	Kávé
+theme_golden	Sötét arany
+custom_intro	Módosítsa a Stone színeit, méreteit, képeit és nevét. A változásokat azonnal látja.
+custom_accent	Kiemelőszín (vonalak, kijelölés, aktív ikonok)
+custom_text_color	Szövegszín
+custom_icon_color	Ikonszín
+custom_font_size	Betűméret
+custom_icon_size	Ikonméret
+custom_background	Háttérkép
+custom_avatar	Saját kép (csak a Stone-ban)
+custom_pick_image	Választás a galériából
+custom_remove_image	Eltávolítás
+custom_app_name	Alkalmazás neve
+custom_app_name_hint	A Stone-ban és a parancsikonon jelenik meg.
+custom_shortcut	Parancsikon létrehozása ezzel a névvel és képpel
+custom_shortcut_hint	Az Android nem engedi, hogy egy alkalmazás módosítsa ikonját vagy nevét az alkalmazáslistában; a parancsikon a kezdőképernyőn jelenik meg az Ön által választott képpel és névvel.
+custom_shortcut_unsupported	Az indítója nem támogatja a rögzített parancsikonokat.
+custom_reset	Testreszabás visszaállítása
+audio_mode_custom	Egyéni
+audio_mode_custom_info	Saját maximális hangerő és erősítés (Beállítások › Hangszintek).
+audio_levels_title	Hangszintek
+audio_levels_intro	Állítsa be a maximális hangerőt és az erősítést minden módhoz. Az erősítés az Android hangereje felett halkítja vagy hangosítja a hangot.
+audio_levels_battery	Az akkumulátorkímélés mindig az Android 100%-át használja, effektek nélkül.
+audio_levels_reset	Szintek visszaállítása
+layout_compact_action	Megjelenítés tömör listaként
+theme_ocean	Óceán
+theme_forest	Erdő
+theme_wine	Bor
+theme_violet	Ibolya
+theme_slate	Pala
+api_copied	Másolva
+api_confirm_title	Egy ügynök módosítást akar végrehajtani
+api_confirm_allow	Engedélyezés
+api_confirm_deny	Elutasítás
+color_orange	Narancs
+color_teal	Kékeszöld
+color_custom	Saját
+custom_hue	Színárnyalat
+custom_saturation	Telítettség
+custom_brightness	Fényerő
+custom_color_hint	Mozgassa a csúszkákat, vagy adjon meg egy színt, például #3FA7FF.
+custom_launcher_icon	Kabala és kezdőképernyő-ikon
+custom_launcher_icon_hint	A választott kabala a Stone-ban és ikonként a kezdőképernyőn jelenik meg. Egyes indítóknak néhány másodperc kell a frissítéshez.
+sleep_timer_remaining	%1$s van hátra · %2$s-ig
+sleep_add_minutes	+%1$d p
+sleep_fade_out	Fokozatos elhalkítás a végén
+sleep_fade_out_hint	A hang az utolsó fél percben lassan elhalkul.
+sleep_end_of_track	A dal végén
+crossfade_seconds	%1$d mp
+mascot_penguin	Pingvin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Vidra
+feedback_header_hint	Ossza meg javaslatát, ötletét vagy problémáját, és segítsen jobbá tenni az alkalmazást.
+feedback_send_report	Jelentés küldése
+feedback_send_suggestion	Javaslat küldése
+onboarding_choose_language	Válasszon nyelvet
+onboarding_start	Kezdés
+onboarding_permission_title	Zenéi és videói lejátszásához
+onboarding_permission_hint	Engedélyezze, hogy a Stone hozzáférjen a telefonon lévő zenékhez és videókhoz. A keresés az engedélyezés után azonnal elindul, hogy minden készen álljon, amikor belép.
+lyrics_auto_title	Automatikus keresés
+lyrics_auto_searching	Keresés a lrclib.net oldalon…
+lyrics_auto_none	Ezt a dalt nem sikerült megtalálni. Próbálja a weben.
+lyrics_auto_offline	Nincs kapcsolat a lrclib.net oldallal. Próbálja a weben.
+lyrics_auto_web	Keresés a weben
+lyrics_auto_synced	Szinkronizált
+lyrics_auto_plain	Szöveg
+lyrics_auto_match	Egyezés: %1$d%%
+lyrics_browser_select_hint	Nyomja meg a Másolás gombot: a Stone megkeresi a dalszöveget és átviszi a szerkesztőbe. Ha nem találja, jelölje ki az oldalon.
+custom_background_wallpaper	Háttérkép
+custom_background_focus	Fókusz
+custom_background_opacity	Átlátszatlanság: %1$d%%
+custom_background_hint	Minél nagyobb az átlátszatlanság, annál jobban látszik a fotó, de annál nehezebb olvasni a szöveget. A fókusz kivilágosítja a közepet és sötétíti a széleket.
+lyrics_browser_failed	Az oldal nem töltődött be. Ellenőrizze a kapcsolatot, vagy válasszon másik forrást fent.
+new_files_split	Dalok: %1$d · Videók: %2$d
+notify_new_files_hint	Szól, ha az átvizsgálás új dalokat vagy videókat talál.
+new_files_title#one	%1$d új fájl a Stone-ban
+new_files_title#other	%1$d új fájl a Stone-ban
+play_mode_all	Összes ismétlése
+play_mode_one	Egy dal ismétlése
+play_mode_shuffle	Összes keverése
+playlist_no_songs_yet	Még nincsenek dalok
+artwork_shape	Borító alakja
+artwork_round	Kerek forma
+artwork_square	Négyzet forma
+artwork_fullscreen	Teljes képernyő
+artwork_fullscreen_hint	A borító kitölti az egész lejátszót, a vezérlők mögött
+genres	Műfajok
+genre_unknown	Műfaj nélkül
+genre_count#one	%1$d műfaj
+genre_count#other	%1$d műfaj
+custom_font_style	Betűstílus
+custom_font_roman	Normál
+custom_font_italic	Dőlt
+widget_idle	Koppintson a Stone megnyitásához
+widget_description	Irányítsa a zenét a kezdőképernyőről
+recommendations_title	Ajánlott Önnek
+recommendations_empty	Adjon hozzá több zenét, hogy ajánlásokat kapjon.
+lyrics_follow	Dal követése
+lyrics_file_saved	A dalszöveg a fájlba is mentve: a dallal együtt utazik, ha elküldi.
+lyrics_file_failed	A dalszöveg a Stone-ban mentve, de a fájlba nem: %1$s
+lyrics_file_unsupported	A dalszöveg a Stone-ban mentve. Csak a .mmpt2 fájlok tárolhatják a dalszöveget a fájlon belül.
+settings_section_audio	Hang
+settings_section_video	Videó
+settings_section_notifications	Értesítések
+personalization_title	Téma és testreszabás
+notify_songs	Új dalok
+notify_videos	Új videók
+notify_when	Mikor értesítsen
+notify_instant	Azonnal
+notify_scheduled	Ütemezett napi összegzésben
+notify_time	Az összegzés ideje
+reminder_time	Az emlékeztető ideje
+music_reminders_hint	Napi meghívó zenehallgatásra az Ön által választott időpontban.
+reminder_title	Itt az idő a zenéjére
+reminder_text	Koppintson a Stone megnyitásához és a hallgatás folytatásához.
+notify_inexact	Az akkumulátor kímélése érdekében az Android néhány perccel korábban vagy később is megjelenítheti az ütemezett értesítéseket.
+settings_output_and_alerts	Hangkimenet
+audio_levels_pick	Válasszon módot, és állítsa be a hangot.
+audio_levels_sleepy_hint	Lágy hang
+audio_levels_balanced_hint	Mindennapra
+audio_levels_hifi_hint	Több erő
+audio_levels_custom_hint	Ízlése szerint
+audio_levels_active	Aktív
+audio_levels_independent	Ennek a módnak a külön beállításai
+audio_levels_max	Maximális hangerő
+audio_levels_gain	Erősítés
+audio_levels_saved	A módosítások csak ebben a módban mentődnek.
+tags_auto_title	Automatikus kitöltés
+tags_auto_searching	Dal keresése…
+tags_auto_none	Ezt a dalt nem sikerült megtalálni.
+tags_auto_offline	Nincs kapcsolat a katalógussal. Ellenőrizze az internetet.
+video_unlock	Feloldás
+video_lock	Képernyő zárolása
+video_size	Méret
+video_background_play	Háttérben lejátszás
+video_night_mode	Éjszakai mód
+video_brightness	Fényerő
+video_volume	Hangerő
+video_properties	Tulajdonságok
+video_duration	Időtartam
+video_resolution	Felbontás
+video_file_size	Fájlméret
+video_modified	Módosítva
+crash_last_title	Utolsó váratlan leállás
+crash_last_hint	Másolja vagy ossza meg, hogy kijavíthassuk. Csak ezen a telefonon van mentve.
+crash_copy	Másolás
+hub_link_permission	Kapcsolat a Gateway Hubbal
+act_permission	Parancsok a családi alkalmazások között
+quick_tools	Gyorseszközök
+mode_on	Be
+mode_off	Ki
+look_tab_appearance	Megjelenés
+look_tab_player	Lejátszó
+look_tab_identity	Identitás
+artwork_spin	Forgatás lejátszás közben
+look_preview	Előnézet
+look_preview_song	Mintadal
+genre_sort_name	Név (A–Z)
+genre_sort_name_reverse	Név (Z–A)
+genre_sort_most	Előbb a több dalt tartalmazók
+genre_sort_least	Előbb a kevesebb dalt tartalmazók
+hub_ipc_title	IPC-kapcsolat a Gateway Hubbal
+hub_ipc_intro	A Stone nem nyit portokat, és nincs nyilvános linkje: eszközei csak az Arka (Gateway Hub) számára érhetők el az Android natív IPC-jén keresztül. Az Arka dönti el, mit használ hanggal, csevegésben vagy külső hídján keresztül.
+hub_ipc_on	Az Arka használhatja a Stone eszközeit
+hub_ipc_off	A Stone-on kívül senki sem használhatja az eszközeit
+hub_ipc_secure	Aláírás ellenőrizve · hitelesített IPC-csatorna
+hub_ipc_secure_hint	Csak a hivatalos Arka csomag, az Ön saját aláírásával. Minden kérés alá van írva (munkamenetenként HMAC-SHA256). 0 nyitott port.
+hub_ipc_go	Ugrás a Hubra
+hub_ipc_activity	Legutóbbi tevékenység
+hub_ipc_none	Az Arka még semmit sem hívott meg.
+hub_ipc_denied	elutasítva
+hub_ipc_no_arka	Telepítse az Arkát (Gateway Hub) a Stone csatlakoztatásához.
+hub_ipc_status_on	IPC-n csatlakoztatva
+hub_ipc_status_off	Kikapcsolva
+motor_folder	Célmappa
+conv_menu	Konverter
+conv_hint	Konvertálja a zenét .mmpt2, a videót .mmpt5 formátumba, a Stone saját formátumaiba: csak ezeket játssza le. Válassza ki a forrás- és a célmappát; az eredetiek változatlanok maradnak.
+conv_formats	Elfogad MP3, M4A, AAC, FLAC, OGG és WAV fájlt (.mmpt2-be), valamint MP4, MOV, M4V és 3GP videót (.mmpt5-be, saját videokodekkel; minden videó néhány percig tart).
+conv_source	Forrásmappa
+conv_destination	Célmappa
+conv_no_folder	Nincs kiválasztva
+conv_pick	Mappa kiválasztása
+conv_change	Módosítás
+conv_start	Konvertálás indítása
+conv_stop	Leállítás
+conv_slow	Nyugodt konvertálás
+conv_slow_hint	Egyszerre egy dal, szünetekkel: a telefon nem melegszik fel, és a többi alkalmazás gördülékenyen fut. Tovább tart.
+conv_same_folder	A forrás és a cél nem lehet ugyanaz a mappa.
+conv_progress	Konvertálás: %1$d / %2$d: %3$s
+conv_done	Kész: %1$d konvertálva, %2$d már létezett, %3$d hibás.
+conv_completed#one	%1$d már konvertált dal megkapta az eredeti borítóját és címkéit.
+conv_completed#other	%1$d már konvertált dal megkapta az eredeti borítóját és címkéit.
+conv_stopped	Leállítva: %1$d konvertálva, %2$d már létezett, %3$d hibás. A maradékot folytathatja.
+conv_empty	A forrásmappában nincs támogatott formátumú hang vagy videó.
+conv_no_engine	A Stone motorja nem érhető el ezen a telefonon.
+conv_no_access	A Stone nem tudja olvasni a forrásmappát, vagy nem tud írni a célmappába.
+new_music_channel	Új konvertálandó zene
+new_music_text	Konvertálja .mmpt2 / .mmpt5 formátumba? Csak ez a zene lesz konvertálva, nem az egész mappa.
+new_music_convert	Konvertálás
+new_music_busy	A konverter már fut. Nézze meg: Beállítások › Konverter.
+new_music_title#one	%1$d új, nem konvertált dal
+new_music_title#other	%1$d új, nem konvertált dal
+new_music_converting#one	%1$d új fájl konvertálása…
+new_music_converting#other	%1$d új fájl konvertálása…
+color_palette	Paletta
+sort_language	Nyelv
+tags_language_hint	Pl.: hun, eng, magyar
+playlist_edit	Szerkesztés
+playlist_change_image	Kép módosítása
+add_songs	Dalok hozzáadása
+add_action	Hozzáadás
+delete_playlist	Lejátszási lista törlése
+delete_playlist_message	A lista törlődik; a dalok a könyvtárában maradnak.
+sort_added	Hozzáadás sorrendje
+rename	Átnevezés
+playlist_remove_selected	Eltávolítás (%1$d)
+state_error_title	Hiba történt
+state_error_message	Nem sikerült befejezni. Visszaléphetsz vagy újrapróbálhatod.
+state_retry	Újra
+state_back	Vissza
+state_offline	Nincs kapcsolat. Ami internetet igényel, az a kapcsolat visszatérésekor történik meg.
+state_loading	Betöltés
+state_songs_message	Válaszd ki a mappát, ahol a zenéidet tartod, és a Stone itt mutatja meg.
+state_songs_action	Zenemappa kiválasztása
+state_videos_message	Válaszd ki a mappát, ahol a videóidat tartod, és itt jelennek meg.
+state_videos_action	Videómappa kiválasztása
+state_search_message	Próbálj más szavakat, vagy töröld a keresést.
+state_smart_empty_title	Még nincsenek itt dalok
+state_favorites_message	Koppints egy dal szívére, és itt jelenik meg.
+state_recent_message	A meghallgatott dalok itt jelennek meg.
+state_most_message	Hallgass zenét, és itt látod, mi szól a legtöbbet.
+state_lyrics_message	A mentett dalszövegű dalok itt jelennek meg.
+state_picker_empty_title	Nincs több hozzáadható dal
+state_picker_empty_message	Minden dalod már szerepel ezen a lejátszási listán.
+state_playlist_name_required	Írj nevet a lejátszási listának.
+state_video_date_invalid	Használd az ÉÉÉÉ, ÉÉÉÉ-HH vagy ÉÉÉÉ-HH-NN formát létező dátummal.
+state_hex_invalid	Használd a #RRGGBB formátumot, például #C5A65C.
+state_cover_download_failed	Nem sikerült letölteni a borítót. Ellenőrizd az internetet, vagy válassz egyet a galériádból.

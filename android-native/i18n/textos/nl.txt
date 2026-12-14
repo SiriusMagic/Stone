@@ -1,0 +1,621 @@
+home	Start
+choose_song_to_play	Kies een nummer om af te spelen
+open_player	Speler openen
+open_video	Video openen
+playback_channel	Afspelen
+choose_folder	Map toevoegen
+search	Zoek nummers, artiesten, albums…
+songs	Nummers
+folders	Mappen
+artists	Artiesten
+albums	Albums
+no_results	Geen nummers gevonden.
+scan_failed	De bibliotheek kon niet worden bijgewerkt. De vorige bibliotheek is behouden; probeer het later opnieuw.
+scan_folder_unreadable	%1$s kan niet worden gelezen. Tik hier om de map opnieuw te kiezen; de rest van de bibliotheek is bijgewerkt.
+playback_failed	Dit nummer kan niet worden afgespeeld. Controleer het bestand en de toestemming voor de map.
+playback_connect_failed	Kan geen verbinding maken met de speler. Open Stone opnieuw.
+play	Afspelen
+pause	Pauzeren
+next	Volgende
+previous	Vorige
+back	Terug
+shuffle	Willekeurig
+repeat	Herhalen
+volume	Volume
+queue	Hierna in de wachtrij
+now_playing	Nu aan het spelen
+seek	Afspeelpositie
+search_toggle	Zoeken
+clear_search	Zoekopdracht wissen
+no_songs	Nog geen nummers
+videos	Video's
+video_count#one	%1$d video
+video_count#other	%1$d video's
+audio_only	Alleen audio
+video_folders	Videomappen
+video_layout_grid	Als raster tonen
+video_layout_list	Als lijst tonen
+playlists	Afspeellijsten
+sort	Sorteren
+settings	Instellingen
+sort_title	Titel (A-Z)
+sort_duration	Duur
+sort_size	Grootte
+sort_most_played	Meest beluisterd
+sort_lyrics	Songteksten
+ascending	Oplopend
+descending	Aflopend
+song_count#one	%1$d nummer
+song_count#other	%1$d nummers
+tap_to_play	Tik om af te spelen
+player_now	Nu aan het spelen
+close_player	Speler sluiten
+favorite	Favoriet
+more_options	Meer
+equalizer	Equalizer
+analyze_audio	Audio analyseren
+compare_original	Vergelijken met origineel
+lyrics	Songtekst
+lyrics_badge	Tekst
+lyrics_add	Songtekst toevoegen
+lyrics_edit	Songtekst bewerken
+lyrics_paste	Plakken
+save	Opslaan
+lyrics_placeholder	Plak de songtekst of de inhoud van een LRC…
+no_lyrics	Geen songtekst
+search_lyrics	Songtekst zoeken
+lyrics_browser_title	Songtekst zoeken
+lyrics_browser_copy	Kopiëren
+lyrics_select_to_copy	Selecteer eerst de songtekst.
+go_to_current_song	Naar huidig nummer
+clear_queue	Wachtrij wissen
+clear_queue_title	Afspeelwachtrij wissen
+clear_queue_message	De huidige afspeelwachtrij wissen?
+hold_to_reorder	Ingedrukt houden om te verplaatsen
+repeat_one	Eén herhalen
+repeat_all	Alles herhalen
+tag_editor	Tag-editor
+cover	Hoes
+add_to_playlist	Aan afspeellijst toevoegen
+share	Delen
+speed	Snelheid
+set_ringtone	Als beltoon instellen
+sleep_timer	Slaaptimer
+sleep_timer_active	Slaaptimer actief
+delete	Verwijderen
+manage	Beheren
+delete_album	Album verwijderen
+select_all	Alles selecteren
+selected_count#one	%1$d geselecteerd
+selected_count#other	%1$d geselecteerd
+delete_selected_message#one	%1$d geselecteerd nummer verwijderen?
+delete_selected_message#other	%1$d geselecteerde nummers verwijderen?
+video_scale	Schaal
+default_value	Standaard
+off	Uitzetten
+minutes_later#one	Over %1$d minuut
+minutes_later#other	Over %1$d minuten
+finish_current_track	Laatste nummer afmaken
+custom_sleep_time	Eigen tijd
+hours	uur
+minutes_short	min
+set_sleep_timer	Slaaptimer instellen
+custom	Eigen
+set_custom	Instellen
+artist	Artiest
+album	Album
+genre	Genre
+ringtone_start	Begin van fragment: %1$s
+ringtone_ready	Beltoon ingesteld
+ringtone_failed	Beltoon kon niet worden ingesteld
+allow_and_continue	Toestaan en doorgaan
+delete_song_title	Nummer verwijderen?
+delete_song_message	Het nummer gaat naar Onlangs verwijderd. Het bestand zelf wordt nog niet verwijderd.
+cancel	Annuleren
+eq_normal	Normaal
+eq_bass	Basversterking
+eq_voice	Stemversterking
+eq_treble	Hogetonenversterking
+eq_pop	Pop
+eq_custom	Eigen
+eq_by_genre	Per genre
+eq_by_genre_hint	Bij een nieuw nummer wordt de instelling van het genre toegepast (elektronisch, rock, latin…). Zonder genre wordt jouw instelling gebruikt.
+eq_hiphop	Hiphop
+eq_rock	Rock
+eq_electronic	Elektronisch
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klassiek
+eq_latin	Latin
+favorite_songs	Favoriete nummers
+recently_played	Onlangs afgespeeld
+most_played	Meest afgespeeld
+with_lyrics	Met songtekst
+new_playlist	Nieuwe afspeellijst
+playlist_name	Naam van afspeellijst
+create	Maken
+add_to_playlist_title	Aan afspeellijst toevoegen
+no_playlists	Maak eerst een afspeellijst
+recently_deleted	Onlangs verwijderd
+restore	Terugzetten
+recently_deleted_hint	Zet terug of verwijder definitief van het apparaat.
+trash_empty	De prullenbak is leeg.
+empty_trash	Leegmaken
+delete_forever	Definitief verwijderen
+delete_forever_title	Definitief verwijderen?
+delete_forever_message#one	Het bestand van %1$d nummer wordt van het apparaat verwijderd. Dit kan niet ongedaan worden gemaakt.
+delete_forever_message#other	De bestanden van %1$d nummers worden van het apparaat verwijderd. Dit kan niet ongedaan worden gemaakt.
+delete_forever_failed#one	%1$d bestand kon niet worden verwijderd. Controleer de toestemming voor de map.
+delete_forever_failed#other	%1$d bestanden konden niet worden verwijderd. Controleer de toestemming voor de map.
+video_media	Video's
+no_videos	Nog geen video's
+choose_video_folder	Videomap kiezen
+hardware_acceleration	Hardwareversnelling
+hardware_acceleration_intro	Beschikbaarheid hangt af van het apparaat, de audio-uitvoer en het formaat.
+accel_automatic	Automatisch
+accel_disabled	Uitgeschakeld
+accel_decoding	Decodeerversnelling
+accel_full	Volledige versnelling
+accel_adaptive	Extreme batterijbesparing
+accel_automatic_info	Android kiest een compatibel pad.
+accel_disabled_info	Vraagt geen extra versnelling aan.
+accel_decoding_info	Geeft waar mogelijk de voorkeur aan hardwaredecodering.
+accel_full_info	Geeft de voorkeur aan audio-offload als de hardware compatibel is.
+accel_adaptive_info	Beperkt continu werk: ontlast de processor als de audio-uitvoer dat toelaat en houdt een veilig reservepad.
+hardware_acceleration_note	Decodeerversnelling is niet hetzelfde als audio-offload. Android kan terugvallen op het normale pad.
+settings_theme	Thema
+immersive_screen	Volledig scherm
+immersive_screen_hint	Verbergt de systeembalken in de hele app: start, bibliotheek, speler, video's, afspeellijsten en instellingen. Android kan ze tijdelijk tonen met een gebaar.
+settings_language	Taal
+settings_playback	Afspeelinstellingen
+video_settings	Video
+video_settings_hint	Liggende video's openen op volledig scherm en vullen het zonder vervorming. Je kunt de uitsnede wijzigen in de bediening van de speler.
+video_controls	Videobediening
+video_controls_hint	Kies en orden de pictogrammen onder het voorbeeld en in de videospeler.
+video_preview_empty	Videovoorbeeld
+video_preview_empty_hint	Kies een video om te beginnen. Stone bewaart hier de laatst bekeken video.
+move_up	Omhoog
+move_down	Omlaag
+video_scale_auto	Auto (ZOOM liggend, FIT staand)
+video_scale_fit	Passend (FIT, zonder bijsnijden)
+video_scale_zoom	Vullen (ZOOM, behoudt verhouding)
+video_scale_fill	Uitrekken (FILL, kan vervormen)
+video_scale_toggle	Uitsnede wijzigen
+settings_search_hint	Instellingen zoeken…
+settings_no_results	Geen instellingen voor deze zoekopdracht.
+settings_section_library	Bibliotheek
+settings_section_system	Systeem
+settings_section_appearance	Personalisatie
+settings_section_about	Hulp en over Stone
+playback_section_mode	Modus en kwaliteit
+playback_section_behavior	Gedrag
+audio_mode	Afspeelmodus
+system_diagnostics	Geavanceerde systeemdiagnose
+system_diagnostics_hint	Status van Stone, geheugen, CPU, audio, batterij en temperatuur op aanvraag.
+diagnostics_system_status	Systeemstatus
+diagnostics_device	Apparaat
+diagnostics_device_model	Model
+diagnostics_api_level	API-niveau
+audio_diagnostics_intro	Deze gegevens worden alleen gelezen als je dit scherm opent. Stone houdt niets op de achtergrond bij.
+refresh_metrics	Gegevens vernieuwen
+device_ram_used	Gebruikt RAM van apparaat
+ram_available	Beschikbaar RAM
+process_heap	Geheugen van Stone
+battery_level	Batterij
+diagnostics_running	Bezig met analyseren…
+start_diagnostics	Diagnose starten
+diagnostics_summary	Samenvatting
+device_memory	Apparaatgeheugen
+diagnostics_audio	Audio
+audio_ab_title	A/B-audiotest (alleen diagnose)
+audio_ab_hint	A behoudt het huidige gedrag. B slaat LoudnessEnhancer over zonder het volume van Android of Stone te wijzigen.
+audio_ab_mode_a	Modus A: huidig gedrag
+audio_ab_mode_b	Modus B: zonder LoudnessEnhancer
+audio_ab_mark_loud	Versterking markeren
+audio_ab_mark_normal	Normalisatie markeren
+diagnostics_energy	Energie
+diagnostics_advanced	Geavanceerde diagnose
+diagnostic_status	Status
+cpu_stone	CPU van Stone
+cpu_threads	Actieve threads
+pss_total	PSS totaal
+pss_native	PSS native
+pss_dalvik	PSS beheerd
+native_heap	Native heap
+audio_route	Audioroute
+audio_errors	Afspeelfouten
+audio_latency	Latentie
+battery_temperature	Batterijtemperatuur
+charging_state	Opladen
+charging	Wordt opgeladen
+not_charging	Wordt niet opgeladen
+thermal_status	Thermische status
+low_memory	Weinig geheugen
+low_memory_threshold	Drempel voor weinig geheugen
+session_samples	Metingen in sessie
+not_available	Niet beschikbaar
+stone_consumption	Verbruik van Stone
+stone_consumption_hint	Gegevens van alleen het Stone-proces; dit is niet het totale verbruik van de telefoon.
+diagnostics_limitations	Echte latentie, exact verbruik in mAh en sommige apparaatkenmerken zijn niet beschikbaar via de gewone Android-API's. Ze worden niet als echte metingen getoond.
+export_diagnostics	JSON-rapport delen
+audio_mode_intro	Kies hoe je naar je muziek wilt luisteren.
+audio_mode_battery	Batterijbesparing
+audio_mode_balanced	Gebalanceerd
+audio_mode_hifi	Bioscoop
+audio_mode_battery_info	Om de batterij te sparen zolang dit aan staat, verlaagt het de CPU-belasting en pauzeert het geluidseffecten.
+audio_mode_balanced_info	Balans tussen verbruik, stabiliteit en kwaliteit.
+audio_mode_hifi_info	Voorrang voor kwaliteit en volledige versnelling als het apparaat het toelaat.
+quick_action_activated	%1$s ingeschakeld
+about_stone	Over Stone
+feedback_title	Feedback en suggesties
+feedback_report_bug	Fout melden
+feedback_suggest_feature	Functie voorstellen
+feedback_send_opinion	Mening sturen
+feedback_category	Categorie
+feedback_add_attachment	Screenshot toevoegen
+feedback_remove_attachment	Bijlage verwijderen
+feedback_include_technical	Versie, Android en huidig scherm toevoegen (optioneel)
+feedback_review_before_share	Er wordt niets automatisch verzonden. Je kiest zelf met welke app je het verstuurt.
+feedback_share_title	Stone-rapport delen
+feedback_subject	Stone-rapport
+feedback_no_share_app	Geen app om het rapport te delen.
+feedback_type_line	Type: %1$s
+feedback_category_line	Categorie: %1$s
+feedback_technical_header	Toegestane technische gegevens
+feedback_app_version	Versie van Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Scherm: %1$s
+feedback_shake_title	Schudden om te melden
+feedback_shake_hint	Opent het formulier bij opzettelijk schudden.
+feedback_lyrics	Songteksten
+feedback_ads	Advertenties
+feedback_missing_file	Bestand niet gevonden
+feedback_unplayable	Bestand speelt niet af
+feedback_stops	Muziek stopt
+feedback_slow	App is traag
+feedback_other	Overig
+feedback_details	Details *
+feedback_details_hint	Vertel ons je mening, idee of probleem…
+feedback_attachments	Screenshots of video's (optioneel)
+music_reminders	Muziekherinneringen
+version_label	Versie %1$s
+rate_stone	Beoordeel ons
+privacy_policy	Privacybeleid
+terms_service	Gebruiksvoorwaarden
+open_source_licenses	Opensourcelicenties
+theme_dark	Antraciet
+theme_gray	Grijs
+theme_midnight	Middernacht
+theme_amoled	AMOLED-zwart
+theme_light	Licht
+play_with_others	Samen met andere apps afspelen
+play_with_others_hint	Laat het geluid van Stone mengen met andere apps.
+gapless	Afspelen zonder pauzes
+gapless_hint	Voegt nummers samen zonder stilte ertussen en slaat de stilte over die aan het begin en einde van elk bestand is opgenomen.
+crossfade	Vloeiende overgang
+crossfade_hint	Laat het einde van elk nummer wegsterven en het volgende rustig opkomen.
+notify_new_files	Melden bij nieuwe bestanden
+audio_output_intro	Bekijk welke uitvoer Android nu gebruikt. Geavanceerde keuze hangt af van het systeem en de verbonden apparaten.
+audio_output_current	Huidige uitvoer
+audio_output_open_settings	Geluidsinstellingen van systeem openen
+restore_defaults	Standaard herstellen
+playlist_cover_title	Hoes van afspeellijst
+playlist_cover_message	Kies een eigen hoes of ga terug naar het automatische mozaïek van hoezen.
+choose_cover	Hoes kiezen
+restore_automatic_cover	Automatisch herstellen
+playing	Speelt af
+empty_playlist	Lege afspeellijst
+video_metadata_description	Beschrijving of opmerking
+video_metadata_author	Auteur of maker
+video_metadata_date	Datum
+video_metadata_genre	Genre
+video_metadata_frame	Huidig beeld gebruiken
+video_metadata_internal_status	Wijzigingen in .mmpt5-video's worden in Stone bewaard zonder het bestand te overschrijven.
+video_metadata_saved_native	Metadata in het bestand geschreven en in Stone bewaard.
+video_metadata_saved_internal	Metadata in Stone bewaard; het originele bestand is niet gewijzigd.
+video_metadata_native_failed	Het bestand kon niet worden gewijzigd. De wijzigingen zijn in Stone bewaard.
+video_metadata_keywords	Labels (trefwoorden)
+video_metadata_keywords_hint	concert, live, 2024
+video_metadata_date_hint	JJJJ of JJJJ-MM-DD
+video_metadata_remove_cover	Miniatuur verwijderen
+video_metadata_image_failed	Afbeelding kon niet worden opgeslagen
+video_metadata_save_failed	Metadata kon niet worden opgeslagen
+device_scan	Heel apparaat scannen
+device_scan_subtitle	Zoekt je .mmpt2- en .mmpt5-bestanden in de Android-index. Als ze er niet zijn, kies dan hun map.
+device_scan_hint	Stone gebruikt de mediaindex van Android: snel, en zonder elk bestand te openen. Handmatig gekozen mappen blijven werken.
+auto_rescan	Automatisch scannen
+auto_rescan_subtitle	Werkt de bibliotheek bij als je Stone opent (hoogstens elke 15 minuten).
+device_scan_granted	Toegang verleend: het hele apparaat wordt gescand.
+device_scan_missing	Geen toestemming voor muziek en video.
+device_scan_grant	Toegang geven
+device_scan_open_settings	App-instellingen openen
+tags_saved_in_file	Tags opgeslagen in het originele bestand.
+tags_format_unsupported	Tags kunnen alleen in .mmpt2-bestanden worden bewerkt. Converteer dit bestand eerst.
+audio_mode_sleepy	Slapen
+audio_mode_sleepy_info	Om in bed te luisteren zonder anderen te storen: het maximumvolume blijft op 10% en de laagste niveaus klinken zacht. Bespaart batterij.
+audio_mode_sports	Sport
+audio_mode_sports_info	Om gefocust te blijven tijdens het bewegen: goede kwaliteit en stabiel afspelen. Voorbereid op ruisonderdrukking.
+anc_coming_soon	Ruisonderdrukking komt met bedrade koptelefoons. Nog niet beschikbaar.
+anc	Ruisonderdrukking (ANC)
+folder_count#one	%1$d map
+folder_count#other	%1$d mappen
+video_rotate	Scherm draaien
+video_rewind_10	10 s terug
+video_forward_10	10 s vooruit
+video_mute	Dempen
+play_mode	Afspeelmodus
+information	Informatie
+video_scale_short_auto	Auto
+video_scale_short_fit	Origineel
+video_scale_short_zoom	Vullen
+video_scale_short_fill	Uitrekken
+repeat_off	Herhalen uit
+hold_speed_banner	Afspeelsnelheid
+selection_add_to	Toevoegen aan
+selection_play_next	Hierna afspelen
+selection_no_playlists	Je hebt nog geen lijsten. Maak er een op het tabblad Afspeellijsten.
+close	Sluiten
+tags_edit_title	Tags bewerken
+video_edit_title	Videogegevens bewerken
+tags_suggestion	Voorgestelde nummergegevens
+tags_suggestion_name	Naam: %1$s
+tags_suggestion_artist	Artiest: %1$s
+tags_replace	Vervangen
+tags_name	Naam
+tags_artist_hint	Voer de naam van de artiest in
+tags_change	Wijzigen
+tags_path	Bestandspad
+tags_duration	Duur
+tags_size	Grootte
+video_more_details	Meer details
+color_gold	Goud
+color_blue	Blauw
+color_white	Wit
+color_coffee	Koffie
+color_green	Groen
+color_red	Rood
+color_purple	Paars
+color_pink	Roze
+color_soft	Zacht grijs
+color_accent	Zoals accent
+theme_coffee	Koffie
+theme_golden	Donker goud
+custom_intro	Pas kleuren, formaten, afbeeldingen en de naam van Stone aan. Je ziet de wijzigingen meteen.
+custom_accent	Accentkleur (lijnen, selectie, actieve pictogrammen)
+custom_text_color	Tekstkleur
+custom_icon_color	Pictogramkleur
+custom_font_size	Lettergrootte
+custom_icon_size	Pictogramgrootte
+custom_background	Achtergrondafbeelding
+custom_avatar	Eigen afbeelding (alleen in Stone)
+custom_pick_image	Kiezen uit galerij
+custom_remove_image	Verwijderen
+custom_app_name	Naam van de app
+custom_app_name_hint	Wordt getoond in Stone en op de snelkoppeling.
+custom_shortcut	Snelkoppeling maken met deze naam en afbeelding
+custom_shortcut_hint	Android laat een app zijn pictogram of naam in de app-lade niet wijzigen; de snelkoppeling verschijnt op je startscherm met de gekozen afbeelding en naam.
+custom_shortcut_unsupported	Je launcher ondersteunt geen vastgezette snelkoppelingen.
+custom_reset	Personalisatie resetten
+audio_mode_custom	Eigen
+audio_mode_custom_info	Je eigen maximumvolume en versterking (Instellingen › Audioniveaus).
+audio_levels_title	Audioniveaus
+audio_levels_intro	Stel per modus het maximumvolume en de versterking in. Versterking maakt het geluid zachter of luider bovenop het Android-volume.
+audio_levels_battery	Batterijbesparing gebruikt altijd 100% van Android, zonder effecten.
+audio_levels_reset	Niveaus resetten
+layout_compact_action	Als compacte lijst tonen
+theme_ocean	Oceaan
+theme_forest	Bos
+theme_wine	Wijn
+theme_violet	Viooltje
+theme_slate	Leisteen
+api_copied	Gekopieerd
+api_confirm_title	Een agent wil een wijziging maken
+api_confirm_allow	Toestaan
+api_confirm_deny	Weigeren
+color_orange	Oranje
+color_teal	Groenblauw
+color_custom	Mijn kleur
+custom_hue	Tint
+custom_saturation	Verzadiging
+custom_brightness	Helderheid
+custom_color_hint	Verschuif de schuifregelaars of typ een kleur, bijvoorbeeld #3FA7FF.
+custom_launcher_icon	Mascotte en pictogram op startscherm
+custom_launcher_icon_hint	De gekozen mascotte verschijnt in Stone en als pictogram op je startscherm. Sommige launchers hebben een paar seconden nodig om het te vernieuwen.
+sleep_timer_remaining	Nog %1$s · tot %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Volume aan het eind laten afnemen
+sleep_fade_out_hint	Het geluid zakt zacht weg in de laatste halve minuut.
+sleep_end_of_track	Aan het eind van dit nummer
+crossfade_seconds	%1$d s
+mascot_penguin	Pinguïn
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Otter
+feedback_header_hint	Vertel ons over je suggestie, idee of probleem om de app te helpen verbeteren.
+feedback_send_report	Rapport sturen
+feedback_send_suggestion	Suggestie sturen
+onboarding_choose_language	Kies je taal
+onboarding_start	Beginnen
+onboarding_permission_title	Om je muziek en video's af te spelen
+onboarding_permission_hint	Geef Stone toegang tot de muziek en video's op deze telefoon. Het zoeken begint zodra je toestemming geeft, zodat alles klaar staat als je binnenkomt.
+lyrics_auto_title	Automatisch zoeken
+lyrics_auto_searching	Zoeken op lrclib.net…
+lyrics_auto_none	Dit nummer is niet gevonden. Probeer het op het web.
+lyrics_auto_offline	Geen verbinding met lrclib.net. Probeer het op het web.
+lyrics_auto_web	Zoeken op het web
+lyrics_auto_synced	Gesynchroniseerd
+lyrics_auto_plain	Tekst
+lyrics_auto_match	Overeenkomst: %1$d%%
+lyrics_browser_select_hint	Druk op Kopiëren: Stone zoekt de songtekst en zet die in de editor. Als dat niet lukt, selecteer je hem op de pagina.
+custom_background_wallpaper	Achtergrond
+custom_background_focus	Focus
+custom_background_opacity	Dekking: %1$d%%
+custom_background_hint	Hoe hoger de dekking, hoe beter de foto zichtbaar is, maar de tekst wordt moeilijker te lezen. Focus maakt het midden lichter en de randen donkerder.
+lyrics_browser_failed	De pagina is niet geladen. Controleer je verbinding of kies hierboven een andere bron.
+new_files_split	Nummers: %1$d · Video's: %2$d
+notify_new_files_hint	Laat weten wanneer bij het scannen nieuwe nummers of video's worden gevonden.
+new_files_title#one	%1$d nieuw bestand in Stone
+new_files_title#other	%1$d nieuwe bestanden in Stone
+play_mode_all	Alles herhalen
+play_mode_one	Eén nummer herhalen
+play_mode_shuffle	Alles willekeurig afspelen
+playlist_no_songs_yet	Nog geen nummers
+artwork_shape	Vorm van de hoes
+artwork_round	Ronde vorm
+artwork_square	Vierkante vorm
+artwork_fullscreen	Volledig scherm
+artwork_fullscreen_hint	De hoes vult de hele speler, achter de bediening
+genres	Genres
+genre_unknown	Geen genre
+genre_count#one	%1$d genre
+genre_count#other	%1$d genres
+custom_font_style	Letterstijl
+custom_font_roman	Normaal
+custom_font_italic	Cursief
+widget_idle	Tik om Stone te openen
+widget_description	Bedien je muziek vanaf het startscherm
+recommendations_title	Aanbevolen voor jou
+recommendations_empty	Voeg meer muziek toe om aanbevelingen te krijgen.
+lyrics_follow	Nummer volgen
+lyrics_file_saved	Songtekst ook in het bestand opgeslagen: hij gaat mee als je het nummer verstuurt.
+lyrics_file_failed	Songtekst in Stone opgeslagen, maar niet in het bestand: %1$s
+lyrics_file_unsupported	Songtekst in Stone opgeslagen. Alleen .mmpt2-bestanden kunnen de songtekst in het bestand bewaren.
+settings_section_audio	Audio
+settings_section_video	Video
+settings_section_notifications	Meldingen
+personalization_title	Thema en personalisatie
+notify_songs	Nieuwe nummers
+notify_videos	Nieuwe video's
+notify_when	Wanneer melden
+notify_instant	Meteen
+notify_scheduled	In een geplande dagelijkse samenvatting
+notify_time	Tijd van samenvatting
+reminder_time	Tijd van herinnering
+music_reminders_hint	Een dagelijkse uitnodiging om muziek te luisteren op het tijdstip dat jij kiest.
+reminder_title	Tijd voor je muziek
+reminder_text	Tik om Stone te openen en verder te luisteren.
+notify_inexact	Om de batterij te sparen kan Android geplande meldingen een paar minuten eerder of later tonen.
+settings_output_and_alerts	Audio-uitvoer
+audio_levels_pick	Kies een modus om het geluid aan te passen.
+audio_levels_sleepy_hint	Zacht geluid
+audio_levels_balanced_hint	Voor elke dag
+audio_levels_hifi_hint	Meer kracht
+audio_levels_custom_hint	Op jouw manier
+audio_levels_active	Actief
+audio_levels_independent	Eigen instellingen van deze modus
+audio_levels_max	Maximumvolume
+audio_levels_gain	Versterking
+audio_levels_saved	Wijzigingen worden alleen in deze modus bewaard.
+tags_auto_title	Automatisch invullen
+tags_auto_searching	Nummer zoeken…
+tags_auto_none	Dit nummer is niet gevonden.
+tags_auto_offline	Geen verbinding met de catalogus. Controleer je internet.
+video_unlock	Ontgrendelen
+video_lock	Scherm vergrendelen
+video_size	Grootte
+video_background_play	Afspelen op achtergrond
+video_night_mode	Nachtmodus
+video_brightness	Helderheid
+video_volume	Volume
+video_properties	Eigenschappen
+video_duration	Duur
+video_resolution	Resolutie
+video_file_size	Bestandsgrootte
+video_modified	Gewijzigd
+crash_last_title	Laatste onverwachte afsluiting
+crash_last_hint	Kopieer of deel het zodat we het kunnen oplossen. Wordt alleen op deze telefoon bewaard.
+crash_copy	Kopiëren
+hub_link_permission	Verbinding met Gateway Hub
+act_permission	Opdrachten tussen apps van de familie
+quick_tools	Snelle hulpmiddelen
+mode_on	Aan
+mode_off	Uit
+look_tab_appearance	Uiterlijk
+look_tab_player	Speler
+look_tab_identity	Identiteit
+artwork_spin	Draaien tijdens afspelen
+look_preview	Voorbeeld
+look_preview_song	Voorbeeldnummer
+genre_sort_name	Naam (A–Z)
+genre_sort_name_reverse	Naam (Z–A)
+genre_sort_most	Meeste nummers eerst
+genre_sort_least	Minste nummers eerst
+hub_ipc_title	IPC-verbinding met Gateway Hub
+hub_ipc_intro	Stone opent geen poorten en heeft geen openbare link: zijn hulpmiddelen zijn alleen bereikbaar voor Arka (Gateway Hub) via de native IPC van Android. Arka bepaalt wat het gebruikt met spraak, in de chat of via zijn externe brug.
+hub_ipc_on	Arka kan de hulpmiddelen van Stone gebruiken
+hub_ipc_off	Niemand buiten Stone kan zijn hulpmiddelen gebruiken
+hub_ipc_secure	Handtekening geverifieerd · geverifieerd IPC-kanaal
+hub_ipc_secure_hint	Alleen het officiële Arka-pakket met jouw handtekening. Elk verzoek is ondertekend (HMAC-SHA256 per sessie). 0 poorten open.
+hub_ipc_go	Naar Hub
+hub_ipc_activity	Recente activiteit
+hub_ipc_none	Arka heeft nog niets aangeroepen.
+hub_ipc_denied	geweigerd
+hub_ipc_no_arka	Installeer Arka (Gateway Hub) om Stone te verbinden.
+hub_ipc_status_on	Verbonden via IPC
+hub_ipc_status_off	Uitgeschakeld
+motor_folder	Doelmap
+conv_menu	Converter
+conv_hint	Converteer muziek naar .mmpt2 en video naar .mmpt5, de eigen formaten van Stone: alleen die speelt het af. Kies een bronmap en een doelmap; je originelen blijven ongewijzigd.
+conv_formats	Accepteert MP3, M4A, AAC, FLAC, OGG en WAV (naar .mmpt2) en MP4-, MOV-, M4V- en 3GP-video (naar .mmpt5, met eigen videocodec; elke video duurt een paar minuten).
+conv_source	Bronmap
+conv_destination	Doelmap
+conv_no_folder	Niet gekozen
+conv_pick	Map kiezen
+conv_change	Wijzigen
+conv_start	Conversie starten
+conv_stop	Stoppen
+conv_slow	Rustig converteren
+conv_slow_hint	Eén nummer tegelijk met pauzes: de telefoon wordt niet warm en andere apps blijven soepel. Duurt langer.
+conv_same_folder	Bron en doel mogen niet dezelfde map zijn.
+conv_progress	%1$d van %2$d converteren: %3$s
+conv_done	Klaar: %1$d geconverteerd, %2$d bestonden al, %3$d met fouten.
+conv_completed#one	%1$d al geconverteerd nummer kreeg hoes en tags van het origineel.
+conv_completed#other	%1$d al geconverteerde nummers kregen hoes en tags van het origineel.
+conv_stopped	Gestopt: %1$d geconverteerd, %2$d bestonden al, %3$d met fouten. Je kunt de rest hervatten.
+conv_empty	De bronmap bevat geen audio of video in een ondersteund formaat.
+conv_no_engine	De engine van Stone is niet beschikbaar op deze telefoon.
+conv_no_access	Stone kan de bronmap niet lezen of niet naar de doelmap schrijven.
+new_music_channel	Nieuwe muziek om te converteren
+new_music_text	Converteren naar .mmpt2 / .mmpt5? Alleen deze muziek wordt geconverteerd, niet de hele map.
+new_music_convert	Converteren
+new_music_busy	De converter is al bezig. Bekijk het in Instellingen › Converter.
+new_music_title#one	%1$d nieuw nummer niet geconverteerd
+new_music_title#other	%1$d nieuwe nummers niet geconverteerd
+new_music_converting#one	%1$d nieuw bestand converteren…
+new_music_converting#other	%1$d nieuwe bestanden converteren…
+color_palette	Palet
+sort_language	Taal
+tags_language_hint	Bijv.: nld, eng, Nederlands
+playlist_edit	Bewerken
+playlist_change_image	Afbeelding wijzigen
+add_songs	Nummers toevoegen
+add_action	Toevoegen
+delete_playlist	Afspeellijst verwijderen
+delete_playlist_message	De lijst wordt verwijderd; de nummers blijven in je bibliotheek.
+sort_added	Volgorde van toevoegen
+rename	Naam wijzigen
+playlist_remove_selected	Verwijderen (%1$d)
+state_error_title	Er ging iets mis
+state_error_message	Het kon niet worden voltooid. Je kunt teruggaan of het opnieuw proberen.
+state_retry	Opnieuw proberen
+state_back	Terug
+state_offline	Geen verbinding. Wat internet nodig heeft, gebeurt zodra je weer verbonden bent.
+state_loading	Laden
+state_songs_message	Kies de map waarin je je muziek bewaart en Stone toont die hier.
+state_songs_action	Map met muziek kiezen
+state_videos_message	Kies de map waarin je je video's bewaart en ze verschijnen hier.
+state_videos_action	Map met video's kiezen
+state_search_message	Probeer andere woorden of wis de zoekopdracht.
+state_smart_empty_title	Hier staan nog geen nummers
+state_favorites_message	Tik op het hartje van een nummer en het verschijnt hier.
+state_recent_message	De nummers die je beluistert, verschijnen hier.
+state_most_message	Luister muziek en hier zie je wat het meest speelt.
+state_lyrics_message	Nummers met opgeslagen songtekst verschijnen hier.
+state_picker_empty_title	Geen nummers meer om toe te voegen
+state_picker_empty_message	Al je nummers staan al in deze afspeellijst.
+state_playlist_name_required	Typ een naam voor de afspeellijst.
+state_video_date_invalid	Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met een datum die bestaat.
+state_hex_invalid	Gebruik het formaat #RRGGBB, bijvoorbeeld #C5A65C.
+state_cover_download_failed	De hoes kon niet worden gedownload. Controleer het internet of kies er een uit je galerij.

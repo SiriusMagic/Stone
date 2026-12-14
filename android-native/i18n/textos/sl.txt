@@ -1,0 +1,647 @@
+home	Domov
+choose_song_to_play	Izberite skladbo za predvajanje
+open_player	Odpri predvajalnik
+open_video	Odpri videoposnetek
+playback_channel	Predvajanje
+choose_folder	Dodaj mapo
+search	Iščite skladbe, izvajalce, albume …
+songs	Skladbe
+folders	Mape
+artists	Izvajalci
+albums	Albumi
+no_results	Ni najdenih skladb.
+scan_failed	Knjižnice ni bilo mogoče posodobiti. Prejšnja knjižnica je ohranjena; poskusite pozneje.
+scan_folder_unreadable	%1$s ni mogoče prebrati. Tapnite tukaj, da jo znova izberete; preostala knjižnica je posodobljena.
+playback_failed	Te skladbe ni mogoče predvajati. Preverite datoteko in dovoljenje za njeno mapo.
+playback_connect_failed	Povezava s predvajalnikom ni uspela. Znova odprite Stone.
+play	Predvajaj
+pause	Premor
+next	Naslednja
+previous	Prejšnja
+back	Nazaj
+shuffle	Naključno
+repeat	Ponavljanje
+volume	Glasnost
+queue	Sledi
+now_playing	Zdaj se predvaja
+seek	Položaj predvajanja
+search_toggle	Iskanje
+clear_search	Počisti iskanje
+no_songs	Še ni skladb
+videos	Videoposnetki
+video_count#one	%1$d videoposnetek
+video_count#two	%1$d videoposnetka
+video_count#few	%1$d videoposnetki
+video_count#other	%1$d videoposnetkov
+audio_only	Samo zvok
+video_folders	Mape z videoposnetki
+video_layout_grid	Prikaži kot mrežo
+video_layout_list	Prikaži kot seznam
+playlists	Seznami predvajanja
+sort	Razvrsti
+settings	Nastavitve
+sort_title	Naslov (A–Ž)
+sort_duration	Trajanje
+sort_size	Velikost
+sort_most_played	Najbolj poslušane
+sort_lyrics	Besedila
+ascending	Naraščajoče
+descending	Padajoče
+song_count#one	%1$d skladba
+song_count#two	%1$d skladbi
+song_count#few	%1$d skladbe
+song_count#other	%1$d skladb
+tap_to_play	Tapnite za predvajanje
+player_now	Zdaj se predvaja
+close_player	Zapri predvajalnik
+favorite	Priljubljeno
+more_options	Več
+equalizer	Izenačevalnik
+analyze_audio	Analiziraj zvok
+compare_original	Primerjaj z izvirnikom
+lyrics	Besedilo
+lyrics_badge	Besedilo
+lyrics_add	Dodaj besedilo
+lyrics_edit	Uredi besedilo
+lyrics_paste	Prilepi
+save	Shrani
+lyrics_placeholder	Prilepite besedilo skladbe ali vsebino LRC …
+no_lyrics	Brez besedila
+search_lyrics	Poišči besedilo
+lyrics_browser_title	Poišči besedilo
+lyrics_browser_copy	Kopiraj
+lyrics_select_to_copy	Najprej izberite besedilo.
+go_to_current_song	Pojdi na trenutno skladbo
+clear_queue	Izprazni vrsto
+clear_queue_title	Izprazni vrsto predvajanja
+clear_queue_message	Želite izprazniti trenutno vrsto predvajanja?
+hold_to_reorder	Pridržite za spremembo vrstnega reda
+repeat_one	Ponovi eno
+repeat_all	Ponovi vse
+tag_editor	Urejevalnik oznak
+cover	Naslovnica
+add_to_playlist	Dodaj na seznam
+share	Deli
+speed	Hitrost
+set_ringtone	Nastavi kot zvonjenje
+sleep_timer	Časovnik za spanje
+sleep_timer_active	Časovnik za spanje je vklopljen
+delete	Izbriši
+manage	Upravljaj
+delete_album	Izbriši album
+select_all	Izberi vse
+selected_count#one	%1$d izbrana
+selected_count#two	%1$d izbrani
+selected_count#few	%1$d izbrane
+selected_count#other	%1$d izbranih
+delete_selected_message#one	Želite izbrisati %1$d izbrano skladbo?
+delete_selected_message#two	Želite izbrisati %1$d izbrani skladbi?
+delete_selected_message#few	Želite izbrisati %1$d izbrane skladbe?
+delete_selected_message#other	Želite izbrisati %1$d izbranih skladb?
+video_scale	Merilo
+default_value	Privzeto
+off	Izklopi
+minutes_later#one	Čez %1$d minuto
+minutes_later#two	Čez %1$d minuti
+minutes_later#few	Čez %1$d minute
+minutes_later#other	Čez %1$d minut
+finish_current_track	Dokončaj zadnjo skladbo
+custom_sleep_time	Čas po meri
+hours	h
+minutes_short	min
+set_sleep_timer	Nastavi časovnik za spanje
+custom	Po meri
+set_custom	Nastavi
+artist	Izvajalec
+album	Album
+genre	Zvrst
+ringtone_start	Začetek izseka: %1$s
+ringtone_ready	Zvonjenje je nastavljeno
+ringtone_failed	Zvonjenja ni bilo mogoče nastaviti
+allow_and_continue	Dovoli in nadaljuj
+delete_song_title	Želite izbrisati skladbo?
+delete_song_message	Skladba bo premaknjena v Nedavno izbrisano. Sama datoteka še ni izbrisana.
+cancel	Prekliči
+eq_normal	Običajno
+eq_bass	Okrepitev nizkih tonov
+eq_voice	Okrepitev glasu
+eq_treble	Okrepitev visokih tonov
+eq_pop	Pop
+eq_custom	Po meri
+eq_by_genre	Po zvrsti
+eq_by_genre_hint	Ob menjavi skladbe se uporabi nastavitev njene zvrsti (elektronska, rock, latino …). Če nima zvrsti, ostane vaša nastavitev.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Elektronska
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klasična
+eq_latin	Latino
+favorite_songs	Priljubljene skladbe
+recently_played	Nedavno predvajano
+most_played	Največkrat predvajano
+with_lyrics	Z besedilom
+new_playlist	Nov seznam predvajanja
+playlist_name	Ime seznama
+create	Ustvari
+add_to_playlist_title	Dodaj na seznam
+no_playlists	Najprej ustvarite seznam predvajanja
+recently_deleted	Nedavno izbrisano
+restore	Obnovi
+recently_deleted_hint	Obnovite ali trajno izbrišite iz naprave.
+trash_empty	Koš je prazen.
+empty_trash	Izprazni
+delete_forever	Trajno izbriši
+delete_forever_title	Želite trajno izbrisati?
+delete_forever_message#one	Datoteka %1$d skladbe bo izbrisana iz naprave. Tega ni mogoče razveljaviti.
+delete_forever_message#two	Datoteki %1$d skladb bosta izbrisani iz naprave. Tega ni mogoče razveljaviti.
+delete_forever_message#few	Datoteke %1$d skladb bodo izbrisane iz naprave. Tega ni mogoče razveljaviti.
+delete_forever_message#other	Datoteke %1$d skladb bodo izbrisane iz naprave. Tega ni mogoče razveljaviti.
+delete_forever_failed#one	%1$d datoteke ni bilo mogoče izbrisati. Preverite dovoljenje mape.
+delete_forever_failed#two	%1$d datotek ni bilo mogoče izbrisati. Preverite dovoljenje mape.
+delete_forever_failed#few	%1$d datotek ni bilo mogoče izbrisati. Preverite dovoljenje mape.
+delete_forever_failed#other	%1$d datotek ni bilo mogoče izbrisati. Preverite dovoljenje mape.
+video_media	Videoposnetki
+no_videos	Še ni videoposnetkov
+choose_video_folder	Izberi mapo z videoposnetki
+hardware_acceleration	Strojno pospeševanje
+hardware_acceleration_intro	Razpoložljivost je odvisna od naprave, zvočnega izhoda in formata.
+accel_automatic	Samodejno
+accel_disabled	Izklopljeno
+accel_decoding	Pospešeno dekodiranje
+accel_full	Polno pospeševanje
+accel_adaptive	Največje varčevanje z baterijo
+accel_automatic_info	Android izbere združljivo pot.
+accel_disabled_info	Ne zahteva dodatnega pospeševanja.
+accel_decoding_info	Kadar je mogoče, da prednost strojnemu dekodiranju.
+accel_full_info	Da prednost zvočnemu offloadu, če je strojna oprema združljiva.
+accel_adaptive_info	Zmanjša neprekinjeno delo: sprosti procesor, ko zvočni izhod to dopušča, in ohrani varno nadomestno pot.
+hardware_acceleration_note	Pospešeno dekodiranje ni isto kot zvočni offload. Android se lahko vrne na običajno pot.
+settings_theme	Tema
+immersive_screen	Celozaslonski način
+immersive_screen_hint	Skrije sistemske vrstice v celotni aplikaciji: domov, knjižnica, predvajalnik, videoposnetki, seznami in nastavitve. Android jih lahko začasno prikaže s potezo.
+settings_language	Jezik
+settings_playback	Nastavitve predvajanja
+video_settings	Video
+video_settings_hint	Vodoravni videoposnetki se odprejo čez cel zaslon in ga zapolnijo brez popačenja. Obrezovanje lahko spremenite v kontrolnikih predvajalnika.
+video_controls	Kontrolniki videa
+video_controls_hint	Izberite in razvrstite ikone pod predogledom in v videopredvajalniku.
+video_preview_empty	Predogled videa
+video_preview_empty_hint	Začnite z izbiro videoposnetka. Stone bo tukaj hranil zadnjega predvajanega.
+move_up	Premakni gor
+move_down	Premakni dol
+video_scale_auto	Samodejno (ZOOM vodoravno, FIT navpično)
+video_scale_fit	Prilagodi (FIT, brez obrezovanja)
+video_scale_zoom	Zapolni (ZOOM, ohrani razmerje)
+video_scale_fill	Raztegni (FILL, lahko popači)
+video_scale_toggle	Spremeni obrezovanje
+settings_search_hint	Iskanje v nastavitvah …
+settings_no_results	Za to iskanje ni nastavitev.
+settings_section_library	Knjižnica
+settings_section_system	Sistem
+settings_section_appearance	Prilagajanje
+settings_section_about	Pomoč in o aplikaciji Stone
+playback_section_mode	Način in kakovost
+playback_section_behavior	Vedenje
+audio_mode	Način predvajanja
+system_diagnostics	Napredna diagnostika sistema
+system_diagnostics_hint	Stanje aplikacije Stone, pomnilnik, CPU, zvok, baterija in temperatura na zahtevo.
+diagnostics_system_status	Stanje sistema
+diagnostics_device	Naprava
+diagnostics_device_model	Model
+diagnostics_api_level	Raven API
+audio_diagnostics_intro	Ti podatki se preberejo le, ko odprete ta zaslon. Stone v ozadju ničesar ne spremlja.
+refresh_metrics	Osveži podatke
+device_ram_used	Uporabljen RAM naprave
+ram_available	Razpoložljiv RAM
+process_heap	Pomnilnik aplikacije Stone
+battery_level	Baterija
+diagnostics_running	Analiziranje …
+start_diagnostics	Zaženi diagnostiko
+diagnostics_summary	Povzetek
+device_memory	Pomnilnik naprave
+diagnostics_audio	Zvok
+audio_ab_title	Preizkus zvoka A/B (samo diagnostika)
+audio_ab_hint	A ohrani trenutno vedenje. B izpusti LoudnessEnhancer brez spremembe glasnosti Androida ali aplikacije Stone.
+audio_ab_mode_a	Način A: trenutno vedenje
+audio_ab_mode_b	Način B: brez LoudnessEnhancer
+audio_ab_mark_loud	Označi ojačitev
+audio_ab_mark_normal	Označi normalizacijo
+diagnostics_energy	Energija
+diagnostics_advanced	Napredna diagnostika
+diagnostic_status	Stanje
+cpu_stone	CPU aplikacije Stone
+cpu_threads	Aktivne niti
+pss_total	Skupni PSS
+pss_native	Izvorni PSS
+pss_dalvik	Upravljani PSS
+native_heap	Izvorna kopica
+audio_route	Zvočna pot
+audio_errors	Napake predvajanja
+audio_latency	Zakasnitev
+battery_temperature	Temperatura baterije
+charging_state	Polnjenje
+charging	Polni se
+not_charging	Ne polni se
+thermal_status	Toplotno stanje
+low_memory	Malo pomnilnika
+low_memory_threshold	Prag nizkega pomnilnika
+session_samples	Meritve v seji
+not_available	Ni na voljo
+stone_consumption	Poraba aplikacije Stone
+stone_consumption_hint	Podatki samo za proces aplikacije Stone; ni skupna poraba telefona.
+diagnostics_limitations	Dejanska zakasnitev, natančna poraba v mAh in nekatere lastnosti naprave niso na voljo prek običajnih API-jev Androida. Ne prikazujejo se kot dejanske meritve.
+export_diagnostics	Deli poročilo JSON
+audio_mode_intro	Izberite, kako želite poslušati glasbo.
+audio_mode_battery	Varčevanje z baterijo
+audio_mode_balanced	Uravnoteženo
+audio_mode_hifi	Kino
+audio_mode_battery_info	Da baterija zdrži dlje, med delovanjem zmanjša obremenitev CPU in začasno ustavi zvočne učinke.
+audio_mode_balanced_info	Ravnovesje med porabo, stabilnostjo in kakovostjo.
+audio_mode_hifi_info	Da prednost kakovosti in polnemu pospeševanju, če naprava to dopušča.
+quick_action_activated	%1$s vklopljeno
+about_stone	O aplikaciji Stone
+feedback_title	Povratne informacije in predlogi
+feedback_report_bug	Prijavi napako
+feedback_suggest_feature	Predlagaj funkcijo
+feedback_send_opinion	Pošlji mnenje
+feedback_category	Kategorija
+feedback_add_attachment	Dodaj posnetek zaslona
+feedback_remove_attachment	Odstrani prilogo
+feedback_include_technical	Vključi različico, Android in trenutni zaslon (neobvezno)
+feedback_review_before_share	Nič se ne pošlje samodejno. Aplikacijo za pošiljanje izberete sami.
+feedback_share_title	Deli poročilo aplikacije Stone
+feedback_subject	Poročilo aplikacije Stone
+feedback_no_share_app	Ni aplikacije za deljenje poročila.
+feedback_type_line	Vrsta: %1$s
+feedback_category_line	Kategorija: %1$s
+feedback_technical_header	Dovoljeni tehnični podatki
+feedback_app_version	Različica aplikacije Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Zaslon: %1$s
+feedback_shake_title	Stresite za prijavo
+feedback_shake_hint	Odpre obrazec, ko namerno stresete telefon.
+feedback_lyrics	Besedila
+feedback_ads	Oglasi
+feedback_missing_file	Datoteke ni mogoče najti
+feedback_unplayable	Datoteke ni mogoče predvajati
+feedback_stops	Glasba se ustavlja
+feedback_slow	Aplikacija je počasna
+feedback_other	Drugo
+feedback_details	Podrobnosti *
+feedback_details_hint	Povejte nam svoje mnenje, idejo ali težavo …
+feedback_attachments	Posnetki zaslona ali videoposnetki (neobvezno)
+music_reminders	Glasbeni opomniki
+version_label	Različica %1$s
+rate_stone	Ocenite nas
+privacy_policy	Pravilnik o zasebnosti
+terms_service	Pogoji uporabe
+open_source_licenses	Licence odprte kode
+theme_dark	Oglje
+theme_gray	Siva
+theme_midnight	Polnoč
+theme_amoled	Črna AMOLED
+theme_light	Svetla
+play_with_others	Predvajaj z drugimi aplikacijami
+play_with_others_hint	Omogoča mešanje zvoka aplikacije Stone z drugimi aplikacijami.
+gapless	Predvajanje brez premorov
+gapless_hint	Poveže skladbe brez tišine med njimi in preskoči tišino, posneto na začetku in koncu vsake datoteke.
+crossfade	Prelivanje
+crossfade_hint	Utiša konec vsake skladbe, medtem ko vstopa naslednja.
+notify_new_files	Obvestila o novih datotekah
+audio_output_intro	Oglejte si, kateri izhod Android trenutno uporablja. Napredna izbira je odvisna od sistema in povezanih naprav.
+audio_output_current	Trenutni izhod
+audio_output_open_settings	Odpri sistemske nastavitve zvoka
+restore_defaults	Obnovi privzeto
+playlist_cover_title	Naslovnica seznama
+playlist_cover_message	Izberite lastno naslovnico ali se vrnite na samodejni mozaik naslovnic.
+choose_cover	Izberi naslovnico
+restore_automatic_cover	Obnovi samodejno
+playing	Predvaja se
+empty_playlist	Prazen seznam
+video_metadata_description	Opis ali komentar
+video_metadata_author	Avtor ali ustvarjalec
+video_metadata_date	Datum
+video_metadata_genre	Zvrst
+video_metadata_frame	Uporabi trenutno sličico
+video_metadata_internal_status	Spremembe videa .mmpt5 se shranijo v Stone brez prepisa datoteke.
+video_metadata_saved_native	Metapodatki so zapisani v datoteko in shranjeni v Stone.
+video_metadata_saved_internal	Metapodatki so shranjeni v Stone; izvirna datoteka ni spremenjena.
+video_metadata_native_failed	Datoteke ni bilo mogoče spremeniti. Spremembe so shranjene v Stone.
+video_metadata_keywords	Oznake (ključne besede)
+video_metadata_keywords_hint	koncert, v živo, 2024
+video_metadata_date_hint	LLLL ali LLLL-MM-DD
+video_metadata_remove_cover	Odstrani sličico
+video_metadata_image_failed	Slike ni bilo mogoče shraniti
+video_metadata_save_failed	Metapodatkov ni bilo mogoče shraniti
+device_scan	Preišči celotno napravo
+device_scan_subtitle	Poišče vaše datoteke .mmpt2 in .mmpt5 v indeksu Androida. Če se ne prikažejo, izberite njihovo mapo.
+device_scan_hint	Stone uporablja predstavnostni indeks Androida: je hiter in ne odpira vsake datoteke. Ročno izbrane mape še naprej delujejo.
+auto_rescan	Samodejno iskanje
+auto_rescan_subtitle	Posodobi knjižnico ob odprtju aplikacije Stone (največ enkrat na 15 minut).
+device_scan_granted	Dostop odobren: preiskuje se celotna naprava.
+device_scan_missing	Manjka dovoljenje za glasbo in video.
+device_scan_grant	Odobri dostop
+device_scan_open_settings	Odpri nastavitve aplikacije
+tags_saved_in_file	Oznake so shranjene v izvirno datoteko.
+tags_format_unsupported	Oznake je mogoče urejati samo v datotekah .mmpt2. Najprej pretvorite to datoteko.
+audio_mode_sleepy	Spanje
+audio_mode_sleepy_info	Za poslušanje v postelji brez motenj: največja glasnost ostane pri 10 %, najnižje ravni pa zvenijo nežno. Varčuje z baterijo.
+audio_mode_sports	Šport
+audio_mode_sports_info	Za zbranost med gibanjem: dobra kakovost in stabilno predvajanje. Pripravljeno za odpravljanje šumov.
+anc_coming_soon	Odpravljanje šumov prihaja z žičnimi slušalkami. Še ni na voljo.
+anc	Odpravljanje šumov (ANC)
+folder_count#one	%1$d mapa
+folder_count#two	%1$d mapi
+folder_count#few	%1$d mape
+folder_count#other	%1$d map
+video_rotate	Zasukaj zaslon
+video_rewind_10	Nazaj 10 s
+video_forward_10	Naprej 10 s
+video_mute	Izklopi zvok
+play_mode	Način predvajanja
+information	Informacije
+video_scale_short_auto	Samod.
+video_scale_short_fit	Izvirno
+video_scale_short_zoom	Zapolni
+video_scale_short_fill	Raztegni
+repeat_off	Ponavljanje izklopljeno
+hold_speed_banner	Hitrost predvajanja
+selection_add_to	Dodaj v
+selection_play_next	Predvajaj naslednje
+selection_no_playlists	Še nimate seznamov. Ustvarite enega na zavihku Seznami predvajanja.
+close	Zapri
+tags_edit_title	Uredi oznake
+video_edit_title	Uredi podatke videa
+tags_suggestion	Predlagani podatki skladbe
+tags_suggestion_name	Ime: %1$s
+tags_suggestion_artist	Izvajalec: %1$s
+tags_replace	Zamenjaj
+tags_name	Ime
+tags_artist_hint	Vnesite ime izvajalca
+tags_change	Spremeni
+tags_path	Pot datoteke
+tags_duration	Trajanje
+tags_size	Velikost
+video_more_details	Več podrobnosti
+color_gold	Zlata
+color_blue	Modra
+color_white	Bela
+color_coffee	Kava
+color_green	Zelena
+color_red	Rdeča
+color_purple	Vijolična
+color_pink	Rožnata
+color_soft	Nežno siva
+color_accent	Kot poudarek
+theme_coffee	Kava
+theme_golden	Temno zlata
+custom_intro	Spremenite barve, velikosti, slike in ime aplikacije Stone. Spremembe vidite takoj.
+custom_accent	Barva poudarka (črte, izbira, aktivne ikone)
+custom_text_color	Barva besedila
+custom_icon_color	Barva ikon
+custom_font_size	Velikost pisave
+custom_icon_size	Velikost ikon
+custom_background	Slika ozadja
+custom_avatar	Lastna slika (samo v aplikaciji Stone)
+custom_pick_image	Izberi iz galerije
+custom_remove_image	Odstrani
+custom_app_name	Ime aplikacije
+custom_app_name_hint	Prikaže se v aplikaciji Stone in na bližnjici.
+custom_shortcut	Ustvari bližnjico s tem imenom in sliko
+custom_shortcut_hint	Android aplikaciji ne dovoli spremeniti ikone ali imena na seznamu aplikacij; bližnjica se prikaže na začetnem zaslonu z izbrano sliko in imenom.
+custom_shortcut_unsupported	Vaš zaganjalnik ne podpira pripetih bližnjic.
+custom_reset	Ponastavi prilagoditve
+audio_mode_custom	Po meri
+audio_mode_custom_info	Vaša lastna največja glasnost in ojačitev (Nastavitve › Ravni zvoka).
+audio_levels_title	Ravni zvoka
+audio_levels_intro	Prilagodite največjo glasnost in ojačitev za vsak način. Ojačitev utiša ali okrepi zvok nad glasnostjo Androida.
+audio_levels_battery	Varčevanje z baterijo vedno uporablja 100 % Androida, brez učinkov.
+audio_levels_reset	Obnovi ravni
+layout_compact_action	Prikaži kot strnjen seznam
+theme_ocean	Ocean
+theme_forest	Gozd
+theme_wine	Vino
+theme_violet	Vijolica
+theme_slate	Skrilavec
+api_copied	Kopirano
+api_confirm_title	Agent želi narediti spremembo
+api_confirm_allow	Dovoli
+api_confirm_deny	Zavrni
+color_orange	Oranžna
+color_teal	Modrozelena
+color_custom	Moja
+custom_hue	Odtenek
+custom_saturation	Nasičenost
+custom_brightness	Svetlost
+custom_color_hint	Premaknite drsnike ali vnesite barvo, na primer #3FA7FF.
+custom_launcher_icon	Maskota in ikona na začetnem zaslonu
+custom_launcher_icon_hint	Izbrana maskota se prikaže v aplikaciji Stone in kot ikona na začetnem zaslonu. Nekateri zaganjalniki potrebujejo nekaj sekund za osvežitev.
+sleep_timer_remaining	Še %1$s · do %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Postopno utišanje na koncu
+sleep_fade_out_hint	Zvok počasi pojema v zadnji pol minute.
+sleep_end_of_track	Ob koncu te skladbe
+crossfade_seconds	%1$d s
+mascot_penguin	Pingvin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Vidra
+feedback_header_hint	Povejte nam svoj predlog, idejo ali težavo in nam pomagajte izboljšati aplikacijo.
+feedback_send_report	Pošlji poročilo
+feedback_send_suggestion	Pošlji predlog
+onboarding_choose_language	Izberite jezik
+onboarding_start	Začni
+onboarding_permission_title	Za predvajanje vaše glasbe in videoposnetkov
+onboarding_permission_hint	Dovolite aplikaciji Stone dostop do glasbe in videoposnetkov v tem telefonu. Iskanje se začne takoj, ko dovolite, da bo ob vstopu vse pripravljeno.
+lyrics_auto_title	Poišči samodejno
+lyrics_auto_searching	Iskanje na lrclib.net …
+lyrics_auto_none	Te skladbe ni bilo mogoče najti. Poskusite na spletu.
+lyrics_auto_offline	Ni povezave z lrclib.net. Poskusite na spletu.
+lyrics_auto_web	Išči na spletu
+lyrics_auto_synced	Sinhronizirano
+lyrics_auto_plain	Besedilo
+lyrics_auto_match	Ujemanje: %1$d %%
+lyrics_browser_select_hint	Pritisnite Kopiraj: Stone poišče besedilo in ga prenese v urejevalnik. Če ga ne najde, ga izberite na strani.
+custom_background_wallpaper	Ozadje
+custom_background_focus	Fokus
+custom_background_opacity	Prekrivnost: %1$d %%
+custom_background_hint	Večja ko je prekrivnost, bolje se vidi fotografija, a težje se bere besedilo. Fokus osvetli sredino in potemni robove.
+lyrics_browser_failed	Stran se ni naložila. Preverite povezavo ali izberite drug vir zgoraj.
+new_files_split	Skladbe: %1$d · Videoposnetki: %2$d
+notify_new_files_hint	Obvesti, ko iskanje najde nove skladbe ali videoposnetke.
+new_files_title#one	%1$d nova datoteka v aplikaciji Stone
+new_files_title#two	%1$d novi datoteki v aplikaciji Stone
+new_files_title#few	%1$d nove datoteke v aplikaciji Stone
+new_files_title#other	%1$d novih datotek v aplikaciji Stone
+play_mode_all	Ponovi vse
+play_mode_one	Ponovi eno skladbo
+play_mode_shuffle	Predvajaj vse naključno
+playlist_no_songs_yet	Še ni skladb
+artwork_shape	Oblika naslovnice
+artwork_round	Okrogla oblika
+artwork_square	Kvadratna oblika
+artwork_fullscreen	Celozaslonsko
+artwork_fullscreen_hint	Naslovnica zapolni celoten predvajalnik, za kontrolniki
+genres	Zvrsti
+genre_unknown	Brez zvrsti
+genre_count#one	%1$d zvrst
+genre_count#two	%1$d zvrsti
+genre_count#few	%1$d zvrsti
+genre_count#other	%1$d zvrsti
+custom_font_style	Slog pisave
+custom_font_roman	Navadno
+custom_font_italic	Ležeče
+widget_idle	Tapnite, da odprete Stone
+widget_description	Upravljajte glasbo z začetnega zaslona
+recommendations_title	Priporočeno za vas
+recommendations_empty	Dodajte več glasbe za priporočila.
+lyrics_follow	Sledi skladbi
+lyrics_file_saved	Besedilo je shranjeno tudi v datoteko: potuje s skladbo, ko jo pošljete.
+lyrics_file_failed	Besedilo je shranjeno v Stone, ne pa tudi v datoteko: %1$s
+lyrics_file_unsupported	Besedilo je shranjeno v Stone. Samo datoteke .mmpt2 lahko hranijo besedilo v sebi.
+settings_section_audio	Zvok
+settings_section_video	Video
+settings_section_notifications	Obvestila
+personalization_title	Tema in prilagajanje
+notify_songs	Nove skladbe
+notify_videos	Novi videoposnetki
+notify_when	Kdaj obvestiti
+notify_instant	Takoj
+notify_scheduled	V načrtovanem dnevnem povzetku
+notify_time	Čas povzetka
+reminder_time	Čas opomnika
+music_reminders_hint	Dnevno povabilo k poslušanju glasbe ob času, ki ga izberete.
+reminder_title	Čas je za vašo glasbo
+reminder_text	Tapnite, da odprete Stone in nadaljujete s poslušanjem.
+notify_inexact	Zaradi varčevanja z baterijo lahko Android prikaže načrtovana obvestila nekaj minut prej ali pozneje.
+settings_output_and_alerts	Zvočni izhod
+audio_levels_pick	Izberite način in prilagodite zvok.
+audio_levels_sleepy_hint	Nežen zvok
+audio_levels_balanced_hint	Za vsak dan
+audio_levels_hifi_hint	Več moči
+audio_levels_custom_hint	Po vašem okusu
+audio_levels_active	Aktivno
+audio_levels_independent	Ločene nastavitve tega načina
+audio_levels_max	Največja glasnost
+audio_levels_gain	Ojačitev
+audio_levels_saved	Spremembe se shranijo samo v tem načinu.
+tags_auto_title	Izpolni samodejno
+tags_auto_searching	Iskanje skladbe …
+tags_auto_none	Te skladbe ni bilo mogoče najti.
+tags_auto_offline	Ni povezave s katalogom. Preverite internet.
+video_unlock	Odkleni
+video_lock	Zakleni zaslon
+video_size	Velikost
+video_background_play	Predvajanje v ozadju
+video_night_mode	Nočni način
+video_brightness	Svetlost
+video_volume	Glasnost
+video_properties	Lastnosti
+video_duration	Trajanje
+video_resolution	Ločljivost
+video_file_size	Velikost datoteke
+video_modified	Spremenjeno
+crash_last_title	Zadnje nepričakovano zaprtje
+crash_last_hint	Kopirajte ali delite, da ga lahko popravimo. Shranjeno samo v tem telefonu.
+crash_copy	Kopiraj
+hub_link_permission	Povezava z Gateway Hub
+act_permission	Ukazi med aplikacijami družine
+quick_tools	Hitra orodja
+mode_on	Vklop
+mode_off	Izklop
+look_tab_appearance	Videz
+look_tab_player	Predvajalnik
+look_tab_identity	Identiteta
+artwork_spin	Vrti med predvajanjem
+look_preview	Predogled
+look_preview_song	Primer skladbe
+genre_sort_name	Ime (A–Ž)
+genre_sort_name_reverse	Ime (Ž–A)
+genre_sort_most	Najprej z več skladbami
+genre_sort_least	Najprej z manj skladbami
+hub_ipc_title	Povezava IPC z Gateway Hub
+hub_ipc_intro	Stone ne odpira vrat in nima javnega naslova: njegova orodja so na voljo samo aplikaciji Arka (Gateway Hub) prek izvornega IPC Androida. Arka se odloči, kaj uporabi z glasom, v klepetu ali prek svojega zunanjega mostu.
+hub_ipc_on	Arka lahko uporablja orodja aplikacije Stone
+hub_ipc_off	Nihče zunaj aplikacije Stone ne more uporabljati njenih orodij
+hub_ipc_secure	Podpis preverjen · overjen kanal IPC
+hub_ipc_secure_hint	Samo uradni paket Arka z vašim lastnim podpisom. Vsaka zahteva je podpisana (HMAC-SHA256 na sejo). 0 odprtih vrat.
+hub_ipc_go	Pojdi na Hub
+hub_ipc_activity	Nedavna dejavnost
+hub_ipc_none	Arka še ni ničesar poklicala.
+hub_ipc_denied	zavrnjeno
+hub_ipc_no_arka	Namestite Arka (Gateway Hub), da povežete Stone.
+hub_ipc_status_on	Povezano prek IPC
+hub_ipc_status_off	Izklopljeno
+motor_folder	Ciljna mapa
+conv_menu	Pretvornik
+conv_hint	Pretvorite glasbo v .mmpt2 in video v .mmpt5, lastna formata aplikacije Stone: predvaja samo ta dva. Izberite izvorno in ciljno mapo; izvirniki ostanejo nespremenjeni.
+conv_formats	Sprejme MP3, M4A, AAC, FLAC, OGG in WAV (v .mmpt2) ter video MP4, MOV, M4V in 3GP (v .mmpt5, z lastnim videokodekom; vsak video traja nekaj minut).
+conv_source	Izvorna mapa
+conv_destination	Ciljna mapa
+conv_no_folder	Ni izbrano
+conv_pick	Izberi mapo
+conv_change	Spremeni
+conv_start	Začni pretvorbo
+conv_stop	Ustavi
+conv_slow	Pretvarjaj počasi
+conv_slow_hint	Po ena skladba, s premori: telefon se ne segreje, druge aplikacije pa delujejo tekoče. Traja dlje.
+conv_same_folder	Izvor in cilj ne smeta biti ista mapa.
+conv_progress	Pretvarjanje %1$d od %2$d: %3$s
+conv_done	Končano: %1$d pretvorjenih, %2$d že obstaja, %3$d z napako.
+conv_completed#one	%1$d že pretvorjena skladba je dobila naslovnico in oznake izvirnika.
+conv_completed#two	%1$d že pretvorjeni skladbi sta dobili naslovnico in oznake izvirnika.
+conv_completed#few	%1$d že pretvorjene skladbe so dobile naslovnico in oznake izvirnika.
+conv_completed#other	%1$d že pretvorjenih skladb je dobilo naslovnico in oznake izvirnika.
+conv_stopped	Ustavljeno: %1$d pretvorjenih, %2$d že obstaja, %3$d z napako. Preostanek lahko nadaljujete.
+conv_empty	Izvorna mapa nima zvoka ali videa v podprtem formatu.
+conv_no_engine	Pogon aplikacije Stone v tem telefonu ni na voljo.
+conv_no_access	Stone ne more brati izvorne mape ali pisati v ciljno.
+new_music_channel	Nova glasba za pretvorbo
+new_music_text	Želite pretvoriti v .mmpt2 / .mmpt5? Pretvori se samo ta glasba, ne cela mapa.
+new_music_convert	Pretvori
+new_music_busy	Pretvornik že deluje. Oglejte si Nastavitve › Pretvornik.
+new_music_title#one	%1$d nova nepretvorjena skladba
+new_music_title#two	%1$d novi nepretvorjeni skladbi
+new_music_title#few	%1$d nove nepretvorjene skladbe
+new_music_title#other	%1$d novih nepretvorjenih skladb
+new_music_converting#one	Pretvarjanje %1$d nove datoteke …
+new_music_converting#two	Pretvarjanje %1$d novih datotek …
+new_music_converting#few	Pretvarjanje %1$d novih datotek …
+new_music_converting#other	Pretvarjanje %1$d novih datotek …
+color_palette	Paleta
+sort_language	Jezik
+tags_language_hint	Npr.: slv, eng, slovenščina
+playlist_edit	Uredi
+playlist_change_image	Spremeni sliko
+add_songs	Dodaj skladbe
+add_action	Dodaj
+delete_playlist	Izbriši seznam
+delete_playlist_message	Seznam bo izbrisan; skladbe ostanejo v vaši knjižnici.
+sort_added	Vrstni red dodajanja
+rename	Preimenuj
+playlist_remove_selected	Odstrani (%1$d)
+state_error_title	Nekaj je šlo narobe
+state_error_message	Tega ni bilo mogoče dokončati. Lahko se vrnete ali poskusite znova.
+state_retry	Poskusi znova
+state_back	Nazaj
+state_offline	Ni povezave. Kar potrebuje internet, bo opravljeno, ko se znova povežete.
+state_loading	Nalaganje
+state_songs_message	Izberite mapo, v kateri hranite glasbo, in Stone jo bo prikazal tukaj.
+state_songs_action	Izberi mapo z glasbo
+state_videos_message	Izberite mapo, v kateri hranite videe, in prikazali se bodo tukaj.
+state_videos_action	Izberi mapo z videi
+state_search_message	Poskusite z drugimi besedami ali počistite iskanje.
+state_smart_empty_title	Tukaj še ni skladb
+state_favorites_message	Tapnite srce pri skladbi in prikazala se bo tukaj.
+state_recent_message	Skladbe, ki jih poslušate, se bodo prikazale tukaj.
+state_most_message	Poslušajte glasbo in tukaj boste videli, kaj se največ predvaja.
+state_lyrics_message	Skladbe s shranjenim besedilom se bodo prikazale tukaj.
+state_picker_empty_title	Ni več skladb za dodajanje
+state_picker_empty_message	Vse vaše skladbe so že na tem seznamu predvajanja.
+state_playlist_name_required	Vpišite ime seznama predvajanja.
+state_video_date_invalid	Uporabite LLLL, LLLL-MM ali LLLL-MM-DD z datumom, ki obstaja.
+state_hex_invalid	Uporabite obliko #RRGGBB, na primer #C5A65C.
+state_cover_download_failed	Naslovnice ni bilo mogoče prenesti. Preverite internet ali izberite eno iz galerije.

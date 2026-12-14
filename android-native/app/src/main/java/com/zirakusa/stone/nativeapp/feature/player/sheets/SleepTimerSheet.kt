@@ -1,12 +1,12 @@
 package com.zirakusa.stone.nativeapp.feature.player.sheets
 
 import android.widget.NumberPicker
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -70,7 +70,7 @@ internal val SLEEP_PRESETS = listOf(0, 10, 15, 20, 30, 45, 60, 90)
             if (active && state.sleepMinutes !in SLEEP_PRESETS)
                 Text(pluralStringResource(R.plurals.minutes_later, state.sleepMinutes, state.sleepMinutes), color = MaterialTheme.colorScheme.primary)
             else Text(stringResource(R.string.set_custom), color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Icon(Icons.Default.ChevronRight, null)
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null)
         }
         HorizontalDivider(Modifier.padding(vertical = 14.dp), color = MaterialTheme.colorScheme.outlineVariant)
         SleepSwitch(R.string.finish_current_track, null, state.sleepFinishTrack, playback::setSleepFinishTrack)
@@ -101,7 +101,7 @@ internal val SLEEP_PRESETS = listOf(0, 10, 15, 20, 30, 45, 60, 90)
     var minutes by remember { mutableIntStateOf(initialMinutes % 60) }
     Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(bottom = 24.dp)) {
         Row(Modifier.fillMaxWidth().padding(bottom = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = back) { Icon(Icons.Default.ArrowBack, stringResource(R.string.back)) }
+            IconButton(onClick = back) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back)) }
             Text(stringResource(R.string.custom_sleep_time), fontSize = 24.sp, fontWeight = FontWeight.Black)
         }
         Row(Modifier.fillMaxWidth().height(240.dp), horizontalArrangement = Arrangement.SpaceEvenly,

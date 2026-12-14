@@ -1,0 +1,608 @@
+home	Trang chủ
+choose_song_to_play	Chọn một bài hát để phát
+open_player	Mở trình phát
+open_video	Mở video
+playback_channel	Phát nhạc
+choose_folder	Thêm thư mục
+search	Tìm bài hát, nghệ sĩ, album…
+songs	Bài hát
+folders	Thư mục
+artists	Nghệ sĩ
+albums	Album
+no_results	Không tìm thấy bài hát.
+scan_failed	Không thể cập nhật thư viện. Thư viện trước vẫn được giữ; hãy thử lại sau.
+scan_folder_unreadable	Không đọc được %1$s. Nhấn vào đây để chọn lại; phần còn lại của thư viện đã được cập nhật.
+playback_failed	Không thể phát bài hát này. Hãy kiểm tra tệp và quyền của thư mục.
+playback_connect_failed	Không thể kết nối với trình phát. Hãy mở lại Stone.
+play	Phát
+pause	Tạm dừng
+next	Tiếp theo
+previous	Trước
+back	Quay lại
+shuffle	Trộn bài
+repeat	Lặp lại
+volume	Âm lượng
+queue	Phát tiếp
+now_playing	Đang phát
+seek	Vị trí phát
+search_toggle	Tìm kiếm
+clear_search	Xóa tìm kiếm
+no_songs	Chưa có bài hát nào
+videos	Video
+video_count#other	%1$d video
+audio_only	Chỉ âm thanh
+video_folders	Thư mục video
+video_layout_grid	Chuyển sang dạng lưới
+video_layout_list	Chuyển sang dạng danh sách
+playlists	Danh sách phát
+sort	Sắp xếp
+settings	Cài đặt
+sort_title	Tiêu đề (A-Z)
+sort_duration	Thời lượng
+sort_size	Kích thước
+sort_most_played	Nghe nhiều nhất
+sort_lyrics	Lời bài hát
+ascending	Tăng dần
+descending	Giảm dần
+song_count#other	%1$d bài hát
+tap_to_play	Nhấn để phát
+player_now	Đang phát
+close_player	Đóng trình phát
+favorite	Yêu thích
+more_options	Tùy chọn khác
+equalizer	Bộ chỉnh âm
+analyze_audio	Phân tích âm thanh
+compare_original	So sánh với bản gốc
+lyrics	Lời bài hát
+lyrics_badge	Lời
+lyrics_add	Thêm lời
+lyrics_edit	Sửa lời
+lyrics_paste	Dán
+save	Lưu
+lyrics_placeholder	Dán lời bài hát hoặc nội dung LRC…
+no_lyrics	Không có lời
+search_lyrics	Tìm lời bài hát
+lyrics_browser_title	Tìm lời bài hát
+lyrics_browser_copy	Sao chép
+lyrics_select_to_copy	Hãy chọn văn bản lời bài hát trước.
+go_to_current_song	Đến bài đang phát
+clear_queue	Xóa hàng chờ
+clear_queue_title	Xóa hàng chờ phát
+clear_queue_message	Xóa hàng chờ phát hiện tại?
+hold_to_reorder	Nhấn giữ để sắp xếp lại
+repeat_one	Lặp một bài
+repeat_all	Lặp tất cả
+tag_editor	Trình sửa thẻ
+cover	Ảnh bìa
+add_to_playlist	Thêm vào danh sách phát
+share	Chia sẻ
+speed	Tốc độ
+set_ringtone	Đặt làm nhạc chuông
+sleep_timer	Hẹn giờ ngủ
+sleep_timer_active	Hẹn giờ đang bật
+delete	Xóa
+manage	Quản lý
+delete_album	Xóa album
+select_all	Chọn tất cả
+selected_count#other	Đã chọn %1$d
+delete_selected_message#other	Xóa %1$d bài hát đã chọn?
+video_scale	Điều chỉnh tỷ lệ
+default_value	Mặc định
+off	Tắt
+minutes_later#other	Sau %1$d phút
+finish_current_track	Phát hết bài cuối
+custom_sleep_time	Thời gian tùy chỉnh
+hours	giờ
+minutes_short	phút
+set_sleep_timer	Đặt hẹn giờ
+custom	Tùy chỉnh
+set_custom	Đặt
+artist	Nghệ sĩ
+album	Album
+genre	Thể loại
+ringtone_start	Bắt đầu đoạn cắt: %1$s
+ringtone_ready	Đã đặt nhạc chuông
+ringtone_failed	Không thể đặt nhạc chuông
+allow_and_continue	Cho phép và tiếp tục
+delete_song_title	Xóa bài hát?
+delete_song_message	Bài hát này sẽ được chuyển vào "Đã xóa gần đây". Tệp thật chưa bị xóa.
+cancel	Hủy
+eq_normal	Bình thường
+eq_bass	Tăng âm trầm
+eq_voice	Tăng giọng hát
+eq_treble	Tăng âm cao
+eq_pop	Pop
+eq_custom	Tùy chỉnh
+eq_by_genre	Theo thể loại
+eq_by_genre_hint	Khi đổi bài, thiết lập theo thể loại của bài đó (điện tử, rock, Latin…) sẽ được áp dụng. Nếu không có thể loại, thiết lập của bạn được dùng.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Điện tử
+eq_heavy_metal	Heavy metal
+eq_folk	Dân gian
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Cổ điển
+eq_latin	Latin
+favorite_songs	Bài hát yêu thích
+recently_played	Phát gần đây
+most_played	Phát nhiều nhất
+with_lyrics	Có lời
+new_playlist	Danh sách phát mới
+playlist_name	Tên danh sách phát
+create	Tạo
+add_to_playlist_title	Thêm vào danh sách phát
+no_playlists	Hãy tạo một danh sách phát trước
+recently_deleted	Đã xóa gần đây
+restore	Khôi phục
+recently_deleted_hint	Khôi phục hoặc xóa vĩnh viễn khỏi thiết bị.
+trash_empty	Thùng rác trống.
+empty_trash	Dọn sạch
+delete_forever	Xóa vĩnh viễn
+delete_forever_title	Xóa vĩnh viễn?
+delete_forever_message#other	Tệp của %1$d bài hát sẽ bị xóa khỏi thiết bị. Không thể hoàn tác.
+delete_forever_failed#other	Không thể xóa %1$d tệp. Hãy kiểm tra quyền thư mục.
+video_media	Video
+no_videos	Chưa có video nào
+choose_video_folder	Chọn thư mục video
+hardware_acceleration	Tăng tốc phần cứng
+hardware_acceleration_intro	Khả năng sử dụng tùy thuộc vào thiết bị, đầu ra âm thanh và định dạng.
+accel_automatic	Tự động
+accel_disabled	Đã tắt
+accel_decoding	Tăng tốc giải mã
+accel_full	Tăng tốc toàn phần
+accel_adaptive	Siêu tiết kiệm pin
+accel_automatic_info	Android chọn cách tương thích.
+accel_disabled_info	Không yêu cầu tăng tốc thêm.
+accel_decoding_info	Ưu tiên giải mã bằng phần cứng khi có.
+accel_full_info	Ưu tiên offload âm thanh nếu phần cứng tương thích.
+accel_adaptive_info	Giảm tối đa công việc liên tục: giải phóng CPU khi đầu ra âm thanh cho phép và giữ một phương án dự phòng an toàn.
+hardware_acceleration_note	Tăng tốc giải mã và offload âm thanh không giống nhau. Android có thể dùng cách thông thường làm dự phòng.
+settings_theme	Giao diện
+immersive_screen	Màn hình toàn cảnh
+immersive_screen_hint	Ẩn các thanh hệ thống trong toàn bộ ứng dụng: trang chủ, thư viện, trình phát, video, danh sách phát và cài đặt. Android có thể hiện tạm chúng bằng cử chỉ.
+settings_language	Ngôn ngữ
+settings_playback	Cài đặt phát
+video_settings	Video
+video_settings_hint	Video ngang mở ở chế độ toàn cảnh và lấp đầy màn hình mà không bị méo. Bạn có thể đổi khung hình từ các nút điều khiển của trình phát.
+video_controls	Điều khiển video
+video_controls_hint	Chọn và sắp xếp các biểu tượng hiện dưới bản xem trước và trong trình phát video.
+video_preview_empty	Xem trước video
+video_preview_empty_hint	Chọn một video để bắt đầu. Stone sẽ giữ video bạn phát gần nhất ở đây.
+move_up	Chuyển lên
+move_down	Chuyển xuống
+video_scale_auto	Tự động (ZOOM khi xoay ngang, FIT khi dọc)
+video_scale_fit	Vừa khít (FIT, không cắt)
+video_scale_zoom	Lấp đầy (ZOOM, giữ tỷ lệ)
+video_scale_fill	Kéo giãn (FILL, có thể méo)
+video_scale_toggle	Đổi khung hình
+settings_search_hint	Tìm một cài đặt…
+settings_no_results	Không có cài đặt nào khớp với tìm kiếm này.
+settings_section_library	Thư viện
+settings_section_system	Hệ thống
+settings_section_appearance	Cá nhân hóa
+settings_section_about	Trợ giúp và giới thiệu Stone
+playback_section_mode	Chế độ và chất lượng
+playback_section_behavior	Hành vi
+audio_mode	Chế độ phát
+system_diagnostics	Chẩn đoán hệ thống nâng cao
+system_diagnostics_hint	Trạng thái Stone, bộ nhớ, CPU, âm thanh, pin và nhiệt độ khi cần.
+diagnostics_system_status	Trạng thái hệ thống
+diagnostics_device	Thiết bị
+diagnostics_device_model	Kiểu máy
+diagnostics_api_level	Cấp API
+audio_diagnostics_intro	Các chỉ số này chỉ được đọc khi bạn mở màn hình này. Stone không chạy giám sát trong nền.
+refresh_metrics	Làm mới chỉ số
+device_ram_used	RAM thiết bị đã dùng
+ram_available	RAM khả dụng
+process_heap	Bộ nhớ của Stone
+battery_level	Pin
+diagnostics_running	Đang phân tích…
+start_diagnostics	Bắt đầu chẩn đoán
+diagnostics_summary	Tóm tắt
+device_memory	Bộ nhớ thiết bị
+diagnostics_audio	Âm thanh
+audio_ab_title	Thử nghiệm A/B âm thanh (chỉ để chẩn đoán)
+audio_ab_hint	A giữ hành vi hiện tại. B bỏ qua LoudnessEnhancer mà không đổi âm lượng của Android hay Stone.
+audio_ab_mode_a	Chế độ A: hành vi hiện tại
+audio_ab_mode_b	Chế độ B: bỏ qua LoudnessEnhancer
+audio_ab_mark_loud	Đánh dấu tăng âm
+audio_ab_mark_normal	Đánh dấu chuẩn hóa
+diagnostics_energy	Năng lượng
+diagnostics_advanced	Chẩn đoán nâng cao
+diagnostic_status	Trạng thái
+cpu_stone	CPU của Stone
+cpu_threads	Luồng đang chạy
+pss_total	Tổng PSS
+pss_native	PSS gốc
+pss_dalvik	PSS được quản lý
+native_heap	Heap gốc
+audio_route	Đường âm thanh
+audio_errors	Lỗi phát
+audio_latency	Độ trễ
+battery_temperature	Nhiệt độ pin
+charging_state	Sạc
+charging	Đang sạc
+not_charging	Không sạc
+thermal_status	Trạng thái nhiệt
+low_memory	Bộ nhớ thấp
+low_memory_threshold	Ngưỡng bộ nhớ thấp
+session_samples	Mẫu trong phiên
+not_available	Không khả dụng
+stone_consumption	Mức tiêu thụ của Stone
+stone_consumption_hint	Chỉ số riêng của tiến trình Stone; không phải mức tiêu thụ tổng của điện thoại.
+diagnostics_limitations	Độ trễ thực, mức tiêu thụ chính xác theo mAh và một số đặc tính thiết bị không có qua API thông thường của Android. Chúng không được hiển thị như số đo thực.
+export_diagnostics	Chia sẻ báo cáo JSON
+audio_mode_intro	Chọn cách bạn muốn nghe nhạc.
+audio_mode_battery	Tiết kiệm pin
+audio_mode_balanced	Cân bằng
+audio_mode_hifi	Điện ảnh
+audio_mode_battery_info	Để ưu tiên thời lượng pin, chế độ này giảm tải cho bộ xử lý và tạm dừng hiệu ứng âm thanh khi đang bật.
+audio_mode_balanced_info	Cân bằng giữa mức tiêu thụ, độ ổn định và chất lượng.
+audio_mode_hifi_info	Ưu tiên chất lượng và tăng tốc toàn phần khi thiết bị cho phép.
+quick_action_activated	Đã bật %1$s
+about_stone	Giới thiệu Stone
+feedback_title	Ý kiến và góp ý
+feedback_report_bug	Báo lỗi
+feedback_suggest_feature	Đề xuất tính năng
+feedback_send_opinion	Gửi ý kiến
+feedback_category	Danh mục
+feedback_add_attachment	Thêm ảnh chụp màn hình
+feedback_remove_attachment	Bỏ tệp đính kèm
+feedback_include_technical	Kèm phiên bản, Android và màn hình hiện tại (tùy chọn)
+feedback_review_before_share	Không có gì được gửi tự động. Bạn tự chọn ứng dụng để chia sẻ.
+feedback_share_title	Chia sẻ báo cáo Stone
+feedback_subject	Báo cáo Stone
+feedback_no_share_app	Không có ứng dụng nào để chia sẻ báo cáo.
+feedback_type_line	Loại: %1$s
+feedback_category_line	Danh mục: %1$s
+feedback_technical_header	Thông tin kỹ thuật được cho phép
+feedback_app_version	Phiên bản Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Màn hình: %1$s
+feedback_shake_title	Lắc để báo cáo
+feedback_shake_hint	Mở biểu mẫu khi phát hiện bạn cố ý lắc máy.
+feedback_lyrics	Lời bài hát
+feedback_ads	Quảng cáo
+feedback_missing_file	Không tìm thấy tệp
+feedback_unplayable	Tệp không phát được
+feedback_stops	Nhạc bị dừng
+feedback_slow	Ứng dụng chậm
+feedback_other	Khác
+feedback_details	Chi tiết *
+feedback_details_hint	Hãy kể về ý kiến, ý tưởng hoặc vấn đề của bạn…
+feedback_attachments	Ảnh chụp màn hình hoặc video (tùy chọn)
+music_reminders	Nhắc nghe nhạc
+version_label	Phiên bản %1$s
+rate_stone	Đánh giá chúng tôi
+privacy_policy	Chính sách quyền riêng tư
+terms_service	Điều khoản dịch vụ
+open_source_licenses	Giấy phép nguồn mở
+theme_dark	Than chì
+theme_gray	Xám
+theme_midnight	Nửa đêm
+theme_amoled	Đen AMOLED
+theme_light	Sáng
+play_with_others	Phát cùng ứng dụng khác
+play_with_others_hint	Cho phép âm thanh của Stone trộn với ứng dụng khác.
+gapless	Phát liền mạch
+gapless_hint	Nối các bài hát không có khoảng lặng ở giữa và bỏ qua khoảng lặng được ghi ở đầu và cuối mỗi tệp.
+crossfade	Chuyển mờ
+crossfade_hint	Giảm âm cuối mỗi bài và tăng dần âm lượng khi bài tiếp theo bắt đầu.
+notify_new_files	Thông báo tệp mới
+audio_output_intro	Xem Android đang dùng đầu ra nào. Lựa chọn nâng cao tùy thuộc vào hệ thống và thiết bị đã kết nối.
+audio_output_current	Đầu ra hiện tại
+audio_output_open_settings	Mở cài đặt âm thanh hệ thống
+restore_defaults	Khôi phục cài đặt mặc định
+playlist_cover_title	Ảnh bìa danh sách phát
+playlist_cover_message	Chọn ảnh bìa tùy chỉnh hoặc quay lại ảnh ghép tự động.
+choose_cover	Chọn ảnh bìa
+restore_automatic_cover	Khôi phục tự động
+playing	Đang phát
+empty_playlist	Danh sách phát trống
+video_metadata_description	Mô tả hoặc bình luận
+video_metadata_author	Tác giả hoặc người tạo
+video_metadata_date	Ngày
+video_metadata_genre	Thể loại
+video_metadata_frame	Dùng khung hình hiện tại
+video_metadata_internal_status	Thay đổi của video .mmpt5 được lưu trong Stone mà không ghi lại tệp.
+video_metadata_saved_native	Đã ghi siêu dữ liệu vào tệp và lưu trong Stone.
+video_metadata_saved_internal	Đã lưu siêu dữ liệu trong Stone; tệp gốc không thay đổi.
+video_metadata_native_failed	Không thể sửa tệp. Thay đổi đã được lưu trong Stone.
+video_metadata_keywords	Nhãn (từ khóa)
+video_metadata_keywords_hint	hòa nhạc, live, 2024
+video_metadata_date_hint	YYYY hoặc YYYY-MM-DD
+video_metadata_remove_cover	Xóa hình thu nhỏ
+video_metadata_image_failed	Không thể lưu hình ảnh
+video_metadata_save_failed	Không thể lưu siêu dữ liệu
+device_scan	Quét toàn bộ thiết bị
+device_scan_subtitle	Tìm các tệp .mmpt2 và .mmpt5 của bạn trong chỉ mục Android. Nếu không thấy, hãy chọn thư mục của chúng.
+device_scan_hint	Stone dùng chỉ mục phương tiện của Android: nhanh và không mở từng tệp. Các thư mục chọn thủ công vẫn tiếp tục hoạt động.
+auto_rescan	Tự động quét
+auto_rescan_subtitle	Cập nhật thư viện khi mở Stone (tối đa 15 phút một lần).
+device_scan_granted	Đã cấp quyền: đang quét toàn bộ thiết bị.
+device_scan_missing	Thiếu quyền nhạc và video.
+device_scan_grant	Cấp quyền truy cập
+device_scan_open_settings	Mở cài đặt ứng dụng
+tags_saved_in_file	Đã lưu thẻ vào tệp gốc.
+tags_format_unsupported	Chỉ có thể sửa thẻ của tệp .mmpt2. Hãy chuyển đổi tệp này trước.
+audio_mode_sleepy	Ngủ
+audio_mode_sleepy_info	Để nghe trên giường mà không làm phiền ai: âm lượng tối đa giữ ở 10 % và mức thấp nhất cũng nghe êm. Tiết kiệm pin.
+audio_mode_sports	Thể thao
+audio_mode_sports_info	Để tập trung khi vận động: chất lượng tốt và phát ổn định. Thiết kế để dùng cùng chống ồn.
+anc_coming_soon	Chống ồn sẽ có với tai nghe có dây. Hiện chưa khả dụng.
+anc	Chống ồn (ANC)
+folder_count#other	%1$d thư mục
+video_rotate	Xoay màn hình
+video_rewind_10	Lùi 10 giây
+video_forward_10	Tới 10 giây
+video_mute	Tắt tiếng
+play_mode	Chế độ phát
+information	Thông tin
+video_scale_short_auto	Tự động
+video_scale_short_fit	Gốc
+video_scale_short_zoom	Lấp đầy
+video_scale_short_fill	Kéo giãn
+repeat_off	Tắt lặp lại
+hold_speed_banner	Tốc độ phát
+selection_add_to	Thêm vào
+selection_play_next	Phát tiếp theo
+selection_no_playlists	Bạn chưa có danh sách nào. Hãy tạo trong thẻ Danh sách phát.
+close	Đóng
+tags_edit_title	Sửa thẻ
+video_edit_title	Sửa thông tin video
+tags_suggestion	Thông tin bài hát gợi ý
+tags_suggestion_name	Tên: %1$s
+tags_suggestion_artist	Nghệ sĩ: %1$s
+tags_replace	Thay thế
+tags_name	Tên
+tags_artist_hint	Nhập tên nghệ sĩ
+tags_change	Đổi
+tags_path	Đường dẫn tệp
+tags_duration	Thời lượng
+tags_size	Kích thước
+video_more_details	Thêm chi tiết
+color_gold	Vàng kim
+color_blue	Xanh dương
+color_white	Trắng
+color_coffee	Cà phê
+color_green	Xanh lá
+color_red	Đỏ
+color_purple	Tím
+color_pink	Hồng
+color_soft	Xám nhạt
+color_accent	Giống màu nhấn
+theme_coffee	Cà phê
+theme_golden	Vàng sẫm
+custom_intro	Đổi màu, kích thước, hình ảnh và tên của Stone. Thay đổi hiện ngay lập tức.
+custom_accent	Màu nhấn (đường kẻ, mục chọn, biểu tượng đang bật)
+custom_text_color	Màu chữ
+custom_icon_color	Màu biểu tượng
+custom_font_size	Cỡ chữ
+custom_icon_size	Cỡ biểu tượng
+custom_background	Hình nền
+custom_avatar	Hình ảnh của bạn (chỉ trong Stone)
+custom_pick_image	Chọn từ thư viện ảnh
+custom_remove_image	Xóa
+custom_app_name	Tên ứng dụng
+custom_app_name_hint	Hiện trong Stone và trên lối tắt.
+custom_shortcut	Tạo lối tắt với tên và hình này
+custom_shortcut_hint	Android không cho ứng dụng đổi biểu tượng hay tên trong ngăn ứng dụng; lối tắt sẽ xuất hiện trên màn hình chính với hình và tên bạn chọn.
+custom_shortcut_unsupported	Trình chạy của bạn không hỗ trợ lối tắt được ghim.
+custom_reset	Đặt lại cá nhân hóa
+audio_mode_custom	Tùy chỉnh
+audio_mode_custom_info	Âm lượng tối đa và độ khuếch đại của riêng bạn (Cài đặt › Mức âm thanh).
+audio_levels_title	Mức âm thanh
+audio_levels_intro	Điều chỉnh âm lượng tối đa và độ khuếch đại cho từng chế độ. Độ khuếch đại làm nhỏ hoặc to âm thanh trên âm lượng của Android.
+audio_levels_battery	Tiết kiệm pin luôn dùng 100 % của Android, không hiệu ứng.
+audio_levels_reset	Đặt lại mức
+layout_compact_action	Chuyển sang danh sách gọn
+theme_ocean	Đại dương
+theme_forest	Rừng
+theme_wine	Rượu vang
+theme_violet	Tím violet
+theme_slate	Đá phiến
+api_copied	Đã sao chép
+api_confirm_title	Một tác nhân muốn thực hiện thay đổi
+api_confirm_allow	Cho phép
+api_confirm_deny	Từ chối
+color_orange	Cam
+color_teal	Xanh mòng két
+color_custom	Của tôi
+custom_hue	Sắc độ
+custom_saturation	Độ bão hòa
+custom_brightness	Độ sáng
+custom_color_hint	Kéo thanh trượt hoặc nhập màu như #3FA7FF.
+custom_launcher_icon	Linh vật và biểu tượng màn hình chính
+custom_launcher_icon_hint	Linh vật đã chọn hiện trong Stone và làm biểu tượng trên màn hình chính. Một số trình chạy cần vài giây để cập nhật.
+sleep_timer_remaining	Còn %1$s · đến %2$s
+sleep_add_minutes	+%1$d phút
+sleep_fade_out	Giảm dần âm lượng ở cuối
+sleep_fade_out_hint	Âm thanh nhỏ dần trong nửa phút cuối.
+sleep_end_of_track	Khi hết bài này
+crossfade_seconds	%1$d giây
+mascot_penguin	Chim cánh cụt
+mascot_panda	Gấu trúc
+mascot_koala	Gấu koala
+mascot_otter	Rái cá
+feedback_header_hint	Hãy cho chúng tôi biết góp ý, ý tưởng hoặc vấn đề của bạn để giúp cải thiện ứng dụng.
+feedback_send_report	Gửi báo cáo
+feedback_send_suggestion	Gửi góp ý
+onboarding_choose_language	Chọn ngôn ngữ của bạn
+onboarding_start	Bắt đầu
+onboarding_permission_title	Để phát nhạc và video của bạn
+onboarding_permission_hint	Cho phép Stone truy cập nhạc và video trên điện thoại này. Việc tìm kiếm bắt đầu ngay khi bạn cho phép để mọi thứ sẵn sàng khi bạn vào.
+lyrics_auto_title	Tự động tìm
+lyrics_auto_searching	Đang tìm trên lrclib.net…
+lyrics_auto_none	Không tìm thấy bài hát này. Hãy thử trên web.
+lyrics_auto_offline	Không kết nối được lrclib.net. Hãy thử trên web.
+lyrics_auto_web	Tìm trên web
+lyrics_auto_synced	Đồng bộ
+lyrics_auto_plain	Văn bản
+lyrics_auto_match	Độ khớp: %1$d%%
+lyrics_browser_select_hint	Nhấn Sao chép: Stone nhận ra lời bài hát và đưa vào trình sửa. Nếu không tìm thấy, hãy chọn chúng trên trang.
+custom_background_wallpaper	Hình nền
+custom_background_focus	Tiêu điểm
+custom_background_opacity	Độ mờ đục: %1$d%%
+custom_background_hint	Độ mờ đục càng cao thì ảnh càng rõ nhưng chữ càng khó đọc. Tiêu điểm làm sáng phần giữa và tối các cạnh.
+lyrics_browser_failed	Trang không tải được. Hãy kiểm tra kết nối hoặc thử nguồn khác ở trên.
+new_files_split	Bài hát: %1$d · Video: %2$d
+notify_new_files_hint	Thông báo khi quá trình quét tìm thấy bài hát hoặc video mới.
+new_files_title#other	%1$d tệp mới trong Stone
+play_mode_all	Lặp tất cả
+play_mode_one	Lặp một bài
+play_mode_shuffle	Trộn tất cả
+playlist_no_songs_yet	Chưa có bài hát
+artwork_shape	Hình dạng ảnh bìa
+artwork_round	Hình tròn
+artwork_square	Hình vuông
+artwork_fullscreen	Toàn màn hình
+artwork_fullscreen_hint	Ảnh bìa phủ toàn bộ trình phát, phía sau các nút điều khiển
+genres	Thể loại
+genre_unknown	Không có thể loại
+genre_count#other	%1$d thể loại
+custom_font_style	Kiểu chữ
+custom_font_roman	Thường
+custom_font_italic	Nghiêng
+widget_idle	Nhấn để mở Stone
+widget_description	Điều khiển nhạc từ màn hình chính
+recommendations_title	Gợi ý cho bạn
+recommendations_empty	Thêm nhạc để nhận gợi ý.
+lyrics_follow	Theo bài hát
+lyrics_file_saved	Lời cũng được lưu trong tệp: khi chia sẻ, lời đi kèm bài hát.
+lyrics_file_failed	Lời đã lưu trong Stone nhưng chưa lưu vào tệp: %1$s
+lyrics_file_unsupported	Lời đã lưu trong Stone. Chỉ tệp .mmpt2 mới lưu lời bên trong tệp.
+settings_section_audio	Âm thanh
+settings_section_video	Video
+settings_section_notifications	Thông báo
+personalization_title	Giao diện và cá nhân hóa
+notify_songs	Bài hát mới
+notify_videos	Video mới
+notify_when	Khi nào thông báo
+notify_instant	Ngay lập tức
+notify_scheduled	Trong bản tóm tắt hằng ngày theo lịch
+notify_time	Giờ tóm tắt
+reminder_time	Giờ nhắc
+music_reminders_hint	Lời mời nghe nhạc mỗi ngày vào giờ bạn chọn.
+reminder_title	Đến giờ nghe nhạc rồi
+reminder_text	Nhấn để mở Stone và tiếp tục nghe.
+notify_inexact	Để tiết kiệm pin, Android có thể hiện thông báo theo lịch sớm hoặc muộn vài phút.
+settings_output_and_alerts	Đầu ra âm thanh
+audio_levels_pick	Chọn một chế độ để chỉnh âm thanh.
+audio_levels_sleepy_hint	Âm thanh êm dịu
+audio_levels_balanced_hint	Dùng hằng ngày
+audio_levels_hifi_hint	Mạnh mẽ hơn
+audio_levels_custom_hint	Theo ý bạn
+audio_levels_active	Đang dùng
+audio_levels_independent	Cài đặt riêng cho chế độ này
+audio_levels_max	Âm lượng tối đa
+audio_levels_gain	Độ khuếch đại
+audio_levels_saved	Thay đổi chỉ được lưu trong chế độ này.
+tags_auto_title	Tự động điền
+tags_auto_searching	Đang tìm bài hát…
+tags_auto_none	Không tìm thấy bài hát này.
+tags_auto_offline	Không kết nối được danh mục. Hãy kiểm tra Internet.
+video_unlock	Mở khóa
+video_lock	Khóa màn hình
+video_size	Kích thước
+video_background_play	Phát trong nền
+video_night_mode	Chế độ ban đêm
+video_brightness	Độ sáng
+video_volume	Âm lượng
+video_properties	Thuộc tính
+video_duration	Thời lượng
+video_resolution	Độ phân giải
+video_file_size	Kích thước tệp
+video_modified	Đã sửa đổi
+crash_last_title	Lần đóng đột ngột gần nhất
+crash_last_hint	Sao chép hoặc chia sẻ để chúng tôi sửa lỗi. Chỉ được lưu trên điện thoại này.
+crash_copy	Sao chép
+hub_link_permission	Kết nối với Gateway Hub
+act_permission	Lệnh giữa các ứng dụng trong gia đình
+quick_tools	Công cụ nhanh
+mode_on	Bật
+mode_off	Tắt
+look_tab_appearance	Giao diện
+look_tab_player	Trình phát
+look_tab_identity	Nhận diện
+artwork_spin	Xoay khi phát
+look_preview	Xem trước
+look_preview_song	Bài hát mẫu
+genre_sort_name	Tên (A–Z)
+genre_sort_name_reverse	Tên (Z–A)
+genre_sort_most	Nhiều bài trước
+genre_sort_least	Ít bài trước
+hub_ipc_title	Kết nối IPC với Gateway Hub
+hub_ipc_intro	Stone không mở cổng nào và không có liên kết công khai: công cụ của nó chỉ đến được Arka (Gateway Hub) qua IPC gốc của Android. Arka quyết định dùng gì bằng giọng nói, trò chuyện hoặc cầu nối bên ngoài.
+hub_ipc_on	Arka có thể dùng công cụ của Stone
+hub_ipc_off	Không ai bên ngoài Stone có thể dùng công cụ của nó
+hub_ipc_secure	Chữ ký đã xác minh · kênh IPC đã xác thực
+hub_ipc_secure_hint	Chỉ gói Arka chính thức có chữ ký của chính bạn. Mỗi yêu cầu đều được ký (HMAC-SHA256 theo phiên). 0 cổng mở.
+hub_ipc_go	Đến Hub
+hub_ipc_activity	Hoạt động gần đây
+hub_ipc_none	Arka chưa gọi lần nào.
+hub_ipc_denied	đã từ chối
+hub_ipc_no_arka	Cài Arka (Gateway Hub) để kết nối Stone.
+hub_ipc_status_on	Đã kết nối qua IPC
+hub_ipc_status_off	Đã tắt
+motor_folder	Thư mục đích
+conv_menu	Bộ chuyển đổi
+conv_hint	Chuyển nhạc của bạn sang .mmpt2 và video sang .mmpt5, định dạng riêng của Stone: Stone chỉ phát các định dạng này. Chọn thư mục nguồn và thư mục đích; tệp gốc không bị đụng tới.
+conv_formats	Nhận MP3, M4A, AAC, FLAC, OGG và WAV (sang .mmpt2) cùng video MP4, MOV, M4V và 3GP (sang .mmpt5, bằng codec video riêng; mỗi video mất vài phút).
+conv_source	Thư mục nguồn
+conv_destination	Thư mục đích
+conv_no_folder	Chưa chọn
+conv_pick	Chọn thư mục
+conv_change	Đổi
+conv_start	Bắt đầu chuyển đổi
+conv_stop	Dừng
+conv_slow	Chuyển đổi nhẹ nhàng
+conv_slow_hint	Từng bài một, có nghỉ: điện thoại luôn mát và các ứng dụng khác chạy mượt. Mất nhiều thời gian hơn.
+conv_same_folder	Thư mục nguồn và đích không được trùng nhau.
+conv_progress	Đang chuyển %1$d/%2$d: %3$s
+conv_done	Xong: %1$d đã chuyển, %2$d đã có sẵn, %3$d bị lỗi.
+conv_completed#other	%1$d bài hát đã chuyển đổi được lấy ảnh bìa và thẻ từ bản gốc.
+conv_stopped	Đã dừng: %1$d đã chuyển, %2$d đã có sẵn, %3$d bị lỗi. Có thể tiếp tục phần còn lại.
+conv_empty	Thư mục nguồn không có âm thanh hoặc video ở định dạng được hỗ trợ.
+conv_no_engine	Bộ máy của Stone không khả dụng trên điện thoại này.
+conv_no_access	Stone không thể đọc thư mục nguồn hoặc ghi vào thư mục đích.
+new_music_channel	Nhạc mới cần chuyển đổi
+new_music_text	Chuyển sang .mmpt2 / .mmpt5? Chỉ nhạc này được chuyển, không phải cả thư mục.
+new_music_convert	Chuyển đổi
+new_music_busy	Bộ chuyển đổi đang chạy. Xem trong Cài đặt › Bộ chuyển đổi.
+new_music_title#other	%1$d bài hát mới chưa chuyển đổi
+new_music_converting#other	Đang chuyển %1$d tệp mới…
+color_palette	Bảng màu
+sort_language	Ngôn ngữ
+tags_language_hint	VD: vie, eng, Tiếng Việt
+playlist_edit	Sửa
+playlist_change_image	Đổi hình
+add_songs	Thêm bài hát
+add_action	Thêm
+delete_playlist	Xóa danh sách phát
+delete_playlist_message	Danh sách bị xóa; bài hát vẫn ở trong thư viện của bạn.
+sort_added	Thứ tự thêm
+rename	Đổi tên
+playlist_remove_selected	Bỏ (%1$d)
+state_error_title	Đã xảy ra lỗi
+state_error_message	Không thể hoàn tất. Bạn có thể quay lại hoặc thử lại.
+state_retry	Thử lại
+state_back	Quay lại
+state_offline	Không có kết nối. Những việc cần internet sẽ được thực hiện khi có mạng lại.
+state_loading	Đang tải
+state_songs_message	Chọn thư mục chứa nhạc của bạn và Stone sẽ hiển thị ở đây.
+state_songs_action	Chọn thư mục nhạc
+state_videos_message	Chọn thư mục chứa video của bạn và chúng sẽ xuất hiện ở đây.
+state_videos_action	Chọn thư mục video
+state_search_message	Thử từ khác hoặc xóa nội dung tìm kiếm.
+state_smart_empty_title	Chưa có bài hát nào ở đây
+state_favorites_message	Chạm vào trái tim của bài hát và nó sẽ xuất hiện ở đây.
+state_recent_message	Những bài hát bạn nghe sẽ xuất hiện ở đây.
+state_most_message	Hãy nghe nhạc và ở đây bạn sẽ thấy bài phát nhiều nhất.
+state_lyrics_message	Những bài hát có lời đã lưu sẽ xuất hiện ở đây.
+state_picker_empty_title	Không còn bài hát nào để thêm
+state_picker_empty_message	Tất cả bài hát của bạn đã có trong danh sách phát này.
+state_playlist_name_required	Hãy nhập tên cho danh sách phát.
+state_video_date_invalid	Dùng YYYY, YYYY-MM hoặc YYYY-MM-DD với ngày có thật.
+state_hex_invalid	Dùng định dạng #RRGGBB, ví dụ #C5A65C.
+state_cover_download_failed	Không thể tải ảnh bìa. Hãy kiểm tra internet hoặc chọn một ảnh từ thư viện.

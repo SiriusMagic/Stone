@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">مشکلی پیش آمد</string>
+    <string name="state_error_message">تکمیل نشد. می‌توانید برگردید یا دوباره امتحان کنید.</string>
+    <string name="state_retry">تلاش دوباره</string>
+    <string name="state_back">بازگشت</string>
+    <string name="state_offline">اتصال وجود ندارد. کارهایی که به اینترنت نیاز دارند پس از وصل شدن انجام می‌شوند.</string>
+    <string name="state_loading">در حال بارگیری</string>
+    <string name="state_songs_message">پوشه‌ای را که موسیقی‌تان را در آن نگه می‌دارید انتخاب کنید تا Stone آن را اینجا نشان دهد.</string>
+    <string name="state_songs_action">انتخاب پوشهٔ موسیقی</string>
+    <string name="state_videos_message">پوشه‌ای را که ویدیوهایتان را در آن نگه می‌دارید انتخاب کنید تا اینجا نمایش داده شوند.</string>
+    <string name="state_videos_action">انتخاب پوشهٔ ویدیو</string>
+    <string name="state_search_message">کلمات دیگری را امتحان کنید یا جستجو را پاک کنید.</string>
+    <string name="state_smart_empty_title">هنوز آهنگی اینجا نیست</string>
+    <string name="state_favorites_message">روی قلب یک آهنگ بزنید تا اینجا نمایش داده شود.</string>
+    <string name="state_recent_message">آهنگ‌هایی که گوش می‌دهید اینجا نمایش داده می‌شوند.</string>
+    <string name="state_most_message">موسیقی گوش دهید تا اینجا ببینید چه چیزی بیشتر پخش می‌شود.</string>
+    <string name="state_lyrics_message">آهنگ‌هایی که متن ذخیره‌شده دارند اینجا نمایش داده می‌شوند.</string>
+    <string name="state_picker_empty_title">آهنگی برای افزودن باقی نمانده</string>
+    <string name="state_picker_empty_message">همهٔ آهنگ‌های شما از قبل در این فهرست پخش هستند.</string>
+    <string name="state_playlist_name_required">یک نام برای فهرست پخش بنویسید.</string>
+    <string name="state_video_date_invalid">از YYYY، YYYY-MM یا YYYY-MM-DD با تاریخی که وجود دارد استفاده کنید.</string>
+    <string name="state_hex_invalid">از قالب ‎#RRGGBB استفاده کنید، مثلاً ‎#C5A65C.</string>
+    <string name="state_cover_download_failed">بارگیری جلد ممکن نشد. اینترنت را بررسی کنید یا یکی از گالری خود انتخاب کنید.</string>
+</resources>

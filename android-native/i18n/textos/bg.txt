@@ -1,0 +1,621 @@
+home	Начало
+choose_song_to_play	Изберете песен за възпроизвеждане
+open_player	Отваряне на плейъра
+open_video	Отваряне на видео
+playback_channel	Възпроизвеждане
+choose_folder	Добавяне на папка
+search	Търсене на песни, изпълнители, албуми…
+songs	Песни
+folders	Папки
+artists	Изпълнители
+albums	Албуми
+no_results	Не са намерени песни.
+scan_failed	Библиотеката не можа да се обнови. Предишната библиотека е запазена; опитайте отново по-късно.
+scan_folder_unreadable	%1$s не може да се прочете. Докоснете тук, за да я изберете отново; останалата част от библиотеката е актуална.
+playback_failed	Тази песен не може да се възпроизведе. Проверете файла и разрешението за папката му.
+playback_connect_failed	Неуспешно свързване с плейъра. Отворете Stone отново.
+play	Пускане
+pause	Пауза
+next	Следваща
+previous	Предишна
+back	Назад
+shuffle	Разбъркано
+repeat	Повторение
+volume	Сила на звука
+queue	Следват
+now_playing	Слушате сега
+seek	Позиция на възпроизвеждане
+search_toggle	Търсене
+clear_search	Изчистване на търсенето
+no_songs	Все още няма песни
+videos	Видеоклипове
+video_count#one	%1$d видеоклип
+video_count#other	%1$d видеоклипа
+audio_only	Само аудио
+video_folders	Папки с видеоклипове
+video_layout_grid	Показване като решетка
+video_layout_list	Показване като списък
+playlists	Плейлисти
+sort	Сортиране
+settings	Настройки
+sort_title	Заглавие (А-Я)
+sort_duration	Продължителност
+sort_size	Размер
+sort_most_played	Най-слушани
+sort_lyrics	Текстове
+ascending	Възходящо
+descending	Низходящо
+song_count#one	%1$d песен
+song_count#other	%1$d песни
+tap_to_play	Докоснете за пускане
+player_now	Слушате сега
+close_player	Затваряне на плейъра
+favorite	Любими
+more_options	Още
+equalizer	Еквалайзер
+analyze_audio	Анализ на звука
+compare_original	Сравняване с оригинала
+lyrics	Текст
+lyrics_badge	Текст
+lyrics_add	Добавяне на текст
+lyrics_edit	Редактиране на текста
+lyrics_paste	Поставяне
+save	Запазване
+lyrics_placeholder	Поставете текста или съдържанието на LRC…
+no_lyrics	Няма текст
+search_lyrics	Търсене на текст
+lyrics_browser_title	Търсене на текст
+lyrics_browser_copy	Копиране
+lyrics_select_to_copy	Първо изберете текста.
+go_to_current_song	Към текущата песен
+clear_queue	Изчистване на опашката
+clear_queue_title	Изчистване на опашката за възпроизвеждане
+clear_queue_message	Да се изчисти ли текущата опашка за възпроизвеждане?
+hold_to_reorder	Задръжте за пренареждане
+repeat_one	Повторение на една
+repeat_all	Повторение на всички
+tag_editor	Редактор на етикети
+cover	Обложка
+add_to_playlist	Добавяне в плейлист
+share	Споделяне
+speed	Скорост
+set_ringtone	Задаване като мелодия
+sleep_timer	Таймер за заспиване
+sleep_timer_active	Таймерът за заспиване е активен
+delete	Изтриване
+manage	Управление
+delete_album	Изтриване на албума
+select_all	Избиране на всички
+selected_count#one	%1$d избрана
+selected_count#other	%1$d избрани
+delete_selected_message#one	Да се изтрие ли %1$d избрана песен?
+delete_selected_message#other	Да се изтрият ли %1$d избрани песни?
+video_scale	Мащаб
+default_value	По подразбиране
+off	Изключване
+minutes_later#one	След %1$d минута
+minutes_later#other	След %1$d минути
+finish_current_track	Довършване на последната песен
+custom_sleep_time	Персонализирано време
+hours	ч
+minutes_short	мин
+set_sleep_timer	Задаване на таймер за заспиване
+custom	Персонализирано
+set_custom	Задаване
+artist	Изпълнител
+album	Албум
+genre	Жанр
+ringtone_start	Начало на откъса: %1$s
+ringtone_ready	Мелодията е зададена
+ringtone_failed	Мелодията не можа да се зададе
+allow_and_continue	Разрешаване и продължаване
+delete_song_title	Да се изтрие ли песента?
+delete_song_message	Песента ще бъде преместена в Наскоро изтрити. Самият файл все още не се изтрива.
+cancel	Отказ
+eq_normal	Нормален
+eq_bass	Усилване на басите
+eq_voice	Усилване на гласа
+eq_treble	Усилване на високите
+eq_pop	Поп
+eq_custom	Персонализиран
+eq_by_genre	По жанр
+eq_by_genre_hint	При смяна на песента се прилага настройката за нейния жанр (електронна, рок, латино…). Ако няма жанр, остава вашата настройка.
+eq_hiphop	Хип-хоп
+eq_rock	Рок
+eq_electronic	Електронна
+eq_heavy_metal	Хеви метъл
+eq_folk	Фолк
+eq_dance	Денс
+eq_jazz	Джаз
+eq_classical	Класическа
+eq_latin	Латино
+favorite_songs	Любими песни
+recently_played	Наскоро пускани
+most_played	Най-пускани
+with_lyrics	С текст
+new_playlist	Нов плейлист
+playlist_name	Име на плейлиста
+create	Създаване
+add_to_playlist_title	Добавяне в плейлист
+no_playlists	Първо създайте плейлист
+recently_deleted	Наскоро изтрити
+restore	Възстановяване
+recently_deleted_hint	Възстановете или изтрийте окончателно от устройството.
+trash_empty	Кошчето е празно.
+empty_trash	Изпразване
+delete_forever	Окончателно изтриване
+delete_forever_title	Окончателно изтриване?
+delete_forever_message#one	Файлът на %1$d песен ще бъде изтрит от устройството. Това не може да се отмени.
+delete_forever_message#other	Файловете на %1$d песни ще бъдат изтрити от устройството. Това не може да се отмени.
+delete_forever_failed#one	%1$d файл не можа да се изтрие. Проверете разрешението за папката.
+delete_forever_failed#other	%1$d файла не можаха да се изтрият. Проверете разрешението за папката.
+video_media	Видеоклипове
+no_videos	Все още няма видеоклипове
+choose_video_folder	Избор на папка с видеоклипове
+hardware_acceleration	Хардуерно ускорение
+hardware_acceleration_intro	Наличността зависи от устройството, аудио изхода и формата.
+accel_automatic	Автоматично
+accel_disabled	Изключено
+accel_decoding	Ускорение на декодирането
+accel_full	Пълно ускорение
+accel_adaptive	Екстремно пестене на батерията
+accel_automatic_info	Android избира съвместимия път.
+accel_disabled_info	Не изисква допълнително ускорение.
+accel_decoding_info	Предпочита хардуерно декодиране, когато е възможно.
+accel_full_info	Предпочита audio offload, ако хардуерът е съвместим.
+accel_adaptive_info	Намалява непрекъснатата работа: освобождава процесора, когато аудио изходът позволява, и пази безопасен резервен път.
+hardware_acceleration_note	Ускорението на декодирането не е същото като audio offload. Android може да се върне към обичайния път.
+settings_theme	Тема
+immersive_screen	Цял екран
+immersive_screen_hint	Скрива системните ленти в цялото приложение: начало, библиотека, плейър, видеоклипове, плейлисти и настройки. Android може временно да ги покаже с жест.
+settings_language	Език
+settings_playback	Настройки на възпроизвеждането
+video_settings	Видео
+video_settings_hint	Хоризонталните видеоклипове се отварят на цял екран и го запълват без изкривяване. Можете да смените изрязването от контролите на плейъра.
+video_controls	Видео контроли
+video_controls_hint	Изберете и подредете иконите под визуализацията и във видеоплейъра.
+video_preview_empty	Визуализация на видео
+video_preview_empty_hint	Започнете, като изберете видеоклип. Stone ще пази тук последния пуснат.
+move_up	Преместване нагоре
+move_down	Преместване надолу
+video_scale_auto	Авто (ZOOM хоризонтално, FIT вертикално)
+video_scale_fit	Побиране (FIT, без изрязване)
+video_scale_zoom	Запълване (ZOOM, запазва пропорцията)
+video_scale_fill	Разтягане (FILL, може да изкриви)
+video_scale_toggle	Смяна на изрязването
+settings_search_hint	Търсене в настройките…
+settings_no_results	Няма настройки за това търсене.
+settings_section_library	Библиотека
+settings_section_system	Система
+settings_section_appearance	Персонализиране
+settings_section_about	Помощ и за Stone
+playback_section_mode	Режим и качество
+playback_section_behavior	Поведение
+audio_mode	Режим на възпроизвеждане
+system_diagnostics	Разширена системна диагностика
+system_diagnostics_hint	Състояние на Stone, памет, CPU, аудио, батерия и температура при поискване.
+diagnostics_system_status	Състояние на системата
+diagnostics_device	Устройство
+diagnostics_device_model	Модел
+diagnostics_api_level	Ниво на API
+audio_diagnostics_intro	Тези данни се четат само когато отворите този екран. Stone не следи нищо във фонов режим.
+refresh_metrics	Опресняване на данните
+device_ram_used	Използвана RAM на устройството
+ram_available	Свободна RAM
+process_heap	Памет на Stone
+battery_level	Батерия
+diagnostics_running	Анализиране…
+start_diagnostics	Стартиране на диагностика
+diagnostics_summary	Обобщение
+device_memory	Памет на устройството
+diagnostics_audio	Аудио
+audio_ab_title	A/B аудио тест (само диагностика)
+audio_ab_hint	A запазва текущото поведение. B пропуска LoudnessEnhancer, без да променя силата на звука на Android или Stone.
+audio_ab_mode_a	Режим A: текущо поведение
+audio_ab_mode_b	Режим B: без LoudnessEnhancer
+audio_ab_mark_loud	Отбелязване на усилване
+audio_ab_mark_normal	Отбелязване на нормализиране
+diagnostics_energy	Енергия
+diagnostics_advanced	Разширена диагностика
+diagnostic_status	Състояние
+cpu_stone	CPU на Stone
+cpu_threads	Активни нишки
+pss_total	Общо PSS
+pss_native	Нативно PSS
+pss_dalvik	Управлявано PSS
+native_heap	Нативен хийп
+audio_route	Аудио маршрут
+audio_errors	Грешки при възпроизвеждане
+audio_latency	Латентност
+battery_temperature	Температура на батерията
+charging_state	Зареждане
+charging	Зарежда се
+not_charging	Не се зарежда
+thermal_status	Топлинно състояние
+low_memory	Малко памет
+low_memory_threshold	Праг за малко памет
+session_samples	Измервания в сесията
+not_available	Не е налично
+stone_consumption	Потребление на Stone
+stone_consumption_hint	Данни само за процеса на Stone; не е общото потребление на телефона.
+diagnostics_limitations	Реалната латентност, точното потребление в mAh и някои свойства на устройството не са достъпни чрез обичайните API на Android. Те не се показват като реални измервания.
+export_diagnostics	Споделяне на JSON отчет
+audio_mode_intro	Изберете как искате да слушате музика.
+audio_mode_battery	Пестене на батерията
+audio_mode_balanced	Балансиран
+audio_mode_hifi	Кино
+audio_mode_battery_info	За да издържа батерията по-дълго, докато е включен, намалява натоварването на CPU и спира звуковите ефекти.
+audio_mode_balanced_info	Баланс между потребление, стабилност и качество.
+audio_mode_hifi_info	Дава приоритет на качеството и пълното ускорение, ако устройството позволява.
+quick_action_activated	%1$s е включено
+about_stone	За Stone
+feedback_title	Обратна връзка и предложения
+feedback_report_bug	Съобщаване за грешка
+feedback_suggest_feature	Предлагане на функция
+feedback_send_opinion	Изпращане на мнение
+feedback_category	Категория
+feedback_add_attachment	Добавяне на екранна снимка
+feedback_remove_attachment	Премахване на прикачения файл
+feedback_include_technical	Включване на версия, Android и текущ екран (по избор)
+feedback_review_before_share	Нищо не се изпраща автоматично. Вие избирате приложението, с което да изпратите.
+feedback_share_title	Споделяне на отчет на Stone
+feedback_subject	Отчет на Stone
+feedback_no_share_app	Няма приложение за споделяне на отчета.
+feedback_type_line	Тип: %1$s
+feedback_category_line	Категория: %1$s
+feedback_technical_header	Разрешени технически данни
+feedback_app_version	Версия на Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Екран: %1$s
+feedback_shake_title	Разклатете, за да съобщите
+feedback_shake_hint	Отваря формуляра, когато разклатите умишлено.
+feedback_lyrics	Текстове
+feedback_ads	Реклами
+feedback_missing_file	Файлът не е намерен
+feedback_unplayable	Файлът не може да се възпроизведе
+feedback_stops	Музиката спира
+feedback_slow	Приложението е бавно
+feedback_other	Друго
+feedback_details	Подробности *
+feedback_details_hint	Разкажете ни мнението, идеята или проблема си…
+feedback_attachments	Екранни снимки или видеоклипове (по избор)
+music_reminders	Музикални напомняния
+version_label	Версия %1$s
+rate_stone	Оценете ни
+privacy_policy	Политика за поверителност
+terms_service	Условия за ползване
+open_source_licenses	Лицензи с отворен код
+theme_dark	Въглен
+theme_gray	Сиво
+theme_midnight	Полунощ
+theme_amoled	AMOLED черно
+theme_light	Светла
+play_with_others	Възпроизвеждане заедно с други приложения
+play_with_others_hint	Позволява звукът на Stone да се смесва с други приложения.
+gapless	Възпроизвеждане без паузи
+gapless_hint	Свързва песните без тишина помежду им и пропуска тишината, записана в началото и края на всеки файл.
+crossfade	Плавен преход
+crossfade_hint	Заглушава края на всяка песен, докато влиза следващата.
+notify_new_files	Известяване за нови файлове
+audio_output_intro	Вижте кой изход използва Android сега. Разширеният избор зависи от системата и свързаните устройства.
+audio_output_current	Текущ изход
+audio_output_open_settings	Отваряне на аудио настройките на системата
+restore_defaults	Възстановяване на стандартните
+playlist_cover_title	Обложка на плейлиста
+playlist_cover_message	Изберете своя обложка или се върнете към автоматичната мозайка от обложки.
+choose_cover	Избор на обложка
+restore_automatic_cover	Възстановяване на автоматичната
+playing	Звучи
+empty_playlist	Празен плейлист
+video_metadata_description	Описание или коментар
+video_metadata_author	Автор или създател
+video_metadata_date	Дата
+video_metadata_genre	Жанр
+video_metadata_frame	Използване на текущия кадър
+video_metadata_internal_status	Промените във видеоклипове .mmpt5 се запазват в Stone, без да се презаписва файлът.
+video_metadata_saved_native	Метаданните са записани във файла и запазени в Stone.
+video_metadata_saved_internal	Метаданните са запазени в Stone; оригиналният файл не е променен.
+video_metadata_native_failed	Файлът не можа да се промени. Промените са запазени в Stone.
+video_metadata_keywords	Етикети (ключови думи)
+video_metadata_keywords_hint	концерт, на живо, 2024
+video_metadata_date_hint	ГГГГ или ГГГГ-ММ-ДД
+video_metadata_remove_cover	Премахване на миниатюрата
+video_metadata_image_failed	Изображението не можа да се запази
+video_metadata_save_failed	Метаданните не можаха да се запазят
+device_scan	Сканиране на цялото устройство
+device_scan_subtitle	Търси вашите файлове .mmpt2 и .mmpt5 в индекса на Android. Ако не се появяват, изберете папката им.
+device_scan_hint	Stone използва медийния индекс на Android: бърз е и не отваря всеки файл. Ръчно избраните папки продължават да работят.
+auto_rescan	Автоматично сканиране
+auto_rescan_subtitle	Обновява библиотеката при отваряне на Stone (най-много веднъж на 15 минути).
+device_scan_granted	Достъпът е предоставен: сканира се цялото устройство.
+device_scan_missing	Липсва разрешение за музика и видео.
+device_scan_grant	Предоставяне на достъп
+device_scan_open_settings	Отваряне на настройките на приложението
+tags_saved_in_file	Етикетите са запазени в оригиналния файл.
+tags_format_unsupported	Етикетите могат да се редактират само във файлове .mmpt2. Първо конвертирайте този файл.
+audio_mode_sleepy	Сън
+audio_mode_sleepy_info	За слушане в леглото, без да пречите: максималната сила на звука остава на 10% и най-ниските нива звучат меко. Пести батерията.
+audio_mode_sports	Спорт
+audio_mode_sports_info	За концентрация в движение: добро качество и стабилно възпроизвеждане. Подготвен за шумопотискане.
+anc_coming_soon	Шумопотискането ще дойде с кабелните слушалки. Все още не е налично.
+anc	Шумопотискане (ANC)
+folder_count#one	%1$d папка
+folder_count#other	%1$d папки
+video_rotate	Завъртане на екрана
+video_rewind_10	Назад 10 с
+video_forward_10	Напред 10 с
+video_mute	Без звук
+play_mode	Режим на възпроизвеждане
+information	Информация
+video_scale_short_auto	Авто
+video_scale_short_fit	Оригинал
+video_scale_short_zoom	Запълване
+video_scale_short_fill	Разтягане
+repeat_off	Повторението е изключено
+hold_speed_banner	Скорост на възпроизвеждане
+selection_add_to	Добавяне към
+selection_play_next	Пускане като следваща
+selection_no_playlists	Все още нямате списъци. Създайте един в раздела Плейлисти.
+close	Затваряне
+tags_edit_title	Редактиране на етикетите
+video_edit_title	Редактиране на данните на видеото
+tags_suggestion	Предложени данни за песента
+tags_suggestion_name	Име: %1$s
+tags_suggestion_artist	Изпълнител: %1$s
+tags_replace	Замяна
+tags_name	Име
+tags_artist_hint	Въведете името на изпълнителя
+tags_change	Промяна
+tags_path	Път до файла
+tags_duration	Продължителност
+tags_size	Размер
+video_more_details	Още подробности
+color_gold	Златист
+color_blue	Син
+color_white	Бял
+color_coffee	Кафяв
+color_green	Зелен
+color_red	Червен
+color_purple	Лилав
+color_pink	Розов
+color_soft	Меко сив
+color_accent	Като акцента
+theme_coffee	Кафе
+theme_golden	Тъмно злато
+custom_intro	Сменете цветовете, размерите, изображенията и името на Stone. Виждате промените веднага.
+custom_accent	Цвят на акцента (линии, избор, активни икони)
+custom_text_color	Цвят на текста
+custom_icon_color	Цвят на иконите
+custom_font_size	Размер на шрифта
+custom_icon_size	Размер на иконите
+custom_background	Фоново изображение
+custom_avatar	Собствено изображение (само в Stone)
+custom_pick_image	Избор от галерията
+custom_remove_image	Премахване
+custom_app_name	Име на приложението
+custom_app_name_hint	Показва се в Stone и на прекия път.
+custom_shortcut	Създаване на пряк път с това име и изображение
+custom_shortcut_hint	Android не позволява на приложение да смени иконата или името си в списъка с приложения; прекият път се появява на началния екран с избраните от вас изображение и име.
+custom_shortcut_unsupported	Вашият стартер не поддържа закачени преки пътища.
+custom_reset	Нулиране на персонализирането
+audio_mode_custom	Персонализиран
+audio_mode_custom_info	Вашата собствена максимална сила на звука и усилване (Настройки › Нива на звука).
+audio_levels_title	Нива на звука
+audio_levels_intro	Настройте максималната сила на звука и усилването за всеки режим. Усилването намалява или увеличава звука над силата на Android.
+audio_levels_battery	Пестенето на батерията винаги използва 100% от Android, без ефекти.
+audio_levels_reset	Възстановяване на нивата
+layout_compact_action	Показване като компактен списък
+theme_ocean	Океан
+theme_forest	Гора
+theme_wine	Вино
+theme_violet	Теменуга
+theme_slate	Шисти
+api_copied	Копирано
+api_confirm_title	Агент иска да направи промяна
+api_confirm_allow	Разрешаване
+api_confirm_deny	Отказване
+color_orange	Оранжев
+color_teal	Синьозелен
+color_custom	Мой
+custom_hue	Нюанс
+custom_saturation	Наситеност
+custom_brightness	Яркост
+custom_color_hint	Преместете плъзгачите или въведете цвят, например #3FA7FF.
+custom_launcher_icon	Талисман и икона на началния екран
+custom_launcher_icon_hint	Избраният талисман се показва в Stone и като икона на началния екран. Някои стартери се нуждаят от няколко секунди, за да се обновят.
+sleep_timer_remaining	Остават %1$s · до %2$s
+sleep_add_minutes	+%1$d мин
+sleep_fade_out	Постепенно затихване в края
+sleep_fade_out_hint	Звукът затихва бавно през последната половин минута.
+sleep_end_of_track	В края на тази песен
+crossfade_seconds	%1$d с
+mascot_penguin	Пингвин
+mascot_panda	Панда
+mascot_koala	Коала
+mascot_otter	Видра
+feedback_header_hint	Разкажете ни за предложението, идеята или проблема си и ни помогнете да подобрим приложението.
+feedback_send_report	Изпращане на отчет
+feedback_send_suggestion	Изпращане на предложение
+onboarding_choose_language	Изберете език
+onboarding_start	Започване
+onboarding_permission_title	За да пускате музиката и видеоклиповете си
+onboarding_permission_hint	Позволете на Stone да има достъп до музиката и видеоклиповете на този телефон. Търсенето започва веднага щом разрешите, за да е всичко готово, когато влезете.
+lyrics_auto_title	Автоматично търсене
+lyrics_auto_searching	Търсене в lrclib.net…
+lyrics_auto_none	Тази песен не беше намерена. Опитайте в мрежата.
+lyrics_auto_offline	Няма връзка с lrclib.net. Опитайте в мрежата.
+lyrics_auto_web	Търсене в мрежата
+lyrics_auto_synced	Синхронизиран
+lyrics_auto_plain	Текст
+lyrics_auto_match	Съвпадение: %1$d%%
+lyrics_browser_select_hint	Натиснете Копиране: Stone намира текста и го прехвърля в редактора. Ако не го намери, изберете го на страницата.
+custom_background_wallpaper	Тапет
+custom_background_focus	Фокус
+custom_background_opacity	Непрозрачност: %1$d%%
+custom_background_hint	Колкото по-висока е непрозрачността, толкова повече се вижда снимката, но толкова по-трудно се чете текстът. Фокусът изсветлява центъра и затъмнява краищата.
+lyrics_browser_failed	Страницата не се зареди. Проверете връзката или изберете друг източник по-горе.
+new_files_split	Песни: %1$d · Видеоклипове: %2$d
+notify_new_files_hint	Известява, когато сканирането открие нови песни или видеоклипове.
+new_files_title#one	%1$d нов файл в Stone
+new_files_title#other	%1$d нови файла в Stone
+play_mode_all	Повторение на всички
+play_mode_one	Повторение на една песен
+play_mode_shuffle	Разбъркано пускане на всички
+playlist_no_songs_yet	Все още няма песни
+artwork_shape	Форма на обложката
+artwork_round	Кръгла форма
+artwork_square	Квадратна форма
+artwork_fullscreen	Цял екран
+artwork_fullscreen_hint	Обложката запълва целия плейър, зад контролите
+genres	Жанрове
+genre_unknown	Без жанр
+genre_count#one	%1$d жанр
+genre_count#other	%1$d жанра
+custom_font_style	Стил на шрифта
+custom_font_roman	Нормален
+custom_font_italic	Курсив
+widget_idle	Докоснете, за да отворите Stone
+widget_description	Управлявайте музиката от началния екран
+recommendations_title	Препоръчано за вас
+recommendations_empty	Добавете още музика, за да получавате препоръки.
+lyrics_follow	Следване на песента
+lyrics_file_saved	Текстът е запазен и във файла: пътува с песента, когато я изпратите.
+lyrics_file_failed	Текстът е запазен в Stone, но не и във файла: %1$s
+lyrics_file_unsupported	Текстът е запазен в Stone. Само файловете .mmpt2 могат да пазят текста във файла.
+settings_section_audio	Аудио
+settings_section_video	Видео
+settings_section_notifications	Известия
+personalization_title	Тема и персонализиране
+notify_songs	Нови песни
+notify_videos	Нови видеоклипове
+notify_when	Кога да известява
+notify_instant	Веднага
+notify_scheduled	В планирано ежедневно обобщение
+notify_time	Час на обобщението
+reminder_time	Час на напомнянето
+music_reminders_hint	Ежедневна покана да слушате музика в избрания от вас час.
+reminder_title	Време за вашата музика
+reminder_text	Докоснете, за да отворите Stone и да продължите да слушате.
+notify_inexact	За да пести батерия, Android може да покаже планираните известия няколко минути по-рано или по-късно.
+settings_output_and_alerts	Аудио изход
+audio_levels_pick	Изберете режим и настройте звука.
+audio_levels_sleepy_hint	Мек звук
+audio_levels_balanced_hint	За всеки ден
+audio_levels_hifi_hint	Повече сила
+audio_levels_custom_hint	По ваш вкус
+audio_levels_active	Активен
+audio_levels_independent	Отделни настройки за този режим
+audio_levels_max	Максимална сила на звука
+audio_levels_gain	Усилване
+audio_levels_saved	Промените се запазват само в този режим.
+tags_auto_title	Автоматично попълване
+tags_auto_searching	Търсене на песента…
+tags_auto_none	Тази песен не беше намерена.
+tags_auto_offline	Няма връзка с каталога. Проверете интернет връзката.
+video_unlock	Отключване
+video_lock	Заключване на екрана
+video_size	Размер
+video_background_play	Възпроизвеждане във фонов режим
+video_night_mode	Нощен режим
+video_brightness	Яркост
+video_volume	Сила на звука
+video_properties	Свойства
+video_duration	Продължителност
+video_resolution	Резолюция
+video_file_size	Размер на файла
+video_modified	Променен
+crash_last_title	Последно неочаквано затваряне
+crash_last_hint	Копирайте или споделете, за да можем да го поправим. Запазено само на този телефон.
+crash_copy	Копиране
+hub_link_permission	Връзка с Gateway Hub
+act_permission	Команди между приложенията от семейството
+quick_tools	Бързи инструменти
+mode_on	Вкл.
+mode_off	Изкл.
+look_tab_appearance	Външен вид
+look_tab_player	Плейър
+look_tab_identity	Идентичност
+artwork_spin	Въртене при възпроизвеждане
+look_preview	Визуализация
+look_preview_song	Примерна песен
+genre_sort_name	Име (А–Я)
+genre_sort_name_reverse	Име (Я–А)
+genre_sort_most	Първо с повече песни
+genre_sort_least	Първо с по-малко песни
+hub_ipc_title	IPC връзка с Gateway Hub
+hub_ipc_intro	Stone не отваря портове и няма публична връзка: инструментите му са достъпни само за Arka (Gateway Hub) чрез нативния IPC на Android. Arka решава какво да използва с глас, в чата или чрез своя външен мост.
+hub_ipc_on	Arka може да използва инструментите на Stone
+hub_ipc_off	Никой извън Stone не може да използва инструментите му
+hub_ipc_secure	Подписът е потвърден · удостоверен IPC канал
+hub_ipc_secure_hint	Само официалният пакет на Arka, с вашия собствен подпис. Всяка заявка е подписана (HMAC-SHA256 за сесия). 0 отворени порта.
+hub_ipc_go	Към Hub
+hub_ipc_activity	Скорошна активност
+hub_ipc_none	Arka все още не е извикал нищо.
+hub_ipc_denied	отказано
+hub_ipc_no_arka	Инсталирайте Arka (Gateway Hub), за да свържете Stone.
+hub_ipc_status_on	Свързано чрез IPC
+hub_ipc_status_off	Изключено
+motor_folder	Целева папка
+conv_menu	Конвертор
+conv_hint	Конвертирайте музиката в .mmpt2 и видеото в .mmpt5, собствените формати на Stone: само тях възпроизвежда. Изберете изходна и целева папка; оригиналите остават непроменени.
+conv_formats	Приема MP3, M4A, AAC, FLAC, OGG и WAV (в .mmpt2) и видео MP4, MOV, M4V и 3GP (в .mmpt5, със собствен видеокодек; всяко видео отнема няколко минути).
+conv_source	Изходна папка
+conv_destination	Целева папка
+conv_no_folder	Не е избрана
+conv_pick	Избор на папка
+conv_change	Промяна
+conv_start	Стартиране на конвертирането
+conv_stop	Спиране
+conv_slow	Спокойно конвертиране
+conv_slow_hint	По една песен, с паузи: телефонът не се загрява и другите приложения работят плавно. Отнема повече време.
+conv_same_folder	Източникът и целта не могат да са една и съща папка.
+conv_progress	Конвертиране на %1$d от %2$d: %3$s
+conv_done	Готово: %1$d конвертирани, %2$d вече съществуваха, %3$d с грешка.
+conv_completed#one	%1$d вече конвертирана песен получи обложката и етикетите на оригинала.
+conv_completed#other	%1$d вече конвертирани песни получиха обложката и етикетите на оригинала.
+conv_stopped	Спряно: %1$d конвертирани, %2$d вече съществуваха, %3$d с грешка. Можете да продължите останалите.
+conv_empty	Изходната папка не съдържа аудио или видео в поддържан формат.
+conv_no_engine	Двигателят на Stone не е наличен на този телефон.
+conv_no_access	Stone не може да чете изходната папка или да пише в целевата.
+new_music_channel	Нова музика за конвертиране
+new_music_text	Да се конвертира ли в .mmpt2 / .mmpt5? Конвертира се само тази музика, не цялата папка.
+new_music_convert	Конвертиране
+new_music_busy	Конверторът вече работи. Вижте Настройки › Конвертор.
+new_music_title#one	%1$d нова неконвертирана песен
+new_music_title#other	%1$d нови неконвертирани песни
+new_music_converting#one	Конвертиране на %1$d нов файл…
+new_music_converting#other	Конвертиране на %1$d нови файла…
+color_palette	Палитра
+sort_language	Език
+tags_language_hint	Напр.: bul, eng, български
+playlist_edit	Редактиране
+playlist_change_image	Смяна на изображението
+add_songs	Добавяне на песни
+add_action	Добавяне
+delete_playlist	Изтриване на плейлиста
+delete_playlist_message	Списъкът ще бъде изтрит; песните остават във вашата библиотека.
+sort_added	Ред на добавяне
+rename	Преименуване
+playlist_remove_selected	Премахване (%1$d)
+state_error_title	Нещо се обърка
+state_error_message	Не можа да се завърши. Можете да се върнете или да опитате отново.
+state_retry	Опитай отново
+state_back	Назад
+state_offline	Няма връзка. Това, което изисква интернет, ще се изпълни при повторна връзка.
+state_loading	Зарежда се
+state_songs_message	Изберете папката, в която пазите музиката си, и Stone ще я покаже тук.
+state_songs_action	Избери папка с музика
+state_videos_message	Изберете папката, в която пазите видеоклиповете си, и те ще се появят тук.
+state_videos_action	Избери папка с видеоклипове
+state_search_message	Опитайте с други думи или изчистете търсенето.
+state_smart_empty_title	Тук все още няма песни
+state_favorites_message	Докоснете сърцето на песен и тя ще се появи тук.
+state_recent_message	Песните, които слушате, ще се появяват тук.
+state_most_message	Слушайте музика и тук ще виждате какво звучи най-често.
+state_lyrics_message	Песните със запазен текст ще се появяват тук.
+state_picker_empty_title	Няма останали песни за добавяне
+state_picker_empty_message	Всичките ви песни вече са в този плейлист.
+state_playlist_name_required	Напишете име за плейлиста.
+state_video_date_invalid	Използвайте ГГГГ, ГГГГ-ММ или ГГГГ-ММ-ДД със съществуваща дата.
+state_hex_invalid	Използвайте формата #RRGGBB, например #C5A65C.
+state_cover_download_failed	Обложката не можа да се изтегли. Проверете интернета или изберете една от галерията.

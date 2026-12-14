@@ -1,0 +1,621 @@
+home	ಮುಖಪುಟ
+choose_song_to_play	ಪ್ಲೇ ಮಾಡಲು ಹಾಡನ್ನು ಆಯ್ಕೆಮಾಡಿ
+open_player	ಪ್ಲೇಯರ್ ತೆರೆಯಿರಿ
+open_video	ವೀಡಿಯೊ ತೆರೆಯಿರಿ
+playback_channel	ಪ್ಲೇಬ್ಯಾಕ್
+choose_folder	ಫೋಲ್ಡರ್ ಸೇರಿಸಿ
+search	ಹಾಡುಗಳು, ಕಲಾವಿದರು, ಆಲ್ಬಮ್‌ಗಳನ್ನು ಹುಡುಕಿ…
+songs	ಹಾಡುಗಳು
+folders	ಫೋಲ್ಡರ್‌ಗಳು
+artists	ಕಲಾವಿದರು
+albums	ಆಲ್ಬಮ್‌ಗಳು
+no_results	ಯಾವುದೇ ಹಾಡು ಸಿಗಲಿಲ್ಲ.
+scan_failed	ಲೈಬ್ರರಿಯನ್ನು ನವೀಕರಿಸಲು ಆಗಲಿಲ್ಲ. ಹಿಂದಿನ ಲೈಬ್ರರಿ ಸುರಕ್ಷಿತವಾಗಿದೆ; ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+scan_folder_unreadable	%1$s ಓದಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಆಯ್ಕೆಮಾಡಲು ಇಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಿ; ಉಳಿದ ಲೈಬ್ರರಿ ನವೀಕರಿಸಲಾಗಿದೆ.
+playback_failed	ಈ ಹಾಡನ್ನು ಪ್ಲೇ ಮಾಡಲು ಆಗದು. ಫೈಲ್ ಮತ್ತು ಅದರ ಫೋಲ್ಡರ್ ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+playback_connect_failed	ಪ್ಲೇಯರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ಆಗಲಿಲ್ಲ. Stone ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.
+play	ಪ್ಲೇ ಮಾಡಿ
+pause	ವಿರಾಮ
+next	ಮುಂದಿನದು
+previous	ಹಿಂದಿನದು
+back	ಹಿಂದೆ
+shuffle	ಷಫಲ್
+repeat	ಪುನರಾವರ್ತನೆ
+volume	ವಾಲ್ಯೂಮ್
+queue	ಸರತಿ
+now_playing	ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ
+seek	ಪ್ಲೇಬ್ಯಾಕ್ ಸ್ಥಾನ
+search_toggle	ಹುಡುಕಿ
+clear_search	ಹುಡುಕಾಟ ತೆರವುಗೊಳಿಸಿ
+no_songs	ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ
+videos	ವೀಡಿಯೊಗಳು
+video_count#one	%1$d ವೀಡಿಯೊ
+video_count#other	%1$d ವೀಡಿಯೊಗಳು
+audio_only	ಆಡಿಯೊ ಮಾತ್ರ
+video_folders	ವೀಡಿಯೊ ಫೋಲ್ಡರ್‌ಗಳು
+video_layout_grid	ಗ್ರಿಡ್ ಆಗಿ ತೋರಿಸಿ
+video_layout_list	ಪಟ್ಟಿಯಾಗಿ ತೋರಿಸಿ
+playlists	ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು
+sort	ವಿಂಗಡಿಸಿ
+settings	ಸೆಟ್ಟಿಂಗ್‌ಗಳು
+sort_title	ಶೀರ್ಷಿಕೆ (A–Z)
+sort_duration	ಅವಧಿ
+sort_size	ಗಾತ್ರ
+sort_most_played	ಹೆಚ್ಚು ಕೇಳಿದವು
+sort_lyrics	ಹಾಡಿನ ಸಾಹಿತ್ಯ
+ascending	ಆರೋಹಣ
+descending	ಅವರೋಹಣ
+song_count#one	%1$d ಹಾಡು
+song_count#other	%1$d ಹಾಡುಗಳು
+tap_to_play	ಪ್ಲೇ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ
+player_now	ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ
+close_player	ಪ್ಲೇಯರ್ ಮುಚ್ಚಿ
+favorite	ಮೆಚ್ಚಿನವು
+more_options	ಇನ್ನಷ್ಟು ಕ್ರಿಯೆಗಳು
+equalizer	ಈಕ್ವಲೈಜರ್
+analyze_audio	ಆಡಿಯೊ ವಿಶ್ಲೇಷಿಸಿ
+compare_original	ಮೂಲದೊಂದಿಗೆ ಹೋಲಿಸಿ
+lyrics	ಸಾಹಿತ್ಯ
+lyrics_badge	ಸಾಹಿತ್ಯ
+lyrics_add	ಸಾಹಿತ್ಯ ಸೇರಿಸಿ
+lyrics_edit	ಸಾಹಿತ್ಯ ಸಂಪಾದಿಸಿ
+lyrics_paste	ಅಂಟಿಸಿ
+save	ಉಳಿಸಿ
+lyrics_placeholder	ಹಾಡಿನ ಸಾಹಿತ್ಯ ಅಥವಾ LRC ವಿಷಯವನ್ನು ಅಂಟಿಸಿ…
+no_lyrics	ಸಾಹಿತ್ಯವಿಲ್ಲ
+search_lyrics	ಸಾಹಿತ್ಯ ಹುಡುಕಿ
+lyrics_browser_title	ಸಾಹಿತ್ಯ ಹುಡುಕಿ
+lyrics_browser_copy	ನಕಲಿಸಿ
+lyrics_select_to_copy	ಮೊದಲು ಪಠ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+go_to_current_song	ಪ್ರಸ್ತುತ ಹಾಡಿಗೆ ಹೋಗಿ
+clear_queue	ಸರತಿ ತೆರವುಗೊಳಿಸಿ
+clear_queue_title	ಪ್ಲೇಬ್ಯಾಕ್ ಸರತಿ ತೆರವುಗೊಳಿಸಿ
+clear_queue_message	ಪ್ರಸ್ತುತ ಪ್ಲೇಬ್ಯಾಕ್ ಸರತಿಯನ್ನು ತೆರವುಗೊಳಿಸಬೇಕೆ?
+hold_to_reorder	ಕ್ರಮ ಬದಲಿಸಲು ಒತ್ತಿ ಹಿಡಿಯಿರಿ
+repeat_one	ಒಂದನ್ನು ಪುನರಾವರ್ತಿಸಿ
+repeat_all	ಎಲ್ಲವನ್ನೂ ಪುನರಾವರ್ತಿಸಿ
+tag_editor	ಟ್ಯಾಗ್ ಸಂಪಾದಕ
+cover	ಕವರ್
+add_to_playlist	ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸಿ
+share	ಹಂಚಿಕೊಳ್ಳಿ
+speed	ವೇಗ
+set_ringtone	ರಿಂಗ್‌ಟೋನ್ ಆಗಿ ಹೊಂದಿಸಿ
+sleep_timer	ನಿದ್ರೆ ಟೈಮರ್
+sleep_timer_active	ನಿದ್ರೆ ಟೈಮರ್ ಆನ್ ಆಗಿದೆ
+delete	ಅಳಿಸಿ
+manage	ನಿರ್ವಹಿಸಿ
+delete_album	ಆಲ್ಬಮ್ ಅಳಿಸಿ
+select_all	ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ
+selected_count#one	%1$d ಆಯ್ಕೆಯಾಗಿದೆ
+selected_count#other	%1$d ಆಯ್ಕೆಯಾಗಿವೆ
+delete_selected_message#one	ಆಯ್ಕೆಮಾಡಿದ %1$d ಹಾಡನ್ನು ಅಳಿಸಬೇಕೆ?
+delete_selected_message#other	ಆಯ್ಕೆಮಾಡಿದ %1$d ಹಾಡುಗಳನ್ನು ಅಳಿಸಬೇಕೆ?
+video_scale	ಮಾಪನ
+default_value	ಡೀಫಾಲ್ಟ್
+off	ಆಫ್
+minutes_later#one	%1$d ನಿಮಿಷದಲ್ಲಿ
+minutes_later#other	%1$d ನಿಮಿಷಗಳಲ್ಲಿ
+finish_current_track	ಕೊನೆಯ ಟ್ರ್ಯಾಕ್ ಮುಗಿಸಿ
+custom_sleep_time	ಬೇರೆ ಸಮಯ
+hours	ಗಂ
+minutes_short	ನಿ
+set_sleep_timer	ನಿದ್ರೆ ಟೈಮರ್ ಹೊಂದಿಸಿ
+custom	ಕಸ್ಟಮ್
+set_custom	ಹೊಂದಿಸಿ
+artist	ಕಲಾವಿದ
+album	ಆಲ್ಬಮ್
+genre	ಪ್ರಕಾರ
+ringtone_start	ತುಣುಕಿನ ಪ್ರಾರಂಭ: %1$s
+ringtone_ready	ರಿಂಗ್‌ಟೋನ್ ಹೊಂದಿಸಲಾಗಿದೆ
+ringtone_failed	ರಿಂಗ್‌ಟೋನ್ ಹೊಂದಿಸಲು ಆಗಲಿಲ್ಲ
+allow_and_continue	ಅನುಮತಿಸಿ ಮುಂದುವರಿಯಿರಿ
+delete_song_title	ಹಾಡನ್ನು ಅಳಿಸಬೇಕೆ?
+delete_song_message	ಹಾಡು «ಇತ್ತೀಚೆಗೆ ಅಳಿಸಿದವು» ಗೆ ಹೋಗುತ್ತದೆ. ಫೈಲ್ ಇನ್ನೂ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ.
+cancel	ರದ್ದುಮಾಡಿ
+eq_normal	ಸಾಮಾನ್ಯ
+eq_bass	ಬಾಸ್ ಹೆಚ್ಚಿಸಿ
+eq_voice	ಧ್ವನಿ ಹೆಚ್ಚಿಸಿ
+eq_treble	ಟ್ರೆಬಲ್ ಹೆಚ್ಚಿಸಿ
+eq_pop	ಪಾಪ್
+eq_custom	ಕಸ್ಟಮ್
+eq_by_genre	ಪ್ರಕಾರದ ಪ್ರಕಾರ
+eq_by_genre_hint	ಹಾಡು ಬದಲಾದಾಗ ಅದರ ಪ್ರಕಾರದ ಸೆಟ್ಟಿಂಗ್ ಅನ್ವಯವಾಗುತ್ತದೆ (ಎಲೆಕ್ಟ್ರಾನಿಕ್, ರಾಕ್, ಲ್ಯಾಟಿನ್…). ಪ್ರಕಾರ ಇಲ್ಲದಿದ್ದರೆ ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್ ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ.
+eq_hiphop	ಹಿಪ್-ಹಾಪ್
+eq_rock	ರಾಕ್
+eq_electronic	ಎಲೆಕ್ಟ್ರಾನಿಕ್
+eq_heavy_metal	ಹೆವಿ ಮೆಟಲ್
+eq_folk	ಜಾನಪದ
+eq_dance	ನೃತ್ಯ
+eq_jazz	ಜಾಝ್
+eq_classical	ಶಾಸ್ತ್ರೀಯ
+eq_latin	ಲ್ಯಾಟಿನ್
+favorite_songs	ಮೆಚ್ಚಿನ ಹಾಡುಗಳು
+recently_played	ಇತ್ತೀಚೆಗೆ ಕೇಳಿದವು
+most_played	ಹೆಚ್ಚು ಕೇಳಿದವು
+with_lyrics	ಸಾಹಿತ್ಯದೊಂದಿಗೆ
+new_playlist	ಹೊಸ ಪ್ಲೇಲಿಸ್ಟ್
+playlist_name	ಪ್ಲೇಲಿಸ್ಟ್ ಹೆಸರು
+create	ರಚಿಸಿ
+add_to_playlist_title	ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸಿ
+no_playlists	ಮೊದಲು ಪ್ಲೇಲಿಸ್ಟ್ ರಚಿಸಿ
+recently_deleted	ಇತ್ತೀಚೆಗೆ ಅಳಿಸಿದವು
+restore	ಮರುಸ್ಥಾಪಿಸಿ
+recently_deleted_hint	ಮರುಸ್ಥಾಪಿಸಿ ಅಥವಾ ಸಾಧನದಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ.
+trash_empty	ಕಸದ ಬುಟ್ಟಿ ಖಾಲಿಯಾಗಿದೆ.
+empty_trash	ಖಾಲಿಮಾಡಿ
+delete_forever	ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ
+delete_forever_title	ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಬೇಕೆ?
+delete_forever_message#one	%1$d ಹಾಡಿನ ಫೈಲ್ ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ಇದನ್ನು ರದ್ದುಮಾಡಲು ಆಗದು.
+delete_forever_message#other	%1$d ಹಾಡುಗಳ ಫೈಲ್‌ಗಳು ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತವೆ. ಇದನ್ನು ರದ್ದುಮಾಡಲು ಆಗದು.
+delete_forever_failed#one	%1$d ಫೈಲ್ ಅಳಿಸಲು ಆಗಲಿಲ್ಲ. ಫೋಲ್ಡರ್ ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+delete_forever_failed#other	%1$d ಫೈಲ್‌ಗಳನ್ನು ಅಳಿಸಲು ಆಗಲಿಲ್ಲ. ಫೋಲ್ಡರ್ ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+video_media	ವೀಡಿಯೊಗಳು
+no_videos	ಇನ್ನೂ ವೀಡಿಯೊಗಳಿಲ್ಲ
+choose_video_folder	ವೀಡಿಯೊ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+hardware_acceleration	ಹಾರ್ಡ್‌ವೇರ್ ವೇಗವರ್ಧನೆ
+hardware_acceleration_intro	ಲಭ್ಯತೆ ಸಾಧನ, ಆಡಿಯೊ ಔಟ್‌ಪುಟ್ ಮತ್ತು ಫಾರ್ಮ್ಯಾಟ್ ಅನ್ನು ಅವಲಂಬಿಸಿದೆ.
+accel_automatic	ಸ್ವಯಂಚಾಲಿತ
+accel_disabled	ನಿಷ್ಕ್ರಿಯ
+accel_decoding	ಡಿಕೋಡಿಂಗ್ ವೇಗವರ್ಧನೆ
+accel_full	ಪೂರ್ಣ ವೇಗವರ್ಧನೆ
+accel_adaptive	ಗರಿಷ್ಠ ಬ್ಯಾಟರಿ ಉಳಿತಾಯ
+accel_automatic_info	Android ಹೊಂದಾಣಿಕೆಯ ಮಾರ್ಗವನ್ನು ಆರಿಸುತ್ತದೆ.
+accel_disabled_info	ಹೆಚ್ಚುವರಿ ವೇಗವರ್ಧನೆಯನ್ನು ಕೇಳಲಾಗುವುದಿಲ್ಲ.
+accel_decoding_info	ಸಾಧ್ಯವಾದಾಗ ಹಾರ್ಡ್‌ವೇರ್ ಡಿಕೋಡಿಂಗ್‌ಗೆ ಆದ್ಯತೆ.
+accel_full_info	ಹಾರ್ಡ್‌ವೇರ್ ಬೆಂಬಲಿಸಿದರೆ ಆಡಿಯೊ offload ಗೆ ಆದ್ಯತೆ.
+accel_adaptive_info	ನಿರಂತರ ಕೆಲಸ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ: ಆಡಿಯೊ ಔಟ್‌ಪುಟ್ ಅನುಮತಿಸಿದಾಗ ಪ್ರೊಸೆಸರ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ಸುರಕ್ಷಿತ ಪರ್ಯಾಯ ಮಾರ್ಗ ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ.
+hardware_acceleration_note	ಡಿಕೋಡಿಂಗ್ ವೇಗವರ್ಧನೆ ಮತ್ತು ಆಡಿಯೊ offload ಒಂದೇ ಅಲ್ಲ. Android ಸಾಮಾನ್ಯ ಮಾರ್ಗಕ್ಕೆ ಮರಳಬಹುದು.
+settings_theme	ಥೀಮ್
+immersive_screen	ಪೂರ್ಣ ಪರದೆ
+immersive_screen_hint	ಇಡೀ ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಿಸ್ಟಮ್ ಬಾರ್‌ಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ: ಮುಖಪುಟ, ಲೈಬ್ರರಿ, ಪ್ಲೇಯರ್, ವೀಡಿಯೊ, ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು. Android ಸನ್ನೆಯಿಂದ ಅವನ್ನು ಸ್ವಲ್ಪ ಹೊತ್ತು ತೋರಿಸಬಹುದು.
+settings_language	ಭಾಷೆ
+settings_playback	ಪ್ಲೇಬ್ಯಾಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು
+video_settings	ವೀಡಿಯೊ
+video_settings_hint	ಅಡ್ಡ ವೀಡಿಯೊಗಳು ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ತೆರೆದು ವಿರೂಪವಿಲ್ಲದೆ ಅದನ್ನು ತುಂಬುತ್ತವೆ. ಕತ್ತರಿಸುವಿಕೆಯನ್ನು ಪ್ಲೇಯರ್ ನಿಯಂತ್ರಣಗಳಲ್ಲಿ ಬದಲಿಸಬಹುದು.
+video_controls	ವೀಡಿಯೊ ನಿಯಂತ್ರಣಗಳು
+video_controls_hint	ಮುನ್ನೋಟ ಮತ್ತು ವೀಡಿಯೊ ಪ್ಲೇಯರ್ ಕೆಳಗಿನ ಐಕಾನ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಕ್ರಮಗೊಳಿಸಿ.
+video_preview_empty	ವೀಡಿಯೊ ಮುನ್ನೋಟ
+video_preview_empty_hint	ಮೊದಲು ವೀಡಿಯೊ ಆಯ್ಕೆಮಾಡಿ. ಕೊನೆಯದಾಗಿ ಪ್ಲೇ ಮಾಡಿದ್ದನ್ನು Stone ಇಲ್ಲಿ ಉಳಿಸುತ್ತದೆ.
+move_up	ಮೇಲಕ್ಕೆ ಸರಿಸಿ
+move_down	ಕೆಳಕ್ಕೆ ಸರಿಸಿ
+video_scale_auto	ಸ್ವಯಂಚಾಲಿತ (ಅಡ್ಡವಾಗಿದ್ದರೆ ZOOM, ಲಂಬವಾಗಿದ್ದರೆ FIT)
+video_scale_fit	ಹೊಂದಿಸಿ (FIT, ಕತ್ತರಿಸದೆ)
+video_scale_zoom	ತುಂಬಿಸಿ (ZOOM, ಅನುಪಾತ ಉಳಿಸುತ್ತದೆ)
+video_scale_fill	ಹಿಗ್ಗಿಸಿ (FILL, ವಿರೂಪಗೊಳಿಸಬಹುದು)
+video_scale_toggle	ಕತ್ತರಿಸುವಿಕೆ ಬದಲಿಸಿ
+settings_search_hint	ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹುಡುಕಿ…
+settings_no_results	ಈ ಹುಡುಕಾಟಕ್ಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಲ್ಲ.
+settings_section_library	ಲೈಬ್ರರಿ
+settings_section_system	ಸಿಸ್ಟಮ್
+settings_section_appearance	ವೈಯಕ್ತೀಕರಣ
+settings_section_about	ಸಹಾಯ ಮತ್ತು Stone ಬಗ್ಗೆ
+playback_section_mode	ಮೋಡ್ ಮತ್ತು ಗುಣಮಟ್ಟ
+playback_section_behavior	ವರ್ತನೆ
+audio_mode	ಪ್ಲೇಬ್ಯಾಕ್ ಮೋಡ್
+system_diagnostics	ಸುಧಾರಿತ ಸಿಸ್ಟಮ್ ರೋಗನಿರ್ಣಯ
+system_diagnostics_hint	Stone ಸ್ಥಿತಿ, ಮೆಮೊರಿ, CPU, ಆಡಿಯೊ, ಬ್ಯಾಟರಿ ಮತ್ತು ತಾಪಮಾನ — ಬೇಕಾದಾಗ.
+diagnostics_system_status	ಸಿಸ್ಟಮ್ ಸ್ಥಿತಿ
+diagnostics_device	ಸಾಧನ
+diagnostics_device_model	ಮಾದರಿ
+diagnostics_api_level	API ಮಟ್ಟ
+audio_diagnostics_intro	ಈ ಪರದೆಯನ್ನು ತೆರೆದಾಗ ಮಾತ್ರ ಈ ಡೇಟಾ ಓದಲಾಗುತ್ತದೆ. Stone ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಯಾವುದನ್ನೂ ಗಮನಿಸುವುದಿಲ್ಲ.
+refresh_metrics	ಡೇಟಾ ರಿಫ್ರೆಶ್ ಮಾಡಿ
+device_ram_used	ಸಾಧನದಲ್ಲಿ ಬಳಸಿದ RAM
+ram_available	ಲಭ್ಯವಿರುವ RAM
+process_heap	Stone ಮೆಮೊರಿ
+battery_level	ಬ್ಯಾಟರಿ
+diagnostics_running	ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ…
+start_diagnostics	ರೋಗನಿರ್ಣಯ ಪ್ರಾರಂಭಿಸಿ
+diagnostics_summary	ಸಾರಾಂಶ
+device_memory	ಸಾಧನದ ಮೆಮೊರಿ
+diagnostics_audio	ಆಡಿಯೊ
+audio_ab_title	ಆಡಿಯೊ A/B ಪರೀಕ್ಷೆ (ರೋಗನಿರ್ಣಯಕ್ಕೆ ಮಾತ್ರ)
+audio_ab_hint	A ಪ್ರಸ್ತುತ ವರ್ತನೆ ಉಳಿಸುತ್ತದೆ. B Android ಅಥವಾ Stone ವಾಲ್ಯೂಮ್ ಬದಲಿಸದೆ LoudnessEnhancer ಅನ್ನು ಬಿಟ್ಟುಬಿಡುತ್ತದೆ.
+audio_ab_mode_a	ಮೋಡ್ A: ಪ್ರಸ್ತುತ ವರ್ತನೆ
+audio_ab_mode_b	ಮೋಡ್ B: LoudnessEnhancer ಇಲ್ಲದೆ
+audio_ab_mark_loud	ಹೆಚ್ಚಳ ಗುರುತಿಸಿ
+audio_ab_mark_normal	ಸಮಾನತೆ ಗುರುತಿಸಿ
+diagnostics_energy	ಶಕ್ತಿ
+diagnostics_advanced	ಸುಧಾರಿತ ರೋಗನಿರ್ಣಯ
+diagnostic_status	ಸ್ಥಿತಿ
+cpu_stone	Stone CPU
+cpu_threads	ಸಕ್ರಿಯ ಥ್ರೆಡ್‌ಗಳು
+pss_total	ಒಟ್ಟು PSS
+pss_native	ನೇಟಿವ್ PSS
+pss_dalvik	ನಿರ್ವಹಿತ PSS
+native_heap	ನೇಟಿವ್ heap
+audio_route	ಆಡಿಯೊ ಮಾರ್ಗ
+audio_errors	ಪ್ಲೇಬ್ಯಾಕ್ ದೋಷಗಳು
+audio_latency	ವಿಳಂಬ
+battery_temperature	ಬ್ಯಾಟರಿ ತಾಪಮಾನ
+charging_state	ಚಾರ್ಜಿಂಗ್
+charging	ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ
+not_charging	ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ
+thermal_status	ಉಷ್ಣ ಸ್ಥಿತಿ
+low_memory	ಮೆಮೊರಿ ಕಡಿಮೆ
+low_memory_threshold	ಕಡಿಮೆ ಮೆಮೊರಿ ಮಿತಿ
+session_samples	ಸೆಷನ್‌ನಲ್ಲಿ ಮಾದರಿಗಳು
+not_available	ಲಭ್ಯವಿಲ್ಲ
+stone_consumption	Stone ಬಳಕೆ
+stone_consumption_hint	Stone ಪ್ರಕ್ರಿಯೆಯ ಡೇಟಾ ಮಾತ್ರ; ಫೋನ್‌ನ ಒಟ್ಟು ಬಳಕೆ ಅಲ್ಲ.
+diagnostics_limitations	ನಿಜವಾದ ವಿಳಂಬ, mAh ನಲ್ಲಿ ನಿಖರ ಬಳಕೆ ಮತ್ತು ಸಾಧನದ ಕೆಲವು ಗುಣಲಕ್ಷಣಗಳು ಸಾರ್ವಜನಿಕ Android API ಮೂಲಕ ಲಭ್ಯವಿಲ್ಲ. ಅವನ್ನು ನಿಜವಾದ ಅಳತೆಗಳಾಗಿ ತೋರಿಸುವುದಿಲ್ಲ.
+export_diagnostics	JSON ವರದಿ ಹಂಚಿಕೊಳ್ಳಿ
+audio_mode_intro	ನೀವು ಸಂಗೀತವನ್ನು ಹೇಗೆ ಕೇಳಲು ಬಯಸುತ್ತೀರಿ ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
+audio_mode_battery	ಬ್ಯಾಟರಿ ಉಳಿತಾಯ
+audio_mode_balanced	ಸಮತೋಲಿತ
+audio_mode_hifi	ಸಿನಿಮಾ
+audio_mode_battery_info	ಬ್ಯಾಟರಿ ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯಲು, ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ CPU ಹೊರೆ ಕಡಿಮೆ ಮಾಡಿ ಆಡಿಯೊ ಪರಿಣಾಮಗಳನ್ನು ಆಫ್ ಮಾಡುತ್ತದೆ.
+audio_mode_balanced_info	ಬಳಕೆ, ಸ್ಥಿರತೆ ಮತ್ತು ಗುಣಮಟ್ಟದ ನಡುವೆ ಸಮತೋಲನ.
+audio_mode_hifi_info	ಸಾಧನ ಅನುಮತಿಸಿದರೆ ಗುಣಮಟ್ಟ ಮತ್ತು ಪೂರ್ಣ ವೇಗವರ್ಧನೆಗೆ ಆದ್ಯತೆ.
+quick_action_activated	%1$s ಆನ್ ಮಾಡಲಾಗಿದೆ
+about_stone	Stone ಬಗ್ಗೆ
+feedback_title	ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಸಲಹೆಗಳು
+feedback_report_bug	ದೋಷ ವರದಿ ಮಾಡಿ
+feedback_suggest_feature	ವೈಶಿಷ್ಟ್ಯ ಸೂಚಿಸಿ
+feedback_send_opinion	ಅಭಿಪ್ರಾಯ ಕಳುಹಿಸಿ
+feedback_category	ವರ್ಗ
+feedback_add_attachment	ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಸೇರಿಸಿ
+feedback_remove_attachment	ಲಗತ್ತು ತೆಗೆದುಹಾಕಿ
+feedback_include_technical	ಆವೃತ್ತಿ, Android ಮತ್ತು ಪ್ರಸ್ತುತ ಪರದೆ ಸೇರಿಸಿ (ಐಚ್ಛಿಕ)
+feedback_review_before_share	ಯಾವುದೂ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಯಾವ ಆ್ಯಪ್‌ನಿಂದ ಕಳುಹಿಸಬೇಕೆಂದು ನೀವೇ ಆರಿಸುತ್ತೀರಿ.
+feedback_share_title	Stone ವರದಿ ಹಂಚಿಕೊಳ್ಳಿ
+feedback_subject	Stone ವರದಿ
+feedback_no_share_app	ವರದಿ ಹಂಚಿಕೊಳ್ಳಲು ಯಾವುದೇ ಆ್ಯಪ್ ಇಲ್ಲ.
+feedback_type_line	ಪ್ರಕಾರ: %1$s
+feedback_category_line	ವರ್ಗ: %1$s
+feedback_technical_header	ಅನುಮತಿಸಿದ ತಾಂತ್ರಿಕ ಡೇಟಾ
+feedback_app_version	Stone ಆವೃತ್ತಿ: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	ಪರದೆ: %1$s
+feedback_shake_title	ವರದಿ ಮಾಡಲು ಅಲುಗಾಡಿಸಿ
+feedback_shake_hint	ನೀವು ಫೋನನ್ನು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಅಲುಗಾಡಿಸಿದಾಗ ಫಾರ್ಮ್ ತೆರೆಯುತ್ತದೆ.
+feedback_lyrics	ಹಾಡಿನ ಸಾಹಿತ್ಯ
+feedback_ads	ಜಾಹೀರಾತುಗಳು
+feedback_missing_file	ಫೈಲ್ ಸಿಗಲಿಲ್ಲ
+feedback_unplayable	ಫೈಲ್ ಪ್ಲೇ ಆಗುತ್ತಿಲ್ಲ
+feedback_stops	ಸಂಗೀತ ನಿಲ್ಲುತ್ತದೆ
+feedback_slow	ಆ್ಯಪ್ ನಿಧಾನವಾಗಿದೆ
+feedback_other	ಇತರೆ
+feedback_details	ವಿವರಗಳು *
+feedback_details_hint	ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ, ಆಲೋಚನೆ ಅಥವಾ ಸಮಸ್ಯೆಯನ್ನು ವಿವರಿಸಿ…
+feedback_attachments	ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅಥವಾ ವೀಡಿಯೊ (ಐಚ್ಛಿಕ)
+music_reminders	ಸಂಗೀತ ಜ್ಞಾಪನೆಗಳು
+version_label	ಆವೃತ್ತಿ %1$s
+rate_stone	ನಮಗೆ ರೇಟಿಂಗ್ ನೀಡಿ
+privacy_policy	ಗೌಪ್ಯತಾ ನೀತಿ
+terms_service	ಸೇವಾ ನಿಯಮಗಳು
+open_source_licenses	ಓಪನ್ ಸೋರ್ಸ್ ಪರವಾನಗಿಗಳು
+theme_dark	ಗ್ರಾಫೈಟ್
+theme_gray	ಬೂದು
+theme_midnight	ಮಧ್ಯರಾತ್ರಿ
+theme_amoled	AMOLED ಕಪ್ಪು
+theme_light	ತಿಳಿ
+play_with_others	ಇತರ ಆ್ಯಪ್‌ಗಳೊಂದಿಗೆ ಪ್ಲೇ ಮಾಡಿ
+play_with_others_hint	Stone ಧ್ವನಿಯನ್ನು ಇತರ ಆ್ಯಪ್‌ಗಳೊಂದಿಗೆ ಬೆರೆಯಲು ಬಿಡುತ್ತದೆ.
+gapless	ಅಂತರವಿಲ್ಲದ ಪ್ಲೇಬ್ಯಾಕ್
+gapless_hint	ಹಾಡುಗಳನ್ನು ನಡುವೆ ಮೌನವಿಲ್ಲದೆ ಜೋಡಿಸುತ್ತದೆ ಮತ್ತು ಪ್ರತಿ ಫೈಲ್‌ನ ಆರಂಭ ಮತ್ತು ಅಂತ್ಯದ ದಾಖಲಾದ ಮೌನವನ್ನು ಬಿಟ್ಟುಬಿಡುತ್ತದೆ.
+crossfade	ಮೃದು ಪರಿವರ್ತನೆ
+crossfade_hint	ಮುಂದಿನ ಹಾಡು ಆರಂಭವಾಗುವಾಗ ಪ್ರತಿ ಹಾಡಿನ ಕೊನೆಯಲ್ಲಿ ವಾಲ್ಯೂಮ್ ಇಳಿಸುತ್ತದೆ.
+notify_new_files	ಹೊಸ ಫೈಲ್‌ಗಳ ಅಧಿಸೂಚನೆಗಳು
+audio_output_intro	Android ಈಗ ಯಾವ ಔಟ್‌ಪುಟ್ ಬಳಸುತ್ತಿದೆ ಎಂದು ನೋಡಿ. ಸುಧಾರಿತ ಆಯ್ಕೆ ಸಿಸ್ಟಮ್ ಮತ್ತು ಸಂಪರ್ಕಿತ ಸಾಧನಗಳನ್ನು ಅವಲಂಬಿಸಿದೆ.
+audio_output_current	ಪ್ರಸ್ತುತ ಔಟ್‌ಪುಟ್
+audio_output_open_settings	ಸಿಸ್ಟಮ್ ಆಡಿಯೊ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ
+restore_defaults	ಡೀಫಾಲ್ಟ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ
+playlist_cover_title	ಪ್ಲೇಲಿಸ್ಟ್ ಕವರ್
+playlist_cover_message	ನಿಮ್ಮ ಕವರ್ ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಸ್ವಯಂಚಾಲಿತ ಕವರ್‌ಗಳ ಮೊಸಾಯಿಕ್‌ಗೆ ಮರಳಿ.
+choose_cover	ಕವರ್ ಆಯ್ಕೆಮಾಡಿ
+restore_automatic_cover	ಸ್ವಯಂಚಾಲಿತವನ್ನು ಮರುಸ್ಥಾಪಿಸಿ
+playing	ಪ್ಲೇ ಆಗುತ್ತಿದೆ
+empty_playlist	ಖಾಲಿ ಪ್ಲೇಲಿಸ್ಟ್
+video_metadata_description	ವಿವರಣೆ ಅಥವಾ ಟಿಪ್ಪಣಿ
+video_metadata_author	ಲೇಖಕ ಅಥವಾ ರಚನೆಕಾರ
+video_metadata_date	ದಿನಾಂಕ
+video_metadata_genre	ಪ್ರಕಾರ
+video_metadata_frame	ಪ್ರಸ್ತುತ ಫ್ರೇಮ್ ಬಳಸಿ
+video_metadata_internal_status	.mmpt5 ವೀಡಿಯೊಗಳಲ್ಲಿ ಬದಲಾವಣೆಗಳು ಫೈಲ್ ಮರುಬರೆಯದೆ Stone ನಲ್ಲಿ ಉಳಿಯುತ್ತವೆ.
+video_metadata_saved_native	ಮೆಟಾಡೇಟಾ ಫೈಲ್‌ಗೆ ಬರೆಯಲಾಗಿದೆ ಮತ್ತು Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.
+video_metadata_saved_internal	ಮೆಟಾಡೇಟಾ Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ; ಮೂಲ ಫೈಲ್ ಬದಲಾಗಿಲ್ಲ.
+video_metadata_native_failed	ಫೈಲ್ ಬದಲಿಸಲು ಆಗಲಿಲ್ಲ. ಬದಲಾವಣೆಗಳು Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.
+video_metadata_keywords	ಟ್ಯಾಗ್‌ಗಳು (ಕೀವರ್ಡ್‌ಗಳು)
+video_metadata_keywords_hint	ಸಂಗೀತ ಕಛೇರಿ, ಲೈವ್, 2024
+video_metadata_date_hint	2024 ಅಥವಾ 2024-05-31
+video_metadata_remove_cover	ಥಂಬ್‌ನೇಲ್ ತೆಗೆದುಹಾಕಿ
+video_metadata_image_failed	ಚಿತ್ರವನ್ನು ಉಳಿಸಲು ಆಗಲಿಲ್ಲ
+video_metadata_save_failed	ಮೆಟಾಡೇಟಾ ಉಳಿಸಲು ಆಗಲಿಲ್ಲ
+device_scan	ಇಡೀ ಸಾಧನವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ
+device_scan_subtitle	ನಿಮ್ಮ .mmpt2 ಮತ್ತು .mmpt5 ಫೈಲ್‌ಗಳನ್ನು Android ಸೂಚಿಯಲ್ಲಿ ಹುಡುಕುತ್ತದೆ. ಕಾಣದಿದ್ದರೆ ಅವುಗಳ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ.
+device_scan_hint	Stone Android ಮೀಡಿಯಾ ಸೂಚಿ ಬಳಸುತ್ತದೆ: ವೇಗವಾಗಿದೆ ಮತ್ತು ಪ್ರತಿ ಫೈಲ್ ತೆರೆಯುವುದಿಲ್ಲ. ಕೈಯಾರೆ ಆಯ್ಕೆಮಾಡಿದ ಫೋಲ್ಡರ್‌ಗಳೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.
+auto_rescan	ಸ್ವಯಂಚಾಲಿತ ಸ್ಕ್ಯಾನ್
+auto_rescan_subtitle	Stone ತೆರೆದಾಗ ಲೈಬ್ರರಿ ನವೀಕರಿಸುತ್ತದೆ (ಗರಿಷ್ಠ ಪ್ರತಿ 15 ನಿಮಿಷಕ್ಕೆ ಒಮ್ಮೆ).
+device_scan_granted	ಪ್ರವೇಶ ನೀಡಲಾಗಿದೆ: ಇಡೀ ಸಾಧನ ಸ್ಕ್ಯಾನ್ ಆಗುತ್ತಿದೆ.
+device_scan_missing	ಸಂಗೀತ ಮತ್ತು ವೀಡಿಯೊ ಅನುಮತಿ ಇಲ್ಲ.
+device_scan_grant	ಪ್ರವೇಶ ನೀಡಿ
+device_scan_open_settings	ಆ್ಯಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ
+tags_saved_in_file	ಟ್ಯಾಗ್‌ಗಳನ್ನು ಮೂಲ ಫೈಲ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.
+tags_format_unsupported	ಟ್ಯಾಗ್‌ಗಳನ್ನು .mmpt2 ಫೈಲ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ಸಂಪಾದಿಸಬಹುದು. ಮೊದಲು ಈ ಫೈಲ್ ಅನ್ನು ಪರಿವರ್ತಿಸಿ.
+audio_mode_sleepy	ನಿದ್ರೆ
+audio_mode_sleepy_info	ಹಾಸಿಗೆಯಲ್ಲಿ ತೊಂದರೆಯಿಲ್ಲದೆ ಕೇಳಲು: ಗರಿಷ್ಠ ವಾಲ್ಯೂಮ್ 10 % ನಲ್ಲಿ ಇರುತ್ತದೆ ಮತ್ತು ತುಂಬಾ ಕಡಿಮೆ ಮಟ್ಟಗಳು ಮೃದುವಾಗಿ ಕೇಳಿಸುತ್ತವೆ. ಬ್ಯಾಟರಿ ಉಳಿಸುತ್ತದೆ.
+audio_mode_sports	ಕ್ರೀಡೆ
+audio_mode_sports_info	ಚಲಿಸುವಾಗ ಗಮನ: ಉತ್ತಮ ಗುಣಮಟ್ಟ ಮತ್ತು ಸ್ಥಿರ ಪ್ಲೇಬ್ಯಾಕ್. ಶಬ್ದ ರದ್ದತಿಗೆ ಸಿದ್ಧ.
+anc_coming_soon	ಶಬ್ದ ರದ್ದತಿ ವೈರ್ಡ್ ಹೆಡ್‌ಫೋನ್‌ಗಳೊಂದಿಗೆ ಬರುತ್ತದೆ. ಇನ್ನೂ ಲಭ್ಯವಿಲ್ಲ.
+anc	ಶಬ್ದ ರದ್ದತಿ (ANC)
+folder_count#one	%1$d ಫೋಲ್ಡರ್
+folder_count#other	%1$d ಫೋಲ್ಡರ್‌ಗಳು
+video_rotate	ಪರದೆ ತಿರುಗಿಸಿ
+video_rewind_10	10 ಸೆ ಹಿಂದೆ
+video_forward_10	10 ಸೆ ಮುಂದೆ
+video_mute	ಮ್ಯೂಟ್ ಮಾಡಿ
+play_mode	ಪ್ಲೇಬ್ಯಾಕ್ ಮೋಡ್
+information	ಮಾಹಿತಿ
+video_scale_short_auto	ಸ್ವಯಂ
+video_scale_short_fit	ಮೂಲ
+video_scale_short_zoom	ತುಂಬಿಸಿ
+video_scale_short_fill	ಹಿಗ್ಗಿಸಿ
+repeat_off	ಪುನರಾವರ್ತನೆ ಆಫ್
+hold_speed_banner	ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ
+selection_add_to	ಇದಕ್ಕೆ ಸೇರಿಸಿ…
+selection_play_next	ಮುಂದೆ ಪ್ಲೇ ಮಾಡಿ
+selection_no_playlists	ಇನ್ನೂ ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳಿಲ್ಲ. ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಒಂದನ್ನು ರಚಿಸಿ.
+close	ಮುಚ್ಚಿ
+tags_edit_title	ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸಂಪಾದಿಸಿ
+video_edit_title	ವೀಡಿಯೊ ಡೇಟಾ ಸಂಪಾದಿಸಿ
+tags_suggestion	ಸೂಚಿಸಿದ ಹಾಡಿನ ಡೇಟಾ
+tags_suggestion_name	ಹೆಸರು: %1$s
+tags_suggestion_artist	ಕಲಾವಿದ: %1$s
+tags_replace	ಬದಲಾಯಿಸಿ
+tags_name	ಹೆಸರು
+tags_artist_hint	ಕಲಾವಿದರ ಹೆಸರು ಬರೆಯಿರಿ
+tags_change	ಬದಲಿಸಿ
+tags_path	ಫೈಲ್ ಮಾರ್ಗ
+tags_duration	ಅವಧಿ
+tags_size	ಗಾತ್ರ
+video_more_details	ಹೆಚ್ಚಿನ ವಿವರಗಳು
+color_gold	ಚಿನ್ನ
+color_blue	ನೀಲಿ
+color_white	ಬಿಳಿ
+color_coffee	ಕಾಫಿ
+color_green	ಹಸಿರು
+color_red	ಕೆಂಪು
+color_purple	ನೇರಳೆ
+color_pink	ಗುಲಾಬಿ
+color_soft	ಮೃದು ಬೂದು
+color_accent	ಆಕ್ಸೆಂಟ್ ಬಣ್ಣದಂತೆ
+theme_coffee	ಕಾಫಿ
+theme_golden	ಗಾಢ ಚಿನ್ನ
+custom_intro	ಬಣ್ಣಗಳು, ಗಾತ್ರಗಳು, ಚಿತ್ರಗಳು ಮತ್ತು Stone ಹೆಸರನ್ನು ಬದಲಿಸಿ. ಬದಲಾವಣೆಗಳು ತಕ್ಷಣ ಕಾಣುತ್ತವೆ.
+custom_accent	ಆಕ್ಸೆಂಟ್ ಬಣ್ಣ (ರೇಖೆಗಳು, ಆಯ್ಕೆ, ಸಕ್ರಿಯ ಐಕಾನ್‌ಗಳು)
+custom_text_color	ಪಠ್ಯದ ಬಣ್ಣ
+custom_icon_color	ಐಕಾನ್ ಬಣ್ಣ
+custom_font_size	ಫಾಂಟ್ ಗಾತ್ರ
+custom_icon_size	ಐಕಾನ್ ಗಾತ್ರ
+custom_background	ಹಿನ್ನೆಲೆ ಚಿತ್ರ
+custom_avatar	ನಿಮ್ಮ ಫೋಟೋ (Stone ನಲ್ಲಿ ಮಾತ್ರ)
+custom_pick_image	ಗ್ಯಾಲರಿಯಿಂದ ಆಯ್ಕೆಮಾಡಿ
+custom_remove_image	ತೆಗೆದುಹಾಕಿ
+custom_app_name	ಆ್ಯಪ್ ಹೆಸರು
+custom_app_name_hint	Stone ನಲ್ಲಿ ಮತ್ತು ಶಾರ್ಟ್‌ಕಟ್‌ನಲ್ಲಿ ಕಾಣುತ್ತದೆ.
+custom_shortcut	ಈ ಹೆಸರು ಮತ್ತು ಚಿತ್ರದೊಂದಿಗೆ ಶಾರ್ಟ್‌ಕಟ್ ರಚಿಸಿ
+custom_shortcut_hint	ಆ್ಯಪ್ ಪಟ್ಟಿಯಲ್ಲಿ ಆ್ಯಪ್ ತನ್ನ ಐಕಾನ್ ಅಥವಾ ಹೆಸರನ್ನು ಬದಲಿಸಲು Android ಬಿಡುವುದಿಲ್ಲ; ಶಾರ್ಟ್‌ಕಟ್ ಮುಖಪುಟ ಪರದೆಯಲ್ಲಿ ನೀವು ಆರಿಸಿದ ಚಿತ್ರ ಮತ್ತು ಹೆಸರಿನೊಂದಿಗೆ ಕಾಣುತ್ತದೆ.
+custom_shortcut_unsupported	ನಿಮ್ಮ ಲಾಂಚರ್ ಪಿನ್ ಮಾಡಿದ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ.
+custom_reset	ವೈಯಕ್ತೀಕರಣ ಮರುಹೊಂದಿಸಿ
+audio_mode_custom	ಕಸ್ಟಮ್
+audio_mode_custom_info	ನಿಮ್ಮ ಗರಿಷ್ಠ ವಾಲ್ಯೂಮ್ ಮತ್ತು ಹೆಚ್ಚಳ (ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಆಡಿಯೊ ಮಟ್ಟಗಳು).
+audio_levels_title	ಆಡಿಯೊ ಮಟ್ಟಗಳು
+audio_levels_intro	ಪ್ರತಿ ಮೋಡ್‌ಗೆ ಗರಿಷ್ಠ ವಾಲ್ಯೂಮ್ ಮತ್ತು ಹೆಚ್ಚಳವನ್ನು ಹೊಂದಿಸಿ. ಹೆಚ್ಚಳ Android ವಾಲ್ಯೂಮ್ ಮೇಲೆ ಧ್ವನಿಯನ್ನು ಕಡಿಮೆ ಅಥವಾ ಹೆಚ್ಚು ಮಾಡುತ್ತದೆ.
+audio_levels_battery	ಬ್ಯಾಟರಿ ಉಳಿತಾಯ ಯಾವಾಗಲೂ Android ನ 100 % ಅನ್ನು ಪರಿಣಾಮಗಳಿಲ್ಲದೆ ಬಳಸುತ್ತದೆ.
+audio_levels_reset	ಮಟ್ಟಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ
+layout_compact_action	ಸಂಕ್ಷಿಪ್ತ ಪಟ್ಟಿಯಾಗಿ ತೋರಿಸಿ
+theme_ocean	ಸಾಗರ
+theme_forest	ಕಾಡು
+theme_wine	ವೈನ್
+theme_violet	ಬದನೆ ಬಣ್ಣ
+theme_slate	ಸ್ಲೇಟ್
+api_copied	ನಕಲಿಸಲಾಗಿದೆ
+api_confirm_title	ಏಜೆಂಟ್ ಬದಲಾವಣೆ ಮಾಡಲು ಬಯಸುತ್ತದೆ
+api_confirm_allow	ಅನುಮತಿಸಿ
+api_confirm_deny	ನಿರಾಕರಿಸಿ
+color_orange	ಕಿತ್ತಳೆ
+color_teal	ನೀಲಿ-ಹಸಿರು
+color_custom	ನನ್ನದು
+custom_hue	ವರ್ಣ
+custom_saturation	ಸಾಂದ್ರತೆ
+custom_brightness	ಪ್ರಕಾಶ
+custom_color_hint	ಸ್ಲೈಡರ್‌ಗಳನ್ನು ಸರಿಸಿ ಅಥವಾ #3FA7FF ನಂತಹ ಬಣ್ಣ ಬರೆಯಿರಿ.
+custom_launcher_icon	ಮ್ಯಾಸ್ಕಾಟ್ ಮತ್ತು ಮುಖಪುಟ ಪರದೆ ಐಕಾನ್
+custom_launcher_icon_hint	ಆರಿಸಿದ ಮ್ಯಾಸ್ಕಾಟ್ Stone ನಲ್ಲಿ ಮತ್ತು ಮುಖಪುಟ ಪರದೆ ಐಕಾನ್ ಆಗಿ ಕಾಣುತ್ತದೆ. ಕೆಲವು ಲಾಂಚರ್‌ಗಳು ರಿಫ್ರೆಶ್ ಆಗಲು ಕೆಲವು ಸೆಕೆಂಡುಗಳು ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ.
+sleep_timer_remaining	%1$s ಉಳಿದಿದೆ · %2$s ವರೆಗೆ
+sleep_add_minutes	+%1$d ನಿ
+sleep_fade_out	ಕೊನೆಯಲ್ಲಿ ನಿಧಾನವಾಗಿ ಇಳಿಸಿ
+sleep_fade_out_hint	ಕೊನೆಯ ನಿಮಿಷದಲ್ಲಿ ವಾಲ್ಯೂಮ್ ಕ್ರಮೇಣ ಕರಗುತ್ತದೆ.
+sleep_end_of_track	ಈ ಹಾಡಿನ ಕೊನೆಯಲ್ಲಿ
+crossfade_seconds	%1$d ಸೆ
+mascot_penguin	ಪೆಂಗ್ವಿನ್
+mascot_panda	ಪಾಂಡಾ
+mascot_koala	ಕೋಆಲಾ
+mascot_otter	ನೀರುನಾಯಿ
+feedback_header_hint	ನಿಮ್ಮ ಸಲಹೆ, ಆಲೋಚನೆ ಅಥವಾ ಸಮಸ್ಯೆಯನ್ನು ತಿಳಿಸಿ ಮತ್ತು ಆ್ಯಪ್ ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡಿ.
+feedback_send_report	ವರದಿ ಕಳುಹಿಸಿ
+feedback_send_suggestion	ಸಲಹೆ ಕಳುಹಿಸಿ
+onboarding_choose_language	ನಿಮ್ಮ ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ
+onboarding_start	ಪ್ರಾರಂಭಿಸಿ
+onboarding_permission_title	ನಿಮ್ಮ ಸಂಗೀತ ಮತ್ತು ವೀಡಿಯೊಗಳನ್ನು ಪ್ಲೇ ಮಾಡಲು
+onboarding_permission_hint	ಈ ಫೋನ್‌ನಲ್ಲಿರುವ ನಿಮ್ಮ ಸಂಗೀತ ಮತ್ತು ವೀಡಿಯೊಗಳಿಗೆ Stone ಗೆ ಪ್ರವೇಶ ನೀಡಿ. ಅನುಮತಿಸಿದ ಕೂಡಲೇ ಹುಡುಕಾಟ ಆರಂಭವಾಗುತ್ತದೆ, ಒಳಗೆ ಬಂದಾಗ ಎಲ್ಲವೂ ಸಿದ್ಧವಿರುತ್ತದೆ.
+lyrics_auto_title	ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹುಡುಕಿ
+lyrics_auto_searching	lrclib.net ನಲ್ಲಿ ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+lyrics_auto_none	ಈ ಹಾಡು ಸಿಗಲಿಲ್ಲ. ವೆಬ್‌ನಲ್ಲಿ ಪ್ರಯತ್ನಿಸಿ.
+lyrics_auto_offline	lrclib.net ಜೊತೆ ಸಂಪರ್ಕವಿಲ್ಲ. ವೆಬ್‌ನಲ್ಲಿ ಪ್ರಯತ್ನಿಸಿ.
+lyrics_auto_web	ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಿ
+lyrics_auto_synced	ಸಿಂಕ್ ಆದವು
+lyrics_auto_plain	ಪಠ್ಯ
+lyrics_auto_match	ಹೊಂದಾಣಿಕೆ: %1$d %%
+lyrics_browser_select_hint	ನಕಲಿಸಿ ಒತ್ತಿ: Stone ಸಾಹಿತ್ಯ ಹುಡುಕಿ ಸಂಪಾದಕಕ್ಕೆ ತರುತ್ತದೆ. ಸಿಗದಿದ್ದರೆ ಪುಟದಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿ.
+custom_background_wallpaper	ಹಿನ್ನೆಲೆ
+custom_background_focus	ಫೋಕಸ್
+custom_background_opacity	ಅಪಾರದರ್ಶಕತೆ: %1$d %%
+custom_background_hint	ಹೆಚ್ಚು ಅಪಾರದರ್ಶಕತೆಯಿಂದ ಚಿತ್ರ ಚೆನ್ನಾಗಿ ಕಾಣುತ್ತದೆ ಆದರೆ ಪಠ್ಯ ಓದುವುದು ಕಷ್ಟವಾಗುತ್ತದೆ. ಫೋಕಸ್ ಮಧ್ಯಭಾಗವನ್ನು ಬೆಳಗಿಸಿ ಅಂಚುಗಳನ್ನು ಗಾಢಗೊಳಿಸುತ್ತದೆ.
+lyrics_browser_failed	ಪುಟ ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಮೇಲೆ ಬೇರೆ ಮೂಲ ಆಯ್ಕೆಮಾಡಿ.
+new_files_split	ಹಾಡುಗಳು: %1$d · ವೀಡಿಯೊಗಳು: %2$d
+notify_new_files_hint	ಸ್ಕ್ಯಾನ್‌ನಲ್ಲಿ ಹೊಸ ಹಾಡುಗಳು ಅಥವಾ ವೀಡಿಯೊಗಳು ಸಿಕ್ಕಾಗ ತಿಳಿಸುತ್ತದೆ.
+new_files_title#one	Stone ನಲ್ಲಿ %1$d ಹೊಸ ಫೈಲ್
+new_files_title#other	Stone ನಲ್ಲಿ %1$d ಹೊಸ ಫೈಲ್‌ಗಳು
+play_mode_all	ಎಲ್ಲವನ್ನೂ ಪುನರಾವರ್ತಿಸಿ
+play_mode_one	ಒಂದು ಹಾಡನ್ನು ಪುನರಾವರ್ತಿಸಿ
+play_mode_shuffle	ಎಲ್ಲವನ್ನೂ ಷಫಲ್ ಮಾಡಿ ಪ್ಲೇ ಮಾಡಿ
+playlist_no_songs_yet	ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ
+artwork_shape	ಕವರ್ ಆಕಾರ
+artwork_round	ದುಂಡಗಿನ ಆಕಾರ
+artwork_square	ಚೌಕಾಕಾರ
+artwork_fullscreen	ಪೂರ್ಣ ಪರದೆ
+artwork_fullscreen_hint	ಕವರ್ ನಿಯಂತ್ರಣಗಳ ಹಿಂದೆ ಇಡೀ ಪ್ಲೇಯರ್ ತುಂಬುತ್ತದೆ
+genres	ಪ್ರಕಾರಗಳು
+genre_unknown	ಪ್ರಕಾರವಿಲ್ಲ
+genre_count#one	%1$d ಪ್ರಕಾರ
+genre_count#other	%1$d ಪ್ರಕಾರಗಳು
+custom_font_style	ಫಾಂಟ್ ಶೈಲಿ
+custom_font_roman	ಸಾಮಾನ್ಯ
+custom_font_italic	ಓರೆ
+widget_idle	Stone ತೆರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ
+widget_description	ಮುಖಪುಟ ಪರದೆಯಿಂದ ನಿಮ್ಮ ಸಂಗೀತ ನಿಯಂತ್ರಿಸಿ
+recommendations_title	ನಿಮಗಾಗಿ ಶಿಫಾರಸುಗಳು
+recommendations_empty	ಶಿಫಾರಸುಗಳಿಗಾಗಿ ಇನ್ನಷ್ಟು ಸಂಗೀತ ಸೇರಿಸಿ.
+lyrics_follow	ಹಾಡಿನೊಂದಿಗೆ ಅನುಸರಿಸಿ
+lyrics_file_saved	ಸಾಹಿತ್ಯ ಫೈಲ್‌ನಲ್ಲೂ ಉಳಿಸಲಾಗಿದೆ: ಹಾಡು ಕಳುಹಿಸಿದಾಗ ಜೊತೆಗೆ ಹೋಗುತ್ತದೆ.
+lyrics_file_failed	ಸಾಹಿತ್ಯ Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ ಆದರೆ ಫೈಲ್‌ನಲ್ಲಿ ಅಲ್ಲ: %1$s
+lyrics_file_unsupported	ಸಾಹಿತ್ಯ Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ. .mmpt2 ಫೈಲ್‌ಗಳು ಮಾತ್ರ ಸಾಹಿತ್ಯವನ್ನು ಒಳಗೆ ಇಟ್ಟುಕೊಳ್ಳಬಲ್ಲವು.
+settings_section_audio	ಆಡಿಯೊ
+settings_section_video	ವೀಡಿಯೊ
+settings_section_notifications	ಅಧಿಸೂಚನೆಗಳು
+personalization_title	ಥೀಮ್ ಮತ್ತು ವೈಯಕ್ತೀಕರಣ
+notify_songs	ಹೊಸ ಹಾಡುಗಳು
+notify_videos	ಹೊಸ ವೀಡಿಯೊಗಳು
+notify_when	ಯಾವಾಗ ತಿಳಿಸಬೇಕು
+notify_instant	ತಕ್ಷಣ
+notify_scheduled	ನಿಗದಿತ ದೈನಂದಿನ ಸಾರಾಂಶದಲ್ಲಿ
+notify_time	ಸಾರಾಂಶದ ಸಮಯ
+reminder_time	ಜ್ಞಾಪನೆಯ ಸಮಯ
+music_reminders_hint	ನೀವು ಆರಿಸಿದ ಸಮಯದಲ್ಲಿ ಸಂಗೀತ ಕೇಳಲು ದೈನಂದಿನ ಆಹ್ವಾನ.
+reminder_title	ನಿಮ್ಮ ಸಂಗೀತದ ಸಮಯ
+reminder_text	Stone ತೆರೆದು ಕೇಳುವುದನ್ನು ಮುಂದುವರಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ.
+notify_inexact	ಬ್ಯಾಟರಿ ಉಳಿಸಲು Android ನಿಗದಿತ ಅಧಿಸೂಚನೆಗಳನ್ನು ಕೆಲವು ನಿಮಿಷ ಮೊದಲು ಅಥವಾ ತಡವಾಗಿ ತೋರಿಸಬಹುದು.
+settings_output_and_alerts	ಆಡಿಯೊ ಔಟ್‌ಪುಟ್
+audio_levels_pick	ಮೋಡ್ ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ವಾಲ್ಯೂಮ್ ಹೊಂದಿಸಿ.
+audio_levels_sleepy_hint	ಮೃದು ವಾಲ್ಯೂಮ್
+audio_levels_balanced_hint	ದೈನಂದಿನ
+audio_levels_hifi_hint	ಹೆಚ್ಚು ಶಕ್ತಿ
+audio_levels_custom_hint	ನಿಮ್ಮ ರೀತಿಯಲ್ಲಿ
+audio_levels_active	ಸಕ್ರಿಯ
+audio_levels_independent	ಈ ಮೋಡ್‌ಗೆ ಪ್ರತ್ಯೇಕ ಸೆಟ್ಟಿಂಗ್‌ಗಳು
+audio_levels_max	ಗರಿಷ್ಠ ವಾಲ್ಯೂಮ್
+audio_levels_gain	ಹೆಚ್ಚಳ
+audio_levels_saved	ಬದಲಾವಣೆಗಳು ಈ ಮೋಡ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ.
+tags_auto_title	ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತುಂಬಿಸಿ
+tags_auto_searching	ಹಾಡು ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+tags_auto_none	ಈ ಹಾಡು ಸಿಗಲಿಲ್ಲ.
+tags_auto_offline	ಕ್ಯಾಟಲಾಗ್ ಜೊತೆ ಸಂಪರ್ಕವಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.
+video_unlock	ಅನ್‌ಲಾಕ್ ಮಾಡಿ
+video_lock	ಪರದೆ ಲಾಕ್ ಮಾಡಿ
+video_size	ಗಾತ್ರ
+video_background_play	ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಪ್ಲೇ ಮಾಡಿ
+video_night_mode	ರಾತ್ರಿ ಮೋಡ್
+video_brightness	ಪ್ರಕಾಶ
+video_volume	ವಾಲ್ಯೂಮ್
+video_properties	ಗುಣಲಕ್ಷಣಗಳು
+video_duration	ಅವಧಿ
+video_resolution	ರೆಸಲ್ಯೂಶನ್
+video_file_size	ಫೈಲ್ ಗಾತ್ರ
+video_modified	ಮಾರ್ಪಡಿಸಲಾಗಿದೆ
+crash_last_title	ಕೊನೆಯ ಅನಿರೀಕ್ಷಿತ ಮುಚ್ಚುವಿಕೆ
+crash_last_hint	ನಾವು ಸರಿಪಡಿಸಲು ನಕಲಿಸಿ ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಿ. ಈ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ.
+crash_copy	ನಕಲಿಸಿ
+hub_link_permission	Gateway Hub ಜೊತೆ ಸಂಪರ್ಕ
+act_permission	ಕುಟುಂಬದ ಆ್ಯಪ್‌ಗಳ ನಡುವೆ ಆಜ್ಞೆಗಳು
+quick_tools	ತ್ವರಿತ ಉಪಕರಣಗಳು
+mode_on	ಆನ್
+mode_off	ಆಫ್
+look_tab_appearance	ನೋಟ
+look_tab_player	ಪ್ಲೇಯರ್
+look_tab_identity	ಗುರುತು
+artwork_spin	ಪ್ಲೇ ಆಗುವಾಗ ತಿರುಗಿಸಿ
+look_preview	ಮುನ್ನೋಟ
+look_preview_song	ಮಾದರಿ ಹಾಡು
+genre_sort_name	ಹೆಸರು (A–Z)
+genre_sort_name_reverse	ಹೆಸರು (Z–A)
+genre_sort_most	ಹೆಚ್ಚು ಹಾಡುಗಳಿರುವವು ಮೊದಲು
+genre_sort_least	ಕಡಿಮೆ ಹಾಡುಗಳಿರುವವು ಮೊದಲು
+hub_ipc_title	Gateway Hub ಜೊತೆ IPC ಸಂಪರ್ಕ
+hub_ipc_intro	Stone ಪೋರ್ಟ್‌ಗಳನ್ನು ತೆರೆಯುವುದಿಲ್ಲ ಮತ್ತು ಸಾರ್ವಜನಿಕ ವಿಳಾಸವಿಲ್ಲ: ಅದರ ಉಪಕರಣಗಳು Android ನ ನೇಟಿವ್ IPC ಮೂಲಕ Arka (Gateway Hub) ಗೆ ಮಾತ್ರ ಲಭ್ಯ. ಧ್ವನಿ, ಚಾಟ್ ಅಥವಾ ನಿಮ್ಮ ಬಾಹ್ಯ ಸೇತುವೆ ಮೂಲಕ ಏನು ಬಳಸಬೇಕೆಂದು Arka ನಿರ್ಧರಿಸುತ್ತದೆ.
+hub_ipc_on	Arka Stone ನ ಉಪಕರಣಗಳನ್ನು ಬಳಸಬಹುದು
+hub_ipc_off	Stone ಹೊರಗೆ ಯಾರೂ ಅದರ ಉಪಕರಣಗಳನ್ನು ಬಳಸಲಾಗದು
+hub_ipc_secure	ಸಹಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ · ದೃಢೀಕೃತ IPC ಚಾನೆಲ್
+hub_ipc_secure_hint	ನಿಮ್ಮ ಸಹಿಯಿರುವ ಅಧಿಕೃತ Arka ಪ್ಯಾಕೇಜ್ ಮಾತ್ರ. ಪ್ರತಿ ವಿನಂತಿಗೂ ಸಹಿ ಇರುತ್ತದೆ (ಪ್ರತಿ ಸೆಷನ್‌ಗೆ HMAC-SHA256). ತೆರೆದ ಪೋರ್ಟ್‌ಗಳು: 0.
+hub_ipc_go	Hub ಗೆ ಹೋಗಿ
+hub_ipc_activity	ಇತ್ತೀಚಿನ ಚಟುವಟಿಕೆ
+hub_ipc_none	Arka ಇನ್ನೂ ಏನನ್ನೂ ಕರೆದಿಲ್ಲ.
+hub_ipc_denied	ನಿರಾಕರಿಸಲಾಗಿದೆ
+hub_ipc_no_arka	Stone ಸಂಪರ್ಕಿಸಲು Arka (Gateway Hub) ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ.
+hub_ipc_status_on	IPC ಮೂಲಕ ಸಂಪರ್ಕಿತ
+hub_ipc_status_off	ಆಫ್
+motor_folder	ಗಮ್ಯ ಫೋಲ್ಡರ್
+conv_menu	ಪರಿವರ್ತಕ
+conv_hint	ಸಂಗೀತವನ್ನು .mmpt2 ಗೆ ಮತ್ತು ವೀಡಿಯೊಗಳನ್ನು .mmpt5 ಗೆ — Stone ನ ಸ್ವಂತ ಫಾರ್ಮ್ಯಾಟ್‌ಗಳಿಗೆ — ಪರಿವರ್ತಿಸಿ: ಅದು ಇವನ್ನು ಮಾತ್ರ ಪ್ಲೇ ಮಾಡುತ್ತದೆ. ಮೂಲ ಮತ್ತು ಗಮ್ಯ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ; ಮೂಲ ಫೈಲ್‌ಗಳು ಬದಲಾಗುವುದಿಲ್ಲ.
+conv_formats	MP3, M4A, AAC, FLAC, OGG ಮತ್ತು WAV (.mmpt2 ಗೆ) ಮತ್ತು MP4, MOV, M4V ಮತ್ತು 3GP ವೀಡಿಯೊಗಳನ್ನು (.mmpt5 ಗೆ, ಸ್ವಂತ ವೀಡಿಯೊ ಕೋಡೆಕ್‌ನೊಂದಿಗೆ; ಪ್ರತಿ ವೀಡಿಯೊಗೆ ಕೆಲವು ನಿಮಿಷಗಳು) ಸ್ವೀಕರಿಸುತ್ತದೆ.
+conv_source	ಮೂಲ ಫೋಲ್ಡರ್
+conv_destination	ಗಮ್ಯ ಫೋಲ್ಡರ್
+conv_no_folder	ಆಯ್ಕೆಮಾಡಿಲ್ಲ
+conv_pick	ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+conv_change	ಬದಲಿಸಿ
+conv_start	ಪರಿವರ್ತನೆ ಪ್ರಾರಂಭಿಸಿ
+conv_stop	ನಿಲ್ಲಿಸಿ
+conv_slow	ನಿಧಾನವಾಗಿ ಪರಿವರ್ತಿಸಿ
+conv_slow_hint	ಒಂದು ಬಾರಿಗೆ ಒಂದು ಹಾಡು, ವಿರಾಮಗಳೊಂದಿಗೆ: ಫೋನ್ ಬಿಸಿಯಾಗುವುದಿಲ್ಲ ಮತ್ತು ಇತರ ಆ್ಯಪ್‌ಗಳು ಸುಗಮವಾಗಿ ನಡೆಯುತ್ತವೆ. ಹೆಚ್ಚು ಸಮಯ ಹಿಡಿಯುತ್ತದೆ.
+conv_same_folder	ಮೂಲ ಮತ್ತು ಗಮ್ಯ ಒಂದೇ ಫೋಲ್ಡರ್ ಆಗಿರಬಾರದು.
+conv_progress	%2$d ರಲ್ಲಿ %1$d ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ: %3$s
+conv_done	ಮುಗಿದಿದೆ: %1$d ಪರಿವರ್ತಿತ, %2$d ಮೊದಲೇ ಇದ್ದವು, %3$d ರಲ್ಲಿ ದೋಷ.
+conv_completed#one	ಮೊದಲು ಪರಿವರ್ತಿಸಿದ %1$d ಹಾಡಿಗೆ ಮೂಲ ಕವರ್ ಮತ್ತು ಟ್ಯಾಗ್‌ಗಳು ಸಿಕ್ಕವು.
+conv_completed#other	ಮೊದಲು ಪರಿವರ್ತಿಸಿದ %1$d ಹಾಡುಗಳಿಗೆ ಮೂಲ ಕವರ್ ಮತ್ತು ಟ್ಯಾಗ್‌ಗಳು ಸಿಕ್ಕವು.
+conv_stopped	ನಿಲ್ಲಿಸಲಾಗಿದೆ: %1$d ಪರಿವರ್ತಿತ, %2$d ಮೊದಲೇ ಇದ್ದವು, %3$d ರಲ್ಲಿ ದೋಷ. ಉಳಿದದ್ದನ್ನು ಮುಂದುವರಿಸಬಹುದು.
+conv_empty	ಮೂಲ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಬೆಂಬಲಿತ ಫಾರ್ಮ್ಯಾಟ್‌ನ ಆಡಿಯೊ ಅಥವಾ ವೀಡಿಯೊ ಇಲ್ಲ.
+conv_no_engine	Stone ಎಂಜಿನ್ ಈ ಫೋನ್‌ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ.
+conv_no_access	Stone ಮೂಲ ಫೋಲ್ಡರ್ ಓದಲು ಅಥವಾ ಗಮ್ಯ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಬರೆಯಲು ಆಗುತ್ತಿಲ್ಲ.
+new_music_channel	ಪರಿವರ್ತಿಸಬೇಕಾದ ಹೊಸ ಸಂಗೀತ
+new_music_text	.mmpt2 / .mmpt5 ಗೆ ಪರಿವರ್ತಿಸಬೇಕೆ? ಈ ಸಂಗೀತ ಮಾತ್ರ ಪರಿವರ್ತನೆಯಾಗುತ್ತದೆ, ಇಡೀ ಫೋಲ್ಡರ್ ಅಲ್ಲ.
+new_music_convert	ಪರಿವರ್ತಿಸಿ
+new_music_busy	ಪರಿವರ್ತಕ ಈಗಾಗಲೇ ಚಾಲನೆಯಲ್ಲಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಪರಿವರ್ತಕ ನೋಡಿ.
+new_music_title#one	ಪರಿವರ್ತಿಸದ %1$d ಹೊಸ ಹಾಡು
+new_music_title#other	ಪರಿವರ್ತಿಸದ %1$d ಹೊಸ ಹಾಡುಗಳು
+new_music_converting#one	%1$d ಹೊಸ ಫೈಲ್ ಪರಿವರ್ತನೆಯಾಗುತ್ತಿದೆ…
+new_music_converting#other	%1$d ಹೊಸ ಫೈಲ್‌ಗಳು ಪರಿವರ್ತನೆಯಾಗುತ್ತಿವೆ…
+color_palette	ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್
+sort_language	ಭಾಷೆ
+tags_language_hint	ಉದಾ.: kan, eng, ಕನ್ನಡ
+playlist_edit	ಸಂಪಾದಿಸಿ
+playlist_change_image	ಚಿತ್ರ ಬದಲಿಸಿ
+add_songs	ಹಾಡುಗಳನ್ನು ಸೇರಿಸಿ
+add_action	ಸೇರಿಸಿ
+delete_playlist	ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸಿ
+delete_playlist_message	ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸಲಾಗುತ್ತದೆ; ಹಾಡುಗಳು ನಿಮ್ಮ ಲೈಬ್ರರಿಯಲ್ಲೇ ಇರುತ್ತವೆ.
+sort_added	ಸೇರಿಸಿದ ಕ್ರಮದಲ್ಲಿ
+rename	ಮರುಹೆಸರಿಸಿ
+playlist_remove_selected	ತೆಗೆದುಹಾಕಿ (%1$d)
+state_error_title	ಏನೋ ತಪ್ಪಾಗಿದೆ
+state_error_message	ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನೀವು ಹಿಂದಕ್ಕೆ ಹೋಗಬಹುದು ಅಥವಾ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಬಹುದು.
+state_retry	ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ
+state_back	ಹಿಂದೆ
+state_offline	ಸಂಪರ್ಕವಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಬೇಕಾದವು ಸಂಪರ್ಕ ಮರಳಿದಾಗ ನಡೆಯುತ್ತವೆ.
+state_loading	ಲೋಡ್ ಆಗುತ್ತಿದೆ
+state_songs_message	ನೀವು ಸಂಗೀತ ಇಡುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ, Stone ಅದನ್ನು ಇಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.
+state_songs_action	ಸಂಗೀತ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+state_videos_message	ನೀವು ವೀಡಿಯೊಗಳನ್ನು ಇಡುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ, ಅವು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+state_videos_action	ವೀಡಿಯೊ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+state_search_message	ಬೇರೆ ಪದಗಳನ್ನು ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಹುಡುಕಾಟವನ್ನು ತೆರವುಗೊಳಿಸಿ.
+state_smart_empty_title	ಇಲ್ಲಿ ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ
+state_favorites_message	ಹಾಡಿನ ಹೃದಯವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ಅದು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.
+state_recent_message	ನೀವು ಕೇಳುವ ಹಾಡುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+state_most_message	ಸಂಗೀತ ಕೇಳಿ, ಹೆಚ್ಚು ಮೊಳಗುವುದನ್ನು ಇಲ್ಲಿ ನೋಡುತ್ತೀರಿ.
+state_lyrics_message	ಉಳಿಸಿದ ಸಾಹಿತ್ಯವಿರುವ ಹಾಡುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+state_picker_empty_title	ಸೇರಿಸಲು ಯಾವ ಹಾಡೂ ಉಳಿದಿಲ್ಲ
+state_picker_empty_message	ನಿಮ್ಮ ಎಲ್ಲಾ ಹಾಡುಗಳು ಈಗಾಗಲೇ ಈ ಪ್ಲೇಲಿಸ್ಟ್‌ನಲ್ಲಿವೆ.
+state_playlist_name_required	ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಹೆಸರು ಬರೆಯಿರಿ.
+state_video_date_invalid	ಇರುವ ದಿನಾಂಕದೊಂದಿಗೆ 2024, 2024-05 ಅಥವಾ 2024-05-31 ಬಳಸಿ.
+state_hex_invalid	#RRGGBB ಸ್ವರೂಪ ಬಳಸಿ, ಉದಾ. #C5A65C.
+state_cover_download_failed	ಕವರ್ ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಗ್ಯಾಲರಿಯಿಂದ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ.

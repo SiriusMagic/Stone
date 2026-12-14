@@ -1,0 +1,621 @@
+home	Tuis
+choose_song_to_play	Kies 'n liedjie om te speel
+open_player	Maak speler oop
+open_video	Maak video oop
+playback_channel	Terugspeel
+choose_folder	Voeg vouer by
+search	Soek liedjies, kunstenaars, albums…
+songs	Liedjies
+folders	Vouers
+artists	Kunstenaars
+albums	Albums
+no_results	Geen liedjies gevind nie.
+scan_failed	Kon nie die biblioteek opdateer nie. Die vorige biblioteek is behou; probeer later weer.
+scan_folder_unreadable	Kan %1$s nie lees nie. Tik hier om dit weer te kies; die res van die biblioteek is op datum.
+playback_failed	Hierdie liedjie kan nie gespeel word nie. Gaan die lêer en sy vouer se toestemming na.
+playback_connect_failed	Kon nie aan die speler koppel nie. Maak Stone weer oop.
+play	Speel
+pause	Onderbreek
+next	Volgende
+previous	Vorige
+back	Terug
+shuffle	Skommel
+repeat	Herhaal
+volume	Volume
+queue	Volgende op
+now_playing	Speel tans
+seek	Terugspeelposisie
+search_toggle	Soek
+clear_search	Vee soektog uit
+no_songs	Nog geen liedjies nie
+videos	Video's
+video_count#one	%1$d video
+video_count#other	%1$d video's
+audio_only	Net klank
+video_folders	Videovouers
+video_layout_grid	Wys as rooster
+video_layout_list	Wys as lys
+playlists	Speellyste
+sort	Sorteer
+settings	Instellings
+sort_title	Titel (A–Z)
+sort_duration	Duur
+sort_size	Grootte
+sort_most_played	Meeste geluister
+sort_lyrics	Lirieke
+ascending	Stygend
+descending	Dalend
+song_count#one	%1$d liedjie
+song_count#other	%1$d liedjies
+tap_to_play	Tik om te speel
+player_now	Speel tans
+close_player	Maak speler toe
+favorite	Gunsteling
+more_options	Meer
+equalizer	Gelykmaker
+analyze_audio	Ontleed klank
+compare_original	Vergelyk met oorspronklike
+lyrics	Lirieke
+lyrics_badge	Lirieke
+lyrics_add	Voeg lirieke by
+lyrics_edit	Wysig lirieke
+lyrics_paste	Plak
+save	Stoor
+lyrics_placeholder	Plak die lirieke of LRC-inhoud…
+no_lyrics	Geen lirieke nie
+search_lyrics	Soek lirieke
+lyrics_browser_title	Soek lirieke
+lyrics_browser_copy	Kopieer
+lyrics_select_to_copy	Kies eers die teks.
+go_to_current_song	Gaan na huidige liedjie
+clear_queue	Maak tou skoon
+clear_queue_title	Maak speeltou skoon
+clear_queue_message	Maak die huidige speeltou skoon?
+hold_to_reorder	Hou om volgorde te verander
+repeat_one	Herhaal een
+repeat_all	Herhaal alles
+tag_editor	Etiketredigeerder
+cover	Omslag
+add_to_playlist	Voeg by speellys
+share	Deel
+speed	Spoed
+set_ringtone	Stel as luitoon
+sleep_timer	Slaaptydhouer
+sleep_timer_active	Slaaptydhouer is aktief
+delete	Vee uit
+manage	Bestuur
+delete_album	Vee album uit
+select_all	Kies alles
+selected_count#one	%1$d gekies
+selected_count#other	%1$d gekies
+delete_selected_message#one	Vee %1$d gekose liedjie uit?
+delete_selected_message#other	Vee %1$d gekose liedjies uit?
+video_scale	Skaal
+default_value	Verstek
+off	Skakel af
+minutes_later#one	Oor %1$d minuut
+minutes_later#other	Oor %1$d minute
+finish_current_track	Speel laaste liedjie klaar
+custom_sleep_time	Pasgemaakte tyd
+hours	h
+minutes_short	min
+set_sleep_timer	Stel slaaptydhouer
+custom	Pasgemaak
+set_custom	Stel
+artist	Kunstenaar
+album	Album
+genre	Genre
+ringtone_start	Begin van snit: %1$s
+ringtone_ready	Luitoon gestel
+ringtone_failed	Kon nie luitoon stel nie
+allow_and_continue	Laat toe en gaan voort
+delete_song_title	Vee liedjie uit?
+delete_song_message	Die liedjie sal na Onlangs uitgevee geskuif word. Die lêer self word nog nie uitgevee nie.
+cancel	Kanselleer
+eq_normal	Normaal
+eq_bass	Basversterking
+eq_voice	Stemversterking
+eq_treble	Diskantversterking
+eq_pop	Pop
+eq_custom	Pasgemaak
+eq_by_genre	Volgens genre
+eq_by_genre_hint	Wanneer die liedjie verander, word sy genre se instelling toegepas (elektronies, rock, Latyns…). As dit geen genre het nie, bly jou instelling.
+eq_hiphop	Hiphop
+eq_rock	Rock
+eq_electronic	Elektronies
+eq_heavy_metal	Heavy metal
+eq_folk	Volksmusiek
+eq_dance	Dans
+eq_jazz	Jazz
+eq_classical	Klassiek
+eq_latin	Latyns
+favorite_songs	Gunstelingliedjies
+recently_played	Onlangs gespeel
+most_played	Meeste gespeel
+with_lyrics	Met lirieke
+new_playlist	Nuwe speellys
+playlist_name	Speellysnaam
+create	Skep
+add_to_playlist_title	Voeg by speellys
+no_playlists	Skep eers 'n speellys
+recently_deleted	Onlangs uitgevee
+restore	Herstel
+recently_deleted_hint	Herstel of vee permanent van die toestel uit.
+trash_empty	Die asblik is leeg.
+empty_trash	Maak leeg
+delete_forever	Vee permanent uit
+delete_forever_title	Vee permanent uit?
+delete_forever_message#one	Die lêer van %1$d liedjie sal van die toestel uitgevee word. Dit kan nie ontdoen word nie.
+delete_forever_message#other	Die lêers van %1$d liedjies sal van die toestel uitgevee word. Dit kan nie ontdoen word nie.
+delete_forever_failed#one	Kon nie %1$d lêer uitvee nie. Gaan die vouer se toestemming na.
+delete_forever_failed#other	Kon nie %1$d lêers uitvee nie. Gaan die vouer se toestemming na.
+video_media	Video's
+no_videos	Nog geen video's nie
+choose_video_folder	Kies videovouer
+hardware_acceleration	Hardewareversnelling
+hardware_acceleration_intro	Beskikbaarheid hang af van die toestel, klankuitset en formaat.
+accel_automatic	Outomaties
+accel_disabled	Af
+accel_decoding	Dekodeerversnelling
+accel_full	Volle versnelling
+accel_adaptive	Uiterste batterybesparing
+accel_automatic_info	Android kies 'n versoenbare roete.
+accel_disabled_info	Vra nie vir ekstra versnelling nie.
+accel_decoding_info	Verkies hardewaredekodering wanneer moontlik.
+accel_full_info	Verkies klank-offload as die hardeware versoenbaar is.
+accel_adaptive_info	Verminder deurlopende werk: maak die verwerker vry wanneer die klankuitset dit toelaat en hou 'n veilige terugvalroete.
+hardware_acceleration_note	Dekodeerversnelling is nie dieselfde as klank-offload nie. Android kan na die gewone roete terugkeer.
+settings_theme	Tema
+immersive_screen	Volskerm
+immersive_screen_hint	Versteek die stelselbalke in die hele program: tuis, biblioteek, speler, video's, speellyste en instellings. Android kan hulle tydelik met 'n gebaar wys.
+settings_language	Taal
+settings_playback	Terugspeelinstellings
+video_settings	Video
+video_settings_hint	Horisontale video's maak volskerm oop en vul dit sonder vervorming. Jy kan die snoei in die speler se kontroles verander.
+video_controls	Videokontroles
+video_controls_hint	Kies en orden die ikone onder die voorskou en in die videospeler.
+video_preview_empty	Videovoorskou
+video_preview_empty_hint	Begin deur 'n video te kies. Stone sal die laaste een wat gespeel is hier hou.
+move_up	Skuif op
+move_down	Skuif af
+video_scale_auto	Outo (ZOOM horisontaal, FIT vertikaal)
+video_scale_fit	Pas (FIT, sonder snoei)
+video_scale_zoom	Vul (ZOOM, behou verhouding)
+video_scale_fill	Rek (FILL, kan vervorm)
+video_scale_toggle	Verander snoei
+settings_search_hint	Soek in instellings…
+settings_no_results	Geen instellings vir hierdie soektog nie.
+settings_section_library	Biblioteek
+settings_section_system	Stelsel
+settings_section_appearance	Personalisering
+settings_section_about	Hulp en oor Stone
+playback_section_mode	Modus en gehalte
+playback_section_behavior	Gedrag
+audio_mode	Terugspeelmodus
+system_diagnostics	Gevorderde stelseldiagnose
+system_diagnostics_hint	Stone se status, geheue, CPU, klank, battery en temperatuur op aanvraag.
+diagnostics_system_status	Stelselstatus
+diagnostics_device	Toestel
+diagnostics_device_model	Model
+diagnostics_api_level	API-vlak
+audio_diagnostics_intro	Hierdie data word net gelees wanneer jy hierdie skerm oopmaak. Stone monitor niks in die agtergrond nie.
+refresh_metrics	Verfris data
+device_ram_used	Toestel-RAM gebruik
+ram_available	Beskikbare RAM
+process_heap	Stone se geheue
+battery_level	Battery
+diagnostics_running	Ontleed tans…
+start_diagnostics	Begin diagnose
+diagnostics_summary	Opsomming
+device_memory	Toestelgeheue
+diagnostics_audio	Klank
+audio_ab_title	A/B-klanktoets (net diagnose)
+audio_ab_hint	A behou die huidige gedrag. B slaan LoudnessEnhancer oor sonder om Android of Stone se volume te verander.
+audio_ab_mode_a	Modus A: huidige gedrag
+audio_ab_mode_b	Modus B: sonder LoudnessEnhancer
+audio_ab_mark_loud	Merk versterking
+audio_ab_mark_normal	Merk normalisering
+diagnostics_energy	Energie
+diagnostics_advanced	Gevorderde diagnose
+diagnostic_status	Status
+cpu_stone	Stone se CPU
+cpu_threads	Aktiewe drade
+pss_total	Totale PSS
+pss_native	Inheemse PSS
+pss_dalvik	Bestuurde PSS
+native_heap	Inheemse hoop
+audio_route	Klankroete
+audio_errors	Terugspeelfoute
+audio_latency	Vertraging
+battery_temperature	Batterytemperatuur
+charging_state	Laai
+charging	Laai tans
+not_charging	Laai nie
+thermal_status	Termiese status
+low_memory	Min geheue
+low_memory_threshold	Drempel vir min geheue
+session_samples	Metings in sessie
+not_available	Nie beskikbaar nie
+stone_consumption	Stone se verbruik
+stone_consumption_hint	Data net vir Stone se proses; nie die foon se totale verbruik nie.
+diagnostics_limitations	Werklike vertraging, presiese verbruik in mAh en sommige toesteleienskappe is nie deur Android se gewone API's beskikbaar nie. Hulle word nie as werklike metings gewys nie.
+export_diagnostics	Deel JSON-verslag
+audio_mode_intro	Kies hoe jy na musiek wil luister.
+audio_mode_battery	Batterybesparing
+audio_mode_balanced	Gebalanseer
+audio_mode_hifi	Teater
+audio_mode_battery_info	Om die battery langer te laat hou, verminder dit die CPU-las en onderbreek klankeffekte terwyl dit aan is.
+audio_mode_balanced_info	Balans tussen verbruik, stabiliteit en gehalte.
+audio_mode_hifi_info	Verkies gehalte en volle versnelling as die toestel dit toelaat.
+quick_action_activated	%1$s aangeskakel
+about_stone	Oor Stone
+feedback_title	Terugvoer en voorstelle
+feedback_report_bug	Rapporteer 'n fout
+feedback_suggest_feature	Stel 'n funksie voor
+feedback_send_opinion	Stuur mening
+feedback_category	Kategorie
+feedback_add_attachment	Voeg skermskoot by
+feedback_remove_attachment	Verwyder aanhegsel
+feedback_include_technical	Sluit weergawe, Android en huidige skerm in (opsioneel)
+feedback_review_before_share	Niks word outomaties gestuur nie. Jy kies die program om mee te stuur.
+feedback_share_title	Deel Stone-verslag
+feedback_subject	Stone-verslag
+feedback_no_share_app	Geen program om die verslag te deel nie.
+feedback_type_line	Tipe: %1$s
+feedback_category_line	Kategorie: %1$s
+feedback_technical_header	Toegelate tegniese data
+feedback_app_version	Stone-weergawe: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Skerm: %1$s
+feedback_shake_title	Skud om te rapporteer
+feedback_shake_hint	Maak die vorm oop wanneer jy die foon doelbewus skud.
+feedback_lyrics	Lirieke
+feedback_ads	Advertensies
+feedback_missing_file	Lêer nie gevind nie
+feedback_unplayable	Lêer kan nie gespeel word nie
+feedback_stops	Die musiek stop
+feedback_slow	Die program is stadig
+feedback_other	Ander
+feedback_details	Besonderhede *
+feedback_details_hint	Vertel ons jou mening, idee of probleem…
+feedback_attachments	Skermskote of video's (opsioneel)
+music_reminders	Musiekherinneringe
+version_label	Weergawe %1$s
+rate_stone	Gradeer ons
+privacy_policy	Privaatheidsbeleid
+terms_service	Diensbepalings
+open_source_licenses	Oopbronlisensies
+theme_dark	Houtskool
+theme_gray	Grys
+theme_midnight	Middernag
+theme_amoled	AMOLED-swart
+theme_light	Lig
+play_with_others	Speel saam met ander programme
+play_with_others_hint	Laat Stone se klank toe om met ander programme te meng.
+gapless	Speel sonder pouses
+gapless_hint	Verbind liedjies sonder stilte tussenin en slaan die stilte oor wat aan die begin en einde van elke lêer opgeneem is.
+crossfade	Oorvloei
+crossfade_hint	Demp die einde van elke liedjie terwyl die volgende begin.
+notify_new_files	Kennisgewings oor nuwe lêers
+audio_output_intro	Sien watter uitset Android nou gebruik. Gevorderde keuse hang af van die stelsel en gekoppelde toestelle.
+audio_output_current	Huidige uitset
+audio_output_open_settings	Maak stelselklankinstellings oop
+restore_defaults	Herstel verstek
+playlist_cover_title	Speellysomslag
+playlist_cover_message	Kies jou eie omslag of keer terug na die outomatiese mosaïek van omslae.
+choose_cover	Kies omslag
+restore_automatic_cover	Herstel outomaties
+playing	Speel tans
+empty_playlist	Leë speellys
+video_metadata_description	Beskrywing of opmerking
+video_metadata_author	Outeur of skepper
+video_metadata_date	Datum
+video_metadata_genre	Genre
+video_metadata_frame	Gebruik huidige raam
+video_metadata_internal_status	Veranderinge aan .mmpt5-video's word in Stone gestoor sonder om die lêer te oorskryf.
+video_metadata_saved_native	Metadata in die lêer geskryf en in Stone gestoor.
+video_metadata_saved_internal	Metadata in Stone gestoor; die oorspronklike lêer is nie verander nie.
+video_metadata_native_failed	Kon nie die lêer verander nie. Die veranderinge is in Stone gestoor.
+video_metadata_keywords	Etikette (sleutelwoorde)
+video_metadata_keywords_hint	konsert, regstreeks, 2024
+video_metadata_date_hint	JJJJ of JJJJ-MM-DD
+video_metadata_remove_cover	Verwyder kleinkiekie
+video_metadata_image_failed	Kon nie die prent stoor nie
+video_metadata_save_failed	Kon nie die metadata stoor nie
+device_scan	Skandeer die hele toestel
+device_scan_subtitle	Soek jou .mmpt2- en .mmpt5-lêers in Android se indeks. As hulle nie verskyn nie, kies hul vouer.
+device_scan_hint	Stone gebruik Android se media-indeks: dit is vinnig en maak nie elke lêer oop nie. Vouers wat jy self gekies het, werk steeds.
+auto_rescan	Outomatiese skandering
+auto_rescan_subtitle	Werk die biblioteek by wanneer Stone oopmaak (hoogstens een keer elke 15 minute).
+device_scan_granted	Toegang verleen: die hele toestel word geskandeer.
+device_scan_missing	Toestemming vir musiek en video ontbreek.
+device_scan_grant	Verleen toegang
+device_scan_open_settings	Maak programinstellings oop
+tags_saved_in_file	Etikette in die oorspronklike lêer gestoor.
+tags_format_unsupported	Etikette kan net in .mmpt2-lêers gewysig word. Skakel eers hierdie lêer om.
+audio_mode_sleepy	Slaap
+audio_mode_sleepy_info	Om sonder steurnisse in die bed te luister: die maksimum volume bly op 10 % en die laagste vlakke klink sag. Bespaar battery.
+audio_mode_sports	Sport
+audio_mode_sports_info	Om gefokus te bly terwyl jy beweeg: goeie gehalte en stabiele terugspeel. Gereed vir geraasonderdrukking.
+anc_coming_soon	Geraasonderdrukking kom met oorfone met 'n draad. Nog nie beskikbaar nie.
+anc	Geraasonderdrukking (ANC)
+folder_count#one	%1$d vouer
+folder_count#other	%1$d vouers
+video_rotate	Draai skerm
+video_rewind_10	Terug 10 s
+video_forward_10	Vorentoe 10 s
+video_mute	Demp
+play_mode	Terugspeelmodus
+information	Inligting
+video_scale_short_auto	Outo
+video_scale_short_fit	Oorspronklik
+video_scale_short_zoom	Vul
+video_scale_short_fill	Rek
+repeat_off	Herhaal af
+hold_speed_banner	Terugspeelspoed
+selection_add_to	Voeg by
+selection_play_next	Speel volgende
+selection_no_playlists	Jy het nog nie speellyste nie. Skep een op die Speellyste-oortjie.
+close	Maak toe
+tags_edit_title	Wysig etikette
+video_edit_title	Wysig videodata
+tags_suggestion	Voorgestelde liedjiedata
+tags_suggestion_name	Naam: %1$s
+tags_suggestion_artist	Kunstenaar: %1$s
+tags_replace	Vervang
+tags_name	Naam
+tags_artist_hint	Tik die kunstenaar se naam
+tags_change	Verander
+tags_path	Lêerpad
+tags_duration	Duur
+tags_size	Grootte
+video_more_details	Meer besonderhede
+color_gold	Goud
+color_blue	Blou
+color_white	Wit
+color_coffee	Koffie
+color_green	Groen
+color_red	Rooi
+color_purple	Pers
+color_pink	Pienk
+color_soft	Sagte grys
+color_accent	Soos aksent
+theme_coffee	Koffie
+theme_golden	Donkergoud
+custom_intro	Verander Stone se kleure, groottes, prente en naam. Jy sien die veranderinge dadelik.
+custom_accent	Aksentkleur (lyne, keuse, aktiewe ikone)
+custom_text_color	Tekskleur
+custom_icon_color	Ikoonkleur
+custom_font_size	Lettergrootte
+custom_icon_size	Ikoongrootte
+custom_background	Agtergrondprent
+custom_avatar	Eie prent (net in Stone)
+custom_pick_image	Kies uit galery
+custom_remove_image	Verwyder
+custom_app_name	Programnaam
+custom_app_name_hint	Word in Stone en op die kortpad gewys.
+custom_shortcut	Skep 'n kortpad met hierdie naam en prent
+custom_shortcut_hint	Android laat 'n program nie toe om sy ikoon of naam in die programlys te verander nie; die kortpad verskyn op die tuisskerm met die prent en naam wat jy gekies het.
+custom_shortcut_unsupported	Jou lanseerder ondersteun nie vasgespelde kortpaaie nie.
+custom_reset	Stel personalisering terug
+audio_mode_custom	Pasgemaak
+audio_mode_custom_info	Jou eie maksimum volume en versterking (Instellings › Klankvlakke).
+audio_levels_title	Klankvlakke
+audio_levels_intro	Pas die maksimum volume en versterking vir elke modus aan. Versterking demp of versterk die klank bo Android se volume.
+audio_levels_battery	Batterybesparing gebruik altyd 100 % van Android, sonder effekte.
+audio_levels_reset	Herstel vlakke
+layout_compact_action	Wys as kompakte lys
+theme_ocean	Oseaan
+theme_forest	Woud
+theme_wine	Wyn
+theme_violet	Viooltjie
+theme_slate	Leiklip
+api_copied	Gekopieer
+api_confirm_title	'n Agent wil 'n verandering maak
+api_confirm_allow	Laat toe
+api_confirm_deny	Weier
+color_orange	Oranje
+color_teal	Blougroen
+color_custom	Myne
+custom_hue	Tint
+custom_saturation	Versadiging
+custom_brightness	Helderheid
+custom_color_hint	Skuif die glyers of tik 'n kleur, byvoorbeeld #3FA7FF.
+custom_launcher_icon	Gelukbringer en tuisskermikoon
+custom_launcher_icon_hint	Die gekose gelukbringer verskyn in Stone en as die tuisskermikoon. Sommige lanseerders neem 'n paar sekondes om te verfris.
+sleep_timer_remaining	%1$s oor · tot %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Vervaag geleidelik aan die einde
+sleep_fade_out_hint	Die klank vervaag stadig in die laaste halwe minuut.
+sleep_end_of_track	Aan die einde van hierdie liedjie
+crossfade_seconds	%1$d s
+mascot_penguin	Pikkewyn
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Otter
+feedback_header_hint	Vertel ons jou voorstel, idee of probleem en help ons om die program te verbeter.
+feedback_send_report	Stuur verslag
+feedback_send_suggestion	Stuur voorstel
+onboarding_choose_language	Kies jou taal
+onboarding_start	Begin
+onboarding_permission_title	Om jou musiek en video's te speel
+onboarding_permission_hint	Laat Stone toegang tot die musiek en video's op hierdie foon kry. Die soektog begin sodra jy toestemming gee, sodat alles gereed is wanneer jy inkom.
+lyrics_auto_title	Vind outomaties
+lyrics_auto_searching	Soek tans op lrclib.net…
+lyrics_auto_none	Hierdie liedjie is nie gevind nie. Probeer op die web.
+lyrics_auto_offline	Geen verbinding met lrclib.net nie. Probeer op die web.
+lyrics_auto_web	Soek op die web
+lyrics_auto_synced	Gesinkroniseer
+lyrics_auto_plain	Teks
+lyrics_auto_match	Ooreenkoms: %1$d %%
+lyrics_browser_select_hint	Druk Kopieer: Stone vind die lirieke en bring dit na die redigeerder. As dit hulle nie vind nie, kies hulle op die bladsy.
+custom_background_wallpaper	Agtergrond
+custom_background_focus	Fokus
+custom_background_opacity	Ondeursigtigheid: %1$d %%
+custom_background_hint	Hoe hoër die ondeursigtigheid, hoe beter sien jy die foto, maar hoe moeiliker is die teks om te lees. Fokus verlig die middel en verdonker die kante.
+lyrics_browser_failed	Die bladsy het nie gelaai nie. Gaan jou verbinding na of kies 'n ander bron hierbo.
+new_files_split	Liedjies: %1$d · Video's: %2$d
+notify_new_files_hint	Laat weet wanneer die skandering nuwe liedjies of video's vind.
+new_files_title#one	%1$d nuwe lêer in Stone
+new_files_title#other	%1$d nuwe lêers in Stone
+play_mode_all	Herhaal alles
+play_mode_one	Herhaal een liedjie
+play_mode_shuffle	Speel alles geskommel
+playlist_no_songs_yet	Nog geen liedjies nie
+artwork_shape	Omslagvorm
+artwork_round	Ronde vorm
+artwork_square	Vierkantige vorm
+artwork_fullscreen	Volskerm
+artwork_fullscreen_hint	Die omslag vul die hele speler, agter die kontroles
+genres	Genres
+genre_unknown	Geen genre
+genre_count#one	%1$d genre
+genre_count#other	%1$d genres
+custom_font_style	Letterstyl
+custom_font_roman	Normaal
+custom_font_italic	Kursief
+widget_idle	Tik om Stone oop te maak
+widget_description	Beheer jou musiek vanaf die tuisskerm
+recommendations_title	Aanbeveel vir jou
+recommendations_empty	Voeg meer musiek by vir aanbevelings.
+lyrics_follow	Volg die liedjie
+lyrics_file_saved	Lirieke ook in die lêer gestoor: hulle reis saam met die liedjie wanneer jy dit stuur.
+lyrics_file_failed	Lirieke in Stone gestoor, maar nie in die lêer nie: %1$s
+lyrics_file_unsupported	Lirieke in Stone gestoor. Net .mmpt2-lêers kan lirieke binne die lêer hou.
+settings_section_audio	Klank
+settings_section_video	Video
+settings_section_notifications	Kennisgewings
+personalization_title	Tema en personalisering
+notify_songs	Nuwe liedjies
+notify_videos	Nuwe video's
+notify_when	Wanneer om te laat weet
+notify_instant	Dadelik
+notify_scheduled	In 'n geskeduleerde daaglikse opsomming
+notify_time	Opsommingstyd
+reminder_time	Herinneringstyd
+music_reminders_hint	'n Daaglikse uitnodiging om na musiek te luister op die tyd wat jy kies.
+reminder_title	Tyd vir jou musiek
+reminder_text	Tik om Stone oop te maak en verder te luister.
+notify_inexact	Om battery te bespaar, kan Android geskeduleerde kennisgewings 'n paar minute vroeër of later wys.
+settings_output_and_alerts	Klankuitset
+audio_levels_pick	Kies 'n modus en pas die klank aan.
+audio_levels_sleepy_hint	Sagte klank
+audio_levels_balanced_hint	Vir elke dag
+audio_levels_hifi_hint	Meer krag
+audio_levels_custom_hint	Na jou smaak
+audio_levels_active	Aktief
+audio_levels_independent	Aparte instellings vir hierdie modus
+audio_levels_max	Maksimum volume
+audio_levels_gain	Versterking
+audio_levels_saved	Veranderinge word net in hierdie modus gestoor.
+tags_auto_title	Vul outomaties in
+tags_auto_searching	Soek tans die liedjie…
+tags_auto_none	Hierdie liedjie is nie gevind nie.
+tags_auto_offline	Geen verbinding met die katalogus nie. Gaan jou internet na.
+video_unlock	Ontsluit
+video_lock	Sluit skerm
+video_size	Grootte
+video_background_play	Speel in die agtergrond
+video_night_mode	Nagmodus
+video_brightness	Helderheid
+video_volume	Volume
+video_properties	Eienskappe
+video_duration	Duur
+video_resolution	Resolusie
+video_file_size	Lêergrootte
+video_modified	Gewysig
+crash_last_title	Laaste onverwagte sluiting
+crash_last_hint	Kopieer of deel dit sodat ons dit kan regmaak. Net op hierdie foon gestoor.
+crash_copy	Kopieer
+hub_link_permission	Koppeling met Gateway Hub
+act_permission	Opdragte tussen familieprogramme
+quick_tools	Vinnige gereedskap
+mode_on	Aan
+mode_off	Af
+look_tab_appearance	Voorkoms
+look_tab_player	Speler
+look_tab_identity	Identiteit
+artwork_spin	Draai tydens terugspeel
+look_preview	Voorskou
+look_preview_song	Voorbeeldliedjie
+genre_sort_name	Naam (A–Z)
+genre_sort_name_reverse	Naam (Z–A)
+genre_sort_most	Meeste liedjies eerste
+genre_sort_least	Minste liedjies eerste
+hub_ipc_title	IPC-koppeling met Gateway Hub
+hub_ipc_intro	Stone maak geen poorte oop nie en het geen openbare adres nie: sy gereedskap is net vir Arka (Gateway Hub) beskikbaar via Android se inheemse IPC. Arka besluit wat om te gebruik, met stem, in klets of deur sy eksterne brug.
+hub_ipc_on	Arka kan Stone se gereedskap gebruik
+hub_ipc_off	Niemand buite Stone kan sy gereedskap gebruik nie
+hub_ipc_secure	Handtekening geverifieer · gewaarmerkte IPC-kanaal
+hub_ipc_secure_hint	Net die amptelike Arka-pakket, met jou eie handtekening. Elke versoek is onderteken (HMAC-SHA256 per sessie). 0 oop poorte.
+hub_ipc_go	Gaan na Hub
+hub_ipc_activity	Onlangse aktiwiteit
+hub_ipc_none	Arka het nog niks geroep nie.
+hub_ipc_denied	geweier
+hub_ipc_no_arka	Installeer Arka (Gateway Hub) om Stone te koppel.
+hub_ipc_status_on	Gekoppel via IPC
+hub_ipc_status_off	Af
+motor_folder	Bestemmingsvouer
+conv_menu	Omskakelaar
+conv_hint	Skakel musiek om na .mmpt2 en video na .mmpt5, Stone se eie formate: dit speel net hulle. Kies die bron- en bestemmingsvouer; die oorspronklikes bly onveranderd.
+conv_formats	Aanvaar MP3, M4A, AAC, FLAC, OGG en WAV (na .mmpt2) en video MP4, MOV, M4V en 3GP (na .mmpt5, met sy eie videokodek; elke video neem 'n paar minute).
+conv_source	Bronvouer
+conv_destination	Bestemmingsvouer
+conv_no_folder	Nie gekies nie
+conv_pick	Kies vouer
+conv_change	Verander
+conv_start	Begin omskakeling
+conv_stop	Stop
+conv_slow	Skakel stadig om
+conv_slow_hint	Een liedjie op 'n slag, met pouses: die foon word nie warm nie en ander programme loop glad. Dit neem langer.
+conv_same_folder	Die bron en bestemming kan nie dieselfde vouer wees nie.
+conv_progress	Skakel %1$d van %2$d om: %3$s
+conv_done	Klaar: %1$d omgeskakel, %2$d bestaan reeds, %3$d met foute.
+conv_completed#one	%1$d reeds omgeskakelde liedjie het die oorspronklike se omslag en etikette gekry.
+conv_completed#other	%1$d reeds omgeskakelde liedjies het die oorspronklike se omslag en etikette gekry.
+conv_stopped	Gestop: %1$d omgeskakel, %2$d bestaan reeds, %3$d met foute. Jy kan met die res voortgaan.
+conv_empty	Die bronvouer het geen klank of video in 'n ondersteunde formaat nie.
+conv_no_engine	Stone se enjin is nie op hierdie foon beskikbaar nie.
+conv_no_access	Stone kan nie die bronvouer lees of na die bestemming skryf nie.
+new_music_channel	Nuwe musiek om om te skakel
+new_music_text	Skakel om na .mmpt2 / .mmpt5? Net hierdie musiek word omgeskakel, nie die hele vouer nie.
+new_music_convert	Skakel om
+new_music_busy	Die omskakelaar loop reeds. Sien Instellings › Omskakelaar.
+new_music_title#one	%1$d nuwe liedjie nie omgeskakel nie
+new_music_title#other	%1$d nuwe liedjies nie omgeskakel nie
+new_music_converting#one	Skakel %1$d nuwe lêer om…
+new_music_converting#other	Skakel %1$d nuwe lêers om…
+color_palette	Palet
+sort_language	Taal
+tags_language_hint	Bv.: afr, eng, Afrikaans
+playlist_edit	Wysig
+playlist_change_image	Verander prent
+add_songs	Voeg liedjies by
+add_action	Voeg by
+delete_playlist	Vee speellys uit
+delete_playlist_message	Die speellys sal uitgevee word; die liedjies bly in jou biblioteek.
+sort_added	Volgorde bygevoeg
+rename	Hernoem
+playlist_remove_selected	Verwyder (%1$d)
+state_error_title	Iets het verkeerd geloop
+state_error_message	Dit kon nie voltooi word nie. Jy kan teruggaan of weer probeer.
+state_retry	Probeer weer
+state_back	Terug
+state_offline	Geen verbinding nie. Wat internet nodig het, gebeur sodra jy weer koppel.
+state_loading	Laai tans
+state_songs_message	Kies die vouer waar jy jou musiek hou en Stone sal dit hier wys.
+state_songs_action	Kies vouer met musiek
+state_videos_message	Kies die vouer waar jy jou video's hou en hulle sal hier verskyn.
+state_videos_action	Kies vouer met video's
+state_search_message	Probeer ander woorde of vee die soektog uit.
+state_smart_empty_title	Nog geen liedjies hier nie
+state_favorites_message	Tik op die hart van 'n liedjie en dit sal hier verskyn.
+state_recent_message	Die liedjies waarna jy luister, sal hier verskyn.
+state_most_message	Luister na musiek en hier sien jy wat die meeste speel.
+state_lyrics_message	Liedjies met gestoorde lirieke sal hier verskyn.
+state_picker_empty_title	Geen liedjies oor om by te voeg nie
+state_picker_empty_message	Al jou liedjies is reeds in hierdie snitlys.
+state_playlist_name_required	Tik 'n naam vir die snitlys.
+state_video_date_invalid	Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met 'n datum wat bestaan.
+state_hex_invalid	Gebruik die formaat #RRGGBB, byvoorbeeld #C5A65C.
+state_cover_download_failed	Kon nie die omslag aflaai nie. Kontroleer die internet of kies een uit jou galery.

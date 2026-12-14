@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">کچھ غلط ہو گیا</string>
+    <string name="state_error_message">مکمل نہیں ہو سکا۔ آپ واپس جا سکتے ہیں یا دوبارہ کوشش کر سکتے ہیں۔</string>
+    <string name="state_retry">دوبارہ کوشش کریں</string>
+    <string name="state_back">واپس</string>
+    <string name="state_offline">کنکشن نہیں ہے۔ جن کاموں کو انٹرنیٹ چاہیے وہ کنکشن واپس آنے پر ہوں گے۔</string>
+    <string name="state_loading">لوڈ ہو رہا ہے</string>
+    <string name="state_songs_message">وہ فولڈر منتخب کریں جہاں آپ موسیقی رکھتے ہیں اور Stone اسے یہاں دکھائے گا۔</string>
+    <string name="state_songs_action">موسیقی والا فولڈر منتخب کریں</string>
+    <string name="state_videos_message">وہ فولڈر منتخب کریں جہاں آپ ویڈیوز رکھتے ہیں اور وہ یہاں نظر آئیں گی۔</string>
+    <string name="state_videos_action">ویڈیوز والا فولڈر منتخب کریں</string>
+    <string name="state_search_message">دوسرے الفاظ آزمائیں یا تلاش صاف کریں۔</string>
+    <string name="state_smart_empty_title">یہاں ابھی کوئی گانا نہیں</string>
+    <string name="state_favorites_message">کسی گانے کے دل پر ٹیپ کریں اور وہ یہاں نظر آئے گا۔</string>
+    <string name="state_recent_message">جو گانے آپ سنتے ہیں وہ یہاں نظر آئیں گے۔</string>
+    <string name="state_most_message">موسیقی سنیں اور یہاں آپ دیکھیں گے کہ سب سے زیادہ کیا بجتا ہے۔</string>
+    <string name="state_lyrics_message">محفوظ بول والے گانے یہاں نظر آئیں گے۔</string>
+    <string name="state_picker_empty_title">شامل کرنے کے لیے کوئی گانا نہیں بچا</string>
+    <string name="state_picker_empty_message">آپ کے تمام گانے پہلے ہی اس پلے لسٹ میں ہیں۔</string>
+    <string name="state_playlist_name_required">پلے لسٹ کا نام لکھیں۔</string>
+    <string name="state_video_date_invalid">کسی موجود تاریخ کے ساتھ YYYY، YYYY-MM یا YYYY-MM-DD استعمال کریں۔</string>
+    <string name="state_hex_invalid">‎#RRGGBB فارمیٹ استعمال کریں، مثلاً ‎#C5A65C۔</string>
+    <string name="state_cover_download_failed">سرورق ڈاؤن لوڈ نہیں ہو سکا۔ انٹرنیٹ چیک کریں یا اپنی گیلری سے ایک منتخب کریں۔</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">რაღაც შეცდომა მოხდა</string>
+    <string name="state_error_message">ვერ დასრულდა. შეგიძლიათ დაბრუნდეთ ან ხელახლა სცადოთ.</string>
+    <string name="state_retry">ხელახლა ცდა</string>
+    <string name="state_back">უკან</string>
+    <string name="state_offline">კავშირი არ არის. რაც ინტერნეტს საჭიროებს, კავშირის აღდგენისას შესრულდება.</string>
+    <string name="state_loading">იტვირთება</string>
+    <string name="state_songs_message">აირჩიეთ საქაღალდე, სადაც მუსიკას ინახავთ, და Stone მას აქ აჩვენებს.</string>
+    <string name="state_songs_action">მუსიკის საქაღალდის არჩევა</string>
+    <string name="state_videos_message">აირჩიეთ საქაღალდე, სადაც ვიდეოებს ინახავთ, და ისინი აქ გამოჩნდება.</string>
+    <string name="state_videos_action">ვიდეოების საქაღალდის არჩევა</string>
+    <string name="state_search_message">სცადეთ სხვა სიტყვები ან გაასუფთავეთ ძიება.</string>
+    <string name="state_smart_empty_title">აქ ჯერ სიმღერები არ არის</string>
+    <string name="state_favorites_message">შეეხეთ სიმღერის გულს და ის აქ გამოჩნდება.</string>
+    <string name="state_recent_message">სიმღერები, რომლებსაც უსმენთ, აქ გამოჩნდება.</string>
+    <string name="state_most_message">მოუსმინეთ მუსიკას და აქ ნახავთ, რა ჟღერს ყველაზე ხშირად.</string>
+    <string name="state_lyrics_message">შენახული ტექსტის მქონე სიმღერები აქ გამოჩნდება.</string>
+    <string name="state_picker_empty_title">დასამატებელი სიმღერა აღარ დარჩა</string>
+    <string name="state_picker_empty_message">თქვენი ყველა სიმღერა უკვე ამ დასაკრავ სიაშია.</string>
+    <string name="state_playlist_name_required">დაწერეთ დასაკრავი სიის სახელი.</string>
+    <string name="state_video_date_invalid">გამოიყენეთ 2024, 2024-05 ან 2024-05-31 არსებული თარიღით.</string>
+    <string name="state_hex_invalid">გამოიყენეთ ფორმატი #RRGGBB, მაგალითად #C5A65C.</string>
+    <string name="state_cover_download_failed">გარეკანი ვერ ჩამოიტვირთა. შეამოწმეთ ინტერნეტი ან აირჩიეთ ერთ-ერთი თქვენი გალერეიდან.</string>
+</resources>

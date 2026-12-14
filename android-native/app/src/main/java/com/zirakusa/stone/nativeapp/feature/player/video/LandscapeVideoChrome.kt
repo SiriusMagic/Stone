@@ -1,6 +1,9 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import android.content.pm.ActivityInfo
+import com.zirakusa.stone.nativeapp.ui.components.mirrorInRtl
+import androidx.compose.material.icons.automirrored.filled.VolumeOff
+import androidx.compose.material.icons.automirrored.filled.VolumeMute
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
@@ -77,7 +80,7 @@ internal enum class VideoPanel { None, Menu, List }
                 .7f to Color.Transparent, 1f to Color(0xCC000000))).windowInsetsPadding(WindowInsets.displayCutout)) {
                 Row(Modifier.fillMaxWidth().align(Alignment.TopCenter).padding(horizontal = 16.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.close_player), tint = Color.White) }
+                    IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.close_player), tint = Color.White, modifier = Modifier.mirrorInRtl()) }
                     Text(song.title, Modifier.weight(1f).padding(start = 4.dp), color = Color.White, fontSize = 18.sp,
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                     if (hd) Text("HD", Modifier.padding(horizontal = 8.dp).border(2.dp, Color.White, RoundedCornerShape(6.dp))
@@ -99,7 +102,7 @@ internal enum class VideoPanel { None, Menu, List }
                         playback.setRepeat(if (state.repeat == StonePlayer.REPEAT_MODE_ONE) StonePlayer.REPEAT_MODE_OFF else StonePlayer.REPEAT_MODE_ONE)
                     }
                     SideAction(Icons.Default.Headphones, R.string.video_background_play, onClick = onAudioOnly)
-                    SideAction(if (muted) Icons.Default.VolumeOff else Icons.Default.VolumeMute, R.string.video_mute, active = muted) {
+                    SideAction(if (muted) Icons.AutoMirrored.Filled.VolumeOff else Icons.AutoMirrored.Filled.VolumeMute, R.string.video_mute, active = muted) {
                         if (muted) StonePlaybackService.setVolumePercent(volumeBeforeMute.takeIf { it > 0 } ?: 30)
                         else { volumeBeforeMute = state.volumePercent; StonePlaybackService.setVolumePercent(0) }
                     }

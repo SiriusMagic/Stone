@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Midagi läks valesti</string>
+    <string name="state_error_message">Seda ei õnnestunud lõpetada. Võid tagasi minna või uuesti proovida.</string>
+    <string name="state_retry">Proovi uuesti</string>
+    <string name="state_back">Tagasi</string>
+    <string name="state_offline">Ühendus puudub. Internetti vajav tehakse, kui ühendus taastub.</string>
+    <string name="state_loading">Laadimine</string>
+    <string name="state_songs_message">Vali kaust, kus hoiad oma muusikat, ja Stone näitab seda siin.</string>
+    <string name="state_songs_action">Vali muusikaga kaust</string>
+    <string name="state_videos_message">Vali kaust, kus hoiad oma videoid, ja need ilmuvad siia.</string>
+    <string name="state_videos_action">Vali videotega kaust</string>
+    <string name="state_search_message">Proovi teisi sõnu või kustuta otsing.</string>
+    <string name="state_smart_empty_title">Siin pole veel lugusid</string>
+    <string name="state_favorites_message">Puuduta loo südant ja see ilmub siia.</string>
+    <string name="state_recent_message">Lood, mida kuulad, ilmuvad siia.</string>
+    <string name="state_most_message">Kuula muusikat ja siin näed, mis kõige rohkem mängib.</string>
+    <string name="state_lyrics_message">Salvestatud sõnadega lood ilmuvad siia.</string>
+    <string name="state_picker_empty_title">Lisamiseks pole rohkem lugusid</string>
+    <string name="state_picker_empty_message">Kõik su lood on juba selles esitusloendis.</string>
+    <string name="state_playlist_name_required">Kirjuta esitusloendile nimi.</string>
+    <string name="state_video_date_invalid">Kasuta AAAA, AAAA-KK või AAAA-KK-PP koos olemasoleva kuupäevaga.</string>
+    <string name="state_hex_invalid">Kasuta vormingut #RRGGBB, näiteks #C5A65C.</string>
+    <string name="state_cover_download_failed">Kaanepilti ei õnnestunud alla laadida. Kontrolli internetti või vali üks oma galeriist.</string>
+</resources>

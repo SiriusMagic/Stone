@@ -1,0 +1,621 @@
+home	خانه
+choose_song_to_play	یک آهنگ برای پخش انتخاب کنید
+open_player	باز کردن پخش‌کننده
+open_video	باز کردن ویدیو
+playback_channel	پخش
+choose_folder	افزودن پوشه
+search	جستجوی آهنگ، هنرمند، آلبوم…
+songs	آهنگ‌ها
+folders	پوشه‌ها
+artists	هنرمندان
+albums	آلبوم‌ها
+no_results	آهنگی پیدا نشد.
+scan_failed	به‌روزرسانی کتابخانه ممکن نشد. کتابخانهٔ قبلی حفظ شد؛ بعداً دوباره امتحان کنید.
+scan_folder_unreadable	خواندن %1$s ممکن نیست. برای انتخاب دوباره اینجا ضربه بزنید؛ بقیهٔ کتابخانه به‌روز است.
+playback_failed	این آهنگ پخش نمی‌شود. فایل و اجازهٔ دسترسی به پوشهٔ آن را بررسی کنید.
+playback_connect_failed	اتصال به پخش‌کننده ممکن نشد. Stone را دوباره باز کنید.
+play	پخش
+pause	مکث
+next	بعدی
+previous	قبلی
+back	بازگشت
+shuffle	پخش تصادفی
+repeat	تکرار
+volume	صدا
+queue	بعدی در صف
+now_playing	در حال پخش
+seek	موقعیت پخش
+search_toggle	جستجو
+clear_search	پاک کردن جستجو
+no_songs	هنوز آهنگی نیست
+videos	ویدیوها
+video_count#one	%1$d ویدیو
+video_count#other	%1$d ویدیو
+audio_only	فقط صدا
+video_folders	پوشه‌های ویدیو
+video_layout_grid	نمایش شبکه‌ای
+video_layout_list	نمایش فهرستی
+playlists	فهرست‌های پخش
+sort	مرتب‌سازی
+settings	تنظیمات
+sort_title	عنوان (الف-ی)
+sort_duration	مدت
+sort_size	اندازه
+sort_most_played	پرشنونده‌ترین
+sort_lyrics	متن ترانه‌ها
+ascending	صعودی
+descending	نزولی
+song_count#one	%1$d آهنگ
+song_count#other	%1$d آهنگ
+tap_to_play	برای پخش ضربه بزنید
+player_now	در حال پخش
+close_player	بستن پخش‌کننده
+favorite	محبوب
+more_options	بیشتر
+equalizer	اکولایزر
+analyze_audio	تحلیل صدا
+compare_original	مقایسه با نسخهٔ اصلی
+lyrics	متن ترانه
+lyrics_badge	متن
+lyrics_add	افزودن متن ترانه
+lyrics_edit	ویرایش متن ترانه
+lyrics_paste	چسباندن
+save	ذخیره
+lyrics_placeholder	متن ترانه یا محتوای LRC را بچسبانید…
+no_lyrics	بدون متن ترانه
+search_lyrics	جستجوی متن ترانه
+lyrics_browser_title	جستجوی متن ترانه
+lyrics_browser_copy	کپی
+lyrics_select_to_copy	ابتدا متن ترانه را انتخاب کنید.
+go_to_current_song	رفتن به آهنگ فعلی
+clear_queue	پاک کردن صف
+clear_queue_title	پاک کردن صف پخش
+clear_queue_message	صف پخش فعلی پاک شود؟
+hold_to_reorder	برای جابه‌جایی نگه دارید
+repeat_one	تکرار یکی
+repeat_all	تکرار همه
+tag_editor	ویرایشگر برچسب
+cover	جلد
+add_to_playlist	افزودن به فهرست پخش
+share	هم‌رسانی
+speed	سرعت
+set_ringtone	تنظیم به‌عنوان آهنگ زنگ
+sleep_timer	زمان‌سنج خواب
+sleep_timer_active	زمان‌سنج خواب فعال است
+delete	حذف
+manage	مدیریت
+delete_album	حذف آلبوم
+select_all	انتخاب همه
+selected_count#one	%1$d انتخاب شد
+selected_count#other	%1$d انتخاب شد
+delete_selected_message#one	%1$d آهنگ انتخاب‌شده حذف شود؟
+delete_selected_message#other	%1$d آهنگ انتخاب‌شده حذف شوند؟
+video_scale	مقیاس
+default_value	پیش‌فرض
+off	خاموش کردن
+minutes_later#one	%1$d دقیقهٔ دیگر
+minutes_later#other	%1$d دقیقهٔ دیگر
+finish_current_track	تمام کردن آخرین آهنگ
+custom_sleep_time	زمان دلخواه
+hours	ساعت
+minutes_short	دقیقه
+set_sleep_timer	تنظیم زمان‌سنج خواب
+custom	دلخواه
+set_custom	تنظیم
+artist	هنرمند
+album	آلبوم
+genre	سبک
+ringtone_start	شروع قطعه: %1$s
+ringtone_ready	آهنگ زنگ تنظیم شد
+ringtone_failed	تنظیم آهنگ زنگ ممکن نشد
+allow_and_continue	اجازه دادن و ادامه
+delete_song_title	آهنگ حذف شود؟
+delete_song_message	آهنگ به «اخیراً حذف‌شده» منتقل می‌شود. خود فایل هنوز حذف نمی‌شود.
+cancel	لغو
+eq_normal	عادی
+eq_bass	تقویت بم
+eq_voice	تقویت صدای خواننده
+eq_treble	تقویت زیر
+eq_pop	پاپ
+eq_custom	دلخواه
+eq_by_genre	بر اساس سبک
+eq_by_genre_hint	با تغییر آهنگ، تنظیم سبک آن اعمال می‌شود (الکترونیک، راک، لاتین…). اگر سبکی نداشته باشد، تنظیم شما استفاده می‌شود.
+eq_hiphop	هیپ‌هاپ
+eq_rock	راک
+eq_electronic	الکترونیک
+eq_heavy_metal	هوی متال
+eq_folk	فولک
+eq_dance	دنس
+eq_jazz	جاز
+eq_classical	کلاسیک
+eq_latin	لاتین
+favorite_songs	آهنگ‌های محبوب
+recently_played	اخیراً پخش‌شده
+most_played	پرپخش‌ترین
+with_lyrics	دارای متن
+new_playlist	فهرست پخش جدید
+playlist_name	نام فهرست پخش
+create	ایجاد
+add_to_playlist_title	افزودن به فهرست پخش
+no_playlists	ابتدا یک فهرست پخش بسازید
+recently_deleted	اخیراً حذف‌شده
+restore	بازیابی
+recently_deleted_hint	بازیابی کنید یا برای همیشه از دستگاه حذف کنید.
+trash_empty	سطل زباله خالی است.
+empty_trash	خالی کردن
+delete_forever	حذف برای همیشه
+delete_forever_title	برای همیشه حذف شود؟
+delete_forever_message#one	فایل %1$d آهنگ از دستگاه حذف می‌شود. این کار برگشت‌پذیر نیست.
+delete_forever_message#other	فایل‌های %1$d آهنگ از دستگاه حذف می‌شوند. این کار برگشت‌پذیر نیست.
+delete_forever_failed#one	حذف %1$d فایل ممکن نشد. اجازهٔ دسترسی به پوشه را بررسی کنید.
+delete_forever_failed#other	حذف %1$d فایل ممکن نشد. اجازهٔ دسترسی به پوشه را بررسی کنید.
+video_media	ویدیوها
+no_videos	هنوز ویدیویی نیست
+choose_video_folder	انتخاب پوشهٔ ویدیو
+hardware_acceleration	شتاب سخت‌افزاری
+hardware_acceleration_intro	در دسترس بودن به دستگاه، خروجی صدا و قالب بستگی دارد.
+accel_automatic	خودکار
+accel_disabled	غیرفعال
+accel_decoding	شتاب رمزگشایی
+accel_full	شتاب کامل
+accel_adaptive	صرفه‌جویی شدید باتری
+accel_automatic_info	Android یک مسیر سازگار انتخاب می‌کند.
+accel_disabled_info	شتاب اضافه درخواست نمی‌کند.
+accel_decoding_info	در صورت امکان رمزگشایی سخت‌افزاری را ترجیح می‌دهد.
+accel_full_info	وقتی سخت‌افزار سازگار باشد، آفلود صدا را ترجیح می‌دهد.
+accel_adaptive_info	کار پیوسته را کم می‌کند: وقتی خروجی صدا اجازه دهد پردازنده را آزاد می‌کند و یک مسیر جایگزین امن نگه می‌دارد.
+hardware_acceleration_note	شتاب رمزگشایی با آفلود صدا یکی نیست. Android ممکن است به مسیر عادی برگردد.
+settings_theme	پوسته
+immersive_screen	تمام‌صفحه
+immersive_screen_hint	نوارهای سیستم را در کل برنامه پنهان می‌کند: خانه، کتابخانه، پخش‌کننده، ویدیوها، فهرست‌های پخش و تنظیمات. Android ممکن است با یک اشاره آن‌ها را موقتاً نشان دهد.
+settings_language	زبان
+settings_playback	تنظیمات پخش
+video_settings	ویدیو
+video_settings_hint	ویدیوهای افقی تمام‌صفحه باز می‌شوند و بدون اعوجاج صفحه را پر می‌کنند. برش را می‌توانید از کنترل‌های پخش‌کننده تغییر دهید.
+video_controls	کنترل‌های ویدیو
+video_controls_hint	نمادهای زیر پیش‌نمایش و پخش‌کنندهٔ ویدیو را انتخاب و مرتب کنید.
+video_preview_empty	پیش‌نمایش ویدیو
+video_preview_empty_hint	برای شروع یک ویدیو انتخاب کنید. Stone آخرین ویدیوی دیده‌شده را اینجا نگه می‌دارد.
+move_up	انتقال به بالا
+move_down	انتقال به پایین
+video_scale_auto	خودکار (ZOOM افقی، FIT عمودی)
+video_scale_fit	جا دادن (FIT، بدون برش)
+video_scale_zoom	پر کردن (ZOOM، حفظ نسبت)
+video_scale_fill	کشیدن (FILL، ممکن است اعوجاج ایجاد کند)
+video_scale_toggle	تغییر برش
+settings_search_hint	جستجوی تنظیمات…
+settings_no_results	تنظیمی برای این جستجو نیست.
+settings_section_library	کتابخانه
+settings_section_system	سیستم
+settings_section_appearance	شخصی‌سازی
+settings_section_about	راهنما و دربارهٔ Stone
+playback_section_mode	حالت و کیفیت
+playback_section_behavior	رفتار
+audio_mode	حالت پخش
+system_diagnostics	عیب‌یابی پیشرفتهٔ سیستم
+system_diagnostics_hint	وضعیت Stone، حافظه، CPU، صدا، باتری و دما در صورت درخواست.
+diagnostics_system_status	وضعیت سیستم
+diagnostics_device	دستگاه
+diagnostics_device_model	مدل
+diagnostics_api_level	سطح API
+audio_diagnostics_intro	این داده‌ها فقط هنگام باز کردن این صفحه خوانده می‌شوند. Stone چیزی را در پس‌زمینه پایش نمی‌کند.
+refresh_metrics	به‌روزرسانی داده‌ها
+device_ram_used	RAM استفاده‌شدهٔ دستگاه
+ram_available	RAM در دسترس
+process_heap	حافظهٔ Stone
+battery_level	باتری
+diagnostics_running	در حال تحلیل…
+start_diagnostics	شروع عیب‌یابی
+diagnostics_summary	خلاصه
+device_memory	حافظهٔ دستگاه
+diagnostics_audio	صدا
+audio_ab_title	آزمون صدای A/B (فقط عیب‌یابی)
+audio_ab_hint	A رفتار فعلی را حفظ می‌کند. B بدون تغییر صدای Android یا Stone از LoudnessEnhancer صرف‌نظر می‌کند.
+audio_ab_mode_a	حالت A: رفتار فعلی
+audio_ab_mode_b	حالت B: بدون LoudnessEnhancer
+audio_ab_mark_loud	علامت‌گذاری تقویت
+audio_ab_mark_normal	علامت‌گذاری یکنواخت‌سازی
+diagnostics_energy	انرژی
+diagnostics_advanced	عیب‌یابی پیشرفته
+diagnostic_status	وضعیت
+cpu_stone	CPU برای Stone
+cpu_threads	رشته‌های فعال
+pss_total	کل PSS
+pss_native	PSS بومی
+pss_dalvik	PSS مدیریت‌شده
+native_heap	هیپ بومی
+audio_route	مسیر صدا
+audio_errors	خطاهای پخش
+audio_latency	تأخیر
+battery_temperature	دمای باتری
+charging_state	شارژ
+charging	در حال شارژ
+not_charging	در حال شارژ نیست
+thermal_status	وضعیت دمایی
+low_memory	حافظهٔ کم
+low_memory_threshold	آستانهٔ حافظهٔ کم
+session_samples	اندازه‌گیری‌های جلسه
+not_available	در دسترس نیست
+stone_consumption	مصرف Stone
+stone_consumption_hint	داده‌ها فقط مربوط به فرایند Stone است؛ مصرف کل گوشی نیست.
+diagnostics_limitations	تأخیر واقعی، مصرف دقیق برحسب mAh و برخی ویژگی‌های دستگاه از راه APIهای معمول Android در دسترس نیستند. به‌عنوان اندازه‌گیری واقعی نمایش داده نمی‌شوند.
+export_diagnostics	هم‌رسانی گزارش JSON
+audio_mode_intro	انتخاب کنید چگونه می‌خواهید موسیقی گوش دهید.
+audio_mode_battery	صرفه‌جویی باتری
+audio_mode_balanced	متعادل
+audio_mode_hifi	سینما
+audio_mode_battery_info	برای افزایش عمر باتری تا وقتی روشن است، بار CPU را کم می‌کند و جلوه‌های صوتی را متوقف می‌کند.
+audio_mode_balanced_info	تعادل بین مصرف، پایداری و کیفیت.
+audio_mode_hifi_info	اولویت با کیفیت و شتاب کامل، اگر دستگاه اجازه دهد.
+quick_action_activated	%1$s فعال شد
+about_stone	دربارهٔ Stone
+feedback_title	بازخورد و پیشنهادها
+feedback_report_bug	گزارش خطا
+feedback_suggest_feature	پیشنهاد قابلیت
+feedback_send_opinion	ارسال نظر
+feedback_category	دسته
+feedback_add_attachment	افزودن نماگرفت
+feedback_remove_attachment	حذف پیوست
+feedback_include_technical	افزودن نسخه، Android و صفحهٔ فعلی (اختیاری)
+feedback_review_before_share	هیچ چیز خودکار ارسال نمی‌شود. برنامهٔ ارسال را خودتان انتخاب می‌کنید.
+feedback_share_title	هم‌رسانی گزارش Stone
+feedback_subject	گزارش Stone
+feedback_no_share_app	برنامه‌ای برای هم‌رسانی گزارش نیست.
+feedback_type_line	نوع: %1$s
+feedback_category_line	دسته: %1$s
+feedback_technical_header	داده‌های فنی مجاز
+feedback_app_version	نسخهٔ Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	صفحه: %1$s
+feedback_shake_title	تکان دهید تا گزارش دهید
+feedback_shake_hint	با تشخیص تکان عمدی، فرم را باز می‌کند.
+feedback_lyrics	متن ترانه‌ها
+feedback_ads	تبلیغات
+feedback_missing_file	فایل پیدا نشد
+feedback_unplayable	فایل پخش نمی‌شود
+feedback_stops	موسیقی قطع می‌شود
+feedback_slow	برنامه کند است
+feedback_other	سایر
+feedback_details	جزئیات *
+feedback_details_hint	نظر، ایده یا مشکل خود را بنویسید…
+feedback_attachments	نماگرفت یا ویدیو (اختیاری)
+music_reminders	یادآورهای موسیقی
+version_label	نسخهٔ %1$s
+rate_stone	به ما امتیاز دهید
+privacy_policy	سیاست حریم خصوصی
+terms_service	شرایط استفاده
+open_source_licenses	مجوزهای متن‌باز
+theme_dark	زغالی
+theme_gray	خاکستری
+theme_midnight	نیمه‌شب
+theme_amoled	سیاه AMOLED
+theme_light	روشن
+play_with_others	پخش همراه با برنامه‌های دیگر
+play_with_others_hint	اجازه می‌دهد صدای Stone با برنامه‌های دیگر ترکیب شود.
+gapless	پخش بدون مکث
+gapless_hint	آهنگ‌ها را بدون سکوت بینشان به هم وصل می‌کند و از سکوت ضبط‌شده در ابتدا و انتهای هر فایل می‌گذرد.
+crossfade	گذر نرم
+crossfade_hint	انتهای هر آهنگ را آرام می‌کند و آهنگ بعدی را به‌آرامی وارد می‌کند.
+notify_new_files	اطلاع از فایل‌های جدید
+audio_output_intro	ببینید Android اکنون از کدام خروجی استفاده می‌کند. انتخاب پیشرفته به سیستم و دستگاه‌های متصل بستگی دارد.
+audio_output_current	خروجی فعلی
+audio_output_open_settings	باز کردن تنظیمات صدای سیستم
+restore_defaults	بازگرداندن پیش‌فرض‌ها
+playlist_cover_title	جلد فهرست پخش
+playlist_cover_message	جلد دلخواه خود را انتخاب کنید یا به موزاییک خودکار جلدها برگردید.
+choose_cover	انتخاب جلد
+restore_automatic_cover	بازگشت به خودکار
+playing	در حال پخش
+empty_playlist	فهرست پخش خالی
+video_metadata_description	توضیح یا نظر
+video_metadata_author	نویسنده یا سازنده
+video_metadata_date	تاریخ
+video_metadata_genre	سبک
+video_metadata_frame	استفاده از فریم فعلی
+video_metadata_internal_status	تغییرات ویدیوهای .mmpt5 بدون بازنویسی فایل در Stone ذخیره می‌شوند.
+video_metadata_saved_native	فراداده در فایل نوشته و در Stone ذخیره شد.
+video_metadata_saved_internal	فراداده در Stone ذخیره شد؛ فایل اصلی تغییر نکرد.
+video_metadata_native_failed	تغییر فایل ممکن نشد. تغییرات در Stone ذخیره شد.
+video_metadata_keywords	برچسب‌ها (کلیدواژه‌ها)
+video_metadata_keywords_hint	کنسرت، زنده، 2024
+video_metadata_date_hint	YYYY یا YYYY-MM-DD
+video_metadata_remove_cover	حذف تصویر کوچک
+video_metadata_image_failed	ذخیرهٔ تصویر ممکن نشد
+video_metadata_save_failed	ذخیرهٔ فراداده ممکن نشد
+device_scan	اسکن کل دستگاه
+device_scan_subtitle	فایل‌های .mmpt2 و .mmpt5 شما را در فهرست Android جستجو می‌کند. اگر نبودند، پوشهٔ آن‌ها را انتخاب کنید.
+device_scan_hint	Stone از فهرست رسانهٔ Android استفاده می‌کند: سریع است و هر فایل را باز نمی‌کند. پوشه‌هایی که دستی انتخاب کرده‌اید هم کار می‌کنند.
+auto_rescan	اسکن خودکار
+auto_rescan_subtitle	هنگام باز کردن Stone کتابخانه را به‌روز می‌کند (حداکثر هر ۱۵ دقیقه).
+device_scan_granted	دسترسی داده شد: کل دستگاه اسکن می‌شود.
+device_scan_missing	اجازهٔ دسترسی به موسیقی و ویدیو نیست.
+device_scan_grant	دادن دسترسی
+device_scan_open_settings	باز کردن تنظیمات برنامه
+tags_saved_in_file	برچسب‌ها در فایل اصلی ذخیره شد.
+tags_format_unsupported	برچسب‌ها فقط در فایل‌های .mmpt2 ویرایش می‌شوند. ابتدا این فایل را تبدیل کنید.
+audio_mode_sleepy	خواب
+audio_mode_sleepy_info	برای گوش دادن در تخت بدون مزاحمت برای دیگران: صدای حداکثر روی ۱۰٪ می‌ماند و پایین‌ترین سطح‌ها نرم شنیده می‌شوند. باتری را حفظ می‌کند.
+audio_mode_sports	ورزش
+audio_mode_sports_info	برای تمرکز در حرکت: کیفیت خوب و پخش پایدار. آماده برای حذف نویز.
+anc_coming_soon	حذف نویز با هدفون‌های سیمی می‌آید. فعلاً در دسترس نیست.
+anc	حذف نویز (ANC)
+folder_count#one	%1$d پوشه
+folder_count#other	%1$d پوشه
+video_rotate	چرخاندن صفحه
+video_rewind_10	۱۰ ثانیه عقب
+video_forward_10	۱۰ ثانیه جلو
+video_mute	بی‌صدا
+play_mode	حالت پخش
+information	اطلاعات
+video_scale_short_auto	خودکار
+video_scale_short_fit	اصلی
+video_scale_short_zoom	پر کردن
+video_scale_short_fill	کشیدن
+repeat_off	تکرار خاموش
+hold_speed_banner	سرعت پخش
+selection_add_to	افزودن به
+selection_play_next	پخش در نوبت بعد
+selection_no_playlists	هنوز فهرستی ندارید. در زبانهٔ فهرست‌های پخش یکی بسازید.
+close	بستن
+tags_edit_title	ویرایش برچسب‌ها
+video_edit_title	ویرایش اطلاعات ویدیو
+tags_suggestion	اطلاعات پیشنهادی آهنگ
+tags_suggestion_name	نام: %1$s
+tags_suggestion_artist	هنرمند: %1$s
+tags_replace	جایگزینی
+tags_name	نام
+tags_artist_hint	نام هنرمند را وارد کنید
+tags_change	تغییر
+tags_path	مسیر فایل
+tags_duration	مدت
+tags_size	اندازه
+video_more_details	جزئیات بیشتر
+color_gold	طلایی
+color_blue	آبی
+color_white	سفید
+color_coffee	قهوه‌ای
+color_green	سبز
+color_red	قرمز
+color_purple	بنفش
+color_pink	صورتی
+color_soft	خاکستری ملایم
+color_accent	مثل رنگ تأکید
+theme_coffee	قهوه
+theme_golden	طلایی تیره
+custom_intro	رنگ‌ها، اندازه‌ها، تصاویر و نام Stone را تغییر دهید. تغییرات فوراً دیده می‌شوند.
+custom_accent	رنگ تأکید (خطوط، انتخاب، نمادهای فعال)
+custom_text_color	رنگ متن
+custom_icon_color	رنگ نمادها
+custom_font_size	اندازهٔ قلم
+custom_icon_size	اندازهٔ نمادها
+custom_background	تصویر پس‌زمینه
+custom_avatar	تصویر شخصی (فقط داخل Stone)
+custom_pick_image	انتخاب از گالری
+custom_remove_image	حذف
+custom_app_name	نام برنامه
+custom_app_name_hint	داخل Stone و روی میان‌بُر نمایش داده می‌شود.
+custom_shortcut	ساخت میان‌بُر با این نام و تصویر
+custom_shortcut_hint	Android اجازه نمی‌دهد برنامه نماد یا نامش را در کشوی برنامه‌ها تغییر دهد؛ میان‌بُر با تصویر و نامی که انتخاب کرده‌اید روی صفحهٔ اصلی ظاهر می‌شود.
+custom_shortcut_unsupported	لانچر شما از میان‌بُرهای سنجاق‌شده پشتیبانی نمی‌کند.
+custom_reset	بازنشانی شخصی‌سازی
+audio_mode_custom	دلخواه
+audio_mode_custom_info	حداکثر صدا و تقویت دلخواه شما (تنظیمات › سطح‌های صدا).
+audio_levels_title	سطح‌های صدا
+audio_levels_intro	حداکثر صدا و تقویت هر حالت را تنظیم کنید. تقویت، صدا را روی صدای Android کم یا زیاد می‌کند.
+audio_levels_battery	صرفه‌جویی باتری همیشه از ۱۰۰٪ Android بدون جلوه استفاده می‌کند.
+audio_levels_reset	بازنشانی سطح‌ها
+layout_compact_action	نمایش به‌صورت فهرست فشرده
+theme_ocean	اقیانوس
+theme_forest	جنگل
+theme_wine	شرابی
+theme_violet	بنفشه
+theme_slate	سنگ لوح
+api_copied	کپی شد
+api_confirm_title	یک عامل می‌خواهد تغییری ایجاد کند
+api_confirm_allow	اجازه دادن
+api_confirm_deny	رد کردن
+color_orange	نارنجی
+color_teal	سبزآبی
+color_custom	رنگ من
+custom_hue	فام
+custom_saturation	اشباع
+custom_brightness	روشنایی
+custom_color_hint	لغزنده‌ها را جابه‌جا کنید یا رنگی مثل #3FA7FF وارد کنید.
+custom_launcher_icon	نماد و شخصیت در صفحهٔ اصلی
+custom_launcher_icon_hint	شخصیت انتخاب‌شده داخل Stone و به‌عنوان نماد صفحهٔ اصلی نمایش داده می‌شود. برخی لانچرها چند ثانیه برای به‌روزرسانی زمان می‌خواهند.
+sleep_timer_remaining	%1$s مانده · تا %2$s
+sleep_add_minutes	+%1$d دقیقه
+sleep_fade_out	کم کردن تدریجی صدا در پایان
+sleep_fade_out_hint	صدا در نیم دقیقهٔ آخر به‌آرامی کم می‌شود.
+sleep_end_of_track	در پایان این آهنگ
+crossfade_seconds	%1$d ثانیه
+mascot_penguin	پنگوئن
+mascot_panda	پاندا
+mascot_koala	کوآلا
+mascot_otter	سمور آبی
+feedback_header_hint	دربارهٔ پیشنهاد، ایده یا مشکل خود بگویید تا به بهتر شدن برنامه کمک کنید.
+feedback_send_report	ارسال گزارش
+feedback_send_suggestion	ارسال پیشنهاد
+onboarding_choose_language	زبان خود را انتخاب کنید
+onboarding_start	شروع
+onboarding_permission_title	برای پخش موسیقی و ویدیوهای شما
+onboarding_permission_hint	به Stone اجازهٔ دسترسی به موسیقی و ویدیوهای این گوشی را بدهید. جستجو بلافاصله پس از اجازه شروع می‌شود تا وقتی وارد شدید همه چیز آماده باشد.
+lyrics_auto_title	یافتن خودکار
+lyrics_auto_searching	جستجو در lrclib.net…
+lyrics_auto_none	این آهنگ پیدا نشد. در وب امتحان کنید.
+lyrics_auto_offline	اتصال به lrclib.net برقرار نیست. در وب امتحان کنید.
+lyrics_auto_web	جستجو در وب
+lyrics_auto_synced	همگام
+lyrics_auto_plain	متن
+lyrics_auto_match	تطابق: %1$d%%
+lyrics_browser_select_hint	روی کپی بزنید: Stone متن ترانه را پیدا کرده و به ویرایشگر می‌برد. اگر پیدا نکرد، آن را در صفحه انتخاب کنید.
+custom_background_wallpaper	کاغذدیواری
+custom_background_focus	تمرکز
+custom_background_opacity	تیرگی: %1$d%%
+custom_background_hint	هرچه تیرگی بیشتر باشد، عکس بیشتر دیده می‌شود ولی خواندن متن سخت‌تر است. تمرکز وسط را روشن و لبه‌ها را تیره می‌کند.
+lyrics_browser_failed	صفحه بارگیری نشد. اتصال را بررسی کنید یا منبع دیگری را از بالا انتخاب کنید.
+new_files_split	آهنگ‌ها: %1$d · ویدیوها: %2$d
+notify_new_files_hint	وقتی اسکن آهنگ یا ویدیوی جدیدی پیدا کند، خبر می‌دهد.
+new_files_title#one	%1$d فایل جدید در Stone
+new_files_title#other	%1$d فایل جدید در Stone
+play_mode_all	تکرار همه
+play_mode_one	تکرار یک آهنگ
+play_mode_shuffle	پخش تصادفی همه
+playlist_no_songs_yet	هنوز آهنگی نیست
+artwork_shape	شکل جلد
+artwork_round	شکل گرد
+artwork_square	شکل مربع
+artwork_fullscreen	تمام‌صفحه
+artwork_fullscreen_hint	جلد کل پخش‌کننده را پشت کنترل‌ها پر می‌کند
+genres	سبک‌ها
+genre_unknown	بدون سبک
+genre_count#one	%1$d سبک
+genre_count#other	%1$d سبک
+custom_font_style	سبک قلم
+custom_font_roman	معمولی
+custom_font_italic	ایتالیک
+widget_idle	برای باز کردن Stone ضربه بزنید
+widget_description	موسیقی را از صفحهٔ اصلی کنترل کنید
+recommendations_title	پیشنهادهایی برای شما
+recommendations_empty	برای دریافت پیشنهاد، موسیقی بیشتری اضافه کنید.
+lyrics_follow	دنبال کردن آهنگ
+lyrics_file_saved	متن ترانه داخل فایل هم ذخیره شد: هنگام ارسال آهنگ همراه آن می‌رود.
+lyrics_file_failed	متن ترانه در Stone ذخیره شد، اما نه در فایل: %1$s
+lyrics_file_unsupported	متن ترانه در Stone ذخیره شد. فقط فایل‌های .mmpt2 می‌توانند متن را داخل فایل نگه دارند.
+settings_section_audio	صدا
+settings_section_video	ویدیو
+settings_section_notifications	اعلان‌ها
+personalization_title	پوسته و شخصی‌سازی
+notify_songs	آهنگ‌های جدید
+notify_videos	ویدیوهای جدید
+notify_when	زمان اطلاع‌رسانی
+notify_instant	فوری
+notify_scheduled	در خلاصهٔ روزانهٔ زمان‌بندی‌شده
+notify_time	زمان خلاصه
+reminder_time	زمان یادآوری
+music_reminders_hint	دعوتی روزانه برای گوش دادن به موسیقی در ساعتی که انتخاب می‌کنید.
+reminder_title	وقت موسیقی شماست
+reminder_text	برای باز کردن Stone و ادامهٔ گوش دادن ضربه بزنید.
+notify_inexact	برای صرفه‌جویی باتری، Android ممکن است اعلان‌های زمان‌بندی‌شده را چند دقیقه زودتر یا دیرتر نشان دهد.
+settings_output_and_alerts	خروجی صدا
+audio_levels_pick	برای تنظیم صدا یک حالت انتخاب کنید.
+audio_levels_sleepy_hint	صدای نرم
+audio_levels_balanced_hint	برای هر روز
+audio_levels_hifi_hint	قدرت بیشتر
+audio_levels_custom_hint	به سلیقهٔ شما
+audio_levels_active	فعال
+audio_levels_independent	تنظیمات جداگانهٔ این حالت
+audio_levels_max	حداکثر صدا
+audio_levels_gain	تقویت
+audio_levels_saved	تغییرات فقط در این حالت ذخیره می‌شوند.
+tags_auto_title	پر کردن خودکار
+tags_auto_searching	جستجوی آهنگ…
+tags_auto_none	این آهنگ پیدا نشد.
+tags_auto_offline	اتصال به کاتالوگ برقرار نیست. اینترنت را بررسی کنید.
+video_unlock	باز کردن قفل
+video_lock	قفل صفحه
+video_size	اندازه
+video_background_play	پخش در پس‌زمینه
+video_night_mode	حالت شب
+video_brightness	روشنایی
+video_volume	صدا
+video_properties	ویژگی‌ها
+video_duration	مدت
+video_resolution	وضوح
+video_file_size	اندازهٔ فایل
+video_modified	تغییر یافته
+crash_last_title	آخرین بسته شدن ناگهانی
+crash_last_hint	کپی یا هم‌رسانی کنید تا بتوانیم آن را درست کنیم. فقط در همین گوشی ذخیره می‌شود.
+crash_copy	کپی
+hub_link_permission	اتصال به Gateway Hub
+act_permission	فرمان‌های بین برنامه‌های خانواده
+quick_tools	ابزارهای سریع
+mode_on	روشن
+mode_off	خاموش
+look_tab_appearance	ظاهر
+look_tab_player	پخش‌کننده
+look_tab_identity	هویت
+artwork_spin	چرخش هنگام پخش
+look_preview	پیش‌نمایش
+look_preview_song	آهنگ نمونه
+genre_sort_name	نام (الف–ی)
+genre_sort_name_reverse	نام (ی–الف)
+genre_sort_most	اول با آهنگ‌های بیشتر
+genre_sort_least	اول با آهنگ‌های کمتر
+hub_ipc_title	اتصال IPC با Gateway Hub
+hub_ipc_intro	Stone هیچ درگاهی باز نمی‌کند و پیوند عمومی ندارد: ابزارهایش فقط از راه IPC بومی Android در دسترس Arka (Gateway Hub) است. Arka تصمیم می‌گیرد با صدا، در گفتگو یا از راه پل بیرونی‌اش از چه چیزی استفاده کند.
+hub_ipc_on	Arka می‌تواند از ابزارهای Stone استفاده کند
+hub_ipc_off	هیچ‌کس بیرون از Stone نمی‌تواند از ابزارهایش استفاده کند
+hub_ipc_secure	امضا تأیید شد · کانال IPC احرازشده
+hub_ipc_secure_hint	فقط بستهٔ رسمی Arka با امضای خود شما. هر درخواست امضا شده است (HMAC-SHA256 برای هر جلسه). ۰ درگاه باز.
+hub_ipc_go	رفتن به Hub
+hub_ipc_activity	فعالیت اخیر
+hub_ipc_none	Arka هنوز چیزی را فراخوانی نکرده است.
+hub_ipc_denied	رد شد
+hub_ipc_no_arka	برای اتصال Stone، Arka (Gateway Hub) را نصب کنید.
+hub_ipc_status_on	متصل از راه IPC
+hub_ipc_status_off	غیرفعال
+motor_folder	پوشهٔ مقصد
+conv_menu	مبدل
+conv_hint	موسیقی را به .mmpt2 و ویدیو را به .mmpt5 تبدیل کنید؛ قالب‌های خود Stone که فقط آن‌ها را پخش می‌کند. پوشهٔ مبدأ و مقصد را انتخاب کنید؛ فایل‌های اصلی دست‌نخورده می‌مانند.
+conv_formats	MP3، M4A، AAC، FLAC، OGG و WAV (به .mmpt2) و ویدیوهای MP4، MOV، M4V و 3GP (به .mmpt5، با کدک ویدیوی خود Stone؛ هر ویدیو چند دقیقه طول می‌کشد) را می‌پذیرد.
+conv_source	پوشهٔ مبدأ
+conv_destination	پوشهٔ مقصد
+conv_no_folder	انتخاب نشده
+conv_pick	انتخاب پوشه
+conv_change	تغییر
+conv_start	شروع تبدیل
+conv_stop	توقف
+conv_slow	تبدیل آرام
+conv_slow_hint	یک آهنگ در هر بار با مکث: گوشی داغ نمی‌شود و برنامه‌های دیگر روان می‌مانند. بیشتر طول می‌کشد.
+conv_same_folder	مبدأ و مقصد نمی‌توانند یک پوشه باشند.
+conv_progress	در حال تبدیل %1$d از %2$d: %3$s
+conv_done	انجام شد: %1$d تبدیل شد، %2$d از قبل بود، %3$d با خطا.
+conv_completed#one	%1$d آهنگ از قبل تبدیل‌شده جلد و برچسب‌ها را از نسخهٔ اصلی گرفت.
+conv_completed#other	%1$d آهنگ از قبل تبدیل‌شده جلد و برچسب‌ها را از نسخه‌های اصلی گرفتند.
+conv_stopped	متوقف شد: %1$d تبدیل شد، %2$d از قبل بود، %3$d با خطا. می‌توانید بقیه را ادامه دهید.
+conv_empty	پوشهٔ مبدأ صدا یا ویدیویی با قالب پشتیبانی‌شده ندارد.
+conv_no_engine	موتور Stone در این گوشی در دسترس نیست.
+conv_no_access	Stone نمی‌تواند پوشهٔ مبدأ را بخواند یا در پوشهٔ مقصد بنویسد.
+new_music_channel	موسیقی جدید برای تبدیل
+new_music_text	به .mmpt2 / .mmpt5 تبدیل شود؟ فقط همین موسیقی تبدیل می‌شود، نه کل پوشه.
+new_music_convert	تبدیل
+new_music_busy	مبدل در حال کار است. در تنظیمات › مبدل ببینید.
+new_music_title#one	%1$d آهنگ جدید تبدیل نشده
+new_music_title#other	%1$d آهنگ جدید تبدیل نشده
+new_music_converting#one	در حال تبدیل %1$d فایل جدید…
+new_music_converting#other	در حال تبدیل %1$d فایل جدید…
+color_palette	پالت
+sort_language	زبان
+tags_language_hint	مثلاً: fas، eng، فارسی
+playlist_edit	ویرایش
+playlist_change_image	تغییر تصویر
+add_songs	افزودن آهنگ
+add_action	افزودن
+delete_playlist	حذف فهرست پخش
+delete_playlist_message	فهرست حذف می‌شود؛ آهنگ‌ها در کتابخانهٔ شما می‌مانند.
+sort_added	ترتیب افزودن
+rename	تغییر نام
+playlist_remove_selected	حذف (%1$d)
+state_error_title	مشکلی پیش آمد
+state_error_message	تکمیل نشد. می‌توانید برگردید یا دوباره امتحان کنید.
+state_retry	تلاش دوباره
+state_back	بازگشت
+state_offline	اتصال وجود ندارد. کارهایی که به اینترنت نیاز دارند پس از وصل شدن انجام می‌شوند.
+state_loading	در حال بارگیری
+state_songs_message	پوشه‌ای را که موسیقی‌تان را در آن نگه می‌دارید انتخاب کنید تا Stone آن را اینجا نشان دهد.
+state_songs_action	انتخاب پوشهٔ موسیقی
+state_videos_message	پوشه‌ای را که ویدیوهایتان را در آن نگه می‌دارید انتخاب کنید تا اینجا نمایش داده شوند.
+state_videos_action	انتخاب پوشهٔ ویدیو
+state_search_message	کلمات دیگری را امتحان کنید یا جستجو را پاک کنید.
+state_smart_empty_title	هنوز آهنگی اینجا نیست
+state_favorites_message	روی قلب یک آهنگ بزنید تا اینجا نمایش داده شود.
+state_recent_message	آهنگ‌هایی که گوش می‌دهید اینجا نمایش داده می‌شوند.
+state_most_message	موسیقی گوش دهید تا اینجا ببینید چه چیزی بیشتر پخش می‌شود.
+state_lyrics_message	آهنگ‌هایی که متن ذخیره‌شده دارند اینجا نمایش داده می‌شوند.
+state_picker_empty_title	آهنگی برای افزودن باقی نمانده
+state_picker_empty_message	همهٔ آهنگ‌های شما از قبل در این فهرست پخش هستند.
+state_playlist_name_required	یک نام برای فهرست پخش بنویسید.
+state_video_date_invalid	از YYYY، YYYY-MM یا YYYY-MM-DD با تاریخی که وجود دارد استفاده کنید.
+state_hex_invalid	از قالب ‎#RRGGBB استفاده کنید، مثلاً ‎#C5A65C.
+state_cover_download_failed	بارگیری جلد ممکن نشد. اینترنت را بررسی کنید یا یکی از گالری خود انتخاب کنید.

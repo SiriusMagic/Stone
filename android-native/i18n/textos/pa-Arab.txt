@@ -1,0 +1,621 @@
+home	مکھ صفحہ
+choose_song_to_play	چلاؤن لئی گانا چنو
+open_player	پلیئر کھولو
+open_video	ویڈیو کھولو
+playback_channel	پلے بیک
+choose_folder	فولڈر شامل کرو
+search	گانے، فنکار، البم لبھو…
+songs	گانے
+folders	فولڈر
+artists	فنکار
+albums	البم
+no_results	کوئی گانا نہیں لبھیا۔
+scan_failed	لائبریری اپڈیٹ نہیں ہو سکی۔ پچھلی لائبریری سانبھی ہوئی اے؛ بعد وچ فیر کوشش کرو۔
+scan_folder_unreadable	%1$s پڑھیا نہیں جا سکیا۔ دوبارہ چنن لئی ایتھے ٹیپ کرو؛ باقی لائبریری اپڈیٹ ہو گئی اے۔
+playback_failed	ایہ گانا نہیں چل سکدا۔ فائل تے اوہدے فولڈر دی اجازت چیک کرو۔
+playback_connect_failed	پلیئر نال جڑ نہیں سکیا۔ Stone دوبارہ کھولو۔
+play	چلاؤ
+pause	روکو
+next	اگلا
+previous	پچھلا
+back	واپس
+shuffle	رلا کے چلاؤ
+repeat	دہراؤ
+volume	آواز
+queue	قطار
+now_playing	ہن چل رہیا اے
+seek	پلے بیک دی تھاں
+search_toggle	لبھو
+clear_search	کھوج صاف کرو
+no_songs	ہلے کوئی گانا نہیں
+videos	ویڈیو
+video_count#one	%1$d ویڈیو
+video_count#other	%1$d ویڈیو
+audio_only	صرف آڈیو
+video_folders	ویڈیو فولڈر
+video_layout_grid	گرڈ وچ وکھاؤ
+video_layout_list	لسٹ وچ وکھاؤ
+playlists	پلے لسٹاں
+sort	ترتیب دیو
+settings	سیٹنگاں
+sort_title	سرناواں (A–Z)
+sort_duration	مدت
+sort_size	سائز
+sort_most_played	سب توں ودھ سنے
+sort_lyrics	گانیاں دے بول
+ascending	ودھدی ترتیب
+descending	گھٹدی ترتیب
+song_count#one	%1$d گانا
+song_count#other	%1$d گانے
+tap_to_play	چلاؤن لئی ٹیپ کرو
+player_now	ہن چل رہیا اے
+close_player	پلیئر بند کرو
+favorite	پسندیدہ
+more_options	ہور کم
+equalizer	ایکولائزر
+analyze_audio	آڈیو دا جائزہ لو
+compare_original	اصل نال ملاؤ
+lyrics	گانے دے بول
+lyrics_badge	بول
+lyrics_add	بول شامل کرو
+lyrics_edit	بول بدلو
+lyrics_paste	پیسٹ کرو
+save	سانبھو
+lyrics_placeholder	گانے دے بول یا LRC مواد پیسٹ کرو…
+no_lyrics	کوئی بول نہیں
+search_lyrics	بول لبھو
+lyrics_browser_title	بول لبھو
+lyrics_browser_copy	کاپی کرو
+lyrics_select_to_copy	پہلاں لکھت چنو۔
+go_to_current_song	چلدے گانے تے جاؤ
+clear_queue	قطار صاف کرو
+clear_queue_title	پلے بیک قطار صاف کرو
+clear_queue_message	کیہ چلدی پلے بیک قطار صاف کرنی اے؟
+hold_to_reorder	ترتیب بدلن لئی دبا کے رکھو
+repeat_one	اک دہراؤ
+repeat_all	سارے دہراؤ
+tag_editor	ٹیگ ایڈیٹر
+cover	کور
+add_to_playlist	پلے لسٹ وچ شامل کرو
+share	سانجھا کرو
+speed	رفتار
+set_ringtone	رنگ ٹون بناؤ
+sleep_timer	سون ٹائمر
+sleep_timer_active	سون ٹائمر چالو اے
+delete	مٹاؤ
+manage	سنبھالو
+delete_album	البم مٹاؤ
+select_all	سارے چنو
+selected_count#one	%1$d چنیا
+selected_count#other	%1$d چنے
+delete_selected_message#one	کیہ چنیا ہویا %1$d گانا مٹاؤنا اے؟
+delete_selected_message#other	کیہ چنے ہوئے %1$d گانے مٹاؤنے نیں؟
+video_scale	پیمانہ
+default_value	پہلوں مقرر
+off	بند
+minutes_later#one	%1$d منٹ بعد
+minutes_later#other	%1$d منٹ بعد
+finish_current_track	آخری ٹریک پورا کرو
+custom_sleep_time	ہور ویلا
+hours	گھنٹے
+minutes_short	منٹ
+set_sleep_timer	سون ٹائمر لاؤ
+custom	اپنی مرضی
+set_custom	لاؤ
+artist	فنکار
+album	البم
+genre	صنف
+ringtone_start	ٹکڑے دا شروع: %1$s
+ringtone_ready	رنگ ٹون لگ گئی
+ringtone_failed	رنگ ٹون نہیں لگ سکی
+allow_and_continue	اجازت دیو تے اگے ودھو
+delete_song_title	کیہ گانا مٹاؤنا اے؟
+delete_song_message	گانا «حال ای وچ مٹائے» وچ چلا جاوے گا۔ فائل آپ ہلے نہیں مٹدی۔
+cancel	منسوخ کرو
+eq_normal	عام
+eq_bass	باس ودھاؤ
+eq_voice	آواز ودھاؤ
+eq_treble	ٹریبل ودھاؤ
+eq_pop	پاپ
+eq_custom	اپنی مرضی
+eq_by_genre	صنف دے حساب نال
+eq_by_genre_hint	گانا بدلن تے اوہدی صنف دی سیٹنگ لگدی اے (الیکٹرانک، راک، لاطینی…)۔ جے صنف نہ ہووے تاں تہاڈی سیٹنگ رہندی اے۔
+eq_hiphop	ہپ ہاپ
+eq_rock	راک
+eq_electronic	الیکٹرانک
+eq_heavy_metal	ہیوی میٹل
+eq_folk	لوک موسیقی
+eq_dance	ناچ
+eq_jazz	جاز
+eq_classical	کلاسیکی
+eq_latin	لاطینی
+favorite_songs	پسندیدہ گانے
+recently_played	حال ای وچ سنے
+most_played	سب توں ودھ سنے
+with_lyrics	بولاں والے
+new_playlist	نویں پلے لسٹ
+playlist_name	پلے لسٹ دا ناں
+create	بناؤ
+add_to_playlist_title	پلے لسٹ وچ شامل کرو
+no_playlists	پہلاں پلے لسٹ بناؤ
+recently_deleted	حال ای وچ مٹائے
+restore	واپس لیاؤ
+recently_deleted_hint	واپس لیاؤ یا ڈیوائس توں پکا مٹاؤ۔
+trash_empty	ردی خالی اے۔
+empty_trash	خالی کرو
+delete_forever	پکا مٹاؤ
+delete_forever_title	کیہ پکا مٹاؤنا اے؟
+delete_forever_message#one	%1$d گانے دی فائل ڈیوائس توں مٹ جاوے گی۔ ایہنوں واپس نہیں کیتا جا سکدا۔
+delete_forever_message#other	%1$d گانیاں دیاں فائلاں ڈیوائس توں مٹ جان گیاں۔ ایہنوں واپس نہیں کیتا جا سکدا۔
+delete_forever_failed#one	%1$d فائل مٹائی نہیں جا سکی۔ فولڈر دی اجازت چیک کرو۔
+delete_forever_failed#other	%1$d فائلاں مٹائیاں نہیں جا سکیاں۔ فولڈر دی اجازت چیک کرو۔
+video_media	ویڈیو
+no_videos	ہلے کوئی ویڈیو نہیں
+choose_video_folder	ویڈیو فولڈر چنو
+hardware_acceleration	ہارڈویئر تیزی
+hardware_acceleration_intro	ملنا ڈیوائس، آڈیو آؤٹ پٹ تے فارمیٹ اتے منحصر اے۔
+accel_automatic	آپے
+accel_disabled	بند
+accel_decoding	ڈیکوڈنگ تیزی
+accel_full	پوری تیزی
+accel_adaptive	بیٹری دی ودھ توں ودھ بچت
+accel_automatic_info	Android ٹھیک رستہ آپ چندا اے۔
+accel_disabled_info	وادھو تیزی نہیں منگی جاندی۔
+accel_decoding_info	جدوں ہو سکے ہارڈویئر ڈیکوڈنگ نوں پہل دیندا اے۔
+accel_full_info	جے ہارڈویئر سہارا دیوے تاں آڈیو offload نوں پہل دیندا اے۔
+accel_adaptive_info	لگاتار کم گھٹاؤندا اے: جدوں آڈیو آؤٹ پٹ اجازت دیوے پروسیسر خالی کردا اے تے محفوظ متبادل رستہ رکھدا اے۔
+hardware_acceleration_note	ڈیکوڈنگ تیزی تے آڈیو offload اکو شے نہیں۔ Android عام رستے تے واپس جا سکدا اے۔
+settings_theme	تھیم
+immersive_screen	پوری سکرین
+immersive_screen_hint	پوری ایپ وچ سسٹم بار لکاؤندا اے: مکھ صفحہ، لائبریری، پلیئر، ویڈیو، پلے لسٹاں تے سیٹنگاں۔ Android اشارے نال ایہناں نوں کجھ چر لئی وکھا سکدا اے۔
+settings_language	زبان
+settings_playback	پلے بیک سیٹنگاں
+video_settings	ویڈیو
+video_settings_hint	لیٹویں ویڈیو پوری سکرین وچ کھلدے نیں تے بغیر بگاڑ دے اوہنوں بھردے نیں۔ کٹائی پلیئر دے کنٹرولاں وچ بدلی جا سکدی اے۔
+video_controls	ویڈیو کنٹرول
+video_controls_hint	جھلک تے ویڈیو پلیئر تھلے دے آئیکن چنو تے ترتیب دیو۔
+video_preview_empty	ویڈیو جھلک
+video_preview_empty_hint	پہلاں ویڈیو چنو۔ Stone ایتھے آخری چلایا ہویا سانبھے گا۔
+move_up	اتے لے جاؤ
+move_down	تھلے لے جاؤ
+video_scale_auto	آپے (لیٹویں ہون تے ZOOM، کھڑویں ہون تے FIT)
+video_scale_fit	پورا لاؤ (FIT، بغیر کٹائی)
+video_scale_zoom	بھرو (ZOOM، تناسب رکھدا اے)
+video_scale_fill	کھچو (FILL، بگاڑ سکدا اے)
+video_scale_toggle	کٹائی بدلو
+settings_search_hint	سیٹنگاں لبھو…
+settings_no_results	ایس کھوج لئی کوئی سیٹنگ نہیں۔
+settings_section_library	لائبریری
+settings_section_system	سسٹم
+settings_section_appearance	اپنا بناؤ
+settings_section_about	مدد تے Stone بارے
+playback_section_mode	موڈ تے معیار
+playback_section_behavior	ورتارا
+audio_mode	پلے بیک موڈ
+system_diagnostics	ودھیا سسٹم جانچ
+system_diagnostics_hint	Stone دی حالت، میموری، CPU، آڈیو، بیٹری تے درجہ حرارت — لوڑ ویلے۔
+diagnostics_system_status	سسٹم دی حالت
+diagnostics_device	ڈیوائس
+diagnostics_device_model	ماڈل
+diagnostics_api_level	API لیول
+audio_diagnostics_intro	ایہ ڈیٹا صرف ایہ سکرین کھولن تے پڑھیا جاندا اے۔ Stone پچھوکڑ وچ کجھ وی نہیں ویکھدا۔
+refresh_metrics	ڈیٹا تازہ کرو
+device_ram_used	ڈیوائس دی ورتی RAM
+ram_available	ملدی RAM
+process_heap	Stone دی میموری
+battery_level	بیٹری
+diagnostics_running	جانچ ہو رہی اے…
+start_diagnostics	جانچ شروع کرو
+diagnostics_summary	خلاصہ
+device_memory	ڈیوائس میموری
+diagnostics_audio	آڈیو
+audio_ab_title	آڈیو A/B جانچ (صرف جانچ لئی)
+audio_ab_hint	A ہن والا ورتارا رکھدا اے۔ B Android یا Stone دی آواز بدلے بغیر LoudnessEnhancer نوں چھڈ دیندا اے۔
+audio_ab_mode_a	موڈ A: ہن والا ورتارا
+audio_ab_mode_b	موڈ B: LoudnessEnhancer توں بغیر
+audio_ab_mark_loud	وادھا نشان لاؤ
+audio_ab_mark_normal	برابری نشان لاؤ
+diagnostics_energy	توانائی
+diagnostics_advanced	ودھیا جانچ
+diagnostic_status	حالت
+cpu_stone	Stone CPU
+cpu_threads	چالو تھریڈ
+pss_total	کل PSS
+pss_native	نیٹو PSS
+pss_dalvik	سنبھالی PSS
+native_heap	نیٹو heap
+audio_route	آڈیو رستہ
+audio_errors	پلے بیک غلطیاں
+audio_latency	دیر
+battery_temperature	بیٹری دا درجہ حرارت
+charging_state	چارجنگ
+charging	چارج ہو رہی اے
+not_charging	چارج نہیں ہو رہی
+thermal_status	گرمی دی حالت
+low_memory	میموری گھٹ اے
+low_memory_threshold	گھٹ میموری دی حد
+session_samples	سیشن وچ نمونے
+not_available	نہیں ملدا
+stone_consumption	Stone دا خرچ
+stone_consumption_hint	صرف Stone پروسیس دا ڈیٹا؛ فون دا کل خرچ نہیں۔
+diagnostics_limitations	اصل دیر، mAh وچ ٹھیک خرچ تے ڈیوائس دیاں کجھ خوبیاں عام Android API راہیں نہیں ملدیاں۔ ایہناں نوں اصل ناپ وانگ نہیں وکھایا جاندا۔
+export_diagnostics	JSON رپورٹ سانجھی کرو
+audio_mode_intro	چنو تسیں موسیقی کویں سننا چاہندے او۔
+audio_mode_battery	بیٹری بچت
+audio_mode_balanced	متوازن
+audio_mode_hifi	سنیما
+audio_mode_battery_info	بیٹری ودھ چلے، ایس لئی چالو ہون تے CPU بوجھ گھٹاؤندا اے تے آڈیو اثر بند کردا اے۔
+audio_mode_balanced_info	خرچ، ٹکاؤ تے معیار وچ توازن۔
+audio_mode_hifi_info	جے ڈیوائس اجازت دیوے تاں معیار تے پوری تیزی نوں پہل دیندا اے۔
+quick_action_activated	%1$s چالو کیتا
+about_stone	Stone بارے
+feedback_title	رائے تے مشورے
+feedback_report_bug	غلطی دی رپورٹ کرو
+feedback_suggest_feature	خوبی دا مشورہ دیو
+feedback_send_opinion	رائے گھلو
+feedback_category	قسم
+feedback_add_attachment	سکرین شاٹ شامل کرو
+feedback_remove_attachment	نتھی ہٹاؤ
+feedback_include_technical	ورژن، Android تے ہن والی سکرین شامل کرو (مرضی نال)
+feedback_review_before_share	کجھ وی آپے نہیں گھلیا جاندا۔ کیہڑی ایپ نال گھلنا اے، ایہ تسیں چندے او۔
+feedback_share_title	Stone رپورٹ سانجھی کرو
+feedback_subject	Stone رپورٹ
+feedback_no_share_app	رپورٹ سانجھی کرن لئی کوئی ایپ نہیں۔
+feedback_type_line	قسم: %1$s
+feedback_category_line	زمرہ: %1$s
+feedback_technical_header	اجازت والا تکنیکی ڈیٹا
+feedback_app_version	Stone ورژن: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	سکرین: %1$s
+feedback_shake_title	رپورٹ لئی ہلاؤ
+feedback_shake_hint	جدوں تسیں فون جان بجھ کے ہلاؤندے او فارم کھلدا اے۔
+feedback_lyrics	گانیاں دے بول
+feedback_ads	اشتہار
+feedback_missing_file	فائل نہیں لبھی
+feedback_unplayable	فائل نہیں چلدی
+feedback_stops	موسیقی رک جاندی اے
+feedback_slow	ایپ ہولی چلدی اے
+feedback_other	ہور
+feedback_details	تفصیل *
+feedback_details_hint	اپنی رائے، خیال یا مسئلہ دسو…
+feedback_attachments	سکرین شاٹ یا ویڈیو (مرضی نال)
+music_reminders	موسیقی یاد دہانیاں
+version_label	ورژن %1$s
+rate_stone	سانوں ریٹ کرو
+privacy_policy	پرائیویسی پالیسی
+terms_service	سروس دیاں شرطاں
+open_source_licenses	اوپن سورس لائسنس
+theme_dark	گریفائٹ
+theme_gray	سلیٹی
+theme_midnight	ادھی رات
+theme_amoled	AMOLED کالا
+theme_light	ہلکا
+play_with_others	ہور ایپاں نال چلاؤ
+play_with_others_hint	Stone دی آواز نوں ہور ایپاں نال رلن دیندا اے۔
+gapless	بغیر وقفے پلے بیک
+gapless_hint	گانیاں نوں وچکار چپ توں بغیر جوڑدا اے تے ہر فائل دے شروع تے انت دی ریکارڈ کیتی چپ چھڈ دیندا اے۔
+crossfade	ہولی تبدیلی
+crossfade_hint	ہر گانے دے انت تے آواز گھٹاؤندا اے جدوں اگلا شروع ہوندا اے۔
+notify_new_files	نویاں فائلاں بارے اطلاعاں
+audio_output_intro	ویکھو Android ہن کیہڑا آؤٹ پٹ ورت رہیا اے۔ ودھیا چون سسٹم تے جڑیاں ڈیوائساں اتے منحصر اے۔
+audio_output_current	ہن والا آؤٹ پٹ
+audio_output_open_settings	سسٹم آڈیو سیٹنگاں کھولو
+restore_defaults	پہلوں مقرر واپس لیاؤ
+playlist_cover_title	پلے لسٹ کور
+playlist_cover_message	اپنا کور چنو یا آپے بنے کوراں دے موزیک تے واپس جاؤ۔
+choose_cover	کور چنو
+restore_automatic_cover	آپے والا واپس لیاؤ
+playing	چل رہیا اے
+empty_playlist	خالی پلے لسٹ
+video_metadata_description	تفصیل یا ٹپنی
+video_metadata_author	لکھاری یا بناؤن والا
+video_metadata_date	تاریخ
+video_metadata_genre	صنف
+video_metadata_frame	ہن والا فریم ورتو
+video_metadata_internal_status	.mmpt5 ویڈیو وچ تبدیلیاں فائل نوں دوبارہ لکھے بغیر Stone وچ سانبھیاں جاندیاں نیں۔
+video_metadata_saved_native	میٹا ڈیٹا فائل وچ لکھیا گیا تے Stone وچ سانبھیا گیا۔
+video_metadata_saved_internal	میٹا ڈیٹا Stone وچ سانبھیا گیا؛ اصل فائل نہیں بدلی۔
+video_metadata_native_failed	فائل نہیں بدلی جا سکی۔ تبدیلیاں Stone وچ سانبھیاں گئیاں۔
+video_metadata_keywords	ٹیگ (کنجی لفظ)
+video_metadata_keywords_hint	میلہ، لائیو، 2024
+video_metadata_date_hint	2024 یا 2024-05-31
+video_metadata_remove_cover	تھمب نیل ہٹاؤ
+video_metadata_image_failed	تصویر سانبھی نہیں جا سکی
+video_metadata_save_failed	میٹا ڈیٹا سانبھیا نہیں جا سکیا
+device_scan	پوری ڈیوائس سکین کرو
+device_scan_subtitle	تہاڈیاں .mmpt2 تے .mmpt5 فائلاں Android فہرست وچ لبھدا اے۔ جے نہ دسن تاں اوہناں دا فولڈر چنو۔
+device_scan_hint	Stone Android میڈیا فہرست ورتدا اے: تیز اے تے ہر فائل نہیں کھولدا۔ ہتھ نال چنے فولڈر وی کم کردے نیں۔
+auto_rescan	آپے سکین
+auto_rescan_subtitle	Stone کھولن تے لائبریری اپڈیٹ کردا اے (ودھ توں ودھ ہر 15 منٹ وچ اک واری)۔
+device_scan_granted	رسائی ملی: پوری ڈیوائس سکین ہو رہی اے۔
+device_scan_missing	موسیقی تے ویڈیو دی اجازت نہیں۔
+device_scan_grant	رسائی دیو
+device_scan_open_settings	ایپ سیٹنگاں کھولو
+tags_saved_in_file	ٹیگ اصل فائل وچ سانبھے گئے۔
+tags_format_unsupported	ٹیگ صرف .mmpt2 فائلاں وچ بدلے جا سکدے نیں۔ پہلاں ایہ فائل تبدیل کرو۔
+audio_mode_sleepy	نیند
+audio_mode_sleepy_info	بستر وچ بغیر رولے سنن لئی: ودھ توں ودھ آواز 10 % تے رہندی اے تے بہت نیویں لیول نرم سنائی دیندے نیں۔ بیٹری بچاؤندا اے۔
+audio_mode_sports	کھیڈاں
+audio_mode_sports_info	چلدیاں دھیان: چنگا معیار تے ٹکیا پلے بیک۔ رولا روکن لئی تیار۔
+anc_coming_soon	رولا روکنا تار والے ہیڈ فون نال آوے گا۔ ہلے نہیں ملدا۔
+anc	رولا روکنا (ANC)
+folder_count#one	%1$d فولڈر
+folder_count#other	%1$d فولڈر
+video_rotate	سکرین گھماؤ
+video_rewind_10	10 سیکنڈ پچھے
+video_forward_10	10 سیکنڈ اگے
+video_mute	آواز بند کرو
+play_mode	پلے بیک موڈ
+information	جانکاری
+video_scale_short_auto	آٹو
+video_scale_short_fit	اصل
+video_scale_short_zoom	بھرو
+video_scale_short_fill	کھچو
+repeat_off	دہراؤ بند
+hold_speed_banner	پلے بیک رفتار
+selection_add_to	ایہدے وچ شامل کرو…
+selection_play_next	اگے چلاؤ
+selection_no_playlists	ہلے کوئی پلے لسٹ نہیں۔ پلے لسٹاں ٹیب وچ اک بناؤ۔
+close	بند کرو
+tags_edit_title	ٹیگ بدلو
+video_edit_title	ویڈیو ڈیٹا بدلو
+tags_suggestion	مشورہ کیتا گانا ڈیٹا
+tags_suggestion_name	ناں: %1$s
+tags_suggestion_artist	فنکار: %1$s
+tags_replace	بدلو
+tags_name	ناں
+tags_artist_hint	فنکار دا ناں لکھو
+tags_change	بدلو
+tags_path	فائل دا رستہ
+tags_duration	مدت
+tags_size	سائز
+video_more_details	ہور تفصیل
+color_gold	سنہری
+color_blue	نیلا
+color_white	چٹا
+color_coffee	کافی
+color_green	ہرا
+color_red	لال
+color_purple	جامنی
+color_pink	گلابی
+color_soft	نرم سلیٹی
+color_accent	خاص رنگ ورگا
+theme_coffee	کافی
+theme_golden	گوڑھا سنہری
+custom_intro	رنگ، سائز، تصویراں تے Stone دا ناں بدلو۔ تبدیلیاں فوراً دسدیاں نیں۔
+custom_accent	خاص رنگ (لکیراں، چون، چالو آئیکن)
+custom_text_color	لکھت دا رنگ
+custom_icon_color	آئیکناں دا رنگ
+custom_font_size	فونٹ سائز
+custom_icon_size	آئیکن سائز
+custom_background	پچھوکڑ تصویر
+custom_avatar	تہاڈی فوٹو (صرف Stone وچ)
+custom_pick_image	گیلری توں چنو
+custom_remove_image	ہٹاؤ
+custom_app_name	ایپ دا ناں
+custom_app_name_hint	Stone وچ تے شارٹ کٹ تے دسدا اے۔
+custom_shortcut	ایس ناں تے تصویر نال شارٹ کٹ بناؤ
+custom_shortcut_hint	Android ایپ نوں ایپ لسٹ وچ اپنا آئیکن یا ناں بدلن نہیں دیندا؛ شارٹ کٹ مکھ سکرین تے تہاڈی چنی تصویر تے ناں نال دسدا اے۔
+custom_shortcut_unsupported	تہاڈا لانچر پن کیتے شارٹ کٹاں نوں سہارا نہیں دیندا۔
+custom_reset	اپنا بنایا ہویا ری سیٹ کرو
+audio_mode_custom	اپنی مرضی
+audio_mode_custom_info	تہاڈی ودھ توں ودھ آواز تے وادھا (سیٹنگاں › آڈیو لیول)۔
+audio_levels_title	آڈیو لیول
+audio_levels_intro	ہر موڈ لئی ودھ توں ودھ آواز تے وادھا ٹھیک کرو۔ وادھا Android دی آواز توں اتے آواز گھٹاؤندا یا ودھاؤندا اے۔
+audio_levels_battery	بیٹری بچت ہمیشہ Android دا 100 % بغیر اثراں دے ورتدی اے۔
+audio_levels_reset	لیول واپس لیاؤ
+layout_compact_action	چھوٹی لسٹ وچ وکھاؤ
+theme_ocean	سمندر
+theme_forest	جنگل
+theme_wine	وائن
+theme_violet	بینگنی
+theme_slate	سلیٹ
+api_copied	کاپی کیتا
+api_confirm_title	ایجنٹ تبدیلی کرنا چاہندا اے
+api_confirm_allow	اجازت دیو
+api_confirm_deny	انکار کرو
+color_orange	سنترا
+color_teal	نیلا ہرا
+color_custom	میرا
+custom_hue	رنگت
+custom_saturation	گوڑھا پن
+custom_brightness	چمک
+custom_color_hint	سلائیڈر ہلاؤ یا رنگ لکھو، جویں #3FA7FF۔
+custom_launcher_icon	ماسکوٹ تے مکھ سکرین آئیکن
+custom_launcher_icon_hint	چنیا ماسکوٹ Stone وچ تے مکھ سکرین آئیکن وانگ دسدا اے۔ کجھ لانچراں نوں تازہ ہون لئی کجھ سیکنڈ لگدے نیں۔
+sleep_timer_remaining	%1$s باقی · %2$s تک
+sleep_add_minutes	+%1$d منٹ
+sleep_fade_out	انت وچ ہولی ہولی گھٹاؤ
+sleep_fade_out_hint	آخری منٹ وچ آواز ہولی ہولی مک جاندی اے۔
+sleep_end_of_track	ایس گانے دے انت تے
+crossfade_seconds	%1$d سیکنڈ
+mascot_penguin	پینگوئن
+mascot_panda	پانڈا
+mascot_koala	کوالا
+mascot_otter	اود بلا
+feedback_header_hint	اپنا مشورہ، خیال یا مسئلہ دسو تے ایپ نوں بہتر بناؤن وچ مدد کرو۔
+feedback_send_report	رپورٹ گھلو
+feedback_send_suggestion	مشورہ گھلو
+onboarding_choose_language	اپنی زبان چنو
+onboarding_start	شروع کرو
+onboarding_permission_title	تہاڈی موسیقی تے ویڈیو چلاؤن لئی
+onboarding_permission_hint	Stone نوں ایس فون دی تہاڈی موسیقی تے ویڈیو تک رسائی دیو۔ اجازت دیندیاں ای کھوج شروع ہو جاندی اے، تاں جو اندر آؤن تے سب تیار ہووے۔
+lyrics_auto_title	آپے لبھو
+lyrics_auto_searching	lrclib.net تے لبھ رہیا اے…
+lyrics_auto_none	ایہ گانا نہیں لبھیا۔ ویب تے کوشش کرو۔
+lyrics_auto_offline	lrclib.net نال کنکشن نہیں۔ ویب تے کوشش کرو۔
+lyrics_auto_web	ویب تے لبھو
+lyrics_auto_synced	ہم وقت
+lyrics_auto_plain	لکھت
+lyrics_auto_match	میل: %1$d %%
+lyrics_browser_select_hint	کاپی دباؤ: Stone بول لبھ کے ایڈیٹر وچ لیاوے گا۔ جے نہ لبھے تاں صفحے تے چنو۔
+custom_background_wallpaper	پچھوکڑ
+custom_background_focus	فوکس
+custom_background_opacity	دھندلا پن: %1$d %%
+custom_background_hint	ودھ دھندلے پن نال تصویر چنگی دسدی اے پر لکھت پڑھنی اوکھی ہو جاندی اے۔ فوکس وچکار روشن تے کنارے گوڑھے کردا اے۔
+lyrics_browser_failed	صفحہ لوڈ نہیں ہویا۔ کنکشن چیک کرو یا اتے ہور ذریعہ چنو۔
+new_files_split	گانے: %1$d · ویڈیو: %2$d
+notify_new_files_hint	جدوں سکین نویں گانے یا ویڈیو لبھے تاں دسدا اے۔
+new_files_title#one	Stone وچ %1$d نویں فائل
+new_files_title#other	Stone وچ %1$d نویاں فائلاں
+play_mode_all	سارے دہراؤ
+play_mode_one	اک گانا دہراؤ
+play_mode_shuffle	سارے رلا کے چلاؤ
+playlist_no_songs_yet	ہلے کوئی گانا نہیں
+artwork_shape	کور دی شکل
+artwork_round	گول شکل
+artwork_square	چورس شکل
+artwork_fullscreen	پوری سکرین
+artwork_fullscreen_hint	کور کنٹرولاں دے پچھے پورا پلیئر بھردا اے
+genres	صنفاں
+genre_unknown	بغیر صنف
+genre_count#one	%1$d صنف
+genre_count#other	%1$d صنفاں
+custom_font_style	فونٹ انداز
+custom_font_roman	عام
+custom_font_italic	ٹیڑھا
+widget_idle	Stone کھولن لئی ٹیپ کرو
+widget_description	مکھ سکرین توں اپنی موسیقی چلاؤ
+recommendations_title	تہاڈے لئی سفارشاں
+recommendations_empty	سفارشاں لئی ہور موسیقی شامل کرو۔
+lyrics_follow	گانے دے نال چلو
+lyrics_file_saved	بول فائل وچ وی سانبھے گئے: گانا گھلن تے نال جاندے نیں۔
+lyrics_file_failed	بول Stone وچ سانبھے گئے پر فائل وچ نہیں: %1$s
+lyrics_file_unsupported	بول Stone وچ سانبھے گئے۔ صرف .mmpt2 فائلاں بولاں نوں اپنے اندر رکھ سکدیاں نیں۔
+settings_section_audio	آڈیو
+settings_section_video	ویڈیو
+settings_section_notifications	اطلاعاں
+personalization_title	تھیم تے اپنا بناؤ
+notify_songs	نویں گانے
+notify_videos	نویں ویڈیو
+notify_when	کدوں دسنا اے
+notify_instant	فوراً
+notify_scheduled	مقررہ روزانہ خلاصے وچ
+notify_time	خلاصے دا ویلا
+reminder_time	یاد دہانی دا ویلا
+music_reminders_hint	تہاڈے چنے ویلے تے موسیقی سنن دا روزانہ سدا۔
+reminder_title	تہاڈی موسیقی دا ویلا اے
+reminder_text	Stone کھولن تے سننا جاری رکھن لئی ٹیپ کرو۔
+notify_inexact	بیٹری بچاؤن لئی Android مقررہ اطلاعاں کجھ منٹ پہلاں یا بعد وکھا سکدا اے۔
+settings_output_and_alerts	آڈیو آؤٹ پٹ
+audio_levels_pick	موڈ چنو تے آواز ٹھیک کرو۔
+audio_levels_sleepy_hint	نرم آواز
+audio_levels_balanced_hint	روزانہ
+audio_levels_hifi_hint	ودھ زور
+audio_levels_custom_hint	اپنے طریقے نال
+audio_levels_active	چالو
+audio_levels_independent	ایس موڈ لئی وکھریاں سیٹنگاں
+audio_levels_max	ودھ توں ودھ آواز
+audio_levels_gain	وادھا
+audio_levels_saved	تبدیلیاں صرف ایس موڈ وچ سانبھیاں جاندیاں نیں۔
+tags_auto_title	آپے بھرو
+tags_auto_searching	گانا لبھ رہیا اے…
+tags_auto_none	ایہ گانا نہیں لبھیا۔
+tags_auto_offline	کیٹلاگ نال کنکشن نہیں۔ انٹرنیٹ چیک کرو۔
+video_unlock	کھولو
+video_lock	سکرین لاک کرو
+video_size	سائز
+video_background_play	پچھوکڑ وچ چلاؤ
+video_night_mode	رات موڈ
+video_brightness	چمک
+video_volume	آواز
+video_properties	خوبیاں
+video_duration	مدت
+video_resolution	ریزولیوشن
+video_file_size	فائل سائز
+video_modified	بدلیا
+crash_last_title	آخری اچانک بند ہونا
+crash_last_hint	کاپی کرو یا سانجھا کرو تاں جو اسیں ٹھیک کر سکیے۔ صرف ایس فون تے سانبھیا جاندا اے۔
+crash_copy	کاپی کرو
+hub_link_permission	Gateway Hub نال کنکشن
+act_permission	ٹبر دیاں ایپاں وچکار حکم
+quick_tools	تیز اوزار
+mode_on	چالو
+mode_off	بند
+look_tab_appearance	شکل
+look_tab_player	پلیئر
+look_tab_identity	پچھان
+artwork_spin	چلدیاں گھماؤ
+look_preview	جھلک
+look_preview_song	نمونہ گانا
+genre_sort_name	ناں (A–Z)
+genre_sort_name_reverse	ناں (Z–A)
+genre_sort_most	پہلاں ودھ گانیاں والیاں
+genre_sort_least	پہلاں گھٹ گانیاں والیاں
+hub_ipc_title	Gateway Hub نال IPC کنکشن
+hub_ipc_intro	Stone پورٹ نہیں کھولدا تے ایہدا کوئی عام پتہ نہیں: ایہدے اوزار صرف Arka (Gateway Hub) لئی Android دے نیٹو IPC راہیں ملدے نیں۔ آواز نال، چیٹ وچ یا اپنے باہرلے پل راہیں کیہ ورتنا اے، ایہ Arka فیصلہ کردا اے۔
+hub_ipc_on	Arka Stone دے اوزار ورت سکدا اے
+hub_ipc_off	Stone توں باہر کوئی وی ایہدے اوزار نہیں ورت سکدا
+hub_ipc_secure	دستخط چیک کیتے · تصدیق شدہ IPC چینل
+hub_ipc_secure_hint	صرف تہاڈے دستخط والا اصل Arka پیکیج۔ ہر بینتی تے دستخط ہوندے نیں (ہر سیشن لئی HMAC-SHA256)۔ کھلے پورٹ: 0۔
+hub_ipc_go	Hub تے جاؤ
+hub_ipc_activity	حالیہ سرگرمی
+hub_ipc_none	Arka نے ہلے کجھ وی نہیں بلایا۔
+hub_ipc_denied	انکار کیتا
+hub_ipc_no_arka	Stone نوں جوڑن لئی Arka (Gateway Hub) انسٹال کرو۔
+hub_ipc_status_on	IPC راہیں جڑیا
+hub_ipc_status_off	بند
+motor_folder	منزل فولڈر
+conv_menu	بدلن والا
+conv_hint	موسیقی نوں .mmpt2 تے ویڈیو نوں .mmpt5 وچ — Stone دے اپنے فارمیٹاں وچ — بدلو: ایہ صرف ایہی چلاؤندا اے۔ ذریعہ تے منزل فولڈر چنو؛ اصل فائلاں نہیں بدلدیاں۔
+conv_formats	MP3، M4A، AAC، FLAC، OGG تے WAV (.mmpt2 وچ) تے MP4، MOV، M4V تے 3GP ویڈیو (.mmpt5 وچ، اپنے ویڈیو کوڈیک نال؛ ہر ویڈیو کجھ منٹ لیندا اے) منظور کردا اے۔
+conv_source	ذریعہ فولڈر
+conv_destination	منزل فولڈر
+conv_no_folder	نہیں چنیا
+conv_pick	فولڈر چنو
+conv_change	بدلو
+conv_start	بدلنا شروع کرو
+conv_stop	روکو
+conv_slow	ہولی بدلو
+conv_slow_hint	اک ویلے اک گانا، وقفیاں نال: فون گرم نہیں ہوندا تے ہور ایپاں سوکھیاں چلدیاں نیں۔ ودھ ویلا لگدا اے۔
+conv_same_folder	ذریعہ تے منزل اکو فولڈر نہیں ہو سکدے۔
+conv_progress	%2$d وچوں %1$d بدلیا جا رہیا اے: %3$s
+conv_done	پورا: %1$d بدلے، %2$d پہلاں ای سن، %3$d وچ غلطی۔
+conv_completed#one	پہلاں بدلے %1$d گانے نوں اصل کور تے ٹیگ ملے۔
+conv_completed#other	پہلاں بدلے %1$d گانیاں نوں اصل کور تے ٹیگ ملے۔
+conv_stopped	روکیا: %1$d بدلے، %2$d پہلاں ای سن، %3$d وچ غلطی۔ باقی جاری رکھ سکدے او۔
+conv_empty	ذریعہ فولڈر وچ منظور فارمیٹ دا آڈیو یا ویڈیو نہیں۔
+conv_no_engine	Stone انجن ایس فون تے نہیں ملدا۔
+conv_no_access	Stone ذریعہ فولڈر نہیں پڑھ سکدا یا منزل فولڈر وچ نہیں لکھ سکدا۔
+new_music_channel	بدلن لئی نویں موسیقی
+new_music_text	کیہ .mmpt2 / .mmpt5 وچ بدلنا اے؟ صرف ایہ موسیقی بدلی جاوے گی، پورا فولڈر نہیں۔
+new_music_convert	بدلو
+new_music_busy	بدلن والا پہلاں ای چل رہیا اے۔ سیٹنگاں › بدلن والا ویکھو۔
+new_music_title#one	%1$d نواں نہ بدلیا گانا
+new_music_title#other	%1$d نویں نہ بدلے گانے
+new_music_converting#one	%1$d نویں فائل بدلی جا رہی اے…
+new_music_converting#other	%1$d نویاں فائلاں بدلیاں جا رہیاں نیں…
+color_palette	رنگاں دی پٹی
+sort_language	زبان
+tags_language_hint	جویں: pnb، eng، پنجابی
+playlist_edit	بدلو
+playlist_change_image	تصویر بدلو
+add_songs	گانے شامل کرو
+add_action	شامل کرو
+delete_playlist	پلے لسٹ مٹاؤ
+delete_playlist_message	پلے لسٹ مٹ جاوے گی؛ گانے تہاڈی لائبریری وچ رہن گے۔
+sort_added	شامل کرن دی ترتیب
+rename	ناں بدلو
+playlist_remove_selected	ہٹاؤ (%1$d)
+state_error_title	کجھ غلط ہو گیا
+state_error_message	پورا نہیں ہو سکیا۔ تسیں پچھے جا سکدے او یا فیر کوشش کر سکدے او۔
+state_retry	فیر کوشش کرو
+state_back	پچھے
+state_offline	کنکشن نہیں۔ جیہڑے کم انٹرنیٹ منگدے نیں اوہ کنکشن واپس آن تے ہون گے۔
+state_loading	لوڈ ہو رہیا اے
+state_songs_message	اوہ فولڈر چنو جتھے تسیں سنگیت رکھدے او تے Stone اونوں ایتھے وکھائے گا۔
+state_songs_action	سنگیت والا فولڈر چنو
+state_videos_message	اوہ فولڈر چنو جتھے تسیں ویڈیوز رکھدے او تے اوہ ایتھے دسن گیاں۔
+state_videos_action	ویڈیوز والا فولڈر چنو
+state_search_message	ہور لفظ ورتو یا کھوج صاف کرو۔
+state_smart_empty_title	ایتھے حالے کوئی گانا نہیں
+state_favorites_message	کسے گانے دے دل تے ٹیپ کرو تے اوہ ایتھے دسے گا۔
+state_recent_message	جیہڑے گانے تسیں سندے او اوہ ایتھے دسن گے۔
+state_most_message	سنگیت سنو تے ایتھے ویکھو گے کہ سبھ توں ودھ کیہ وجدا اے۔
+state_lyrics_message	سانبھے بولاں والے گانے ایتھے دسن گے۔
+state_picker_empty_title	جوڑن لئی کوئی گانا نہیں بچیا
+state_picker_empty_message	تہاڈے سارے گانے پہلاں ای ایس پلے لسٹ وچ نیں۔
+state_playlist_name_required	پلے لسٹ دا ناں لکھو۔
+state_video_date_invalid	کسے اصلی تاریخ نال 2024، 2024-05 یا 2024-05-31 ورتو۔
+state_hex_invalid	‎#RRGGBB فارمیٹ ورتو، جیویں ‎#C5A65C۔
+state_cover_download_failed	سرورق ڈاؤن لوڈ نہیں ہو سکیا۔ انٹرنیٹ ویکھو یا اپنی گیلری وچوں اک چنو۔

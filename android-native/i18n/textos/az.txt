@@ -1,0 +1,621 @@
+home	Ana səhifə
+choose_song_to_play	Oxutmaq üçün mahnı seçin
+open_player	Pleyeri aç
+open_video	Videonu aç
+playback_channel	Oxutma
+choose_folder	Qovluq əlavə et
+search	Mahnı, ifaçı, albom axtarın…
+songs	Mahnılar
+folders	Qovluqlar
+artists	İfaçılar
+albums	Albomlar
+no_results	Mahnı tapılmadı.
+scan_failed	Kitabxananı yeniləmək mümkün olmadı. Əvvəlki kitabxana saxlanılıb; sonra yenidən cəhd edin.
+scan_folder_unreadable	%1$s oxunmur. Yenidən seçmək üçün bura toxunun; kitabxananın qalanı yenilənib.
+playback_failed	Bu mahnını oxutmaq mümkün deyil. Faylı və onun qovluğunun icazəsini yoxlayın.
+playback_connect_failed	Pleyerə qoşulmaq mümkün olmadı. Stone-u yenidən açın.
+play	Oxut
+pause	Fasilə
+next	Növbəti
+previous	Əvvəlki
+back	Geri
+shuffle	Qarışıq
+repeat	Təkrar
+volume	Səs
+queue	Növbədə
+now_playing	İndi oxunur
+seek	Oxutma mövqeyi
+search_toggle	Axtar
+clear_search	Axtarışı təmizlə
+no_songs	Hələ mahnı yoxdur
+videos	Videolar
+video_count#one	%1$d video
+video_count#other	%1$d video
+audio_only	Yalnız səs
+video_folders	Video qovluqları
+video_layout_grid	Şəbəkə kimi göstər
+video_layout_list	Siyahı kimi göstər
+playlists	Pleylistlər
+sort	Sırala
+settings	Ayarlar
+sort_title	Ad (A–Z)
+sort_duration	Müddət
+sort_size	Ölçü
+sort_most_played	Ən çox dinlənilən
+sort_lyrics	Sözlər
+ascending	Artan
+descending	Azalan
+song_count#one	%1$d mahnı
+song_count#other	%1$d mahnı
+tap_to_play	Oxutmaq üçün toxunun
+player_now	İndi oxunur
+close_player	Pleyeri bağla
+favorite	Sevimli
+more_options	Daha çox
+equalizer	Ekvalayzer
+analyze_audio	Səsi təhlil et
+compare_original	Orijinalla müqayisə et
+lyrics	Mahnı sözləri
+lyrics_badge	Sözlər
+lyrics_add	Söz əlavə et
+lyrics_edit	Sözləri redaktə et
+lyrics_paste	Yapışdır
+save	Yadda saxla
+lyrics_placeholder	Mahnı sözlərini və ya LRC məzmununu yapışdırın…
+no_lyrics	Söz yoxdur
+search_lyrics	Söz axtar
+lyrics_browser_title	Söz axtar
+lyrics_browser_copy	Kopyala
+lyrics_select_to_copy	Əvvəlcə mətni seçin.
+go_to_current_song	Cari mahnıya keç
+clear_queue	Növbəni təmizlə
+clear_queue_title	Oxutma növbəsini təmizlə
+clear_queue_message	Cari oxutma növbəsi təmizlənsin?
+hold_to_reorder	Sıranı dəyişmək üçün saxlayın
+repeat_one	Birini təkrarla
+repeat_all	Hamısını təkrarla
+tag_editor	Teq redaktoru
+cover	Üz qabığı
+add_to_playlist	Pleylistə əlavə et
+share	Paylaş
+speed	Sürət
+set_ringtone	Zəng səsi kimi təyin et
+sleep_timer	Yuxu taymeri
+sleep_timer_active	Yuxu taymeri aktivdir
+delete	Sil
+manage	İdarə et
+delete_album	Albomu sil
+select_all	Hamısını seç
+selected_count#one	%1$d seçilib
+selected_count#other	%1$d seçilib
+delete_selected_message#one	%1$d seçilmiş mahnı silinsin?
+delete_selected_message#other	%1$d seçilmiş mahnı silinsin?
+video_scale	Miqyas
+default_value	Defolt
+off	Söndür
+minutes_later#one	%1$d dəqiqə sonra
+minutes_later#other	%1$d dəqiqə sonra
+finish_current_track	Son mahnını bitir
+custom_sleep_time	Fərdi vaxt
+hours	s
+minutes_short	dəq
+set_sleep_timer	Yuxu taymerini təyin et
+custom	Fərdi
+set_custom	Təyin et
+artist	İfaçı
+album	Albom
+genre	Janr
+ringtone_start	Fraqmentin başlanğıcı: %1$s
+ringtone_ready	Zəng səsi təyin edildi
+ringtone_failed	Zəng səsini təyin etmək mümkün olmadı
+allow_and_continue	İcazə ver və davam et
+delete_song_title	Mahnı silinsin?
+delete_song_message	Mahnı Son silinənlərə köçürüləcək. Faylın özü hələ silinmir.
+cancel	Ləğv et
+eq_normal	Normal
+eq_bass	Bas gücləndirmə
+eq_voice	Səs gücləndirmə
+eq_treble	Yüksək tezlik gücləndirmə
+eq_pop	Pop
+eq_custom	Fərdi
+eq_by_genre	Janra görə
+eq_by_genre_hint	Mahnı dəyişəndə onun janrının ayarı tətbiq olunur (elektron, rok, latın…). Janrı yoxdursa, sizin ayarınız qalır.
+eq_hiphop	Hip-hop
+eq_rock	Rok
+eq_electronic	Elektron
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Rəqs
+eq_jazz	Caz
+eq_classical	Klassik
+eq_latin	Latın
+favorite_songs	Sevimli mahnılar
+recently_played	Son oxudulanlar
+most_played	Ən çox oxudulanlar
+with_lyrics	Sözlü
+new_playlist	Yeni pleylist
+playlist_name	Pleylistin adı
+create	Yarat
+add_to_playlist_title	Pleylistə əlavə et
+no_playlists	Əvvəlcə pleylist yaradın
+recently_deleted	Son silinənlər
+restore	Bərpa et
+recently_deleted_hint	Bərpa edin və ya cihazdan həmişəlik silin.
+trash_empty	Zibil qutusu boşdur.
+empty_trash	Boşalt
+delete_forever	Həmişəlik sil
+delete_forever_title	Həmişəlik silinsin?
+delete_forever_message#one	%1$d mahnının faylı cihazdan silinəcək. Bunu geri qaytarmaq olmaz.
+delete_forever_message#other	%1$d mahnının faylları cihazdan silinəcək. Bunu geri qaytarmaq olmaz.
+delete_forever_failed#one	%1$d faylı silmək mümkün olmadı. Qovluq icazəsini yoxlayın.
+delete_forever_failed#other	%1$d faylı silmək mümkün olmadı. Qovluq icazəsini yoxlayın.
+video_media	Videolar
+no_videos	Hələ video yoxdur
+choose_video_folder	Video qovluğu seç
+hardware_acceleration	Aparat sürətləndirməsi
+hardware_acceleration_intro	Mövcudluq cihazdan, səs çıxışından və formatdan asılıdır.
+accel_automatic	Avtomatik
+accel_disabled	Söndürülüb
+accel_decoding	Dekodlaşdırma sürətləndirməsi
+accel_full	Tam sürətləndirmə
+accel_adaptive	Maksimum batareya qənaəti
+accel_automatic_info	Android uyğun yolu seçir.
+accel_disabled_info	Əlavə sürətləndirmə istəmir.
+accel_decoding_info	Mümkün olanda aparat dekodlaşdırmasına üstünlük verir.
+accel_full_info	Aparat uyğundursa, səs offload-a üstünlük verir.
+accel_adaptive_info	Daimi işi azaldır: səs çıxışı imkan verəndə prosessoru boşaldır və təhlükəsiz ehtiyat yolu saxlayır.
+hardware_acceleration_note	Dekodlaşdırma sürətləndirməsi səs offload ilə eyni deyil. Android adi yola qayıda bilər.
+settings_theme	Mövzu
+immersive_screen	Tam ekran
+immersive_screen_hint	Sistem panellərini bütün tətbiqdə gizlədir: ana səhifə, kitabxana, pleyer, videolar, pleylistlər və ayarlar. Android onları jestlə müvəqqəti göstərə bilər.
+settings_language	Dil
+settings_playback	Oxutma ayarları
+video_settings	Video
+video_settings_hint	Üfüqi videolar tam ekranda açılır və onu təhrifsiz doldurur. Kəsməni pleyerin idarəetmə elementlərində dəyişə bilərsiniz.
+video_controls	Video idarəetməsi
+video_controls_hint	Önizləmənin altındakı və video pleyerdəki ikonları seçin və sıralayın.
+video_preview_empty	Video önizləməsi
+video_preview_empty_hint	Video seçərək başlayın. Stone sonuncu oxudulanı burada saxlayacaq.
+move_up	Yuxarı köçür
+move_down	Aşağı köçür
+video_scale_auto	Avto (ZOOM üfüqi, FIT şaquli)
+video_scale_fit	Sığdır (FIT, kəsmədən)
+video_scale_zoom	Doldur (ZOOM, nisbəti saxlayır)
+video_scale_fill	Uzat (FILL, təhrif edə bilər)
+video_scale_toggle	Kəsməni dəyiş
+settings_search_hint	Ayarlarda axtar…
+settings_no_results	Bu axtarış üçün ayar yoxdur.
+settings_section_library	Kitabxana
+settings_section_system	Sistem
+settings_section_appearance	Fərdiləşdirmə
+settings_section_about	Kömək və Stone haqqında
+playback_section_mode	Rejim və keyfiyyət
+playback_section_behavior	Davranış
+audio_mode	Oxutma rejimi
+system_diagnostics	Genişləndirilmiş sistem diaqnostikası
+system_diagnostics_hint	Stone-un vəziyyəti, yaddaş, CPU, səs, batareya və temperatur tələb üzrə.
+diagnostics_system_status	Sistemin vəziyyəti
+diagnostics_device	Cihaz
+diagnostics_device_model	Model
+diagnostics_api_level	API səviyyəsi
+audio_diagnostics_intro	Bu məlumatlar yalnız bu ekranı açanda oxunur. Stone arxa planda heç nəyi izləmir.
+refresh_metrics	Məlumatları yenilə
+device_ram_used	Cihazın istifadə olunan RAM-ı
+ram_available	Mövcud RAM
+process_heap	Stone yaddaşı
+battery_level	Batareya
+diagnostics_running	Təhlil edilir…
+start_diagnostics	Diaqnostikanı başlat
+diagnostics_summary	Xülasə
+device_memory	Cihaz yaddaşı
+diagnostics_audio	Səs
+audio_ab_title	Səs A/B testi (yalnız diaqnostika)
+audio_ab_hint	A cari davranışı saxlayır. B Android və ya Stone səsini dəyişmədən LoudnessEnhancer-i ötürür.
+audio_ab_mode_a	Rejim A: cari davranış
+audio_ab_mode_b	Rejim B: LoudnessEnhancer olmadan
+audio_ab_mark_loud	Gücləndirməni qeyd et
+audio_ab_mark_normal	Normallaşdırmanı qeyd et
+diagnostics_energy	Enerji
+diagnostics_advanced	Genişləndirilmiş diaqnostika
+diagnostic_status	Vəziyyət
+cpu_stone	Stone CPU
+cpu_threads	Aktiv axınlar
+pss_total	Ümumi PSS
+pss_native	Yerli PSS
+pss_dalvik	İdarə olunan PSS
+native_heap	Yerli yığın
+audio_route	Səs yolu
+audio_errors	Oxutma xətaları
+audio_latency	Gecikmə
+battery_temperature	Batareya temperaturu
+charging_state	Doldurma
+charging	Doldurulur
+not_charging	Doldurulmur
+thermal_status	İstilik vəziyyəti
+low_memory	Az yaddaş
+low_memory_threshold	Az yaddaş həddi
+session_samples	Seansdakı ölçmələr
+not_available	Mövcud deyil
+stone_consumption	Stone sərfiyyatı
+stone_consumption_hint	Yalnız Stone prosesinin məlumatları; telefonun ümumi sərfiyyatı deyil.
+diagnostics_limitations	Real gecikmə, mAh ilə dəqiq sərfiyyat və cihazın bəzi xüsusiyyətləri Android-in adi API-ləri ilə əlçatan deyil. Onlar real ölçmə kimi göstərilmir.
+export_diagnostics	JSON hesabatını paylaş
+audio_mode_intro	Musiqini necə dinləmək istədiyinizi seçin.
+audio_mode_battery	Batareya qənaəti
+audio_mode_balanced	Balanslı
+audio_mode_hifi	Kino
+audio_mode_battery_info	Batareyanın daha uzun davam etməsi üçün aktiv olanda CPU yükünü azaldır və səs effektlərini dayandırır.
+audio_mode_balanced_info	Sərfiyyat, sabitlik və keyfiyyət arasında balans.
+audio_mode_hifi_info	Cihaz imkan verirsə, keyfiyyətə və tam sürətləndirməyə üstünlük verir.
+quick_action_activated	%1$s aktivdir
+about_stone	Stone haqqında
+feedback_title	Rəy və təkliflər
+feedback_report_bug	Xəta barədə bildir
+feedback_suggest_feature	Funksiya təklif et
+feedback_send_opinion	Rəy göndər
+feedback_category	Kateqoriya
+feedback_add_attachment	Ekran görüntüsü əlavə et
+feedback_remove_attachment	Əlavəni sil
+feedback_include_technical	Versiyanı, Android-i və cari ekranı daxil et (istəyə bağlı)
+feedback_review_before_share	Heç nə avtomatik göndərilmir. Göndərmək üçün tətbiqi siz seçirsiniz.
+feedback_share_title	Stone hesabatını paylaş
+feedback_subject	Stone hesabatı
+feedback_no_share_app	Hesabatı paylaşmaq üçün tətbiq yoxdur.
+feedback_type_line	Növ: %1$s
+feedback_category_line	Kateqoriya: %1$s
+feedback_technical_header	İcazə verilən texniki məlumatlar
+feedback_app_version	Stone versiyası: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Ekran: %1$s
+feedback_shake_title	Bildirmək üçün silkələyin
+feedback_shake_hint	Telefonu qəsdən silkələyəndə formanı açır.
+feedback_lyrics	Mahnı sözləri
+feedback_ads	Reklamlar
+feedback_missing_file	Fayl tapılmadı
+feedback_unplayable	Fayl oxudula bilmir
+feedback_stops	Musiqi dayanır
+feedback_slow	Tətbiq yavaşdır
+feedback_other	Digər
+feedback_details	Ətraflı *
+feedback_details_hint	Rəyinizi, ideyanızı və ya probleminizi bildirin…
+feedback_attachments	Ekran görüntüləri və ya videolar (istəyə bağlı)
+music_reminders	Musiqi xatırlatmaları
+version_label	Versiya %1$s
+rate_stone	Bizi qiymətləndirin
+privacy_policy	Məxfilik siyasəti
+terms_service	İstifadə şərtləri
+open_source_licenses	Açıq mənbə lisenziyaları
+theme_dark	Kömür
+theme_gray	Boz
+theme_midnight	Gecəyarısı
+theme_amoled	AMOLED qara
+theme_light	Açıq
+play_with_others	Digər tətbiqlərlə birlikdə oxut
+play_with_others_hint	Stone səsinin digər tətbiqlərlə qarışmasına imkan verir.
+gapless	Fasiləsiz oxutma
+gapless_hint	Mahnıları aralarında sükut olmadan birləşdirir və hər faylın əvvəlində və sonunda yazılmış sükutu ötürür.
+crossfade	Keçid
+crossfade_hint	Növbəti mahnı başlayarkən hər mahnının sonunu səssizləşdirir.
+notify_new_files	Yeni fayllar barədə bildirişlər
+audio_output_intro	Android-in hazırda hansı çıxışdan istifadə etdiyinə baxın. Genişləndirilmiş seçim sistemdən və qoşulmuş cihazlardan asılıdır.
+audio_output_current	Cari çıxış
+audio_output_open_settings	Sistem səs ayarlarını aç
+restore_defaults	Defoltu bərpa et
+playlist_cover_title	Pleylistin üz qabığı
+playlist_cover_message	Öz üz qabığınızı seçin və ya avtomatik üz qabığı mozaikasına qayıdın.
+choose_cover	Üz qabığı seç
+restore_automatic_cover	Avtomatiki bərpa et
+playing	Oxunur
+empty_playlist	Boş pleylist
+video_metadata_description	Təsvir və ya şərh
+video_metadata_author	Müəllif və ya yaradıcı
+video_metadata_date	Tarix
+video_metadata_genre	Janr
+video_metadata_frame	Cari kadrdan istifadə et
+video_metadata_internal_status	.mmpt5 videolarındakı dəyişikliklər faylın üzərinə yazılmadan Stone-da saxlanılır.
+video_metadata_saved_native	Metaməlumatlar fayla yazıldı və Stone-da saxlanıldı.
+video_metadata_saved_internal	Metaməlumatlar Stone-da saxlanıldı; orijinal fayl dəyişdirilmədi.
+video_metadata_native_failed	Faylı dəyişmək mümkün olmadı. Dəyişikliklər Stone-da saxlanıldı.
+video_metadata_keywords	Teqlər (açar sözlər)
+video_metadata_keywords_hint	konsert, canlı, 2024
+video_metadata_date_hint	İİİİ və ya İİİİ-AA-GG
+video_metadata_remove_cover	Miniatürü sil
+video_metadata_image_failed	Şəkli saxlamaq mümkün olmadı
+video_metadata_save_failed	Metaməlumatları saxlamaq mümkün olmadı
+device_scan	Bütün cihazı skan et
+device_scan_subtitle	.mmpt2 və .mmpt5 fayllarınızı Android indeksində axtarır. Görünməsələr, onların qovluğunu seçin.
+device_scan_hint	Stone Android media indeksindən istifadə edir: sürətlidir və hər faylı açmır. Əl ilə seçdiyiniz qovluqlar işləməyə davam edir.
+auto_rescan	Avtomatik skan
+auto_rescan_subtitle	Stone açılanda kitabxananı yeniləyir (ən çox 15 dəqiqədə bir dəfə).
+device_scan_granted	Giriş verildi: bütün cihaz skan edilir.
+device_scan_missing	Musiqi və video icazəsi yoxdur.
+device_scan_grant	Giriş ver
+device_scan_open_settings	Tətbiq ayarlarını aç
+tags_saved_in_file	Teqlər orijinal faylda saxlanıldı.
+tags_format_unsupported	Teqləri yalnız .mmpt2 fayllarında redaktə etmək olar. Əvvəlcə bu faylı çevirin.
+audio_mode_sleepy	Yuxu
+audio_mode_sleepy_info	Yataqda narahat olmadan dinləmək üçün: maksimum səs 10 %-də qalır və ən aşağı səviyyələr yumşaq səslənir. Batareyaya qənaət edir.
+audio_mode_sports	İdman
+audio_mode_sports_info	Hərəkət edərkən diqqət üçün: yaxşı keyfiyyət və sabit oxutma. Səs-küyün azaldılmasına hazırdır.
+anc_coming_soon	Səs-küyün azaldılması naqilli qulaqlıqlarla gələcək. Hələ mövcud deyil.
+anc	Səs-küyün azaldılması (ANC)
+folder_count#one	%1$d qovluq
+folder_count#other	%1$d qovluq
+video_rotate	Ekranı fırlat
+video_rewind_10	10 san geri
+video_forward_10	10 san irəli
+video_mute	Səssiz et
+play_mode	Oxutma rejimi
+information	Məlumat
+video_scale_short_auto	Avto
+video_scale_short_fit	Orijinal
+video_scale_short_zoom	Doldur
+video_scale_short_fill	Uzat
+repeat_off	Təkrar söndürülüb
+hold_speed_banner	Oxutma sürəti
+selection_add_to	Əlavə et
+selection_play_next	Növbəti oxut
+selection_no_playlists	Hələ pleylistiniz yoxdur. Pleylistlər bölməsində birini yaradın.
+close	Bağla
+tags_edit_title	Teqləri redaktə et
+video_edit_title	Video məlumatlarını redaktə et
+tags_suggestion	Təklif olunan mahnı məlumatları
+tags_suggestion_name	Ad: %1$s
+tags_suggestion_artist	İfaçı: %1$s
+tags_replace	Əvəz et
+tags_name	Ad
+tags_artist_hint	İfaçının adını yazın
+tags_change	Dəyiş
+tags_path	Fayl yolu
+tags_duration	Müddət
+tags_size	Ölçü
+video_more_details	Ətraflı məlumat
+color_gold	Qızılı
+color_blue	Mavi
+color_white	Ağ
+color_coffee	Qəhvəyi
+color_green	Yaşıl
+color_red	Qırmızı
+color_purple	Bənövşəyi
+color_pink	Çəhrayı
+color_soft	Yumşaq boz
+color_accent	Vurğu kimi
+theme_coffee	Qəhvə
+theme_golden	Tünd qızılı
+custom_intro	Stone-un rənglərini, ölçülərini, şəkillərini və adını dəyişin. Dəyişiklikləri dərhal görürsünüz.
+custom_accent	Vurğu rəngi (xətlər, seçim, aktiv ikonlar)
+custom_text_color	Mətn rəngi
+custom_icon_color	İkon rəngi
+custom_font_size	Şrift ölçüsü
+custom_icon_size	İkon ölçüsü
+custom_background	Fon şəkli
+custom_avatar	Öz şəkliniz (yalnız Stone-da)
+custom_pick_image	Qalereyadan seç
+custom_remove_image	Sil
+custom_app_name	Tətbiqin adı
+custom_app_name_hint	Stone-da və qısayolda göstərilir.
+custom_shortcut	Bu ad və şəkillə qısayol yarat
+custom_shortcut_hint	Android tətbiqə tətbiqlər siyahısında ikonunu və ya adını dəyişməyə icazə vermir; qısayol seçdiyiniz şəkil və adla əsas ekranda görünür.
+custom_shortcut_unsupported	Başladıcınız bərkidilmiş qısayolları dəstəkləmir.
+custom_reset	Fərdiləşdirməni sıfırla
+audio_mode_custom	Fərdi
+audio_mode_custom_info	Öz maksimum səsiniz və gücləndirməniz (Ayarlar › Səs səviyyələri).
+audio_levels_title	Səs səviyyələri
+audio_levels_intro	Hər rejim üçün maksimum səsi və gücləndirməni tənzimləyin. Gücləndirmə səsi Android səsindən yuxarı azaldır və ya artırır.
+audio_levels_battery	Batareya qənaəti həmişə Android-in 100 %-ni effektsiz istifadə edir.
+audio_levels_reset	Səviyyələri bərpa et
+layout_compact_action	Yığcam siyahı kimi göstər
+theme_ocean	Okean
+theme_forest	Meşə
+theme_wine	Şərab
+theme_violet	Bənövşə
+theme_slate	Şist
+api_copied	Kopyalandı
+api_confirm_title	Agent dəyişiklik etmək istəyir
+api_confirm_allow	İcazə ver
+api_confirm_deny	Rədd et
+color_orange	Narıncı
+color_teal	Firuzəyi
+color_custom	Mənim
+custom_hue	Çalar
+custom_saturation	Doyma
+custom_brightness	Parlaqlıq
+custom_color_hint	Sürgüləri hərəkət etdirin və ya rəng yazın, məsələn, #3FA7FF.
+custom_launcher_icon	Maskot və əsas ekran ikonu
+custom_launcher_icon_hint	Seçilmiş maskot Stone-da və əsas ekran ikonu kimi görünür. Bəzi başladıcıların yenilənməsi bir neçə saniyə çəkir.
+sleep_timer_remaining	Qalıb %1$s · %2$s-dək
+sleep_add_minutes	+%1$d dəq
+sleep_fade_out	Sonda tədricən səssizləşdir
+sleep_fade_out_hint	Səs son yarım dəqiqədə yavaş-yavaş azalır.
+sleep_end_of_track	Bu mahnının sonunda
+crossfade_seconds	%1$d san
+mascot_penguin	Pinqvin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Su samuru
+feedback_header_hint	Təklifinizi, ideyanızı və ya probleminizi bildirin və tətbiqi yaxşılaşdırmağa kömək edin.
+feedback_send_report	Hesabat göndər
+feedback_send_suggestion	Təklif göndər
+onboarding_choose_language	Dilinizi seçin
+onboarding_start	Başla
+onboarding_permission_title	Musiqinizi və videolarınızı oxutmaq üçün
+onboarding_permission_hint	Stone-a bu telefondakı musiqi və videolara giriş icazəsi verin. Axtarış icazə verən kimi başlayır ki, daxil olanda hər şey hazır olsun.
+lyrics_auto_title	Avtomatik tap
+lyrics_auto_searching	lrclib.net-də axtarılır…
+lyrics_auto_none	Bu mahnı tapılmadı. Vebdə cəhd edin.
+lyrics_auto_offline	lrclib.net ilə əlaqə yoxdur. Vebdə cəhd edin.
+lyrics_auto_web	Vebdə axtar
+lyrics_auto_synced	Sinxronlaşdırılıb
+lyrics_auto_plain	Mətn
+lyrics_auto_match	Uyğunluq: %1$d %%
+lyrics_browser_select_hint	Kopyala düyməsini basın: Stone sözləri tapır və redaktora gətirir. Tapmasa, onları səhifədə seçin.
+custom_background_wallpaper	Fon
+custom_background_focus	Fokus
+custom_background_opacity	Qeyri-şəffaflıq: %1$d %%
+custom_background_hint	Qeyri-şəffaflıq nə qədər yüksəkdirsə, foto bir o qədər yaxşı görünür, amma mətni oxumaq çətinləşir. Fokus mərkəzi işıqlandırır və kənarları qaraldır.
+lyrics_browser_failed	Səhifə yüklənmədi. Bağlantınızı yoxlayın və ya yuxarıda başqa mənbə seçin.
+new_files_split	Mahnılar: %1$d · Videolar: %2$d
+notify_new_files_hint	Skan yeni mahnı və ya video tapanda bildirir.
+new_files_title#one	Stone-da %1$d yeni fayl
+new_files_title#other	Stone-da %1$d yeni fayl
+play_mode_all	Hamısını təkrarla
+play_mode_one	Bir mahnını təkrarla
+play_mode_shuffle	Hamısını qarışıq oxut
+playlist_no_songs_yet	Hələ mahnı yoxdur
+artwork_shape	Üz qabığının forması
+artwork_round	Dairəvi forma
+artwork_square	Kvadrat forma
+artwork_fullscreen	Tam ekran
+artwork_fullscreen_hint	Üz qabığı idarəetmə elementlərinin arxasında bütün pleyeri doldurur
+genres	Janrlar
+genre_unknown	Janrsız
+genre_count#one	%1$d janr
+genre_count#other	%1$d janr
+custom_font_style	Şrift üslubu
+custom_font_roman	Normal
+custom_font_italic	Kursiv
+widget_idle	Stone-u açmaq üçün toxunun
+widget_description	Musiqinizi əsas ekrandan idarə edin
+recommendations_title	Sizin üçün tövsiyə olunur
+recommendations_empty	Tövsiyələr üçün daha çox musiqi əlavə edin.
+lyrics_follow	Mahnını izlə
+lyrics_file_saved	Sözlər fayla da yazıldı: mahnını göndərəndə onunla birlikdə gedir.
+lyrics_file_failed	Sözlər Stone-da saxlanıldı, amma fayla yox: %1$s
+lyrics_file_unsupported	Sözlər Stone-da saxlanıldı. Yalnız .mmpt2 faylları sözləri öz içində saxlaya bilər.
+settings_section_audio	Səs
+settings_section_video	Video
+settings_section_notifications	Bildirişlər
+personalization_title	Mövzu və fərdiləşdirmə
+notify_songs	Yeni mahnılar
+notify_videos	Yeni videolar
+notify_when	Nə vaxt bildirmək
+notify_instant	Dərhal
+notify_scheduled	Planlaşdırılmış gündəlik xülasədə
+notify_time	Xülasə vaxtı
+reminder_time	Xatırlatma vaxtı
+music_reminders_hint	Seçdiyiniz vaxtda musiqi dinləməyə gündəlik dəvət.
+reminder_title	Musiqiniz üçün vaxtdır
+reminder_text	Stone-u açıb dinləməyə davam etmək üçün toxunun.
+notify_inexact	Batareyaya qənaət üçün Android planlaşdırılmış bildirişləri bir neçə dəqiqə tez və ya gec göstərə bilər.
+settings_output_and_alerts	Səs çıxışı
+audio_levels_pick	Rejim seçin və səsi tənzimləyin.
+audio_levels_sleepy_hint	Yumşaq səs
+audio_levels_balanced_hint	Hər gün üçün
+audio_levels_hifi_hint	Daha çox güc
+audio_levels_custom_hint	Zövqünüzə görə
+audio_levels_active	Aktiv
+audio_levels_independent	Bu rejimin ayrıca ayarları
+audio_levels_max	Maksimum səs
+audio_levels_gain	Gücləndirmə
+audio_levels_saved	Dəyişikliklər yalnız bu rejimdə saxlanılır.
+tags_auto_title	Avtomatik doldur
+tags_auto_searching	Mahnı axtarılır…
+tags_auto_none	Bu mahnı tapılmadı.
+tags_auto_offline	Kataloqla əlaqə yoxdur. İnterneti yoxlayın.
+video_unlock	Kilidi aç
+video_lock	Ekranı kilidlə
+video_size	Ölçü
+video_background_play	Arxa planda oxutma
+video_night_mode	Gecə rejimi
+video_brightness	Parlaqlıq
+video_volume	Səs
+video_properties	Xüsusiyyətlər
+video_duration	Müddət
+video_resolution	Təsvir ölçüsü
+video_file_size	Fayl ölçüsü
+video_modified	Dəyişdirilib
+crash_last_title	Son gözlənilməz bağlanma
+crash_last_hint	Düzəldə bilməyimiz üçün kopyalayın və ya paylaşın. Yalnız bu telefonda saxlanılır.
+crash_copy	Kopyala
+hub_link_permission	Gateway Hub ilə əlaqə
+act_permission	Ailə tətbiqləri arasında əmrlər
+quick_tools	Sürətli alətlər
+mode_on	Aktiv
+mode_off	Deaktiv
+look_tab_appearance	Görünüş
+look_tab_player	Pleyer
+look_tab_identity	Kimlik
+artwork_spin	Oxutma zamanı fırlat
+look_preview	Önizləmə
+look_preview_song	Nümunə mahnı
+genre_sort_name	Ad (A–Z)
+genre_sort_name_reverse	Ad (Z–A)
+genre_sort_most	Əvvəlcə daha çox mahnılı
+genre_sort_least	Əvvəlcə daha az mahnılı
+hub_ipc_title	Gateway Hub ilə IPC əlaqəsi
+hub_ipc_intro	Stone port açmır və ictimai ünvanı yoxdur: onun alətləri yalnız Android-in yerli IPC-si vasitəsilə Arka (Gateway Hub) üçün əlçatandır. Arka nəyi səslə, çatda və ya xarici körpüsü vasitəsilə istifadə edəcəyinə qərar verir.
+hub_ipc_on	Arka Stone alətlərindən istifadə edə bilər
+hub_ipc_off	Stone-dan kənarda heç kim onun alətlərindən istifadə edə bilməz
+hub_ipc_secure	İmza yoxlanılıb · təsdiqlənmiş IPC kanalı
+hub_ipc_secure_hint	Yalnız sizin imzanızla rəsmi Arka paketi. Hər sorğu imzalanır (hər seans üçün HMAC-SHA256). 0 açıq port.
+hub_ipc_go	Hub-a keç
+hub_ipc_activity	Son fəaliyyət
+hub_ipc_none	Arka hələ heç nə çağırmayıb.
+hub_ipc_denied	rədd edildi
+hub_ipc_no_arka	Stone-u qoşmaq üçün Arka (Gateway Hub) quraşdırın.
+hub_ipc_status_on	IPC ilə qoşulub
+hub_ipc_status_off	Deaktiv
+motor_folder	Təyinat qovluğu
+conv_menu	Çevirici
+conv_hint	Musiqini .mmpt2-yə və videonu .mmpt5-ə, Stone-un öz formatlarına çevirin: o yalnız bunları oxudur. Mənbə və təyinat qovluğunu seçin; orijinallar dəyişməz qalır.
+conv_formats	MP3, M4A, AAC, FLAC, OGG və WAV (.mmpt2-yə) və MP4, MOV, M4V və 3GP videolarını (.mmpt5-ə, öz video kodeki ilə; hər video bir neçə dəqiqə çəkir) qəbul edir.
+conv_source	Mənbə qovluğu
+conv_destination	Təyinat qovluğu
+conv_no_folder	Seçilməyib
+conv_pick	Qovluq seç
+conv_change	Dəyiş
+conv_start	Çevirməyə başla
+conv_stop	Dayandır
+conv_slow	Yavaş çevir
+conv_slow_hint	Fasilələrlə bir-bir mahnı: telefon qızmır və digər tətbiqlər rahat işləyir. Daha uzun çəkir.
+conv_same_folder	Mənbə və təyinat eyni qovluq ola bilməz.
+conv_progress	%2$d-dən %1$d çevrilir: %3$s
+conv_done	Hazırdır: %1$d çevrildi, %2$d artıq var, %3$d xəta ilə.
+conv_completed#one	Artıq çevrilmiş %1$d mahnı orijinalın üz qabığını və teqlərini aldı.
+conv_completed#other	Artıq çevrilmiş %1$d mahnı orijinalın üz qabığını və teqlərini aldı.
+conv_stopped	Dayandırıldı: %1$d çevrildi, %2$d artıq var, %3$d xəta ilə. Qalanını davam etdirə bilərsiniz.
+conv_empty	Mənbə qovluğunda dəstəklənən formatda səs və ya video yoxdur.
+conv_no_engine	Stone mühərriki bu telefonda mövcud deyil.
+conv_no_access	Stone mənbə qovluğunu oxuya və ya təyinat qovluğuna yaza bilmir.
+new_music_channel	Çevrilməli yeni musiqi
+new_music_text	.mmpt2 / .mmpt5-ə çevrilsin? Bütün qovluq deyil, yalnız bu musiqi çevrilir.
+new_music_convert	Çevir
+new_music_busy	Çevirici artıq işləyir. Ayarlar › Çevirici bölməsinə baxın.
+new_music_title#one	%1$d yeni çevrilməmiş mahnı
+new_music_title#other	%1$d yeni çevrilməmiş mahnı
+new_music_converting#one	%1$d yeni fayl çevrilir…
+new_music_converting#other	%1$d yeni fayl çevrilir…
+color_palette	Palitra
+sort_language	Dil
+tags_language_hint	Məs.: aze, eng, Azərbaycan dili
+playlist_edit	Redaktə et
+playlist_change_image	Şəkli dəyiş
+add_songs	Mahnı əlavə et
+add_action	Əlavə et
+delete_playlist	Pleylisti sil
+delete_playlist_message	Pleylist silinəcək; mahnılar kitabxananızda qalacaq.
+sort_added	Əlavə olunma sırası
+rename	Adını dəyiş
+playlist_remove_selected	Sil (%1$d)
+state_error_title	Nəsə səhv getdi
+state_error_message	Tamamlamaq mümkün olmadı. Geri qayıda və ya yenidən cəhd edə bilərsiniz.
+state_retry	Yenidən cəhd et
+state_back	Geri
+state_offline	Bağlantı yoxdur. İnternet tələb edənlər bağlantı qayıdanda ediləcək.
+state_loading	Yüklənir
+state_songs_message	Musiqinizi saxladığınız qovluğu seçin, Stone onu burada göstərəcək.
+state_songs_action	Musiqi qovluğunu seç
+state_videos_message	Videolarınızı saxladığınız qovluğu seçin, onlar burada görünəcək.
+state_videos_action	Video qovluğunu seç
+state_search_message	Başqa sözlərlə yoxlayın və ya axtarışı silin.
+state_smart_empty_title	Burada hələ mahnı yoxdur
+state_favorites_message	Mahnının ürəyinə toxunun, o burada görünəcək.
+state_recent_message	Dinlədiyiniz mahnılar burada görünəcək.
+state_most_message	Musiqi dinləyin, burada ən çox səslənənləri görəcəksiniz.
+state_lyrics_message	Sözləri saxlanmış mahnılar burada görünəcək.
+state_picker_empty_title	Əlavə ediləcək mahnı qalmayıb
+state_picker_empty_message	Bütün mahnılarınız artıq bu pleylistdədir.
+state_playlist_name_required	Pleylist üçün ad yazın.
+state_video_date_invalid	Mövcud tarixlə İİİİ, İİİİ-AA və ya İİİİ-AA-GG istifadə edin.
+state_hex_invalid	#RRGGBB formatından istifadə edin, məsələn #C5A65C.
+state_cover_download_failed	Üz qabığını yükləmək mümkün olmadı. İnterneti yoxlayın və ya qalereyanızdan birini seçin.

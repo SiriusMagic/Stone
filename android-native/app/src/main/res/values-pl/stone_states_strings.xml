@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Coś poszło nie tak</string>
+    <string name="state_error_message">Nie udało się dokończyć. Możesz wrócić lub spróbować ponownie.</string>
+    <string name="state_retry">Spróbuj ponownie</string>
+    <string name="state_back">Wstecz</string>
+    <string name="state_offline">Brak połączenia. To, co wymaga internetu, zostanie wykonane po ponownym połączeniu.</string>
+    <string name="state_loading">Wczytywanie</string>
+    <string name="state_songs_message">Wybierz folder, w którym trzymasz muzykę, a Stone pokaże ją tutaj.</string>
+    <string name="state_songs_action">Wybierz folder z muzyką</string>
+    <string name="state_videos_message">Wybierz folder, w którym trzymasz filmy, a pojawią się tutaj.</string>
+    <string name="state_videos_action">Wybierz folder z filmami</string>
+    <string name="state_search_message">Spróbuj innych słów lub wyczyść wyszukiwanie.</string>
+    <string name="state_smart_empty_title">Nie ma tu jeszcze utworów</string>
+    <string name="state_favorites_message">Dotknij serca przy utworze, a pojawi się tutaj.</string>
+    <string name="state_recent_message">Utwory, których słuchasz, pojawią się tutaj.</string>
+    <string name="state_most_message">Słuchaj muzyki, a tutaj zobaczysz, co gra najczęściej.</string>
+    <string name="state_lyrics_message">Utwory z zapisanym tekstem pojawią się tutaj.</string>
+    <string name="state_picker_empty_title">Nie ma już utworów do dodania</string>
+    <string name="state_picker_empty_message">Wszystkie Twoje utwory są już na tej playliście.</string>
+    <string name="state_playlist_name_required">Wpisz nazwę playlisty.</string>
+    <string name="state_video_date_invalid">Użyj RRRR, RRRR-MM lub RRRR-MM-DD z istniejącą datą.</string>
+    <string name="state_hex_invalid">Użyj formatu #RRGGBB, na przykład #C5A65C.</string>
+    <string name="state_cover_download_failed">Nie udało się pobrać okładki. Sprawdź internet lub wybierz jedną z galerii.</string>
+</resources>

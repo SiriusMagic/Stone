@@ -1,0 +1,608 @@
+home	หน้าแรก
+choose_song_to_play	เลือกเพลงเพื่อเล่น
+open_player	เปิดเครื่องเล่น
+open_video	เปิดวิดีโอ
+playback_channel	การเล่น
+choose_folder	เพิ่มโฟลเดอร์
+search	ค้นหาเพลง ศิลปิน อัลบั้ม…
+songs	เพลง
+folders	โฟลเดอร์
+artists	ศิลปิน
+albums	อัลบั้ม
+no_results	ไม่พบเพลง
+scan_failed	อัปเดตคลังเพลงไม่ได้ คลังเพลงเดิมยังอยู่ ลองใหม่ภายหลัง
+scan_folder_unreadable	อ่าน %1$s ไม่ได้ แตะที่นี่เพื่อเลือกอีกครั้ง ส่วนอื่นของคลังเพลงอัปเดตแล้ว
+playback_failed	เล่นเพลงนี้ไม่ได้ ตรวจสอบไฟล์และสิทธิ์เข้าถึงโฟลเดอร์
+playback_connect_failed	เชื่อมต่อกับเครื่องเล่นไม่ได้ เปิด Stone อีกครั้ง
+play	เล่น
+pause	หยุดชั่วคราว
+next	ถัดไป
+previous	ก่อนหน้า
+back	กลับ
+shuffle	สุ่ม
+repeat	เล่นซ้ำ
+volume	ระดับเสียง
+queue	ถัดไปในคิว
+now_playing	กำลังเล่น
+seek	ตำแหน่งการเล่น
+search_toggle	ค้นหา
+clear_search	ล้างการค้นหา
+no_songs	ยังไม่มีเพลง
+videos	วิดีโอ
+video_count#other	วิดีโอ %1$d รายการ
+audio_only	เสียงเท่านั้น
+video_folders	โฟลเดอร์วิดีโอ
+video_layout_grid	แสดงเป็นตาราง
+video_layout_list	แสดงเป็นรายการ
+playlists	เพลย์ลิสต์
+sort	เรียงลำดับ
+settings	การตั้งค่า
+sort_title	ชื่อ (ก-ฮ)
+sort_duration	ความยาว
+sort_size	ขนาด
+sort_most_played	ฟังบ่อยที่สุด
+sort_lyrics	เนื้อเพลง
+ascending	น้อยไปมาก
+descending	มากไปน้อย
+song_count#other	%1$d เพลง
+tap_to_play	แตะเพื่อเล่น
+player_now	กำลังเล่น
+close_player	ปิดเครื่องเล่น
+favorite	รายการโปรด
+more_options	เพิ่มเติม
+equalizer	อีควอไลเซอร์
+analyze_audio	วิเคราะห์เสียง
+compare_original	เปรียบเทียบกับต้นฉบับ
+lyrics	เนื้อเพลง
+lyrics_badge	เนื้อเพลง
+lyrics_add	เพิ่มเนื้อเพลง
+lyrics_edit	แก้ไขเนื้อเพลง
+lyrics_paste	วาง
+save	บันทึก
+lyrics_placeholder	วางเนื้อเพลงหรือเนื้อหา LRC…
+no_lyrics	ไม่มีเนื้อเพลง
+search_lyrics	ค้นหาเนื้อเพลง
+lyrics_browser_title	ค้นหาเนื้อเพลง
+lyrics_browser_copy	คัดลอก
+lyrics_select_to_copy	เลือกเนื้อเพลงก่อน
+go_to_current_song	ไปที่เพลงปัจจุบัน
+clear_queue	ล้างคิว
+clear_queue_title	ล้างคิวการเล่น
+clear_queue_message	ล้างคิวการเล่นปัจจุบันไหม
+hold_to_reorder	กดค้างเพื่อเรียงใหม่
+repeat_one	เล่นซ้ำเพลงเดียว
+repeat_all	เล่นซ้ำทั้งหมด
+tag_editor	ตัวแก้ไขแท็ก
+cover	ปก
+add_to_playlist	เพิ่มลงในเพลย์ลิสต์
+share	แชร์
+speed	ความเร็ว
+set_ringtone	ตั้งเป็นเสียงเรียกเข้า
+sleep_timer	ตั้งเวลาปิด
+sleep_timer_active	ตั้งเวลาปิดทำงานอยู่
+delete	ลบ
+manage	จัดการ
+delete_album	ลบอัลบั้ม
+select_all	เลือกทั้งหมด
+selected_count#other	เลือกแล้ว %1$d รายการ
+delete_selected_message#other	ลบเพลงที่เลือก %1$d เพลงไหม
+video_scale	ขนาดภาพ
+default_value	ค่าเริ่มต้น
+off	ปิด
+minutes_later#other	อีก %1$d นาที
+finish_current_track	เล่นเพลงสุดท้ายให้จบ
+custom_sleep_time	เวลาที่กำหนดเอง
+hours	ชม.
+minutes_short	นาที
+set_sleep_timer	ตั้งเวลาปิด
+custom	กำหนดเอง
+set_custom	ตั้งค่า
+artist	ศิลปิน
+album	อัลบั้ม
+genre	แนวเพลง
+ringtone_start	จุดเริ่มต้นท่อน: %1$s
+ringtone_ready	ตั้งเสียงเรียกเข้าแล้ว
+ringtone_failed	ตั้งเสียงเรียกเข้าไม่ได้
+allow_and_continue	อนุญาตและดำเนินการต่อ
+delete_song_title	ลบเพลงไหม
+delete_song_message	เพลงจะถูกย้ายไปที่ “ลบล่าสุด” ไฟล์ยังไม่ถูกลบ
+cancel	ยกเลิก
+eq_normal	ปกติ
+eq_bass	เพิ่มเสียงเบส
+eq_voice	เพิ่มเสียงร้อง
+eq_treble	เพิ่มเสียงแหลม
+eq_pop	ป็อป
+eq_custom	กำหนดเอง
+eq_by_genre	ตามแนวเพลง
+eq_by_genre_hint	เมื่อเปลี่ยนเพลงจะใช้การตั้งค่าตามแนวเพลง (อิเล็กทรอนิกส์ ร็อก ละติน…) ถ้าไม่มีแนวเพลงจะใช้การตั้งค่าของคุณ
+eq_hiphop	ฮิปฮอป
+eq_rock	ร็อก
+eq_electronic	อิเล็กทรอนิกส์
+eq_heavy_metal	เฮฟวีเมทัล
+eq_folk	โฟล์ก
+eq_dance	แดนซ์
+eq_jazz	แจ๊ส
+eq_classical	คลาสสิก
+eq_latin	ละติน
+favorite_songs	เพลงโปรด
+recently_played	เล่นล่าสุด
+most_played	เล่นบ่อยที่สุด
+with_lyrics	มีเนื้อเพลง
+new_playlist	เพลย์ลิสต์ใหม่
+playlist_name	ชื่อเพลย์ลิสต์
+create	สร้าง
+add_to_playlist_title	เพิ่มลงในเพลย์ลิสต์
+no_playlists	สร้างเพลย์ลิสต์ก่อน
+recently_deleted	ลบล่าสุด
+restore	กู้คืน
+recently_deleted_hint	กู้คืนหรือลบออกจากอุปกรณ์อย่างถาวร
+trash_empty	ถังขยะว่างเปล่า
+empty_trash	ล้าง
+delete_forever	ลบถาวร
+delete_forever_title	ลบถาวรไหม
+delete_forever_message#other	ไฟล์ของ %1$d เพลงจะถูกลบออกจากอุปกรณ์ การดำเนินการนี้เลิกทำไม่ได้
+delete_forever_failed#other	ลบไฟล์ %1$d ไฟล์ไม่ได้ ตรวจสอบสิทธิ์เข้าถึงโฟลเดอร์
+video_media	วิดีโอ
+no_videos	ยังไม่มีวิดีโอ
+choose_video_folder	เลือกโฟลเดอร์วิดีโอ
+hardware_acceleration	การเร่งด้วยฮาร์ดแวร์
+hardware_acceleration_intro	การใช้งานได้ขึ้นอยู่กับอุปกรณ์ เอาต์พุตเสียง และรูปแบบไฟล์
+accel_automatic	อัตโนมัติ
+accel_disabled	ปิดอยู่
+accel_decoding	เร่งการถอดรหัส
+accel_full	เร่งเต็มที่
+accel_adaptive	ประหยัดแบตเตอรี่สูงสุด
+accel_automatic_info	Android เลือกเส้นทางที่เข้ากันได้
+accel_disabled_info	ไม่ขอการเร่งเพิ่มเติม
+accel_decoding_info	เลือกใช้การถอดรหัสด้วยฮาร์ดแวร์เมื่อทำได้
+accel_full_info	เลือกใช้ออฟโหลดเสียงเมื่อฮาร์ดแวร์รองรับ
+accel_adaptive_info	ลดงานต่อเนื่อง: ปล่อยโปรเซสเซอร์เมื่อเอาต์พุตเสียงอนุญาต และคงทางสำรองที่ปลอดภัยไว้
+hardware_acceleration_note	การเร่งการถอดรหัสไม่เหมือนกับออฟโหลดเสียง Android อาจกลับไปใช้เส้นทางปกติ
+settings_theme	ธีม
+immersive_screen	เต็มหน้าจอ
+immersive_screen_hint	ซ่อนแถบระบบทั้งแอป: หน้าแรก คลัง เครื่องเล่น วิดีโอ เพลย์ลิสต์ และการตั้งค่า Android อาจแสดงชั่วคราวเมื่อใช้ท่าทาง
+settings_language	ภาษา
+settings_playback	การตั้งค่าการเล่น
+video_settings	วิดีโอ
+video_settings_hint	วิดีโอแนวนอนจะเปิดแบบเต็มหน้าจอและเต็มพื้นที่โดยไม่บิดเบี้ยว เปลี่ยนการครอปได้จากปุ่มควบคุมของเครื่องเล่น
+video_controls	ปุ่มควบคุมวิดีโอ
+video_controls_hint	เลือกและจัดลำดับไอคอนใต้ตัวอย่างและในเครื่องเล่นวิดีโอ
+video_preview_empty	ตัวอย่างวิดีโอ
+video_preview_empty_hint	เลือกวิดีโอเพื่อเริ่ม Stone จะเก็บวิดีโอล่าสุดที่ดูไว้ที่นี่
+move_up	เลื่อนขึ้น
+move_down	เลื่อนลง
+video_scale_auto	อัตโนมัติ (ZOOM แนวนอน, FIT แนวตั้ง)
+video_scale_fit	พอดี (FIT, ไม่ตัดขอบ)
+video_scale_zoom	เติมเต็ม (ZOOM, คงสัดส่วน)
+video_scale_fill	ยืด (FILL, อาจบิดเบี้ยว)
+video_scale_toggle	เปลี่ยนการครอป
+settings_search_hint	ค้นหาการตั้งค่า…
+settings_no_results	ไม่มีการตั้งค่าสำหรับคำค้นหานี้
+settings_section_library	คลัง
+settings_section_system	ระบบ
+settings_section_appearance	การปรับแต่ง
+settings_section_about	ความช่วยเหลือและเกี่ยวกับ Stone
+playback_section_mode	โหมดและคุณภาพ
+playback_section_behavior	การทำงาน
+audio_mode	โหมดการเล่น
+system_diagnostics	การวินิจฉัยระบบขั้นสูง
+system_diagnostics_hint	สถานะ Stone หน่วยความจำ CPU เสียง แบตเตอรี่ และอุณหภูมิเมื่อต้องการ
+diagnostics_system_status	สถานะระบบ
+diagnostics_device	อุปกรณ์
+diagnostics_device_model	รุ่น
+diagnostics_api_level	ระดับ API
+audio_diagnostics_intro	ข้อมูลเหล่านี้อ่านเฉพาะตอนเปิดหน้าจอนี้ Stone ไม่ติดตามอะไรในเบื้องหลัง
+refresh_metrics	รีเฟรชข้อมูล
+device_ram_used	RAM อุปกรณ์ที่ใช้
+ram_available	RAM ที่ว่าง
+process_heap	หน่วยความจำของ Stone
+battery_level	แบตเตอรี่
+diagnostics_running	กำลังวิเคราะห์…
+start_diagnostics	เริ่มการวินิจฉัย
+diagnostics_summary	สรุป
+device_memory	หน่วยความจำอุปกรณ์
+diagnostics_audio	เสียง
+audio_ab_title	ทดสอบเสียง A/B (สำหรับวินิจฉัยเท่านั้น)
+audio_ab_hint	A คงการทำงานปัจจุบัน B ข้าม LoudnessEnhancer โดยไม่เปลี่ยนระดับเสียงของ Android หรือ Stone
+audio_ab_mode_a	โหมด A: การทำงานปัจจุบัน
+audio_ab_mode_b	โหมด B: ไม่ใช้ LoudnessEnhancer
+audio_ab_mark_loud	ทำเครื่องหมายการขยาย
+audio_ab_mark_normal	ทำเครื่องหมายการปรับมาตรฐาน
+diagnostics_energy	พลังงาน
+diagnostics_advanced	การวินิจฉัยขั้นสูง
+diagnostic_status	สถานะ
+cpu_stone	CPU ของ Stone
+cpu_threads	เธรดที่ทำงาน
+pss_total	PSS รวม
+pss_native	PSS เนทีฟ
+pss_dalvik	PSS ที่จัดการ
+native_heap	ฮีปเนทีฟ
+audio_route	เส้นทางเสียง
+audio_errors	ข้อผิดพลาดในการเล่น
+audio_latency	ความหน่วง
+battery_temperature	อุณหภูมิแบตเตอรี่
+charging_state	การชาร์จ
+charging	กำลังชาร์จ
+not_charging	ไม่ได้ชาร์จ
+thermal_status	สถานะความร้อน
+low_memory	หน่วยความจำต่ำ
+low_memory_threshold	เกณฑ์หน่วยความจำต่ำ
+session_samples	ค่าที่วัดในเซสชัน
+not_available	ไม่มีข้อมูล
+stone_consumption	การใช้งานของ Stone
+stone_consumption_hint	ข้อมูลเฉพาะโปรเซสของ Stone ไม่ใช่การใช้งานทั้งหมดของโทรศัพท์
+diagnostics_limitations	ความหน่วงจริง การใช้พลังงานที่แน่นอนเป็น mAh และคุณสมบัติบางอย่างของอุปกรณ์ไม่มีให้ผ่าน API ปกติของ Android จึงไม่แสดงเป็นค่าที่วัดจริง
+export_diagnostics	แชร์รายงาน JSON
+audio_mode_intro	เลือกวิธีที่คุณอยากฟังเพลง
+audio_mode_battery	ประหยัดแบตเตอรี่
+audio_mode_balanced	สมดุล
+audio_mode_hifi	โรงภาพยนตร์
+audio_mode_battery_info	เพื่อยืดอายุแบตเตอรี่ขณะเปิดใช้งาน จะลดภาระ CPU และหยุดเอฟเฟกต์เสียงชั่วคราว
+audio_mode_balanced_info	สมดุลระหว่างการใช้พลังงาน ความเสถียร และคุณภาพ
+audio_mode_hifi_info	เน้นคุณภาพและเร่งเต็มที่เมื่ออุปกรณ์รองรับ
+quick_action_activated	เปิด %1$s แล้ว
+about_stone	เกี่ยวกับ Stone
+feedback_title	ความคิดเห็นและข้อเสนอแนะ
+feedback_report_bug	รายงานข้อผิดพลาด
+feedback_suggest_feature	เสนอฟีเจอร์
+feedback_send_opinion	ส่งความคิดเห็น
+feedback_category	หมวดหมู่
+feedback_add_attachment	เพิ่มภาพหน้าจอ
+feedback_remove_attachment	นำไฟล์แนบออก
+feedback_include_technical	รวมเวอร์ชัน Android และหน้าจอปัจจุบัน (ไม่บังคับ)
+feedback_review_before_share	ไม่มีการส่งอะไรโดยอัตโนมัติ คุณเลือกแอปที่จะใช้ส่งเอง
+feedback_share_title	แชร์รายงาน Stone
+feedback_subject	รายงาน Stone
+feedback_no_share_app	ไม่มีแอปสำหรับแชร์รายงาน
+feedback_type_line	ประเภท: %1$s
+feedback_category_line	หมวดหมู่: %1$s
+feedback_technical_header	ข้อมูลทางเทคนิคที่อนุญาต
+feedback_app_version	เวอร์ชัน Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	หน้าจอ: %1$s
+feedback_shake_title	เขย่าเพื่อรายงาน
+feedback_shake_hint	เปิดแบบฟอร์มเมื่อตรวจพบการเขย่าโดยตั้งใจ
+feedback_lyrics	เนื้อเพลง
+feedback_ads	โฆษณา
+feedback_missing_file	ไม่พบไฟล์
+feedback_unplayable	เล่นไฟล์ไม่ได้
+feedback_stops	เพลงหยุดเล่น
+feedback_slow	แอปทำงานช้า
+feedback_other	อื่นๆ
+feedback_details	รายละเอียด *
+feedback_details_hint	บอกความคิดเห็น ไอเดีย หรือปัญหาของคุณ…
+feedback_attachments	ภาพหน้าจอหรือวิดีโอ (ไม่บังคับ)
+music_reminders	การแจ้งเตือนเพลง
+version_label	เวอร์ชัน %1$s
+rate_stone	ให้คะแนนเรา
+privacy_policy	นโยบายความเป็นส่วนตัว
+terms_service	ข้อกำหนดการใช้งาน
+open_source_licenses	ใบอนุญาตโอเพนซอร์ส
+theme_dark	ถ่าน
+theme_gray	เทา
+theme_midnight	เที่ยงคืน
+theme_amoled	ดำ AMOLED
+theme_light	สว่าง
+play_with_others	เล่นพร้อมแอปอื่น
+play_with_others_hint	อนุญาตให้เสียงของ Stone ผสมกับแอปอื่น
+gapless	เล่นต่อเนื่องไม่มีช่วงเงียบ
+gapless_hint	ต่อเพลงโดยไม่มีช่วงเงียบระหว่างกัน และข้ามความเงียบที่บันทึกไว้ต้นและท้ายแต่ละไฟล์
+crossfade	การเปลี่ยนเพลงแบบนุ่มนวล
+crossfade_hint	ค่อยๆ ลดเสียงท้ายเพลงและค่อยๆ เพิ่มเสียงเพลงถัดไป
+notify_new_files	แจ้งเตือนไฟล์ใหม่
+audio_output_intro	ดูว่าตอนนี้ Android ใช้เอาต์พุตใด การเลือกขั้นสูงขึ้นอยู่กับระบบและอุปกรณ์ที่เชื่อมต่อ
+audio_output_current	เอาต์พุตปัจจุบัน
+audio_output_open_settings	เปิดการตั้งค่าเสียงของระบบ
+restore_defaults	คืนค่าเริ่มต้น
+playlist_cover_title	ปกเพลย์ลิสต์
+playlist_cover_message	เลือกปกของคุณเองหรือกลับไปใช้ภาพโมเสกปกอัตโนมัติ
+choose_cover	เลือกปก
+restore_automatic_cover	กลับไปใช้แบบอัตโนมัติ
+playing	กำลังเล่น
+empty_playlist	เพลย์ลิสต์ว่าง
+video_metadata_description	คำอธิบายหรือความคิดเห็น
+video_metadata_author	ผู้สร้าง
+video_metadata_date	วันที่
+video_metadata_genre	แนว
+video_metadata_frame	ใช้เฟรมปัจจุบัน
+video_metadata_internal_status	การเปลี่ยนแปลงวิดีโอ .mmpt5 จะบันทึกใน Stone โดยไม่เขียนทับไฟล์
+video_metadata_saved_native	เขียนข้อมูลเมตาลงไฟล์และบันทึกใน Stone แล้ว
+video_metadata_saved_internal	บันทึกข้อมูลเมตาใน Stone แล้ว ไฟล์ต้นฉบับไม่เปลี่ยน
+video_metadata_native_failed	แก้ไขไฟล์ไม่ได้ การเปลี่ยนแปลงถูกบันทึกใน Stone
+video_metadata_keywords	ป้ายกำกับ (คีย์เวิร์ด)
+video_metadata_keywords_hint	คอนเสิร์ต, live, 2024
+video_metadata_date_hint	YYYY หรือ YYYY-MM-DD
+video_metadata_remove_cover	นำภาพย่อออก
+video_metadata_image_failed	บันทึกรูปภาพไม่ได้
+video_metadata_save_failed	บันทึกข้อมูลเมตาไม่ได้
+device_scan	สแกนทั้งอุปกรณ์
+device_scan_subtitle	ค้นหาไฟล์ .mmpt2 และ .mmpt5 ในดัชนีของ Android ถ้าไม่พบ ให้เลือกโฟลเดอร์ของไฟล์
+device_scan_hint	Stone ใช้ดัชนีสื่อของ Android: รวดเร็วและไม่ต้องเปิดทุกไฟล์ โฟลเดอร์ที่เลือกเองยังใช้งานได้
+auto_rescan	สแกนอัตโนมัติ
+auto_rescan_subtitle	อัปเดตคลังเมื่อเปิด Stone (ไม่เกินทุก 15 นาที)
+device_scan_granted	ได้รับสิทธิ์แล้ว: กำลังสแกนทั้งอุปกรณ์
+device_scan_missing	ไม่มีสิทธิ์เข้าถึงเพลงและวิดีโอ
+device_scan_grant	ให้สิทธิ์
+device_scan_open_settings	เปิดการตั้งค่าแอป
+tags_saved_in_file	บันทึกแท็กในไฟล์ต้นฉบับแล้ว
+tags_format_unsupported	แก้ไขแท็กได้เฉพาะไฟล์ .mmpt2 แปลงไฟล์นี้ก่อน
+audio_mode_sleepy	นอนหลับ
+audio_mode_sleepy_info	ฟังบนเตียงโดยไม่รบกวนใคร: ระดับเสียงสูงสุดอยู่ที่ 10% และระดับต่ำสุดฟังนุ่มนวล ประหยัดแบตเตอรี่
+audio_mode_sports	กีฬา
+audio_mode_sports_info	ช่วยให้มีสมาธิขณะเคลื่อนไหว: คุณภาพดีและเล่นเสถียร พร้อมสำหรับการตัดเสียงรบกวน
+anc_coming_soon	การตัดเสียงรบกวนจะมาพร้อมหูฟังแบบมีสาย ยังไม่พร้อมใช้งาน
+anc	การตัดเสียงรบกวน (ANC)
+folder_count#other	%1$d โฟลเดอร์
+video_rotate	หมุนหน้าจอ
+video_rewind_10	ย้อนกลับ 10 วินาที
+video_forward_10	ไปข้างหน้า 10 วินาที
+video_mute	ปิดเสียง
+play_mode	โหมดการเล่น
+information	ข้อมูล
+video_scale_short_auto	อัตโนมัติ
+video_scale_short_fit	ต้นฉบับ
+video_scale_short_zoom	เติมเต็ม
+video_scale_short_fill	ยืด
+repeat_off	ปิดการเล่นซ้ำ
+hold_speed_banner	ความเร็วในการเล่น
+selection_add_to	เพิ่มไปยัง
+selection_play_next	เล่นถัดไป
+selection_no_playlists	คุณยังไม่มีรายการ สร้างได้ในแท็บเพลย์ลิสต์
+close	ปิด
+tags_edit_title	แก้ไขแท็ก
+video_edit_title	แก้ไขข้อมูลวิดีโอ
+tags_suggestion	ข้อมูลเพลงที่แนะนำ
+tags_suggestion_name	ชื่อ: %1$s
+tags_suggestion_artist	ศิลปิน: %1$s
+tags_replace	แทนที่
+tags_name	ชื่อ
+tags_artist_hint	พิมพ์ชื่อศิลปิน
+tags_change	เปลี่ยน
+tags_path	ตำแหน่งไฟล์
+tags_duration	ความยาว
+tags_size	ขนาด
+video_more_details	รายละเอียดเพิ่มเติม
+color_gold	ทอง
+color_blue	น้ำเงิน
+color_white	ขาว
+color_coffee	กาแฟ
+color_green	เขียว
+color_red	แดง
+color_purple	ม่วง
+color_pink	ชมพู
+color_soft	เทาอ่อน
+color_accent	เหมือนสีเน้น
+theme_coffee	กาแฟ
+theme_golden	ทองเข้ม
+custom_intro	เปลี่ยนสี ขนาด รูปภาพ และชื่อของ Stone เห็นผลทันที
+custom_accent	สีเน้น (เส้น การเลือก ไอคอนที่ใช้งาน)
+custom_text_color	สีข้อความ
+custom_icon_color	สีไอคอน
+custom_font_size	ขนาดตัวอักษร
+custom_icon_size	ขนาดไอคอน
+custom_background	ภาพพื้นหลัง
+custom_avatar	รูปภาพของคุณ (เฉพาะใน Stone)
+custom_pick_image	เลือกจากแกลเลอรี
+custom_remove_image	นำออก
+custom_app_name	ชื่อแอป
+custom_app_name_hint	แสดงใน Stone และบนทางลัด
+custom_shortcut	สร้างทางลัดด้วยชื่อและรูปนี้
+custom_shortcut_hint	Android ไม่อนุญาตให้แอปเปลี่ยนไอคอนหรือชื่อในลิ้นชักแอป ทางลัดจะปรากฏบนหน้าจอหลักพร้อมรูปและชื่อที่คุณเลือก
+custom_shortcut_unsupported	ลันเชอร์ของคุณไม่รองรับทางลัดที่ปักหมุด
+custom_reset	รีเซ็ตการปรับแต่ง
+audio_mode_custom	กำหนดเอง
+audio_mode_custom_info	ระดับเสียงสูงสุดและการขยายเสียงของคุณเอง (การตั้งค่า › ระดับเสียง)
+audio_levels_title	ระดับเสียง
+audio_levels_intro	ปรับระดับเสียงสูงสุดและการขยายเสียงของแต่ละโหมด การขยายเสียงจะลดหรือเพิ่มเสียงเหนือระดับเสียงของ Android
+audio_levels_battery	ประหยัดแบตเตอรี่ใช้ 100% ของ Android เสมอโดยไม่มีเอฟเฟกต์
+audio_levels_reset	รีเซ็ตระดับ
+layout_compact_action	แสดงเป็นรายการแบบกะทัดรัด
+theme_ocean	มหาสมุทร
+theme_forest	ป่า
+theme_wine	ไวน์
+theme_violet	ไวโอเล็ต
+theme_slate	หินชนวน
+api_copied	คัดลอกแล้ว
+api_confirm_title	เอเจนต์ต้องการทำการเปลี่ยนแปลง
+api_confirm_allow	อนุญาต
+api_confirm_deny	ปฏิเสธ
+color_orange	ส้ม
+color_teal	เขียวหัวเป็ด
+color_custom	ของฉัน
+custom_hue	เฉดสี
+custom_saturation	ความอิ่มตัว
+custom_brightness	ความสว่าง
+custom_color_hint	เลื่อนแถบหรือพิมพ์สี เช่น #3FA7FF
+custom_launcher_icon	มาสคอตและไอคอนบนหน้าจอหลัก
+custom_launcher_icon_hint	มาสคอตที่เลือกจะแสดงใน Stone และเป็นไอคอนบนหน้าจอหลัก ลันเชอร์บางตัวใช้เวลาสองสามวินาทีในการอัปเดต
+sleep_timer_remaining	เหลือ %1$s · ถึง %2$s
+sleep_add_minutes	+%1$d นาที
+sleep_fade_out	ค่อยๆ ลดเสียงตอนท้าย
+sleep_fade_out_hint	เสียงจะค่อยๆ เบาลงในครึ่งนาทีสุดท้าย
+sleep_end_of_track	เมื่อเพลงนี้จบ
+crossfade_seconds	%1$d วิ
+mascot_penguin	เพนกวิน
+mascot_panda	แพนด้า
+mascot_koala	โคอาลา
+mascot_otter	นาก
+feedback_header_hint	บอกเราเกี่ยวกับข้อเสนอแนะ ไอเดีย หรือปัญหาของคุณ เพื่อช่วยให้แอปดีขึ้น
+feedback_send_report	ส่งรายงาน
+feedback_send_suggestion	ส่งข้อเสนอแนะ
+onboarding_choose_language	เลือกภาษาของคุณ
+onboarding_start	เริ่มเลย
+onboarding_permission_title	เพื่อเล่นเพลงและวิดีโอของคุณ
+onboarding_permission_hint	อนุญาตให้ Stone เข้าถึงเพลงและวิดีโอในโทรศัพท์นี้ การค้นหาจะเริ่มทันทีที่คุณอนุญาต เพื่อให้ทุกอย่างพร้อมเมื่อคุณเข้ามา
+lyrics_auto_title	ค้นหาอัตโนมัติ
+lyrics_auto_searching	กำลังค้นหาใน lrclib.net…
+lyrics_auto_none	ไม่พบเพลงนี้ ลองค้นบนเว็บ
+lyrics_auto_offline	เชื่อมต่อ lrclib.net ไม่ได้ ลองค้นบนเว็บ
+lyrics_auto_web	ค้นหาบนเว็บ
+lyrics_auto_synced	ซิงค์แล้ว
+lyrics_auto_plain	ข้อความ
+lyrics_auto_match	ตรงกัน: %1$d%%
+lyrics_browser_select_hint	กดคัดลอก: Stone จะหาเนื้อเพลงและส่งไปยังตัวแก้ไข ถ้าหาไม่พบ ให้เลือกเนื้อเพลงในหน้าเว็บ
+custom_background_wallpaper	วอลเปเปอร์
+custom_background_focus	โฟกัส
+custom_background_opacity	ความทึบ: %1$d%%
+custom_background_hint	ยิ่งทึบมากยิ่งเห็นรูปชัด แต่ข้อความอ่านยากขึ้น โฟกัสทำให้ตรงกลางสว่างและขอบมืดลง
+lyrics_browser_failed	โหลดหน้าเว็บไม่ได้ ตรวจสอบการเชื่อมต่อหรือเลือกแหล่งอื่นด้านบน
+new_files_split	เพลง: %1$d · วิดีโอ: %2$d
+notify_new_files_hint	แจ้งเมื่อการสแกนพบเพลงหรือวิดีโอใหม่
+new_files_title#other	ไฟล์ใหม่ %1$d ไฟล์ใน Stone
+play_mode_all	เล่นซ้ำทั้งหมด
+play_mode_one	เล่นซ้ำเพลงเดียว
+play_mode_shuffle	สุ่มเล่นทั้งหมด
+playlist_no_songs_yet	ยังไม่มีเพลง
+artwork_shape	รูปทรงปก
+artwork_round	ทรงกลม
+artwork_square	ทรงสี่เหลี่ยม
+artwork_fullscreen	เต็มหน้าจอ
+artwork_fullscreen_hint	ปกเต็มทั้งเครื่องเล่น อยู่ด้านหลังปุ่มควบคุม
+genres	แนวเพลง
+genre_unknown	ไม่มีแนวเพลง
+genre_count#other	%1$d แนวเพลง
+custom_font_style	รูปแบบตัวอักษร
+custom_font_roman	ปกติ
+custom_font_italic	ตัวเอียง
+widget_idle	แตะเพื่อเปิด Stone
+widget_description	ควบคุมเพลงจากหน้าจอหลัก
+recommendations_title	แนะนำสำหรับคุณ
+recommendations_empty	เพิ่มเพลงอีกเพื่อรับคำแนะนำ
+lyrics_follow	ติดตามเพลง
+lyrics_file_saved	บันทึกเนื้อเพลงในไฟล์ด้วย: เนื้อเพลงจะไปพร้อมเพลงเมื่อคุณส่ง
+lyrics_file_failed	บันทึกเนื้อเพลงใน Stone แล้ว แต่ไม่ได้บันทึกในไฟล์: %1$s
+lyrics_file_unsupported	บันทึกเนื้อเพลงใน Stone แล้ว เฉพาะไฟล์ .mmpt2 ที่เก็บเนื้อเพลงในไฟล์ได้
+settings_section_audio	เสียง
+settings_section_video	วิดีโอ
+settings_section_notifications	การแจ้งเตือน
+personalization_title	ธีมและการปรับแต่ง
+notify_songs	เพลงใหม่
+notify_videos	วิดีโอใหม่
+notify_when	แจ้งเตือนเมื่อใด
+notify_instant	ทันที
+notify_scheduled	ในสรุปรายวันตามเวลาที่กำหนด
+notify_time	เวลาสรุป
+reminder_time	เวลาแจ้งเตือน
+music_reminders_hint	คำเชิญให้ฟังเพลงทุกวันตามเวลาที่คุณเลือก
+reminder_title	ได้เวลาฟังเพลงแล้ว
+reminder_text	แตะเพื่อเปิด Stone และฟังต่อ
+notify_inexact	เพื่อประหยัดแบตเตอรี่ Android อาจแสดงการแจ้งเตือนตามกำหนดเวลาเร็วหรือช้ากว่าเล็กน้อย
+settings_output_and_alerts	เอาต์พุตเสียง
+audio_levels_pick	เลือกโหมดเพื่อปรับเสียง
+audio_levels_sleepy_hint	เสียงนุ่มนวล
+audio_levels_balanced_hint	สำหรับทุกวัน
+audio_levels_hifi_hint	พลังมากขึ้น
+audio_levels_custom_hint	ตามแบบของคุณ
+audio_levels_active	ใช้งานอยู่
+audio_levels_independent	การตั้งค่าแยกของโหมดนี้
+audio_levels_max	ระดับเสียงสูงสุด
+audio_levels_gain	การขยายเสียง
+audio_levels_saved	การเปลี่ยนแปลงบันทึกเฉพาะในโหมดนี้
+tags_auto_title	กรอกอัตโนมัติ
+tags_auto_searching	กำลังค้นหาเพลง…
+tags_auto_none	ไม่พบเพลงนี้
+tags_auto_offline	เชื่อมต่อแคตตาล็อกไม่ได้ ตรวจสอบอินเทอร์เน็ต
+video_unlock	ปลดล็อก
+video_lock	ล็อกหน้าจอ
+video_size	ขนาด
+video_background_play	เล่นในเบื้องหลัง
+video_night_mode	โหมดกลางคืน
+video_brightness	ความสว่าง
+video_volume	ระดับเสียง
+video_properties	คุณสมบัติ
+video_duration	ความยาว
+video_resolution	ความละเอียด
+video_file_size	ขนาดไฟล์
+video_modified	แก้ไขเมื่อ
+crash_last_title	การปิดที่ไม่คาดคิดครั้งล่าสุด
+crash_last_hint	คัดลอกหรือแชร์เพื่อให้เราแก้ไขได้ เก็บไว้ในโทรศัพท์นี้เท่านั้น
+crash_copy	คัดลอก
+hub_link_permission	การเชื่อมต่อกับ Gateway Hub
+act_permission	คำสั่งระหว่างแอปในครอบครัว
+quick_tools	เครื่องมือด่วน
+mode_on	เปิด
+mode_off	ปิด
+look_tab_appearance	รูปลักษณ์
+look_tab_player	เครื่องเล่น
+look_tab_identity	ตัวตน
+artwork_spin	หมุนขณะเล่น
+look_preview	ตัวอย่าง
+look_preview_song	เพลงตัวอย่าง
+genre_sort_name	ชื่อ (ก–ฮ)
+genre_sort_name_reverse	ชื่อ (ฮ–ก)
+genre_sort_most	มีเพลงมากก่อน
+genre_sort_least	มีเพลงน้อยก่อน
+hub_ipc_title	การเชื่อมต่อ IPC กับ Gateway Hub
+hub_ipc_intro	Stone ไม่เปิดพอร์ตและไม่มีลิงก์สาธารณะ เครื่องมือของมันใช้ได้เฉพาะ Arka (Gateway Hub) ผ่าน IPC เนทีฟของ Android Arka เลือกเองว่าจะใช้อะไรผ่านเสียง แชท หรือบริดจ์ภายนอก
+hub_ipc_on	Arka ใช้เครื่องมือของ Stone ได้
+hub_ipc_off	ไม่มีใครนอก Stone ใช้เครื่องมือของมันได้
+hub_ipc_secure	ยืนยันลายเซ็นแล้ว · ช่อง IPC ที่ยืนยันตัวตน
+hub_ipc_secure_hint	เฉพาะแพ็กเกจทางการของ Arka ที่มีลายเซ็นเดียวกับของคุณ ทุกคำขอมีลายเซ็น (HMAC-SHA256 ต่อเซสชัน) เปิด 0 พอร์ต
+hub_ipc_go	ไปที่ Hub
+hub_ipc_activity	กิจกรรมล่าสุด
+hub_ipc_none	Arka ยังไม่ได้เรียกใช้อะไร
+hub_ipc_denied	ถูกปฏิเสธ
+hub_ipc_no_arka	ติดตั้ง Arka (Gateway Hub) เพื่อเชื่อมต่อ Stone
+hub_ipc_status_on	เชื่อมต่อผ่าน IPC แล้ว
+hub_ipc_status_off	ปิดอยู่
+motor_folder	โฟลเดอร์ปลายทาง
+conv_menu	ตัวแปลงไฟล์
+conv_hint	แปลงเพลงเป็น .mmpt2 และวิดีโอเป็น .mmpt5 ซึ่งเป็นรูปแบบของ Stone เอง (Stone เล่นได้เฉพาะรูปแบบเหล่านี้) เลือกโฟลเดอร์ต้นทางและปลายทาง ไฟล์ต้นฉบับจะไม่เปลี่ยน
+conv_formats	รองรับ MP3, M4A, AAC, FLAC, OGG และ WAV (เป็น .mmpt2) และวิดีโอ MP4, MOV, M4V และ 3GP (เป็น .mmpt5 ด้วยตัวแปลงสัญญาณวิดีโอของ Stone เอง ใช้เวลาสองสามนาทีต่อวิดีโอ)
+conv_source	โฟลเดอร์ต้นทาง
+conv_destination	โฟลเดอร์ปลายทาง
+conv_no_folder	ยังไม่ได้เลือก
+conv_pick	เลือกโฟลเดอร์
+conv_change	เปลี่ยน
+conv_start	เริ่มแปลง
+conv_stop	หยุด
+conv_slow	แปลงแบบสบายๆ
+conv_slow_hint	ทีละเพลงพร้อมพัก: โทรศัพท์ไม่ร้อนและแอปอื่นยังลื่นไหล ใช้เวลานานขึ้น
+conv_same_folder	ต้นทางและปลายทางต้องไม่ใช่โฟลเดอร์เดียวกัน
+conv_progress	กำลังแปลง %1$d จาก %2$d: %3$s
+conv_done	เสร็จแล้ว: แปลง %1$d, มีอยู่แล้ว %2$d, ผิดพลาด %3$d
+conv_completed#other	เพลงที่แปลงแล้ว %1$d เพลงได้รับปกและแท็กจากต้นฉบับ
+conv_stopped	หยุดแล้ว: แปลง %1$d, มีอยู่แล้ว %2$d, ผิดพลาด %3$d แปลงส่วนที่เหลือต่อได้
+conv_empty	โฟลเดอร์ต้นทางไม่มีเสียงหรือวิดีโอในรูปแบบที่รองรับ
+conv_no_engine	เอนจินของ Stone ไม่พร้อมใช้งานในโทรศัพท์นี้
+conv_no_access	Stone อ่านโฟลเดอร์ต้นทางหรือเขียนลงโฟลเดอร์ปลายทางไม่ได้
+new_music_channel	เพลงใหม่ที่จะแปลง
+new_music_text	แปลงเป็น .mmpt2 / .mmpt5 ไหม จะแปลงเฉพาะเพลงนี้ ไม่ใช่ทั้งโฟลเดอร์
+new_music_convert	แปลง
+new_music_busy	ตัวแปลงกำลังทำงานอยู่ ดูได้ที่ การตั้งค่า › ตัวแปลงไฟล์
+new_music_title#other	เพลงใหม่ %1$d เพลงยังไม่ได้แปลง
+new_music_converting#other	กำลังแปลงไฟล์ใหม่ %1$d ไฟล์…
+color_palette	จานสี
+sort_language	ภาษา
+tags_language_hint	เช่น tha, eng, ไทย
+playlist_edit	แก้ไข
+playlist_change_image	เปลี่ยนรูปภาพ
+add_songs	เพิ่มเพลง
+add_action	เพิ่ม
+delete_playlist	ลบเพลย์ลิสต์
+delete_playlist_message	รายการจะถูกลบ เพลงยังคงอยู่ในคลังของคุณ
+sort_added	ลำดับที่เพิ่ม
+rename	เปลี่ยนชื่อ
+playlist_remove_selected	นำออก (%1$d)
+state_error_title	เกิดข้อผิดพลาด
+state_error_message	ดำเนินการไม่สำเร็จ คุณกลับไปหรือลองอีกครั้งได้
+state_retry	ลองอีกครั้ง
+state_back	กลับ
+state_offline	ไม่มีการเชื่อมต่อ สิ่งที่ต้องใช้อินเทอร์เน็ตจะทำเมื่อเชื่อมต่อได้อีกครั้ง
+state_loading	กำลังโหลด
+state_songs_message	เลือกโฟลเดอร์ที่คุณเก็บเพลงไว้ แล้ว Stone จะแสดงไว้ที่นี่
+state_songs_action	เลือกโฟลเดอร์เพลง
+state_videos_message	เลือกโฟลเดอร์ที่คุณเก็บวิดีโอไว้ แล้ววิดีโอจะแสดงที่นี่
+state_videos_action	เลือกโฟลเดอร์วิดีโอ
+state_search_message	ลองใช้คำอื่นหรือล้างการค้นหา
+state_smart_empty_title	ยังไม่มีเพลงที่นี่
+state_favorites_message	แตะรูปหัวใจของเพลง แล้วเพลงจะแสดงที่นี่
+state_recent_message	เพลงที่คุณฟังจะแสดงที่นี่
+state_most_message	ฟังเพลงแล้วคุณจะเห็นเพลงที่เปิดบ่อยที่สุดที่นี่
+state_lyrics_message	เพลงที่มีเนื้อเพลงบันทึกไว้จะแสดงที่นี่
+state_picker_empty_title	ไม่มีเพลงเหลือให้เพิ่มแล้ว
+state_picker_empty_message	เพลงทั้งหมดของคุณอยู่ในเพลย์ลิสต์นี้แล้ว
+state_playlist_name_required	พิมพ์ชื่อเพลย์ลิสต์
+state_video_date_invalid	ใช้ YYYY, YYYY-MM หรือ YYYY-MM-DD กับวันที่ที่มีอยู่จริง
+state_hex_invalid	ใช้รูปแบบ #RRGGBB เช่น #C5A65C
+state_cover_download_failed	ดาวน์โหลดปกไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตหรือเลือกรูปจากแกลเลอรีของคุณ

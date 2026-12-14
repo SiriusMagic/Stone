@@ -1,0 +1,608 @@
+home	홈
+choose_song_to_play	재생할 노래를 선택하세요
+open_player	플레이어 열기
+open_video	동영상 열기
+playback_channel	재생
+choose_folder	폴더 추가
+search	노래, 아티스트, 앨범 검색…
+songs	노래
+folders	폴더
+artists	아티스트
+albums	앨범
+no_results	노래를 찾을 수 없습니다.
+scan_failed	라이브러리를 업데이트하지 못했습니다. 이전 라이브러리는 그대로 유지됩니다. 잠시 후 다시 시도하세요.
+scan_folder_unreadable	%1$s을(를) 읽을 수 없습니다. 여기를 눌러 다시 선택하세요. 나머지 라이브러리는 최신 상태입니다.
+playback_failed	이 노래를 재생할 수 없습니다. 파일과 폴더 권한을 확인하세요.
+playback_connect_failed	플레이어에 연결할 수 없습니다. Stone을 다시 여세요.
+play	재생
+pause	일시정지
+next	다음
+previous	이전
+back	뒤로
+shuffle	셔플
+repeat	반복
+volume	볼륨
+queue	다음 재생
+now_playing	지금 재생 중
+seek	재생 위치
+search_toggle	검색
+clear_search	검색 지우기
+no_songs	아직 노래가 없습니다
+videos	동영상
+video_count#other	동영상 %1$d개
+audio_only	오디오만
+video_folders	동영상 폴더
+video_layout_grid	그리드로 보기
+video_layout_list	목록으로 보기
+playlists	재생목록
+sort	정렬
+settings	설정
+sort_title	제목 (A-Z)
+sort_duration	재생 시간
+sort_size	크기
+sort_most_played	많이 들은 순
+sort_lyrics	가사
+ascending	오름차순
+descending	내림차순
+song_count#other	노래 %1$d곡
+tap_to_play	눌러서 재생
+player_now	지금 재생 중
+close_player	플레이어 닫기
+favorite	즐겨찾기
+more_options	더보기
+equalizer	이퀄라이저
+analyze_audio	오디오 분석
+compare_original	원본과 비교
+lyrics	가사
+lyrics_badge	가사
+lyrics_add	가사 추가
+lyrics_edit	가사 편집
+lyrics_paste	붙여넣기
+save	저장
+lyrics_placeholder	가사나 LRC 내용을 붙여넣으세요…
+no_lyrics	가사 없음
+search_lyrics	가사 검색
+lyrics_browser_title	가사 검색
+lyrics_browser_copy	복사
+lyrics_select_to_copy	먼저 가사 텍스트를 선택하세요.
+go_to_current_song	현재 노래로 이동
+clear_queue	대기열 지우기
+clear_queue_title	재생 대기열 지우기
+clear_queue_message	현재 재생 대기열을 지울까요?
+hold_to_reorder	길게 눌러 순서 변경
+repeat_one	한 곡 반복
+repeat_all	전체 반복
+tag_editor	태그 편집기
+cover	커버
+add_to_playlist	재생목록에 추가
+share	공유
+speed	속도
+set_ringtone	벨소리로 설정
+sleep_timer	취침 타이머
+sleep_timer_active	타이머 켜짐
+delete	삭제
+manage	관리
+delete_album	앨범 삭제
+select_all	모두 선택
+selected_count#other	%1$d개 선택됨
+delete_selected_message#other	선택한 노래 %1$d곡을 삭제할까요?
+video_scale	화면 크기 조정
+default_value	기본값
+off	끄기
+minutes_later#other	%1$d분 후
+finish_current_track	마지막 노래 끝까지 재생
+custom_sleep_time	사용자 지정 시간
+hours	시간
+minutes_short	분
+set_sleep_timer	타이머 설정
+custom	사용자 지정
+set_custom	설정
+artist	아티스트
+album	앨범
+genre	장르
+ringtone_start	구간 시작: %1$s
+ringtone_ready	벨소리가 설정되었습니다
+ringtone_failed	벨소리를 설정하지 못했습니다
+allow_and_continue	허용하고 계속
+delete_song_title	노래를 삭제할까요?
+delete_song_message	이 노래는 '최근 삭제됨'으로 이동합니다. 실제 파일은 아직 삭제되지 않습니다.
+cancel	취소
+eq_normal	일반
+eq_bass	베이스 강화
+eq_voice	보컬 강화
+eq_treble	고음 강화
+eq_pop	팝
+eq_custom	사용자 지정
+eq_by_genre	장르별
+eq_by_genre_hint	노래가 바뀌면 해당 장르(일렉트로닉, 록, 라틴…)의 설정이 적용됩니다. 장르가 없으면 내 설정을 사용합니다.
+eq_hiphop	힙합
+eq_rock	록
+eq_electronic	일렉트로닉
+eq_heavy_metal	헤비메탈
+eq_folk	포크
+eq_dance	댄스
+eq_jazz	재즈
+eq_classical	클래식
+eq_latin	라틴
+favorite_songs	좋아하는 노래
+recently_played	최근 재생
+most_played	많이 재생한 노래
+with_lyrics	가사 있음
+new_playlist	새 재생목록
+playlist_name	재생목록 이름
+create	만들기
+add_to_playlist_title	재생목록에 추가
+no_playlists	먼저 재생목록을 만드세요
+recently_deleted	최근 삭제됨
+restore	복원
+recently_deleted_hint	복원하거나 기기에서 영구적으로 삭제합니다.
+trash_empty	휴지통이 비어 있습니다.
+empty_trash	비우기
+delete_forever	영구 삭제
+delete_forever_title	영구적으로 삭제할까요?
+delete_forever_message#other	노래 %1$d곡의 파일이 기기에서 삭제됩니다. 되돌릴 수 없습니다.
+delete_forever_failed#other	파일 %1$d개를 삭제하지 못했습니다. 폴더 권한을 확인하세요.
+video_media	동영상
+no_videos	아직 동영상이 없습니다
+choose_video_folder	동영상 폴더 선택
+hardware_acceleration	하드웨어 가속
+hardware_acceleration_intro	사용 가능 여부는 기기, 오디오 출력, 형식에 따라 다릅니다.
+accel_automatic	자동
+accel_disabled	꺼짐
+accel_decoding	디코딩 가속
+accel_full	전체 가속
+accel_adaptive	초절전
+accel_automatic_info	Android가 호환되는 방식을 선택합니다.
+accel_disabled_info	추가 가속을 요청하지 않습니다.
+accel_decoding_info	가능하면 하드웨어 디코딩을 우선합니다.
+accel_full_info	하드웨어가 호환되면 오디오 오프로드를 우선합니다.
+accel_adaptive_info	지속적인 작업을 최소화합니다. 오디오 출력이 허용하면 CPU를 해제하고 안전한 대체 경로를 유지합니다.
+hardware_acceleration_note	디코딩 가속과 오디오 오프로드는 서로 다릅니다. Android는 대체 경로로 일반 방식을 사용할 수 있습니다.
+settings_theme	테마
+immersive_screen	몰입형 화면
+immersive_screen_hint	앱 전체에서 시스템 바를 숨깁니다: 홈, 라이브러리, 플레이어, 동영상, 재생목록, 설정. Android에서는 제스처로 잠시 표시할 수 있습니다.
+settings_language	언어
+settings_playback	재생 설정
+video_settings	동영상
+video_settings_hint	가로 동영상은 몰입 모드로 열리고 왜곡 없이 화면을 채웁니다. 플레이어 컨트롤에서 화면 비율을 바꿀 수 있습니다.
+video_controls	동영상 컨트롤
+video_controls_hint	미리보기 아래와 동영상 플레이어에 표시할 아이콘을 선택하고 순서를 정하세요.
+video_preview_empty	동영상 미리보기
+video_preview_empty_hint	동영상을 선택해 시작하세요. Stone이 마지막으로 재생한 동영상을 여기에 남겨 둡니다.
+move_up	위로 이동
+move_down	아래로 이동
+video_scale_auto	자동(가로는 ZOOM, 세로는 FIT)
+video_scale_fit	맞춤(FIT, 자르지 않음)
+video_scale_zoom	채우기(ZOOM, 비율 유지)
+video_scale_fill	늘이기(FILL, 왜곡될 수 있음)
+video_scale_toggle	화면 비율 변경
+settings_search_hint	설정 검색…
+settings_no_results	이 검색어에 맞는 설정이 없습니다.
+settings_section_library	라이브러리
+settings_section_system	시스템
+settings_section_appearance	개인 설정
+settings_section_about	도움말 및 Stone 정보
+playback_section_mode	모드 및 음질
+playback_section_behavior	동작
+audio_mode	재생 모드
+system_diagnostics	고급 시스템 진단
+system_diagnostics_hint	필요할 때 Stone의 상태, 메모리, CPU, 오디오, 배터리, 온도를 확인합니다.
+diagnostics_system_status	시스템 상태
+diagnostics_device	기기
+diagnostics_device_model	모델
+diagnostics_api_level	API 수준
+audio_diagnostics_intro	이 지표는 이 화면을 열 때만 읽습니다. Stone은 백그라운드에서 모니터링하지 않습니다.
+refresh_metrics	지표 새로고침
+device_ram_used	기기 사용 중 RAM
+ram_available	사용 가능한 RAM
+process_heap	Stone 메모리
+battery_level	배터리
+diagnostics_running	분석 중…
+start_diagnostics	진단 시작
+diagnostics_summary	요약
+device_memory	기기 메모리
+diagnostics_audio	오디오
+audio_ab_title	오디오 A/B 테스트(진단 전용)
+audio_ab_hint	A는 현재 동작을 유지합니다. B는 Android나 Stone의 볼륨을 바꾸지 않고 LoudnessEnhancer를 생략합니다.
+audio_ab_mode_a	모드 A: 현재 동작
+audio_ab_mode_b	모드 B: LoudnessEnhancer 생략
+audio_ab_mark_loud	증폭 표시
+audio_ab_mark_normal	정규화 표시
+diagnostics_energy	에너지
+diagnostics_advanced	고급 진단
+diagnostic_status	상태
+cpu_stone	Stone CPU
+cpu_threads	활성 스레드
+pss_total	전체 PSS
+pss_native	네이티브 PSS
+pss_dalvik	관리형 PSS
+native_heap	네이티브 힙
+audio_route	오디오 경로
+audio_errors	재생 오류
+audio_latency	지연 시간
+battery_temperature	배터리 온도
+charging_state	충전
+charging	충전 중
+not_charging	충전 중 아님
+thermal_status	발열 상태
+low_memory	메모리 부족
+low_memory_threshold	메모리 부족 기준
+session_samples	세션 샘플
+not_available	사용할 수 없음
+stone_consumption	Stone 사용량
+stone_consumption_hint	Stone 프로세스만의 지표이며, 휴대전화 전체 사용량을 나타내지 않습니다.
+diagnostics_limitations	실제 지연 시간, mAh 단위의 정확한 사용량, 일부 기기 특성은 Android 일반 API로 확인할 수 없습니다. 실제 측정값으로 표시하지 않습니다.
+export_diagnostics	JSON 보고서 공유
+audio_mode_intro	음악을 어떻게 들을지 선택하세요.
+audio_mode_battery	배터리 절약
+audio_mode_balanced	균형
+audio_mode_hifi	시네마
+audio_mode_battery_info	배터리 사용 시간을 우선하기 위해, 이 모드가 켜져 있는 동안 프로세서 작업을 줄이고 오디오 효과를 일시 중지합니다.
+audio_mode_balanced_info	전력 사용, 안정성, 음질의 균형을 맞춥니다.
+audio_mode_hifi_info	음질을 우선하고 기기가 허용하면 전체 가속을 사용합니다.
+quick_action_activated	%1$s 켜짐
+about_stone	Stone 정보
+feedback_title	의견 및 제안
+feedback_report_bug	오류 신고
+feedback_suggest_feature	기능 제안
+feedback_send_opinion	의견 보내기
+feedback_category	카테고리
+feedback_add_attachment	스크린샷 추가
+feedback_remove_attachment	첨부 파일 삭제
+feedback_include_technical	버전, Android, 현재 화면 포함(선택)
+feedback_review_before_share	아무것도 자동으로 보내지 않습니다. 공유할 앱은 직접 선택합니다.
+feedback_share_title	Stone 보고서 공유
+feedback_subject	Stone 보고서
+feedback_no_share_app	보고서를 공유할 수 있는 앱이 없습니다.
+feedback_type_line	유형: %1$s
+feedback_category_line	카테고리: %1$s
+feedback_technical_header	허용된 기술 정보
+feedback_app_version	Stone 버전: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	화면: %1$s
+feedback_shake_title	흔들어서 신고
+feedback_shake_hint	의도적으로 흔든 것이 감지되면 양식을 엽니다.
+feedback_lyrics	가사
+feedback_ads	광고
+feedback_missing_file	파일을 찾을 수 없음
+feedback_unplayable	파일이 재생되지 않음
+feedback_stops	음악이 멈춤
+feedback_slow	앱이 느림
+feedback_other	기타
+feedback_details	자세한 내용 *
+feedback_details_hint	의견, 아이디어 또는 문제를 알려 주세요…
+feedback_attachments	스크린샷 또는 동영상(선택)
+music_reminders	음악 알림
+version_label	버전 %1$s
+rate_stone	평가하기
+privacy_policy	개인정보처리방침
+terms_service	서비스 약관
+open_source_licenses	오픈소스 라이선스
+theme_dark	차콜
+theme_gray	그레이
+theme_midnight	미드나잇
+theme_amoled	AMOLED 블랙
+theme_light	라이트
+play_with_others	다른 앱과 함께 재생
+play_with_others_hint	Stone의 오디오를 다른 앱과 함께 섞어 재생할 수 있습니다.
+gapless	끊김 없는 재생
+gapless_hint	노래 사이를 무음 없이 이어 주고, 각 파일의 시작과 끝에 녹음된 무음을 건너뜁니다.
+crossfade	크로스페이드
+crossfade_hint	노래가 끝날 때 볼륨을 줄이고 다음 노래가 시작될 때 점점 키웁니다.
+notify_new_files	새 파일 알림
+audio_output_intro	Android가 현재 사용하는 출력을 확인하세요. 고급 선택은 시스템과 연결된 기기에 따라 다릅니다.
+audio_output_current	현재 출력
+audio_output_open_settings	시스템 소리 설정 열기
+restore_defaults	기본 설정 복원
+playlist_cover_title	재생목록 커버
+playlist_cover_message	사용자 지정 커버를 선택하거나 자동 커버 모자이크로 돌아갑니다.
+choose_cover	커버 선택
+restore_automatic_cover	자동으로 되돌리기
+playing	재생 중
+empty_playlist	빈 재생목록
+video_metadata_description	설명 또는 댓글
+video_metadata_author	작성자 또는 제작자
+video_metadata_date	날짜
+video_metadata_genre	장르
+video_metadata_frame	현재 프레임 사용
+video_metadata_internal_status	.mmpt5 동영상의 변경 사항은 파일을 다시 쓰지 않고 Stone에 저장됩니다.
+video_metadata_saved_native	메타데이터를 파일에 기록하고 Stone에 저장했습니다.
+video_metadata_saved_internal	메타데이터를 Stone에 저장했습니다. 원본 파일은 바뀌지 않았습니다.
+video_metadata_native_failed	파일을 수정할 수 없습니다. 변경 사항은 Stone에 저장되었습니다.
+video_metadata_keywords	태그(키워드)
+video_metadata_keywords_hint	콘서트, 라이브, 2024
+video_metadata_date_hint	YYYY 또는 YYYY-MM-DD
+video_metadata_remove_cover	미리보기 이미지 삭제
+video_metadata_image_failed	이미지를 저장하지 못했습니다
+video_metadata_save_failed	메타데이터를 저장하지 못했습니다
+device_scan	기기 전체 검색
+device_scan_subtitle	Android 색인에서 .mmpt2 및 .mmpt5 파일을 찾습니다. 보이지 않으면 해당 폴더를 선택하세요.
+device_scan_hint	Stone은 Android 미디어 색인을 사용합니다. 빠르고 파일을 하나하나 열지 않습니다. 직접 선택한 폴더도 계속 작동합니다.
+auto_rescan	자동 검색
+auto_rescan_subtitle	Stone을 열 때 라이브러리를 업데이트합니다(최대 15분에 한 번).
+device_scan_granted	접근 허용됨: 기기 전체를 검색하는 중입니다.
+device_scan_missing	음악 및 동영상 접근 권한이 없습니다.
+device_scan_grant	접근 허용
+device_scan_open_settings	앱 설정 열기
+tags_saved_in_file	태그를 원본 파일에 저장했습니다.
+tags_format_unsupported	.mmpt2 파일의 태그만 편집할 수 있습니다. 먼저 이 파일을 변환하세요.
+audio_mode_sleepy	수면
+audio_mode_sleepy_info	다른 사람을 방해하지 않고 침대에서 듣기 위한 모드: 최대 볼륨이 10 %로 유지되고 가장 낮은 단계도 부드럽게 들립니다. 배터리를 절약합니다.
+audio_mode_sports	스포츠
+audio_mode_sports_info	움직이면서 집중하기 위한 모드: 좋은 음질과 안정적인 재생. 노이즈 캔슬링과 함께 쓰도록 만들었습니다.
+anc_coming_soon	노이즈 캔슬링은 유선 헤드폰과 함께 제공될 예정입니다. 아직 사용할 수 없습니다.
+anc	노이즈 캔슬링(ANC)
+folder_count#other	폴더 %1$d개
+video_rotate	화면 회전
+video_rewind_10	10초 뒤로
+video_forward_10	10초 앞으로
+video_mute	음소거
+play_mode	재생 모드
+information	정보
+video_scale_short_auto	자동
+video_scale_short_fit	원본
+video_scale_short_zoom	채우기
+video_scale_short_fill	늘이기
+repeat_off	반복 끔
+hold_speed_banner	재생 속도
+selection_add_to	추가할 곳
+selection_play_next	다음에 재생
+selection_no_playlists	아직 목록이 없습니다. 재생목록 탭에서 만드세요.
+close	닫기
+tags_edit_title	태그 편집
+video_edit_title	동영상 정보 편집
+tags_suggestion	추천 노래 정보
+tags_suggestion_name	이름: %1$s
+tags_suggestion_artist	아티스트: %1$s
+tags_replace	바꾸기
+tags_name	이름
+tags_artist_hint	아티스트 이름 입력
+tags_change	변경
+tags_path	파일 경로
+tags_duration	재생 시간
+tags_size	크기
+video_more_details	자세히 보기
+color_gold	골드
+color_blue	블루
+color_white	화이트
+color_coffee	커피
+color_green	그린
+color_red	레드
+color_purple	퍼플
+color_pink	핑크
+color_soft	소프트 그레이
+color_accent	강조색과 동일
+theme_coffee	커피
+theme_golden	다크 골드
+custom_intro	Stone의 색상, 크기, 이미지, 이름을 바꾸세요. 변경 사항은 바로 표시됩니다.
+custom_accent	강조색(선, 선택 항목, 활성 아이콘)
+custom_text_color	글자 색
+custom_icon_color	아이콘 색
+custom_font_size	글자 크기
+custom_icon_size	아이콘 크기
+custom_background	배경 이미지
+custom_avatar	내 이미지(Stone 안에서만)
+custom_pick_image	갤러리에서 선택
+custom_remove_image	삭제
+custom_app_name	앱 이름
+custom_app_name_hint	Stone 안과 바로가기에 표시됩니다.
+custom_shortcut	이 이름과 이미지로 바로가기 만들기
+custom_shortcut_hint	Android에서는 앱이 앱 서랍의 아이콘이나 이름을 바꿀 수 없습니다. 바로가기는 선택한 이미지와 이름으로 홈 화면에 표시됩니다.
+custom_shortcut_unsupported	사용 중인 런처는 고정 바로가기를 지원하지 않습니다.
+custom_reset	개인 설정 초기화
+audio_mode_custom	사용자 지정
+audio_mode_custom_info	나만의 최대 볼륨과 게인(설정 › 오디오 레벨).
+audio_levels_title	오디오 레벨
+audio_levels_intro	모드별로 최대 볼륨과 게인을 조정하세요. 게인은 Android 볼륨 위에서 소리를 줄이거나 키웁니다.
+audio_levels_battery	배터리 절약은 항상 Android의 100 %를 효과 없이 사용합니다.
+audio_levels_reset	레벨 초기화
+layout_compact_action	간단한 목록으로 보기
+theme_ocean	오션
+theme_forest	포레스트
+theme_wine	와인
+theme_violet	바이올렛
+theme_slate	슬레이트
+api_copied	복사됨
+api_confirm_title	에이전트가 변경을 요청합니다
+api_confirm_allow	허용
+api_confirm_deny	거부
+color_orange	오렌지
+color_teal	청록
+color_custom	내 색
+custom_hue	색조
+custom_saturation	채도
+custom_brightness	밝기
+custom_color_hint	슬라이더를 움직이거나 #3FA7FF처럼 색을 입력하세요.
+custom_launcher_icon	마스코트 및 홈 아이콘
+custom_launcher_icon_hint	선택한 마스코트가 Stone 안과 홈 화면 아이콘에 표시됩니다. 일부 런처는 업데이트하는 데 몇 초가 걸립니다.
+sleep_timer_remaining	%1$s 남음 · %2$s까지
+sleep_add_minutes	+%1$d분
+sleep_fade_out	끝날 때 볼륨을 서서히 줄이기
+sleep_fade_out_hint	마지막 30초 동안 소리가 서서히 사라집니다.
+sleep_end_of_track	이 노래가 끝나면
+crossfade_seconds	%1$d초
+mascot_penguin	펭귄
+mascot_panda	판다
+mascot_koala	코알라
+mascot_otter	수달
+feedback_header_hint	앱 개선을 위해 제안, 아이디어 또는 문제를 알려 주세요.
+feedback_send_report	보고서 보내기
+feedback_send_suggestion	제안 보내기
+onboarding_choose_language	언어를 선택하세요
+onboarding_start	시작하기
+onboarding_permission_title	음악과 동영상을 재생하려면
+onboarding_permission_hint	Stone이 이 휴대전화의 음악과 동영상에 접근하도록 허용하세요. 허용하면 바로 검색을 시작해, 들어갈 때 모든 준비가 끝나 있습니다.
+lyrics_auto_title	자동 검색
+lyrics_auto_searching	lrclib.net에서 검색 중…
+lyrics_auto_none	이 노래를 찾지 못했습니다. 웹에서 찾아보세요.
+lyrics_auto_offline	lrclib.net에 연결할 수 없습니다. 웹에서 찾아보세요.
+lyrics_auto_web	웹에서 검색
+lyrics_auto_synced	싱크 가사
+lyrics_auto_plain	텍스트
+lyrics_auto_match	일치도: %1$d%%
+lyrics_browser_select_hint	복사를 누르세요. Stone이 가사를 찾아 편집기로 옮깁니다. 찾지 못하면 페이지에서 직접 선택하세요.
+custom_background_wallpaper	배경화면
+custom_background_focus	포커스
+custom_background_opacity	불투명도: %1$d%%
+custom_background_hint	불투명도가 높을수록 사진이 잘 보이지만 글을 읽기 어려워집니다. 포커스는 가운데를 밝게, 가장자리를 어둡게 합니다.
+lyrics_browser_failed	페이지를 불러오지 못했습니다. 연결을 확인하거나 위의 다른 출처를 사용해 보세요.
+new_files_split	노래: %1$d · 동영상: %2$d
+notify_new_files_hint	검색에서 새 노래나 동영상을 찾으면 알려 줍니다.
+new_files_title#other	Stone에 새 파일 %1$d개
+play_mode_all	전체 반복
+play_mode_one	한 곡 반복
+play_mode_shuffle	전체 셔플
+playlist_no_songs_yet	아직 노래가 없습니다
+artwork_shape	커버 모양
+artwork_round	원형
+artwork_square	정사각형
+artwork_fullscreen	전체 화면
+artwork_fullscreen_hint	커버가 컨트롤 뒤로 플레이어 전체를 채웁니다
+genres	장르
+genre_unknown	장르 없음
+genre_count#other	장르 %1$d개
+custom_font_style	글꼴 스타일
+custom_font_roman	보통
+custom_font_italic	기울임꼴
+widget_idle	눌러서 Stone 열기
+widget_description	홈 화면에서 음악을 조작하세요
+recommendations_title	추천 음악
+recommendations_empty	추천을 받으려면 음악을 더 추가하세요.
+lyrics_follow	노래 따라가기
+lyrics_file_saved	가사가 파일 안에도 저장되었습니다. 공유하면 노래와 함께 전달됩니다.
+lyrics_file_failed	가사는 Stone에 저장되었지만 파일에는 저장되지 않았습니다: %1$s
+lyrics_file_unsupported	가사가 Stone에 저장되었습니다. 파일 안에 가사를 담을 수 있는 것은 .mmpt2 파일뿐입니다.
+settings_section_audio	오디오
+settings_section_video	동영상
+settings_section_notifications	알림
+personalization_title	테마 및 개인 설정
+notify_songs	새 노래
+notify_videos	새 동영상
+notify_when	알림 시점
+notify_instant	즉시
+notify_scheduled	정해진 시간의 일일 요약으로
+notify_time	요약 시간
+reminder_time	알림 시간
+music_reminders_hint	선택한 시간에 매일 음악을 들으라고 알려 드립니다.
+reminder_title	음악을 들을 시간이에요
+reminder_text	눌러서 Stone을 열고 계속 들어 보세요.
+notify_inexact	배터리를 아끼기 위해 Android는 예약된 알림을 몇 분 일찍 또는 늦게 표시할 수 있습니다.
+settings_output_and_alerts	오디오 출력
+audio_levels_pick	소리를 조정할 모드를 선택하세요.
+audio_levels_sleepy_hint	부드러운 소리
+audio_levels_balanced_hint	일상용
+audio_levels_hifi_hint	더 강렬하게
+audio_levels_custom_hint	내 취향대로
+audio_levels_active	사용 중
+audio_levels_independent	이 모드만의 설정
+audio_levels_max	최대 볼륨
+audio_levels_gain	게인
+audio_levels_saved	변경 사항은 이 모드에만 저장됩니다.
+tags_auto_title	자동 입력
+tags_auto_searching	노래 검색 중…
+tags_auto_none	이 노래를 찾지 못했습니다.
+tags_auto_offline	카탈로그에 연결할 수 없습니다. 인터넷을 확인하세요.
+video_unlock	잠금 해제
+video_lock	화면 잠금
+video_size	크기
+video_background_play	백그라운드 재생
+video_night_mode	야간 모드
+video_brightness	밝기
+video_volume	볼륨
+video_properties	속성
+video_duration	재생 시간
+video_resolution	해상도
+video_file_size	파일 크기
+video_modified	수정 날짜
+crash_last_title	마지막 비정상 종료
+crash_last_hint	문제 해결을 위해 복사하거나 공유하세요. 이 휴대전화에만 저장됩니다.
+crash_copy	복사
+hub_link_permission	Gateway Hub 연결
+act_permission	패밀리 앱 간 명령
+quick_tools	빠른 도구
+mode_on	켜짐
+mode_off	꺼짐
+look_tab_appearance	모양
+look_tab_player	플레이어
+look_tab_identity	아이덴티티
+artwork_spin	재생 중 회전
+look_preview	미리보기
+look_preview_song	샘플 노래
+genre_sort_name	이름 (A–Z)
+genre_sort_name_reverse	이름 (Z–A)
+genre_sort_most	노래 많은 순
+genre_sort_least	노래 적은 순
+hub_ipc_title	Gateway Hub와의 IPC 연결
+hub_ipc_intro	Stone은 포트를 열지 않으며 공개 링크도 없습니다. 도구는 Android 네이티브 IPC를 통해 Arka(Gateway Hub)에서만 사용할 수 있습니다. 음성, 채팅, 외부 브리지에서 무엇을 쓸지는 Arka가 정합니다.
+hub_ipc_on	Arka가 Stone의 도구를 사용할 수 있습니다
+hub_ipc_off	Stone 외부에서는 도구를 사용할 수 없습니다
+hub_ipc_secure	서명 확인됨 · 인증된 IPC 채널
+hub_ipc_secure_hint	내 서명이 있는 공식 Arka 패키지만 허용합니다. 모든 요청에 서명합니다(세션마다 HMAC-SHA256). 열린 포트 0개.
+hub_ipc_go	Hub로 이동
+hub_ipc_activity	최근 활동
+hub_ipc_none	아직 Arka의 호출이 없습니다.
+hub_ipc_denied	거부됨
+hub_ipc_no_arka	Stone을 연결하려면 Arka(Gateway Hub)를 설치하세요.
+hub_ipc_status_on	IPC로 연결됨
+hub_ipc_status_off	꺼짐
+motor_folder	대상 폴더
+conv_menu	변환기
+conv_hint	음악은 .mmpt2로, 동영상은 .mmpt5로 변환하세요. Stone 전용 형식이며 Stone은 이 형식만 재생합니다. 원본 폴더와 대상 폴더를 선택하세요. 원본 파일은 건드리지 않습니다.
+conv_formats	MP3, M4A, AAC, FLAC, OGG, WAV(.mmpt2로)와 MP4, MOV, M4V, 3GP 동영상(.mmpt5로, 자체 비디오 코덱 사용, 동영상마다 몇 분 소요)을 지원합니다.
+conv_source	원본 폴더
+conv_destination	대상 폴더
+conv_no_folder	선택 안 됨
+conv_pick	폴더 선택
+conv_change	변경
+conv_start	변환 시작
+conv_stop	중지
+conv_slow	천천히 변환
+conv_slow_hint	한 번에 한 곡씩 쉬어 가며 변환합니다. 휴대전화가 뜨거워지지 않고 다른 앱도 부드럽게 작동합니다. 시간은 더 걸립니다.
+conv_same_folder	원본 폴더와 대상 폴더는 같을 수 없습니다.
+conv_progress	%2$d개 중 %1$d번째 변환 중: %3$s
+conv_done	완료: %1$d개 변환, %2$d개는 이미 있음, %3$d개 오류.
+conv_completed#other	이미 변환된 노래 %1$d곡이 원본에서 커버와 태그를 가져왔습니다.
+conv_stopped	중지됨: %1$d개 변환, %2$d개는 이미 있음, %3$d개 오류. 남은 작업은 이어서 할 수 있습니다.
+conv_empty	원본 폴더에 지원 형식의 오디오나 동영상이 없습니다.
+conv_no_engine	이 휴대전화에서는 Stone 엔진을 사용할 수 없습니다.
+conv_no_access	Stone이 원본 폴더를 읽거나 대상 폴더에 쓸 수 없습니다.
+new_music_channel	변환할 새 음악
+new_music_text	.mmpt2 / .mmpt5로 변환할까요? 폴더 전체가 아니라 이 음악만 변환합니다.
+new_music_convert	변환
+new_music_busy	변환기가 이미 작동 중입니다. 설정 › 변환기에서 확인하세요.
+new_music_title#other	변환되지 않은 새 노래 %1$d곡
+new_music_converting#other	새 파일 %1$d개 변환 중…
+color_palette	팔레트
+sort_language	언어
+tags_language_hint	예: kor, eng, 한국어
+playlist_edit	편집
+playlist_change_image	이미지 변경
+add_songs	노래 추가
+add_action	추가
+delete_playlist	재생목록 삭제
+delete_playlist_message	목록은 삭제되지만 노래는 라이브러리에 남습니다.
+sort_added	추가한 순서
+rename	이름 변경
+playlist_remove_selected	삭제 (%1$d)
+state_error_title	문제가 발생했습니다
+state_error_message	완료할 수 없습니다. 돌아가거나 다시 시도할 수 있습니다.
+state_retry	다시 시도
+state_back	돌아가기
+state_offline	연결되어 있지 않습니다. 인터넷이 필요한 작업은 연결되면 진행됩니다.
+state_loading	불러오는 중
+state_songs_message	음악을 저장한 폴더를 선택하면 Stone이 여기에 표시합니다.
+state_songs_action	음악 폴더 선택
+state_videos_message	동영상을 저장한 폴더를 선택하면 여기에 표시됩니다.
+state_videos_action	동영상 폴더 선택
+state_search_message	다른 검색어를 사용하거나 검색을 지우세요.
+state_smart_empty_title	아직 노래가 없습니다
+state_favorites_message	노래의 하트를 탭하면 여기에 표시됩니다.
+state_recent_message	들은 노래가 여기에 표시됩니다.
+state_most_message	음악을 들으면 가장 많이 재생한 곡이 여기에 표시됩니다.
+state_lyrics_message	가사가 저장된 노래가 여기에 표시됩니다.
+state_picker_empty_title	추가할 노래가 없습니다
+state_picker_empty_message	모든 노래가 이미 이 재생목록에 있습니다.
+state_playlist_name_required	재생목록 이름을 입력하세요.
+state_video_date_invalid	실제 날짜로 YYYY, YYYY-MM 또는 YYYY-MM-DD 형식을 사용하세요.
+state_hex_invalid	#RRGGBB 형식을 사용하세요(예: #C5A65C).
+state_cover_download_failed	커버를 다운로드할 수 없습니다. 인터넷을 확인하거나 갤러리에서 선택하세요.

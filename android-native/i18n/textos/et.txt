@@ -1,0 +1,621 @@
+home	Avaleht
+choose_song_to_play	Valige esitamiseks lugu
+open_player	Ava pleier
+open_video	Ava video
+playback_channel	Esitus
+choose_folder	Lisa kaust
+search	Otsi lugusid, esitajaid, albumeid…
+songs	Lood
+folders	Kaustad
+artists	Esitajad
+albums	Albumid
+no_results	Lugusid ei leitud.
+scan_failed	Kogu ei õnnestunud värskendada. Eelmine kogu on alles; proovige hiljem.
+scan_folder_unreadable	Kausta %1$s ei saa lugeda. Puudutage siin, et see uuesti valida; ülejäänud kogu on ajakohane.
+playback_failed	Seda lugu ei saa esitada. Kontrollige faili ja selle kausta luba.
+playback_connect_failed	Pleieriga ühenduse loomine ebaõnnestus. Avage Stone uuesti.
+play	Esita
+pause	Paus
+next	Järgmine
+previous	Eelmine
+back	Tagasi
+shuffle	Juhuesitus
+repeat	Kordus
+volume	Helitugevus
+queue	Järgmisena
+now_playing	Praegu mängib
+seek	Esituse asukoht
+search_toggle	Otsing
+clear_search	Tühjenda otsing
+no_songs	Lugusid veel pole
+videos	Videod
+video_count#one	%1$d video
+video_count#other	%1$d videot
+audio_only	Ainult heli
+video_folders	Videokaustad
+video_layout_grid	Kuva ruudustikuna
+video_layout_list	Kuva loendina
+playlists	Esitusloendid
+sort	Sordi
+settings	Seaded
+sort_title	Pealkiri (A–Ü)
+sort_duration	Kestus
+sort_size	Suurus
+sort_most_played	Enim kuulatud
+sort_lyrics	Laulusõnad
+ascending	Kasvav
+descending	Kahanev
+song_count#one	%1$d lugu
+song_count#other	%1$d lugu
+tap_to_play	Puudutage esitamiseks
+player_now	Praegu mängib
+close_player	Sulge pleier
+favorite	Lemmik
+more_options	Rohkem
+equalizer	Ekvalaiser
+analyze_audio	Analüüsi heli
+compare_original	Võrdle originaaliga
+lyrics	Laulusõnad
+lyrics_badge	Sõnad
+lyrics_add	Lisa sõnad
+lyrics_edit	Muuda sõnu
+lyrics_paste	Kleebi
+save	Salvesta
+lyrics_placeholder	Kleepige laulusõnad või LRC-sisu…
+no_lyrics	Sõnu pole
+search_lyrics	Otsi sõnu
+lyrics_browser_title	Otsi sõnu
+lyrics_browser_copy	Kopeeri
+lyrics_select_to_copy	Valige esmalt tekst.
+go_to_current_song	Mine praegusele loole
+clear_queue	Tühjenda järjekord
+clear_queue_title	Tühjenda esitusjärjekord
+clear_queue_message	Kas tühjendada praegune esitusjärjekord?
+hold_to_reorder	Hoidke järjestuse muutmiseks
+repeat_one	Korda ühte
+repeat_all	Korda kõiki
+tag_editor	Siltide redaktor
+cover	Kaanepilt
+add_to_playlist	Lisa loendisse
+share	Jaga
+speed	Kiirus
+set_ringtone	Määra helinaks
+sleep_timer	Unetaimer
+sleep_timer_active	Unetaimer on aktiivne
+delete	Kustuta
+manage	Halda
+delete_album	Kustuta album
+select_all	Vali kõik
+selected_count#one	%1$d valitud
+selected_count#other	%1$d valitud
+delete_selected_message#one	Kas kustutada %1$d valitud lugu?
+delete_selected_message#other	Kas kustutada %1$d valitud lugu?
+video_scale	Skaala
+default_value	Vaikimisi
+off	Lülita välja
+minutes_later#one	%1$d minuti pärast
+minutes_later#other	%1$d minuti pärast
+finish_current_track	Lõpeta viimane lugu
+custom_sleep_time	Kohandatud aeg
+hours	h
+minutes_short	min
+set_sleep_timer	Määra unetaimer
+custom	Kohandatud
+set_custom	Määra
+artist	Esitaja
+album	Album
+genre	Žanr
+ringtone_start	Lõigu algus: %1$s
+ringtone_ready	Helin on määratud
+ringtone_failed	Helinat ei õnnestunud määrata
+allow_and_continue	Luba ja jätka
+delete_song_title	Kas kustutada lugu?
+delete_song_message	Lugu teisaldatakse kausta Hiljuti kustutatud. Faili ennast veel ei kustutata.
+cancel	Tühista
+eq_normal	Tavaline
+eq_bass	Bassivõimendus
+eq_voice	Häälevõimendus
+eq_treble	Kõrgete võimendus
+eq_pop	Pop
+eq_custom	Kohandatud
+eq_by_genre	Žanri järgi
+eq_by_genre_hint	Loo vahetamisel rakendatakse selle žanri seadet (elektrooniline, rock, ladina…). Kui žanr puudub, jääb kehtima teie seade.
+eq_hiphop	Hiphop
+eq_rock	Rock
+eq_electronic	Elektrooniline
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Tantsumuusika
+eq_jazz	Džäss
+eq_classical	Klassika
+eq_latin	Ladina
+favorite_songs	Lemmiklood
+recently_played	Hiljuti esitatud
+most_played	Enim esitatud
+with_lyrics	Sõnadega
+new_playlist	Uus esitusloend
+playlist_name	Loendi nimi
+create	Loo
+add_to_playlist_title	Lisa loendisse
+no_playlists	Looge esmalt esitusloend
+recently_deleted	Hiljuti kustutatud
+restore	Taasta
+recently_deleted_hint	Taastage või kustutage seadmest jäädavalt.
+trash_empty	Prügikast on tühi.
+empty_trash	Tühjenda
+delete_forever	Kustuta jäädavalt
+delete_forever_title	Kas kustutada jäädavalt?
+delete_forever_message#one	%1$d loo fail kustutatakse seadmest. Seda ei saa tagasi võtta.
+delete_forever_message#other	%1$d loo failid kustutatakse seadmest. Seda ei saa tagasi võtta.
+delete_forever_failed#one	%1$d faili ei õnnestunud kustutada. Kontrollige kausta luba.
+delete_forever_failed#other	%1$d faili ei õnnestunud kustutada. Kontrollige kausta luba.
+video_media	Videod
+no_videos	Videoid veel pole
+choose_video_folder	Vali videokaust
+hardware_acceleration	Riistvaraline kiirendus
+hardware_acceleration_intro	Saadavus sõltub seadmest, heliväljundist ja vormingust.
+accel_automatic	Automaatne
+accel_disabled	Väljas
+accel_decoding	Dekodeerimise kiirendus
+accel_full	Täielik kiirendus
+accel_adaptive	Maksimaalne akusääst
+accel_automatic_info	Android valib ühilduva tee.
+accel_disabled_info	Ei taotle lisakiirendust.
+accel_decoding_info	Eelistab võimaluse korral riistvaralist dekodeerimist.
+accel_full_info	Eelistab heli offload'i, kui riistvara ühildub.
+accel_adaptive_info	Vähendab pidevat tööd: vabastab protsessori, kui heliväljund lubab, ja hoiab alles turvalise varutee.
+hardware_acceleration_note	Dekodeerimise kiirendus ei ole sama mis heli offload. Android võib naasta tavapärasele teele.
+settings_theme	Teema
+immersive_screen	Täisekraan
+immersive_screen_hint	Peidab süsteemiribad kogu rakenduses: avaleht, kogu, pleier, videod, loendid ja seaded. Android võib neid žestiga ajutiselt kuvada.
+settings_language	Keel
+settings_playback	Esituse seaded
+video_settings	Video
+video_settings_hint	Horisontaalsed videod avanevad täisekraanil ja täidavad selle moonutusteta. Kärpimist saab muuta pleieri juhtnuppudest.
+video_controls	Video juhtnupud
+video_controls_hint	Valige ja järjestage ikoonid eelvaate all ja videopleieris.
+video_preview_empty	Video eelvaade
+video_preview_empty_hint	Alustage video valimisega. Stone hoiab siin viimati esitatut.
+move_up	Liiguta üles
+move_down	Liiguta alla
+video_scale_auto	Automaatne (ZOOM horisontaalselt, FIT vertikaalselt)
+video_scale_fit	Sobita (FIT, kärpimata)
+video_scale_zoom	Täida (ZOOM, säilitab proportsioonid)
+video_scale_fill	Venita (FILL, võib moonutada)
+video_scale_toggle	Muuda kärpimist
+settings_search_hint	Otsi seadetest…
+settings_no_results	Selle otsingu jaoks seadeid pole.
+settings_section_library	Kogu
+settings_section_system	Süsteem
+settings_section_appearance	Kohandamine
+settings_section_about	Abi ja teave Stone'i kohta
+playback_section_mode	Režiim ja kvaliteet
+playback_section_behavior	Käitumine
+audio_mode	Esitusrežiim
+system_diagnostics	Täpsem süsteemidiagnostika
+system_diagnostics_hint	Stone'i olek, mälu, CPU, heli, aku ja temperatuur nõudmisel.
+diagnostics_system_status	Süsteemi olek
+diagnostics_device	Seade
+diagnostics_device_model	Mudel
+diagnostics_api_level	API tase
+audio_diagnostics_intro	Neid andmeid loetakse ainult siis, kui avate selle ekraani. Stone ei jälgi taustal midagi.
+refresh_metrics	Värskenda andmeid
+device_ram_used	Seadme kasutatud RAM
+ram_available	Vaba RAM
+process_heap	Stone'i mälu
+battery_level	Aku
+diagnostics_running	Analüüsimine…
+start_diagnostics	Käivita diagnostika
+diagnostics_summary	Kokkuvõte
+device_memory	Seadme mälu
+diagnostics_audio	Heli
+audio_ab_title	Heli A/B-test (ainult diagnostika)
+audio_ab_hint	A säilitab praeguse käitumise. B jätab LoudnessEnhanceri vahele, muutmata Androidi ega Stone'i helitugevust.
+audio_ab_mode_a	Režiim A: praegune käitumine
+audio_ab_mode_b	Režiim B: ilma LoudnessEnhancerita
+audio_ab_mark_loud	Märgi võimendus
+audio_ab_mark_normal	Märgi normaliseerimine
+diagnostics_energy	Energia
+diagnostics_advanced	Täpsem diagnostika
+diagnostic_status	Olek
+cpu_stone	Stone'i CPU
+cpu_threads	Aktiivsed lõimed
+pss_total	PSS kokku
+pss_native	Natiivne PSS
+pss_dalvik	Hallatud PSS
+native_heap	Natiivne kuhi
+audio_route	Heli tee
+audio_errors	Esitusvead
+audio_latency	Latentsus
+battery_temperature	Aku temperatuur
+charging_state	Laadimine
+charging	Laadib
+not_charging	Ei laadi
+thermal_status	Soojusolek
+low_memory	Vähe mälu
+low_memory_threshold	Vähese mälu lävi
+session_samples	Mõõtmised seansis
+not_available	Pole saadaval
+stone_consumption	Stone'i kulu
+stone_consumption_hint	Andmed ainult Stone'i protsessi kohta; see pole telefoni koguarvestus.
+diagnostics_limitations	Tegelik latentsus, täpne kulu mAh-des ja mõned seadme omadused pole tavaliste Androidi API-de kaudu saadaval. Neid ei kuvata tegelike mõõtmistena.
+export_diagnostics	Jaga JSON-aruannet
+audio_mode_intro	Valige, kuidas soovite muusikat kuulata.
+audio_mode_battery	Akusääst
+audio_mode_balanced	Tasakaalustatud
+audio_mode_hifi	Kino
+audio_mode_battery_info	Et aku kestaks kauem, vähendab sisselülitatuna CPU koormust ja peatab heliefektid.
+audio_mode_balanced_info	Tasakaal kulu, stabiilsuse ja kvaliteedi vahel.
+audio_mode_hifi_info	Eelistab kvaliteeti ja täielikku kiirendust, kui seade lubab.
+quick_action_activated	%1$s sisse lülitatud
+about_stone	Teave Stone'i kohta
+feedback_title	Tagasiside ja ettepanekud
+feedback_report_bug	Teata veast
+feedback_suggest_feature	Soovita funktsiooni
+feedback_send_opinion	Saada arvamus
+feedback_category	Kategooria
+feedback_add_attachment	Lisa ekraanipilt
+feedback_remove_attachment	Eemalda manus
+feedback_include_technical	Lisa versioon, Android ja praegune ekraan (valikuline)
+feedback_review_before_share	Midagi ei saadeta automaatselt. Saatmise rakenduse valite ise.
+feedback_share_title	Jaga Stone'i aruannet
+feedback_subject	Stone'i aruanne
+feedback_no_share_app	Aruande jagamiseks pole rakendust.
+feedback_type_line	Tüüp: %1$s
+feedback_category_line	Kategooria: %1$s
+feedback_technical_header	Lubatud tehnilised andmed
+feedback_app_version	Stone'i versioon: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Ekraan: %1$s
+feedback_shake_title	Raputage teatamiseks
+feedback_shake_hint	Avab vormi, kui raputate telefoni meelega.
+feedback_lyrics	Laulusõnad
+feedback_ads	Reklaamid
+feedback_missing_file	Faili ei leitud
+feedback_unplayable	Faili ei saa esitada
+feedback_stops	Muusika peatub
+feedback_slow	Rakendus on aeglane
+feedback_other	Muu
+feedback_details	Üksikasjad *
+feedback_details_hint	Rääkige meile oma arvamusest, ideest või probleemist…
+feedback_attachments	Ekraanipildid või videod (valikuline)
+music_reminders	Muusikameeldetuletused
+version_label	Versioon %1$s
+rate_stone	Hinnake meid
+privacy_policy	Privaatsuspoliitika
+terms_service	Kasutustingimused
+open_source_licenses	Avatud lähtekoodi litsentsid
+theme_dark	Süsi
+theme_gray	Hall
+theme_midnight	Kesköö
+theme_amoled	AMOLED must
+theme_light	Hele
+play_with_others	Esita koos teiste rakendustega
+play_with_others_hint	Võimaldab Stone'i heli segada teiste rakendustega.
+gapless	Pausideta esitus
+gapless_hint	Ühendab lood ilma vaikuseta nende vahel ja jätab vahele iga faili algusesse ja lõppu salvestatud vaikuse.
+crossfade	Sujuv üleminek
+crossfade_hint	Vaigistab iga loo lõpu, kui järgmine algab.
+notify_new_files	Teavitused uutest failidest
+audio_output_intro	Vaadake, millist väljundit Android praegu kasutab. Täpsem valik sõltub süsteemist ja ühendatud seadmetest.
+audio_output_current	Praegune väljund
+audio_output_open_settings	Ava süsteemi heliseaded
+restore_defaults	Taasta vaikeseaded
+playlist_cover_title	Loendi kaanepilt
+playlist_cover_message	Valige oma kaanepilt või naaske kaanepiltide automaatse mosaiigi juurde.
+choose_cover	Vali kaanepilt
+restore_automatic_cover	Taasta automaatne
+playing	Mängib
+empty_playlist	Tühi loend
+video_metadata_description	Kirjeldus või kommentaar
+video_metadata_author	Autor või looja
+video_metadata_date	Kuupäev
+video_metadata_genre	Žanr
+video_metadata_frame	Kasuta praegust kaadrit
+video_metadata_internal_status	.mmpt5-video muudatused salvestatakse Stone'i faili üle kirjutamata.
+video_metadata_saved_native	Metaandmed kirjutati faili ja salvestati Stone'i.
+video_metadata_saved_internal	Metaandmed salvestati Stone'i; originaalfaili ei muudetud.
+video_metadata_native_failed	Faili ei õnnestunud muuta. Muudatused salvestati Stone'i.
+video_metadata_keywords	Sildid (märksõnad)
+video_metadata_keywords_hint	kontsert, otse, 2024
+video_metadata_date_hint	AAAA või AAAA-KK-PP
+video_metadata_remove_cover	Eemalda pisipilt
+video_metadata_image_failed	Pilti ei õnnestunud salvestada
+video_metadata_save_failed	Metaandmeid ei õnnestunud salvestada
+device_scan	Skanni kogu seade
+device_scan_subtitle	Otsib teie .mmpt2- ja .mmpt5-faile Androidi indeksist. Kui neid ei kuvata, valige nende kaust.
+device_scan_hint	Stone kasutab Androidi meediaindeksit: see on kiire ega ava iga faili. Käsitsi valitud kaustad töötavad endiselt.
+auto_rescan	Automaatne skannimine
+auto_rescan_subtitle	Värskendab kogu Stone'i avamisel (kõige rohkem kord 15 minuti jooksul).
+device_scan_granted	Juurdepääs antud: skannitakse kogu seadet.
+device_scan_missing	Muusika ja video luba puudub.
+device_scan_grant	Anna juurdepääs
+device_scan_open_settings	Ava rakenduse seaded
+tags_saved_in_file	Sildid salvestati originaalfaili.
+tags_format_unsupported	Silte saab muuta ainult .mmpt2-failides. Teisendage esmalt see fail.
+audio_mode_sleepy	Uni
+audio_mode_sleepy_info	Voodis kuulamiseks häirimata: maksimaalne helitugevus jääb 10 % juurde ja madalaimad tasemed kõlavad pehmelt. Säästab akut.
+audio_mode_sports	Sport
+audio_mode_sports_info	Keskendumiseks liikumisel: hea kvaliteet ja stabiilne esitus. Valmis mürasummutuseks.
+anc_coming_soon	Mürasummutus tuleb juhtmega kõrvaklappidega. Veel pole saadaval.
+anc	Mürasummutus (ANC)
+folder_count#one	%1$d kaust
+folder_count#other	%1$d kausta
+video_rotate	Pööra ekraani
+video_rewind_10	Tagasi 10 s
+video_forward_10	Edasi 10 s
+video_mute	Vaigista
+play_mode	Esitusrežiim
+information	Teave
+video_scale_short_auto	Auto
+video_scale_short_fit	Originaal
+video_scale_short_zoom	Täida
+video_scale_short_fill	Venita
+repeat_off	Kordus väljas
+hold_speed_banner	Esituskiirus
+selection_add_to	Lisa
+selection_play_next	Esita järgmisena
+selection_no_playlists	Teil pole veel loendeid. Looge üks vahekaardil Esitusloendid.
+close	Sulge
+tags_edit_title	Muuda silte
+video_edit_title	Muuda video andmeid
+tags_suggestion	Soovitatud loo andmed
+tags_suggestion_name	Nimi: %1$s
+tags_suggestion_artist	Esitaja: %1$s
+tags_replace	Asenda
+tags_name	Nimi
+tags_artist_hint	Sisestage esitaja nimi
+tags_change	Muuda
+tags_path	Faili tee
+tags_duration	Kestus
+tags_size	Suurus
+video_more_details	Rohkem üksikasju
+color_gold	Kuldne
+color_blue	Sinine
+color_white	Valge
+color_coffee	Kohvi
+color_green	Roheline
+color_red	Punane
+color_purple	Lilla
+color_pink	Roosa
+color_soft	Pehme hall
+color_accent	Nagu rõhk
+theme_coffee	Kohv
+theme_golden	Tumekuldne
+custom_intro	Muutke Stone'i värve, suurusi, pilte ja nime. Muudatusi näete kohe.
+custom_accent	Rõhuvärv (jooned, valik, aktiivsed ikoonid)
+custom_text_color	Teksti värv
+custom_icon_color	Ikoonide värv
+custom_font_size	Fondi suurus
+custom_icon_size	Ikoonide suurus
+custom_background	Taustapilt
+custom_avatar	Oma pilt (ainult Stone'is)
+custom_pick_image	Vali galeriist
+custom_remove_image	Eemalda
+custom_app_name	Rakenduse nimi
+custom_app_name_hint	Kuvatakse Stone'is ja otseteel.
+custom_shortcut	Loo otsetee selle nime ja pildiga
+custom_shortcut_hint	Android ei luba rakendusel muuta oma ikooni ega nime rakenduste loendis; otsetee ilmub avakuvale teie valitud pildi ja nimega.
+custom_shortcut_unsupported	Teie käivitusprogramm ei toeta kinnitatud otseteid.
+custom_reset	Lähtesta kohandused
+audio_mode_custom	Kohandatud
+audio_mode_custom_info	Teie enda maksimaalne helitugevus ja võimendus (Seaded › Helitasemed).
+audio_levels_title	Helitasemed
+audio_levels_intro	Kohandage iga režiimi maksimaalset helitugevust ja võimendust. Võimendus vaigistab või tugevdab heli üle Androidi helitugevuse.
+audio_levels_battery	Akusääst kasutab alati 100 % Androidist, ilma efektideta.
+audio_levels_reset	Taasta tasemed
+layout_compact_action	Kuva kompaktse loendina
+theme_ocean	Ookean
+theme_forest	Mets
+theme_wine	Vein
+theme_violet	Kannike
+theme_slate	Kiltkivi
+api_copied	Kopeeritud
+api_confirm_title	Agent soovib teha muudatuse
+api_confirm_allow	Luba
+api_confirm_deny	Keela
+color_orange	Oranž
+color_teal	Sinakasroheline
+color_custom	Minu
+custom_hue	Toon
+custom_saturation	Küllastus
+custom_brightness	Heledus
+custom_color_hint	Liigutage liugureid või sisestage värv, näiteks #3FA7FF.
+custom_launcher_icon	Maskott ja avakuva ikoon
+custom_launcher_icon_hint	Valitud maskott kuvatakse Stone'is ja avakuva ikoonina. Mõne käivitusprogrammi värskendamine võtab mõne sekundi.
+sleep_timer_remaining	Jäänud %1$s · kuni %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Järkjärguline vaigistamine lõpus
+sleep_fade_out_hint	Heli hääbub viimase poole minuti jooksul aeglaselt.
+sleep_end_of_track	Selle loo lõpus
+crossfade_seconds	%1$d s
+mascot_penguin	Pingviin
+mascot_panda	Panda
+mascot_koala	Koaala
+mascot_otter	Saarmas
+feedback_header_hint	Rääkige meile oma ettepanekust, ideest või probleemist ja aidake meil rakendust paremaks teha.
+feedback_send_report	Saada aruanne
+feedback_send_suggestion	Saada ettepanek
+onboarding_choose_language	Valige keel
+onboarding_start	Alusta
+onboarding_permission_title	Et esitada teie muusikat ja videoid
+onboarding_permission_hint	Lubage Stone'il pääseda juurde selle telefoni muusikale ja videotele. Otsing algab kohe, kui lubate, et sisenedes oleks kõik valmis.
+lyrics_auto_title	Leia automaatselt
+lyrics_auto_searching	Otsimine lrclib.net-ist…
+lyrics_auto_none	Seda lugu ei leitud. Proovige veebis.
+lyrics_auto_offline	Ühendus lrclib.net-iga puudub. Proovige veebis.
+lyrics_auto_web	Otsi veebist
+lyrics_auto_synced	Sünkroonitud
+lyrics_auto_plain	Tekst
+lyrics_auto_match	Vaste: %1$d %%
+lyrics_browser_select_hint	Vajutage Kopeeri: Stone leiab sõnad ja viib need redaktorisse. Kui ei leia, valige need lehelt.
+custom_background_wallpaper	Taust
+custom_background_focus	Fookus
+custom_background_opacity	Läbipaistmatus: %1$d %%
+custom_background_hint	Mida suurem on läbipaistmatus, seda paremini on foto näha, kuid seda raskem on teksti lugeda. Fookus helendab keskosa ja tumendab servi.
+lyrics_browser_failed	Leht ei laadinud. Kontrollige ühendust või valige ülal muu allikas.
+new_files_split	Lood: %1$d · Videod: %2$d
+notify_new_files_hint	Teavitab, kui skannimine leiab uusi lugusid või videoid.
+new_files_title#one	%1$d uus fail Stone'is
+new_files_title#other	%1$d uut faili Stone'is
+play_mode_all	Korda kõiki
+play_mode_one	Korda ühte lugu
+play_mode_shuffle	Esita kõik juhuslikult
+playlist_no_songs_yet	Lugusid veel pole
+artwork_shape	Kaanepildi kuju
+artwork_round	Ümar kuju
+artwork_square	Ruudukujuline
+artwork_fullscreen	Täisekraan
+artwork_fullscreen_hint	Kaanepilt täidab kogu pleieri juhtnuppude taga
+genres	Žanrid
+genre_unknown	Žanrita
+genre_count#one	%1$d žanr
+genre_count#other	%1$d žanrit
+custom_font_style	Fondi stiil
+custom_font_roman	Tavaline
+custom_font_italic	Kaldkiri
+widget_idle	Puudutage Stone'i avamiseks
+widget_description	Juhtige muusikat avakuvalt
+recommendations_title	Teile soovitatud
+recommendations_empty	Soovituste saamiseks lisage rohkem muusikat.
+lyrics_follow	Jälgi lugu
+lyrics_file_saved	Sõnad salvestati ka faili: need liiguvad looga kaasa, kui selle saadate.
+lyrics_file_failed	Sõnad salvestati Stone'i, kuid mitte faili: %1$s
+lyrics_file_unsupported	Sõnad salvestati Stone'i. Ainult .mmpt2-failid saavad sõnu enda sees hoida.
+settings_section_audio	Heli
+settings_section_video	Video
+settings_section_notifications	Teavitused
+personalization_title	Teema ja kohandamine
+notify_songs	Uued lood
+notify_videos	Uued videod
+notify_when	Millal teavitada
+notify_instant	Kohe
+notify_scheduled	Ajastatud päevakokkuvõttes
+notify_time	Kokkuvõtte aeg
+reminder_time	Meeldetuletuse aeg
+music_reminders_hint	Igapäevane kutse muusikat kuulata teie valitud ajal.
+reminder_title	On aeg teie muusikaks
+reminder_text	Puudutage, et avada Stone ja jätkata kuulamist.
+notify_inexact	Aku säästmiseks võib Android kuvada ajastatud teavitusi mõni minut varem või hiljem.
+settings_output_and_alerts	Heliväljund
+audio_levels_pick	Valige režiim ja kohandage heli.
+audio_levels_sleepy_hint	Pehme heli
+audio_levels_balanced_hint	Igaks päevaks
+audio_levels_hifi_hint	Rohkem jõudu
+audio_levels_custom_hint	Teie maitse järgi
+audio_levels_active	Aktiivne
+audio_levels_independent	Selle režiimi eraldi seaded
+audio_levels_max	Maksimaalne helitugevus
+audio_levels_gain	Võimendus
+audio_levels_saved	Muudatused salvestatakse ainult selles režiimis.
+tags_auto_title	Täida automaatselt
+tags_auto_searching	Loo otsimine…
+tags_auto_none	Seda lugu ei leitud.
+tags_auto_offline	Ühendus kataloogiga puudub. Kontrollige internetti.
+video_unlock	Ava lukk
+video_lock	Lukusta ekraan
+video_size	Suurus
+video_background_play	Taustal esitamine
+video_night_mode	Öörežiim
+video_brightness	Heledus
+video_volume	Helitugevus
+video_properties	Atribuudid
+video_duration	Kestus
+video_resolution	Eraldusvõime
+video_file_size	Faili suurus
+video_modified	Muudetud
+crash_last_title	Viimane ootamatu sulgemine
+crash_last_hint	Kopeerige või jagage, et saaksime selle parandada. Salvestatud ainult selles telefonis.
+crash_copy	Kopeeri
+hub_link_permission	Ühendus Gateway Hubiga
+act_permission	Käsud pererakenduste vahel
+quick_tools	Kiirtööriistad
+mode_on	Sees
+mode_off	Väljas
+look_tab_appearance	Välimus
+look_tab_player	Pleier
+look_tab_identity	Identiteet
+artwork_spin	Pööra esituse ajal
+look_preview	Eelvaade
+look_preview_song	Näidislugu
+genre_sort_name	Nimi (A–Ü)
+genre_sort_name_reverse	Nimi (Ü–A)
+genre_sort_most	Enne need, kus on rohkem lugusid
+genre_sort_least	Enne need, kus on vähem lugusid
+hub_ipc_title	IPC-ühendus Gateway Hubiga
+hub_ipc_intro	Stone ei ava porte ega oma avalikku aadressi: selle tööriistad on saadaval ainult rakendusele Arka (Gateway Hub) Androidi natiivse IPC kaudu. Arka otsustab, mida kasutada hääle, vestluse või oma välise silla kaudu.
+hub_ipc_on	Arka saab kasutada Stone'i tööriistu
+hub_ipc_off	Keegi väljaspool Stone'i ei saa selle tööriistu kasutada
+hub_ipc_secure	Allkiri kontrollitud · autenditud IPC-kanal
+hub_ipc_secure_hint	Ainult ametlik Arka pakett teie enda allkirjaga. Iga päring on allkirjastatud (HMAC-SHA256 seansi kohta). 0 avatud porti.
+hub_ipc_go	Mine Hubi
+hub_ipc_activity	Hiljutine tegevus
+hub_ipc_none	Arka pole veel midagi kutsunud.
+hub_ipc_denied	keelatud
+hub_ipc_no_arka	Installige Arka (Gateway Hub), et Stone ühendada.
+hub_ipc_status_on	Ühendatud IPC kaudu
+hub_ipc_status_off	Väljas
+motor_folder	Sihtkaust
+conv_menu	Teisendaja
+conv_hint	Teisendage muusika .mmpt2-ks ja video .mmpt5-ks, Stone'i enda vorminguteks: see esitab ainult neid. Valige lähte- ja sihtkaust; originaalid jäävad muutmata.
+conv_formats	Aktsepteerib MP3, M4A, AAC, FLAC, OGG ja WAV (.mmpt2-ks) ning videoid MP4, MOV, M4V ja 3GP (.mmpt5-ks, oma videokodekiga; iga video võtab mõne minuti).
+conv_source	Lähtekaust
+conv_destination	Sihtkaust
+conv_no_folder	Valimata
+conv_pick	Vali kaust
+conv_change	Muuda
+conv_start	Alusta teisendamist
+conv_stop	Peata
+conv_slow	Teisenda aeglaselt
+conv_slow_hint	Üks lugu korraga, pausidega: telefon ei kuumene ja teised rakendused töötavad sujuvalt. Võtab kauem aega.
+conv_same_folder	Lähte- ja sihtkaust ei saa olla sama kaust.
+conv_progress	Teisendamine %1$d/%2$d: %3$s
+conv_done	Valmis: %1$d teisendatud, %2$d juba olemas, %3$d veaga.
+conv_completed#one	%1$d juba teisendatud lugu sai originaali kaanepildi ja sildid.
+conv_completed#other	%1$d juba teisendatud lugu said originaali kaanepildi ja sildid.
+conv_stopped	Peatatud: %1$d teisendatud, %2$d juba olemas, %3$d veaga. Ülejäänut saate jätkata.
+conv_empty	Lähtekaustas pole toetatud vormingus heli ega videot.
+conv_no_engine	Stone'i mootor pole selles telefonis saadaval.
+conv_no_access	Stone ei saa lähtekausta lugeda ega sihtkausta kirjutada.
+new_music_channel	Uus muusika teisendamiseks
+new_music_text	Kas teisendada .mmpt2 / .mmpt5 vormingusse? Teisendatakse ainult see muusika, mitte kogu kaust.
+new_music_convert	Teisenda
+new_music_busy	Teisendaja juba töötab. Vt Seaded › Teisendaja.
+new_music_title#one	%1$d uus teisendamata lugu
+new_music_title#other	%1$d uut teisendamata lugu
+new_music_converting#one	%1$d uue faili teisendamine…
+new_music_converting#other	%1$d uue faili teisendamine…
+color_palette	Palett
+sort_language	Keel
+tags_language_hint	Nt: est, eng, eesti
+playlist_edit	Muuda
+playlist_change_image	Muuda pilti
+add_songs	Lisa lugusid
+add_action	Lisa
+delete_playlist	Kustuta loend
+delete_playlist_message	Loend kustutatakse; lood jäävad teie kogusse.
+sort_added	Lisamise järjekord
+rename	Nimeta ümber
+playlist_remove_selected	Eemalda (%1$d)
+state_error_title	Midagi läks valesti
+state_error_message	Seda ei õnnestunud lõpetada. Võid tagasi minna või uuesti proovida.
+state_retry	Proovi uuesti
+state_back	Tagasi
+state_offline	Ühendus puudub. Internetti vajav tehakse, kui ühendus taastub.
+state_loading	Laadimine
+state_songs_message	Vali kaust, kus hoiad oma muusikat, ja Stone näitab seda siin.
+state_songs_action	Vali muusikaga kaust
+state_videos_message	Vali kaust, kus hoiad oma videoid, ja need ilmuvad siia.
+state_videos_action	Vali videotega kaust
+state_search_message	Proovi teisi sõnu või kustuta otsing.
+state_smart_empty_title	Siin pole veel lugusid
+state_favorites_message	Puuduta loo südant ja see ilmub siia.
+state_recent_message	Lood, mida kuulad, ilmuvad siia.
+state_most_message	Kuula muusikat ja siin näed, mis kõige rohkem mängib.
+state_lyrics_message	Salvestatud sõnadega lood ilmuvad siia.
+state_picker_empty_title	Lisamiseks pole rohkem lugusid
+state_picker_empty_message	Kõik su lood on juba selles esitusloendis.
+state_playlist_name_required	Kirjuta esitusloendile nimi.
+state_video_date_invalid	Kasuta AAAA, AAAA-KK või AAAA-KK-PP koos olemasoleva kuupäevaga.
+state_hex_invalid	Kasuta vormingut #RRGGBB, näiteks #C5A65C.
+state_cover_download_failed	Kaanepilti ei õnnestunud alla laadida. Kontrolli internetti või vali üks oma galeriist.

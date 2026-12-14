@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Noget gik galt</string>
+    <string name="state_error_message">Det kunne ikke gennemføres. Du kan gå tilbage eller prøve igen.</string>
+    <string name="state_retry">Prøv igen</string>
+    <string name="state_back">Tilbage</string>
+    <string name="state_offline">Ingen forbindelse. Det, der kræver internet, sker, når du er online igen.</string>
+    <string name="state_loading">Indlæser</string>
+    <string name="state_songs_message">Vælg mappen, hvor du gemmer din musik, så viser Stone den her.</string>
+    <string name="state_songs_action">Vælg mappe med musik</string>
+    <string name="state_videos_message">Vælg mappen, hvor du gemmer dine videoer, så vises de her.</string>
+    <string name="state_videos_action">Vælg mappe med videoer</string>
+    <string name="state_search_message">Prøv med andre ord, eller ryd søgningen.</string>
+    <string name="state_smart_empty_title">Ingen sange her endnu</string>
+    <string name="state_favorites_message">Tryk på hjertet ved en sang, så vises den her.</string>
+    <string name="state_recent_message">De sange, du lytter til, vises her.</string>
+    <string name="state_most_message">Lyt til musik, så ser du her, hvad der spilles mest.</string>
+    <string name="state_lyrics_message">Sange med gemt tekst vises her.</string>
+    <string name="state_picker_empty_title">Der er ingen sange tilbage at tilføje</string>
+    <string name="state_picker_empty_message">Alle dine sange er allerede på denne playliste.</string>
+    <string name="state_playlist_name_required">Skriv et navn til playlisten.</string>
+    <string name="state_video_date_invalid">Brug ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med en dato, der findes.</string>
+    <string name="state_hex_invalid">Brug formatet #RRGGBB, for eksempel #C5A65C.</string>
+    <string name="state_cover_download_failed">Omslaget kunne ikke hentes. Tjek internettet, eller vælg et fra dit galleri.</string>
+</resources>

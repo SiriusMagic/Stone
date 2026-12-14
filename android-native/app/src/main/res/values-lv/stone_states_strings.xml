@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Kaut kas nogāja greizi</string>
+    <string name="state_error_message">To neizdevās pabeigt. Vari atgriezties vai mēģināt vēlreiz.</string>
+    <string name="state_retry">Mēģināt vēlreiz</string>
+    <string name="state_back">Atpakaļ</string>
+    <string name="state_offline">Nav savienojuma. Tas, kam vajag internetu, notiks, kad savienojums atjaunosies.</string>
+    <string name="state_loading">Ielādē</string>
+    <string name="state_songs_message">Izvēlies mapi, kurā glabā mūziku, un Stone to parādīs šeit.</string>
+    <string name="state_songs_action">Izvēlēties mapi ar mūziku</string>
+    <string name="state_videos_message">Izvēlies mapi, kurā glabā video, un tie parādīsies šeit.</string>
+    <string name="state_videos_action">Izvēlēties mapi ar video</string>
+    <string name="state_search_message">Mēģini citus vārdus vai notīri meklēšanu.</string>
+    <string name="state_smart_empty_title">Šeit vēl nav dziesmu</string>
+    <string name="state_favorites_message">Pieskaries dziesmas sirsniņai, un tā parādīsies šeit.</string>
+    <string name="state_recent_message">Dziesmas, ko klausies, parādīsies šeit.</string>
+    <string name="state_most_message">Klausies mūziku, un šeit redzēsi, kas skan visvairāk.</string>
+    <string name="state_lyrics_message">Dziesmas ar saglabātiem vārdiem parādīsies šeit.</string>
+    <string name="state_picker_empty_title">Nav vairs dziesmu, ko pievienot</string>
+    <string name="state_picker_empty_message">Visas tavas dziesmas jau ir šajā atskaņošanas sarakstā.</string>
+    <string name="state_playlist_name_required">Ieraksti atskaņošanas saraksta nosaukumu.</string>
+    <string name="state_video_date_invalid">Izmanto GGGG, GGGG-MM vai GGGG-MM-DD ar datumu, kas pastāv.</string>
+    <string name="state_hex_invalid">Izmanto formātu #RRGGBB, piemēram, #C5A65C.</string>
+    <string name="state_cover_download_failed">Vāciņu neizdevās lejupielādēt. Pārbaudi internetu vai izvēlies kādu no galerijas.</string>
+</resources>

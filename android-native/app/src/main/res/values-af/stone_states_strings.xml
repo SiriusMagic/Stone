@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Iets het verkeerd geloop</string>
+    <string name="state_error_message">Dit kon nie voltooi word nie. Jy kan teruggaan of weer probeer.</string>
+    <string name="state_retry">Probeer weer</string>
+    <string name="state_back">Terug</string>
+    <string name="state_offline">Geen verbinding nie. Wat internet nodig het, gebeur sodra jy weer koppel.</string>
+    <string name="state_loading">Laai tans</string>
+    <string name="state_songs_message">Kies die vouer waar jy jou musiek hou en Stone sal dit hier wys.</string>
+    <string name="state_songs_action">Kies vouer met musiek</string>
+    <string name="state_videos_message">Kies die vouer waar jy jou video\'s hou en hulle sal hier verskyn.</string>
+    <string name="state_videos_action">Kies vouer met video\'s</string>
+    <string name="state_search_message">Probeer ander woorde of vee die soektog uit.</string>
+    <string name="state_smart_empty_title">Nog geen liedjies hier nie</string>
+    <string name="state_favorites_message">Tik op die hart van \'n liedjie en dit sal hier verskyn.</string>
+    <string name="state_recent_message">Die liedjies waarna jy luister, sal hier verskyn.</string>
+    <string name="state_most_message">Luister na musiek en hier sien jy wat die meeste speel.</string>
+    <string name="state_lyrics_message">Liedjies met gestoorde lirieke sal hier verskyn.</string>
+    <string name="state_picker_empty_title">Geen liedjies oor om by te voeg nie</string>
+    <string name="state_picker_empty_message">Al jou liedjies is reeds in hierdie snitlys.</string>
+    <string name="state_playlist_name_required">Tik \'n naam vir die snitlys.</string>
+    <string name="state_video_date_invalid">Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met \'n datum wat bestaan.</string>
+    <string name="state_hex_invalid">Gebruik die formaat #RRGGBB, byvoorbeeld #C5A65C.</string>
+    <string name="state_cover_download_failed">Kon nie die omslag aflaai nie. Kontroleer die internet of kies een uit jou galery.</string>
+</resources>

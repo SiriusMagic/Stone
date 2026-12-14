@@ -1,0 +1,621 @@
+home	მთავარი
+choose_song_to_play	აირჩიეთ სიმღერა დასაკრავად
+open_player	პლეერის გახსნა
+open_video	ვიდეოს გახსნა
+playback_channel	დაკვრა
+choose_folder	საქაღალდის დამატება
+search	მოძებნეთ სიმღერები, შემსრულებლები, ალბომები…
+songs	სიმღერები
+folders	საქაღალდეები
+artists	შემსრულებლები
+albums	ალბომები
+no_results	სიმღერები ვერ მოიძებნა.
+scan_failed	ბიბლიოთეკის განახლება ვერ მოხერხდა. წინა ბიბლიოთეკა შენახულია; სცადეთ მოგვიანებით.
+scan_folder_unreadable	%1$s ვერ წაიკითხა. შეეხეთ აქ ხელახლა ასარჩევად; ბიბლიოთეკის დანარჩენი ნაწილი განახლდა.
+playback_failed	ამ სიმღერის დაკვრა შეუძლებელია. შეამოწმეთ ფაილი და საქაღალდის ნებართვა.
+playback_connect_failed	პლეერთან დაკავშირება ვერ მოხერხდა. ხელახლა გახსენით Stone.
+play	დაკვრა
+pause	პაუზა
+next	შემდეგი
+previous	წინა
+back	უკან
+shuffle	არეულად
+repeat	გამეორება
+volume	ხმა
+queue	რიგი
+now_playing	ახლა უკრავს
+seek	დაკვრის პოზიცია
+search_toggle	ძიება
+clear_search	ძიების გასუფთავება
+no_songs	სიმღერები ჯერ არ არის
+videos	ვიდეოები
+video_count#one	%1$d ვიდეო
+video_count#other	%1$d ვიდეო
+audio_only	მხოლოდ აუდიო
+video_folders	ვიდეოს საქაღალდეები
+video_layout_grid	ბადის სახით
+video_layout_list	სიის სახით
+playlists	დასაკრავი სიები
+sort	დალაგება
+settings	პარამეტრები
+sort_title	სათაური (A–Z)
+sort_duration	ხანგრძლივობა
+sort_size	ზომა
+sort_most_played	ყველაზე მოსმენილი
+sort_lyrics	სიმღერის ტექსტები
+ascending	ზრდადობით
+descending	კლებადობით
+song_count#one	%1$d სიმღერა
+song_count#other	%1$d სიმღერა
+tap_to_play	შეეხეთ დასაკრავად
+player_now	ახლა უკრავს
+close_player	პლეერის დახურვა
+favorite	რჩეული
+more_options	სხვა მოქმედებები
+equalizer	ეკვალაიზერი
+analyze_audio	აუდიოს ანალიზი
+compare_original	ორიგინალთან შედარება
+lyrics	სიმღერის ტექსტი
+lyrics_badge	ტექსტი
+lyrics_add	ტექსტის დამატება
+lyrics_edit	ტექსტის რედაქტირება
+lyrics_paste	ჩასმა
+save	შენახვა
+lyrics_placeholder	ჩასვით სიმღერის ტექსტი ან LRC შიგთავსი…
+no_lyrics	ტექსტი არ არის
+search_lyrics	ტექსტის ძიება
+lyrics_browser_title	ტექსტის ძიება
+lyrics_browser_copy	კოპირება
+lyrics_select_to_copy	ჯერ მონიშნეთ ტექსტი.
+go_to_current_song	მიმდინარე სიმღერაზე გადასვლა
+clear_queue	რიგის გასუფთავება
+clear_queue_title	დაკვრის რიგის გასუფთავება
+clear_queue_message	გასუფთავდეს მიმდინარე დაკვრის რიგი?
+hold_to_reorder	თანმიმდევრობის შესაცვლელად დააჭირეთ და გეჭიროთ
+repeat_one	ერთის გამეორება
+repeat_all	ყველას გამეორება
+tag_editor	თეგების რედაქტორი
+cover	გარეკანი
+add_to_playlist	სიაში დამატება
+share	გაზიარება
+speed	სიჩქარე
+set_ringtone	ზარის მელოდიად დაყენება
+sleep_timer	ძილის ტაიმერი
+sleep_timer_active	ძილის ტაიმერი ჩართულია
+delete	წაშლა
+manage	მართვა
+delete_album	ალბომის წაშლა
+select_all	ყველას არჩევა
+selected_count#one	არჩეულია %1$d
+selected_count#other	არჩეულია %1$d
+delete_selected_message#one	წაიშალოს %1$d არჩეული სიმღერა?
+delete_selected_message#other	წაიშალოს %1$d არჩეული სიმღერა?
+video_scale	მასშტაბი
+default_value	ნაგულისხმევი
+off	გამორთული
+minutes_later#one	%1$d წუთში
+minutes_later#other	%1$d წუთში
+finish_current_track	ბოლო ტრეკის დასრულება
+custom_sleep_time	სხვა დრო
+hours	სთ
+minutes_short	წთ
+set_sleep_timer	ძილის ტაიმერის დაყენება
+custom	საკუთარი
+set_custom	დაყენება
+artist	შემსრულებელი
+album	ალბომი
+genre	ჟანრი
+ringtone_start	ფრაგმენტის დასაწყისი: %1$s
+ringtone_ready	ზარის მელოდია დაყენებულია
+ringtone_failed	ზარის მელოდიის დაყენება ვერ მოხერხდა
+allow_and_continue	დაშვება და გაგრძელება
+delete_song_title	წაიშალოს სიმღერა?
+delete_song_message	სიმღერა გადავა „ბოლოს წაშლილებში“. თავად ფაილი ჯერ არ წაიშლება.
+cancel	გაუქმება
+eq_normal	ნორმალური
+eq_bass	ბასის გაძლიერება
+eq_voice	ხმის გაძლიერება
+eq_treble	მაღალი სიხშირეების გაძლიერება
+eq_pop	პოპი
+eq_custom	საკუთარი
+eq_by_genre	ჟანრის მიხედვით
+eq_by_genre_hint	სიმღერის შეცვლისას გამოიყენება მისი ჟანრის პარამეტრი (ელექტრონული, როკი, ლათინური…). თუ ჟანრი არ აქვს, თქვენი პარამეტრი რჩება.
+eq_hiphop	ჰიპ-ჰოპი
+eq_rock	როკი
+eq_electronic	ელექტრონული
+eq_heavy_metal	ჰევი-მეტალი
+eq_folk	ხალხური
+eq_dance	საცეკვაო
+eq_jazz	ჯაზი
+eq_classical	კლასიკური
+eq_latin	ლათინური
+favorite_songs	რჩეული სიმღერები
+recently_played	ბოლოს მოსმენილი
+most_played	ყველაზე მოსმენილი
+with_lyrics	ტექსტით
+new_playlist	ახალი სია
+playlist_name	სიის სახელი
+create	შექმნა
+add_to_playlist_title	სიაში დამატება
+no_playlists	ჯერ შექმენით სია
+recently_deleted	ბოლოს წაშლილი
+restore	აღდგენა
+recently_deleted_hint	აღადგინეთ ან სამუდამოდ წაშალეთ მოწყობილობიდან.
+trash_empty	ურნა ცარიელია.
+empty_trash	დაცლა
+delete_forever	სამუდამოდ წაშლა
+delete_forever_title	წაიშალოს სამუდამოდ?
+delete_forever_message#one	%1$d სიმღერის ფაილი წაიშლება მოწყობილობიდან. ამის გაუქმება შეუძლებელია.
+delete_forever_message#other	%1$d სიმღერის ფაილი წაიშლება მოწყობილობიდან. ამის გაუქმება შეუძლებელია.
+delete_forever_failed#one	%1$d ფაილის წაშლა ვერ მოხერხდა. შეამოწმეთ საქაღალდის ნებართვა.
+delete_forever_failed#other	%1$d ფაილის წაშლა ვერ მოხერხდა. შეამოწმეთ საქაღალდის ნებართვა.
+video_media	ვიდეოები
+no_videos	ვიდეოები ჯერ არ არის
+choose_video_folder	აირჩიეთ ვიდეოს საქაღალდე
+hardware_acceleration	აპარატული აჩქარება
+hardware_acceleration_intro	ხელმისაწვდომობა დამოკიდებულია მოწყობილობაზე, აუდიო გამოსავალზე და ფორმატზე.
+accel_automatic	ავტომატური
+accel_disabled	გამორთული
+accel_decoding	დეკოდირების აჩქარება
+accel_full	სრული აჩქარება
+accel_adaptive	ბატარეის მაქსიმალური დაზოგვა
+accel_automatic_info	Android ირჩევს თავსებად გზას.
+accel_disabled_info	დამატებითი აჩქარება არ მოითხოვება.
+accel_decoding_info	შესაძლებლობისას ანიჭებს უპირატესობას აპარატულ დეკოდირებას.
+accel_full_info	თუ აპარატურა მხარს უჭერს, ანიჭებს უპირატესობას აუდიოს offload-ს.
+accel_adaptive_info	ამცირებს მუდმივ მუშაობას: ათავისუფლებს პროცესორს, როცა აუდიო გამოსავალი ამის საშუალებას იძლევა, და ინარჩუნებს უსაფრთხო სარეზერვო გზას.
+hardware_acceleration_note	დეკოდირების აჩქარება აუდიოს offload-ის იგივე არ არის. Android შეიძლება დაუბრუნდეს ჩვეულებრივ გზას.
+settings_theme	თემა
+immersive_screen	სრული ეკრანი
+immersive_screen_hint	მალავს სისტემის ზოლებს მთელ აპში: მთავარი, ბიბლიოთეკა, პლეერი, ვიდეოები, სიები და პარამეტრები. Android-მა შეიძლება დროებით აჩვენოს ისინი ჟესტით.
+settings_language	ენა
+settings_playback	დაკვრის პარამეტრები
+video_settings	ვიდეო
+video_settings_hint	ჰორიზონტალური ვიდეოები იხსნება სრულ ეკრანზე და ავსებს მას დამახინჯების გარეშე. ჭრის შეცვლა შეგიძლიათ პლეერის მართვის ელემენტებში.
+video_controls	ვიდეოს მართვა
+video_controls_hint	აირჩიეთ და დაალაგეთ ხატულები წინასწარი ხედის და ვიდეო პლეერის ქვეშ.
+video_preview_empty	ვიდეოს წინასწარი ხედი
+video_preview_empty_hint	ჯერ აირჩიეთ ვიდეო. Stone აქ შეინახავს ბოლოს დაკრულს.
+move_up	ზემოთ გადატანა
+move_down	ქვემოთ გადატანა
+video_scale_auto	ავტომატური (ჰორიზონტალურად ZOOM, ვერტიკალურად FIT)
+video_scale_fit	მორგება (FIT, ჭრის გარეშე)
+video_scale_zoom	შევსება (ZOOM, ინარჩუნებს პროპორციას)
+video_scale_fill	გაჭიმვა (FILL, შეიძლება დაამახინჯოს)
+video_scale_toggle	ჭრის შეცვლა
+settings_search_hint	პარამეტრების ძიება…
+settings_no_results	ამ ძიებისთვის პარამეტრები არ არის.
+settings_section_library	ბიბლიოთეკა
+settings_section_system	სისტემა
+settings_section_appearance	პერსონალიზაცია
+settings_section_about	დახმარება და Stone-ის შესახებ
+playback_section_mode	რეჟიმი და ხარისხი
+playback_section_behavior	ქცევა
+audio_mode	დაკვრის რეჟიმი
+system_diagnostics	სისტემის გაფართოებული დიაგნოსტიკა
+system_diagnostics_hint	Stone-ის მდგომარეობა, მეხსიერება, CPU, აუდიო, ბატარეა და ტემპერატურა — საჭიროებისას.
+diagnostics_system_status	სისტემის მდგომარეობა
+diagnostics_device	მოწყობილობა
+diagnostics_device_model	მოდელი
+diagnostics_api_level	API დონე
+audio_diagnostics_intro	ეს მონაცემები იკითხება მხოლოდ ამ ეკრანის გახსნისას. Stone ფონზე არაფერს აკვირდება.
+refresh_metrics	მონაცემების განახლება
+device_ram_used	მოწყობილობის გამოყენებული RAM
+ram_available	ხელმისაწვდომი RAM
+process_heap	Stone-ის მეხსიერება
+battery_level	ბატარეა
+diagnostics_running	მიმდინარეობს ანალიზი…
+start_diagnostics	დიაგნოსტიკის დაწყება
+diagnostics_summary	შეჯამება
+device_memory	მოწყობილობის მეხსიერება
+diagnostics_audio	აუდიო
+audio_ab_title	აუდიოს A/B ტესტი (მხოლოდ დიაგნოსტიკა)
+audio_ab_hint	A ინარჩუნებს მიმდინარე ქცევას. B გვერდს უვლის LoudnessEnhancer-ს Android-ის ან Stone-ის ხმის შეცვლის გარეშე.
+audio_ab_mode_a	რეჟიმი A: მიმდინარე ქცევა
+audio_ab_mode_b	რეჟიმი B: LoudnessEnhancer-ის გარეშე
+audio_ab_mark_loud	გაძლიერების მონიშვნა
+audio_ab_mark_normal	თანაბრობის მონიშვნა
+diagnostics_energy	ენერგია
+diagnostics_advanced	გაფართოებული დიაგნოსტიკა
+diagnostic_status	მდგომარეობა
+cpu_stone	Stone-ის CPU
+cpu_threads	აქტიური ნაკადები
+pss_total	სულ PSS
+pss_native	ნატიური PSS
+pss_dalvik	მართვადი PSS
+native_heap	ნატიური heap
+audio_route	აუდიოს მარშრუტი
+audio_errors	დაკვრის შეცდომები
+audio_latency	დაყოვნება
+battery_temperature	ბატარეის ტემპერატურა
+charging_state	დამუხტვა
+charging	იმუხტება
+not_charging	არ იმუხტება
+thermal_status	თერმული მდგომარეობა
+low_memory	მეხსიერება ცოტაა
+low_memory_threshold	დაბალი მეხსიერების ზღვარი
+session_samples	ნიმუშები სესიაში
+not_available	მიუწვდომელია
+stone_consumption	Stone-ის მოხმარება
+stone_consumption_hint	მხოლოდ Stone-ის პროცესის მონაცემები; არა ტელეფონის მთლიანი მოხმარება.
+diagnostics_limitations	რეალური დაყოვნება, ზუსტი მოხმარება mAh-ში და მოწყობილობის ზოგიერთი მახასიათებელი Android-ის საჯარო API-ებით მიუწვდომელია. ისინი არ ნაჩვენებია როგორც რეალური გაზომვები.
+export_diagnostics	JSON ანგარიშის გაზიარება
+audio_mode_intro	აირჩიეთ, როგორ გსურთ მუსიკის მოსმენა.
+audio_mode_battery	ბატარეის დაზოგვა
+audio_mode_balanced	დაბალანსებული
+audio_mode_hifi	კინო
+audio_mode_battery_info	ბატარეის ხანგრძლივობისთვის, ჩართვისას ამცირებს CPU-ს დატვირთვას და თიშავს აუდიო ეფექტებს.
+audio_mode_balanced_info	ბალანსი მოხმარებას, სტაბილურობასა და ხარისხს შორის.
+audio_mode_hifi_info	თუ მოწყობილობა იძლევა საშუალებას, ანიჭებს უპირატესობას ხარისხს და სრულ აჩქარებას.
+quick_action_activated	%1$s ჩართულია
+about_stone	Stone-ის შესახებ
+feedback_title	გამოხმაურება და შემოთავაზებები
+feedback_report_bug	შეცდომის შეტყობინება
+feedback_suggest_feature	ფუნქციის შემოთავაზება
+feedback_send_opinion	აზრის გაგზავნა
+feedback_category	კატეგორია
+feedback_add_attachment	ეკრანის ანაბეჭდის დამატება
+feedback_remove_attachment	დანართის წაშლა
+feedback_include_technical	ვერსიის, Android-ის და მიმდინარე ეკრანის დამატება (არასავალდებულო)
+feedback_review_before_share	არაფერი იგზავნება ავტომატურად. თქვენ თავად ირჩევთ, რომელი აპით გაგზავნოთ.
+feedback_share_title	Stone-ის ანგარიშის გაზიარება
+feedback_subject	Stone-ის ანგარიში
+feedback_no_share_app	ანგარიშის გასაზიარებელი აპი არ არის.
+feedback_type_line	ტიპი: %1$s
+feedback_category_line	კატეგორია: %1$s
+feedback_technical_header	ნებადართული ტექნიკური მონაცემები
+feedback_app_version	Stone-ის ვერსია: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	ეკრანი: %1$s
+feedback_shake_title	შესატყობინებლად შეანჯღრიეთ
+feedback_shake_hint	ხსნის ფორმას, როცა ტელეფონს განზრახ შეანჯღრევთ.
+feedback_lyrics	სიმღერის ტექსტები
+feedback_ads	რეკლამა
+feedback_missing_file	ფაილი ვერ მოიძებნა
+feedback_unplayable	ფაილი არ უკრავს
+feedback_stops	მუსიკა ჩერდება
+feedback_slow	აპი ნელა მუშაობს
+feedback_other	სხვა
+feedback_details	დეტალები *
+feedback_details_hint	მოგვიყევით თქვენი აზრი, იდეა ან პრობლემა…
+feedback_attachments	ეკრანის ანაბეჭდები ან ვიდეოები (არასავალდებულო)
+music_reminders	მუსიკის შეხსენებები
+version_label	ვერსია %1$s
+rate_stone	შეგვაფასეთ
+privacy_policy	კონფიდენციალურობის პოლიტიკა
+terms_service	მომსახურების პირობები
+open_source_licenses	ღია კოდის ლიცენზიები
+theme_dark	გრაფიტი
+theme_gray	ნაცრისფერი
+theme_midnight	შუაღამე
+theme_amoled	AMOLED შავი
+theme_light	ღია
+play_with_others	სხვა აპებთან ერთად დაკვრა
+play_with_others_hint	საშუალებას აძლევს Stone-ის ხმას შეერიოს სხვა აპებს.
+gapless	უწყვეტი დაკვრა
+gapless_hint	აერთებს სიმღერებს სიჩუმის გარეშე და გამოტოვებს თითოეული ფაილის დასაწყისსა და ბოლოში ჩაწერილ სიჩუმეს.
+crossfade	რბილი გადასვლა
+crossfade_hint	ყოველი სიმღერის ბოლოს ხმას ამცირებს, ხოლო შემდეგი შემოდის.
+notify_new_files	შეტყობინებები ახალ ფაილებზე
+audio_output_intro	ნახეთ, რომელ გამოსავალს იყენებს Android ახლა. გაფართოებული არჩევანი დამოკიდებულია სისტემაზე და დაკავშირებულ მოწყობილობებზე.
+audio_output_current	მიმდინარე გამოსავალი
+audio_output_open_settings	სისტემის აუდიო პარამეტრების გახსნა
+restore_defaults	ნაგულისხმევის აღდგენა
+playlist_cover_title	სიის გარეკანი
+playlist_cover_message	აირჩიეთ საკუთარი გარეკანი ან დაუბრუნდით ავტომატური გარეკანების მოზაიკას.
+choose_cover	გარეკანის არჩევა
+restore_automatic_cover	ავტომატურის აღდგენა
+playing	უკრავს
+empty_playlist	ცარიელი სია
+video_metadata_description	აღწერა ან კომენტარი
+video_metadata_author	ავტორი ან შემქმნელი
+video_metadata_date	თარიღი
+video_metadata_genre	ჟანრი
+video_metadata_frame	მიმდინარე კადრის გამოყენება
+video_metadata_internal_status	.mmpt5 ვიდეოების ცვლილებები ინახება Stone-ში ფაილის გადაწერის გარეშე.
+video_metadata_saved_native	მეტამონაცემები ჩაიწერა ფაილში და შეინახა Stone-ში.
+video_metadata_saved_internal	მეტამონაცემები შეინახა Stone-ში; ორიგინალი ფაილი არ შეცვლილა.
+video_metadata_native_failed	ფაილის შეცვლა ვერ მოხერხდა. ცვლილებები შეინახა Stone-ში.
+video_metadata_keywords	თეგები (საკვანძო სიტყვები)
+video_metadata_keywords_hint	კონცერტი, ცოცხალი, 2024
+video_metadata_date_hint	2024 ან 2024-05-31
+video_metadata_remove_cover	მინიატურის წაშლა
+video_metadata_image_failed	სურათის შენახვა ვერ მოხერხდა
+video_metadata_save_failed	მეტამონაცემების შენახვა ვერ მოხერხდა
+device_scan	მთელი მოწყობილობის სკანირება
+device_scan_subtitle	ეძებს თქვენს .mmpt2 და .mmpt5 ფაილებს Android-ის ინდექსში. თუ არ ჩანს, აირჩიეთ მათი საქაღალდე.
+device_scan_hint	Stone იყენებს Android-ის მედია ინდექსს: სწრაფია და თითოეულ ფაილს არ ხსნის. ხელით არჩეული საქაღალდეებიც მუშაობს.
+auto_rescan	ავტომატური სკანირება
+auto_rescan_subtitle	Stone-ის გახსნისას ანახლებს ბიბლიოთეკას (არაუმეტეს 15 წუთში ერთხელ).
+device_scan_granted	წვდომა მინიჭებულია: მთელი მოწყობილობა სკანირდება.
+device_scan_missing	მუსიკის და ვიდეოს ნებართვა არ არის.
+device_scan_grant	წვდომის მინიჭება
+device_scan_open_settings	აპის პარამეტრების გახსნა
+tags_saved_in_file	თეგები შეინახა ორიგინალ ფაილში.
+tags_format_unsupported	თეგების რედაქტირება შესაძლებელია მხოლოდ .mmpt2 ფაილებში. ჯერ გადააკეთეთ ეს ფაილი.
+audio_mode_sleepy	ძილი
+audio_mode_sleepy_info	საწოლში მოსასმენად ხელის შეშლის გარეშე: მაქსიმალური ხმა რჩება 10 %-ზე და ძალიან დაბალი დონეები რბილად ისმის. ზოგავს ბატარეას.
+audio_mode_sports	სპორტი
+audio_mode_sports_info	ფოკუსი მოძრაობისას: კარგი ხარისხი და სტაბილური დაკვრა. მზადაა ხმაურის ჩახშობისთვის.
+anc_coming_soon	ხმაურის ჩახშობა სადენიან ყურსასმენებთან ერთად მოვა. ჯერ მიუწვდომელია.
+anc	ხმაურის ჩახშობა (ANC)
+folder_count#one	%1$d საქაღალდე
+folder_count#other	%1$d საქაღალდე
+video_rotate	ეკრანის შემობრუნება
+video_rewind_10	10 წმ უკან
+video_forward_10	10 წმ წინ
+video_mute	ხმის დადუმება
+play_mode	დაკვრის რეჟიმი
+information	ინფორმაცია
+video_scale_short_auto	ავტო
+video_scale_short_fit	ორიგინალი
+video_scale_short_zoom	შევსება
+video_scale_short_fill	გაჭიმვა
+repeat_off	გამეორება გამორთულია
+hold_speed_banner	დაკვრის სიჩქარე
+selection_add_to	დამატება…
+selection_play_next	შემდეგ დაკვრა
+selection_no_playlists	სიები ჯერ არ გაქვთ. შექმენით დასაკრავი სიების განყოფილებაში.
+close	დახურვა
+tags_edit_title	თეგების რედაქტირება
+video_edit_title	ვიდეოს მონაცემების რედაქტირება
+tags_suggestion	შემოთავაზებული სიმღერის მონაცემები
+tags_suggestion_name	სახელი: %1$s
+tags_suggestion_artist	შემსრულებელი: %1$s
+tags_replace	ჩანაცვლება
+tags_name	სახელი
+tags_artist_hint	ჩაწერეთ შემსრულებლის სახელი
+tags_change	შეცვლა
+tags_path	ფაილის მისამართი
+tags_duration	ხანგრძლივობა
+tags_size	ზომა
+video_more_details	მეტი დეტალი
+color_gold	ოქროსფერი
+color_blue	ლურჯი
+color_white	თეთრი
+color_coffee	ყავისფერი
+color_green	მწვანე
+color_red	წითელი
+color_purple	იისფერი
+color_pink	ვარდისფერი
+color_soft	რბილი ნაცრისფერი
+color_accent	როგორც აქცენტის ფერი
+theme_coffee	ყავა
+theme_golden	მუქი ოქრო
+custom_intro	შეცვალეთ ფერები, ზომები, სურათები და Stone-ის სახელი. ცვლილებებს მაშინვე დაინახავთ.
+custom_accent	აქცენტის ფერი (ხაზები, არჩევანი, აქტიური ხატულები)
+custom_text_color	ტექსტის ფერი
+custom_icon_color	ხატულების ფერი
+custom_font_size	შრიფტის ზომა
+custom_icon_size	ხატულების ზომა
+custom_background	ფონის სურათი
+custom_avatar	თქვენი ფოტო (მხოლოდ Stone-ში)
+custom_pick_image	გალერეიდან არჩევა
+custom_remove_image	წაშლა
+custom_app_name	აპის სახელი
+custom_app_name_hint	ჩანს Stone-ში და მალსახმობზე.
+custom_shortcut	მალსახმობის შექმნა ამ სახელით და სურათით
+custom_shortcut_hint	Android არ აძლევს აპს უფლებას შეცვალოს თავისი ხატულა ან სახელი აპების სიაში; მალსახმობი გამოჩნდება მთავარ ეკრანზე თქვენ მიერ არჩეული სურათით და სახელით.
+custom_shortcut_unsupported	თქვენი ლაუნჩერი არ უჭერს მხარს მიმაგრებულ მალსახმობებს.
+custom_reset	პერსონალიზაციის ჩამოყრა
+audio_mode_custom	საკუთარი
+audio_mode_custom_info	თქვენი მაქსიმალური ხმა და გაძლიერება (პარამეტრები › აუდიოს დონეები).
+audio_levels_title	აუდიოს დონეები
+audio_levels_intro	დააყენეთ მაქსიმალური ხმა და გაძლიერება თითოეული რეჟიმისთვის. გაძლიერება ამცირებს ან ზრდის ხმას Android-ის ხმის ზემოთ.
+audio_levels_battery	ბატარეის დაზოგვა ყოველთვის იყენებს Android-ის 100 %-ს ეფექტების გარეშე.
+audio_levels_reset	დონეების აღდგენა
+layout_compact_action	კომპაქტური სიის სახით
+theme_ocean	ოკეანე
+theme_forest	ტყე
+theme_wine	ღვინო
+theme_violet	იისფერი თემა
+theme_slate	ფიქალი
+api_copied	დაკოპირდა
+api_confirm_title	აგენტს სურს ცვლილების შეტანა
+api_confirm_allow	დაშვება
+api_confirm_deny	უარყოფა
+color_orange	ნარინჯისფერი
+color_teal	ზურმუხტისფერი
+color_custom	ჩემი
+custom_hue	ტონი
+custom_saturation	გაჯერება
+custom_brightness	სიკაშკაშე
+custom_color_hint	გადაადგილეთ სლაიდერები ან ჩაწერეთ ფერი, მაგალითად #3FA7FF.
+custom_launcher_icon	თილისმა და მთავარი ეკრანის ხატულა
+custom_launcher_icon_hint	არჩეული თილისმა ჩანს Stone-ში და მთავარი ეკრანის ხატულად. ზოგიერთ ლაუნჩერს განახლებისთვის რამდენიმე წამი სჭირდება.
+sleep_timer_remaining	დარჩა %1$s · %2$s-მდე
+sleep_add_minutes	+%1$d წთ
+sleep_fade_out	ბოლოს თანდათან ჩაქრობა
+sleep_fade_out_hint	ბოლო წუთში ხმა თანდათან ქრება.
+sleep_end_of_track	ამ სიმღერის ბოლოს
+crossfade_seconds	%1$d წმ
+mascot_penguin	პინგვინი
+mascot_panda	პანდა
+mascot_koala	კოალა
+mascot_otter	წავი
+feedback_header_hint	მოგვიყევით თქვენი შემოთავაზება, იდეა ან პრობლემა და დაგვეხმარეთ აპის გაუმჯობესებაში.
+feedback_send_report	ანგარიშის გაგზავნა
+feedback_send_suggestion	შემოთავაზების გაგზავნა
+onboarding_choose_language	აირჩიეთ თქვენი ენა
+onboarding_start	დაწყება
+onboarding_permission_title	თქვენი მუსიკის და ვიდეოების დასაკრავად
+onboarding_permission_hint	მიეცით Stone-ს წვდომა ამ ტელეფონზე არსებულ მუსიკასა და ვიდეოებზე. ძიება დაიწყება ნებართვისთანავე, ასე რომ შესვლისას ყველაფერი მზად იქნება.
+lyrics_auto_title	ავტომატური ძიება
+lyrics_auto_searching	იძებნება lrclib.net-ზე…
+lyrics_auto_none	ეს სიმღერა ვერ მოიძებნა. სცადეთ ინტერნეტში.
+lyrics_auto_offline	lrclib.net-თან კავშირი არ არის. სცადეთ ინტერნეტში.
+lyrics_auto_web	ინტერნეტში ძიება
+lyrics_auto_synced	სინქრონიზებული
+lyrics_auto_plain	ტექსტი
+lyrics_auto_match	დამთხვევა: %1$d %%
+lyrics_browser_select_hint	დააჭირეთ კოპირებას: Stone იპოვის ტექსტს და მოიტანს რედაქტორში. თუ ვერ იპოვის, მონიშნეთ იგი გვერდზე.
+custom_background_wallpaper	ფონი
+custom_background_focus	ფოკუსი
+custom_background_opacity	გაუმჭვირვალობა: %1$d %%
+custom_background_hint	მაღალი გაუმჭვირვალობით სურათი უკეთ ჩანს, მაგრამ ტექსტის წაკითხვა რთულდება. ფოკუსი ანათებს ცენტრს და აბნელებს კიდეებს.
+lyrics_browser_failed	გვერდი არ ჩაიტვირთა. შეამოწმეთ კავშირი ან აირჩიეთ სხვა წყარო ზემოთ.
+new_files_split	სიმღერები: %1$d · ვიდეოები: %2$d
+notify_new_files_hint	გატყობინებთ, როცა სკანირება ახალ სიმღერებს ან ვიდეოებს იპოვის.
+new_files_title#one	%1$d ახალი ფაილი Stone-ში
+new_files_title#other	%1$d ახალი ფაილი Stone-ში
+play_mode_all	ყველას გამეორება
+play_mode_one	ერთი სიმღერის გამეორება
+play_mode_shuffle	ყველას არეულად დაკვრა
+playlist_no_songs_yet	სიმღერები ჯერ არ არის
+artwork_shape	გარეკანის ფორმა
+artwork_round	მრგვალი ფორმა
+artwork_square	კვადრატული ფორმა
+artwork_fullscreen	სრული ეკრანი
+artwork_fullscreen_hint	გარეკანი ავსებს მთელ პლეერს მართვის ელემენტების უკან
+genres	ჟანრები
+genre_unknown	ჟანრის გარეშე
+genre_count#one	%1$d ჟანრი
+genre_count#other	%1$d ჟანრი
+custom_font_style	შრიფტის სტილი
+custom_font_roman	ჩვეულებრივი
+custom_font_italic	დახრილი
+widget_idle	შეეხეთ Stone-ის გასახსნელად
+widget_description	მართეთ თქვენი მუსიკა მთავარი ეკრანიდან
+recommendations_title	რეკომენდაციები თქვენთვის
+recommendations_empty	რეკომენდაციების მისაღებად დაამატეთ მეტი მუსიკა.
+lyrics_follow	სიმღერის მიყოლა
+lyrics_file_saved	ტექსტი ფაილშიც შეინახა: სიმღერის გაგზავნისას თან გაჰყვება.
+lyrics_file_failed	ტექსტი შეინახა Stone-ში, მაგრამ არა ფაილში: %1$s
+lyrics_file_unsupported	ტექსტი შეინახა Stone-ში. მხოლოდ .mmpt2 ფაილებს შეუძლიათ ტექსტის შიგნით შენახვა.
+settings_section_audio	აუდიო
+settings_section_video	ვიდეო
+settings_section_notifications	შეტყობინებები
+personalization_title	თემა და პერსონალიზაცია
+notify_songs	ახალი სიმღერები
+notify_videos	ახალი ვიდეოები
+notify_when	როდის შეგატყობინოთ
+notify_instant	მაშინვე
+notify_scheduled	დაგეგმილ ყოველდღიურ შეჯამებაში
+notify_time	შეჯამების დრო
+reminder_time	შეხსენების დრო
+music_reminders_hint	ყოველდღიური მოწვევა მუსიკის მოსასმენად თქვენ მიერ არჩეულ დროს.
+reminder_title	თქვენი მუსიკის დროა
+reminder_text	შეეხეთ Stone-ის გასახსნელად და მოსმენის გასაგრძელებლად.
+notify_inexact	ბატარეის დასაზოგად Android-მა შეიძლება დაგეგმილი შეტყობინებები რამდენიმე წუთით ადრე ან გვიან აჩვენოს.
+settings_output_and_alerts	აუდიო გამოსავალი
+audio_levels_pick	აირჩიეთ რეჟიმი და დაარეგულირეთ ხმა.
+audio_levels_sleepy_hint	რბილი ხმა
+audio_levels_balanced_hint	ყოველდღიური
+audio_levels_hifi_hint	მეტი სიმძლავრე
+audio_levels_custom_hint	თქვენებურად
+audio_levels_active	აქტიური
+audio_levels_independent	ცალკე პარამეტრები ამ რეჟიმისთვის
+audio_levels_max	მაქსიმალური ხმა
+audio_levels_gain	გაძლიერება
+audio_levels_saved	ცვლილებები ინახება მხოლოდ ამ რეჟიმში.
+tags_auto_title	ავტომატური შევსება
+tags_auto_searching	სიმღერა იძებნება…
+tags_auto_none	ეს სიმღერა ვერ მოიძებნა.
+tags_auto_offline	კატალოგთან კავშირი არ არის. შეამოწმეთ ინტერნეტი.
+video_unlock	განბლოკვა
+video_lock	ეკრანის დაბლოკვა
+video_size	ზომა
+video_background_play	ფონზე დაკვრა
+video_night_mode	ღამის რეჟიმი
+video_brightness	სიკაშკაშე
+video_volume	ხმა
+video_properties	თვისებები
+video_duration	ხანგრძლივობა
+video_resolution	გარჩევადობა
+video_file_size	ფაილის ზომა
+video_modified	შეცვლილია
+crash_last_title	ბოლო მოულოდნელი დახურვა
+crash_last_hint	დააკოპირეთ ან გააზიარეთ, რომ გამოვასწოროთ. ინახება მხოლოდ ამ ტელეფონზე.
+crash_copy	კოპირება
+hub_link_permission	კავშირი Gateway Hub-თან
+act_permission	ბრძანებები ოჯახის აპებს შორის
+quick_tools	სწრაფი ხელსაწყოები
+mode_on	ჩართულია
+mode_off	გამორთულია
+look_tab_appearance	იერსახე
+look_tab_player	პლეერი
+look_tab_identity	იდენტობა
+artwork_spin	დაკვრისას ბრუნვა
+look_preview	წინასწარი ხედი
+look_preview_song	ნიმუში სიმღერა
+genre_sort_name	სახელი (A–Z)
+genre_sort_name_reverse	სახელი (Z–A)
+genre_sort_most	ჯერ მეტი სიმღერით
+genre_sort_least	ჯერ ნაკლები სიმღერით
+hub_ipc_title	IPC კავშირი Gateway Hub-თან
+hub_ipc_intro	Stone არ ხსნის პორტებს და არ აქვს საჯარო მისამართი: მისი ხელსაწყოები ხელმისაწვდომია მხოლოდ Arka-სთვის (Gateway Hub) Android-ის ნატიური IPC-ით. Arka თავად წყვეტს, რა გამოიყენოს ხმით, ჩატში ან თავისი გარე ხიდით.
+hub_ipc_on	Arka-ს შეუძლია Stone-ის ხელსაწყოების გამოყენება
+hub_ipc_off	Stone-ის გარეთ ვერავინ გამოიყენებს მის ხელსაწყოებს
+hub_ipc_secure	ხელმოწერა შემოწმებულია · დადასტურებული IPC არხი
+hub_ipc_secure_hint	მხოლოდ Arka-ს ოფიციალური პაკეტი თქვენი ხელმოწერით. ყოველი მოთხოვნა ხელმოწერილია (HMAC-SHA256 თითოეულ სესიაზე). ღია პორტები: 0.
+hub_ipc_go	Hub-ზე გადასვლა
+hub_ipc_activity	ბოლო აქტივობა
+hub_ipc_none	Arka-ს ჯერ არაფერი გამოუძახებია.
+hub_ipc_denied	უარყოფილია
+hub_ipc_no_arka	Stone-ის დასაკავშირებლად დააყენეთ Arka (Gateway Hub).
+hub_ipc_status_on	დაკავშირებულია IPC-ით
+hub_ipc_status_off	გამორთულია
+motor_folder	დანიშნულების საქაღალდე
+conv_menu	გადამყვანი
+conv_hint	გადააკეთეთ მუსიკა .mmpt2-ად და ვიდეო .mmpt5-ად — Stone-ის საკუთარ ფორმატებად: ის მხოლოდ მათ უკრავს. აირჩიეთ წყაროს და დანიშნულების საქაღალდე; ორიგინალები უცვლელი რჩება.
+conv_formats	იღებს MP3, M4A, AAC, FLAC, OGG და WAV (.mmpt2-ად) და MP4, MOV, M4V და 3GP ვიდეოებს (.mmpt5-ად, თავისი ვიდეო კოდეკით; თითოეულ ვიდეოს რამდენიმე წუთი სჭირდება).
+conv_source	წყაროს საქაღალდე
+conv_destination	დანიშნულების საქაღალდე
+conv_no_folder	არჩეული არ არის
+conv_pick	საქაღალდის არჩევა
+conv_change	შეცვლა
+conv_start	გადაკეთების დაწყება
+conv_stop	შეჩერება
+conv_slow	ნელი გადაკეთება
+conv_slow_hint	თითო სიმღერა, პაუზებით: ტელეფონი არ ცხელდება და სხვა აპები შეუფერხებლად მუშაობს. მეტ დროს მოითხოვს.
+conv_same_folder	წყარო და დანიშნულება ვერ იქნება ერთი და იგივე საქაღალდე.
+conv_progress	გადაკეთება %1$d / %2$d: %3$s
+conv_done	მზადაა: გადაკეთდა %1$d, უკვე იყო %2$d, შეცდომით %3$d.
+conv_completed#one	უკვე გადაკეთებულ %1$d სიმღერას დაემატა ორიგინალი გარეკანი და თეგები.
+conv_completed#other	უკვე გადაკეთებულ %1$d სიმღერას დაემატა ორიგინალი გარეკანი და თეგები.
+conv_stopped	შეჩერდა: გადაკეთდა %1$d, უკვე იყო %2$d, შეცდომით %3$d. შეგიძლიათ დანარჩენის გაგრძელება.
+conv_empty	წყაროს საქაღალდეში არ არის მხარდაჭერილი ფორმატის აუდიო ან ვიდეო.
+conv_no_engine	Stone-ის ძრავა ამ ტელეფონზე მიუწვდომელია.
+conv_no_access	Stone-ს არ შეუძლია წყაროს საქაღალდის წაკითხვა ან დანიშნულების საქაღალდეში ჩაწერა.
+new_music_channel	ახალი მუსიკა გადასაკეთებლად
+new_music_text	გადაკეთდეს .mmpt2 / .mmpt5-ად? გადაკეთდება მხოლოდ ეს მუსიკა, არა მთელი საქაღალდე.
+new_music_convert	გადაკეთება
+new_music_busy	გადამყვანი უკვე მუშაობს. იხილეთ პარამეტრები › გადამყვანი.
+new_music_title#one	%1$d გადაუკეთებელი ახალი სიმღერა
+new_music_title#other	%1$d გადაუკეთებელი ახალი სიმღერა
+new_music_converting#one	%1$d ახალი ფაილი გადაკეთდება…
+new_music_converting#other	%1$d ახალი ფაილი გადაკეთდება…
+color_palette	პალიტრა
+sort_language	ენა
+tags_language_hint	მაგ.: kat, eng, ქართული
+playlist_edit	რედაქტირება
+playlist_change_image	სურათის შეცვლა
+add_songs	სიმღერების დამატება
+add_action	დამატება
+delete_playlist	სიის წაშლა
+delete_playlist_message	სია წაიშლება; სიმღერები დარჩება თქვენს ბიბლიოთეკაში.
+sort_added	დამატების თანმიმდევრობით
+rename	გადარქმევა
+playlist_remove_selected	წაშლა (%1$d)
+state_error_title	რაღაც შეცდომა მოხდა
+state_error_message	ვერ დასრულდა. შეგიძლიათ დაბრუნდეთ ან ხელახლა სცადოთ.
+state_retry	ხელახლა ცდა
+state_back	უკან
+state_offline	კავშირი არ არის. რაც ინტერნეტს საჭიროებს, კავშირის აღდგენისას შესრულდება.
+state_loading	იტვირთება
+state_songs_message	აირჩიეთ საქაღალდე, სადაც მუსიკას ინახავთ, და Stone მას აქ აჩვენებს.
+state_songs_action	მუსიკის საქაღალდის არჩევა
+state_videos_message	აირჩიეთ საქაღალდე, სადაც ვიდეოებს ინახავთ, და ისინი აქ გამოჩნდება.
+state_videos_action	ვიდეოების საქაღალდის არჩევა
+state_search_message	სცადეთ სხვა სიტყვები ან გაასუფთავეთ ძიება.
+state_smart_empty_title	აქ ჯერ სიმღერები არ არის
+state_favorites_message	შეეხეთ სიმღერის გულს და ის აქ გამოჩნდება.
+state_recent_message	სიმღერები, რომლებსაც უსმენთ, აქ გამოჩნდება.
+state_most_message	მოუსმინეთ მუსიკას და აქ ნახავთ, რა ჟღერს ყველაზე ხშირად.
+state_lyrics_message	შენახული ტექსტის მქონე სიმღერები აქ გამოჩნდება.
+state_picker_empty_title	დასამატებელი სიმღერა აღარ დარჩა
+state_picker_empty_message	თქვენი ყველა სიმღერა უკვე ამ დასაკრავ სიაშია.
+state_playlist_name_required	დაწერეთ დასაკრავი სიის სახელი.
+state_video_date_invalid	გამოიყენეთ 2024, 2024-05 ან 2024-05-31 არსებული თარიღით.
+state_hex_invalid	გამოიყენეთ ფორმატი #RRGGBB, მაგალითად #C5A65C.
+state_cover_download_failed	გარეკანი ვერ ჩამოიტვირთა. შეამოწმეთ ინტერნეტი ან აირჩიეთ ერთ-ერთი თქვენი გალერეიდან.

@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.compose.animation.core.Animatable
+import androidx.compose.material.icons.automirrored.filled.QueueMusic
 import com.zirakusa.stone.nativeapp.ui.components.BurstHeartButton
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloatAsState
@@ -73,7 +74,7 @@ private val Cream = Color(0xFFF1E3CC)
                     Text(state.artist, color = StonePalette.Muted, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 IconButton(onClick = onEqualizer) { Icon(Icons.Default.Tune, stringResource(R.string.equalizer)) }
-                IconButton(onClick = onQueue) { Icon(Icons.Default.QueueMusic, stringResource(R.string.queue)) }
+                IconButton(onClick = onQueue) { Icon(Icons.AutoMirrored.Filled.QueueMusic, stringResource(R.string.queue)) }
                 IconButton(onClick = onOptions) { Icon(Icons.Default.MoreVert, stringResource(R.string.more_options)) }
                 IconButton(onClick = back) { Icon(Icons.Default.KeyboardArrowDown, stringResource(R.string.close_player)) }
             }

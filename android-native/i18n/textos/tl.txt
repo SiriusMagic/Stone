@@ -1,0 +1,621 @@
+home	Home
+choose_song_to_play	Pumili ng kantang patutugtugin
+open_player	Buksan ang player
+open_video	Buksan ang video
+playback_channel	Pag-playback
+choose_folder	Magdagdag ng folder
+search	Maghanap ng kanta, artist, album…
+songs	Mga kanta
+folders	Mga folder
+artists	Mga artist
+albums	Mga album
+no_results	Walang nakitang kanta.
+scan_failed	Hindi ma-update ang library. Napanatili ang dating library; subukan ulit mamaya.
+scan_folder_unreadable	Hindi mabasa ang %1$s. I-tap dito para piliin ulit; updated na ang natitirang bahagi ng library.
+playback_failed	Hindi mapatugtog ang kantang ito. Tingnan ang file at ang pahintulot sa folder nito.
+playback_connect_failed	Hindi makakonekta sa player. Buksan ulit ang Stone.
+play	I-play
+pause	I-pause
+next	Susunod
+previous	Nakaraan
+back	Bumalik
+shuffle	I-shuffle
+repeat	Ulitin
+volume	Volume
+queue	Susunod sa pila
+now_playing	Tumutugtog ngayon
+seek	Posisyon ng pag-playback
+search_toggle	Maghanap
+clear_search	I-clear ang paghahanap
+no_songs	Wala pang kanta
+videos	Mga video
+video_count#one	%1$d video
+video_count#other	%1$d na video
+audio_only	Audio lang
+video_folders	Mga folder ng video
+video_layout_grid	Ipakita bilang grid
+video_layout_list	Ipakita bilang listahan
+playlists	Mga playlist
+sort	Ayusin
+settings	Mga setting
+sort_title	Pamagat (A-Z)
+sort_duration	Haba
+sort_size	Laki
+sort_most_played	Pinakamadalas pakinggan
+sort_lyrics	Mga liriko
+ascending	Pataas
+descending	Pababa
+song_count#one	%1$d kanta
+song_count#other	%1$d na kanta
+tap_to_play	I-tap para i-play
+player_now	Tumutugtog ngayon
+close_player	Isara ang player
+favorite	Paborito
+more_options	Higit pa
+equalizer	Equalizer
+analyze_audio	Suriin ang audio
+compare_original	Ikumpara sa orihinal
+lyrics	Liriko
+lyrics_badge	Liriko
+lyrics_add	Magdagdag ng liriko
+lyrics_edit	I-edit ang liriko
+lyrics_paste	I-paste
+save	I-save
+lyrics_placeholder	I-paste ang liriko ng kanta o ang nilalaman ng LRC…
+no_lyrics	Walang liriko
+search_lyrics	Maghanap ng liriko
+lyrics_browser_title	Maghanap ng liriko
+lyrics_browser_copy	Kopyahin
+lyrics_select_to_copy	Piliin muna ang liriko ng kanta.
+go_to_current_song	Pumunta sa kasalukuyang kanta
+clear_queue	I-clear ang pila
+clear_queue_title	I-clear ang pila ng pag-playback
+clear_queue_message	I-clear ang kasalukuyang pila ng pag-playback?
+hold_to_reorder	Pindutin nang matagal para ayusin ang pagkakasunod-sunod
+repeat_one	Ulitin ang isa
+repeat_all	Ulitin lahat
+tag_editor	Tag editor
+cover	Cover
+add_to_playlist	Idagdag sa playlist
+share	Ibahagi
+speed	Bilis
+set_ringtone	Gawing ringtone
+sleep_timer	Sleep timer
+sleep_timer_active	Aktibo ang sleep timer
+delete	Burahin
+manage	Pamahalaan
+delete_album	Burahin ang album
+select_all	Piliin lahat
+selected_count#one	%1$d ang napili
+selected_count#other	%1$d ang napili
+delete_selected_message#one	Burahin ang %1$d napiling kanta?
+delete_selected_message#other	Burahin ang %1$d napiling kanta?
+video_scale	Sukat
+default_value	Default
+off	I-off
+minutes_later#one	Sa loob ng %1$d minuto
+minutes_later#other	Sa loob ng %1$d minuto
+finish_current_track	Tapusin ang huling kanta
+custom_sleep_time	Sariling oras
+hours	oras
+minutes_short	min
+set_sleep_timer	I-set ang sleep timer
+custom	Sarili
+set_custom	I-set
+artist	Artist
+album	Album
+genre	Genre
+ringtone_start	Simula ng bahagi: %1$s
+ringtone_ready	Na-set ang ringtone
+ringtone_failed	Hindi ma-set ang ringtone
+allow_and_continue	Payagan at magpatuloy
+delete_song_title	Burahin ang kanta?
+delete_song_message	Ililipat ang kanta sa Kamakailang binura. Hindi pa binubura ang file.
+cancel	Kanselahin
+eq_normal	Normal
+eq_bass	Palakasin ang bass
+eq_voice	Palakasin ang boses
+eq_treble	Palakasin ang treble
+eq_pop	Pop
+eq_custom	Sarili
+eq_by_genre	Ayon sa genre
+eq_by_genre_hint	Kapag nagpalit ng kanta, inilalapat ang setting ng genre nito (electronic, rock, latin…). Kung walang genre, ginagamit ang setting mo.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Electronic
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klasikal
+eq_latin	Latin
+favorite_songs	Mga paboritong kanta
+recently_played	Kamakailang pinatugtog
+most_played	Pinakamadalas patugtugin
+with_lyrics	May liriko
+new_playlist	Bagong playlist
+playlist_name	Pangalan ng playlist
+create	Gumawa
+add_to_playlist_title	Idagdag sa playlist
+no_playlists	Gumawa muna ng playlist
+recently_deleted	Kamakailang binura
+restore	Ibalik
+recently_deleted_hint	Ibalik o burahin nang tuluyan sa device.
+trash_empty	Walang laman ang basurahan.
+empty_trash	Alisan ng laman
+delete_forever	Burahin nang tuluyan
+delete_forever_title	Burahin nang tuluyan?
+delete_forever_message#one	Mabubura sa device ang file ng %1$d kanta. Hindi na ito maibabalik.
+delete_forever_message#other	Mabubura sa device ang mga file ng %1$d na kanta. Hindi na ito maibabalik.
+delete_forever_failed#one	Hindi mabura ang %1$d file. Tingnan ang pahintulot sa folder.
+delete_forever_failed#other	Hindi mabura ang %1$d na file. Tingnan ang pahintulot sa folder.
+video_media	Mga video
+no_videos	Wala pang video
+choose_video_folder	Pumili ng folder ng video
+hardware_acceleration	Hardware acceleration
+hardware_acceleration_intro	Nakadepende sa device, audio output at format kung available ito.
+accel_automatic	Awtomatiko
+accel_disabled	Naka-disable
+accel_decoding	Decoding acceleration
+accel_full	Buong acceleration
+accel_adaptive	Matinding pagtitipid ng baterya
+accel_automatic_info	Pumipili ang Android ng compatible na daan.
+accel_disabled_info	Hindi humihingi ng dagdag na acceleration.
+accel_decoding_info	Mas pinipili ang hardware decoding kung posible.
+accel_full_info	Mas pinipili ang audio offload kapag compatible ang hardware.
+accel_adaptive_info	Binabawasan ang tuloy-tuloy na trabaho: pinapakawalan ang processor kapag pinapayagan ng audio output at may ligtas na alternatibong daan.
+hardware_acceleration_note	Hindi pareho ang decoding acceleration at audio offload. Maaaring bumalik ang Android sa karaniwang daan.
+settings_theme	Tema
+immersive_screen	Full screen
+immersive_screen_hint	Itinatago ang mga system bar sa buong app: home, library, player, mga video, mga playlist at mga setting. Maaaring pansamantalang ipakita ng Android ang mga ito gamit ang galaw.
+settings_language	Wika
+settings_playback	Mga setting ng pag-playback
+video_settings	Video
+video_settings_hint	Bumubukas nang full screen ang mga pahigang video at pinupuno ito nang walang distortion. Mababago mo ang crop sa mga kontrol ng player.
+video_controls	Mga kontrol ng video
+video_controls_hint	Piliin at ayusin ang mga icon sa ilalim ng preview at sa video player.
+video_preview_empty	Preview ng video
+video_preview_empty_hint	Pumili ng video para magsimula. Itatabi rito ng Stone ang huli mong pinanood.
+move_up	Itaas
+move_down	Ibaba
+video_scale_auto	Auto (ZOOM kapag pahiga, FIT kapag patayo)
+video_scale_fit	Ikasya (FIT, walang crop)
+video_scale_zoom	Punuin (ZOOM, pinapanatili ang proporsyon)
+video_scale_fill	Banatin (FILL, maaaring ma-distort)
+video_scale_toggle	Baguhin ang crop
+settings_search_hint	Maghanap ng setting…
+settings_no_results	Walang setting para sa paghahanap na ito.
+settings_section_library	Library
+settings_section_system	System
+settings_section_appearance	Pag-personalize
+settings_section_about	Tulong at tungkol sa Stone
+playback_section_mode	Mode at kalidad
+playback_section_behavior	Gawi
+audio_mode	Mode ng pag-playback
+system_diagnostics	Advanced na diagnostics ng system
+system_diagnostics_hint	Status ng Stone, memory, CPU, audio, baterya at temperatura kapag hiniling.
+diagnostics_system_status	Status ng system
+diagnostics_device	Device
+diagnostics_device_model	Modelo
+diagnostics_api_level	Antas ng API
+audio_diagnostics_intro	Binabasa lang ang datos na ito kapag binuksan ang screen na ito. Walang binabantayan ang Stone sa background.
+refresh_metrics	I-refresh ang datos
+device_ram_used	Nagamit na RAM ng device
+ram_available	Available na RAM
+process_heap	Memory ng Stone
+battery_level	Baterya
+diagnostics_running	Sinusuri…
+start_diagnostics	Simulan ang diagnostics
+diagnostics_summary	Buod
+device_memory	Memory ng device
+diagnostics_audio	Audio
+audio_ab_title	A/B na pagsubok ng audio (para sa diagnostics lang)
+audio_ab_hint	Pinapanatili ng A ang kasalukuyang gawi. Nilalaktawan ng B ang LoudnessEnhancer nang hindi binabago ang volume ng Android o ng Stone.
+audio_ab_mode_a	Mode A: kasalukuyang gawi
+audio_ab_mode_b	Mode B: walang LoudnessEnhancer
+audio_ab_mark_loud	Markahan ang pagpapalakas
+audio_ab_mark_normal	Markahan ang normalization
+diagnostics_energy	Enerhiya
+diagnostics_advanced	Advanced na diagnostics
+diagnostic_status	Status
+cpu_stone	CPU ng Stone
+cpu_threads	Mga aktibong thread
+pss_total	Kabuuang PSS
+pss_native	Native na PSS
+pss_dalvik	Managed na PSS
+native_heap	Native heap
+audio_route	Ruta ng audio
+audio_errors	Mga error sa pag-playback
+audio_latency	Latency
+battery_temperature	Temperatura ng baterya
+charging_state	Pag-charge
+charging	Nagcha-charge
+not_charging	Hindi nagcha-charge
+thermal_status	Thermal na status
+low_memory	Mababang memory
+low_memory_threshold	Hangganan ng mababang memory
+session_samples	Mga sukat sa session
+not_available	Hindi available
+stone_consumption	Konsumo ng Stone
+stone_consumption_hint	Datos lang ng proseso ng Stone; hindi ito ang kabuuang konsumo ng telepono.
+diagnostics_limitations	Hindi available sa karaniwang mga API ng Android ang totoong latency, eksaktong konsumo sa mAh at ilang katangian ng device. Hindi ipinapakita ang mga ito bilang totoong sukat.
+export_diagnostics	Ibahagi ang JSON report
+audio_mode_intro	Piliin kung paano mo gustong makinig ng musika.
+audio_mode_battery	Pagtitipid ng baterya
+audio_mode_balanced	Balanse
+audio_mode_hifi	Sinehan
+audio_mode_battery_info	Para mapatagal ang baterya habang naka-on, binabawasan ang trabaho ng CPU at pinapahinto ang mga sound effect.
+audio_mode_balanced_info	Balanse ng konsumo, katatagan at kalidad.
+audio_mode_hifi_info	Inuuna ang kalidad at buong acceleration kung papayagan ng device.
+quick_action_activated	Na-on ang %1$s
+about_stone	Tungkol sa Stone
+feedback_title	Feedback at mga mungkahi
+feedback_report_bug	Mag-ulat ng error
+feedback_suggest_feature	Magmungkahi ng feature
+feedback_send_opinion	Magpadala ng opinyon
+feedback_category	Kategorya
+feedback_add_attachment	Magdagdag ng screenshot
+feedback_remove_attachment	Alisin ang attachment
+feedback_include_technical	Isama ang bersyon, Android at kasalukuyang screen (opsyonal)
+feedback_review_before_share	Walang awtomatikong ipinapadala. Ikaw ang pipili ng app na gagamitin sa pagpapadala.
+feedback_share_title	Ibahagi ang report ng Stone
+feedback_subject	Report ng Stone
+feedback_no_share_app	Walang app para ibahagi ang report.
+feedback_type_line	Uri: %1$s
+feedback_category_line	Kategorya: %1$s
+feedback_technical_header	Pinayagang teknikal na datos
+feedback_app_version	Bersyon ng Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Screen: %1$s
+feedback_shake_title	Iyugyog para mag-ulat
+feedback_shake_hint	Binubuksan ang form kapag may sinadyang pagyugyog.
+feedback_lyrics	Mga liriko
+feedback_ads	Mga ad
+feedback_missing_file	Hindi makita ang file
+feedback_unplayable	Hindi tumutugtog ang file
+feedback_stops	Humihinto ang musika
+feedback_slow	Mabagal ang app
+feedback_other	Iba pa
+feedback_details	Mga detalye *
+feedback_details_hint	Ikuwento ang iyong opinyon, ideya o problema…
+feedback_attachments	Mga screenshot o video (opsyonal)
+music_reminders	Mga paalala sa musika
+version_label	Bersyon %1$s
+rate_stone	I-rate kami
+privacy_policy	Patakaran sa privacy
+terms_service	Mga tuntunin ng paggamit
+open_source_licenses	Mga open source na lisensya
+theme_dark	Uling
+theme_gray	Abo
+theme_midnight	Hatinggabi
+theme_amoled	AMOLED na itim
+theme_light	Maliwanag
+play_with_others	Tumugtog kasabay ng ibang app
+play_with_others_hint	Pinapayagang maghalo ang tunog ng Stone sa ibang app.
+gapless	Pag-playback nang walang patlang
+gapless_hint	Pinagdudugtong ang mga kanta nang walang katahimikan sa pagitan at nilalaktawan ang katahimikang naitala sa simula at dulo ng bawat file.
+crossfade	Malambot na paglipat
+crossfade_hint	Pinahihina ang dulo ng bawat kanta at dahan-dahang pinapasok ang susunod.
+notify_new_files	Abisuhan sa mga bagong file
+audio_output_intro	Tingnan kung aling output ang ginagamit ngayon ng Android. Nakadepende sa system at sa mga nakakonektang device ang advanced na pagpili.
+audio_output_current	Kasalukuyang output
+audio_output_open_settings	Buksan ang mga setting ng tunog ng system
+restore_defaults	Ibalik ang mga default
+playlist_cover_title	Cover ng playlist
+playlist_cover_message	Pumili ng sariling cover o bumalik sa awtomatikong mosaic ng mga cover.
+choose_cover	Pumili ng cover
+restore_automatic_cover	Ibalik ang awtomatiko
+playing	Tumutugtog
+empty_playlist	Walang lamang playlist
+video_metadata_description	Paglalarawan o komento
+video_metadata_author	May-akda o gumawa
+video_metadata_date	Petsa
+video_metadata_genre	Genre
+video_metadata_frame	Gamitin ang kasalukuyang frame
+video_metadata_internal_status	Sine-save sa Stone ang mga pagbabago sa mga video na .mmpt5 nang hindi pinapalitan ang file.
+video_metadata_saved_native	Naisulat ang metadata sa file at na-save sa Stone.
+video_metadata_saved_internal	Na-save ang metadata sa Stone; hindi binago ang orihinal na file.
+video_metadata_native_failed	Hindi mabago ang file. Na-save sa Stone ang mga pagbabago.
+video_metadata_keywords	Mga label (keyword)
+video_metadata_keywords_hint	konsiyerto, live, 2024
+video_metadata_date_hint	YYYY o YYYY-MM-DD
+video_metadata_remove_cover	Alisin ang thumbnail
+video_metadata_image_failed	Hindi ma-save ang larawan
+video_metadata_save_failed	Hindi ma-save ang metadata
+device_scan	I-scan ang buong device
+device_scan_subtitle	Hinahanap ang iyong mga file na .mmpt2 at .mmpt5 sa index ng Android. Kung wala roon, piliin ang folder nila.
+device_scan_hint	Ginagamit ng Stone ang media index ng Android: mabilis at hindi binubuksan ang bawat file. Gumagana pa rin ang mga folder na pinili mo nang manu-mano.
+auto_rescan	Awtomatikong i-scan
+auto_rescan_subtitle	Ina-update ang library kapag binuksan ang Stone (hanggang isang beses bawat 15 minuto).
+device_scan_granted	Pinayagan ang access: ini-scan ang buong device.
+device_scan_missing	Walang pahintulot sa musika at video.
+device_scan_grant	Magbigay ng access
+device_scan_open_settings	Buksan ang mga setting ng app
+tags_saved_in_file	Na-save ang mga tag sa orihinal na file.
+tags_format_unsupported	Sa mga file na .mmpt2 lang mae-edit ang mga tag. I-convert muna ang file na ito.
+audio_mode_sleepy	Tulog
+audio_mode_sleepy_info	Para makinig sa kama nang hindi nakakaistorbo: nananatili sa 10% ang pinakamalakas na volume at malambot ang pinakamahihinang antas. Nakakatipid ng baterya.
+audio_mode_sports	Sports
+audio_mode_sports_info	Para manatiling nakatuon habang gumagalaw: magandang kalidad at matatag na pag-playback. Handa para sa noise cancellation.
+anc_coming_soon	Darating ang noise cancellation kasama ang mga wired na headphone. Hindi pa available.
+anc	Noise cancellation (ANC)
+folder_count#one	%1$d folder
+folder_count#other	%1$d na folder
+video_rotate	I-rotate ang screen
+video_rewind_10	Umatras nang 10 s
+video_forward_10	Umabante nang 10 s
+video_mute	I-mute
+play_mode	Mode ng pag-play
+information	Impormasyon
+video_scale_short_auto	Auto
+video_scale_short_fit	Orihinal
+video_scale_short_zoom	Punuin
+video_scale_short_fill	Banatin
+repeat_off	Naka-off ang pag-ulit
+hold_speed_banner	Bilis ng pag-playback
+selection_add_to	Idagdag sa
+selection_play_next	I-play nang susunod
+selection_no_playlists	Wala ka pang listahan. Gumawa sa tab na Mga playlist.
+close	Isara
+tags_edit_title	I-edit ang mga tag
+video_edit_title	I-edit ang datos ng video
+tags_suggestion	Mungkahing datos ng kanta
+tags_suggestion_name	Pangalan: %1$s
+tags_suggestion_artist	Artist: %1$s
+tags_replace	Palitan
+tags_name	Pangalan
+tags_artist_hint	Ilagay ang pangalan ng artist
+tags_change	Baguhin
+tags_path	Path ng file
+tags_duration	Haba
+tags_size	Laki
+video_more_details	Higit pang detalye
+color_gold	Ginto
+color_blue	Asul
+color_white	Puti
+color_coffee	Kape
+color_green	Berde
+color_red	Pula
+color_purple	Lila
+color_pink	Rosas
+color_soft	Malambot na abo
+color_accent	Tulad ng accent
+theme_coffee	Kape
+theme_golden	Madilim na ginto
+custom_intro	Baguhin ang mga kulay, laki, larawan at pangalan ng Stone. Makikita agad ang mga pagbabago.
+custom_accent	Kulay ng accent (mga linya, pagpili, mga aktibong icon)
+custom_text_color	Kulay ng teksto
+custom_icon_color	Kulay ng mga icon
+custom_font_size	Laki ng font
+custom_icon_size	Laki ng mga icon
+custom_background	Larawan sa background
+custom_avatar	Sariling larawan (sa loob lang ng Stone)
+custom_pick_image	Pumili sa gallery
+custom_remove_image	Alisin
+custom_app_name	Pangalan ng app
+custom_app_name_hint	Ipinapakita sa loob ng Stone at sa shortcut.
+custom_shortcut	Gumawa ng shortcut gamit ang pangalan at larawang ito
+custom_shortcut_hint	Hindi pinapayagan ng Android na palitan ng app ang icon o pangalan nito sa app drawer; lalabas ang shortcut sa home screen mo na may larawan at pangalang pinili mo.
+custom_shortcut_unsupported	Hindi sinusuportahan ng launcher mo ang mga naka-pin na shortcut.
+custom_reset	I-reset ang pag-personalize
+audio_mode_custom	Sarili
+audio_mode_custom_info	Ang sarili mong pinakamalakas na volume at gain (Mga setting › Mga antas ng audio).
+audio_levels_title	Mga antas ng audio
+audio_levels_intro	I-adjust ang pinakamalakas na volume at gain ng bawat mode. Pinahihina o pinalalakas ng gain ang tunog sa ibabaw ng volume ng Android.
+audio_levels_battery	Laging ginagamit ng Pagtitipid ng baterya ang 100% ng Android, walang effect.
+audio_levels_reset	I-reset ang mga antas
+layout_compact_action	Ipakita bilang siksik na listahan
+theme_ocean	Karagatan
+theme_forest	Gubat
+theme_wine	Alak
+theme_violet	Biyoleta
+theme_slate	Pisara
+api_copied	Nakopya
+api_confirm_title	May agent na gustong gumawa ng pagbabago
+api_confirm_allow	Payagan
+api_confirm_deny	Tanggihan
+color_orange	Kahel
+color_teal	Teal
+color_custom	Akin
+custom_hue	Hue
+custom_saturation	Saturation
+custom_brightness	Liwanag
+custom_color_hint	Igalaw ang mga slider o mag-type ng kulay, halimbawa #3FA7FF.
+custom_launcher_icon	Mascot at icon sa home screen
+custom_launcher_icon_hint	Lumalabas ang napiling mascot sa loob ng Stone at bilang icon sa home screen. Ilang segundo ang kailangan ng ilang launcher para ma-refresh ito.
+sleep_timer_remaining	%1$s na lang · hanggang %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Unti-unting hinaan sa dulo
+sleep_fade_out_hint	Dahan-dahang humihina ang tunog sa huling kalahating minuto.
+sleep_end_of_track	Sa dulo ng kantang ito
+crossfade_seconds	%1$d s
+mascot_penguin	Penguin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Otter
+feedback_header_hint	Ikuwento sa amin ang iyong mungkahi, ideya o problema para matulungan kaming mapabuti ang app.
+feedback_send_report	Ipadala ang report
+feedback_send_suggestion	Ipadala ang mungkahi
+onboarding_choose_language	Piliin ang iyong wika
+onboarding_start	Magsimula
+onboarding_permission_title	Para mapatugtog ang iyong musika at mga video
+onboarding_permission_hint	Payagan ang Stone na ma-access ang musika at mga video sa teleponong ito. Magsisimula agad ang paghahanap pagkapayag mo, para handa na ang lahat pagpasok mo.
+lyrics_auto_title	Awtomatikong hanapin
+lyrics_auto_searching	Naghahanap sa lrclib.net…
+lyrics_auto_none	Hindi nakita ang kantang ito. Subukan sa web.
+lyrics_auto_offline	Walang koneksyon sa lrclib.net. Subukan sa web.
+lyrics_auto_web	Maghanap sa web
+lyrics_auto_synced	Naka-sync
+lyrics_auto_plain	Teksto
+lyrics_auto_match	Pagkakatugma: %1$d%%
+lyrics_browser_select_hint	Pindutin ang Kopyahin: hahanapin ng Stone ang liriko at dadalhin ito sa editor. Kung hindi nito makita, piliin ito sa page.
+custom_background_wallpaper	Wallpaper
+custom_background_focus	Focus
+custom_background_opacity	Opacity: %1$d%%
+custom_background_hint	Kapag mas mataas ang opacity, mas kita ang larawan pero mas mahirap basahin ang teksto. Pinaliliwanag ng Focus ang gitna at pinadidilim ang mga gilid.
+lyrics_browser_failed	Hindi nag-load ang page. Tingnan ang koneksyon o pumili ng ibang source sa itaas.
+new_files_split	Mga kanta: %1$d · Mga video: %2$d
+notify_new_files_hint	Nag-aabiso kapag may nakitang bagong kanta o video ang pag-scan.
+new_files_title#one	%1$d bagong file sa Stone
+new_files_title#other	%1$d na bagong file sa Stone
+play_mode_all	Ulitin lahat
+play_mode_one	Ulitin ang isang kanta
+play_mode_shuffle	I-shuffle lahat
+playlist_no_songs_yet	Wala pang kanta
+artwork_shape	Hugis ng cover
+artwork_round	Bilog na hugis
+artwork_square	Parisukat na hugis
+artwork_fullscreen	Full screen
+artwork_fullscreen_hint	Pinupuno ng cover ang buong player, sa likod ng mga kontrol
+genres	Mga genre
+genre_unknown	Walang genre
+genre_count#one	%1$d genre
+genre_count#other	%1$d na genre
+custom_font_style	Istilo ng font
+custom_font_roman	Karaniwan
+custom_font_italic	Italic
+widget_idle	I-tap para buksan ang Stone
+widget_description	Kontrolin ang musika mula sa home screen
+recommendations_title	Mga rekomendasyon para sa iyo
+recommendations_empty	Magdagdag pa ng musika para makatanggap ng rekomendasyon.
+lyrics_follow	Sundan ang kanta
+lyrics_file_saved	Na-save rin ang liriko sa loob ng file: kasama ito ng kanta kapag ipinadala mo.
+lyrics_file_failed	Na-save ang liriko sa Stone, pero hindi sa file: %1$s
+lyrics_file_unsupported	Na-save ang liriko sa Stone. Ang mga file na .mmpt2 lang ang makapag-iimbak ng liriko sa loob ng file.
+settings_section_audio	Audio
+settings_section_video	Video
+settings_section_notifications	Mga abiso
+personalization_title	Tema at pag-personalize
+notify_songs	Mga bagong kanta
+notify_videos	Mga bagong video
+notify_when	Kailan mag-aabiso
+notify_instant	Agad
+notify_scheduled	Sa nakatakdang pang-araw-araw na buod
+notify_time	Oras ng buod
+reminder_time	Oras ng paalala
+music_reminders_hint	Isang pang-araw-araw na imbitasyong makinig ng musika sa oras na pipiliin mo.
+reminder_title	Oras na para sa iyong musika
+reminder_text	I-tap para buksan ang Stone at magpatuloy sa pakikinig.
+notify_inexact	Para makatipid ng baterya, maaaring ipakita ng Android ang mga nakatakdang abiso nang ilang minuto nang mas maaga o mas huli.
+settings_output_and_alerts	Audio output
+audio_levels_pick	Pumili ng mode para i-adjust ang tunog.
+audio_levels_sleepy_hint	Malambot na tunog
+audio_levels_balanced_hint	Para sa araw-araw
+audio_levels_hifi_hint	Mas malakas
+audio_levels_custom_hint	Sa paraan mo
+audio_levels_active	Aktibo
+audio_levels_independent	Hiwalay na setting ng mode na ito
+audio_levels_max	Pinakamalakas na volume
+audio_levels_gain	Gain
+audio_levels_saved	Sa mode na ito lang sine-save ang mga pagbabago.
+tags_auto_title	Awtomatikong punan
+tags_auto_searching	Hinahanap ang kanta…
+tags_auto_none	Hindi nakita ang kantang ito.
+tags_auto_offline	Walang koneksyon sa catalog. Tingnan ang internet.
+video_unlock	I-unlock
+video_lock	I-lock ang screen
+video_size	Laki
+video_background_play	I-play sa background
+video_night_mode	Night mode
+video_brightness	Liwanag
+video_volume	Volume
+video_properties	Mga katangian
+video_duration	Haba
+video_resolution	Resolution
+video_file_size	Laki ng file
+video_modified	Binago
+crash_last_title	Huling biglaang pagsara
+crash_last_hint	Kopyahin o ibahagi para maayos namin ito. Sa teleponong ito lang naka-save.
+crash_copy	Kopyahin
+hub_link_permission	Koneksyon sa Gateway Hub
+act_permission	Mga utos sa pagitan ng mga app ng pamilya
+quick_tools	Mabibilis na tool
+mode_on	On
+mode_off	Off
+look_tab_appearance	Itsura
+look_tab_player	Player
+look_tab_identity	Pagkakakilanlan
+artwork_spin	Paikutin habang tumutugtog
+look_preview	Preview
+look_preview_song	Halimbawang kanta
+genre_sort_name	Pangalan (A–Z)
+genre_sort_name_reverse	Pangalan (Z–A)
+genre_sort_most	Mas maraming kanta muna
+genre_sort_least	Mas kaunting kanta muna
+hub_ipc_title	IPC na koneksyon sa Gateway Hub
+hub_ipc_intro	Hindi nagbubukas ng port ang Stone at walang pampublikong link: maaabot lang ng Arka (Gateway Hub) ang mga tool nito sa pamamagitan ng native IPC ng Android. Ang Arka ang magpapasya kung ano ang gagamitin sa boses, sa chat o sa panlabas nitong tulay.
+hub_ipc_on	Magagamit ng Arka ang mga tool ng Stone
+hub_ipc_off	Walang sinuman sa labas ng Stone ang makagagamit ng mga tool nito
+hub_ipc_secure	Na-verify ang lagda · authenticated na IPC channel
+hub_ipc_secure_hint	Ang opisyal na package lang ng Arka na may sarili mong lagda. May lagda ang bawat request (HMAC-SHA256 bawat session). 0 bukas na port.
+hub_ipc_go	Pumunta sa Hub
+hub_ipc_activity	Kamakailang aktibidad
+hub_ipc_none	Wala pang tinawag ang Arka.
+hub_ipc_denied	tinanggihan
+hub_ipc_no_arka	I-install ang Arka (Gateway Hub) para ikonekta ang Stone.
+hub_ipc_status_on	Nakakonekta sa pamamagitan ng IPC
+hub_ipc_status_off	Naka-disable
+motor_folder	Destination folder
+conv_menu	Converter
+conv_hint	I-convert ang musika sa .mmpt2 at ang video sa .mmpt5, ang sariling mga format ng Stone: iyon lang ang pinapatugtog nito. Pumili ng source at destination folder; hindi gagalawin ang mga orihinal mo.
+conv_formats	Tumatanggap ng MP3, M4A, AAC, FLAC, OGG at WAV (sa .mmpt2) at video na MP4, MOV, M4V at 3GP (sa .mmpt5, gamit ang sariling video codec ng Stone; ilang minuto bawat video).
+conv_source	Source folder
+conv_destination	Destination folder
+conv_no_folder	Hindi pa napili
+conv_pick	Pumili ng folder
+conv_change	Baguhin
+conv_start	Simulan ang pag-convert
+conv_stop	Ihinto
+conv_slow	Mag-convert nang dahan-dahan
+conv_slow_hint	Isang kanta sa bawat pagkakataon na may pahinga: hindi umiinit ang telepono at maayos pa rin ang ibang app. Mas matagal.
+conv_same_folder	Hindi puwedeng iisang folder ang source at destination.
+conv_progress	Kino-convert ang %1$d sa %2$d: %3$s
+conv_done	Tapos: %1$d na-convert, %2$d ang dati nang naroon, %3$d ang may error.
+conv_completed#one	Nakakuha ng cover at mga tag mula sa orihinal ang %1$d kantang na-convert na.
+conv_completed#other	Nakakuha ng cover at mga tag mula sa orihinal ang %1$d na kantang na-convert na.
+conv_stopped	Inihinto: %1$d na-convert, %2$d ang dati nang naroon, %3$d ang may error. Maipagpapatuloy mo ang iba.
+conv_empty	Walang audio o video na nasa suportadong format sa source folder.
+conv_no_engine	Hindi available ang engine ng Stone sa teleponong ito.
+conv_no_access	Hindi mabasa ng Stone ang source folder o hindi makasulat sa destination.
+new_music_channel	Bagong musikang iko-convert
+new_music_text	I-convert sa .mmpt2 / .mmpt5? Ang musikang ito lang ang iko-convert, hindi ang buong folder.
+new_music_convert	I-convert
+new_music_busy	Gumagana na ang converter. Tingnan sa Mga setting › Converter.
+new_music_title#one	%1$d bagong kantang hindi pa na-convert
+new_music_title#other	%1$d na bagong kantang hindi pa na-convert
+new_music_converting#one	Kino-convert ang %1$d bagong file…
+new_music_converting#other	Kino-convert ang %1$d na bagong file…
+color_palette	Palette
+sort_language	Wika
+tags_language_hint	Hal.: fil, eng, Filipino
+playlist_edit	I-edit
+playlist_change_image	Palitan ang larawan
+add_songs	Magdagdag ng kanta
+add_action	Idagdag
+delete_playlist	Burahin ang playlist
+delete_playlist_message	Mabubura ang listahan; mananatili ang mga kanta sa iyong library.
+sort_added	Pagkakasunod ng pagdagdag
+rename	Palitan ang pangalan
+playlist_remove_selected	Alisin (%1$d)
+state_error_title	May nangyaring mali
+state_error_message	Hindi ito natapos. Puwede kang bumalik o subukan ulit.
+state_retry	Subukan ulit
+state_back	Bumalik
+state_offline	Walang koneksyon. Gagawin ang nangangailangan ng internet kapag nakakonekta ka na ulit.
+state_loading	Naglo-load
+state_songs_message	Piliin ang folder kung saan mo itinatago ang musika mo at ipapakita ito ng Stone dito.
+state_songs_action	Pumili ng folder ng musika
+state_videos_message	Piliin ang folder kung saan mo itinatago ang mga video mo at lalabas ang mga ito dito.
+state_videos_action	Pumili ng folder ng video
+state_search_message	Subukan ang ibang salita o burahin ang paghahanap.
+state_smart_empty_title	Wala pang kanta dito
+state_favorites_message	I-tap ang puso ng isang kanta at lalabas ito dito.
+state_recent_message	Lalabas dito ang mga kantang pinakikinggan mo.
+state_most_message	Makinig ng musika at dito mo makikita ang pinakamadalas tumugtog.
+state_lyrics_message	Lalabas dito ang mga kantang may naka-save na lyrics.
+state_picker_empty_title	Wala nang kantang maidaragdag
+state_picker_empty_message	Nasa playlist na ito na ang lahat ng kanta mo.
+state_playlist_name_required	Magsulat ng pangalan para sa playlist.
+state_video_date_invalid	Gamitin ang YYYY, YYYY-MM o YYYY-MM-DD na may totoong petsa.
+state_hex_invalid	Gamitin ang format na #RRGGBB, halimbawa #C5A65C.
+state_cover_download_failed	Hindi ma-download ang cover. Tingnan ang internet o pumili ng isa mula sa gallery mo.

@@ -1,0 +1,634 @@
+home	Inici
+choose_song_to_play	Tria una cançó per reproduir
+open_player	Obre el reproductor
+open_video	Obre el vídeo
+playback_channel	Reproducció
+choose_folder	Afegeix una carpeta
+search	Cerca cançons, artistes, àlbums…
+songs	Cançons
+folders	Carpetes
+artists	Artistes
+albums	Àlbums
+no_results	No s'han trobat cançons.
+scan_failed	No s'ha pogut actualitzar la biblioteca. S'ha conservat la biblioteca anterior; torna-ho a provar més tard.
+scan_folder_unreadable	No es pot llegir %1$s. Toca aquí per tornar-la a triar; la resta de la biblioteca està al dia.
+playback_failed	No es pot reproduir aquesta cançó. Comprova el fitxer i el permís de la seva carpeta.
+playback_connect_failed	No s'ha pogut connectar amb el reproductor. Torna a obrir Stone.
+play	Reprodueix
+pause	Pausa
+next	Següent
+previous	Anterior
+back	Enrere
+shuffle	Aleatori
+repeat	Repeteix
+volume	Volum
+queue	A continuació
+now_playing	Ara sona
+seek	Posició de reproducció
+search_toggle	Cerca
+clear_search	Esborra la cerca
+no_songs	Encara no hi ha cançons
+videos	Vídeos
+video_count#one	%1$d vídeo
+video_count#many	%1$d de vídeos
+video_count#other	%1$d vídeos
+audio_only	Només àudio
+video_folders	Carpetes de vídeo
+video_layout_grid	Mostra com a quadrícula
+video_layout_list	Mostra com a llista
+playlists	Llistes
+sort	Ordena
+settings	Configuració
+sort_title	Títol (A-Z)
+sort_duration	Durada
+sort_size	Mida
+sort_most_played	Més escoltades
+sort_lyrics	Lletres
+ascending	Ascendent
+descending	Descendent
+song_count#one	%1$d cançó
+song_count#many	%1$d de cançons
+song_count#other	%1$d cançons
+tap_to_play	Toca per reproduir
+player_now	Ara sona
+close_player	Tanca el reproductor
+favorite	Preferida
+more_options	Més
+equalizer	Equalitzador
+analyze_audio	Analitza l'àudio
+compare_original	Compara amb l'original
+lyrics	Lletra
+lyrics_badge	Lletra
+lyrics_add	Afegeix la lletra
+lyrics_edit	Edita la lletra
+lyrics_paste	Enganxa
+save	Desa
+lyrics_placeholder	Enganxa la lletra o el contingut LRC…
+no_lyrics	Sense lletra
+search_lyrics	Cerca la lletra
+lyrics_browser_title	Cerca la lletra
+lyrics_browser_copy	Copia
+lyrics_select_to_copy	Primer selecciona la lletra.
+go_to_current_song	Ves a la cançó actual
+clear_queue	Buida la cua
+clear_queue_title	Buida la cua de reproducció
+clear_queue_message	Vols buidar la cua de reproducció actual?
+hold_to_reorder	Mantén premut per reordenar
+repeat_one	Repeteix-ne una
+repeat_all	Repeteix-ho tot
+tag_editor	Editor d'etiquetes
+cover	Portada
+add_to_playlist	Afegeix a una llista
+share	Comparteix
+speed	Velocitat
+set_ringtone	Defineix com a so de trucada
+sleep_timer	Temporitzador per dormir
+sleep_timer_active	El temporitzador per dormir està actiu
+delete	Suprimeix
+manage	Gestiona
+delete_album	Suprimeix l'àlbum
+select_all	Selecciona-ho tot
+selected_count#one	%1$d seleccionada
+selected_count#many	%1$d de seleccionades
+selected_count#other	%1$d seleccionades
+delete_selected_message#one	Vols suprimir %1$d cançó seleccionada?
+delete_selected_message#many	Vols suprimir %1$d de cançons seleccionades?
+delete_selected_message#other	Vols suprimir %1$d cançons seleccionades?
+video_scale	Escala
+default_value	Per defecte
+off	Desactiva
+minutes_later#one	D'aquí a %1$d minut
+minutes_later#many	D'aquí a %1$d de minuts
+minutes_later#other	D'aquí a %1$d minuts
+finish_current_track	Acaba l'última cançó
+custom_sleep_time	Temps personalitzat
+hours	h
+minutes_short	min
+set_sleep_timer	Defineix el temporitzador per dormir
+custom	Personalitzat
+set_custom	Defineix
+artist	Artista
+album	Àlbum
+genre	Gènere
+ringtone_start	Inici del fragment: %1$s
+ringtone_ready	So de trucada definit
+ringtone_failed	No s'ha pogut definir el so de trucada
+allow_and_continue	Permet i continua
+delete_song_title	Vols suprimir la cançó?
+delete_song_message	La cançó es mourà a Suprimides recentment. El fitxer encara no s'esborra.
+cancel	Cancel·la
+eq_normal	Normal
+eq_bass	Potenciador de greus
+eq_voice	Potenciador de veu
+eq_treble	Potenciador d'aguts
+eq_pop	Pop
+eq_custom	Personalitzat
+eq_by_genre	Per gènere
+eq_by_genre_hint	En canviar de cançó s'aplica l'ajust del seu gènere (electrònica, rock, llatina…). Si no en té, es manté el teu ajust.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Electrònica
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Clàssica
+eq_latin	Llatina
+favorite_songs	Cançons preferides
+recently_played	Reproduïdes recentment
+most_played	Més reproduïdes
+with_lyrics	Amb lletra
+new_playlist	Llista nova
+playlist_name	Nom de la llista
+create	Crea
+add_to_playlist_title	Afegeix a una llista
+no_playlists	Primer crea una llista
+recently_deleted	Suprimides recentment
+restore	Restaura
+recently_deleted_hint	Restaura o suprimeix definitivament del dispositiu.
+trash_empty	La paperera és buida.
+empty_trash	Buida
+delete_forever	Suprimeix definitivament
+delete_forever_title	Vols suprimir-ho definitivament?
+delete_forever_message#one	S'esborrarà del dispositiu el fitxer de %1$d cançó. No es pot desfer.
+delete_forever_message#many	S'esborraran del dispositiu els fitxers de %1$d de cançons. No es pot desfer.
+delete_forever_message#other	S'esborraran del dispositiu els fitxers de %1$d cançons. No es pot desfer.
+delete_forever_failed#one	No s'ha pogut esborrar %1$d fitxer. Comprova el permís de la carpeta.
+delete_forever_failed#many	No s'han pogut esborrar %1$d de fitxers. Comprova el permís de la carpeta.
+delete_forever_failed#other	No s'han pogut esborrar %1$d fitxers. Comprova el permís de la carpeta.
+video_media	Vídeos
+no_videos	Encara no hi ha vídeos
+choose_video_folder	Tria una carpeta de vídeos
+hardware_acceleration	Acceleració per maquinari
+hardware_acceleration_intro	La disponibilitat depèn del dispositiu, la sortida d'àudio i el format.
+accel_automatic	Automàtica
+accel_disabled	Desactivada
+accel_decoding	Acceleració de descodificació
+accel_full	Acceleració completa
+accel_adaptive	Estalvi extrem de bateria
+accel_automatic_info	Android tria el camí compatible.
+accel_disabled_info	No demana acceleració addicional.
+accel_decoding_info	Prefereix la descodificació per maquinari quan és possible.
+accel_full_info	Prefereix l'audio offload si el maquinari és compatible.
+accel_adaptive_info	Redueix la feina contínua: allibera el processador quan la sortida d'àudio ho permet i manté una via de reserva segura.
+hardware_acceleration_note	L'acceleració de descodificació no és el mateix que l'audio offload. Android pot tornar al camí habitual.
+settings_theme	Tema
+immersive_screen	Pantalla completa
+immersive_screen_hint	Amaga les barres del sistema a tota l'aplicació: inici, biblioteca, reproductor, vídeos, llistes i configuració. Android les pot mostrar temporalment amb un gest.
+settings_language	Idioma
+settings_playback	Configuració de reproducció
+video_settings	Vídeo
+video_settings_hint	Els vídeos horitzontals s'obren a pantalla completa i l'omplen sense deformar-se. Pots canviar el retall des dels controls del reproductor.
+video_controls	Controls de vídeo
+video_controls_hint	Tria i ordena les icones de sota la vista prèvia i del reproductor de vídeo.
+video_preview_empty	Vista prèvia del vídeo
+video_preview_empty_hint	Comença triant un vídeo. Stone hi guardarà l'últim reproduït.
+move_up	Mou amunt
+move_down	Mou avall
+video_scale_auto	Auto (ZOOM horitzontal, FIT vertical)
+video_scale_fit	Ajusta (FIT, sense retallar)
+video_scale_zoom	Omple (ZOOM, conserva la proporció)
+video_scale_fill	Estira (FILL, pot deformar)
+video_scale_toggle	Canvia el retall
+settings_search_hint	Cerca a la configuració…
+settings_no_results	No hi ha opcions per a aquesta cerca.
+settings_section_library	Biblioteca
+settings_section_system	Sistema
+settings_section_appearance	Personalització
+settings_section_about	Ajuda i quant a Stone
+playback_section_mode	Mode i qualitat
+playback_section_behavior	Comportament
+audio_mode	Mode de reproducció
+system_diagnostics	Diagnòstic avançat del sistema
+system_diagnostics_hint	Estat de Stone, memòria, CPU, àudio, bateria i temperatura sota demanda.
+diagnostics_system_status	Estat del sistema
+diagnostics_device	Dispositiu
+diagnostics_device_model	Model
+diagnostics_api_level	Nivell d'API
+audio_diagnostics_intro	Aquestes dades només es llegeixen quan obres aquesta pantalla. Stone no supervisa res en segon pla.
+refresh_metrics	Actualitza les dades
+device_ram_used	RAM utilitzada del dispositiu
+ram_available	RAM disponible
+process_heap	Memòria de Stone
+battery_level	Bateria
+diagnostics_running	S'està analitzant…
+start_diagnostics	Inicia el diagnòstic
+diagnostics_summary	Resum
+device_memory	Memòria del dispositiu
+diagnostics_audio	Àudio
+audio_ab_title	Prova d'àudio A/B (només diagnòstic)
+audio_ab_hint	A conserva el comportament actual. B omet LoudnessEnhancer sense canviar el volum d'Android ni de Stone.
+audio_ab_mode_a	Mode A: comportament actual
+audio_ab_mode_b	Mode B: sense LoudnessEnhancer
+audio_ab_mark_loud	Marca amplificació
+audio_ab_mark_normal	Marca normalització
+diagnostics_energy	Energia
+diagnostics_advanced	Diagnòstic avançat
+diagnostic_status	Estat
+cpu_stone	CPU de Stone
+cpu_threads	Fils actius
+pss_total	PSS total
+pss_native	PSS natiu
+pss_dalvik	PSS gestionat
+native_heap	Heap natiu
+audio_route	Ruta d'àudio
+audio_errors	Errors de reproducció
+audio_latency	Latència
+battery_temperature	Temperatura de la bateria
+charging_state	Càrrega
+charging	S'està carregant
+not_charging	No s'està carregant
+thermal_status	Estat tèrmic
+low_memory	Memòria baixa
+low_memory_threshold	Llindar de memòria baixa
+session_samples	Mesures de la sessió
+not_available	No disponible
+stone_consumption	Consum de Stone
+stone_consumption_hint	Dades només del procés de Stone; no és el consum total del telèfon.
+diagnostics_limitations	La latència real, el consum exacte en mAh i algunes propietats del dispositiu no estan disponibles a través de les API habituals d'Android. No es mostren com a mesures reals.
+export_diagnostics	Comparteix l'informe JSON
+audio_mode_intro	Tria com vols escoltar música.
+audio_mode_battery	Estalvi de bateria
+audio_mode_balanced	Equilibrat
+audio_mode_hifi	Cinema
+audio_mode_battery_info	Perquè la bateria duri més, mentre està actiu redueix la càrrega de la CPU i atura els efectes d'àudio.
+audio_mode_balanced_info	Equilibri entre consum, estabilitat i qualitat.
+audio_mode_hifi_info	Prioritza la qualitat i l'acceleració completa si el dispositiu ho permet.
+quick_action_activated	%1$s activat
+about_stone	Quant a Stone
+feedback_title	Comentaris i suggeriments
+feedback_report_bug	Informa d'un error
+feedback_suggest_feature	Suggereix una funció
+feedback_send_opinion	Envia la teva opinió
+feedback_category	Categoria
+feedback_add_attachment	Afegeix una captura
+feedback_remove_attachment	Treu l'adjunt
+feedback_include_technical	Inclou la versió, Android i la pantalla actual (opcional)
+feedback_review_before_share	No s'envia res automàticament. Tu tries l'aplicació per enviar-ho.
+feedback_share_title	Comparteix l'informe de Stone
+feedback_subject	Informe de Stone
+feedback_no_share_app	No hi ha cap aplicació per compartir l'informe.
+feedback_type_line	Tipus: %1$s
+feedback_category_line	Categoria: %1$s
+feedback_technical_header	Dades tècniques permeses
+feedback_app_version	Versió de Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Pantalla: %1$s
+feedback_shake_title	Sacseja per informar
+feedback_shake_hint	Obre el formulari quan sacseges el telèfon expressament.
+feedback_lyrics	Lletres
+feedback_ads	Anuncis
+feedback_missing_file	No es troba el fitxer
+feedback_unplayable	No es pot reproduir el fitxer
+feedback_stops	La música s'atura
+feedback_slow	L'aplicació va lenta
+feedback_other	Altres
+feedback_details	Detalls *
+feedback_details_hint	Explica'ns la teva opinió, idea o problema…
+feedback_attachments	Captures o vídeos (opcional)
+music_reminders	Recordatoris de música
+version_label	Versió %1$s
+rate_stone	Valora'ns
+privacy_policy	Política de privadesa
+terms_service	Condicions d'ús
+open_source_licenses	Llicències de codi obert
+theme_dark	Carbó
+theme_gray	Gris
+theme_midnight	Mitjanit
+theme_amoled	Negre AMOLED
+theme_light	Clar
+play_with_others	Reprodueix amb altres aplicacions
+play_with_others_hint	Permet barrejar el so de Stone amb altres aplicacions.
+gapless	Reproducció sense pauses
+gapless_hint	Uneix les cançons sense silenci entre elles i salta el silenci gravat a l'inici i al final de cada fitxer.
+crossfade	Transició suau
+crossfade_hint	Esvaeix el final de cada cançó mentre entra la següent.
+notify_new_files	Avisa de fitxers nous
+audio_output_intro	Mira quina sortida fa servir ara Android. La selecció avançada depèn del sistema i dels dispositius connectats.
+audio_output_current	Sortida actual
+audio_output_open_settings	Obre la configuració d'àudio del sistema
+restore_defaults	Restaura els valors per defecte
+playlist_cover_title	Portada de la llista
+playlist_cover_message	Tria una portada pròpia o torna al mosaic automàtic de portades.
+choose_cover	Tria la portada
+restore_automatic_cover	Restaura l'automàtica
+playing	Sona
+empty_playlist	Llista buida
+video_metadata_description	Descripció o comentari
+video_metadata_author	Autor o creador
+video_metadata_date	Data
+video_metadata_genre	Gènere
+video_metadata_frame	Fes servir el fotograma actual
+video_metadata_internal_status	Els canvis dels vídeos .mmpt5 es desen a Stone sense reescriure el fitxer.
+video_metadata_saved_native	Metadades escrites al fitxer i desades a Stone.
+video_metadata_saved_internal	Metadades desades a Stone; el fitxer original no ha canviat.
+video_metadata_native_failed	No s'ha pogut modificar el fitxer. Els canvis queden desats a Stone.
+video_metadata_keywords	Etiquetes (paraules clau)
+video_metadata_keywords_hint	concert, en directe, 2024
+video_metadata_date_hint	AAAA o AAAA-MM-DD
+video_metadata_remove_cover	Treu la miniatura
+video_metadata_image_failed	No s'ha pogut desar la imatge
+video_metadata_save_failed	No s'han pogut desar les metadades
+device_scan	Escaneja tot el dispositiu
+device_scan_subtitle	Cerca els teus fitxers .mmpt2 i .mmpt5 a l'índex d'Android. Si no hi surten, tria'n la carpeta.
+device_scan_hint	Stone fa servir l'índex multimèdia d'Android: és ràpid i no obre cada fitxer. Les carpetes triades a mà continuen funcionant.
+auto_rescan	Escaneja automàticament
+auto_rescan_subtitle	Actualitza la biblioteca en obrir Stone (com a màxim un cop cada 15 minuts).
+device_scan_granted	Accés concedit: s'escaneja tot el dispositiu.
+device_scan_missing	Falta el permís de música i vídeo.
+device_scan_grant	Concedeix l'accés
+device_scan_open_settings	Obre la configuració de l'aplicació
+tags_saved_in_file	Etiquetes desades al fitxer original.
+tags_format_unsupported	Les etiquetes només es poden editar en fitxers .mmpt2. Primer converteix aquest fitxer.
+audio_mode_sleepy	Son
+audio_mode_sleepy_info	Per escoltar al llit sense molestar: el volum màxim es queda al 10% i els nivells més baixos sonen suaus. Estalvia bateria.
+audio_mode_sports	Esport
+audio_mode_sports_info	Per concentrar-te en moviment: bona qualitat i reproducció estable. Preparat per a la cancel·lació de soroll.
+anc_coming_soon	La cancel·lació de soroll arribarà amb els auriculars de cable. Encara no està disponible.
+anc	Cancel·lació de soroll (ANC)
+folder_count#one	%1$d carpeta
+folder_count#many	%1$d de carpetes
+folder_count#other	%1$d carpetes
+video_rotate	Gira la pantalla
+video_rewind_10	Enrere 10 s
+video_forward_10	Endavant 10 s
+video_mute	Silencia
+play_mode	Mode de reproducció
+information	Informació
+video_scale_short_auto	Auto
+video_scale_short_fit	Original
+video_scale_short_zoom	Omple
+video_scale_short_fill	Estira
+repeat_off	Repetició desactivada
+hold_speed_banner	Velocitat de reproducció
+selection_add_to	Afegeix a
+selection_play_next	Reprodueix a continuació
+selection_no_playlists	Encara no tens llistes. Crea'n una a la pestanya Llistes.
+close	Tanca
+tags_edit_title	Edita les etiquetes
+video_edit_title	Edita les dades del vídeo
+tags_suggestion	Dades suggerides de la cançó
+tags_suggestion_name	Nom: %1$s
+tags_suggestion_artist	Artista: %1$s
+tags_replace	Substitueix
+tags_name	Nom
+tags_artist_hint	Escriu el nom de l'artista
+tags_change	Canvia
+tags_path	Ruta del fitxer
+tags_duration	Durada
+tags_size	Mida
+video_more_details	Més detalls
+color_gold	Daurat
+color_blue	Blau
+color_white	Blanc
+color_coffee	Cafè
+color_green	Verd
+color_red	Vermell
+color_purple	Morat
+color_pink	Rosa
+color_soft	Gris suau
+color_accent	Com l'accent
+theme_coffee	Cafè
+theme_golden	Daurat fosc
+custom_intro	Canvia els colors, mides, imatges i el nom de Stone. Veuràs els canvis a l'instant.
+custom_accent	Color d'accent (línies, selecció, icones actives)
+custom_text_color	Color del text
+custom_icon_color	Color de les icones
+custom_font_size	Mida de la lletra
+custom_icon_size	Mida de les icones
+custom_background	Imatge de fons
+custom_avatar	Imatge pròpia (només a Stone)
+custom_pick_image	Tria de la galeria
+custom_remove_image	Treu
+custom_app_name	Nom de l'aplicació
+custom_app_name_hint	Es mostra a Stone i a la drecera.
+custom_shortcut	Crea una drecera amb aquest nom i imatge
+custom_shortcut_hint	Android no permet que una aplicació canviï la seva icona ni el seu nom a la llista d'aplicacions; la drecera apareix a la pantalla d'inici amb la imatge i el nom que hagis triat.
+custom_shortcut_unsupported	El teu llançador no admet dreceres fixades.
+custom_reset	Restableix la personalització
+audio_mode_custom	Personalitzat
+audio_mode_custom_info	El teu volum màxim i guany (Configuració › Nivells d'àudio).
+audio_levels_title	Nivells d'àudio
+audio_levels_intro	Ajusta el volum màxim i el guany de cada mode. El guany abaixa o apuja el so per sobre del volum d'Android.
+audio_levels_battery	L'estalvi de bateria sempre fa servir el 100% d'Android, sense efectes.
+audio_levels_reset	Restaura els nivells
+layout_compact_action	Mostra com a llista compacta
+theme_ocean	Oceà
+theme_forest	Bosc
+theme_wine	Vi
+theme_violet	Viola
+theme_slate	Pissarra
+api_copied	Copiat
+api_confirm_title	Un agent vol fer un canvi
+api_confirm_allow	Permet
+api_confirm_deny	Denega
+color_orange	Taronja
+color_teal	Verd blavós
+color_custom	El meu
+custom_hue	To
+custom_saturation	Saturació
+custom_brightness	Brillantor
+custom_color_hint	Mou els controls lliscants o escriu un color, per exemple #3FA7FF.
+custom_launcher_icon	Mascota i icona d'inici
+custom_launcher_icon_hint	La mascota que triïs es mostra a Stone i com a icona a la pantalla d'inici. Alguns llançadors triguen uns segons a actualitzar-se.
+sleep_timer_remaining	Queden %1$s · fins a les %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Abaixa el volum progressivament al final
+sleep_fade_out_hint	El so s'apaga a poc a poc durant l'últim mig minut.
+sleep_end_of_track	En acabar aquesta cançó
+crossfade_seconds	%1$d s
+mascot_penguin	Pingüí
+mascot_panda	Panda
+mascot_koala	Coala
+mascot_otter	Llúdriga
+feedback_header_hint	Explica'ns el teu suggeriment, idea o problema i ajuda'ns a millorar l'aplicació.
+feedback_send_report	Envia l'informe
+feedback_send_suggestion	Envia el suggeriment
+onboarding_choose_language	Tria el teu idioma
+onboarding_start	Comença
+onboarding_permission_title	Per reproduir la teva música i els teus vídeos
+onboarding_permission_hint	Permet que Stone accedeixi a la música i els vídeos d'aquest telèfon. La cerca comença tan bon punt ho permetis, perquè tot estigui a punt quan entris.
+lyrics_auto_title	Cerca automàticament
+lyrics_auto_searching	S'està cercant a lrclib.net…
+lyrics_auto_none	No s'ha trobat aquesta cançó. Prova-ho al web.
+lyrics_auto_offline	Sense connexió amb lrclib.net. Prova-ho al web.
+lyrics_auto_web	Cerca al web
+lyrics_auto_synced	Sincronitzada
+lyrics_auto_plain	Text
+lyrics_auto_match	Coincidència: %1$d%%
+lyrics_browser_select_hint	Prem Copia: Stone troba la lletra i la passa a l'editor. Si no la troba, selecciona-la a la pàgina.
+custom_background_wallpaper	Fons de pantalla
+custom_background_focus	Enfocament
+custom_background_opacity	Opacitat: %1$d%%
+custom_background_hint	Com més opacitat, més es veu la foto, però més costa llegir el text. L'enfocament aclareix el centre i enfosqueix les vores.
+lyrics_browser_failed	No s'ha carregat la pàgina. Comprova la connexió o tria una altra font a dalt.
+new_files_split	Cançons: %1$d · Vídeos: %2$d
+notify_new_files_hint	Avisa quan l'escaneig troba cançons o vídeos nous.
+new_files_title#one	%1$d fitxer nou a Stone
+new_files_title#many	%1$d de fitxers nous a Stone
+new_files_title#other	%1$d fitxers nous a Stone
+play_mode_all	Repeteix-ho tot
+play_mode_one	Repeteix una cançó
+play_mode_shuffle	Reprodueix-ho tot aleatòriament
+playlist_no_songs_yet	Encara no hi ha cançons
+artwork_shape	Forma de la portada
+artwork_round	Forma rodona
+artwork_square	Forma quadrada
+artwork_fullscreen	Pantalla completa
+artwork_fullscreen_hint	La portada omple tot el reproductor, darrere dels controls
+genres	Gèneres
+genre_unknown	Sense gènere
+genre_count#one	%1$d gènere
+genre_count#many	%1$d de gèneres
+genre_count#other	%1$d gèneres
+custom_font_style	Estil de lletra
+custom_font_roman	Normal
+custom_font_italic	Cursiva
+widget_idle	Toca per obrir Stone
+widget_description	Controla la música des de la pantalla d'inici
+recommendations_title	Recomanades per a tu
+recommendations_empty	Afegeix més música per rebre recomanacions.
+lyrics_follow	Segueix la cançó
+lyrics_file_saved	Lletra desada també al fitxer: viatja amb la cançó quan l'envies.
+lyrics_file_failed	Lletra desada a Stone, però no al fitxer: %1$s
+lyrics_file_unsupported	Lletra desada a Stone. Només els fitxers .mmpt2 poden guardar la lletra dins del fitxer.
+settings_section_audio	Àudio
+settings_section_video	Vídeo
+settings_section_notifications	Notificacions
+personalization_title	Tema i personalització
+notify_songs	Cançons noves
+notify_videos	Vídeos nous
+notify_when	Quan avisar
+notify_instant	A l'instant
+notify_scheduled	En un resum diari programat
+notify_time	Hora del resum
+reminder_time	Hora del recordatori
+music_reminders_hint	Una invitació diària a escoltar música a l'hora que triïs.
+reminder_title	És l'hora de la teva música
+reminder_text	Toca per obrir Stone i continuar escoltant.
+notify_inexact	Per estalviar bateria, Android pot mostrar les notificacions programades uns minuts abans o després.
+settings_output_and_alerts	Sortida d'àudio
+audio_levels_pick	Tria un mode i ajusta'n el so.
+audio_levels_sleepy_hint	So suau
+audio_levels_balanced_hint	Per al dia a dia
+audio_levels_hifi_hint	Més potència
+audio_levels_custom_hint	Al teu gust
+audio_levels_active	Actiu
+audio_levels_independent	Ajustos independents d'aquest mode
+audio_levels_max	Volum màxim
+audio_levels_gain	Guany
+audio_levels_saved	Els canvis només es desen en aquest mode.
+tags_auto_title	Emplena automàticament
+tags_auto_searching	S'està cercant la cançó…
+tags_auto_none	No s'ha trobat aquesta cançó.
+tags_auto_offline	Sense connexió amb el catàleg. Comprova internet.
+video_unlock	Desbloqueja
+video_lock	Bloqueja la pantalla
+video_size	Mida
+video_background_play	Reproducció en segon pla
+video_night_mode	Mode nocturn
+video_brightness	Brillantor
+video_volume	Volum
+video_properties	Propietats
+video_duration	Durada
+video_resolution	Resolució
+video_file_size	Mida del fitxer
+video_modified	Modificat
+crash_last_title	Últim tancament inesperat
+crash_last_hint	Copia-ho o comparteix-ho perquè ho puguem arreglar. Només es desa en aquest telèfon.
+crash_copy	Copia
+hub_link_permission	Connexió amb Gateway Hub
+act_permission	Ordres entre les aplicacions de la família
+quick_tools	Eines ràpides
+mode_on	Activat
+mode_off	Desactivat
+look_tab_appearance	Aspecte
+look_tab_player	Reproductor
+look_tab_identity	Identitat
+artwork_spin	Gira mentre sona
+look_preview	Vista prèvia
+look_preview_song	Cançó d'exemple
+genre_sort_name	Nom (A–Z)
+genre_sort_name_reverse	Nom (Z–A)
+genre_sort_most	Primer els que tenen més cançons
+genre_sort_least	Primer els que tenen menys cançons
+hub_ipc_title	Connexió IPC amb Gateway Hub
+hub_ipc_intro	Stone no obre ports ni té cap enllaç públic: les seves eines només estan disponibles per a Arka (Gateway Hub) a través de l'IPC natiu d'Android. Arka decideix què fa servir amb la veu, al xat o amb el seu pont extern.
+hub_ipc_on	Arka pot fer servir les eines de Stone
+hub_ipc_off	Ningú fora de Stone pot fer servir les seves eines
+hub_ipc_secure	Signatura verificada · canal IPC autenticat
+hub_ipc_secure_hint	Només el paquet oficial d'Arka, amb la teva pròpia signatura. Cada petició va signada (HMAC-SHA256 per sessió). 0 ports oberts.
+hub_ipc_go	Ves al Hub
+hub_ipc_activity	Activitat recent
+hub_ipc_none	Arka encara no ha cridat res.
+hub_ipc_denied	denegat
+hub_ipc_no_arka	Instal·la Arka (Gateway Hub) per connectar Stone.
+hub_ipc_status_on	Connectat per IPC
+hub_ipc_status_off	Desactivat
+motor_folder	Carpeta de destinació
+conv_menu	Convertidor
+conv_hint	Converteix la música a .mmpt2 i el vídeo a .mmpt5, els formats propis de Stone: només reprodueix aquests. Tria la carpeta d'origen i la de destinació; els originals no es toquen.
+conv_formats	Accepta MP3, M4A, AAC, FLAC, OGG i WAV (a .mmpt2) i vídeo MP4, MOV, M4V i 3GP (a .mmpt5, amb el seu propi còdec de vídeo; cada vídeo triga uns minuts).
+conv_source	Carpeta d'origen
+conv_destination	Carpeta de destinació
+conv_no_folder	Sense triar
+conv_pick	Tria la carpeta
+conv_change	Canvia
+conv_start	Inicia la conversió
+conv_stop	Atura
+conv_slow	Converteix amb calma
+conv_slow_hint	Una cançó cada vegada, amb pauses: el telèfon no s'escalfa i les altres aplicacions van fluides. Triga més.
+conv_same_folder	L'origen i la destinació no poden ser la mateixa carpeta.
+conv_progress	S'està convertint %1$d de %2$d: %3$s
+conv_done	Fet: %1$d convertides, %2$d ja existien, %3$d amb error.
+conv_completed#one	%1$d cançó ja convertida ha rebut la portada i les etiquetes de l'original.
+conv_completed#many	%1$d de cançons ja convertides han rebut la portada i les etiquetes de l'original.
+conv_completed#other	%1$d cançons ja convertides han rebut la portada i les etiquetes de l'original.
+conv_stopped	Aturat: %1$d convertides, %2$d ja existien, %3$d amb error. Pots reprendre la resta.
+conv_empty	La carpeta d'origen no té àudio ni vídeo en un format compatible.
+conv_no_engine	El motor de Stone no està disponible en aquest telèfon.
+conv_no_access	Stone no pot llegir la carpeta d'origen o escriure a la de destinació.
+new_music_channel	Música nova per convertir
+new_music_text	Vols convertir a .mmpt2 / .mmpt5? Només es converteix aquesta música, no tota la carpeta.
+new_music_convert	Converteix
+new_music_busy	El convertidor ja s'està executant. Mira-ho a Configuració › Convertidor.
+new_music_title#one	%1$d cançó nova sense convertir
+new_music_title#many	%1$d de cançons noves sense convertir
+new_music_title#other	%1$d cançons noves sense convertir
+new_music_converting#one	S'està convertint %1$d fitxer nou…
+new_music_converting#many	S'estan convertint %1$d de fitxers nous…
+new_music_converting#other	S'estan convertint %1$d fitxers nous…
+color_palette	Paleta
+sort_language	Idioma
+tags_language_hint	P. ex.: cat, eng, català
+playlist_edit	Edita
+playlist_change_image	Canvia la imatge
+add_songs	Afegeix cançons
+add_action	Afegeix
+delete_playlist	Suprimeix la llista
+delete_playlist_message	La llista se suprimirà; les cançons es queden a la teva biblioteca.
+sort_added	Ordre d'addició
+rename	Canvia el nom
+playlist_remove_selected	Treu (%1$d)
+state_error_title	Alguna cosa ha anat malament
+state_error_message	No s'ha pogut completar. Pots tornar enrere o tornar-ho a provar.
+state_retry	Torna-ho a provar
+state_back	Enrere
+state_offline	Sense connexió. El que necessiti internet es farà quan tornis a estar connectat.
+state_loading	Carregant
+state_songs_message	Tria la carpeta on guardes la música i Stone la mostrarà aquí.
+state_songs_action	Tria una carpeta amb música
+state_videos_message	Tria la carpeta on guardes els vídeos i apareixeran aquí.
+state_videos_action	Tria una carpeta amb vídeos
+state_search_message	Prova amb altres paraules o esborra la cerca.
+state_smart_empty_title	Encara no hi ha cançons aquí
+state_favorites_message	Toca el cor d'una cançó i apareixerà aquí.
+state_recent_message	Les cançons que escoltis apareixeran aquí.
+state_most_message	Escolta música i aquí veuràs el que sona més.
+state_lyrics_message	Les cançons amb lletra desada apareixeran aquí.
+state_picker_empty_title	No queden cançons per afegir
+state_picker_empty_message	Totes les teves cançons ja són en aquesta llista.
+state_playlist_name_required	Escriu un nom per a la llista.
+state_video_date_invalid	Fes servir AAAA, AAAA-MM o AAAA-MM-DD amb una data que existeixi.
+state_hex_invalid	Fes servir el format #RRGGBB, per exemple #C5A65C.
+state_cover_download_failed	No s'ha pogut baixar la portada. Revisa internet o tria'n una de la galeria.

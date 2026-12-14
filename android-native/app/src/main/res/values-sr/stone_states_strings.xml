@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Нешто је пошло наопако</string>
+    <string name="state_error_message">Није могло да се заврши. Можете да се вратите или покушате поново.</string>
+    <string name="state_retry">Покушај поново</string>
+    <string name="state_back">Назад</string>
+    <string name="state_offline">Нема везе. Оно што захтева интернет урадиће се када се поново повежете.</string>
+    <string name="state_loading">Учитава се</string>
+    <string name="state_songs_message">Изаберите фасциклу у којој чувате музику и Stone ће је приказати овде.</string>
+    <string name="state_songs_action">Изабери фасциклу са музиком</string>
+    <string name="state_videos_message">Изаберите фасциклу у којој чувате видео снимке и појавиће се овде.</string>
+    <string name="state_videos_action">Изабери фасциклу са видео снимцима</string>
+    <string name="state_search_message">Покушајте са другим речима или обришите претрагу.</string>
+    <string name="state_smart_empty_title">Овде још нема песама</string>
+    <string name="state_favorites_message">Додирните срце песме и појавиће се овде.</string>
+    <string name="state_recent_message">Песме које слушате појавиће се овде.</string>
+    <string name="state_most_message">Слушајте музику и овде ћете видети шта се највише пушта.</string>
+    <string name="state_lyrics_message">Песме са сачуваним текстом појавиће се овде.</string>
+    <string name="state_picker_empty_title">Нема више песама за додавање</string>
+    <string name="state_picker_empty_message">Све ваше песме су већ на овој плејлисти.</string>
+    <string name="state_playlist_name_required">Упишите назив плејлисте.</string>
+    <string name="state_video_date_invalid">Користите ГГГГ, ГГГГ-ММ или ГГГГ-ММ-ДД са датумом који постоји.</string>
+    <string name="state_hex_invalid">Користите формат #RRGGBB, на пример #C5A65C.</string>
+    <string name="state_cover_download_failed">Омот није могао да се преузме. Проверите интернет или изаберите један из галерије.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Чизе хато шуд</string>
+    <string name="state_error_message">Анҷом додан нашуд. Метавонед бозгардед ё бори дигар кӯшиш кунед.</string>
+    <string name="state_retry">Боз кӯшиш кардан</string>
+    <string name="state_back">Бозгашт</string>
+    <string name="state_offline">Пайваст нест. Он чи интернет талаб мекунад, ҳангоми пайвастшавӣ иҷро мешавад.</string>
+    <string name="state_loading">Бор шуда истодааст</string>
+    <string name="state_songs_message">Ҷузвдонеро, ки мусиқиатонро дар он нигоҳ медоред, интихоб кунед ва Stone онро дар ин ҷо нишон медиҳад.</string>
+    <string name="state_songs_action">Интихоби ҷузвдони мусиқӣ</string>
+    <string name="state_videos_message">Ҷузвдонеро, ки видеоҳоятонро дар он нигоҳ медоред, интихоб кунед ва онҳо дар ин ҷо пайдо мешаванд.</string>
+    <string name="state_videos_action">Интихоби ҷузвдони видео</string>
+    <string name="state_search_message">Калимаҳои дигарро санҷед ё ҷустуҷӯро тоза кунед.</string>
+    <string name="state_smart_empty_title">Дар ин ҷо ҳоло суруд нест</string>
+    <string name="state_favorites_message">Ба дили суруд зер кунед ва он дар ин ҷо пайдо мешавад.</string>
+    <string name="state_recent_message">Сурудҳое, ки гӯш мекунед, дар ин ҷо пайдо мешаванд.</string>
+    <string name="state_most_message">Мусиқӣ гӯш кунед ва дар ин ҷо бештар садододаҳоро мебинед.</string>
+    <string name="state_lyrics_message">Сурудҳои дорои матни захирашуда дар ин ҷо пайдо мешаванд.</string>
+    <string name="state_picker_empty_title">Суруде барои илова кардан намонд</string>
+    <string name="state_picker_empty_message">Ҳамаи сурудҳои шумо аллакай дар ин рӯйхати пахш ҳастанд.</string>
+    <string name="state_playlist_name_required">Барои рӯйхати пахш ном нависед.</string>
+    <string name="state_video_date_invalid">Бо санаи воқеӣ 2024, 2024-05 ё 2024-05-31-ро истифода баред.</string>
+    <string name="state_hex_invalid">Формати #RRGGBB-ро истифода баред, масалан #C5A65C.</string>
+    <string name="state_cover_download_failed">Муқоваро боргирӣ кардан нашуд. Интернетро санҷед ё яктоашро аз галерея интихоб кунед.</string>
+</resources>

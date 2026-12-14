@@ -1,0 +1,647 @@
+home	Pradžia
+choose_song_to_play	Pasirinkite dainą, kurią norite leisti
+open_player	Atidaryti grotuvą
+open_video	Atidaryti vaizdo įrašą
+playback_channel	Atkūrimas
+choose_folder	Pridėti aplanką
+search	Ieškoti dainų, atlikėjų, albumų…
+songs	Dainos
+folders	Aplankai
+artists	Atlikėjai
+albums	Albumai
+no_results	Dainų nerasta.
+scan_failed	Nepavyko atnaujinti bibliotekos. Ankstesnė biblioteka išsaugota; bandykite vėliau.
+scan_folder_unreadable	Nepavyksta nuskaityti %1$s. Palieskite čia, kad pasirinktumėte iš naujo; likusi biblioteka atnaujinta.
+playback_failed	Šios dainos leisti nepavyksta. Patikrinkite failą ir jo aplanko leidimą.
+playback_connect_failed	Nepavyko prisijungti prie grotuvo. Atidarykite Stone iš naujo.
+play	Leisti
+pause	Pristabdyti
+next	Kita
+previous	Ankstesnė
+back	Atgal
+shuffle	Maišyti
+repeat	Kartoti
+volume	Garsumas
+queue	Toliau
+now_playing	Dabar groja
+seek	Atkūrimo vieta
+search_toggle	Paieška
+clear_search	Išvalyti paiešką
+no_songs	Dar nėra dainų
+videos	Vaizdo įrašai
+video_count#one	%1$d vaizdo įrašas
+video_count#few	%1$d vaizdo įrašai
+video_count#many	%1$d vaizdo įrašo
+video_count#other	%1$d vaizdo įrašų
+audio_only	Tik garsas
+video_folders	Vaizdo įrašų aplankai
+video_layout_grid	Rodyti tinkleliu
+video_layout_list	Rodyti sąrašu
+playlists	Grojaraščiai
+sort	Rikiuoti
+settings	Nustatymai
+sort_title	Pavadinimas (A–Ž)
+sort_duration	Trukmė
+sort_size	Dydis
+sort_most_played	Dažniausiai klausomos
+sort_lyrics	Žodžiai
+ascending	Didėjančiai
+descending	Mažėjančiai
+song_count#one	%1$d daina
+song_count#few	%1$d dainos
+song_count#many	%1$d dainos
+song_count#other	%1$d dainų
+tap_to_play	Palieskite, kad leistumėte
+player_now	Dabar groja
+close_player	Uždaryti grotuvą
+favorite	Mėgstama
+more_options	Daugiau
+equalizer	Glodintuvas
+analyze_audio	Analizuoti garsą
+compare_original	Palyginti su originalu
+lyrics	Dainos žodžiai
+lyrics_badge	Žodžiai
+lyrics_add	Pridėti žodžius
+lyrics_edit	Redaguoti žodžius
+lyrics_paste	Įklijuoti
+save	Išsaugoti
+lyrics_placeholder	Įklijuokite dainos žodžius arba LRC turinį…
+no_lyrics	Nėra žodžių
+search_lyrics	Ieškoti žodžių
+lyrics_browser_title	Ieškoti žodžių
+lyrics_browser_copy	Kopijuoti
+lyrics_select_to_copy	Pirmiausia pažymėkite tekstą.
+go_to_current_song	Eiti į dabartinę dainą
+clear_queue	Išvalyti eilę
+clear_queue_title	Išvalyti atkūrimo eilę
+clear_queue_message	Išvalyti dabartinę atkūrimo eilę?
+hold_to_reorder	Palaikykite, kad pakeistumėte tvarką
+repeat_one	Kartoti vieną
+repeat_all	Kartoti visas
+tag_editor	Žymų rengyklė
+cover	Viršelis
+add_to_playlist	Pridėti į grojaraštį
+share	Bendrinti
+speed	Greitis
+set_ringtone	Nustatyti kaip skambėjimo toną
+sleep_timer	Miego laikmatis
+sleep_timer_active	Miego laikmatis įjungtas
+delete	Ištrinti
+manage	Tvarkyti
+delete_album	Ištrinti albumą
+select_all	Pasirinkti viską
+selected_count#one	Pasirinkta %1$d
+selected_count#few	Pasirinktos %1$d
+selected_count#many	Pasirinkta %1$d
+selected_count#other	Pasirinkta %1$d
+delete_selected_message#one	Ištrinti %1$d pasirinktą dainą?
+delete_selected_message#few	Ištrinti %1$d pasirinktas dainas?
+delete_selected_message#many	Ištrinti %1$d pasirinktos dainos?
+delete_selected_message#other	Ištrinti %1$d pasirinktų dainų?
+video_scale	Mastelis
+default_value	Numatytasis
+off	Išjungti
+minutes_later#one	Po %1$d minutės
+minutes_later#few	Po %1$d minučių
+minutes_later#many	Po %1$d minutės
+minutes_later#other	Po %1$d minučių
+finish_current_track	Užbaigti paskutinę dainą
+custom_sleep_time	Pasirinktinis laikas
+hours	val.
+minutes_short	min.
+set_sleep_timer	Nustatyti miego laikmatį
+custom	Pasirinktinis
+set_custom	Nustatyti
+artist	Atlikėjas
+album	Albumas
+genre	Žanras
+ringtone_start	Fragmento pradžia: %1$s
+ringtone_ready	Skambėjimo tonas nustatytas
+ringtone_failed	Nepavyko nustatyti skambėjimo tono
+allow_and_continue	Leisti ir tęsti
+delete_song_title	Ištrinti dainą?
+delete_song_message	Daina bus perkelta į Neseniai ištrinti. Pats failas dar netrinamas.
+cancel	Atšaukti
+eq_normal	Įprastas
+eq_bass	Žemų dažnių stiprinimas
+eq_voice	Balso stiprinimas
+eq_treble	Aukštų dažnių stiprinimas
+eq_pop	Pop
+eq_custom	Pasirinktinis
+eq_by_genre	Pagal žanrą
+eq_by_genre_hint	Pakeitus dainą pritaikomas jos žanro nustatymas (elektroninė, rokas, lotynų…). Jei žanro nėra, išlieka jūsų nustatymas.
+eq_hiphop	Hiphopas
+eq_rock	Rokas
+eq_electronic	Elektroninė
+eq_heavy_metal	Sunkusis metalas
+eq_folk	Folkas
+eq_dance	Šokių
+eq_jazz	Džiazas
+eq_classical	Klasikinė
+eq_latin	Lotynų
+favorite_songs	Mėgstamos dainos
+recently_played	Neseniai leistos
+most_played	Dažniausiai leistos
+with_lyrics	Su žodžiais
+new_playlist	Naujas grojaraštis
+playlist_name	Grojaraščio pavadinimas
+create	Sukurti
+add_to_playlist_title	Pridėti į grojaraštį
+no_playlists	Pirmiausia sukurkite grojaraštį
+recently_deleted	Neseniai ištrinti
+restore	Atkurti
+recently_deleted_hint	Atkurkite arba visam laikui ištrinkite iš įrenginio.
+trash_empty	Šiukšlinė tuščia.
+empty_trash	Ištuštinti
+delete_forever	Ištrinti visam laikui
+delete_forever_title	Ištrinti visam laikui?
+delete_forever_message#one	%1$d dainos failas bus ištrintas iš įrenginio. To atšaukti negalima.
+delete_forever_message#few	%1$d dainų failai bus ištrinti iš įrenginio. To atšaukti negalima.
+delete_forever_message#many	%1$d dainos failo bus ištrinta iš įrenginio. To atšaukti negalima.
+delete_forever_message#other	%1$d dainų failų bus ištrinta iš įrenginio. To atšaukti negalima.
+delete_forever_failed#one	Nepavyko ištrinti %1$d failo. Patikrinkite aplanko leidimą.
+delete_forever_failed#few	Nepavyko ištrinti %1$d failų. Patikrinkite aplanko leidimą.
+delete_forever_failed#many	Nepavyko ištrinti %1$d failo. Patikrinkite aplanko leidimą.
+delete_forever_failed#other	Nepavyko ištrinti %1$d failų. Patikrinkite aplanko leidimą.
+video_media	Vaizdo įrašai
+no_videos	Dar nėra vaizdo įrašų
+choose_video_folder	Pasirinkti vaizdo įrašų aplanką
+hardware_acceleration	Aparatinis spartinimas
+hardware_acceleration_intro	Prieinamumas priklauso nuo įrenginio, garso išvesties ir formato.
+accel_automatic	Automatiškai
+accel_disabled	Išjungta
+accel_decoding	Dekodavimo spartinimas
+accel_full	Visiškas spartinimas
+accel_adaptive	Didžiausias akumuliatoriaus taupymas
+accel_automatic_info	Android pasirenka suderinamą kelią.
+accel_disabled_info	Nereikalauja papildomo spartinimo.
+accel_decoding_info	Kai įmanoma, teikia pirmenybę aparatiniam dekodavimui.
+accel_full_info	Teikia pirmenybę garso offload, jei aparatinė įranga suderinama.
+accel_adaptive_info	Mažina nuolatinį darbą: atlaisvina procesorių, kai garso išvestis leidžia, ir išlaiko saugų atsarginį kelią.
+hardware_acceleration_note	Dekodavimo spartinimas nėra tas pats kaip garso offload. Android gali grįžti prie įprasto kelio.
+settings_theme	Tema
+immersive_screen	Visas ekranas
+immersive_screen_hint	Paslepia sistemos juostas visoje programoje: pradžia, biblioteka, grotuvas, vaizdo įrašai, grojaraščiai ir nustatymai. Android gali laikinai jas parodyti gestu.
+settings_language	Kalba
+settings_playback	Atkūrimo nustatymai
+video_settings	Vaizdo įrašai
+video_settings_hint	Horizontalūs vaizdo įrašai atidaromi per visą ekraną ir jį užpildo be iškraipymų. Apkarpymą galite pakeisti grotuvo valdikliuose.
+video_controls	Vaizdo įrašo valdikliai
+video_controls_hint	Pasirinkite ir surikiuokite piktogramas po peržiūra ir vaizdo grotuve.
+video_preview_empty	Vaizdo įrašo peržiūra
+video_preview_empty_hint	Pradėkite pasirinkdami vaizdo įrašą. Stone čia laikys paskutinį leistą.
+move_up	Perkelti aukštyn
+move_down	Perkelti žemyn
+video_scale_auto	Automatiškai (ZOOM horizontaliai, FIT vertikaliai)
+video_scale_fit	Pritaikyti (FIT, be apkarpymo)
+video_scale_zoom	Užpildyti (ZOOM, išlaiko proporcijas)
+video_scale_fill	Ištempti (FILL, gali iškraipyti)
+video_scale_toggle	Keisti apkarpymą
+settings_search_hint	Ieškoti nustatymuose…
+settings_no_results	Šiai paieškai nustatymų nėra.
+settings_section_library	Biblioteka
+settings_section_system	Sistema
+settings_section_appearance	Tinkinimas
+settings_section_about	Pagalba ir apie Stone
+playback_section_mode	Režimas ir kokybė
+playback_section_behavior	Veikimas
+audio_mode	Atkūrimo režimas
+system_diagnostics	Išplėstinė sistemos diagnostika
+system_diagnostics_hint	Stone būsena, atmintis, CPU, garsas, akumuliatorius ir temperatūra pagal poreikį.
+diagnostics_system_status	Sistemos būsena
+diagnostics_device	Įrenginys
+diagnostics_device_model	Modelis
+diagnostics_api_level	API lygis
+audio_diagnostics_intro	Šie duomenys nuskaitomi tik atidarius šį ekraną. Stone fone nieko nestebi.
+refresh_metrics	Atnaujinti duomenis
+device_ram_used	Naudojama įrenginio RAM
+ram_available	Laisva RAM
+process_heap	Stone atmintis
+battery_level	Akumuliatorius
+diagnostics_running	Analizuojama…
+start_diagnostics	Pradėti diagnostiką
+diagnostics_summary	Santrauka
+device_memory	Įrenginio atmintis
+diagnostics_audio	Garsas
+audio_ab_title	Garso A/B testas (tik diagnostika)
+audio_ab_hint	A išlaiko dabartinį veikimą. B praleidžia LoudnessEnhancer nekeisdamas Android ar Stone garsumo.
+audio_ab_mode_a	Režimas A: dabartinis veikimas
+audio_ab_mode_b	Režimas B: be LoudnessEnhancer
+audio_ab_mark_loud	Pažymėti stiprinimą
+audio_ab_mark_normal	Pažymėti normalizavimą
+diagnostics_energy	Energija
+diagnostics_advanced	Išplėstinė diagnostika
+diagnostic_status	Būsena
+cpu_stone	Stone CPU
+cpu_threads	Aktyvios gijos
+pss_total	Bendras PSS
+pss_native	Vietinis PSS
+pss_dalvik	Valdomas PSS
+native_heap	Vietinė krūva
+audio_route	Garso kelias
+audio_errors	Atkūrimo klaidos
+audio_latency	Delsa
+battery_temperature	Akumuliatoriaus temperatūra
+charging_state	Įkrovimas
+charging	Įkraunama
+not_charging	Neįkraunama
+thermal_status	Šiluminė būsena
+low_memory	Mažai atminties
+low_memory_threshold	Mažos atminties riba
+session_samples	Matavimai seanse
+not_available	Nepasiekiama
+stone_consumption	Stone sąnaudos
+stone_consumption_hint	Duomenys tik apie Stone procesą; tai nėra visos telefono sąnaudos.
+diagnostics_limitations	Tikroji delsa, tikslios sąnaudos mAh ir kai kurios įrenginio savybės nepasiekiamos per įprastas Android API. Jos nerodomos kaip tikri matavimai.
+export_diagnostics	Bendrinti JSON ataskaitą
+audio_mode_intro	Pasirinkite, kaip norite klausytis muzikos.
+audio_mode_battery	Akumuliatoriaus taupymas
+audio_mode_balanced	Subalansuotas
+audio_mode_hifi	Kinas
+audio_mode_battery_info	Kad akumuliatorius veiktų ilgiau, kol įjungtas, mažina CPU apkrovą ir pristabdo garso efektus.
+audio_mode_balanced_info	Pusiausvyra tarp sąnaudų, stabilumo ir kokybės.
+audio_mode_hifi_info	Teikia pirmenybę kokybei ir visiškam spartinimui, jei įrenginys leidžia.
+quick_action_activated	%1$s įjungta
+about_stone	Apie Stone
+feedback_title	Atsiliepimai ir pasiūlymai
+feedback_report_bug	Pranešti apie klaidą
+feedback_suggest_feature	Pasiūlyti funkciją
+feedback_send_opinion	Siųsti nuomonę
+feedback_category	Kategorija
+feedback_add_attachment	Pridėti ekrano kopiją
+feedback_remove_attachment	Pašalinti priedą
+feedback_include_technical	Įtraukti versiją, Android ir dabartinį ekraną (neprivaloma)
+feedback_review_before_share	Niekas nesiunčiama automatiškai. Siuntimo programą pasirenkate patys.
+feedback_share_title	Bendrinti Stone ataskaitą
+feedback_subject	Stone ataskaita
+feedback_no_share_app	Nėra programos ataskaitai bendrinti.
+feedback_type_line	Tipas: %1$s
+feedback_category_line	Kategorija: %1$s
+feedback_technical_header	Leidžiami techniniai duomenys
+feedback_app_version	Stone versija: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Ekranas: %1$s
+feedback_shake_title	Pakratykite, kad praneštumėte
+feedback_shake_hint	Atidaro formą, kai tyčia pakratote telefoną.
+feedback_lyrics	Dainų žodžiai
+feedback_ads	Reklamos
+feedback_missing_file	Failas nerastas
+feedback_unplayable	Failo nepavyksta leisti
+feedback_stops	Muzika sustoja
+feedback_slow	Programa lėta
+feedback_other	Kita
+feedback_details	Išsami informacija *
+feedback_details_hint	Papasakokite savo nuomonę, idėją ar problemą…
+feedback_attachments	Ekrano kopijos ar vaizdo įrašai (neprivaloma)
+music_reminders	Muzikos priminimai
+version_label	Versija %1$s
+rate_stone	Įvertinkite mus
+privacy_policy	Privatumo politika
+terms_service	Naudojimo sąlygos
+open_source_licenses	Atvirojo kodo licencijos
+theme_dark	Anglis
+theme_gray	Pilka
+theme_midnight	Vidurnaktis
+theme_amoled	AMOLED juoda
+theme_light	Šviesi
+play_with_others	Leisti kartu su kitomis programomis
+play_with_others_hint	Leidžia maišyti Stone garsą su kitomis programomis.
+gapless	Atkūrimas be pauzių
+gapless_hint	Sujungia dainas be tylos tarp jų ir praleidžia tylą, įrašytą kiekvieno failo pradžioje ir pabaigoje.
+crossfade	Perėjimas
+crossfade_hint	Nutildo kiekvienos dainos pabaigą, kol prasideda kita.
+notify_new_files	Pranešimai apie naujus failus
+audio_output_intro	Pažiūrėkite, kurią išvestį Android dabar naudoja. Išplėstinis pasirinkimas priklauso nuo sistemos ir prijungtų įrenginių.
+audio_output_current	Dabartinė išvestis
+audio_output_open_settings	Atidaryti sistemos garso nustatymus
+restore_defaults	Atkurti numatytuosius
+playlist_cover_title	Grojaraščio viršelis
+playlist_cover_message	Pasirinkite savo viršelį arba grįžkite prie automatinės viršelių mozaikos.
+choose_cover	Pasirinkti viršelį
+restore_automatic_cover	Atkurti automatinį
+playing	Groja
+empty_playlist	Tuščias grojaraštis
+video_metadata_description	Aprašas arba komentaras
+video_metadata_author	Autorius arba kūrėjas
+video_metadata_date	Data
+video_metadata_genre	Žanras
+video_metadata_frame	Naudoti dabartinį kadrą
+video_metadata_internal_status	.mmpt5 vaizdo įrašo pakeitimai išsaugomi Stone neperrašant failo.
+video_metadata_saved_native	Metaduomenys įrašyti į failą ir išsaugoti Stone.
+video_metadata_saved_internal	Metaduomenys išsaugoti Stone; originalus failas nepakeistas.
+video_metadata_native_failed	Nepavyko pakeisti failo. Pakeitimai išsaugoti Stone.
+video_metadata_keywords	Žymos (raktažodžiai)
+video_metadata_keywords_hint	koncertas, gyvai, 2024
+video_metadata_date_hint	2024 arba 2024-05-31
+video_metadata_remove_cover	Pašalinti miniatiūrą
+video_metadata_image_failed	Nepavyko išsaugoti vaizdo
+video_metadata_save_failed	Nepavyko išsaugoti metaduomenų
+device_scan	Nuskaityti visą įrenginį
+device_scan_subtitle	Ieško jūsų .mmpt2 ir .mmpt5 failų Android rodyklėje. Jei jie nepasirodo, pasirinkite jų aplanką.
+device_scan_hint	Stone naudoja Android medijos rodyklę: ji greita ir neatidaro kiekvieno failo. Rankiniu būdu pasirinkti aplankai toliau veikia.
+auto_rescan	Automatinis nuskaitymas
+auto_rescan_subtitle	Atnaujina biblioteką atidarius Stone (ne dažniau kaip kas 15 minučių).
+device_scan_granted	Prieiga suteikta: nuskaitomas visas įrenginys.
+device_scan_missing	Trūksta muzikos ir vaizdo leidimo.
+device_scan_grant	Suteikti prieigą
+device_scan_open_settings	Atidaryti programos nustatymus
+tags_saved_in_file	Žymos išsaugotos originaliame faile.
+tags_format_unsupported	Žymas galima redaguoti tik .mmpt2 failuose. Pirmiausia konvertuokite šį failą.
+audio_mode_sleepy	Miegas
+audio_mode_sleepy_info	Klausytis lovoje be trukdžių: didžiausias garsumas lieka 10 %, o žemiausi lygiai skamba švelniai. Taupo akumuliatorių.
+audio_mode_sports	Sportas
+audio_mode_sports_info	Susikaupimui judant: gera kokybė ir stabilus atkūrimas. Paruošta triukšmo slopinimui.
+anc_coming_soon	Triukšmo slopinimas atsiras su laidinėmis ausinėmis. Dar nepasiekiama.
+anc	Triukšmo slopinimas (ANC)
+folder_count#one	%1$d aplankas
+folder_count#few	%1$d aplankai
+folder_count#many	%1$d aplanko
+folder_count#other	%1$d aplankų
+video_rotate	Pasukti ekraną
+video_rewind_10	Atgal 10 s
+video_forward_10	Pirmyn 10 s
+video_mute	Nutildyti
+play_mode	Atkūrimo režimas
+information	Informacija
+video_scale_short_auto	Auto
+video_scale_short_fit	Originalas
+video_scale_short_zoom	Užpildyti
+video_scale_short_fill	Ištempti
+repeat_off	Kartojimas išjungtas
+hold_speed_banner	Atkūrimo greitis
+selection_add_to	Pridėti į
+selection_play_next	Leisti kitą
+selection_no_playlists	Dar neturite grojaraščių. Sukurkite jį skirtuke Grojaraščiai.
+close	Uždaryti
+tags_edit_title	Redaguoti žymas
+video_edit_title	Redaguoti vaizdo įrašo duomenis
+tags_suggestion	Siūlomi dainos duomenys
+tags_suggestion_name	Pavadinimas: %1$s
+tags_suggestion_artist	Atlikėjas: %1$s
+tags_replace	Pakeisti
+tags_name	Pavadinimas
+tags_artist_hint	Įveskite atlikėjo vardą
+tags_change	Keisti
+tags_path	Failo kelias
+tags_duration	Trukmė
+tags_size	Dydis
+video_more_details	Daugiau informacijos
+color_gold	Auksinė
+color_blue	Mėlyna
+color_white	Balta
+color_coffee	Kavos
+color_green	Žalia
+color_red	Raudona
+color_purple	Violetinė
+color_pink	Rožinė
+color_soft	Švelniai pilka
+color_accent	Kaip akcentas
+theme_coffee	Kava
+theme_golden	Tamsiai auksinė
+custom_intro	Keiskite Stone spalvas, dydžius, vaizdus ir pavadinimą. Pakeitimus matote iš karto.
+custom_accent	Akcento spalva (linijos, pasirinkimas, aktyvios piktogramos)
+custom_text_color	Teksto spalva
+custom_icon_color	Piktogramų spalva
+custom_font_size	Šrifto dydis
+custom_icon_size	Piktogramų dydis
+custom_background	Fono vaizdas
+custom_avatar	Savas vaizdas (tik Stone)
+custom_pick_image	Pasirinkti iš galerijos
+custom_remove_image	Pašalinti
+custom_app_name	Programos pavadinimas
+custom_app_name_hint	Rodomas Stone ir nuorodoje.
+custom_shortcut	Sukurti nuorodą su šiuo pavadinimu ir vaizdu
+custom_shortcut_hint	Android neleidžia programai pakeisti savo piktogramos ar pavadinimo programų sąraše; nuoroda atsiranda pagrindiniame ekrane su jūsų pasirinktu vaizdu ir pavadinimu.
+custom_shortcut_unsupported	Jūsų paleidimo priemonė nepalaiko prisegtų nuorodų.
+custom_reset	Atstatyti tinkinimą
+audio_mode_custom	Pasirinktinis
+audio_mode_custom_info	Jūsų didžiausias garsumas ir stiprinimas (Nustatymai › Garso lygiai).
+audio_levels_title	Garso lygiai
+audio_levels_intro	Pritaikykite didžiausią garsumą ir stiprinimą kiekvienam režimui. Stiprinimas nutildo arba sustiprina garsą virš Android garsumo.
+audio_levels_battery	Akumuliatoriaus taupymas visada naudoja 100 % Android, be efektų.
+audio_levels_reset	Atkurti lygius
+layout_compact_action	Rodyti kaip glaustą sąrašą
+theme_ocean	Vandenynas
+theme_forest	Miškas
+theme_wine	Vynas
+theme_violet	Žibuoklė
+theme_slate	Skalūnas
+api_copied	Nukopijuota
+api_confirm_title	Agentas nori atlikti pakeitimą
+api_confirm_allow	Leisti
+api_confirm_deny	Atmesti
+color_orange	Oranžinė
+color_teal	Žalsvai mėlyna
+color_custom	Mano
+custom_hue	Atspalvis
+custom_saturation	Sodrumas
+custom_brightness	Ryškumas
+custom_color_hint	Pastumkite slankiklius arba įveskite spalvą, pavyzdžiui, #3FA7FF.
+custom_launcher_icon	Talismanas ir pagrindinio ekrano piktograma
+custom_launcher_icon_hint	Pasirinktas talismanas rodomas Stone ir kaip pagrindinio ekrano piktograma. Kai kurioms paleidimo priemonėms atsinaujinti reikia kelių sekundžių.
+sleep_timer_remaining	Liko %1$s · iki %2$s
+sleep_add_minutes	+%1$d min.
+sleep_fade_out	Palaipsniui nutildyti pabaigoje
+sleep_fade_out_hint	Garsas lėtai nutyla per paskutinę pusę minutės.
+sleep_end_of_track	Šios dainos pabaigoje
+crossfade_seconds	%1$d s
+mascot_penguin	Pingvinas
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Ūdra
+feedback_header_hint	Papasakokite savo pasiūlymą, idėją ar problemą ir padėkite mums patobulinti programą.
+feedback_send_report	Siųsti ataskaitą
+feedback_send_suggestion	Siųsti pasiūlymą
+onboarding_choose_language	Pasirinkite kalbą
+onboarding_start	Pradėti
+onboarding_permission_title	Kad galėtumėte leisti savo muziką ir vaizdo įrašus
+onboarding_permission_hint	Leiskite Stone pasiekti muziką ir vaizdo įrašus šiame telefone. Paieška prasideda vos leidus, kad įėjus viskas būtų paruošta.
+lyrics_auto_title	Rasti automatiškai
+lyrics_auto_searching	Ieškoma lrclib.net…
+lyrics_auto_none	Šios dainos nerasta. Bandykite internete.
+lyrics_auto_offline	Nėra ryšio su lrclib.net. Bandykite internete.
+lyrics_auto_web	Ieškoti internete
+lyrics_auto_synced	Sinchronizuota
+lyrics_auto_plain	Tekstas
+lyrics_auto_match	Atitiktis: %1$d %%
+lyrics_browser_select_hint	Paspauskite Kopijuoti: Stone randa žodžius ir perkelia juos į rengyklę. Jei neranda, pažymėkite juos puslapyje.
+custom_background_wallpaper	Fonas
+custom_background_focus	Fokusas
+custom_background_opacity	Nepermatomumas: %1$d %%
+custom_background_hint	Kuo didesnis nepermatomumas, tuo geriau matyti nuotrauka, bet sunkiau skaityti tekstą. Fokusas paryškina centrą ir patamsina kraštus.
+lyrics_browser_failed	Puslapis neįkeltas. Patikrinkite ryšį arba pasirinkite kitą šaltinį aukščiau.
+new_files_split	Dainos: %1$d · Vaizdo įrašai: %2$d
+notify_new_files_hint	Praneša, kai nuskaitymas randa naujų dainų ar vaizdo įrašų.
+new_files_title#one	%1$d naujas failas Stone
+new_files_title#few	%1$d nauji failai Stone
+new_files_title#many	%1$d naujo failo Stone
+new_files_title#other	%1$d naujų failų Stone
+play_mode_all	Kartoti visas
+play_mode_one	Kartoti vieną dainą
+play_mode_shuffle	Leisti visas atsitiktine tvarka
+playlist_no_songs_yet	Dar nėra dainų
+artwork_shape	Viršelio forma
+artwork_round	Apvali forma
+artwork_square	Kvadratinė forma
+artwork_fullscreen	Visas ekranas
+artwork_fullscreen_hint	Viršelis užpildo visą grotuvą už valdiklių
+genres	Žanrai
+genre_unknown	Be žanro
+genre_count#one	%1$d žanras
+genre_count#few	%1$d žanrai
+genre_count#many	%1$d žanro
+genre_count#other	%1$d žanrų
+custom_font_style	Šrifto stilius
+custom_font_roman	Įprastas
+custom_font_italic	Kursyvas
+widget_idle	Palieskite, kad atidarytumėte Stone
+widget_description	Valdykite muziką iš pagrindinio ekrano
+recommendations_title	Rekomenduojama jums
+recommendations_empty	Pridėkite daugiau muzikos rekomendacijoms.
+lyrics_follow	Sekti dainą
+lyrics_file_saved	Žodžiai išsaugoti ir faile: jie keliauja kartu su daina, kai ją siunčiate.
+lyrics_file_failed	Žodžiai išsaugoti Stone, bet ne faile: %1$s
+lyrics_file_unsupported	Žodžiai išsaugoti Stone. Tik .mmpt2 failai gali laikyti žodžius savyje.
+settings_section_audio	Garsas
+settings_section_video	Vaizdo įrašai
+settings_section_notifications	Pranešimai
+personalization_title	Tema ir tinkinimas
+notify_songs	Naujos dainos
+notify_videos	Nauji vaizdo įrašai
+notify_when	Kada pranešti
+notify_instant	Iš karto
+notify_scheduled	Suplanuotoje dienos santraukoje
+notify_time	Santraukos laikas
+reminder_time	Priminimo laikas
+music_reminders_hint	Kasdienis kvietimas klausytis muzikos jūsų pasirinktu laiku.
+reminder_title	Laikas jūsų muzikai
+reminder_text	Palieskite, kad atidarytumėte Stone ir tęstumėte klausymąsi.
+notify_inexact	Taupydamas akumuliatorių Android gali parodyti suplanuotus pranešimus keliomis minutėmis anksčiau arba vėliau.
+settings_output_and_alerts	Garso išvestis
+audio_levels_pick	Pasirinkite režimą ir pritaikykite garsą.
+audio_levels_sleepy_hint	Švelnus garsas
+audio_levels_balanced_hint	Kasdienai
+audio_levels_hifi_hint	Daugiau galios
+audio_levels_custom_hint	Pagal jūsų skonį
+audio_levels_active	Aktyvus
+audio_levels_independent	Atskiri šio režimo nustatymai
+audio_levels_max	Didžiausias garsumas
+audio_levels_gain	Stiprinimas
+audio_levels_saved	Pakeitimai išsaugomi tik šiame režime.
+tags_auto_title	Užpildyti automatiškai
+tags_auto_searching	Ieškoma dainos…
+tags_auto_none	Šios dainos nerasta.
+tags_auto_offline	Nėra ryšio su katalogu. Patikrinkite internetą.
+video_unlock	Atrakinti
+video_lock	Užrakinti ekraną
+video_size	Dydis
+video_background_play	Atkūrimas fone
+video_night_mode	Naktinis režimas
+video_brightness	Ryškumas
+video_volume	Garsumas
+video_properties	Ypatybės
+video_duration	Trukmė
+video_resolution	Raiška
+video_file_size	Failo dydis
+video_modified	Pakeista
+crash_last_title	Paskutinis netikėtas uždarymas
+crash_last_hint	Nukopijuokite arba bendrinkite, kad galėtume tai pataisyti. Išsaugota tik šiame telefone.
+crash_copy	Kopijuoti
+hub_link_permission	Ryšys su Gateway Hub
+act_permission	Komandos tarp šeimos programų
+quick_tools	Greiti įrankiai
+mode_on	Įj.
+mode_off	Išj.
+look_tab_appearance	Išvaizda
+look_tab_player	Grotuvas
+look_tab_identity	Tapatybė
+artwork_spin	Sukti atkūrimo metu
+look_preview	Peržiūra
+look_preview_song	Dainos pavyzdys
+genre_sort_name	Pavadinimas (A–Ž)
+genre_sort_name_reverse	Pavadinimas (Ž–A)
+genre_sort_most	Pirmiausia su daugiau dainų
+genre_sort_least	Pirmiausia su mažiau dainų
+hub_ipc_title	IPC ryšys su Gateway Hub
+hub_ipc_intro	Stone neatidaro prievadų ir neturi viešo adreso: jos įrankiai pasiekiami tik Arka (Gateway Hub) per vietinį Android IPC. Arka sprendžia, ką naudoti balsu, pokalbyje ar per savo išorinį tiltą.
+hub_ipc_on	Arka gali naudoti Stone įrankius
+hub_ipc_off	Niekas už Stone ribų negali naudoti jos įrankių
+hub_ipc_secure	Parašas patikrintas · autentifikuotas IPC kanalas
+hub_ipc_secure_hint	Tik oficialus Arka paketas su jūsų parašu. Kiekviena užklausa pasirašyta (HMAC-SHA256 kiekvienam seansui). 0 atvirų prievadų.
+hub_ipc_go	Eiti į Hub
+hub_ipc_activity	Naujausia veikla
+hub_ipc_none	Arka dar nieko nekvietė.
+hub_ipc_denied	atmesta
+hub_ipc_no_arka	Įdiekite Arka (Gateway Hub), kad prijungtumėte Stone.
+hub_ipc_status_on	Prijungta per IPC
+hub_ipc_status_off	Išjungta
+motor_folder	Paskirties aplankas
+conv_menu	Keitiklis
+conv_hint	Konvertuokite muziką į .mmpt2 ir vaizdo įrašus į .mmpt5 – Stone nuosavus formatus: ji leidžia tik juos. Pasirinkite šaltinio ir paskirties aplankus; originalai lieka nepakeisti.
+conv_formats	Priima MP3, M4A, AAC, FLAC, OGG ir WAV (į .mmpt2) bei vaizdo įrašus MP4, MOV, M4V ir 3GP (į .mmpt5, su nuosavu vaizdo kodeku; kiekvienas vaizdo įrašas užtrunka kelias minutes).
+conv_source	Šaltinio aplankas
+conv_destination	Paskirties aplankas
+conv_no_folder	Nepasirinkta
+conv_pick	Pasirinkti aplanką
+conv_change	Keisti
+conv_start	Pradėti konvertavimą
+conv_stop	Sustabdyti
+conv_slow	Konvertuoti lėtai
+conv_slow_hint	Po vieną dainą, su pertraukomis: telefonas neįkaista, o kitos programos veikia sklandžiai. Užtrunka ilgiau.
+conv_same_folder	Šaltinis ir paskirtis negali būti tas pats aplankas.
+conv_progress	Konvertuojama %1$d iš %2$d: %3$s
+conv_done	Baigta: konvertuota %1$d, jau yra %2$d, su klaida %3$d.
+conv_completed#one	%1$d jau konvertuota daina gavo originalo viršelį ir žymas.
+conv_completed#few	%1$d jau konvertuotos dainos gavo originalo viršelį ir žymas.
+conv_completed#many	%1$d jau konvertuotos dainos gavo originalo viršelį ir žymas.
+conv_completed#other	%1$d jau konvertuotų dainų gavo originalo viršelį ir žymas.
+conv_stopped	Sustabdyta: konvertuota %1$d, jau yra %2$d, su klaida %3$d. Likusią dalį galite tęsti.
+conv_empty	Šaltinio aplanke nėra palaikomo formato garso ar vaizdo įrašų.
+conv_no_engine	Stone variklis šiame telefone nepasiekiamas.
+conv_no_access	Stone negali skaityti šaltinio aplanko arba rašyti į paskirties aplanką.
+new_music_channel	Nauja muzika konvertuoti
+new_music_text	Konvertuoti į .mmpt2 / .mmpt5? Konvertuojama tik ši muzika, ne visas aplankas.
+new_music_convert	Konvertuoti
+new_music_busy	Keitiklis jau veikia. Žr. Nustatymai › Keitiklis.
+new_music_title#one	%1$d nauja nekonvertuota daina
+new_music_title#few	%1$d naujos nekonvertuotos dainos
+new_music_title#many	%1$d naujos nekonvertuotos dainos
+new_music_title#other	%1$d naujų nekonvertuotų dainų
+new_music_converting#one	Konvertuojamas %1$d naujas failas…
+new_music_converting#few	Konvertuojami %1$d nauji failai…
+new_music_converting#many	Konvertuojama %1$d naujo failo…
+new_music_converting#other	Konvertuojama %1$d naujų failų…
+color_palette	Paletė
+sort_language	Kalba
+tags_language_hint	Pvz.: lit, eng, lietuvių
+playlist_edit	Redaguoti
+playlist_change_image	Keisti vaizdą
+add_songs	Pridėti dainų
+add_action	Pridėti
+delete_playlist	Ištrinti grojaraštį
+delete_playlist_message	Grojaraštis bus ištrintas; dainos liks jūsų bibliotekoje.
+sort_added	Pridėjimo tvarka
+rename	Pervadinti
+playlist_remove_selected	Pašalinti (%1$d)
+state_error_title	Kažkas nepavyko
+state_error_message	Nepavyko užbaigti. Galite grįžti arba bandyti dar kartą.
+state_retry	Bandyti dar kartą
+state_back	Atgal
+state_offline	Nėra ryšio. Tai, kam reikia interneto, bus atlikta, kai vėl prisijungsite.
+state_loading	Įkeliama
+state_songs_message	Pasirinkite aplanką, kuriame laikote muziką, ir Stone ją parodys čia.
+state_songs_action	Pasirinkti aplanką su muzika
+state_videos_message	Pasirinkite aplanką, kuriame laikote vaizdo įrašus, ir jie atsiras čia.
+state_videos_action	Pasirinkti aplanką su vaizdo įrašais
+state_search_message	Pabandykite kitus žodžius arba išvalykite paiešką.
+state_smart_empty_title	Čia dar nėra dainų
+state_favorites_message	Palieskite dainos širdelę ir ji atsiras čia.
+state_recent_message	Dainos, kurių klausotės, atsiras čia.
+state_most_message	Klausykitės muzikos ir čia matysite, kas skamba dažniausiai.
+state_lyrics_message	Dainos su išsaugotais žodžiais atsiras čia.
+state_picker_empty_title	Nebeliko dainų, kurias būtų galima pridėti
+state_picker_empty_message	Visos jūsų dainos jau yra šiame grojaraštyje.
+state_playlist_name_required	Įrašykite grojaraščio pavadinimą.
+state_video_date_invalid	Naudokite 2024, 2024-05 arba 2024-05-31 su egzistuojančia data.
+state_hex_invalid	Naudokite formatą #RRGGBB, pavyzdžiui, #C5A65C.
+state_cover_download_failed	Nepavyko atsisiųsti viršelio. Patikrinkite internetą arba pasirinkite vieną iš galerijos.

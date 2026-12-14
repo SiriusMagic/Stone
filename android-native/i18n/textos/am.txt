@@ -1,0 +1,621 @@
+home	መነሻ
+choose_song_to_play	የሚጫወት ዘፈን ይምረጡ
+open_player	ማጫወቻውን ክፈት
+open_video	ቪዲዮውን ክፈት
+playback_channel	ማጫወት
+choose_folder	አቃፊ አክል
+search	ዘፈኖችን፣ አርቲስቶችን፣ አልበሞችን ይፈልጉ…
+songs	ዘፈኖች
+folders	አቃፊዎች
+artists	አርቲስቶች
+albums	አልበሞች
+no_results	ምንም ዘፈን አልተገኘም።
+scan_failed	ቤተ-መዘክሩን ማዘመን አልተቻለም። የቀድሞው ቤተ-መዘክር ተቀምጧል፤ ቆይተው እንደገና ይሞክሩ።
+scan_folder_unreadable	%1$s ሊነበብ አልቻለም። እንደገና ለመምረጥ እዚህ ይንኩ፤ የተቀረው ቤተ-መዘክር ተዘምኗል።
+playback_failed	ይህን ዘፈን ማጫወት አይቻልም። ፋይሉን እና የአቃፊውን ፈቃድ ያረጋግጡ።
+playback_connect_failed	ከማጫወቻው ጋር መገናኘት አልተቻለም። Stoneን እንደገና ይክፈቱ።
+play	አጫውት
+pause	ለአፍታ አቁም
+next	ቀጣይ
+previous	ቀዳሚ
+back	ተመለስ
+shuffle	በዘፈቀደ
+repeat	ድገም
+volume	የድምፅ መጠን
+queue	ወረፋ
+now_playing	አሁን እየተጫወተ ያለ
+seek	የማጫወት ቦታ
+search_toggle	ፈልግ
+clear_search	ፍለጋን አጽዳ
+no_songs	እስካሁን ዘፈኖች የሉም
+videos	ቪዲዮዎች
+video_count#one	%1$d ቪዲዮ
+video_count#other	%1$d ቪዲዮዎች
+audio_only	ድምፅ ብቻ
+video_folders	የቪዲዮ አቃፊዎች
+video_layout_grid	በፍርግርግ አሳይ
+video_layout_list	በዝርዝር አሳይ
+playlists	የዘፈን ዝርዝሮች
+sort	ደርድር
+settings	ቅንብሮች
+sort_title	ርዕስ (A–Z)
+sort_duration	ርዝመት
+sort_size	መጠን
+sort_most_played	በብዛት የተደመጡ
+sort_lyrics	የዘፈን ግጥሞች
+ascending	ወደ ላይ
+descending	ወደ ታች
+song_count#one	%1$d ዘፈን
+song_count#other	%1$d ዘፈኖች
+tap_to_play	ለማጫወት ይንኩ
+player_now	አሁን እየተጫወተ ያለ
+close_player	ማጫወቻውን ዝጋ
+favorite	ተወዳጅ
+more_options	ተጨማሪ እርምጃዎች
+equalizer	ኢኳላይዘር
+analyze_audio	ድምፁን ተንትን
+compare_original	ከመጀመሪያው ጋር አወዳድር
+lyrics	የዘፈን ግጥም
+lyrics_badge	ግጥም
+lyrics_add	ግጥም አክል
+lyrics_edit	ግጥም አርትዕ
+lyrics_paste	ለጥፍ
+save	አስቀምጥ
+lyrics_placeholder	የዘፈኑን ግጥም ወይም የLRC ይዘት ይለጥፉ…
+no_lyrics	ግጥም የለም
+search_lyrics	ግጥም ፈልግ
+lyrics_browser_title	ግጥም ፈልግ
+lyrics_browser_copy	ቅዳ
+lyrics_select_to_copy	መጀመሪያ ጽሑፉን ይምረጡ።
+go_to_current_song	ወደ አሁኑ ዘፈን ሂድ
+clear_queue	ወረፋውን አጽዳ
+clear_queue_title	የማጫወቻ ወረፋውን አጽዳ
+clear_queue_message	የአሁኑ የማጫወቻ ወረፋ ይጽዳ?
+hold_to_reorder	ቅደም ተከተል ለመቀየር ተጭነው ይያዙ
+repeat_one	አንዱን ድገም
+repeat_all	ሁሉንም ድገም
+tag_editor	የመለያ አርታዒ
+cover	ሽፋን
+add_to_playlist	ወደ ዝርዝር አክል
+share	አጋራ
+speed	ፍጥነት
+set_ringtone	እንደ የስልክ ጥሪ ድምፅ አዘጋጅ
+sleep_timer	የእንቅልፍ ሰዓት ቆጣሪ
+sleep_timer_active	የእንቅልፍ ሰዓት ቆጣሪ በርቷል
+delete	ሰርዝ
+manage	አስተዳድር
+delete_album	አልበሙን ሰርዝ
+select_all	ሁሉንም ምረጥ
+selected_count#one	%1$d ተመርጧል
+selected_count#other	%1$d ተመርጠዋል
+delete_selected_message#one	የተመረጠው %1$d ዘፈን ይሰረዝ?
+delete_selected_message#other	የተመረጡት %1$d ዘፈኖች ይሰረዙ?
+video_scale	ልኬት
+default_value	ነባሪ
+off	ጠፍቷል
+minutes_later#one	ከ%1$d ደቂቃ በኋላ
+minutes_later#other	ከ%1$d ደቂቃዎች በኋላ
+finish_current_track	የመጨረሻውን ትራክ ጨርስ
+custom_sleep_time	ሌላ ጊዜ
+hours	ሰ
+minutes_short	ደቂ
+set_sleep_timer	የእንቅልፍ ሰዓት ቆጣሪ አዘጋጅ
+custom	ብጁ
+set_custom	አዘጋጅ
+artist	አርቲስት
+album	አልበም
+genre	ዘውግ
+ringtone_start	የቁርጥራጩ መጀመሪያ፦ %1$s
+ringtone_ready	የስልክ ጥሪ ድምፅ ተዘጋጅቷል
+ringtone_failed	የስልክ ጥሪ ድምፅ ማዘጋጀት አልተቻለም
+allow_and_continue	ፍቀድ እና ቀጥል
+delete_song_title	ዘፈኑ ይሰረዝ?
+delete_song_message	ዘፈኑ ወደ «በቅርቡ የተሰረዙ» ይዛወራል። ፋይሉ ራሱ ገና አይሰረዝም።
+cancel	ይቅር
+eq_normal	መደበኛ
+eq_bass	ባስ ጨምር
+eq_voice	ድምፅ ጨምር
+eq_treble	ከፍተኛ ድግግሞሽ ጨምር
+eq_pop	ፖፕ
+eq_custom	ብጁ
+eq_by_genre	በዘውግ
+eq_by_genre_hint	ዘፈኑ ሲቀየር የዘውጉ ቅንብር ይተገበራል (ኤሌክትሮኒክ፣ ሮክ፣ ላቲን…)። ዘውግ ከሌለው የእርስዎ ቅንብር ይቀራል።
+eq_hiphop	ሂፕ-ሆፕ
+eq_rock	ሮክ
+eq_electronic	ኤሌክትሮኒክ
+eq_heavy_metal	ሄቪ ሜታል
+eq_folk	ባህላዊ
+eq_dance	ዳንስ
+eq_jazz	ጃዝ
+eq_classical	ክላሲካል
+eq_latin	ላቲን
+favorite_songs	ተወዳጅ ዘፈኖች
+recently_played	በቅርቡ የተደመጡ
+most_played	በብዛት የተደመጡ
+with_lyrics	ግጥም ያላቸው
+new_playlist	አዲስ ዝርዝር
+playlist_name	የዝርዝሩ ስም
+create	ፍጠር
+add_to_playlist_title	ወደ ዝርዝር አክል
+no_playlists	መጀመሪያ ዝርዝር ይፍጠሩ
+recently_deleted	በቅርቡ የተሰረዙ
+restore	መልስ
+recently_deleted_hint	ይመልሱ ወይም ከመሣሪያው በቋሚነት ይሰርዙ።
+trash_empty	መጣያው ባዶ ነው።
+empty_trash	አጽዳ
+delete_forever	በቋሚነት ሰርዝ
+delete_forever_title	በቋሚነት ይሰረዝ?
+delete_forever_message#one	የ%1$d ዘፈን ፋይል ከመሣሪያው ይሰረዛል። ይህ ሊቀለበስ አይችልም።
+delete_forever_message#other	የ%1$d ዘፈኖች ፋይሎች ከመሣሪያው ይሰረዛሉ። ይህ ሊቀለበስ አይችልም።
+delete_forever_failed#one	%1$d ፋይል መሰረዝ አልተቻለም። የአቃፊውን ፈቃድ ያረጋግጡ።
+delete_forever_failed#other	%1$d ፋይሎችን መሰረዝ አልተቻለም። የአቃፊውን ፈቃድ ያረጋግጡ።
+video_media	ቪዲዮዎች
+no_videos	እስካሁን ቪዲዮዎች የሉም
+choose_video_folder	የቪዲዮ አቃፊ ይምረጡ
+hardware_acceleration	የሃርድዌር ማፋጠን
+hardware_acceleration_intro	መገኘቱ በመሣሪያው፣ በድምፅ ውፅዓት እና በቅርጸቱ ይወሰናል።
+accel_automatic	ራስ-ሰር
+accel_disabled	ተሰናክሏል
+accel_decoding	መፍታትን አፋጥን
+accel_full	ሙሉ ማፋጠን
+accel_adaptive	ከፍተኛ የባትሪ ቁጠባ
+accel_automatic_info	Android ተስማሚውን መንገድ ይመርጣል።
+accel_disabled_info	ተጨማሪ ማፋጠን አይጠየቅም።
+accel_decoding_info	ሲቻል የሃርድዌር መፍታትን ይመርጣል።
+accel_full_info	ሃርድዌሩ ከደገፈ የድምፅ offloadን ይመርጣል።
+accel_adaptive_info	ቀጣይ ሥራን ይቀንሳል፦ የድምፅ ውፅዓቱ ሲፈቅድ ፕሮሰሰሩን ነፃ ያደርጋል እና ደህንነቱ የተጠበቀ የመጠባበቂያ መንገድ ይይዛል።
+hardware_acceleration_note	መፍታትን ማፋጠን ከድምፅ offload ጋር አንድ አይደለም። Android ወደ መደበኛው መንገድ ሊመለስ ይችላል።
+settings_theme	ገጽታ
+immersive_screen	ሙሉ ማያ ገጽ
+immersive_screen_hint	በመላው መተግበሪያ የስርዓት አሞሌዎችን ይደብቃል፦ መነሻ፣ ቤተ-መዘክር፣ ማጫወቻ፣ ቪዲዮዎች፣ ዝርዝሮች እና ቅንብሮች። Android በምልክት ለጊዜው ሊያሳያቸው ይችላል።
+settings_language	ቋንቋ
+settings_playback	የማጫወት ቅንብሮች
+video_settings	ቪዲዮ
+video_settings_hint	አግድም ቪዲዮዎች በሙሉ ማያ ገጽ ይከፈታሉ እና ሳይዛቡ ይሞሉታል። መቁረጡን በማጫወቻው መቆጣጠሪያዎች መቀየር ይችላሉ።
+video_controls	የቪዲዮ መቆጣጠሪያዎች
+video_controls_hint	በቅድመ-እይታው እና በቪዲዮ ማጫወቻው ስር ያሉትን አዶዎች ይምረጡ እና ያደራጁ።
+video_preview_empty	የቪዲዮ ቅድመ-እይታ
+video_preview_empty_hint	መጀመሪያ ቪዲዮ ይምረጡ። Stone የመጨረሻውን የተጫወተውን እዚህ ያስቀምጣል።
+move_up	ወደ ላይ አንቀሳቅስ
+move_down	ወደ ታች አንቀሳቅስ
+video_scale_auto	ራስ-ሰር (አግድም ሲሆን ZOOM፣ ቁመታዊ ሲሆን FIT)
+video_scale_fit	አስማማ (FIT፣ ሳይቆረጥ)
+video_scale_zoom	ሙላ (ZOOM፣ ምጣኔውን ይጠብቃል)
+video_scale_fill	ዘርጋ (FILL፣ ሊያዛባ ይችላል)
+video_scale_toggle	መቁረጡን ቀይር
+settings_search_hint	ቅንብሮችን ፈልግ…
+settings_no_results	ለዚህ ፍለጋ ምንም ቅንብር የለም።
+settings_section_library	ቤተ-መዘክር
+settings_section_system	ስርዓት
+settings_section_appearance	ግላዊ ማድረግ
+settings_section_about	እገዛ እና ስለ Stone
+playback_section_mode	ሁነታ እና ጥራት
+playback_section_behavior	ባህሪ
+audio_mode	የማጫወት ሁነታ
+system_diagnostics	የላቀ የስርዓት ምርመራ
+system_diagnostics_hint	የStone ሁኔታ፣ ማህደረ ትውስታ፣ CPU፣ ድምፅ፣ ባትሪ እና ሙቀት — ሲያስፈልግ።
+diagnostics_system_status	የስርዓት ሁኔታ
+diagnostics_device	መሣሪያ
+diagnostics_device_model	ሞዴል
+diagnostics_api_level	የAPI ደረጃ
+audio_diagnostics_intro	ይህ መረጃ የሚነበበው ይህን ማያ ገጽ ሲከፍቱ ብቻ ነው። Stone በጀርባ ምንም አይከታተልም።
+refresh_metrics	መረጃውን አድስ
+device_ram_used	በመሣሪያው ጥቅም ላይ የዋለ RAM
+ram_available	የሚገኝ RAM
+process_heap	የStone ማህደረ ትውስታ
+battery_level	ባትሪ
+diagnostics_running	እየተተነተነ ነው…
+start_diagnostics	ምርመራ ጀምር
+diagnostics_summary	ማጠቃለያ
+device_memory	የመሣሪያ ማህደረ ትውስታ
+diagnostics_audio	ድምፅ
+audio_ab_title	የድምፅ A/B ሙከራ (ለምርመራ ብቻ)
+audio_ab_hint	A የአሁኑን ባህሪ ይጠብቃል። B የAndroidን ወይም የStoneን የድምፅ መጠን ሳይቀይር LoudnessEnhancerን ያልፋል።
+audio_ab_mode_a	ሁነታ A፦ የአሁኑ ባህሪ
+audio_ab_mode_b	ሁነታ B፦ ያለ LoudnessEnhancer
+audio_ab_mark_loud	ጭማሪን ምልክት አድርግ
+audio_ab_mark_normal	እኩልነትን ምልክት አድርግ
+diagnostics_energy	ኃይል
+diagnostics_advanced	የላቀ ምርመራ
+diagnostic_status	ሁኔታ
+cpu_stone	የStone CPU
+cpu_threads	ንቁ ክሮች
+pss_total	ጠቅላላ PSS
+pss_native	ቤተኛ PSS
+pss_dalvik	የሚተዳደር PSS
+native_heap	ቤተኛ heap
+audio_route	የድምፅ መንገድ
+audio_errors	የማጫወት ስህተቶች
+audio_latency	መዘግየት
+battery_temperature	የባትሪ ሙቀት
+charging_state	ኃይል መሙላት
+charging	ኃይል እየሞላ ነው
+not_charging	ኃይል እየሞላ አይደለም
+thermal_status	የሙቀት ሁኔታ
+low_memory	ማህደረ ትውስታ ዝቅተኛ ነው
+low_memory_threshold	የዝቅተኛ ማህደረ ትውስታ ገደብ
+session_samples	በክፍለ-ጊዜው ውስጥ ያሉ ናሙናዎች
+not_available	አይገኝም
+stone_consumption	የStone ፍጆታ
+stone_consumption_hint	የStone ሂደት መረጃ ብቻ፤ የስልኩ አጠቃላይ ፍጆታ አይደለም።
+diagnostics_limitations	ትክክለኛ መዘግየት፣ በmAh ትክክለኛ ፍጆታ እና አንዳንድ የመሣሪያ ባህሪያት በህዝባዊ የAndroid API-ዎች አይገኙም። እንደ ትክክለኛ ልኬቶች አይታዩም።
+export_diagnostics	የJSON ሪፖርት አጋራ
+audio_mode_intro	ሙዚቃን እንዴት ማዳመጥ እንደሚፈልጉ ይምረጡ።
+audio_mode_battery	ባትሪ ቆጣቢ
+audio_mode_balanced	ሚዛናዊ
+audio_mode_hifi	ሲኒማ
+audio_mode_battery_info	ባትሪው ረዘም ላለ ጊዜ እንዲቆይ፣ ሲበራ የCPU ጭነትን ይቀንሳል እና የድምፅ ውጤቶችን ያጠፋል።
+audio_mode_balanced_info	በፍጆታ፣ በመረጋጋት እና በጥራት መካከል ሚዛን።
+audio_mode_hifi_info	መሣሪያው ሲፈቅድ ጥራትን እና ሙሉ ማፋጠንን ይመርጣል።
+quick_action_activated	%1$s በርቷል
+about_stone	ስለ Stone
+feedback_title	አስተያየት እና ጥቆማዎች
+feedback_report_bug	ስህተት ሪፖርት አድርግ
+feedback_suggest_feature	ባህሪ ጠቁም
+feedback_send_opinion	አስተያየት ላክ
+feedback_category	ምድብ
+feedback_add_attachment	ቅጽበታዊ ገጽ እይታ አክል
+feedback_remove_attachment	አባሪውን አስወግድ
+feedback_include_technical	ስሪቱን፣ Androidን እና የአሁኑን ማያ ገጽ አካትት (አማራጭ)
+feedback_review_before_share	ምንም ነገር በራስ-ሰር አይላክም። በየትኛው መተግበሪያ እንደሚልኩ እርስዎ ይመርጣሉ።
+feedback_share_title	የStone ሪፖርት አጋራ
+feedback_subject	የStone ሪፖርት
+feedback_no_share_app	ሪፖርቱን ለማጋራት መተግበሪያ የለም።
+feedback_type_line	ዓይነት፦ %1$s
+feedback_category_line	ምድብ፦ %1$s
+feedback_technical_header	የተፈቀደ ቴክኒካዊ መረጃ
+feedback_app_version	የStone ስሪት፦ %1$s
+feedback_android_version	Android፦ %1$s (API %2$d)
+feedback_current_screen	ማያ ገጽ፦ %1$s
+feedback_shake_title	ሪፖርት ለማድረግ ያንቀጥቅጡ
+feedback_shake_hint	ስልኩን ሆን ብለው ሲያንቀጠቅጡ ቅጹን ይከፍታል።
+feedback_lyrics	የዘፈን ግጥሞች
+feedback_ads	ማስታወቂያዎች
+feedback_missing_file	ፋይሉ አልተገኘም
+feedback_unplayable	ፋይሉ አይጫወትም
+feedback_stops	ሙዚቃው ይቆማል
+feedback_slow	መተግበሪያው ቀርፋፋ ነው
+feedback_other	ሌላ
+feedback_details	ዝርዝሮች *
+feedback_details_hint	አስተያየትዎን፣ ሃሳብዎን ወይም ችግርዎን ይንገሩን…
+feedback_attachments	ቅጽበታዊ ገጽ እይታዎች ወይም ቪዲዮዎች (አማራጭ)
+music_reminders	የሙዚቃ አስታዋሾች
+version_label	ስሪት %1$s
+rate_stone	ደረጃ ይስጡን
+privacy_policy	የግላዊነት መመሪያ
+terms_service	የአገልግሎት ውሎች
+open_source_licenses	የክፍት ምንጭ ፈቃዶች
+theme_dark	ግራፋይት
+theme_gray	ግራጫ
+theme_midnight	እኩለ ሌሊት
+theme_amoled	AMOLED ጥቁር
+theme_light	ብሩህ
+play_with_others	ከሌሎች መተግበሪያዎች ጋር አጫውት
+play_with_others_hint	የStone ድምፅ ከሌሎች መተግበሪያዎች ጋር እንዲቀላቀል ይፈቅዳል።
+gapless	ያለማቋረጥ ማጫወት
+gapless_hint	ዘፈኖችን በመካከላቸው ዝምታ ሳይኖር ያገናኛል እና በእያንዳንዱ ፋይል መጀመሪያ እና መጨረሻ የተቀዳውን ዝምታ ይዘላል።
+crossfade	ለስላሳ ሽግግር
+crossfade_hint	በእያንዳንዱ ዘፈን መጨረሻ ድምፁን ይቀንሳል ቀጣዩ ሲገባ።
+notify_new_files	ስለ አዲስ ፋይሎች ማሳወቂያዎች
+audio_output_intro	Android አሁን የትኛውን ውፅዓት እንደሚጠቀም ይመልከቱ። የላቀ ምርጫ በስርዓቱ እና በተገናኙ መሣሪያዎች ይወሰናል።
+audio_output_current	የአሁኑ ውፅዓት
+audio_output_open_settings	የስርዓት የድምፅ ቅንብሮችን ክፈት
+restore_defaults	ነባሪዎችን መልስ
+playlist_cover_title	የዝርዝሩ ሽፋን
+playlist_cover_message	የራስዎን ሽፋን ይምረጡ ወይም ወደ ራስ-ሰር የሽፋኖች ሞዛይክ ይመለሱ።
+choose_cover	ሽፋን ምረጥ
+restore_automatic_cover	ራስ-ሰሩን መልስ
+playing	እየተጫወተ ነው
+empty_playlist	ባዶ ዝርዝር
+video_metadata_description	መግለጫ ወይም አስተያየት
+video_metadata_author	ደራሲ ወይም ፈጣሪ
+video_metadata_date	ቀን
+video_metadata_genre	ዘውግ
+video_metadata_frame	የአሁኑን ፍሬም ተጠቀም
+video_metadata_internal_status	በ.mmpt5 ቪዲዮዎች ላይ ያሉ ለውጦች ፋይሉን ሳይጽፉ በStone ውስጥ ይቀመጣሉ።
+video_metadata_saved_native	ሜታዳታው ወደ ፋይሉ ተጽፎ በStone ውስጥ ተቀምጧል።
+video_metadata_saved_internal	ሜታዳታው በStone ውስጥ ተቀምጧል፤ የመጀመሪያው ፋይል አልተቀየረም።
+video_metadata_native_failed	ፋይሉን መቀየር አልተቻለም። ለውጦቹ በStone ውስጥ ተቀምጠዋል።
+video_metadata_keywords	መለያዎች (ቁልፍ ቃላት)
+video_metadata_keywords_hint	ኮንሰርት፣ በቀጥታ፣ 2024
+video_metadata_date_hint	2024 ወይም 2024-05-31
+video_metadata_remove_cover	ድንክዬውን አስወግድ
+video_metadata_image_failed	ምስሉን ማስቀመጥ አልተቻለም
+video_metadata_save_failed	ሜታዳታውን ማስቀመጥ አልተቻለም
+device_scan	መላውን መሣሪያ ቃኝ
+device_scan_subtitle	የእርስዎን .mmpt2 እና .mmpt5 ፋይሎች በAndroid ማውጫ ውስጥ ይፈልጋል። ካልታዩ አቃፊቸውን ይምረጡ።
+device_scan_hint	Stone የAndroid ሚዲያ ማውጫን ይጠቀማል፦ ፈጣን ነው እና እያንዳንዱን ፋይል አይከፍትም። በእጅ የተመረጡ አቃፊዎችም ይሠራሉ።
+auto_rescan	ራስ-ሰር ቅኝት
+auto_rescan_subtitle	Stone ሲከፈት ቤተ-መዘክሩን ያዘምናል (ቢበዛ በ15 ደቂቃ አንድ ጊዜ)።
+device_scan_granted	መዳረሻ ተሰጥቷል፦ መላው መሣሪያ እየተቃኘ ነው።
+device_scan_missing	የሙዚቃ እና የቪዲዮ ፈቃድ የለም።
+device_scan_grant	መዳረሻ ስጥ
+device_scan_open_settings	የመተግበሪያ ቅንብሮችን ክፈት
+tags_saved_in_file	መለያዎቹ በመጀመሪያው ፋይል ውስጥ ተቀምጠዋል።
+tags_format_unsupported	መለያዎች ሊስተካከሉ የሚችሉት በ.mmpt2 ፋይሎች ብቻ ነው። መጀመሪያ ይህን ፋይል ይቀይሩ።
+audio_mode_sleepy	እንቅልፍ
+audio_mode_sleepy_info	በአልጋ ላይ ያለ መረበሽ ለማዳመጥ፦ ከፍተኛው ድምፅ በ10 % ይቆያል እና በጣም ዝቅተኛ ደረጃዎች ለስላሳ ሆነው ይሰማሉ። ባትሪ ይቆጥባል።
+audio_mode_sports	ስፖርት
+audio_mode_sports_info	በእንቅስቃሴ ላይ ትኩረት፦ ጥሩ ጥራት እና የተረጋጋ ማጫወት። ለጫጫታ መሰረዝ ዝግጁ።
+anc_coming_soon	ጫጫታ መሰረዝ ባለገመድ የጆሮ ማዳመጫዎች ጋር ይመጣል። ገና አይገኝም።
+anc	ጫጫታ መሰረዝ (ANC)
+folder_count#one	%1$d አቃፊ
+folder_count#other	%1$d አቃፊዎች
+video_rotate	ማያ ገጹን አሽከርክር
+video_rewind_10	10 ሰ ወደኋላ
+video_forward_10	10 ሰ ወደፊት
+video_mute	ድምፅ አጥፋ
+play_mode	የማጫወት ሁነታ
+information	መረጃ
+video_scale_short_auto	ራስ-ሰር
+video_scale_short_fit	መጀመሪያው
+video_scale_short_zoom	ሙላ
+video_scale_short_fill	ዘርጋ
+repeat_off	መድገም ጠፍቷል
+hold_speed_banner	የማጫወት ፍጥነት
+selection_add_to	አክል ወደ…
+selection_play_next	ቀጥሎ አጫውት
+selection_no_playlists	እስካሁን ዝርዝሮች የሉዎትም። በዝርዝሮች ትር ውስጥ ይፍጠሩ።
+close	ዝጋ
+tags_edit_title	መለያዎችን አርትዕ
+video_edit_title	የቪዲዮ መረጃን አርትዕ
+tags_suggestion	የተጠቆመ የዘፈን መረጃ
+tags_suggestion_name	ስም፦ %1$s
+tags_suggestion_artist	አርቲስት፦ %1$s
+tags_replace	ተካ
+tags_name	ስም
+tags_artist_hint	የአርቲስቱን ስም ይጻፉ
+tags_change	ቀይር
+tags_path	የፋይል ዱካ
+tags_duration	ርዝመት
+tags_size	መጠን
+video_more_details	ተጨማሪ ዝርዝሮች
+color_gold	ወርቃማ
+color_blue	ሰማያዊ
+color_white	ነጭ
+color_coffee	ቡናማ
+color_green	አረንጓዴ
+color_red	ቀይ
+color_purple	ሐምራዊ
+color_pink	ሮዝ
+color_soft	ለስላሳ ግራጫ
+color_accent	እንደ ማድመቂያ ቀለም
+theme_coffee	ቡና
+theme_golden	ጥቁር ወርቅ
+custom_intro	ቀለሞችን፣ መጠኖችን፣ ምስሎችን እና የStoneን ስም ይቀይሩ። ለውጦቹን ወዲያውኑ ያያሉ።
+custom_accent	የማድመቂያ ቀለም (መስመሮች፣ ምርጫ፣ ንቁ አዶዎች)
+custom_text_color	የጽሑፍ ቀለም
+custom_icon_color	የአዶዎች ቀለም
+custom_font_size	የፊደል መጠን
+custom_icon_size	የአዶዎች መጠን
+custom_background	የጀርባ ምስል
+custom_avatar	የእርስዎ ፎቶ (በStone ውስጥ ብቻ)
+custom_pick_image	ከማዕከለ-ስዕላት ምረጥ
+custom_remove_image	አስወግድ
+custom_app_name	የመተግበሪያው ስም
+custom_app_name_hint	በStone ውስጥ እና በአቋራጩ ላይ ይታያል።
+custom_shortcut	በዚህ ስም እና ምስል አቋራጭ ፍጠር
+custom_shortcut_hint	Android መተግበሪያው በመተግበሪያዎች ዝርዝር ውስጥ የራሱን አዶ ወይም ስም እንዲቀይር አይፈቅድም፤ አቋራጩ በመነሻ ማያ ገጽ ላይ በመረጡት ምስል እና ስም ይታያል።
+custom_shortcut_unsupported	የእርስዎ ማስጀመሪያ የተሰኩ አቋራጮችን አይደግፍም።
+custom_reset	ግላዊ ማድረጉን ዳግም አስጀምር
+audio_mode_custom	ብጁ
+audio_mode_custom_info	የእርስዎ ከፍተኛ የድምፅ መጠን እና ጭማሪ (ቅንብሮች › የድምፅ ደረጃዎች)።
+audio_levels_title	የድምፅ ደረጃዎች
+audio_levels_intro	ለእያንዳንዱ ሁነታ ከፍተኛውን የድምፅ መጠን እና ጭማሪ ያስተካክሉ። ጭማሪው ከAndroid የድምፅ መጠን በላይ ድምፁን ይቀንሳል ወይም ይጨምራል።
+audio_levels_battery	ባትሪ ቆጣቢ ሁልጊዜ የAndroidን 100 % ያለ ውጤቶች ይጠቀማል።
+audio_levels_reset	ደረጃዎችን መልስ
+layout_compact_action	በታመቀ ዝርዝር አሳይ
+theme_ocean	ውቅያኖስ
+theme_forest	ጫካ
+theme_wine	ወይን
+theme_violet	ቫዮሌት
+theme_slate	ስሌት
+api_copied	ተቀድቷል
+api_confirm_title	ወኪሉ ለውጥ ማድረግ ይፈልጋል
+api_confirm_allow	ፍቀድ
+api_confirm_deny	ከልክል
+color_orange	ብርቱካናማ
+color_teal	ሰማያዊ-አረንጓዴ
+color_custom	የእኔ
+custom_hue	ቅልም
+custom_saturation	ሙሌት
+custom_brightness	ብሩህነት
+custom_color_hint	ተንሸራታቾቹን ያንቀሳቅሱ ወይም ቀለሙን ይጻፉ፣ ለምሳሌ #3FA7FF።
+custom_launcher_icon	መለያ እንስሳ እና የመነሻ ማያ ገጽ አዶ
+custom_launcher_icon_hint	የተመረጠው መለያ እንስሳ በStone ውስጥ እና እንደ የመነሻ ማያ ገጽ አዶ ይታያል። አንዳንድ ማስጀመሪያዎች ለማደስ ጥቂት ሰከንዶች ይወስዳሉ።
+sleep_timer_remaining	%1$s ቀርቷል · እስከ %2$s
+sleep_add_minutes	+%1$d ደቂ
+sleep_fade_out	በመጨረሻ ቀስ በቀስ ቀንስ
+sleep_fade_out_hint	በመጨረሻው ደቂቃ ድምፁ ቀስ በቀስ ይጠፋል።
+sleep_end_of_track	በዚህ ዘፈን መጨረሻ
+crossfade_seconds	%1$d ሰ
+mascot_penguin	ፔንግዊን
+mascot_panda	ፓንዳ
+mascot_koala	ኮዋላ
+mascot_otter	ኦተር
+feedback_header_hint	ጥቆማዎን፣ ሃሳብዎን ወይም ችግርዎን ይንገሩን እና መተግበሪያውን እንድናሻሽል ያግዙን።
+feedback_send_report	ሪፖርት ላክ
+feedback_send_suggestion	ጥቆማ ላክ
+onboarding_choose_language	ቋንቋዎን ይምረጡ
+onboarding_start	ጀምር
+onboarding_permission_title	ሙዚቃዎን እና ቪዲዮዎችዎን ለማጫወት
+onboarding_permission_hint	Stone በዚህ ስልክ ላይ ያሉ ሙዚቃዎችዎን እና ቪዲዮዎችዎን እንዲደርስ ይፍቀዱ። ፍለጋው እንደፈቀዱ ወዲያውኑ ይጀምራል፣ ስለዚህ ሲገቡ ሁሉም ዝግጁ ይሆናል።
+lyrics_auto_title	በራስ-ሰር ፈልግ
+lyrics_auto_searching	በlrclib.net ላይ እየተፈለገ ነው…
+lyrics_auto_none	ይህ ዘፈን አልተገኘም። በድር ላይ ይሞክሩ።
+lyrics_auto_offline	ከlrclib.net ጋር ግንኙነት የለም። በድር ላይ ይሞክሩ።
+lyrics_auto_web	በድር ላይ ፈልግ
+lyrics_auto_synced	የተመሳሰለ
+lyrics_auto_plain	ጽሑፍ
+lyrics_auto_match	ተዛማጅነት፦ %1$d %%
+lyrics_browser_select_hint	ቅዳን ይጫኑ፦ Stone ግጥሙን አግኝቶ ወደ አርታዒው ያመጣዋል። ካላገኘው በገጹ ላይ ይምረጡት።
+custom_background_wallpaper	ጀርባ
+custom_background_focus	ትኩረት
+custom_background_opacity	ግልጽ አለመሆን፦ %1$d %%
+custom_background_hint	ግልጽ አለመሆኑ ከፍ ሲል ምስሉ በተሻለ ይታያል ነገር ግን ጽሑፉን ማንበብ ይከብዳል። ትኩረቱ መሃሉን ያበራል እና ጠርዞቹን ያጨልማል።
+lyrics_browser_failed	ገጹ አልተጫነም። ግንኙነትዎን ያረጋግጡ ወይም ከላይ ሌላ ምንጭ ይምረጡ።
+new_files_split	ዘፈኖች፦ %1$d · ቪዲዮዎች፦ %2$d
+notify_new_files_hint	ቅኝቱ አዲስ ዘፈኖችን ወይም ቪዲዮዎችን ሲያገኝ ያሳውቃል።
+new_files_title#one	በStone ውስጥ %1$d አዲስ ፋይል
+new_files_title#other	በStone ውስጥ %1$d አዲስ ፋይሎች
+play_mode_all	ሁሉንም ድገም
+play_mode_one	አንድ ዘፈን ድገም
+play_mode_shuffle	ሁሉንም በዘፈቀደ አጫውት
+playlist_no_songs_yet	እስካሁን ዘፈኖች የሉም
+artwork_shape	የሽፋን ቅርጽ
+artwork_round	ክብ ቅርጽ
+artwork_square	ካሬ ቅርጽ
+artwork_fullscreen	ሙሉ ማያ ገጽ
+artwork_fullscreen_hint	ሽፋኑ ከመቆጣጠሪያዎቹ በስተጀርባ መላውን ማጫወቻ ይሞላል
+genres	ዘውጎች
+genre_unknown	ዘውግ የሌለው
+genre_count#one	%1$d ዘውግ
+genre_count#other	%1$d ዘውጎች
+custom_font_style	የፊደል ዘይቤ
+custom_font_roman	መደበኛ
+custom_font_italic	ሰያፍ
+widget_idle	Stoneን ለመክፈት ይንኩ
+widget_description	ሙዚቃዎን ከመነሻ ማያ ገጽ ይቆጣጠሩ
+recommendations_title	ለእርስዎ የሚመከሩ
+recommendations_empty	ምክሮችን ለማግኘት ተጨማሪ ሙዚቃ ያክሉ።
+lyrics_follow	ዘፈኑን ተከተል
+lyrics_file_saved	ግጥሙ በፋይሉ ውስጥም ተቀምጧል፦ ዘፈኑን ሲልኩ አብሮ ይሄዳል።
+lyrics_file_failed	ግጥሙ በStone ውስጥ ተቀምጧል ግን በፋይሉ ውስጥ አይደለም፦ %1$s
+lyrics_file_unsupported	ግጥሙ በStone ውስጥ ተቀምጧል። ግጥምን በውስጣቸው ማስቀመጥ የሚችሉት .mmpt2 ፋይሎች ብቻ ናቸው።
+settings_section_audio	ድምፅ
+settings_section_video	ቪዲዮ
+settings_section_notifications	ማሳወቂያዎች
+personalization_title	ገጽታ እና ግላዊ ማድረግ
+notify_songs	አዲስ ዘፈኖች
+notify_videos	አዲስ ቪዲዮዎች
+notify_when	መቼ ይሳወቅ
+notify_instant	ወዲያውኑ
+notify_scheduled	በታቀደ ዕለታዊ ማጠቃለያ
+notify_time	የማጠቃለያ ሰዓት
+reminder_time	የአስታዋሽ ሰዓት
+music_reminders_hint	በመረጡት ሰዓት ሙዚቃ ለማዳመጥ ዕለታዊ ግብዣ።
+reminder_title	የሙዚቃዎ ጊዜ ነው
+reminder_text	Stoneን ለመክፈት እና ማዳመጥ ለመቀጠል ይንኩ።
+notify_inexact	ባትሪ ለመቆጠብ Android የታቀዱ ማሳወቂያዎችን ጥቂት ደቂቃዎች ቀደም ብሎ ወይም ዘግይቶ ሊያሳይ ይችላል።
+settings_output_and_alerts	የድምፅ ውፅዓት
+audio_levels_pick	ሁነታ ይምረጡ እና ድምፁን ያስተካክሉ።
+audio_levels_sleepy_hint	ለስላሳ ድምፅ
+audio_levels_balanced_hint	ዕለታዊ
+audio_levels_hifi_hint	ተጨማሪ ኃይል
+audio_levels_custom_hint	በእርስዎ መንገድ
+audio_levels_active	ንቁ
+audio_levels_independent	ለዚህ ሁነታ የተለዩ ቅንብሮች
+audio_levels_max	ከፍተኛ የድምፅ መጠን
+audio_levels_gain	ጭማሪ
+audio_levels_saved	ለውጦቹ በዚህ ሁነታ ውስጥ ብቻ ይቀመጣሉ።
+tags_auto_title	በራስ-ሰር ሙላ
+tags_auto_searching	ዘፈኑ እየተፈለገ ነው…
+tags_auto_none	ይህ ዘፈን አልተገኘም።
+tags_auto_offline	ከካታሎጉ ጋር ግንኙነት የለም። በይነመረብዎን ያረጋግጡ።
+video_unlock	ክፈት
+video_lock	ማያ ገጹን ቆልፍ
+video_size	መጠን
+video_background_play	በጀርባ አጫውት
+video_night_mode	የምሽት ሁነታ
+video_brightness	ብሩህነት
+video_volume	የድምፅ መጠን
+video_properties	ባህሪያት
+video_duration	ርዝመት
+video_resolution	ጥራት
+video_file_size	የፋይል መጠን
+video_modified	የተቀየረው
+crash_last_title	የመጨረሻው ያልተጠበቀ መዘጋት
+crash_last_hint	እንድናስተካክለው ይቅዱ ወይም ያጋሩ። በዚህ ስልክ ላይ ብቻ ይቀመጣል።
+crash_copy	ቅዳ
+hub_link_permission	ከGateway Hub ጋር ግንኙነት
+act_permission	በቤተሰብ መተግበሪያዎች መካከል ትዕዛዞች
+quick_tools	ፈጣን መሣሪያዎች
+mode_on	በርቷል
+mode_off	ጠፍቷል
+look_tab_appearance	መልክ
+look_tab_player	ማጫወቻ
+look_tab_identity	ማንነት
+artwork_spin	ሲጫወት አሽከርክር
+look_preview	ቅድመ-እይታ
+look_preview_song	ናሙና ዘፈን
+genre_sort_name	ስም (A–Z)
+genre_sort_name_reverse	ስም (Z–A)
+genre_sort_most	ብዙ ዘፈኖች ያላቸው መጀመሪያ
+genre_sort_least	ጥቂት ዘፈኖች ያላቸው መጀመሪያ
+hub_ipc_title	ከGateway Hub ጋር የIPC ግንኙነት
+hub_ipc_intro	Stone ወደቦችን አይከፍትም እና ህዝባዊ አድራሻ የለውም፦ መሣሪያዎቹ ለArka (Gateway Hub) ብቻ በAndroid ቤተኛ IPC በኩል ይገኛሉ። Arka በድምፅ፣ በውይይት ወይም በውጫዊ ድልድዩ ምን እንደሚጠቀም ራሱ ይወስናል።
+hub_ipc_on	Arka የStone መሣሪያዎችን መጠቀም ይችላል
+hub_ipc_off	ከStone ውጭ ማንም መሣሪያዎቹን መጠቀም አይችልም
+hub_ipc_secure	ፊርማ ተረጋግጧል · የተረጋገጠ የIPC ቻናል
+hub_ipc_secure_hint	የእርስዎ ፊርማ ያለው ይፋዊ የArka ጥቅል ብቻ። እያንዳንዱ ጥያቄ ይፈረማል (በእያንዳንዱ ክፍለ-ጊዜ HMAC-SHA256)። ክፍት ወደቦች፦ 0።
+hub_ipc_go	ወደ Hub ሂድ
+hub_ipc_activity	የቅርብ ጊዜ እንቅስቃሴ
+hub_ipc_none	Arka እስካሁን ምንም አልጠራም።
+hub_ipc_denied	ተከልክሏል
+hub_ipc_no_arka	Stoneን ለማገናኘት Arka (Gateway Hub) ይጫኑ።
+hub_ipc_status_on	በIPC ተገናኝቷል
+hub_ipc_status_off	ጠፍቷል
+motor_folder	የመድረሻ አቃፊ
+conv_menu	መቀየሪያ
+conv_hint	ሙዚቃን ወደ .mmpt2 እና ቪዲዮን ወደ .mmpt5 — የStone የራሱ ቅርጸቶች — ይቀይሩ፦ እነዚህን ብቻ ያጫውታል። የምንጭ እና የመድረሻ አቃፊዎችን ይምረጡ፤ የመጀመሪያዎቹ ሳይቀየሩ ይቀራሉ።
+conv_formats	MP3፣ M4A፣ AAC፣ FLAC፣ OGG እና WAV (ወደ .mmpt2) እንዲሁም MP4፣ MOV፣ M4V እና 3GP ቪዲዮዎችን (ወደ .mmpt5፣ በራሱ የቪዲዮ ኮዴክ፤ እያንዳንዱ ቪዲዮ ጥቂት ደቂቃዎች ይወስዳል) ይቀበላል።
+conv_source	የምንጭ አቃፊ
+conv_destination	የመድረሻ አቃፊ
+conv_no_folder	አልተመረጠም
+conv_pick	አቃፊ ምረጥ
+conv_change	ቀይር
+conv_start	መቀየር ጀምር
+conv_stop	አቁም
+conv_slow	ቀስ ብለህ ቀይር
+conv_slow_hint	አንድ ዘፈን በአንድ ጊዜ፣ ከእረፍቶች ጋር፦ ስልኩ አይሞቅም እና ሌሎች መተግበሪያዎች ያለችግር ይሠራሉ። ረዘም ያለ ጊዜ ይወስዳል።
+conv_same_folder	ምንጩ እና መድረሻው አንድ አቃፊ ሊሆኑ አይችሉም።
+conv_progress	%1$d ከ%2$d በመቀየር ላይ፦ %3$s
+conv_done	ተጠናቋል፦ %1$d ተቀይረዋል፣ %2$d አስቀድመው ነበሩ፣ %3$d ስህተት አላቸው።
+conv_completed#one	አስቀድሞ የተቀየረ %1$d ዘፈን የመጀመሪያውን ሽፋን እና መለያዎች አግኝቷል።
+conv_completed#other	አስቀድመው የተቀየሩ %1$d ዘፈኖች የመጀመሪያውን ሽፋን እና መለያዎች አግኝተዋል።
+conv_stopped	ቆሟል፦ %1$d ተቀይረዋል፣ %2$d አስቀድመው ነበሩ፣ %3$d ስህተት አላቸው። የቀረውን መቀጠል ይችላሉ።
+conv_empty	የምንጭ አቃፊው በሚደገፍ ቅርጸት ድምፅ ወይም ቪዲዮ የለውም።
+conv_no_engine	የStone ሞተር በዚህ ስልክ ላይ አይገኝም።
+conv_no_access	Stone የምንጭ አቃፊውን ማንበብ ወይም ወደ መድረሻ አቃፊው መጻፍ አይችልም።
+new_music_channel	ለመቀየር አዲስ ሙዚቃ
+new_music_text	ወደ .mmpt2 / .mmpt5 ይቀየር? የሚቀየረው ይህ ሙዚቃ ብቻ ነው፣ መላው አቃፊ አይደለም።
+new_music_convert	ቀይር
+new_music_busy	መቀየሪያው አስቀድሞ እየሠራ ነው። ቅንብሮች › መቀየሪያን ይመልከቱ።
+new_music_title#one	ያልተቀየረ %1$d አዲስ ዘፈን
+new_music_title#other	ያልተቀየሩ %1$d አዲስ ዘፈኖች
+new_music_converting#one	%1$d አዲስ ፋይል በመቀየር ላይ…
+new_music_converting#other	%1$d አዲስ ፋይሎች በመቀየር ላይ…
+color_palette	የቀለም ቤተ-ስዕል
+sort_language	ቋንቋ
+tags_language_hint	ለምሳሌ፦ amh፣ eng፣ አማርኛ
+playlist_edit	አርትዕ
+playlist_change_image	ምስሉን ቀይር
+add_songs	ዘፈኖችን አክል
+add_action	አክል
+delete_playlist	ዝርዝሩን ሰርዝ
+delete_playlist_message	ዝርዝሩ ይሰረዛል፤ ዘፈኖቹ በቤተ-መዘክርዎ ውስጥ ይቀራሉ።
+sort_added	በተጨመሩበት ቅደም ተከተል
+rename	ዳግም ሰይም
+playlist_remove_selected	አስወግድ (%1$d)
+state_error_title	የሆነ ችግር ተፈጥሯል
+state_error_message	ማጠናቀቅ አልተቻለም። መመለስ ወይም እንደገና መሞከር ይችላሉ።
+state_retry	እንደገና ሞክር
+state_back	ተመለስ
+state_offline	ግንኙነት የለም። ኢንተርኔት የሚያስፈልጋቸው ነገሮች ግንኙነት ሲመለስ ይከናወናሉ።
+state_loading	በመጫን ላይ
+state_songs_message	ሙዚቃ የሚያስቀምጡበትን አቃፊ ይምረጡ፣ Stone እዚህ ያሳየዋል።
+state_songs_action	የሙዚቃ አቃፊ ምረጥ
+state_videos_message	ቪዲዮዎችን የሚያስቀምጡበትን አቃፊ ይምረጡ፣ እዚህ ይታያሉ።
+state_videos_action	የቪዲዮ አቃፊ ምረጥ
+state_search_message	ሌሎች ቃላትን ይሞክሩ ወይም ፍለጋውን ያጽዱ።
+state_smart_empty_title	እዚህ ገና ዘፈኖች የሉም
+state_favorites_message	የአንድ ዘፈን ልብ ይንኩ፣ እዚህ ይታያል።
+state_recent_message	የሚያዳምጧቸው ዘፈኖች እዚህ ይታያሉ።
+state_most_message	ሙዚቃ ያዳምጡ፣ በብዛት የሚጫወተውን እዚህ ያያሉ።
+state_lyrics_message	የተቀመጠ ግጥም ያላቸው ዘፈኖች እዚህ ይታያሉ።
+state_picker_empty_title	የሚታከል ዘፈን አልቀረም
+state_picker_empty_message	ሁሉም ዘፈኖችዎ አስቀድመው በዚህ የአጫዋች ዝርዝር ውስጥ ናቸው።
+state_playlist_name_required	ለአጫዋች ዝርዝሩ ስም ይጻፉ።
+state_video_date_invalid	ያለ ቀን በመጠቀም 2024፣ 2024-05 ወይም 2024-05-31 ይጠቀሙ።
+state_hex_invalid	#RRGGBB ቅርጸትን ይጠቀሙ፣ ለምሳሌ #C5A65C።
+state_cover_download_failed	ሽፋኑን ማውረድ አልተቻለም። ኢንተርኔትን ያረጋግጡ ወይም ከማዕከለ-ስዕላትዎ አንዱን ይምረጡ።

@@ -1,0 +1,621 @@
+home	Hjem
+choose_song_to_play	Vælg en sang at afspille
+open_player	Åbn afspilleren
+open_video	Åbn video
+playback_channel	Afspilning
+choose_folder	Tilføj mappe
+search	Søg efter sange, kunstnere, album…
+songs	Sange
+folders	Mapper
+artists	Kunstnere
+albums	Album
+no_results	Ingen sange fundet.
+scan_failed	Biblioteket kunne ikke opdateres. Det tidligere bibliotek er bevaret; prøv igen senere.
+scan_folder_unreadable	%1$s kan ikke læses. Tryk her for at vælge den igen; resten af biblioteket er opdateret.
+playback_failed	Denne sang kan ikke afspilles. Tjek filen og tilladelsen til dens mappe.
+playback_connect_failed	Kunne ikke oprette forbindelse til afspilleren. Åbn Stone igen.
+play	Afspil
+pause	Pause
+next	Næste
+previous	Forrige
+back	Tilbage
+shuffle	Bland
+repeat	Gentag
+volume	Lydstyrke
+queue	Næste i køen
+now_playing	Afspilles nu
+seek	Afspilningsposition
+search_toggle	Søg
+clear_search	Ryd søgning
+no_songs	Ingen sange endnu
+videos	Videoer
+video_count#one	%1$d video
+video_count#other	%1$d videoer
+audio_only	Kun lyd
+video_folders	Videomapper
+video_layout_grid	Vis som gitter
+video_layout_list	Vis som liste
+playlists	Playlister
+sort	Sortér
+settings	Indstillinger
+sort_title	Titel (A-Å)
+sort_duration	Varighed
+sort_size	Størrelse
+sort_most_played	Mest lyttede
+sort_lyrics	Sangtekster
+ascending	Stigende
+descending	Faldende
+song_count#one	%1$d sang
+song_count#other	%1$d sange
+tap_to_play	Tryk for at afspille
+player_now	Afspilles nu
+close_player	Luk afspilleren
+favorite	Favorit
+more_options	Mere
+equalizer	Equalizer
+analyze_audio	Analysér lyd
+compare_original	Sammenlign med originalen
+lyrics	Sangtekst
+lyrics_badge	Tekst
+lyrics_add	Tilføj sangtekst
+lyrics_edit	Redigér sangtekst
+lyrics_paste	Indsæt
+save	Gem
+lyrics_placeholder	Indsæt sangteksten eller LRC-indholdet…
+no_lyrics	Ingen sangtekst
+search_lyrics	Søg efter sangtekst
+lyrics_browser_title	Søg efter sangtekst
+lyrics_browser_copy	Kopiér
+lyrics_select_to_copy	Markér sangteksten først.
+go_to_current_song	Gå til den aktuelle sang
+clear_queue	Ryd køen
+clear_queue_title	Ryd afspilningskøen
+clear_queue_message	Ryd den aktuelle afspilningskø?
+hold_to_reorder	Hold nede for at ændre rækkefølge
+repeat_one	Gentag én
+repeat_all	Gentag alle
+tag_editor	Tag-redigering
+cover	Cover
+add_to_playlist	Føj til playliste
+share	Del
+speed	Hastighed
+set_ringtone	Indstil som ringetone
+sleep_timer	Sove-timer
+sleep_timer_active	Sove-timeren er aktiv
+delete	Slet
+manage	Administrér
+delete_album	Slet album
+select_all	Vælg alle
+selected_count#one	%1$d valgt
+selected_count#other	%1$d valgt
+delete_selected_message#one	Slet %1$d valgt sang?
+delete_selected_message#other	Slet %1$d valgte sange?
+video_scale	Skalering
+default_value	Standard
+off	Slå fra
+minutes_later#one	Om %1$d minut
+minutes_later#other	Om %1$d minutter
+finish_current_track	Afslut den sidste sang
+custom_sleep_time	Brugerdefineret tid
+hours	t
+minutes_short	min
+set_sleep_timer	Indstil sove-timer
+custom	Brugerdefineret
+set_custom	Indstil
+artist	Kunstner
+album	Album
+genre	Genre
+ringtone_start	Uddragets start: %1$s
+ringtone_ready	Ringetone indstillet
+ringtone_failed	Ringetonen kunne ikke indstilles
+allow_and_continue	Tillad og fortsæt
+delete_song_title	Slet sangen?
+delete_song_message	Sangen flyttes til Nyligt slettet. Selve filen slettes ikke endnu.
+cancel	Annullér
+eq_normal	Normal
+eq_bass	Basforstærkning
+eq_voice	Stemmeforstærkning
+eq_treble	Diskantforstærkning
+eq_pop	Pop
+eq_custom	Brugerdefineret
+eq_by_genre	Efter genre
+eq_by_genre_hint	Når sangen skifter, bruges indstillingen for dens genre (elektronisk, rock, latin…). Hvis den ikke har en genre, bevares din indstilling.
+eq_hiphop	Hiphop
+eq_rock	Rock
+eq_electronic	Elektronisk
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klassisk
+eq_latin	Latin
+favorite_songs	Yndlingssange
+recently_played	Senest afspillet
+most_played	Mest afspillet
+with_lyrics	Med sangtekst
+new_playlist	Ny playliste
+playlist_name	Playlistens navn
+create	Opret
+add_to_playlist_title	Føj til playliste
+no_playlists	Opret først en playliste
+recently_deleted	Nyligt slettet
+restore	Gendan
+recently_deleted_hint	Gendan eller slet permanent fra enheden.
+trash_empty	Papirkurven er tom.
+empty_trash	Tøm
+delete_forever	Slet permanent
+delete_forever_title	Slet permanent?
+delete_forever_message#one	Filen for %1$d sang slettes fra enheden. Dette kan ikke fortrydes.
+delete_forever_message#other	Filerne for %1$d sange slettes fra enheden. Dette kan ikke fortrydes.
+delete_forever_failed#one	%1$d fil kunne ikke slettes. Tjek mappens tilladelse.
+delete_forever_failed#other	%1$d filer kunne ikke slettes. Tjek mappens tilladelse.
+video_media	Videoer
+no_videos	Ingen videoer endnu
+choose_video_folder	Vælg videomappe
+hardware_acceleration	Hardwareacceleration
+hardware_acceleration_intro	Tilgængeligheden afhænger af enheden, lydudgangen og formatet.
+accel_automatic	Automatisk
+accel_disabled	Slået fra
+accel_decoding	Afkodningsacceleration
+accel_full	Fuld acceleration
+accel_adaptive	Ekstrem batteribesparelse
+accel_automatic_info	Android vælger den kompatible vej.
+accel_disabled_info	Beder ikke om ekstra acceleration.
+accel_decoding_info	Foretrækker hardwareafkodning, når det er muligt.
+accel_full_info	Foretrækker audio offload, hvis hardwaren er kompatibel.
+accel_adaptive_info	Reducerer kontinuerligt arbejde: frigiver processoren, når lydudgangen tillader det, og bevarer en sikker reservevej.
+hardware_acceleration_note	Afkodningsacceleration er ikke det samme som audio offload. Android kan vende tilbage til den normale vej.
+settings_theme	Tema
+immersive_screen	Fuld skærm
+immersive_screen_hint	Skjuler systembjælkerne i hele appen: hjem, bibliotek, afspiller, videoer, playlister og indstillinger. Android kan vise dem midlertidigt med en bevægelse.
+settings_language	Sprog
+settings_playback	Afspilningsindstillinger
+video_settings	Video
+video_settings_hint	Videoer i liggende format åbnes i fuld skærm og fylder den uden forvrængning. Du kan ændre beskæringen i afspillerens knapper.
+video_controls	Videoknapper
+video_controls_hint	Vælg og ordn ikonerne under forhåndsvisningen og i videoafspilleren.
+video_preview_empty	Videoforhåndsvisning
+video_preview_empty_hint	Start med at vælge en video. Stone gemmer den senest afspillede her.
+move_up	Flyt op
+move_down	Flyt ned
+video_scale_auto	Auto (ZOOM liggende, FIT stående)
+video_scale_fit	Tilpas (FIT, uden beskæring)
+video_scale_zoom	Udfyld (ZOOM, bevarer forholdet)
+video_scale_fill	Stræk (FILL, kan forvrænge)
+video_scale_toggle	Skift beskæring
+settings_search_hint	Søg i indstillinger…
+settings_no_results	Ingen indstillinger for denne søgning.
+settings_section_library	Bibliotek
+settings_section_system	System
+settings_section_appearance	Tilpasning
+settings_section_about	Hjælp og om Stone
+playback_section_mode	Tilstand og kvalitet
+playback_section_behavior	Adfærd
+audio_mode	Afspilningstilstand
+system_diagnostics	Avanceret systemdiagnostik
+system_diagnostics_hint	Stones status, hukommelse, CPU, lyd, batteri og temperatur efter behov.
+diagnostics_system_status	Systemstatus
+diagnostics_device	Enhed
+diagnostics_device_model	Model
+diagnostics_api_level	API-niveau
+audio_diagnostics_intro	Disse data læses kun, når du åbner denne skærm. Stone overvåger intet i baggrunden.
+refresh_metrics	Opdatér data
+device_ram_used	Brugt RAM på enheden
+ram_available	Tilgængelig RAM
+process_heap	Stones hukommelse
+battery_level	Batteri
+diagnostics_running	Analyserer…
+start_diagnostics	Start diagnostik
+diagnostics_summary	Oversigt
+device_memory	Enhedens hukommelse
+diagnostics_audio	Lyd
+audio_ab_title	A/B-lydtest (kun diagnostik)
+audio_ab_hint	A bevarer den nuværende adfærd. B springer LoudnessEnhancer over uden at ændre Androids eller Stones lydstyrke.
+audio_ab_mode_a	Tilstand A: nuværende adfærd
+audio_ab_mode_b	Tilstand B: uden LoudnessEnhancer
+audio_ab_mark_loud	Markér forstærkning
+audio_ab_mark_normal	Markér normalisering
+diagnostics_energy	Energi
+diagnostics_advanced	Avanceret diagnostik
+diagnostic_status	Status
+cpu_stone	Stone CPU
+cpu_threads	Aktive tråde
+pss_total	Samlet PSS
+pss_native	Native PSS
+pss_dalvik	Administreret PSS
+native_heap	Native heap
+audio_route	Lydvej
+audio_errors	Afspilningsfejl
+audio_latency	Latens
+battery_temperature	Batteritemperatur
+charging_state	Opladning
+charging	Oplader
+not_charging	Oplader ikke
+thermal_status	Termisk status
+low_memory	Lav hukommelse
+low_memory_threshold	Grænse for lav hukommelse
+session_samples	Målinger i sessionen
+not_available	Ikke tilgængelig
+stone_consumption	Stones forbrug
+stone_consumption_hint	Data kun for Stone-processen; ikke telefonens samlede forbrug.
+diagnostics_limitations	Reel latens, præcist forbrug i mAh og visse enhedsegenskaber er ikke tilgængelige via almindelige Android-API'er. De vises ikke som reelle målinger.
+export_diagnostics	Del JSON-rapport
+audio_mode_intro	Vælg, hvordan du vil lytte til musik.
+audio_mode_battery	Batteribesparelse
+audio_mode_balanced	Balanceret
+audio_mode_hifi	Biograf
+audio_mode_battery_info	For at batteriet holder længere, sænker den CPU-belastningen og sætter lydeffekter på pause, mens den er slået til.
+audio_mode_balanced_info	Balance mellem forbrug, stabilitet og kvalitet.
+audio_mode_hifi_info	Prioriterer kvalitet og fuld acceleration, hvis enheden tillader det.
+quick_action_activated	%1$s slået til
+about_stone	Om Stone
+feedback_title	Feedback og forslag
+feedback_report_bug	Rapportér en fejl
+feedback_suggest_feature	Foreslå en funktion
+feedback_send_opinion	Send din mening
+feedback_category	Kategori
+feedback_add_attachment	Tilføj skærmbillede
+feedback_remove_attachment	Fjern vedhæftning
+feedback_include_technical	Medtag version, Android og aktuel skærm (valgfrit)
+feedback_review_before_share	Intet sendes automatisk. Du vælger selv, hvilken app du sender med.
+feedback_share_title	Del Stone-rapport
+feedback_subject	Stone-rapport
+feedback_no_share_app	Der er ingen app til at dele rapporten.
+feedback_type_line	Type: %1$s
+feedback_category_line	Kategori: %1$s
+feedback_technical_header	Tilladte tekniske data
+feedback_app_version	Stone-version: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Skærm: %1$s
+feedback_shake_title	Ryst for at rapportere
+feedback_shake_hint	Åbner formularen, når du ryster med vilje.
+feedback_lyrics	Sangtekster
+feedback_ads	Reklamer
+feedback_missing_file	Filen blev ikke fundet
+feedback_unplayable	Filen kan ikke afspilles
+feedback_stops	Musikken stopper
+feedback_slow	Appen er langsom
+feedback_other	Andet
+feedback_details	Detaljer *
+feedback_details_hint	Fortæl os din mening, idé eller dit problem…
+feedback_attachments	Skærmbilleder eller videoer (valgfrit)
+music_reminders	Musikpåmindelser
+version_label	Version %1$s
+rate_stone	Bedøm os
+privacy_policy	Privatlivspolitik
+terms_service	Vilkår for brug
+open_source_licenses	Open source-licenser
+theme_dark	Kul
+theme_gray	Grå
+theme_midnight	Midnat
+theme_amoled	AMOLED-sort
+theme_light	Lys
+play_with_others	Afspil sammen med andre apps
+play_with_others_hint	Lader Stones lyd blande sig med andre apps.
+gapless	Afspilning uden pauser
+gapless_hint	Forbinder sange uden stilhed imellem og springer stilheden over, der er optaget i starten og slutningen af hver fil.
+crossfade	Overtoning
+crossfade_hint	Toner slutningen af hver sang ned, mens den næste kommer ind.
+notify_new_files	Giv besked om nye filer
+audio_output_intro	Se, hvilken udgang Android bruger nu. Avanceret valg afhænger af systemet og de tilsluttede enheder.
+audio_output_current	Aktuel udgang
+audio_output_open_settings	Åbn systemets lydindstillinger
+restore_defaults	Gendan standard
+playlist_cover_title	Playlistens cover
+playlist_cover_message	Vælg dit eget cover eller vend tilbage til den automatiske covermosaik.
+choose_cover	Vælg cover
+restore_automatic_cover	Gendan automatisk
+playing	Afspilles
+empty_playlist	Tom playliste
+video_metadata_description	Beskrivelse eller kommentar
+video_metadata_author	Forfatter eller skaber
+video_metadata_date	Dato
+video_metadata_genre	Genre
+video_metadata_frame	Brug det aktuelle billede
+video_metadata_internal_status	Ændringer i .mmpt5-videoer gemmes i Stone uden at overskrive filen.
+video_metadata_saved_native	Metadata skrevet til filen og gemt i Stone.
+video_metadata_saved_internal	Metadata gemt i Stone; originalfilen blev ikke ændret.
+video_metadata_native_failed	Filen kunne ikke ændres. Ændringerne er gemt i Stone.
+video_metadata_keywords	Etiketter (nøgleord)
+video_metadata_keywords_hint	koncert, live, 2024
+video_metadata_date_hint	ÅÅÅÅ eller ÅÅÅÅ-MM-DD
+video_metadata_remove_cover	Fjern miniature
+video_metadata_image_failed	Billedet kunne ikke gemmes
+video_metadata_save_failed	Metadata kunne ikke gemmes
+device_scan	Scan hele enheden
+device_scan_subtitle	Søger efter dine .mmpt2- og .mmpt5-filer i Androids indeks. Hvis de ikke vises, så vælg deres mappe.
+device_scan_hint	Stone bruger Androids medieindeks: det er hurtigt og åbner ikke hver fil. Manuelt valgte mapper virker fortsat.
+auto_rescan	Scan automatisk
+auto_rescan_subtitle	Opdaterer biblioteket, når Stone åbnes (højst én gang hvert 15. minut).
+device_scan_granted	Adgang givet: hele enheden scannes.
+device_scan_missing	Tilladelse til musik og video mangler.
+device_scan_grant	Giv adgang
+device_scan_open_settings	Åbn appindstillinger
+tags_saved_in_file	Tags gemt i originalfilen.
+tags_format_unsupported	Tags kan kun redigeres i .mmpt2-filer. Konvertér denne fil først.
+audio_mode_sleepy	Søvn
+audio_mode_sleepy_info	Til at lytte i sengen uden at forstyrre: den maksimale lydstyrke bliver på 10 %, og de laveste niveauer lyder blødt. Sparer batteri.
+audio_mode_sports	Sport
+audio_mode_sports_info	Til fokus i bevægelse: god kvalitet og stabil afspilning. Forberedt til støjreduktion.
+anc_coming_soon	Støjreduktion kommer med kablede hovedtelefoner. Endnu ikke tilgængelig.
+anc	Støjreduktion (ANC)
+folder_count#one	%1$d mappe
+folder_count#other	%1$d mapper
+video_rotate	Rotér skærmen
+video_rewind_10	Tilbage 10 s
+video_forward_10	Frem 10 s
+video_mute	Slå lyden fra
+play_mode	Afspilningstilstand
+information	Information
+video_scale_short_auto	Auto
+video_scale_short_fit	Original
+video_scale_short_zoom	Udfyld
+video_scale_short_fill	Stræk
+repeat_off	Gentagelse slået fra
+hold_speed_banner	Afspilningshastighed
+selection_add_to	Føj til
+selection_play_next	Afspil som næste
+selection_no_playlists	Du har ingen lister endnu. Opret en på fanen Playlister.
+close	Luk
+tags_edit_title	Redigér tags
+video_edit_title	Redigér videodata
+tags_suggestion	Foreslåede sangdata
+tags_suggestion_name	Navn: %1$s
+tags_suggestion_artist	Kunstner: %1$s
+tags_replace	Erstat
+tags_name	Navn
+tags_artist_hint	Indtast kunstnerens navn
+tags_change	Skift
+tags_path	Filsti
+tags_duration	Varighed
+tags_size	Størrelse
+video_more_details	Flere detaljer
+color_gold	Guld
+color_blue	Blå
+color_white	Hvid
+color_coffee	Kaffe
+color_green	Grøn
+color_red	Rød
+color_purple	Lilla
+color_pink	Pink
+color_soft	Blød grå
+color_accent	Som accenten
+theme_coffee	Kaffe
+theme_golden	Mørk guld
+custom_intro	Skift Stones farver, størrelser, billeder og navn. Du ser ændringerne med det samme.
+custom_accent	Accentfarve (linjer, markering, aktive ikoner)
+custom_text_color	Tekstfarve
+custom_icon_color	Ikonfarve
+custom_font_size	Skriftstørrelse
+custom_icon_size	Ikonstørrelse
+custom_background	Baggrundsbillede
+custom_avatar	Eget billede (kun i Stone)
+custom_pick_image	Vælg fra galleriet
+custom_remove_image	Fjern
+custom_app_name	Appens navn
+custom_app_name_hint	Vises i Stone og på genvejen.
+custom_shortcut	Opret genvej med dette navn og billede
+custom_shortcut_hint	Android lader ikke en app ændre sit ikon eller navn i applisten; genvejen vises på startskærmen med det billede og navn, du har valgt.
+custom_shortcut_unsupported	Din launcher understøtter ikke fastgjorte genveje.
+custom_reset	Nulstil tilpasning
+audio_mode_custom	Brugerdefineret
+audio_mode_custom_info	Din egen maksimale lydstyrke og forstærkning (Indstillinger › Lydniveauer).
+audio_levels_title	Lydniveauer
+audio_levels_intro	Justér maksimal lydstyrke og forstærkning for hver tilstand. Forstærkningen sænker eller hæver lyden ud over Androids lydstyrke.
+audio_levels_battery	Batteribesparelse bruger altid 100 % af Android, uden effekter.
+audio_levels_reset	Gendan niveauer
+layout_compact_action	Vis som kompakt liste
+theme_ocean	Hav
+theme_forest	Skov
+theme_wine	Vin
+theme_violet	Viol
+theme_slate	Skifer
+api_copied	Kopieret
+api_confirm_title	En agent vil foretage en ændring
+api_confirm_allow	Tillad
+api_confirm_deny	Afvis
+color_orange	Orange
+color_teal	Blågrøn
+color_custom	Min
+custom_hue	Nuance
+custom_saturation	Mætning
+custom_brightness	Lysstyrke
+custom_color_hint	Flyt skyderne, eller indtast en farve, for eksempel #3FA7FF.
+custom_launcher_icon	Maskot og startskærmsikon
+custom_launcher_icon_hint	Den valgte maskot vises i Stone og som ikon på startskærmen. Nogle launchere skal bruge et par sekunder til at opdatere.
+sleep_timer_remaining	%1$s tilbage · til %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Skru gradvist ned til sidst
+sleep_fade_out_hint	Lyden aftager langsomt i det sidste halve minut.
+sleep_end_of_track	Ved slutningen af denne sang
+crossfade_seconds	%1$d s
+mascot_penguin	Pingvin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Odder
+feedback_header_hint	Fortæl os om dit forslag, din idé eller dit problem, og hjælp os med at forbedre appen.
+feedback_send_report	Send rapport
+feedback_send_suggestion	Send forslag
+onboarding_choose_language	Vælg dit sprog
+onboarding_start	Start
+onboarding_permission_title	For at afspille din musik og dine videoer
+onboarding_permission_hint	Giv Stone adgang til musik og videoer på denne telefon. Søgningen starter, så snart du giver tilladelse, så alt er klar, når du går ind.
+lyrics_auto_title	Find automatisk
+lyrics_auto_searching	Søger på lrclib.net…
+lyrics_auto_none	Denne sang blev ikke fundet. Prøv på nettet.
+lyrics_auto_offline	Ingen forbindelse til lrclib.net. Prøv på nettet.
+lyrics_auto_web	Søg på nettet
+lyrics_auto_synced	Synkroniseret
+lyrics_auto_plain	Tekst
+lyrics_auto_match	Match: %1$d %%
+lyrics_browser_select_hint	Tryk på Kopiér: Stone finder sangteksten og overfører den til redigeringen. Hvis den ikke findes, så markér den på siden.
+custom_background_wallpaper	Baggrund
+custom_background_focus	Fokus
+custom_background_opacity	Opacitet: %1$d %%
+custom_background_hint	Jo højere opacitet, jo mere ses billedet, men jo sværere er teksten at læse. Fokus lysner midten og gør kanterne mørkere.
+lyrics_browser_failed	Siden blev ikke indlæst. Tjek forbindelsen, eller vælg en anden kilde ovenfor.
+new_files_split	Sange: %1$d · Videoer: %2$d
+notify_new_files_hint	Giver besked, når scanningen finder nye sange eller videoer.
+new_files_title#one	%1$d ny fil i Stone
+new_files_title#other	%1$d nye filer i Stone
+play_mode_all	Gentag alle
+play_mode_one	Gentag én sang
+play_mode_shuffle	Bland alle
+playlist_no_songs_yet	Ingen sange endnu
+artwork_shape	Coverets form
+artwork_round	Rund form
+artwork_square	Firkantet form
+artwork_fullscreen	Fuld skærm
+artwork_fullscreen_hint	Coveret fylder hele afspilleren, bag knapperne
+genres	Genrer
+genre_unknown	Uden genre
+genre_count#one	%1$d genre
+genre_count#other	%1$d genrer
+custom_font_style	Skrifttype
+custom_font_roman	Normal
+custom_font_italic	Kursiv
+widget_idle	Tryk for at åbne Stone
+widget_description	Styr musikken fra startskærmen
+recommendations_title	Anbefalet til dig
+recommendations_empty	Tilføj mere musik for at få anbefalinger.
+lyrics_follow	Følg sangen
+lyrics_file_saved	Sangtekst også gemt i filen: den følger med sangen, når du sender den.
+lyrics_file_failed	Sangtekst gemt i Stone, men ikke i filen: %1$s
+lyrics_file_unsupported	Sangtekst gemt i Stone. Kun .mmpt2-filer kan beholde sangteksten inde i filen.
+settings_section_audio	Lyd
+settings_section_video	Video
+settings_section_notifications	Notifikationer
+personalization_title	Tema og tilpasning
+notify_songs	Nye sange
+notify_videos	Nye videoer
+notify_when	Hvornår der gives besked
+notify_instant	Med det samme
+notify_scheduled	I en planlagt daglig oversigt
+notify_time	Tidspunkt for oversigt
+reminder_time	Tidspunkt for påmindelse
+music_reminders_hint	En daglig invitation til at lytte til musik på det tidspunkt, du vælger.
+reminder_title	Tid til din musik
+reminder_text	Tryk for at åbne Stone og lytte videre.
+notify_inexact	For at spare batteri kan Android vise planlagte notifikationer et par minutter før eller efter.
+settings_output_and_alerts	Lydudgang
+audio_levels_pick	Vælg en tilstand, og justér lyden.
+audio_levels_sleepy_hint	Blød lyd
+audio_levels_balanced_hint	Til hverdag
+audio_levels_hifi_hint	Mere kraft
+audio_levels_custom_hint	Som du vil
+audio_levels_active	Aktiv
+audio_levels_independent	Egne indstillinger for denne tilstand
+audio_levels_max	Maksimal lydstyrke
+audio_levels_gain	Forstærkning
+audio_levels_saved	Ændringerne gemmes kun i denne tilstand.
+tags_auto_title	Udfyld automatisk
+tags_auto_searching	Søger efter sangen…
+tags_auto_none	Denne sang blev ikke fundet.
+tags_auto_offline	Ingen forbindelse til kataloget. Tjek internettet.
+video_unlock	Lås op
+video_lock	Lås skærmen
+video_size	Størrelse
+video_background_play	Afspilning i baggrunden
+video_night_mode	Nattilstand
+video_brightness	Lysstyrke
+video_volume	Lydstyrke
+video_properties	Egenskaber
+video_duration	Varighed
+video_resolution	Opløsning
+video_file_size	Filstørrelse
+video_modified	Ændret
+crash_last_title	Seneste uventede lukning
+crash_last_hint	Kopiér eller del, så vi kan rette det. Gemmes kun på denne telefon.
+crash_copy	Kopiér
+hub_link_permission	Forbindelse til Gateway Hub
+act_permission	Kommandoer mellem familiens apps
+quick_tools	Hurtigværktøjer
+mode_on	Til
+mode_off	Fra
+look_tab_appearance	Udseende
+look_tab_player	Afspiller
+look_tab_identity	Identitet
+artwork_spin	Drej under afspilning
+look_preview	Forhåndsvisning
+look_preview_song	Eksempelsang
+genre_sort_name	Navn (A–Å)
+genre_sort_name_reverse	Navn (Å–A)
+genre_sort_most	Flest sange først
+genre_sort_least	Færrest sange først
+hub_ipc_title	IPC-forbindelse til Gateway Hub
+hub_ipc_intro	Stone åbner ingen porte og har intet offentligt link: dens værktøjer er kun tilgængelige for Arka (Gateway Hub) via Androids indbyggede IPC. Arka bestemmer, hvad den bruger med stemmen, i chatten eller via sin eksterne bro.
+hub_ipc_on	Arka kan bruge Stones værktøjer
+hub_ipc_off	Ingen uden for Stone kan bruge dens værktøjer
+hub_ipc_secure	Signatur bekræftet · godkendt IPC-kanal
+hub_ipc_secure_hint	Kun den officielle Arka-pakke med din egen signatur. Hver anmodning er signeret (HMAC-SHA256 pr. session). 0 åbne porte.
+hub_ipc_go	Gå til Hub
+hub_ipc_activity	Seneste aktivitet
+hub_ipc_none	Arka har ikke kaldt noget endnu.
+hub_ipc_denied	afvist
+hub_ipc_no_arka	Installér Arka (Gateway Hub) for at forbinde Stone.
+hub_ipc_status_on	Forbundet via IPC
+hub_ipc_status_off	Fra
+motor_folder	Destinationsmappe
+conv_menu	Konverter
+conv_hint	Konvertér musik til .mmpt2 og video til .mmpt5, Stones egne formater: det er kun dem, den afspiller. Vælg kilde- og destinationsmappe; originalerne forbliver uændrede.
+conv_formats	Modtager MP3, M4A, AAC, FLAC, OGG og WAV (til .mmpt2) og video MP4, MOV, M4V og 3GP (til .mmpt5, med eget videocodec; hver video tager et par minutter).
+conv_source	Kildemappe
+conv_destination	Destinationsmappe
+conv_no_folder	Ikke valgt
+conv_pick	Vælg mappe
+conv_change	Skift
+conv_start	Start konvertering
+conv_stop	Stop
+conv_slow	Konvertér i roligt tempo
+conv_slow_hint	Én sang ad gangen, med pauser: telefonen bliver ikke varm, og andre apps kører glat. Tager længere tid.
+conv_same_folder	Kilde og destination kan ikke være samme mappe.
+conv_progress	Konverterer %1$d af %2$d: %3$s
+conv_done	Færdig: %1$d konverteret, %2$d fandtes allerede, %3$d med fejl.
+conv_completed#one	%1$d allerede konverteret sang fik cover og tags fra originalen.
+conv_completed#other	%1$d allerede konverterede sange fik cover og tags fra originalen.
+conv_stopped	Stoppet: %1$d konverteret, %2$d fandtes allerede, %3$d med fejl. Du kan genoptage resten.
+conv_empty	Kildemappen indeholder ingen lyd eller video i et understøttet format.
+conv_no_engine	Stones motor er ikke tilgængelig på denne telefon.
+conv_no_access	Stone kan ikke læse kildemappen eller skrive til destinationsmappen.
+new_music_channel	Ny musik at konvertere
+new_music_text	Konvertér til .mmpt2 / .mmpt5? Kun denne musik konverteres, ikke hele mappen.
+new_music_convert	Konvertér
+new_music_busy	Konverteren kører allerede. Se Indstillinger › Konverter.
+new_music_title#one	%1$d ny sang ikke konverteret
+new_music_title#other	%1$d nye sange ikke konverteret
+new_music_converting#one	Konverterer %1$d ny fil…
+new_music_converting#other	Konverterer %1$d nye filer…
+color_palette	Palet
+sort_language	Sprog
+tags_language_hint	F.eks.: dan, eng, dansk
+playlist_edit	Redigér
+playlist_change_image	Skift billede
+add_songs	Tilføj sange
+add_action	Tilføj
+delete_playlist	Slet playliste
+delete_playlist_message	Listen slettes; sangene bliver i dit bibliotek.
+sort_added	Rækkefølge tilføjet
+rename	Omdøb
+playlist_remove_selected	Fjern (%1$d)
+state_error_title	Noget gik galt
+state_error_message	Det kunne ikke gennemføres. Du kan gå tilbage eller prøve igen.
+state_retry	Prøv igen
+state_back	Tilbage
+state_offline	Ingen forbindelse. Det, der kræver internet, sker, når du er online igen.
+state_loading	Indlæser
+state_songs_message	Vælg mappen, hvor du gemmer din musik, så viser Stone den her.
+state_songs_action	Vælg mappe med musik
+state_videos_message	Vælg mappen, hvor du gemmer dine videoer, så vises de her.
+state_videos_action	Vælg mappe med videoer
+state_search_message	Prøv med andre ord, eller ryd søgningen.
+state_smart_empty_title	Ingen sange her endnu
+state_favorites_message	Tryk på hjertet ved en sang, så vises den her.
+state_recent_message	De sange, du lytter til, vises her.
+state_most_message	Lyt til musik, så ser du her, hvad der spilles mest.
+state_lyrics_message	Sange med gemt tekst vises her.
+state_picker_empty_title	Der er ingen sange tilbage at tilføje
+state_picker_empty_message	Alle dine sange er allerede på denne playliste.
+state_playlist_name_required	Skriv et navn til playlisten.
+state_video_date_invalid	Brug ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med en dato, der findes.
+state_hex_invalid	Brug formatet #RRGGBB, for eksempel #C5A65C.
+state_cover_download_failed	Omslaget kunne ikke hentes. Tjek internettet, eller vælg et fra dit galleri.

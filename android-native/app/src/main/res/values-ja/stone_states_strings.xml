@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">問題が発生しました</string>
+    <string name="state_error_message">完了できませんでした。戻るか、もう一度お試しください。</string>
+    <string name="state_retry">再試行</string>
+    <string name="state_back">戻る</string>
+    <string name="state_offline">オフラインです。インターネットが必要な操作は接続が戻ったときに行われます。</string>
+    <string name="state_loading">読み込み中</string>
+    <string name="state_songs_message">音楽を保存しているフォルダを選ぶと、Stone がここに表示します。</string>
+    <string name="state_songs_action">音楽フォルダを選ぶ</string>
+    <string name="state_videos_message">動画を保存しているフォルダを選ぶと、ここに表示されます。</string>
+    <string name="state_videos_action">動画フォルダを選ぶ</string>
+    <string name="state_search_message">別の言葉で試すか、検索をクリアしてください。</string>
+    <string name="state_smart_empty_title">まだ曲がありません</string>
+    <string name="state_favorites_message">曲のハートをタップすると、ここに表示されます。</string>
+    <string name="state_recent_message">再生した曲がここに表示されます。</string>
+    <string name="state_most_message">音楽を聴くと、よく再生される曲がここに表示されます。</string>
+    <string name="state_lyrics_message">歌詞を保存した曲がここに表示されます。</string>
+    <string name="state_picker_empty_title">追加できる曲はありません</string>
+    <string name="state_picker_empty_message">すべての曲がすでにこのプレイリストに入っています。</string>
+    <string name="state_playlist_name_required">プレイリストの名前を入力してください。</string>
+    <string name="state_video_date_invalid">実在する日付で YYYY、YYYY-MM、または YYYY-MM-DD を使用してください。</string>
+    <string name="state_hex_invalid">#RRGGBB の形式で入力してください（例: #C5A65C）。</string>
+    <string name="state_cover_download_failed">カバーをダウンロードできませんでした。インターネットを確認するか、ギャラリーから選んでください。</string>
+</resources>

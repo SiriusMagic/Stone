@@ -1,6 +1,8 @@
 package com.zirakusa.stone.nativeapp.feature.library.video
 
 import androidx.compose.foundation.clickable
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -53,7 +55,7 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHeader
         } else Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 12.dp, top = 8.dp, bottom = 8.dp),
             verticalAlignment = Alignment.CenterVertically) {
             if (selectedFolder != null) IconButton(onClick = { selectedFolder = null; folderBrowser = true }) {
-                Icon(Icons.Default.ArrowBack, stringResource(R.string.back))
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back))
             }
             Text(if (selectedFolder != null) selectedFolder.orEmpty()
                 else pluralStringResource(R.plurals.video_count,
@@ -81,7 +83,7 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHeader
                             Text(pluralStringResource(R.plurals.video_count, items.size, items.size), color = StonePalette.SongSubtitle,
                                 fontSize = 13.sp)
                         }
-                        Icon(Icons.Default.ChevronRight, null, tint = StonePalette.Muted)
+                        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = StonePalette.Muted)
                     }
                 }
             }

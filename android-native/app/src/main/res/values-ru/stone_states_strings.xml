@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Что-то пошло не так</string>
+    <string name="state_error_message">Не удалось завершить. Можно вернуться или попробовать снова.</string>
+    <string name="state_retry">Повторить</string>
+    <string name="state_back">Назад</string>
+    <string name="state_offline">Нет подключения. То, что требует интернета, выполнится, когда связь появится.</string>
+    <string name="state_loading">Загрузка</string>
+    <string name="state_songs_message">Выберите папку, где хранится ваша музыка, и Stone покажет её здесь.</string>
+    <string name="state_songs_action">Выбрать папку с музыкой</string>
+    <string name="state_videos_message">Выберите папку, где хранятся ваши видео, и они появятся здесь.</string>
+    <string name="state_videos_action">Выбрать папку с видео</string>
+    <string name="state_search_message">Попробуйте другие слова или очистите поиск.</string>
+    <string name="state_smart_empty_title">Здесь пока нет песен</string>
+    <string name="state_favorites_message">Нажмите на сердечко у песни, и она появится здесь.</string>
+    <string name="state_recent_message">Здесь появятся песни, которые вы слушаете.</string>
+    <string name="state_most_message">Слушайте музыку, и здесь вы увидите, что звучит чаще всего.</string>
+    <string name="state_lyrics_message">Здесь появятся песни с сохранённым текстом.</string>
+    <string name="state_picker_empty_title">Больше нечего добавить</string>
+    <string name="state_picker_empty_message">Все ваши песни уже есть в этом плейлисте.</string>
+    <string name="state_playlist_name_required">Введите название плейлиста.</string>
+    <string name="state_video_date_invalid">Используйте ГГГГ, ГГГГ-ММ или ГГГГ-ММ-ДД с существующей датой.</string>
+    <string name="state_hex_invalid">Используйте формат #RRGGBB, например #C5A65C.</string>
+    <string name="state_cover_download_failed">Не удалось скачать обложку. Проверьте интернет или выберите обложку из галереи.</string>
+</resources>

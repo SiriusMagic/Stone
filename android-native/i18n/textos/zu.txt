@@ -1,0 +1,621 @@
+home	Ikhaya
+choose_song_to_play	Khetha ingoma ozoyidlala
+open_player	Vula isidlali
+open_video	Vula ividiyo
+playback_channel	Ukudlala
+choose_folder	Engeza ifolda
+search	Sesha izingoma, abaculi, ama-albhamu…
+songs	Izingoma
+folders	Amafolda
+artists	Abaculi
+albums	Ama-albhamu
+no_results	Azikho izingoma ezitholakele.
+scan_failed	Ayikwazanga ukubuyekeza umtapo. Umtapo wangaphambilini ugciniwe; zama futhi kamuva.
+scan_folder_unreadable	Ayikwazi ukufunda i-%1$s. Thepha lapha ukuze uyikhethe futhi; umtapo osele ubuyekeziwe.
+playback_failed	Le ngoma ayikwazi ukudlalwa. Hlola ifayela nemvume yefolda yalo.
+playback_connect_failed	Ayikwazanga ukuxhuma esidlalini. Vula i-Stone futhi.
+play	Dlala
+pause	Misa okwesikhashana
+next	Okulandelayo
+previous	Okwangaphambilini
+back	Emuva
+shuffle	Xuba
+repeat	Phinda
+volume	Ivolumu
+queue	Okulandelayo
+now_playing	Okudlalayo manje
+seek	Indawo yokudlala
+search_toggle	Sesha
+clear_search	Sula usesho
+no_songs	Azikabikho izingoma
+videos	Amavidiyo
+video_count#one	Ividiyo engu-%1$d
+video_count#other	Amavidiyo angu-%1$d
+audio_only	Umsindo kuphela
+video_folders	Amafolda wamavidiyo
+video_layout_grid	Bonisa njengegridi
+video_layout_list	Bonisa njengohlu
+playlists	Uhlu lwezingoma
+sort	Hlunga
+settings	Izilungiselelo
+sort_title	Isihloko (A–Z)
+sort_duration	Ubude besikhathi
+sort_size	Usayizi
+sort_most_played	Ezilalelwe kakhulu
+sort_lyrics	Amagama ezingoma
+ascending	Ukukhuphuka
+descending	Ukwehla
+song_count#one	Ingoma engu-%1$d
+song_count#other	Izingoma ezingu-%1$d
+tap_to_play	Thepha ukuze udlale
+player_now	Okudlalayo manje
+close_player	Vala isidlali
+favorite	Intandokazi
+more_options	Okwengeziwe
+equalizer	Isilinganisi somsindo
+analyze_audio	Hlaziya umsindo
+compare_original	Qhathanisa nokokuqala
+lyrics	Amagama engoma
+lyrics_badge	Amagama
+lyrics_add	Engeza amagama
+lyrics_edit	Hlela amagama
+lyrics_paste	Namathisela
+save	Londoloza
+lyrics_placeholder	Namathisela amagama engoma noma okuqukethwe kwe-LRC…
+no_lyrics	Awekho amagama
+search_lyrics	Sesha amagama
+lyrics_browser_title	Sesha amagama
+lyrics_browser_copy	Kopisha
+lyrics_select_to_copy	Khetha umbhalo kuqala.
+go_to_current_song	Iya engomeni yamanje
+clear_queue	Sula ulayini
+clear_queue_title	Sula ulayini wokudlala
+clear_queue_message	Sula ulayini wokudlala wamanje?
+hold_to_reorder	Bamba ukuze ushintshe ukulandelana
+repeat_one	Phinda eyodwa
+repeat_all	Phinda zonke
+tag_editor	Isihleli samathegi
+cover	Ikhava
+add_to_playlist	Engeza ohlwini
+share	Yabelana
+speed	Ijubane
+set_ringtone	Setha njengeringithoni
+sleep_timer	Isikhathi sokulala
+sleep_timer_active	Isikhathi sokulala sivuliwe
+delete	Susa
+manage	Phatha
+delete_album	Susa i-albhamu
+select_all	Khetha konke
+selected_count#one	Okukhethiwe okungu-%1$d
+selected_count#other	Okukhethiwe okungu-%1$d
+delete_selected_message#one	Susa ingoma ekhethiwe engu-%1$d?
+delete_selected_message#other	Susa izingoma ezikhethiwe ezingu-%1$d?
+video_scale	Isikali
+default_value	Okuzenzakalelayo
+off	Vala
+minutes_later#one	Ngemuva kweminithi elingu-%1$d
+minutes_later#other	Ngemuva kwamaminithi angu-%1$d
+finish_current_track	Qedela ingoma yokugcina
+custom_sleep_time	Isikhathi esizenzele
+hours	h
+minutes_short	imz
+set_sleep_timer	Setha isikhathi sokulala
+custom	Ngokwakho
+set_custom	Setha
+artist	Umculi
+album	I-albhamu
+genre	Uhlobo
+ringtone_start	Ukuqala kwesiqephu: %1$s
+ringtone_ready	Iringithoni isethiwe
+ringtone_failed	Ayikwazanga ukusetha iringithoni
+allow_and_continue	Vumela futhi uqhubeke
+delete_song_title	Susa ingoma?
+delete_song_message	Ingoma izodluliselwa kokuthi Okususwe muva nje. Ifayela ngokwalo alikasuswa.
+cancel	Khansela
+eq_normal	Okujwayelekile
+eq_bass	Ukukhulisa i-bass
+eq_voice	Ukukhulisa izwi
+eq_treble	Ukukhulisa i-treble
+eq_pop	I-Pop
+eq_custom	Ngokwakho
+eq_by_genre	Ngohlobo
+eq_by_genre_hint	Uma ingoma ishintsha, kusetshenziswa ukulungiselela kohlobo lwayo (i-electronic, i-rock, i-Latin…). Uma ingenalo uhlobo, ukulungiselela kwakho kuhlala.
+eq_hiphop	I-Hip-hop
+eq_rock	I-Rock
+eq_electronic	I-Electronic
+eq_heavy_metal	I-Heavy metal
+eq_folk	Umculo wesintu
+eq_dance	Umdanso
+eq_jazz	I-Jazz
+eq_classical	I-Classical
+eq_latin	I-Latin
+favorite_songs	Izingoma ezithandwayo
+recently_played	Ezidlalwe muva nje
+most_played	Ezidlalwe kakhulu
+with_lyrics	Ezinamagama
+new_playlist	Uhlu olusha
+playlist_name	Igama lohlu
+create	Dala
+add_to_playlist_title	Engeza ohlwini
+no_playlists	Dala uhlu kuqala
+recently_deleted	Okususwe muva nje
+restore	Buyisela
+recently_deleted_hint	Buyisela noma usule unomphela kudivayisi.
+trash_empty	Udoti awunalutho.
+empty_trash	Thulula
+delete_forever	Susa unomphela
+delete_forever_title	Susa unomphela?
+delete_forever_message#one	Ifayela lengoma engu-%1$d lizosuswa kudivayisi. Lokhu akukwazi ukuhlehliswa.
+delete_forever_message#other	Amafayela ezingoma ezingu-%1$d azosuswa kudivayisi. Lokhu akukwazi ukuhlehliswa.
+delete_forever_failed#one	Ayikwazanga ukusula ifayela elingu-%1$d. Hlola imvume yefolda.
+delete_forever_failed#other	Ayikwazanga ukusula amafayela angu-%1$d. Hlola imvume yefolda.
+video_media	Amavidiyo
+no_videos	Awakabikho amavidiyo
+choose_video_folder	Khetha ifolda yamavidiyo
+hardware_acceleration	Ukusheshisa kwe-hardware
+hardware_acceleration_intro	Ukutholakala kuncike kudivayisi, ekuphumeni komsindo nefomethi.
+accel_automatic	Ngokuzenzakalela
+accel_disabled	Kuvaliwe
+accel_decoding	Ukusheshisa ukuhumusha
+accel_full	Ukusheshisa okugcwele
+accel_adaptive	Ukonga ibhethri kakhulu
+accel_automatic_info	I-Android ikhetha indlela ehambisanayo.
+accel_disabled_info	Ayicela ukusheshisa okwengeziwe.
+accel_decoding_info	Ikhetha ukuhumusha nge-hardware uma kungenzeka.
+accel_full_info	Ikhetha i-offload yomsindo uma i-hardware ihambisana.
+accel_adaptive_info	Inciphisa umsebenzi oqhubekayo: ikhulula iphrosesa uma ukuphuma komsindo kuvuma futhi igcina indlela yokubuyela ephephile.
+hardware_acceleration_note	Ukusheshisa ukuhumusha akufani ne-offload yomsindo. I-Android ingabuyela endleleni evamile.
+settings_theme	Itimu
+immersive_screen	Isikrini esigcwele
+immersive_screen_hint	Ifihla amabha esistimu kulo lonke uhlelo: ikhaya, umtapo, isidlali, amavidiyo, uhlu nezilungiselelo. I-Android ingawabonisa okwesikhashana ngokunyakaza.
+settings_language	Ulimi
+settings_playback	Izilungiselelo zokudlala
+video_settings	Ividiyo
+video_settings_hint	Amavidiyo avundlile avuleka esikrinini esigcwele futhi asigcwalise ngaphandle kokuhlanekezela. Ungashintsha ukusika ezilawulini zesidlali.
+video_controls	Izilawuli zevidiyo
+video_controls_hint	Khetha futhi uhlele izithonjana ezingaphansi kokubuka kuqala nasesidlalini sevidiyo.
+video_preview_empty	Ukubuka kuqala kwevidiyo
+video_preview_empty_hint	Qala ngokukhetha ividiyo. I-Stone izogcina lapha ebidlalwe ekugcineni.
+move_up	Hambisa phezulu
+move_down	Hambisa phansi
+video_scale_auto	Okuzenzakalelayo (ZOOM uma ivundlile, FIT uma imile)
+video_scale_fit	Lingana (FIT, ngaphandle kokusika)
+video_scale_zoom	Gcwalisa (ZOOM, igcina isilinganiso)
+video_scale_fill	Nweba (FILL, ingahlanekezela)
+video_scale_toggle	Shintsha ukusika
+settings_search_hint	Sesha izilungiselelo…
+settings_no_results	Azikho izilungiselelo zalolu sesho.
+settings_section_library	Umtapo
+settings_section_system	Isistimu
+settings_section_appearance	Ukwenza okwakho
+settings_section_about	Usizo nange-Stone
+playback_section_mode	Imodi nekhwalithi
+playback_section_behavior	Ukuziphatha
+audio_mode	Imodi yokudlala
+system_diagnostics	Ukuhlola kwesistimu okuthuthukisiwe
+system_diagnostics_hint	Isimo se-Stone, inkumbulo, i-CPU, umsindo, ibhethri nezinga lokushisa uma udinga.
+diagnostics_system_status	Isimo sesistimu
+diagnostics_device	Idivayisi
+diagnostics_device_model	Imodeli
+diagnostics_api_level	Izinga le-API
+audio_diagnostics_intro	Le datha ifundwa kuphela uma uvula lesi sikrini. I-Stone ayiqaphi lutho ngemuva.
+refresh_metrics	Vuselela idatha
+device_ram_used	I-RAM yedivayisi esetshenzisiwe
+ram_available	I-RAM etholakalayo
+process_heap	Inkumbulo ye-Stone
+battery_level	Ibhethri
+diagnostics_running	Iyahlaziya…
+start_diagnostics	Qala ukuhlola
+diagnostics_summary	Isifinyezo
+device_memory	Inkumbulo yedivayisi
+diagnostics_audio	Umsindo
+audio_ab_title	Ukuhlolwa komsindo kwe-A/B (ukuhlola kuphela)
+audio_ab_hint	A igcina ukuziphatha kwamanje. B yeqa i-LoudnessEnhancer ngaphandle kokushintsha ivolumu ye-Android noma ye-Stone.
+audio_ab_mode_a	Imodi A: ukuziphatha kwamanje
+audio_ab_mode_b	Imodi B: ngaphandle kwe-LoudnessEnhancer
+audio_ab_mark_loud	Maka ukukhulisa
+audio_ab_mark_normal	Maka ukulinganisa
+diagnostics_energy	Amandla
+diagnostics_advanced	Ukuhlola okuthuthukisiwe
+diagnostic_status	Isimo
+cpu_stone	I-CPU ye-Stone
+cpu_threads	Imicu esebenzayo
+pss_total	Inani le-PSS
+pss_native	I-PSS yendabuko
+pss_dalvik	I-PSS ephethwe
+native_heap	Inqwaba yendabuko
+audio_route	Indlela yomsindo
+audio_errors	Amaphutha okudlala
+audio_latency	Ukubambezeleka
+battery_temperature	Izinga lokushisa lebhethri
+charging_state	Ukushaja
+charging	Iyashaja
+not_charging	Ayishaji
+thermal_status	Isimo sokushisa
+low_memory	Inkumbulo iphansi
+low_memory_threshold	Umkhawulo wenkumbulo ephansi
+session_samples	Izilinganiso esikhathini
+not_available	Akutholakali
+stone_consumption	Ukusetshenziswa kwe-Stone
+stone_consumption_hint	Idatha yenqubo ye-Stone kuphela; akukona ukusetshenziswa okuphelele kwefoni.
+diagnostics_limitations	Ukubambezeleka kwangempela, ukusetshenziswa okuqondile ku-mAh nezinye izici zedivayisi azitholakali ngama-API avamile e-Android. Azibonisiwe njengezilinganiso zangempela.
+export_diagnostics	Yabelana ngombiko we-JSON
+audio_mode_intro	Khetha ukuthi ufuna ukulalela kanjani umculo.
+audio_mode_battery	Ukonga ibhethri
+audio_mode_balanced	Kulinganisiwe
+audio_mode_hifi	I-Cinema
+audio_mode_battery_info	Ukuze ibhethri lihlale isikhathi eside, uma livuliwe linciphisa umthwalo we-CPU futhi limise imiphumela yomsindo.
+audio_mode_balanced_info	Ukulingana phakathi kokusetshenziswa, ukuzinza nekhwalithi.
+audio_mode_hifi_info	Ikhetha ikhwalithi nokusheshisa okugcwele uma idivayisi ivuma.
+quick_action_activated	%1$s kuvuliwe
+about_stone	Mayelana ne-Stone
+feedback_title	Impendulo neziphakamiso
+feedback_report_bug	Bika iphutha
+feedback_suggest_feature	Phakamisa isici
+feedback_send_opinion	Thumela umbono
+feedback_category	Isigaba
+feedback_add_attachment	Engeza isithombe-skrini
+feedback_remove_attachment	Susa okunamathiselwe
+feedback_include_technical	Faka inguqulo, i-Android nesikrini samanje (kungokuzithandela)
+feedback_review_before_share	Akukho okuthunyelwa ngokuzenzakalela. Nguwe okhetha uhlelo lokuthumela.
+feedback_share_title	Yabelana ngombiko we-Stone
+feedback_subject	Umbiko we-Stone
+feedback_no_share_app	Alukho uhlelo lokwabelana ngombiko.
+feedback_type_line	Uhlobo: %1$s
+feedback_category_line	Isigaba: %1$s
+feedback_technical_header	Idatha yobuchwepheshe evunyelwe
+feedback_app_version	Inguqulo ye-Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Isikrini: %1$s
+feedback_shake_title	Nyakazisa ukuze ubike
+feedback_shake_hint	Ivula ifomu uma unyakazisa ifoni ngamabomu.
+feedback_lyrics	Amagama ezingoma
+feedback_ads	Izikhangiso
+feedback_missing_file	Ifayela alitholakalanga
+feedback_unplayable	Ifayela alikwazi ukudlalwa
+feedback_stops	Umculo uyama
+feedback_slow	Uhlelo luhamba kancane
+feedback_other	Okunye
+feedback_details	Imininingwane *
+feedback_details_hint	Sitshele umbono wakho, umqondo noma inkinga…
+feedback_attachments	Izithombe-skrini noma amavidiyo (kungokuzithandela)
+music_reminders	Izikhumbuzi zomculo
+version_label	Inguqulo %1$s
+rate_stone	Sikale
+privacy_policy	Inqubomgomo yobumfihlo
+terms_service	Imigomo yesevisi
+open_source_licenses	Amalayisense omthombo ovulekile
+theme_dark	Amalahle
+theme_gray	Mpunga
+theme_midnight	Phakathi kwamabili
+theme_amoled	Mnyama we-AMOLED
+theme_light	Kukhanyayo
+play_with_others	Dlala nezinye izinhlelo
+play_with_others_hint	Ivumela umsindo we-Stone uxubane nezinye izinhlelo.
+gapless	Ukudlala ngaphandle kokuma
+gapless_hint	Ixhuma izingoma ngaphandle kokuthula phakathi kwazo futhi yeqe ukuthula okuqoshwe ekuqaleni nasekugcineni kwefayela ngalinye.
+crossfade	Ukushintsha kancane
+crossfade_hint	Yehlisa umsindo ekupheleni kwengoma ngayinye ngenkathi elandelayo ingena.
+notify_new_files	Izaziso zamafayela amasha
+audio_output_intro	Bona ukuthi iyiphi indlela yokuphuma i-Android eyisebenzisayo manje. Ukukhetha okuthuthukisiwe kuncike kusistimu nakumadivayisi axhunyiwe.
+audio_output_current	Ukuphuma kwamanje
+audio_output_open_settings	Vula izilungiselelo zomsindo zesistimu
+restore_defaults	Buyisela okuzenzakalelayo
+playlist_cover_title	Ikhava yohlu
+playlist_cover_message	Khetha ikhava yakho noma ubuyele ku-mosaic yamakhava ezenzakalelayo.
+choose_cover	Khetha ikhava
+restore_automatic_cover	Buyisela ezenzakalelayo
+playing	Iyadlala
+empty_playlist	Uhlu olungenalutho
+video_metadata_description	Incazelo noma amazwana
+video_metadata_author	Umbhali noma umdali
+video_metadata_date	Usuku
+video_metadata_genre	Uhlobo
+video_metadata_frame	Sebenzisa ifreyimu yamanje
+video_metadata_internal_status	Izinguquko zamavidiyo e-.mmpt5 zigcinwa ku-Stone ngaphandle kokubhala phezu kwefayela.
+video_metadata_saved_native	I-metadata ibhalwe efayeleni futhi yagcinwa ku-Stone.
+video_metadata_saved_internal	I-metadata igcinwe ku-Stone; ifayela lokuqala alishintshwanga.
+video_metadata_native_failed	Ayikwazanga ukushintsha ifayela. Izinguquko zigcinwe ku-Stone.
+video_metadata_keywords	Amathegi (amagama abalulekile)
+video_metadata_keywords_hint	ikhonsathi, bukhoma, 2024
+video_metadata_date_hint	2024 noma 2024-05-31
+video_metadata_remove_cover	Susa isithonjana
+video_metadata_image_failed	Ayikwazanga ukugcina isithombe
+video_metadata_save_failed	Ayikwazanga ukugcina i-metadata
+device_scan	Skena yonke idivayisi
+device_scan_subtitle	Isesha amafayela akho e-.mmpt2 ne-.mmpt5 kunkomba ye-Android. Uma engavelanga, khetha ifolda yawo.
+device_scan_hint	I-Stone isebenzisa inkomba yemidiya ye-Android: iyashesha futhi ayivuli ifayela ngalinye. Amafolda owakhethe ngesandla asasebenza.
+auto_rescan	Ukuskena okuzenzakalelayo
+auto_rescan_subtitle	Ibuyekeza umtapo uma kuvulwa i-Stone (kanye njalo ngemizuzu engu-15 okungenani).
+device_scan_granted	Ukufinyelela kunikeziwe: yonke idivayisi iyaskenwa.
+device_scan_missing	Imvume yomculo nevidiyo ayikho.
+device_scan_grant	Nika ukufinyelela
+device_scan_open_settings	Vula izilungiselelo zohlelo
+tags_saved_in_file	Amathegi agcinwe efayeleni lokuqala.
+tags_format_unsupported	Amathegi angahlelwa kuphela kumafayela e-.mmpt2. Guqula leli fayela kuqala.
+audio_mode_sleepy	Ukulala
+audio_mode_sleepy_info	Ukulalela embhedeni ngaphandle kokuphazamiseka: ivolumu ephezulu ihlala ku-10 % futhi amazinga aphansi kakhulu azwakala ethambile. Yonga ibhethri.
+audio_mode_sports	Ezemidlalo
+audio_mode_sports_info	Ukugxila ngenkathi uhamba: ikhwalithi enhle nokudlala okuzinzile. Kulungiselelwe ukuvimba umsindo.
+anc_coming_soon	Ukuvimba umsindo kuza nama-headphone anezintambo. Akukatholakali.
+anc	Ukuvimba umsindo (ANC)
+folder_count#one	Ifolda engu-%1$d
+folder_count#other	Amafolda angu-%1$d
+video_rotate	Jikisa isikrini
+video_rewind_10	Emuva 10 s
+video_forward_10	Phambili 10 s
+video_mute	Thulisa
+play_mode	Imodi yokudlala
+information	Ulwazi
+video_scale_short_auto	Okuzenzakalelayo
+video_scale_short_fit	Okokuqala
+video_scale_short_zoom	Gcwalisa
+video_scale_short_fill	Nweba
+repeat_off	Ukuphinda kuvaliwe
+hold_speed_banner	Ijubane lokudlala
+selection_add_to	Engeza ku-
+selection_play_next	Dlala okulandelayo
+selection_no_playlists	Awukabi nalo uhlu. Dala olulodwa kuthebhu ethi Uhlu lwezingoma.
+close	Vala
+tags_edit_title	Hlela amathegi
+video_edit_title	Hlela idatha yevidiyo
+tags_suggestion	Idatha yengoma ephakanyisiwe
+tags_suggestion_name	Igama: %1$s
+tags_suggestion_artist	Umculi: %1$s
+tags_replace	Faka esikhundleni
+tags_name	Igama
+tags_artist_hint	Bhala igama lomculi
+tags_change	Shintsha
+tags_path	Indlela yefayela
+tags_duration	Ubude besikhathi
+tags_size	Usayizi
+video_more_details	Imininingwane eyengeziwe
+color_gold	Igolide
+color_blue	Okuluhlaza okwesibhakabhaka
+color_white	Okumhlophe
+color_coffee	Ikhofi
+color_green	Okuluhlaza
+color_red	Okubomvu
+color_purple	Okunsomi
+color_pink	Okubomvana
+color_soft	Mpunga othambile
+color_accent	Njengombala wokugcizelela
+theme_coffee	Ikhofi
+theme_golden	Igolide elimnyama
+custom_intro	Shintsha imibala, osayizi, izithombe negama le-Stone. Ubona izinguquko ngokushesha.
+custom_accent	Umbala wokugcizelela (imigqa, ukukhetha, izithonjana ezisebenzayo)
+custom_text_color	Umbala wombhalo
+custom_icon_color	Umbala wezithonjana
+custom_font_size	Usayizi wefonti
+custom_icon_size	Usayizi wezithonjana
+custom_background	Isithombe sangemuva
+custom_avatar	Isithombe sakho (ku-Stone kuphela)
+custom_pick_image	Khetha kugalari
+custom_remove_image	Susa
+custom_app_name	Igama lohlelo
+custom_app_name_hint	Libonakala ku-Stone nakusinqamuleli.
+custom_shortcut	Dala isinqamuleli ngaleli gama nesithombe
+custom_shortcut_hint	I-Android ayivumeli uhlelo ukuthi lushintshe isithonjana salo noma igama ohlwini lwezinhlelo; isinqamuleli sivela esikrinini sasekhaya nesithombe negama olikhethile.
+custom_shortcut_unsupported	Isiqalisi sakho asisekeli izinqamuleli eziphiniwe.
+custom_reset	Setha kabusha ukwenza okwakho
+audio_mode_custom	Ngokwakho
+audio_mode_custom_info	Ivolumu yakho ephezulu nokukhulisa (Izilungiselelo › Amazinga omsindo).
+audio_levels_title	Amazinga omsindo
+audio_levels_intro	Lungisa ivolumu ephezulu nokukhulisa kwemodi ngayinye. Ukukhulisa kwehlisa noma kukhulise umsindo ngaphezu kwevolumu ye-Android.
+audio_levels_battery	Ukonga ibhethri kuhlala kusebenzisa i-100 % ye-Android, ngaphandle kwemiphumela.
+audio_levels_reset	Buyisela amazinga
+layout_compact_action	Bonisa njengohlu oluncane
+theme_ocean	Ulwandle
+theme_forest	Ihlathi
+theme_wine	Iwayini
+theme_violet	I-Violet
+theme_slate	Itshe le-slate
+api_copied	Kukopishiwe
+api_confirm_title	Umenzeli ufuna ukwenza ushintsho
+api_confirm_allow	Vumela
+api_confirm_deny	Yenqaba
+color_orange	Owolintshi
+color_teal	Okuluhlaza-okwesibhakabhaka
+color_custom	Okwami
+custom_hue	Umbala
+custom_saturation	Ukugcwala
+custom_brightness	Ukukhanya
+custom_color_hint	Hambisa izislayida noma ubhale umbala, isibonelo #3FA7FF.
+custom_launcher_icon	Isilwane sophawu nesithonjana sesikrini sasekhaya
+custom_launcher_icon_hint	Isilwane sophawu esikhethiwe sivela ku-Stone nanjengesithonjana sesikrini sasekhaya. Ezinye iziqalisi zithatha imizuzwana embalwa ukuvuselela.
+sleep_timer_remaining	Kusele %1$s · kuze kube %2$s
+sleep_add_minutes	+%1$d imz
+sleep_fade_out	Yehlisa kancane ekugcineni
+sleep_fade_out_hint	Umsindo uyanyamalala kancane engxenyeni yokugcina yeminithi.
+sleep_end_of_track	Ekupheleni kwale ngoma
+crossfade_seconds	%1$d s
+mascot_penguin	Ipengwini
+mascot_panda	Iphanda
+mascot_koala	Ikhowala
+mascot_otter	Umanzini
+feedback_header_hint	Sitshele isiphakamiso sakho, umqondo noma inkinga futhi usisize sithuthukise uhlelo.
+feedback_send_report	Thumela umbiko
+feedback_send_suggestion	Thumela isiphakamiso
+onboarding_choose_language	Khetha ulimi lwakho
+onboarding_start	Qala
+onboarding_permission_title	Ukuze udlale umculo namavidiyo akho
+onboarding_permission_hint	Vumela i-Stone ifinyelele umculo namavidiyo kule foni. Usesho luqala nje uma uvumela, ukuze konke kulunge uma ungena.
+lyrics_auto_title	Thola ngokuzenzakalela
+lyrics_auto_searching	Iyasesha ku-lrclib.net…
+lyrics_auto_none	Le ngoma ayitholakalanga. Zama kuwebhu.
+lyrics_auto_offline	Akukho ukuxhumana ne-lrclib.net. Zama kuwebhu.
+lyrics_auto_web	Sesha kuwebhu
+lyrics_auto_synced	Kuvumelanisiwe
+lyrics_auto_plain	Umbhalo
+lyrics_auto_match	Ukufana: %1$d %%
+lyrics_browser_select_hint	Cindezela Kopisha: i-Stone ithola amagama futhi iwalethe esihlelini. Uma ingawatholi, wakhethe ekhasini.
+custom_background_wallpaper	Isizinda
+custom_background_focus	Ukugxila
+custom_background_opacity	Ukungabonisi: %1$d %%
+custom_background_hint	Uma ukungabonisi kuphakeme, isithombe sibonakala kangcono kodwa umbhalo kunzima ukuwufunda. Ukugxila kukhanyisa phakathi futhi kufiphalise imiphetho.
+lyrics_browser_failed	Ikhasi alilayishanga. Hlola ukuxhuma kwakho noma ukhethe omunye umthombo ngenhla.
+new_files_split	Izingoma: %1$d · Amavidiyo: %2$d
+notify_new_files_hint	Yazisa uma ukuskena kuthola izingoma noma amavidiyo amasha.
+new_files_title#one	Ifayela elisha elingu-%1$d ku-Stone
+new_files_title#other	Amafayela amasha angu-%1$d ku-Stone
+play_mode_all	Phinda zonke
+play_mode_one	Phinda ingoma eyodwa
+play_mode_shuffle	Dlala zonke ngokuxuba
+playlist_no_songs_yet	Azikabikho izingoma
+artwork_shape	Isimo sekhava
+artwork_round	Isimo esiyindilinga
+artwork_square	Isimo esiyisikwele
+artwork_fullscreen	Isikrini esigcwele
+artwork_fullscreen_hint	Ikhava igcwalisa sonke isidlali, ngemuva kwezilawuli
+genres	Izinhlobo
+genre_unknown	Akunalo uhlobo
+genre_count#one	Uhlobo olungu-%1$d
+genre_count#other	Izinhlobo ezingu-%1$d
+custom_font_style	Isitayela sefonti
+custom_font_roman	Okujwayelekile
+custom_font_italic	Okutsheke
+widget_idle	Thepha ukuze uvule i-Stone
+widget_description	Lawula umculo wakho esikrinini sasekhaya
+recommendations_title	Okunconyelwe wena
+recommendations_empty	Engeza umculo omningi ukuze uthole izincomo.
+lyrics_follow	Landela ingoma
+lyrics_file_saved	Amagama aphinde agcinwa efayeleni: ahamba nengoma uma uyithumela.
+lyrics_file_failed	Amagama agcinwe ku-Stone kodwa hhayi efayeleni: %1$s
+lyrics_file_unsupported	Amagama agcinwe ku-Stone. Amafayela e-.mmpt2 kuphela angagcina amagama ngaphakathi kwawo.
+settings_section_audio	Umsindo
+settings_section_video	Ividiyo
+settings_section_notifications	Izaziso
+personalization_title	Itimu nokwenza okwakho
+notify_songs	Izingoma ezintsha
+notify_videos	Amavidiyo amasha
+notify_when	Nini ukwazisa
+notify_instant	Ngokushesha
+notify_scheduled	Esifinyezweni sansuku zonke esihleliwe
+notify_time	Isikhathi sesifinyezo
+reminder_time	Isikhathi sesikhumbuzi
+music_reminders_hint	Isimemo sansuku zonke sokulalela umculo ngesikhathi osikhethayo.
+reminder_title	Yisikhathi somculo wakho
+reminder_text	Thepha ukuze uvule i-Stone uqhubeke ulalele.
+notify_inexact	Ukuze yonge ibhethri, i-Android ingabonisa izaziso ezihleliwe emizuzwini embalwa ngaphambili noma kamuva.
+settings_output_and_alerts	Ukuphuma komsindo
+audio_levels_pick	Khetha imodi bese ulungisa umsindo.
+audio_levels_sleepy_hint	Umsindo othambile
+audio_levels_balanced_hint	Nsuku zonke
+audio_levels_hifi_hint	Amandla amaningi
+audio_levels_custom_hint	Ngendlela othanda ngayo
+audio_levels_active	Kuyasebenza
+audio_levels_independent	Izilungiselelo ezihlukile zale modi
+audio_levels_max	Ivolumu ephezulu
+audio_levels_gain	Ukukhulisa
+audio_levels_saved	Izinguquko zigcinwa kule modi kuphela.
+tags_auto_title	Gcwalisa ngokuzenzakalela
+tags_auto_searching	Iyasesha ingoma…
+tags_auto_none	Le ngoma ayitholakalanga.
+tags_auto_offline	Akukho ukuxhumana nekhathalogi. Hlola i-inthanethi.
+video_unlock	Vula
+video_lock	Khiya isikrini
+video_size	Usayizi
+video_background_play	Ukudlala ngemuva
+video_night_mode	Imodi yasebusuku
+video_brightness	Ukukhanya
+video_volume	Ivolumu
+video_properties	Izakhiwo
+video_duration	Ubude besikhathi
+video_resolution	Ukucaca
+video_file_size	Usayizi wefayela
+video_modified	Kushintshiwe
+crash_last_title	Ukuvaleka okungalindelekile kokugcina
+crash_last_hint	Kopisha noma wabelane ukuze sikwazi ukukulungisa. Kugcinwe kule foni kuphela.
+crash_copy	Kopisha
+hub_link_permission	Ukuxhumana ne-Gateway Hub
+act_permission	Imiyalo phakathi kwezinhlelo zomndeni
+quick_tools	Amathuluzi asheshayo
+mode_on	Kuvuliwe
+mode_off	Kuvaliwe
+look_tab_appearance	Ukubukeka
+look_tab_player	Isidlali
+look_tab_identity	Ubunikazi
+artwork_spin	Jikisa ngenkathi kudlala
+look_preview	Ukubuka kuqala
+look_preview_song	Isibonelo sengoma
+genre_sort_name	Igama (A–Z)
+genre_sort_name_reverse	Igama (Z–A)
+genre_sort_most	Ezinezingoma eziningi kuqala
+genre_sort_least	Ezinezingoma ezimbalwa kuqala
+hub_ipc_title	Ukuxhumana kwe-IPC ne-Gateway Hub
+hub_ipc_intro	I-Stone ayivuli amachweba futhi ayinalo ikheli lomphakathi: amathuluzi ayo atholakala ku-Arka (Gateway Hub) kuphela nge-IPC yendabuko ye-Android. I-Arka inquma ukuthi isebenzise ini ngezwi, engxoxweni noma ngebhuloho layo langaphandle.
+hub_ipc_on	I-Arka ingasebenzisa amathuluzi e-Stone
+hub_ipc_off	Akekho ongaphandle kwe-Stone ongasebenzisa amathuluzi ayo
+hub_ipc_secure	Isiginesha iqinisekisiwe · isiteshi se-IPC esiqinisekisiwe
+hub_ipc_secure_hint	Iphakheji esemthethweni ye-Arka kuphela, enesiginesha yakho. Isicelo ngasinye sisayiniwe (HMAC-SHA256 ngesikhathi ngasinye). Amachweba avulekile angu-0.
+hub_ipc_go	Iya ku-Hub
+hub_ipc_activity	Umsebenzi wakamuva
+hub_ipc_none	I-Arka ayikabizi lutho.
+hub_ipc_denied	kwenqatshiwe
+hub_ipc_no_arka	Faka i-Arka (Gateway Hub) ukuze uxhume i-Stone.
+hub_ipc_status_on	Kuxhunywe nge-IPC
+hub_ipc_status_off	Kuvaliwe
+motor_folder	Ifolda okuyiwa kuyo
+conv_menu	Isiguquli
+conv_hint	Guqula umculo ube yi-.mmpt2 nevidiyo ibe yi-.mmpt5, amafomethi e-Stone uqobo: idlala lawo kuphela. Khetha ifolda yomthombo nefolda okuyiwa kuyo; okokuqala kuhlala kungashintshile.
+conv_formats	Yamukela i-MP3, M4A, AAC, FLAC, OGG ne-WAV (kube yi-.mmpt2) namavidiyo e-MP4, MOV, M4V ne-3GP (kube yi-.mmpt5, nekhodeki yayo yevidiyo; ividiyo ngayinye ithatha imizuzu embalwa).
+conv_source	Ifolda yomthombo
+conv_destination	Ifolda okuyiwa kuyo
+conv_no_folder	Akukhethiwe
+conv_pick	Khetha ifolda
+conv_change	Shintsha
+conv_start	Qala ukuguqula
+conv_stop	Misa
+conv_slow	Guqula kancane
+conv_slow_hint	Ingoma eyodwa ngesikhathi, nekhefu: ifoni ayishisi futhi ezinye izinhlelo zisebenza kahle. Kuthatha isikhathi eside.
+conv_same_folder	Umthombo nendawo okuyiwa kuyo ngeke kube ifolda efanayo.
+conv_progress	Iguqula %1$d kwangu-%2$d: %3$s
+conv_done	Kuqediwe: kuguqulwe %1$d, %2$d sezikhona, %3$d zinephutha.
+conv_completed#one	Ingoma engu-%1$d esivele iguqulwe ithole ikhava namathegi okokuqala.
+conv_completed#other	Izingoma ezingu-%1$d esezivele ziguqulwe zithole ikhava namathegi okokuqala.
+conv_stopped	Kumisiwe: kuguqulwe %1$d, %2$d sezikhona, %3$d zinephutha. Ungaqhubeka nokusele.
+conv_empty	Ifolda yomthombo ayinawo umsindo noma ividiyo ngefomethi esekelwayo.
+conv_no_engine	Injini ye-Stone ayitholakali kule foni.
+conv_no_access	I-Stone ayikwazi ukufunda ifolda yomthombo noma ukubhala kufolda okuyiwa kuyo.
+new_music_channel	Umculo omusha ozoguqulwa
+new_music_text	Guqula ube yi-.mmpt2 / .mmpt5? Kuguqulwa lo mculo kuphela, hhayi yonke ifolda.
+new_music_convert	Guqula
+new_music_busy	Isiguquli sesivele siyasebenza. Bona Izilungiselelo › Isiguquli.
+new_music_title#one	Ingoma entsha engu-%1$d engaguqulwanga
+new_music_title#other	Izingoma ezintsha ezingu-%1$d ezingaguqulwanga
+new_music_converting#one	Iguqula ifayela elisha elingu-%1$d…
+new_music_converting#other	Iguqula amafayela amasha angu-%1$d…
+color_palette	Iphalethi
+sort_language	Ulimi
+tags_language_hint	Isib.: zul, eng, isiZulu
+playlist_edit	Hlela
+playlist_change_image	Shintsha isithombe
+add_songs	Engeza izingoma
+add_action	Engeza
+delete_playlist	Susa uhlu
+delete_playlist_message	Uhlu luzosuswa; izingoma zizohlala emtapweni wakho.
+sort_added	Ukulandelana kokwengezwa
+rename	Qamba kabusha
+playlist_remove_selected	Susa (%1$d)
+state_error_title	Kukhona okungahambanga kahle
+state_error_message	Akukwazanga ukuqedwa. Ungabuyela emuva noma uzame futhi.
+state_retry	Zama futhi
+state_back	Emuva
+state_offline	Akukho ukuxhumana. Okudinga i-inthanethi kuzokwenziwa uma usuxhumeke futhi.
+state_loading	Iyalayisha
+state_songs_message	Khetha ifolda ogcina kuyo umculo wakho futhi i-Stone izowubonisa lapha.
+state_songs_action	Khetha ifolda yomculo
+state_videos_message	Khetha ifolda ogcina kuyo amavidiyo akho futhi azovela lapha.
+state_videos_action	Khetha ifolda yamavidiyo
+state_search_message	Zama amanye amagama noma usule ukusesha.
+state_smart_empty_title	Azikho izingoma lapha okwamanje
+state_favorites_message	Thepha inhliziyo yengoma futhi izovela lapha.
+state_recent_message	Izingoma ozilalelayo zizovela lapha.
+state_most_message	Lalela umculo futhi lapha uzobona okudlalwa kakhulu.
+state_lyrics_message	Izingoma ezinamagama alondoloziwe zizovela lapha.
+state_picker_empty_title	Azisekho izingoma ongazengeza
+state_picker_empty_message	Zonke izingoma zakho sezikulolu hlu lokudlala.
+state_playlist_name_required	Bhala igama lohlu lokudlala.
+state_video_date_invalid	Sebenzisa 2024, 2024-05 noma 2024-05-31 ngosuku olukhona.
+state_hex_invalid	Sebenzisa ifomethi ethi #RRGGBB, isibonelo #C5A65C.
+state_cover_download_failed	Ikhava ayikwazanga ukulandwa. Hlola i-inthanethi noma ukhethe eyodwa kugalari yakho.

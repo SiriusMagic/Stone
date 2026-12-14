@@ -1,0 +1,621 @@
+home	Baş sahypa
+choose_song_to_play	Çalmak üçin aýdym saýlaň
+open_player	Pleýeri açmak
+open_video	Wideony açmak
+playback_channel	Çalyş
+choose_folder	Bukja goşmak
+search	Aýdymlary, ýerine ýetirijileri, albomlary gözle…
+songs	Aýdymlar
+folders	Bukjalar
+artists	Ýerine ýetirijiler
+albums	Albomlar
+no_results	Aýdym tapylmady.
+scan_failed	Kitaphanany täzeläp bolmady. Öňki kitaphana saklandy; soňrak täzeden synanyşyň.
+scan_folder_unreadable	%1$s okalyp bilinmedi. Ony täzeden saýlamak üçin şu ýere basyň; kitaphananyň galan bölegi täzelendi.
+playback_failed	Bu aýdymy çalyp bolmaýar. Faýly we bukjanyň rugsadyny barlaň.
+playback_connect_failed	Pleýere birigip bolmady. Stone-y täzeden açyň.
+play	Çal
+pause	Sägindir
+next	Indiki
+previous	Öňki
+back	Yza
+shuffle	Garyşyk
+repeat	Gaýtala
+volume	Ses güýji
+queue	Nobat
+now_playing	Häzir çalynýar
+seek	Çalyş ýagdaýy
+search_toggle	Gözleg
+clear_search	Gözlegi arassala
+no_songs	Entek aýdym ýok
+videos	Wideolar
+video_count#one	%1$d wideo
+video_count#other	%1$d wideo
+audio_only	Diňe ses
+video_folders	Wideo bukjalary
+video_layout_grid	Tor görnüşinde
+video_layout_list	Sanaw görnüşinde
+playlists	Pleýlistler
+sort	Tertiple
+settings	Sazlamalar
+sort_title	Ady (A–Z)
+sort_duration	Dowamlylygy
+sort_size	Ölçegi
+sort_most_played	Iň köp diňlenen
+sort_lyrics	Aýdym sözleri
+ascending	Ösýän tertipde
+descending	Kemelýän tertipde
+song_count#one	%1$d aýdym
+song_count#other	%1$d aýdym
+tap_to_play	Çalmak üçin basyň
+player_now	Häzir çalynýar
+close_player	Pleýeri ýap
+favorite	Halanýan
+more_options	Başga hereketler
+equalizer	Ekwalaýzer
+analyze_audio	Sesi derňe
+compare_original	Asyl bilen deňeşdir
+lyrics	Aýdym sözleri
+lyrics_badge	Sözler
+lyrics_add	Söz goş
+lyrics_edit	Sözleri üýtget
+lyrics_paste	Goý
+save	Sakla
+lyrics_placeholder	Aýdymyň sözlerini ýa-da LRC mazmunyny goýuň…
+no_lyrics	Söz ýok
+search_lyrics	Sözleri gözle
+lyrics_browser_title	Sözleri gözle
+lyrics_browser_copy	Göçür
+lyrics_select_to_copy	Ilki teksti saýlaň.
+go_to_current_song	Häzirki aýdyma geç
+clear_queue	Nobaty arassala
+clear_queue_title	Çalyş nobatyny arassala
+clear_queue_message	Häzirki çalyş nobaty arassalansynmy?
+hold_to_reorder	Tertibi üýtgetmek üçin basyp saklaň
+repeat_one	Birini gaýtala
+repeat_all	Hemmesini gaýtala
+tag_editor	Tegler redaktory
+cover	Daşlyk
+add_to_playlist	Pleýliste goş
+share	Paýlaş
+speed	Tizlik
+set_ringtone	Jaň sesi edip goý
+sleep_timer	Uky taýmeri
+sleep_timer_active	Uky taýmeri işleýär
+delete	Poz
+manage	Dolandyr
+delete_album	Albomy poz
+select_all	Hemmesini saýla
+selected_count#one	%1$d saýlandy
+selected_count#other	%1$d saýlandy
+delete_selected_message#one	Saýlanan %1$d aýdym pozulsynmy?
+delete_selected_message#other	Saýlanan %1$d aýdym pozulsynmy?
+video_scale	Masştab
+default_value	Adaty
+off	Öçük
+minutes_later#one	%1$d minutdan soň
+minutes_later#other	%1$d minutdan soň
+finish_current_track	Soňky aýdymy tamamla
+custom_sleep_time	Başga wagt
+hours	sag
+minutes_short	min
+set_sleep_timer	Uky taýmerini goý
+custom	Şahsy
+set_custom	Goý
+artist	Ýerine ýetiriji
+album	Albom
+genre	Žanr
+ringtone_start	Bölegiň başlangyjy: %1$s
+ringtone_ready	Jaň sesi goýuldy
+ringtone_failed	Jaň sesini goýup bolmady
+allow_and_continue	Rugsat ber we dowam et
+delete_song_title	Aýdym pozulsynmy?
+delete_song_message	Aýdym «Ýakynda pozulanlar» bölümine geçiriler. Faýlyň özi entek pozulmaýar.
+cancel	Ýatyr
+eq_normal	Adaty
+eq_bass	Basy güýçlendir
+eq_voice	Sesi güýçlendir
+eq_treble	Ýokary ýygylyklary güýçlendir
+eq_pop	Pop
+eq_custom	Şahsy
+eq_by_genre	Žanr boýunça
+eq_by_genre_hint	Aýdym çalşanda onuň žanrynyň sazlamasy ulanylýar (elektron, rok, latyn…). Žanry ýok bolsa, siziň sazlamaňyz galýar.
+eq_hiphop	Hip-hop
+eq_rock	Rok
+eq_electronic	Elektron
+eq_heavy_metal	Heavy metal
+eq_folk	Halk sazy
+eq_dance	Tans
+eq_jazz	Jaz
+eq_classical	Klassyk
+eq_latin	Latyn
+favorite_songs	Halanýan aýdymlar
+recently_played	Ýakynda diňlenenler
+most_played	Iň köp diňlenenler
+with_lyrics	Sözli
+new_playlist	Täze pleýlist
+playlist_name	Pleýlistiň ady
+create	Döret
+add_to_playlist_title	Pleýliste goş
+no_playlists	Ilki pleýlist dörediň
+recently_deleted	Ýakynda pozulanlar
+restore	Dikelt
+recently_deleted_hint	Dikeldiň ýa-da enjamdan düýbünden pozuň.
+trash_empty	Sebet boş.
+empty_trash	Boşat
+delete_forever	Düýbünden poz
+delete_forever_title	Düýbünden pozulsynmy?
+delete_forever_message#one	%1$d aýdym faýly enjamdan pozular. Muny yzyna gaýtaryp bolmaýar.
+delete_forever_message#other	%1$d aýdym faýly enjamdan pozular. Muny yzyna gaýtaryp bolmaýar.
+delete_forever_failed#one	%1$d faýly pozup bolmady. Bukjanyň rugsadyny barlaň.
+delete_forever_failed#other	%1$d faýly pozup bolmady. Bukjanyň rugsadyny barlaň.
+video_media	Wideolar
+no_videos	Entek wideo ýok
+choose_video_folder	Wideo bukjasyny saýlaň
+hardware_acceleration	Enjam tizlendirmesi
+hardware_acceleration_intro	Elýeterliligi enjama, ses çykyşyna we formata bagly.
+accel_automatic	Awtomatik
+accel_disabled	Öçürilen
+accel_decoding	Dekodlamany tizlendir
+accel_full	Doly tizlendirme
+accel_adaptive	Batareýany iň köp tygşytla
+accel_automatic_info	Android laýyk ýoly saýlaýar.
+accel_disabled_info	Goşmaça tizlendirme soralmaýar.
+accel_decoding_info	Mümkin bolsa, enjam dekodlamasyny saýlaýar.
+accel_full_info	Enjam goldasa, ses offload-yny saýlaýar.
+accel_adaptive_info	Hemişelik işi azaldýar: ses çykyşy rugsat berse prosessory boşadýar we howpsuz ätiýaç ýoly saklaýar.
+hardware_acceleration_note	Dekodlamany tizlendirmek ses offload-y bilen birmeňzeş däl. Android adaty ýola gaýdyp biler.
+settings_theme	Tema
+immersive_screen	Doly ekran
+immersive_screen_hint	Tutuş programmada ulgam panellerini gizleýär: baş sahypa, kitaphana, pleýer, wideolar, pleýlistler we sazlamalar. Android olary hereket bilen wagtlaýyn görkezip biler.
+settings_language	Dil
+settings_playback	Çalyş sazlamalary
+video_settings	Wideo
+video_settings_hint	Keseligine wideolar doly ekranda açylýar we ony bozmazdan doldurýar. Kesilmegi pleýeriň dolandyryşlarynda üýtgedip bilersiňiz.
+video_controls	Wideo dolandyryşlary
+video_controls_hint	Öňünden görkezişiň we wideo pleýeriň aşagyndaky nyşanlary saýlaň we tertipläň.
+video_preview_empty	Wideony öňünden görkeziş
+video_preview_empty_hint	Ilki wideo saýlaň. Stone şu ýerde iň soňky çalnanyny saklar.
+move_up	Ýokary süýşür
+move_down	Aşak süýşür
+video_scale_auto	Awtomatik (keseligine ZOOM, dikligine FIT)
+video_scale_fit	Laýyklaşdyr (FIT, kesmezden)
+video_scale_zoom	Doldur (ZOOM, gatnaşygy saklaýar)
+video_scale_fill	Uzalt (FILL, bozup biler)
+video_scale_toggle	Kesilmegi üýtget
+settings_search_hint	Sazlamalary gözle…
+settings_no_results	Bu gözleg boýunça sazlama ýok.
+settings_section_library	Kitaphana
+settings_section_system	Ulgam
+settings_section_appearance	Şahsylaşdyrma
+settings_section_about	Kömek we Stone barada
+playback_section_mode	Režim we hil
+playback_section_behavior	Özüňi alyp barşy
+audio_mode	Çalyş režimi
+system_diagnostics	Giňişleýin ulgam diagnostikasy
+system_diagnostics_hint	Stone-yň ýagdaýy, ýat, CPU, ses, batareýa we temperatura — gerek bolanda.
+diagnostics_system_status	Ulgam ýagdaýy
+diagnostics_device	Enjam
+diagnostics_device_model	Model
+diagnostics_api_level	API derejesi
+audio_diagnostics_intro	Bu maglumatlar diňe şu ekrany açanyňyzda okalýar. Stone fonda hiç zady yzarlamaýar.
+refresh_metrics	Maglumatlary täzele
+device_ram_used	Enjamda ulanylýan RAM
+ram_available	Elýeterli RAM
+process_heap	Stone-yň ýady
+battery_level	Batareýa
+diagnostics_running	Derňelýär…
+start_diagnostics	Diagnostikany başla
+diagnostics_summary	Jemleme
+device_memory	Enjamyň ýady
+diagnostics_audio	Ses
+audio_ab_title	Ses A/B synagy (diňe diagnostika)
+audio_ab_hint	A häzirki özüňi alyp barşy saklaýar. B Android-yň ýa-da Stone-yň ses güýjüni üýtgetmän LoudnessEnhancer-i aýlanyp geçýär.
+audio_ab_mode_a	A režimi: häzirki özüňi alyp barşy
+audio_ab_mode_b	B režimi: LoudnessEnhancer-siz
+audio_ab_mark_loud	Güýçlenmäni belle
+audio_ab_mark_normal	Deňligi belle
+diagnostics_energy	Energiýa
+diagnostics_advanced	Giňişleýin diagnostika
+diagnostic_status	Ýagdaý
+cpu_stone	Stone CPU
+cpu_threads	Işjeň akymlar
+pss_total	Umumy PSS
+pss_native	Ýerli PSS
+pss_dalvik	Dolandyrylýan PSS
+native_heap	Ýerli heap
+audio_route	Ses ýoly
+audio_errors	Çalyş ýalňyşlyklary
+audio_latency	Gijikme
+battery_temperature	Batareýanyň temperaturasy
+charging_state	Zarýad
+charging	Zarýad alýar
+not_charging	Zarýad almaýar
+thermal_status	Ýylylyk ýagdaýy
+low_memory	Ýat az
+low_memory_threshold	Az ýat çägi
+session_samples	Seansdaky ölçegler
+not_available	Elýeterli däl
+stone_consumption	Stone-yň sarp edişi
+stone_consumption_hint	Diňe Stone prosesiniň maglumatlary; telefonyň umumy sarp edişi däl.
+diagnostics_limitations	Hakyky gijikme, mAh-da takyk sarp ediş we enjamyň käbir aýratynlyklary umumy Android API-leri arkaly elýeterli däl. Olar hakyky ölçeg hökmünde görkezilmeýär.
+export_diagnostics	JSON hasabatyny paýlaş
+audio_mode_intro	Sazy nähili diňlemek isleýändigiňizi saýlaň.
+audio_mode_battery	Batareýa tygşytlamak
+audio_mode_balanced	Deňagramly
+audio_mode_hifi	Kino
+audio_mode_battery_info	Batareýa uzagrak çydar ýaly, işjeň bolanda CPU ýüküni azaldýar we ses effektlerini öçürýär.
+audio_mode_balanced_info	Sarp ediş, durnuklylyk we hil arasyndaky deňagramlylyk.
+audio_mode_hifi_info	Enjam rugsat berse, hili we doly tizlendirmäni saýlaýar.
+quick_action_activated	%1$s işjeňleşdirildi
+about_stone	Stone barada
+feedback_title	Pikir we teklipler
+feedback_report_bug	Ýalňyşlyk barada habar ber
+feedback_suggest_feature	Mümkinçilik teklip et
+feedback_send_opinion	Pikir iber
+feedback_category	Kategoriýa
+feedback_add_attachment	Ekran suratyny goş
+feedback_remove_attachment	Goşundyny aýyr
+feedback_include_technical	Wersiýany, Android-y we häzirki ekrany goş (islege görä)
+feedback_review_before_share	Hiç zat awtomatik iberilmeýär. Haýsy programma arkaly ibermelidigini özüňiz saýlaýarsyňyz.
+feedback_share_title	Stone hasabatyny paýlaş
+feedback_subject	Stone hasabaty
+feedback_no_share_app	Hasabaty paýlaşmak üçin programma ýok.
+feedback_type_line	Görnüşi: %1$s
+feedback_category_line	Kategoriýa: %1$s
+feedback_technical_header	Rugsat berlen tehniki maglumatlar
+feedback_app_version	Stone wersiýasy: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Ekran: %1$s
+feedback_shake_title	Habar bermek üçin silkiň
+feedback_shake_hint	Telefony bilkastlaýyn silkeniňizde formany açýar.
+feedback_lyrics	Aýdym sözleri
+feedback_ads	Mahabat
+feedback_missing_file	Faýl tapylmady
+feedback_unplayable	Faýl çalynmaýar
+feedback_stops	Saz togtaýar
+feedback_slow	Programma haýal işleýär
+feedback_other	Başga
+feedback_details	Jikme-jiklikler *
+feedback_details_hint	Pikiriňizi, ideýaňyzy ýa-da meseläňizi ýazyň…
+feedback_attachments	Ekran suratlary ýa-da wideolar (islege görä)
+music_reminders	Saz ýatlatmalary
+version_label	Wersiýa %1$s
+rate_stone	Bize baha beriň
+privacy_policy	Gizlinlik syýasaty
+terms_service	Hyzmat şertleri
+open_source_licenses	Açyk çeşme ygtyýarnamalary
+theme_dark	Grafit
+theme_gray	Çal
+theme_midnight	Ýary gije
+theme_amoled	AMOLED gara
+theme_light	Ýagty
+play_with_others	Beýleki programmalar bilen çal
+play_with_others_hint	Stone-yň sesiniň beýleki programmalar bilen garyşmagyna rugsat berýär.
+gapless	Arakesmesiz çalyş
+gapless_hint	Aýdymlary arasynda dymyşsyz birleşdirýär we her faýlyň başyndaky we ahyryndaky ýazylan dymyşy geçýär.
+crossfade	Ýumşak geçiş
+crossfade_hint	Her aýdymyň ahyrynda sesi peseldýär, indiki bolsa girip gelýär.
+notify_new_files	Täze faýllar barada bildirişler
+audio_output_intro	Android-yň häzir haýsy çykyşy ulanýandygyny görüň. Giňişleýin saýlaw ulgama we birikdirilen enjamlara bagly.
+audio_output_current	Häzirki çykyş
+audio_output_open_settings	Ulgamyň ses sazlamalaryny aç
+restore_defaults	Adaty sazlamalary dikelt
+playlist_cover_title	Pleýlistiň daşlygy
+playlist_cover_message	Öz daşlygyňyzy saýlaň ýa-da awtomatik daşlyklar mozaikasyna gaýdyň.
+choose_cover	Daşlyk saýla
+restore_automatic_cover	Awtomatigi dikelt
+playing	Çalynýar
+empty_playlist	Boş pleýlist
+video_metadata_description	Düşündiriş ýa-da teswir
+video_metadata_author	Awtor ýa-da döreden
+video_metadata_date	Sene
+video_metadata_genre	Žanr
+video_metadata_frame	Häzirki kadry ulan
+video_metadata_internal_status	.mmpt5 wideolaryndaky üýtgeşmeler faýly üýtgetmän Stone-da saklanýar.
+video_metadata_saved_native	Metamaglumatlar faýla ýazyldy we Stone-da saklandy.
+video_metadata_saved_internal	Metamaglumatlar Stone-da saklandy; asyl faýl üýtgedilmedi.
+video_metadata_native_failed	Faýly üýtgedip bolmady. Üýtgeşmeler Stone-da saklandy.
+video_metadata_keywords	Tegler (açar sözler)
+video_metadata_keywords_hint	konsert, göni ýaýlym, 2024
+video_metadata_date_hint	2024 ýa-da 2024-05-31
+video_metadata_remove_cover	Miniatýurany aýyr
+video_metadata_image_failed	Suraty saklap bolmady
+video_metadata_save_failed	Metamaglumatlary saklap bolmady
+device_scan	Tutuş enjamy skanirle
+device_scan_subtitle	.mmpt2 we .mmpt5 faýllaryňyzy Android indeksinde gözleýär. Görünmese, olaryň bukjasyny saýlaň.
+device_scan_hint	Stone Android media indeksini ulanýar: çalt we her faýly açmaýar. El bilen saýlanan bukjalar hem işleýär.
+auto_rescan	Awtomatik skanirleme
+auto_rescan_subtitle	Stone açylanda kitaphanany täzeleýär (azyndan 15 minutda bir gezek).
+device_scan_granted	Rugsat berildi: tutuş enjam skanirlenýär.
+device_scan_missing	Saz we wideo rugsady ýok.
+device_scan_grant	Rugsat ber
+device_scan_open_settings	Programma sazlamalaryny aç
+tags_saved_in_file	Tegler asyl faýla saklandy.
+tags_format_unsupported	Tegleri diňe .mmpt2 faýllarynda üýtgedip bolýar. Ilki bu faýly öwrüň.
+audio_mode_sleepy	Uky
+audio_mode_sleepy_info	Düşekde päsgel bermän diňlemek üçin: iň ýokary ses 10 % -de galýar we örän pes derejeler ýumşak eşidilýär. Batareýany tygşytlaýar.
+audio_mode_sports	Sport
+audio_mode_sports_info	Hereketde ünsi jemlemek: gowy hil we durnukly çalyş. Ses-küýi basmaga taýýar.
+anc_coming_soon	Ses-küýi basmak simli gulakçynlar bilen geler. Entek elýeterli däl.
+anc	Ses-küýi basmak (ANC)
+folder_count#one	%1$d bukja
+folder_count#other	%1$d bukja
+video_rotate	Ekrany öwür
+video_rewind_10	10 s yza
+video_forward_10	10 s öňe
+video_mute	Sesi öçür
+play_mode	Çalyş režimi
+information	Maglumat
+video_scale_short_auto	Awto
+video_scale_short_fit	Asyl
+video_scale_short_zoom	Doldur
+video_scale_short_fill	Uzalt
+repeat_off	Gaýtalama öçük
+hold_speed_banner	Çalyş tizligi
+selection_add_to	Goş…
+selection_play_next	Indiki çal
+selection_no_playlists	Entek pleýlist ýok. Pleýlistler bölüminde dörediň.
+close	Ýap
+tags_edit_title	Tegleri üýtget
+video_edit_title	Wideo maglumatlaryny üýtget
+tags_suggestion	Teklip edilen aýdym maglumatlary
+tags_suggestion_name	Ady: %1$s
+tags_suggestion_artist	Ýerine ýetiriji: %1$s
+tags_replace	Çalyş
+tags_name	Ady
+tags_artist_hint	Ýerine ýetirijiniň adyny ýazyň
+tags_change	Üýtget
+tags_path	Faýlyň ýoly
+tags_duration	Dowamlylygy
+tags_size	Ölçegi
+video_more_details	Jikme-jiklikler
+color_gold	Altyn
+color_blue	Gök
+color_white	Ak
+color_coffee	Kofe
+color_green	Ýaşyl
+color_red	Gyzyl
+color_purple	Benewşe
+color_pink	Gülgüne
+color_soft	Ýumşak çal
+color_accent	Nygtaw reňki ýaly
+theme_coffee	Kofe
+theme_golden	Goýy altyn
+custom_intro	Reňkleri, ölçegleri, suratlary we Stone-yň adyny üýtgediň. Üýtgeşmeleri derrew görersiňiz.
+custom_accent	Nygtaw reňki (çyzyklar, saýlaw, işjeň nyşanlar)
+custom_text_color	Tekstiň reňki
+custom_icon_color	Nyşanlaryň reňki
+custom_font_size	Şriftiň ölçegi
+custom_icon_size	Nyşanlaryň ölçegi
+custom_background	Fon suraty
+custom_avatar	Suratyňyz (diňe Stone-da)
+custom_pick_image	Galereýadan saýla
+custom_remove_image	Aýyr
+custom_app_name	Programmanyň ady
+custom_app_name_hint	Stone-da we ýarlykda görünýär.
+custom_shortcut	Şu at we surat bilen ýarlyk döret
+custom_shortcut_hint	Android programma sanawyndaky öz nyşanyny ýa-da adyny üýtgetmäge rugsat bermeýär; ýarlyk baş ekranda siz saýlan surat we at bilen peýda bolýar.
+custom_shortcut_unsupported	Işe giriziji berkidilen ýarlyklary goldamaýar.
+custom_reset	Şahsylaşdyrmany täzeden düz
+audio_mode_custom	Şahsy
+audio_mode_custom_info	Iň ýokary ses güýjüňiz we güýçlendirmäňiz (Sazlamalar › Ses derejeleri).
+audio_levels_title	Ses derejeleri
+audio_levels_intro	Her režim üçin iň ýokary ses güýjüni we güýçlendirmäni sazlaň. Güýçlendirme Android-yň ses güýjüniň üstünden sesi peseldýär ýa-da ýokarlandyrýar.
+audio_levels_battery	Batareýa tygşytlamak hemişe Android-yň 100 % -ini effektsiz ulanýar.
+audio_levels_reset	Derejeleri dikelt
+layout_compact_action	Ykjam sanaw görnüşinde
+theme_ocean	Umman
+theme_forest	Tokaý
+theme_wine	Şerap
+theme_violet	Benewşe reňk
+theme_slate	Şifer
+api_copied	Göçürildi
+api_confirm_title	Agent üýtgeşme girizmek isleýär
+api_confirm_allow	Rugsat ber
+api_confirm_deny	Ret et
+color_orange	Mämişi
+color_teal	Gök-ýaşyl
+color_custom	Şahsy
+custom_hue	Öwüşgin
+custom_saturation	Doýgunlyk
+custom_brightness	Ýagtylyk
+custom_color_hint	Süýşgüçleri süýşüriň ýa-da reňki ýazyň, meselem #3FA7FF.
+custom_launcher_icon	Maskot we baş ekran nyşany
+custom_launcher_icon_hint	Saýlanan maskot Stone-da we baş ekran nyşany hökmünde görünýär. Käbir işe girizijiler täzelenmek üçin birnäçe sekunt alýar.
+sleep_timer_remaining	%1$s galdy · %2$s çenli
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Ahyrynda ýuwaşlyk bilen peselt
+sleep_fade_out_hint	Soňky minutda ses ýuwaşlyk bilen ýitýär.
+sleep_end_of_track	Bu aýdymyň ahyrynda
+crossfade_seconds	%1$d s
+mascot_penguin	Pingwin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Suwsamyr
+feedback_header_hint	Teklibiňizi, ideýaňyzy ýa-da meseläňizi ýazyň we programmany gowulandyrmaga kömek ediň.
+feedback_send_report	Hasabat iber
+feedback_send_suggestion	Teklip iber
+onboarding_choose_language	Diliňizi saýlaň
+onboarding_start	Başla
+onboarding_permission_title	Sazyňyzy we wideolaryňyzy çalmak üçin
+onboarding_permission_hint	Stone-a bu telefondaky sazyňyza we wideolaryňyza girmäge rugsat beriň. Rugsat beren badyňyza gözleg başlaýar, şeýdip gireniňizde hemme zat taýýar bolar.
+lyrics_auto_title	Awtomatik tap
+lyrics_auto_searching	lrclib.net-de gözlenýär…
+lyrics_auto_none	Bu aýdym tapylmady. Internetde gözläp görüň.
+lyrics_auto_offline	lrclib.net bilen baglanyşyk ýok. Internetde gözläp görüň.
+lyrics_auto_web	Internetde gözle
+lyrics_auto_synced	Sinhronlaşdyrylan
+lyrics_auto_plain	Tekst
+lyrics_auto_match	Gabat gelme: %1$d %%
+lyrics_browser_select_hint	Göçür düwmesine basyň: Stone sözleri tapyp, redaktora getirer. Tapmasa, olary sahypada saýlaň.
+custom_background_wallpaper	Fon
+custom_background_focus	Fokus
+custom_background_opacity	Dury dällik: %1$d %%
+custom_background_hint	Dury dällik ýokary bolanda surat gowy görünýär, ýöne teksti okamak kynlaşýar. Fokus merkezi ýagtyldýar we gyralaryny garaňkyladýar.
+lyrics_browser_failed	Sahypa ýüklenmedi. Baglanyşygy barlaň ýa-da ýokarda başga çeşme saýlaň.
+new_files_split	Aýdymlar: %1$d · Wideolar: %2$d
+notify_new_files_hint	Skanirleme täze aýdym ýa-da wideo tapanda habar berýär.
+new_files_title#one	Stone-da %1$d täze faýl
+new_files_title#other	Stone-da %1$d täze faýl
+play_mode_all	Hemmesini gaýtala
+play_mode_one	Bir aýdymy gaýtala
+play_mode_shuffle	Hemmesini garyşyk çal
+playlist_no_songs_yet	Entek aýdym ýok
+artwork_shape	Daşlygyň şekili
+artwork_round	Tegelek şekil
+artwork_square	Inedördül şekil
+artwork_fullscreen	Doly ekran
+artwork_fullscreen_hint	Daşlyk dolandyryşlaryň aňyrsynda tutuş pleýeri doldurýar
+genres	Žanrlar
+genre_unknown	Žanrsyz
+genre_count#one	%1$d žanr
+genre_count#other	%1$d žanr
+custom_font_style	Şriftiň stili
+custom_font_roman	Adaty
+custom_font_italic	Kursiw
+widget_idle	Stone-y açmak üçin basyň
+widget_description	Sazyňyzy baş ekrandan dolandyryň
+recommendations_title	Size maslahatlar
+recommendations_empty	Maslahat almak üçin has köp saz goşuň.
+lyrics_follow	Aýdyma eýer
+lyrics_file_saved	Sözler faýla hem saklandy: aýdymy iberseňiz, onuň bilen gider.
+lyrics_file_failed	Sözler Stone-da saklandy, ýöne faýlda däl: %1$s
+lyrics_file_unsupported	Sözler Stone-da saklandy. Diňe .mmpt2 faýllary sözleri öz içinde saklap bilýär.
+settings_section_audio	Ses
+settings_section_video	Wideo
+settings_section_notifications	Bildirişler
+personalization_title	Tema we şahsylaşdyrma
+notify_songs	Täze aýdymlar
+notify_videos	Täze wideolar
+notify_when	Haçan habar bermeli
+notify_instant	Derrew
+notify_scheduled	Meýilleşdirilen gündelik jemlemede
+notify_time	Jemleme wagty
+reminder_time	Ýatlatma wagty
+music_reminders_hint	Siz saýlan wagtda saz diňlemäge gündelik çakylyk.
+reminder_title	Sazyňyzyň wagty geldi
+reminder_text	Stone-y açyp diňlemegi dowam etmek üçin basyň.
+notify_inexact	Batareýany tygşytlamak üçin Android meýilleşdirilen bildirişleri birnäçe minut öň ýa-da soň görkezip biler.
+settings_output_and_alerts	Ses çykyşy
+audio_levels_pick	Režimi saýlaň we sesi sazlaň.
+audio_levels_sleepy_hint	Ýumşak ses
+audio_levels_balanced_hint	Gündelik
+audio_levels_hifi_hint	Has güýçli
+audio_levels_custom_hint	Öz islegiňize görä
+audio_levels_active	Işjeň
+audio_levels_independent	Bu režim üçin aýratyn sazlamalar
+audio_levels_max	Iň ýokary ses
+audio_levels_gain	Güýçlendirme
+audio_levels_saved	Üýtgeşmeler diňe şu režimde saklanýar.
+tags_auto_title	Awtomatik doldur
+tags_auto_searching	Aýdym gözlenýär…
+tags_auto_none	Bu aýdym tapylmady.
+tags_auto_offline	Katalog bilen baglanyşyk ýok. Internedi barlaň.
+video_unlock	Gulpy aç
+video_lock	Ekrany gulpla
+video_size	Ölçeg
+video_background_play	Fonda çal
+video_night_mode	Gijeki režim
+video_brightness	Ýagtylyk
+video_volume	Ses güýji
+video_properties	Häsiýetler
+video_duration	Dowamlylygy
+video_resolution	Çözgüdi
+video_file_size	Faýlyň ölçegi
+video_modified	Üýtgedildi
+crash_last_title	Soňky garaşylmadyk ýapylma
+crash_last_hint	Düzetmegimiz üçin göçüriň ýa-da paýlaşyň. Diňe şu telefonda saklanýar.
+crash_copy	Göçür
+hub_link_permission	Gateway Hub bilen aragatnaşyk
+act_permission	Maşgala programmalarynyň arasyndaky buýruklar
+quick_tools	Çalt gurallar
+mode_on	Açyk
+mode_off	Öçük
+look_tab_appearance	Daşky görnüş
+look_tab_player	Pleýer
+look_tab_identity	Şahsyýet
+artwork_spin	Çalynýarka aýla
+look_preview	Öňünden görkeziş
+look_preview_song	Nusga aýdym
+genre_sort_name	Ady (A–Z)
+genre_sort_name_reverse	Ady (Z–A)
+genre_sort_most	Ilki köp aýdymlylar
+genre_sort_least	Ilki az aýdymlylar
+hub_ipc_title	Gateway Hub bilen IPC aragatnaşygy
+hub_ipc_intro	Stone portlary açmaýar we umumy salgysy ýok: onuň gurallary diňe Arka (Gateway Hub) üçin Android-yň ýerli IPC-si arkaly elýeterli. Nämäni ses, söhbet ýa-da daşarky köprüsi arkaly ulanmalydygyny Arka özi çözýär.
+hub_ipc_on	Arka Stone-yň gurallaryny ulanyp biler
+hub_ipc_off	Stone-dan daşarda hiç kim onuň gurallaryny ulanyp bilmeýär
+hub_ipc_secure	Gol barlandy · tassyklanan IPC kanaly
+hub_ipc_secure_hint	Diňe siziň golyňyzdaky resmi Arka paketi. Her haýyş gol bilen tassyklanýar (her seans üçin HMAC-SHA256). Açyk portlar: 0.
+hub_ipc_go	Hub-a geç
+hub_ipc_activity	Soňky işjeňlik
+hub_ipc_none	Arka entek hiç zat çagyrmady.
+hub_ipc_denied	ret edildi
+hub_ipc_no_arka	Stone-y birikdirmek üçin Arka-ny (Gateway Hub) guruň.
+hub_ipc_status_on	IPC arkaly birikdirildi
+hub_ipc_status_off	Öçürilen
+motor_folder	Maksat bukjasy
+conv_menu	Öwrüji
+conv_hint	Sazy .mmpt2-ä, wideony .mmpt5-e — Stone-yň öz formatlaryna öwrüň: ol diňe olary çalýar. Çeşme we maksat bukjasyny saýlaň; asyl faýllar üýtgemeýär.
+conv_formats	MP3, M4A, AAC, FLAC, OGG we WAV (.mmpt2-ä) hem-de MP4, MOV, M4V we 3GP wideolaryny (.mmpt5-e, wideo kodegi bilen; her wideo birnäçe minut alýar) kabul edýär.
+conv_source	Çeşme bukjasy
+conv_destination	Maksat bukjasy
+conv_no_folder	Saýlanmadyk
+conv_pick	Bukja saýla
+conv_change	Üýtget
+conv_start	Öwürmäge başla
+conv_stop	Togtat
+conv_slow	Haýal öwür
+conv_slow_hint	Bir wagtda bir aýdym, arakesmeler bilen: telefon gyzmaýar we beýleki programmalar rahat işleýär. Köp wagt alýar.
+conv_same_folder	Çeşme we maksat şol bir bukja bolup bilmez.
+conv_progress	%1$d / %2$d öwrülýär: %3$s
+conv_done	Taýýar: %1$d öwrüldi, %2$d eýýäm bar, %3$d ýalňyşly.
+conv_completed#one	Eýýäm öwrülen %1$d aýdym asyl daşlygy we tegleri aldy.
+conv_completed#other	Eýýäm öwrülen %1$d aýdym asyl daşlygy we tegleri aldy.
+conv_stopped	Togtadyldy: %1$d öwrüldi, %2$d eýýäm bar, %3$d ýalňyşly. Galanyny dowam etdirip bilersiňiz.
+conv_empty	Çeşme bukjasynda goldanýan formatda ses ýa-da wideo ýok.
+conv_no_engine	Stone hereketlendirijisi bu telefonda elýeterli däl.
+conv_no_access	Stone çeşme bukjasyny okap ýa-da maksat bukjasyna ýazyp bilmeýär.
+new_music_channel	Öwürmek üçin täze saz
+new_music_text	.mmpt2 / .mmpt5-e öwrülsinmi? Diňe şu saz öwrüler, tutuş bukja däl.
+new_music_convert	Öwür
+new_music_busy	Öwrüji eýýäm işleýär. Sazlamalar › Öwrüji bölümine serediň.
+new_music_title#one	%1$d öwrülmedik täze aýdym
+new_music_title#other	%1$d öwrülmedik täze aýdym
+new_music_converting#one	%1$d täze faýl öwrülýär…
+new_music_converting#other	%1$d täze faýl öwrülýär…
+color_palette	Palitra
+sort_language	Dil
+tags_language_hint	Mysal: tuk, eng, türkmen
+playlist_edit	Üýtget
+playlist_change_image	Suraty üýtget
+add_songs	Aýdym goş
+add_action	Goş
+delete_playlist	Pleýlisti poz
+delete_playlist_message	Pleýlist pozular; aýdymlar kitaphanaňyzda galar.
+sort_added	Goşulan tertibinde
+rename	Adyny üýtget
+playlist_remove_selected	Aýyr (%1$d)
+state_error_title	Bir zat ýalňyş boldy
+state_error_message	Tamamlap bolmady. Yza gaýdyp ýa-da täzeden synanyşyp bilersiňiz.
+state_retry	Täzeden synanyş
+state_back	Yza
+state_offline	Baglanyşyk ýok. Internet gerek zatlar baglanyşyk dikelende ýerine ýetiriler.
+state_loading	Ýüklenýär
+state_songs_message	Sazyňyzy saklaýan bukjaňyzy saýlaň, Stone ony şu ýerde görkezer.
+state_songs_action	Saz bukjasyny saýla
+state_videos_message	Wideolaryňyzy saklaýan bukjaňyzy saýlaň, olar şu ýerde peýda bolar.
+state_videos_action	Wideo bukjasyny saýla
+state_search_message	Başga sözler bilen synanyşyň ýa-da gözlegi arassalaň.
+state_smart_empty_title	Bu ýerde entek aýdym ýok
+state_favorites_message	Aýdymyň ýüregine basyň, ol şu ýerde peýda bolar.
+state_recent_message	Diňleýän aýdymlaryňyz şu ýerde peýda bolar.
+state_most_message	Saz diňläň, bu ýerde iň köp ýaňlanýanlary görersiňiz.
+state_lyrics_message	Sözleri saklanan aýdymlar şu ýerde peýda bolar.
+state_picker_empty_title	Goşmak üçin aýdym galmady
+state_picker_empty_message	Ähli aýdymlaryňyz eýýäm bu pleýlistde.
+state_playlist_name_required	Pleýlist üçin at ýazyň.
+state_video_date_invalid	Bar bolan sene bilen 2024, 2024-05 ýa-da 2024-05-31 görnüşini ulanyň.
+state_hex_invalid	#RRGGBB formatyny ulanyň, mysal üçin #C5A65C.
+state_cover_download_failed	Örtügi ýükläp bolmady. Interneti barlaň ýa-da galereýaňyzdan birini saýlaň.

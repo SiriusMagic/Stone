@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Nešto je pošlo po zlu</string>
+    <string name="state_error_message">Nije se moglo dovršiti. Možeš se vratiti ili pokušati ponovno.</string>
+    <string name="state_retry">Pokušaj ponovno</string>
+    <string name="state_back">Natrag</string>
+    <string name="state_offline">Nema veze. Ono što treba internet obavit će se kad se ponovno povežeš.</string>
+    <string name="state_loading">Učitavanje</string>
+    <string name="state_songs_message">Odaberi mapu u kojoj držiš glazbu i Stone će je prikazati ovdje.</string>
+    <string name="state_songs_action">Odaberi mapu s glazbom</string>
+    <string name="state_videos_message">Odaberi mapu u kojoj držiš videozapise i pojavit će se ovdje.</string>
+    <string name="state_videos_action">Odaberi mapu s videozapisima</string>
+    <string name="state_search_message">Pokušaj s drugim riječima ili obriši pretragu.</string>
+    <string name="state_smart_empty_title">Ovdje još nema pjesama</string>
+    <string name="state_favorites_message">Dodirni srce pjesme i pojavit će se ovdje.</string>
+    <string name="state_recent_message">Pjesme koje slušaš pojavit će se ovdje.</string>
+    <string name="state_most_message">Slušaj glazbu i ovdje ćeš vidjeti što se najviše pušta.</string>
+    <string name="state_lyrics_message">Pjesme sa spremljenim tekstom pojavit će se ovdje.</string>
+    <string name="state_picker_empty_title">Nema više pjesama za dodavanje</string>
+    <string name="state_picker_empty_message">Sve tvoje pjesme već su na ovom popisu za reprodukciju.</string>
+    <string name="state_playlist_name_required">Upiši naziv popisa za reprodukciju.</string>
+    <string name="state_video_date_invalid">Koristi GGGG, GGGG-MM ili GGGG-MM-DD s datumom koji postoji.</string>
+    <string name="state_hex_invalid">Koristi format #RRGGBB, na primjer #C5A65C.</string>
+    <string name="state_cover_download_failed">Omot se nije mogao preuzeti. Provjeri internet ili odaberi jedan iz galerije.</string>
+</resources>

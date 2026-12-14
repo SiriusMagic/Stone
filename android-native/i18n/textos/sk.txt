@@ -1,0 +1,647 @@
+home	Domov
+choose_song_to_play	Vyberte skladbu na prehrávanie
+open_player	Otvoriť prehrávač
+open_video	Otvoriť video
+playback_channel	Prehrávanie
+choose_folder	Pridať priečinok
+search	Hľadať skladby, interpretov, albumy…
+songs	Skladby
+folders	Priečinky
+artists	Interpreti
+albums	Albumy
+no_results	Nenašli sa žiadne skladby.
+scan_failed	Knižnicu sa nepodarilo aktualizovať. Predchádzajúca knižnica zostala zachovaná; skúste to neskôr.
+scan_folder_unreadable	%1$s sa nedá prečítať. Klepnutím sem ho vyberiete znova; zvyšok knižnice je aktuálny.
+playback_failed	Túto skladbu nemožno prehrať. Skontrolujte súbor a povolenie k jeho priečinku.
+playback_connect_failed	Nepodarilo sa pripojiť k prehrávaču. Otvorte Stone znova.
+play	Prehrať
+pause	Pozastaviť
+next	Ďalšia
+previous	Predchádzajúca
+back	Späť
+shuffle	Náhodne
+repeat	Opakovať
+volume	Hlasitosť
+queue	Ďalšie v poradí
+now_playing	Práve hrá
+seek	Pozícia prehrávania
+search_toggle	Hľadať
+clear_search	Vymazať hľadanie
+no_songs	Zatiaľ žiadne skladby
+videos	Videá
+video_count#one	%1$d video
+video_count#few	%1$d videá
+video_count#many	%1$d videa
+video_count#other	%1$d videí
+audio_only	Iba zvuk
+video_folders	Priečinky s videami
+video_layout_grid	Zobraziť ako mriežku
+video_layout_list	Zobraziť ako zoznam
+playlists	Playlisty
+sort	Zoradiť
+settings	Nastavenia
+sort_title	Názov (A-Z)
+sort_duration	Dĺžka
+sort_size	Veľkosť
+sort_most_played	Najpočúvanejšie
+sort_lyrics	Texty
+ascending	Vzostupne
+descending	Zostupne
+song_count#one	%1$d skladba
+song_count#few	%1$d skladby
+song_count#many	%1$d skladby
+song_count#other	%1$d skladieb
+tap_to_play	Klepnutím prehráte
+player_now	Práve hrá
+close_player	Zavrieť prehrávač
+favorite	Obľúbené
+more_options	Viac
+equalizer	Ekvalizér
+analyze_audio	Analyzovať zvuk
+compare_original	Porovnať s originálom
+lyrics	Text
+lyrics_badge	Text
+lyrics_add	Pridať text
+lyrics_edit	Upraviť text
+lyrics_paste	Prilepiť
+save	Uložiť
+lyrics_placeholder	Prilepte text skladby alebo obsah LRC…
+no_lyrics	Bez textu
+search_lyrics	Hľadať text
+lyrics_browser_title	Hľadať text
+lyrics_browser_copy	Kopírovať
+lyrics_select_to_copy	Najprv vyberte text skladby.
+go_to_current_song	Prejsť na aktuálnu skladbu
+clear_queue	Vymazať poradie
+clear_queue_title	Vymazať poradie prehrávania
+clear_queue_message	Vymazať aktuálne poradie prehrávania?
+hold_to_reorder	Podržaním zmeníte poradie
+repeat_one	Opakovať jednu
+repeat_all	Opakovať všetko
+tag_editor	Editor značiek
+cover	Obal
+add_to_playlist	Pridať do playlistu
+share	Zdieľať
+speed	Rýchlosť
+set_ringtone	Nastaviť ako zvonenie
+sleep_timer	Časovač vypnutia
+sleep_timer_active	Časovač vypnutia je aktívny
+delete	Odstrániť
+manage	Spravovať
+delete_album	Odstrániť album
+select_all	Vybrať všetko
+selected_count#one	Vybrané: %1$d
+selected_count#few	Vybrané: %1$d
+selected_count#many	Vybrané: %1$d
+selected_count#other	Vybrané: %1$d
+delete_selected_message#one	Odstrániť %1$d vybranú skladbu?
+delete_selected_message#few	Odstrániť %1$d vybrané skladby?
+delete_selected_message#many	Odstrániť %1$d vybranej skladby?
+delete_selected_message#other	Odstrániť %1$d vybraných skladieb?
+video_scale	Mierka
+default_value	Predvolené
+off	Vypnúť
+minutes_later#one	O %1$d minútu
+minutes_later#few	O %1$d minúty
+minutes_later#many	O %1$d minúty
+minutes_later#other	O %1$d minút
+finish_current_track	Dohrať poslednú skladbu
+custom_sleep_time	Vlastný čas
+hours	h
+minutes_short	min
+set_sleep_timer	Nastaviť časovač vypnutia
+custom	Vlastné
+set_custom	Nastaviť
+artist	Interpret
+album	Album
+genre	Žáner
+ringtone_start	Začiatok úryvku: %1$s
+ringtone_ready	Zvonenie nastavené
+ringtone_failed	Zvonenie sa nepodarilo nastaviť
+allow_and_continue	Povoliť a pokračovať
+delete_song_title	Odstrániť skladbu?
+delete_song_message	Skladba sa presunie do priečinka Nedávno odstránené. Samotný súbor sa zatiaľ neodstráni.
+cancel	Zrušiť
+eq_normal	Normálny
+eq_bass	Zosilnenie basov
+eq_voice	Zosilnenie hlasu
+eq_treble	Zosilnenie výšok
+eq_pop	Pop
+eq_custom	Vlastný
+eq_by_genre	Podľa žánru
+eq_by_genre_hint	Pri zmene skladby sa použije nastavenie jej žánru (elektronika, rock, latino…). Ak žáner nemá, použije sa vaše nastavenie.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Elektronika
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klasická
+eq_latin	Latino
+favorite_songs	Obľúbené skladby
+recently_played	Nedávno prehrané
+most_played	Najprehrávanejšie
+with_lyrics	S textom
+new_playlist	Nový playlist
+playlist_name	Názov playlistu
+create	Vytvoriť
+add_to_playlist_title	Pridať do playlistu
+no_playlists	Najprv vytvorte playlist
+recently_deleted	Nedávno odstránené
+restore	Obnoviť
+recently_deleted_hint	Obnovte alebo natrvalo odstráňte zo zariadenia.
+trash_empty	Kôš je prázdny.
+empty_trash	Vyprázdniť
+delete_forever	Odstrániť natrvalo
+delete_forever_title	Odstrániť natrvalo?
+delete_forever_message#one	Súbor %1$d skladby sa odstráni zo zariadenia. Túto akciu nemožno vrátiť.
+delete_forever_message#few	Súbory %1$d skladieb sa odstránia zo zariadenia. Túto akciu nemožno vrátiť.
+delete_forever_message#many	Súbory %1$d skladby sa odstránia zo zariadenia. Túto akciu nemožno vrátiť.
+delete_forever_message#other	Súbory %1$d skladieb sa odstránia zo zariadenia. Túto akciu nemožno vrátiť.
+delete_forever_failed#one	%1$d súbor sa nedá odstrániť. Skontrolujte povolenie k priečinku.
+delete_forever_failed#few	%1$d súbory sa nedajú odstrániť. Skontrolujte povolenie k priečinku.
+delete_forever_failed#many	%1$d súboru sa nedá odstrániť. Skontrolujte povolenie k priečinku.
+delete_forever_failed#other	%1$d súborov sa nedá odstrániť. Skontrolujte povolenie k priečinku.
+video_media	Videá
+no_videos	Zatiaľ žiadne videá
+choose_video_folder	Vybrať priečinok s videami
+hardware_acceleration	Hardvérová akcelerácia
+hardware_acceleration_intro	Dostupnosť závisí od zariadenia, zvukového výstupu a formátu.
+accel_automatic	Automaticky
+accel_disabled	Vypnuté
+accel_decoding	Akcelerácia dekódovania
+accel_full	Plná akcelerácia
+accel_adaptive	Extrémna úspora batérie
+accel_automatic_info	Android zvolí kompatibilnú cestu.
+accel_disabled_info	Nežiada o ďalšiu akceleráciu.
+accel_decoding_info	Ak je to možné, uprednostňuje hardvérové dekódovanie.
+accel_full_info	Uprednostňuje audio offload, ak je hardvér kompatibilný.
+accel_adaptive_info	Obmedzuje nepretržitú prácu: uvoľní procesor, keď to zvukový výstup dovolí, a ponechá bezpečnú záložnú cestu.
+hardware_acceleration_note	Akcelerácia dekódovania nie je to isté ako audio offload. Android sa môže vrátiť k bežnej ceste.
+settings_theme	Motív
+immersive_screen	Celá obrazovka
+immersive_screen_hint	Skryje systémové lišty v celej aplikácii: domov, knižnica, prehrávač, videá, playlisty a nastavenia. Android ich môže gestom dočasne zobraziť.
+settings_language	Jazyk
+settings_playback	Nastavenia prehrávania
+video_settings	Video
+video_settings_hint	Videá na šírku sa otvárajú na celú obrazovku a vyplnia ju bez skreslenia. Orezanie môžete zmeniť v ovládaní prehrávača.
+video_controls	Ovládanie videa
+video_controls_hint	Vyberte a zoraďte ikony pod náhľadom a vo video prehrávači.
+video_preview_empty	Náhľad videa
+video_preview_empty_hint	Začnite výberom videa. Stone si sem uloží to naposledy prehrané.
+move_up	Posunúť nahor
+move_down	Posunúť nadol
+video_scale_auto	Auto (ZOOM na šírku, FIT na výšku)
+video_scale_fit	Prispôsobiť (FIT, bez orezania)
+video_scale_zoom	Vyplniť (ZOOM, zachová pomer)
+video_scale_fill	Roztiahnuť (FILL, môže skresliť)
+video_scale_toggle	Zmeniť orezanie
+settings_search_hint	Hľadať nastavenia…
+settings_no_results	Pre toto hľadanie nie sú žiadne nastavenia.
+settings_section_library	Knižnica
+settings_section_system	Systém
+settings_section_appearance	Prispôsobenie
+settings_section_about	Pomoc a o aplikácii Stone
+playback_section_mode	Režim a kvalita
+playback_section_behavior	Správanie
+audio_mode	Režim prehrávania
+system_diagnostics	Pokročilá diagnostika systému
+system_diagnostics_hint	Stav Stone, pamäť, CPU, zvuk, batéria a teplota na požiadanie.
+diagnostics_system_status	Stav systému
+diagnostics_device	Zariadenie
+diagnostics_device_model	Model
+diagnostics_api_level	Úroveň API
+audio_diagnostics_intro	Tieto údaje sa čítajú len pri otvorení tejto obrazovky. Stone na pozadí nič nesleduje.
+refresh_metrics	Obnoviť údaje
+device_ram_used	Využitá RAM zariadenia
+ram_available	Dostupná RAM
+process_heap	Pamäť Stone
+battery_level	Batéria
+diagnostics_running	Prebieha analýza…
+start_diagnostics	Spustiť diagnostiku
+diagnostics_summary	Súhrn
+device_memory	Pamäť zariadenia
+diagnostics_audio	Zvuk
+audio_ab_title	A/B test zvuku (len na diagnostiku)
+audio_ab_hint	A zachová súčasné správanie. B vynechá LoudnessEnhancer bez zmeny hlasitosti Androidu alebo Stone.
+audio_ab_mode_a	Režim A: súčasné správanie
+audio_ab_mode_b	Režim B: bez LoudnessEnhancer
+audio_ab_mark_loud	Označiť zosilnenie
+audio_ab_mark_normal	Označiť normalizáciu
+diagnostics_energy	Energia
+diagnostics_advanced	Pokročilá diagnostika
+diagnostic_status	Stav
+cpu_stone	CPU Stone
+cpu_threads	Aktívne vlákna
+pss_total	PSS celkom
+pss_native	PSS natívne
+pss_dalvik	PSS spravované
+native_heap	Natívna halda
+audio_route	Zvuková trasa
+audio_errors	Chyby prehrávania
+audio_latency	Latencia
+battery_temperature	Teplota batérie
+charging_state	Nabíjanie
+charging	Nabíja sa
+not_charging	Nenabíja sa
+thermal_status	Tepelný stav
+low_memory	Málo pamäte
+low_memory_threshold	Prah nedostatku pamäte
+session_samples	Merania v relácii
+not_available	Nedostupné
+stone_consumption	Spotreba Stone
+stone_consumption_hint	Údaje iba procesu Stone; nejde o celkovú spotrebu telefónu.
+diagnostics_limitations	Skutočná latencia, presná spotreba v mAh a niektoré vlastnosti zariadenia nie sú cez bežné API Androidu dostupné. Nezobrazujú sa ako skutočné merania.
+export_diagnostics	Zdieľať správu JSON
+audio_mode_intro	Vyberte, ako chcete počúvať hudbu.
+audio_mode_battery	Úspora batérie
+audio_mode_balanced	Vyvážený
+audio_mode_hifi	Kino
+audio_mode_battery_info	Aby batéria vydržala dlhšie, kým je zapnutý, znižuje záťaž CPU a pozastavuje zvukové efekty.
+audio_mode_balanced_info	Rovnováha medzi spotrebou, stabilitou a kvalitou.
+audio_mode_hifi_info	Prednosť kvalite a plnej akcelerácii, ak to zariadenie dovolí.
+quick_action_activated	%1$s zapnuté
+about_stone	O aplikácii Stone
+feedback_title	Spätná väzba a návrhy
+feedback_report_bug	Nahlásiť chybu
+feedback_suggest_feature	Navrhnúť funkciu
+feedback_send_opinion	Poslať názor
+feedback_category	Kategória
+feedback_add_attachment	Pridať snímku obrazovky
+feedback_remove_attachment	Odstrániť prílohu
+feedback_include_technical	Priložiť verziu, Android a aktuálnu obrazovku (voliteľné)
+feedback_review_before_share	Nič sa neodosiela automaticky. Aplikáciu na odoslanie si vyberiete sami.
+feedback_share_title	Zdieľať správu Stone
+feedback_subject	Správa Stone
+feedback_no_share_app	Nie je k dispozícii aplikácia na zdieľanie správy.
+feedback_type_line	Typ: %1$s
+feedback_category_line	Kategória: %1$s
+feedback_technical_header	Povolené technické údaje
+feedback_app_version	Verzia Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Obrazovka: %1$s
+feedback_shake_title	Zatraste a nahláste
+feedback_shake_hint	Pri úmyselnom zatrasení otvorí formulár.
+feedback_lyrics	Texty
+feedback_ads	Reklamy
+feedback_missing_file	Súbor sa nenašiel
+feedback_unplayable	Súbor sa nedá prehrať
+feedback_stops	Hudba sa zastavuje
+feedback_slow	Aplikácia je pomalá
+feedback_other	Iné
+feedback_details	Podrobnosti *
+feedback_details_hint	Napíšte nám svoj názor, nápad alebo problém…
+feedback_attachments	Snímky obrazovky alebo videá (voliteľné)
+music_reminders	Hudobné pripomienky
+version_label	Verzia %1$s
+rate_stone	Ohodnoťte nás
+privacy_policy	Zásady ochrany súkromia
+terms_service	Podmienky používania
+open_source_licenses	Licencie open source
+theme_dark	Uhlová
+theme_gray	Sivá
+theme_midnight	Polnoc
+theme_amoled	Čierna AMOLED
+theme_light	Svetlá
+play_with_others	Prehrávať spolu s inými aplikáciami
+play_with_others_hint	Umožní miešať zvuk Stone s inými aplikáciami.
+gapless	Prehrávanie bez medzier
+gapless_hint	Spojí skladby bez ticha medzi nimi a preskočí ticho nahraté na začiatku a konci každého súboru.
+crossfade	Plynulý prechod
+crossfade_hint	Stlmí koniec každej skladby a plynulo nastúpi ďalšia.
+notify_new_files	Upozorniť na nové súbory
+audio_output_intro	Pozrite sa, ktorý výstup Android práve používa. Pokročilý výber závisí od systému a pripojených zariadení.
+audio_output_current	Aktuálny výstup
+audio_output_open_settings	Otvoriť nastavenia zvuku systému
+restore_defaults	Obnoviť predvolené
+playlist_cover_title	Obal playlistu
+playlist_cover_message	Vyberte vlastný obal alebo sa vráťte k automatickej mozaike obalov.
+choose_cover	Vybrať obal
+restore_automatic_cover	Obnoviť automatický
+playing	Hrá
+empty_playlist	Prázdny playlist
+video_metadata_description	Popis alebo komentár
+video_metadata_author	Autor alebo tvorca
+video_metadata_date	Dátum
+video_metadata_genre	Žáner
+video_metadata_frame	Použiť aktuálnu snímku
+video_metadata_internal_status	Zmeny videí .mmpt5 sa ukladajú v Stone bez prepísania súboru.
+video_metadata_saved_native	Metadáta zapísané do súboru a uložené v Stone.
+video_metadata_saved_internal	Metadáta uložené v Stone; pôvodný súbor sa nezmenil.
+video_metadata_native_failed	Súbor sa nepodarilo zmeniť. Zmeny sú uložené v Stone.
+video_metadata_keywords	Štítky (kľúčové slová)
+video_metadata_keywords_hint	koncert, naživo, 2024
+video_metadata_date_hint	RRRR alebo RRRR-MM-DD
+video_metadata_remove_cover	Odstrániť miniatúru
+video_metadata_image_failed	Obrázok sa nepodarilo uložiť
+video_metadata_save_failed	Metadáta sa nepodarilo uložiť
+device_scan	Prehľadať celé zariadenie
+device_scan_subtitle	Hľadá vaše súbory .mmpt2 a .mmpt5 v indexe Androidu. Ak tam nie sú, vyberte ich priečinok.
+device_scan_hint	Stone používa index médií Androidu: je rýchly a neotvára každý súbor. Ručne vybrané priečinky fungujú ďalej.
+auto_rescan	Prehľadávať automaticky
+auto_rescan_subtitle	Aktualizuje knižnicu pri otvorení Stone (najviac raz za 15 minút).
+device_scan_granted	Prístup udelený: prehľadáva sa celé zariadenie.
+device_scan_missing	Chýba povolenie k hudbe a videu.
+device_scan_grant	Udeliť prístup
+device_scan_open_settings	Otvoriť nastavenia aplikácie
+tags_saved_in_file	Značky uložené v pôvodnom súbore.
+tags_format_unsupported	Značky možno upravovať len v súboroch .mmpt2. Najprv tento súbor skonvertujte.
+audio_mode_sleepy	Spánok
+audio_mode_sleepy_info	Na počúvanie v posteli bez rušenia ostatných: maximálna hlasitosť zostáva na 10 % a najnižšie úrovne znejú jemne. Šetrí batériu.
+audio_mode_sports	Šport
+audio_mode_sports_info	Na sústredenie v pohybe: dobrá kvalita a stabilné prehrávanie. Pripravené na potlačenie hluku.
+anc_coming_soon	Potlačenie hluku príde s káblovými slúchadlami. Zatiaľ nie je k dispozícii.
+anc	Potlačenie hluku (ANC)
+folder_count#one	%1$d priečinok
+folder_count#few	%1$d priečinky
+folder_count#many	%1$d priečinka
+folder_count#other	%1$d priečinkov
+video_rotate	Otočiť obrazovku
+video_rewind_10	Späť o 10 s
+video_forward_10	Dopredu o 10 s
+video_mute	Stlmiť
+play_mode	Režim prehrávania
+information	Informácie
+video_scale_short_auto	Auto
+video_scale_short_fit	Pôvodné
+video_scale_short_zoom	Vyplniť
+video_scale_short_fill	Roztiahnuť
+repeat_off	Opakovanie vypnuté
+hold_speed_banner	Rýchlosť prehrávania
+selection_add_to	Pridať do
+selection_play_next	Prehrať ako ďalšie
+selection_no_playlists	Zatiaľ nemáte žiadne zoznamy. Vytvorte si ho na karte Playlisty.
+close	Zavrieť
+tags_edit_title	Upraviť značky
+video_edit_title	Upraviť údaje videa
+tags_suggestion	Navrhnuté údaje skladby
+tags_suggestion_name	Názov: %1$s
+tags_suggestion_artist	Interpret: %1$s
+tags_replace	Nahradiť
+tags_name	Názov
+tags_artist_hint	Zadajte meno interpreta
+tags_change	Zmeniť
+tags_path	Cesta k súboru
+tags_duration	Dĺžka
+tags_size	Veľkosť
+video_more_details	Ďalšie podrobnosti
+color_gold	Zlatá
+color_blue	Modrá
+color_white	Biela
+color_coffee	Kávová
+color_green	Zelená
+color_red	Červená
+color_purple	Fialová
+color_pink	Ružová
+color_soft	Jemná sivá
+color_accent	Ako zvýraznenie
+theme_coffee	Kávová
+theme_golden	Tmavozlatá
+custom_intro	Meňte farby, veľkosti, obrázky a názov Stone. Zmeny uvidíte hneď.
+custom_accent	Farba zvýraznenia (čiary, výber, aktívne ikony)
+custom_text_color	Farba textu
+custom_icon_color	Farba ikon
+custom_font_size	Veľkosť písma
+custom_icon_size	Veľkosť ikon
+custom_background	Obrázok na pozadí
+custom_avatar	Vlastný obrázok (len v Stone)
+custom_pick_image	Vybrať z galérie
+custom_remove_image	Odstrániť
+custom_app_name	Názov aplikácie
+custom_app_name_hint	Zobrazuje sa v Stone a na odkaze.
+custom_shortcut	Vytvoriť odkaz s týmto názvom a obrázkom
+custom_shortcut_hint	Android nedovolí aplikácii zmeniť ikonu ani názov v zozname aplikácií; odkaz sa objaví na ploche s vami zvoleným obrázkom a názvom.
+custom_shortcut_unsupported	Váš spúšťač nepodporuje pripnuté odkazy.
+custom_reset	Obnoviť prispôsobenie
+audio_mode_custom	Vlastný
+audio_mode_custom_info	Vaša vlastná maximálna hlasitosť a zosilnenie (Nastavenia › Úrovne zvuku).
+audio_levels_title	Úrovne zvuku
+audio_levels_intro	Nastavte maximálnu hlasitosť a zosilnenie pre každý režim. Zosilnenie stíši alebo zosilní zvuk nad hlasitosťou Androidu.
+audio_levels_battery	Úspora batérie vždy používa 100 % Androidu, bez efektov.
+audio_levels_reset	Obnoviť úrovne
+layout_compact_action	Zobraziť ako kompaktný zoznam
+theme_ocean	Oceán
+theme_forest	Les
+theme_wine	Víno
+theme_violet	Fialka
+theme_slate	Bridlica
+api_copied	Skopírované
+api_confirm_title	Agent chce vykonať zmenu
+api_confirm_allow	Povoliť
+api_confirm_deny	Zamietnuť
+color_orange	Oranžová
+color_teal	Modrozelená
+color_custom	Moja
+custom_hue	Odtieň
+custom_saturation	Sýtosť
+custom_brightness	Jas
+custom_color_hint	Posuňte posúvače alebo zadajte farbu, napríklad #3FA7FF.
+custom_launcher_icon	Maskot a ikona na ploche
+custom_launcher_icon_hint	Vybraný maskot sa zobrazuje v Stone a ako ikona na ploche. Niektoré spúšťače potrebujú pár sekúnd na obnovenie.
+sleep_timer_remaining	Zostáva %1$s · do %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Na konci postupne stlmiť
+sleep_fade_out_hint	Zvuk v poslednej polminúte pozvoľna utíchne.
+sleep_end_of_track	Na konci tejto skladby
+crossfade_seconds	%1$d s
+mascot_penguin	Tučniak
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Vydra
+feedback_header_hint	Povedzte nám o svojom návrhu, nápade alebo probléme a pomôžte nám aplikáciu zlepšiť.
+feedback_send_report	Odoslať správu
+feedback_send_suggestion	Odoslať návrh
+onboarding_choose_language	Vyberte jazyk
+onboarding_start	Začať
+onboarding_permission_title	Na prehrávanie vašej hudby a videí
+onboarding_permission_hint	Povoľte Stone prístup k hudbe a videám v tomto telefóne. Hľadanie začne hneď po povolení, aby bolo všetko pripravené, keď vstúpite.
+lyrics_auto_title	Nájsť automaticky
+lyrics_auto_searching	Hľadanie na lrclib.net…
+lyrics_auto_none	Túto skladbu sa nepodarilo nájsť. Skúste web.
+lyrics_auto_offline	Bez pripojenia k lrclib.net. Skúste web.
+lyrics_auto_web	Hľadať na webe
+lyrics_auto_synced	Synchronizovaný
+lyrics_auto_plain	Text
+lyrics_auto_match	Zhoda: %1$d %%
+lyrics_browser_select_hint	Stlačte Kopírovať: Stone nájde text a prenesie ho do editora. Ak ho nenájde, označte ho na stránke.
+custom_background_wallpaper	Tapeta
+custom_background_focus	Zaostrenie
+custom_background_opacity	Krytie: %1$d %%
+custom_background_hint	Čím vyššie krytie, tým viac je fotka vidieť, ale text sa horšie číta. Zaostrenie rozjasní stred a stmaví okraje.
+lyrics_browser_failed	Stránka sa nenačítala. Skontrolujte pripojenie alebo vyberte iný zdroj vyššie.
+new_files_split	Skladby: %1$d · Videá: %2$d
+notify_new_files_hint	Upozorní, keď prehľadávanie nájde nové skladby alebo videá.
+new_files_title#one	%1$d nový súbor v Stone
+new_files_title#few	%1$d nové súbory v Stone
+new_files_title#many	%1$d nového súboru v Stone
+new_files_title#other	%1$d nových súborov v Stone
+play_mode_all	Opakovať všetko
+play_mode_one	Opakovať jednu skladbu
+play_mode_shuffle	Prehrať všetko náhodne
+playlist_no_songs_yet	Zatiaľ žiadne skladby
+artwork_shape	Tvar obalu
+artwork_round	Okrúhly tvar
+artwork_square	Štvorcový tvar
+artwork_fullscreen	Celá obrazovka
+artwork_fullscreen_hint	Obal vyplní celý prehrávač, za ovládacími prvkami
+genres	Žánre
+genre_unknown	Bez žánru
+genre_count#one	%1$d žáner
+genre_count#few	%1$d žánre
+genre_count#many	%1$d žánru
+genre_count#other	%1$d žánrov
+custom_font_style	Štýl písma
+custom_font_roman	Normálne
+custom_font_italic	Kurzíva
+widget_idle	Klepnutím otvoríte Stone
+widget_description	Ovládajte hudbu z plochy
+recommendations_title	Odporúčané pre vás
+recommendations_empty	Pridajte viac hudby a dostanete odporúčania.
+lyrics_follow	Sledovať skladbu
+lyrics_file_saved	Text uložený aj v súbore: putuje so skladbou, keď ju pošlete.
+lyrics_file_failed	Text uložený v Stone, ale nie v súbore: %1$s
+lyrics_file_unsupported	Text uložený v Stone. Text vo vnútri súboru môžu uchovávať len súbory .mmpt2.
+settings_section_audio	Zvuk
+settings_section_video	Video
+settings_section_notifications	Oznámenia
+personalization_title	Motív a prispôsobenie
+notify_songs	Nové skladby
+notify_videos	Nové videá
+notify_when	Kedy upozorniť
+notify_instant	Okamžite
+notify_scheduled	V naplánovanom dennom súhrne
+notify_time	Čas súhrnu
+reminder_time	Čas pripomienky
+music_reminders_hint	Denná pozvánka na počúvanie hudby v čase, ktorý si vyberiete.
+reminder_title	Čas na vašu hudbu
+reminder_text	Klepnutím otvoríte Stone a budete počúvať ďalej.
+notify_inexact	Kvôli úspore batérie môže Android zobraziť naplánované oznámenia o pár minút skôr alebo neskôr.
+settings_output_and_alerts	Zvukový výstup
+audio_levels_pick	Vyberte režim a upravte zvuk.
+audio_levels_sleepy_hint	Jemný zvuk
+audio_levels_balanced_hint	Na každý deň
+audio_levels_hifi_hint	Viac sily
+audio_levels_custom_hint	Po vašom
+audio_levels_active	Aktívny
+audio_levels_independent	Samostatné nastavenia tohto režimu
+audio_levels_max	Maximálna hlasitosť
+audio_levels_gain	Zosilnenie
+audio_levels_saved	Zmeny sa ukladajú len v tomto režime.
+tags_auto_title	Vyplniť automaticky
+tags_auto_searching	Hľadanie skladby…
+tags_auto_none	Túto skladbu sa nepodarilo nájsť.
+tags_auto_offline	Bez pripojenia ku katalógu. Skontrolujte internet.
+video_unlock	Odomknúť
+video_lock	Zamknúť obrazovku
+video_size	Veľkosť
+video_background_play	Prehrávanie na pozadí
+video_night_mode	Nočný režim
+video_brightness	Jas
+video_volume	Hlasitosť
+video_properties	Vlastnosti
+video_duration	Dĺžka
+video_resolution	Rozlíšenie
+video_file_size	Veľkosť súboru
+video_modified	Zmenené
+crash_last_title	Posledné neočakávané ukončenie
+crash_last_hint	Skopírujte alebo zdieľajte, aby sme to mohli opraviť. Uložené len v tomto telefóne.
+crash_copy	Kopírovať
+hub_link_permission	Pripojenie ku Gateway Hub
+act_permission	Príkazy medzi aplikáciami rodiny
+quick_tools	Rýchle nástroje
+mode_on	Zap.
+mode_off	Vyp.
+look_tab_appearance	Vzhľad
+look_tab_player	Prehrávač
+look_tab_identity	Identita
+artwork_spin	Otáčať pri prehrávaní
+look_preview	Náhľad
+look_preview_song	Ukážková skladba
+genre_sort_name	Názov (A–Z)
+genre_sort_name_reverse	Názov (Z–A)
+genre_sort_most	Najprv s viacerými skladbami
+genre_sort_least	Najprv s menej skladbami
+hub_ipc_title	Pripojenie IPC ku Gateway Hub
+hub_ipc_intro	Stone neotvára porty ani nemá verejný odkaz: jeho nástroje sú dostupné len pre Arka (Gateway Hub) cez natívne IPC Androidu. Arka rozhoduje, čo použije hlasom, v chate alebo cez svoj externý most.
+hub_ipc_on	Arka môže používať nástroje Stone
+hub_ipc_off	Nikto mimo Stone nemôže jeho nástroje používať
+hub_ipc_secure	Podpis overený · overený kanál IPC
+hub_ipc_secure_hint	Len oficiálny balík Arka s vaším vlastným podpisom. Každá požiadavka je podpísaná (HMAC-SHA256 pre každú reláciu). 0 otvorených portov.
+hub_ipc_go	Prejsť do Hubu
+hub_ipc_activity	Nedávna aktivita
+hub_ipc_none	Arka zatiaľ nič nevolal.
+hub_ipc_denied	zamietnuté
+hub_ipc_no_arka	Nainštalujte Arka (Gateway Hub) a pripojte Stone.
+hub_ipc_status_on	Pripojené cez IPC
+hub_ipc_status_off	Vypnuté
+motor_folder	Cieľový priečinok
+conv_menu	Konvertor
+conv_hint	Konvertujte hudbu do .mmpt2 a video do .mmpt5, vlastných formátov Stone: prehráva len ich. Vyberte zdrojový a cieľový priečinok; originály zostanú nezmenené.
+conv_formats	Prijíma MP3, M4A, AAC, FLAC, OGG a WAV (do .mmpt2) a video MP4, MOV, M4V a 3GP (do .mmpt5, s vlastným video kodekom; každé video trvá pár minút).
+conv_source	Zdrojový priečinok
+conv_destination	Cieľový priečinok
+conv_no_folder	Nevybrané
+conv_pick	Vybrať priečinok
+conv_change	Zmeniť
+conv_start	Spustiť konverziu
+conv_stop	Zastaviť
+conv_slow	Konvertovať v pokoji
+conv_slow_hint	Po jednej skladbe s prestávkami: telefón sa nezohrieva a ostatné aplikácie bežia plynulo. Trvá to dlhšie.
+conv_same_folder	Zdroj a cieľ nemôžu byť ten istý priečinok.
+conv_progress	Konvertuje sa %1$d z %2$d: %3$s
+conv_done	Hotovo: skonvertované %1$d, %2$d už existovalo, %3$d s chybou.
+conv_completed#one	%1$d už skonvertovaná skladba dostala obal a značky z originálu.
+conv_completed#few	%1$d už skonvertované skladby dostali obal a značky z originálu.
+conv_completed#many	%1$d už skonvertovanej skladby dostalo obal a značky z originálu.
+conv_completed#other	%1$d už skonvertovaných skladieb dostalo obal a značky z originálu.
+conv_stopped	Zastavené: skonvertované %1$d, %2$d už existovalo, %3$d s chybou. Zvyšok môžete obnoviť.
+conv_empty	Zdrojový priečinok neobsahuje zvuk ani video v podporovanom formáte.
+conv_no_engine	Jadro Stone nie je v tomto telefóne k dispozícii.
+conv_no_access	Stone nemôže čítať zdrojový priečinok alebo zapisovať do cieľového.
+new_music_channel	Nová hudba na konverziu
+new_music_text	Konvertovať do .mmpt2 / .mmpt5? Skonvertuje sa len táto hudba, nie celý priečinok.
+new_music_convert	Konvertovať
+new_music_busy	Konvertor už beží. Pozrite sa do Nastavenia › Konvertor.
+new_music_title#one	%1$d nová skladba neskonvertovaná
+new_music_title#few	%1$d nové skladby neskonvertované
+new_music_title#many	%1$d novej skladby neskonvertovanej
+new_music_title#other	%1$d nových skladieb neskonvertovaných
+new_music_converting#one	Konvertuje sa %1$d nový súbor…
+new_music_converting#few	Konvertujú sa %1$d nové súbory…
+new_music_converting#many	Konvertuje sa %1$d nového súboru…
+new_music_converting#other	Konvertuje sa %1$d nových súborov…
+color_palette	Paleta
+sort_language	Jazyk
+tags_language_hint	Napr.: slk, eng, slovenčina
+playlist_edit	Upraviť
+playlist_change_image	Zmeniť obrázok
+add_songs	Pridať skladby
+add_action	Pridať
+delete_playlist	Odstrániť playlist
+delete_playlist_message	Zoznam sa odstráni; skladby zostanú vo vašej knižnici.
+sort_added	Poradie pridania
+rename	Premenovať
+playlist_remove_selected	Odstrániť (%1$d)
+state_error_title	Niečo sa pokazilo
+state_error_message	Nepodarilo sa to dokončiť. Môžete sa vrátiť alebo to skúsiť znova.
+state_retry	Skúsiť znova
+state_back	Späť
+state_offline	Bez pripojenia. Čo potrebuje internet, sa urobí po opätovnom pripojení.
+state_loading	Načítava sa
+state_songs_message	Vyberte priečinok, kde máte hudbu, a Stone ju zobrazí tu.
+state_songs_action	Vybrať priečinok s hudbou
+state_videos_message	Vyberte priečinok, kde máte videá, a zobrazia sa tu.
+state_videos_action	Vybrať priečinok s videami
+state_search_message	Skúste iné slová alebo vymažte vyhľadávanie.
+state_smart_empty_title	Zatiaľ tu nie sú žiadne skladby
+state_favorites_message	Ťuknite na srdce pri skladbe a zobrazí sa tu.
+state_recent_message	Skladby, ktoré počúvate, sa zobrazia tu.
+state_most_message	Počúvajte hudbu a tu uvidíte, čo hrá najviac.
+state_lyrics_message	Skladby s uloženým textom sa zobrazia tu.
+state_picker_empty_title	Nezostali žiadne skladby na pridanie
+state_picker_empty_message	Všetky vaše skladby už sú v tomto playliste.
+state_playlist_name_required	Napíšte názov playlistu.
+state_video_date_invalid	Použite RRRR, RRRR-MM alebo RRRR-MM-DD s dátumom, ktorý existuje.
+state_hex_invalid	Použite formát #RRGGBB, napríklad #C5A65C.
+state_cover_download_failed	Obal sa nepodarilo stiahnuť. Skontrolujte internet alebo vyberte jeden z galérie.

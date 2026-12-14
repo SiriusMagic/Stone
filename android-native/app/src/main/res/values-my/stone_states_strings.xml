@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">တစ်ခုခု မှားသွားသည်</string>
+    <string name="state_error_message">မပြီးမြောက်နိုင်ပါ။ နောက်သို့ ပြန်သွားနိုင်သည် သို့မဟုတ် ထပ်စမ်းနိုင်သည်။</string>
+    <string name="state_retry">ထပ်စမ်းရန်</string>
+    <string name="state_back">နောက်သို့</string>
+    <string name="state_offline">ချိတ်ဆက်မှု မရှိပါ။ အင်တာနက်လိုသည့်အရာများကို ချိတ်ဆက်မှု ပြန်ရလျှင် လုပ်ပါမည်။</string>
+    <string name="state_loading">ဖွင့်နေသည်</string>
+    <string name="state_songs_message">သီချင်းသိမ်းထားသော ဖိုင်တွဲကို ရွေးပါ၊ Stone က ဤနေရာတွင် ပြပါမည်။</string>
+    <string name="state_songs_action">သီချင်းဖိုင်တွဲ ရွေးရန်</string>
+    <string name="state_videos_message">ဗီဒီယိုသိမ်းထားသော ဖိုင်တွဲကို ရွေးပါ၊ ၎င်းတို့ ဤနေရာတွင် ပေါ်လာပါမည်။</string>
+    <string name="state_videos_action">ဗီဒီယိုဖိုင်တွဲ ရွေးရန်</string>
+    <string name="state_search_message">အခြားစကားလုံးများဖြင့် စမ်းပါ သို့မဟုတ် ရှာဖွေမှုကို ဖျက်ပါ။</string>
+    <string name="state_smart_empty_title">ဤနေရာတွင် သီချင်း မရှိသေးပါ</string>
+    <string name="state_favorites_message">သီချင်း၏ နှလုံးပုံကို နှိပ်ပါ၊ ဤနေရာတွင် ပေါ်လာပါမည်။</string>
+    <string name="state_recent_message">သင်နားထောင်သော သီချင်းများ ဤနေရာတွင် ပေါ်လာပါမည်။</string>
+    <string name="state_most_message">သီချင်းနားထောင်ပါ၊ အများဆုံးဖွင့်သည့်အရာကို ဤနေရာတွင် မြင်ရပါမည်။</string>
+    <string name="state_lyrics_message">သီချင်းစာသား သိမ်းထားသော သီချင်းများ ဤနေရာတွင် ပေါ်လာပါမည်။</string>
+    <string name="state_picker_empty_title">ထည့်ရန် သီချင်း မကျန်တော့ပါ</string>
+    <string name="state_picker_empty_message">သင့်သီချင်းအားလုံး ဤပလေးလစ်တွင် ရှိပြီးဖြစ်သည်။</string>
+    <string name="state_playlist_name_required">ပလေးလစ်အတွက် အမည်ရေးပါ။</string>
+    <string name="state_video_date_invalid">တကယ်ရှိသော ရက်စွဲဖြင့် 2024၊ 2024-05 သို့မဟုတ် 2024-05-31 ကို သုံးပါ။</string>
+    <string name="state_hex_invalid">#RRGGBB ပုံစံကို သုံးပါ၊ ဥပမာ #C5A65C။</string>
+    <string name="state_cover_download_failed">မျက်နှာဖုံးကို ဒေါင်းလုဒ် မလုပ်နိုင်ပါ။ အင်တာနက်ကို စစ်ပါ သို့မဟုတ် သင့်ဓာတ်ပုံပြခန်းမှ တစ်ခု ရွေးပါ။</string>
+</resources>

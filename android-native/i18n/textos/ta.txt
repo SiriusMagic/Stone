@@ -1,0 +1,621 @@
+home	முகப்பு
+choose_song_to_play	இயக்க ஒரு பாடலைத் தேர்ந்தெடுக்கவும்
+open_player	பிளேயரைத் திற
+open_video	வீடியோவைத் திற
+playback_channel	இயக்கம்
+choose_folder	கோப்புறையைச் சேர்
+search	பாடல்கள், கலைஞர்கள், ஆல்பங்களைத் தேடு…
+songs	பாடல்கள்
+folders	கோப்புறைகள்
+artists	கலைஞர்கள்
+albums	ஆல்பங்கள்
+no_results	பாடல்கள் எதுவும் கிடைக்கவில்லை.
+scan_failed	நூலகத்தைப் புதுப்பிக்க முடியவில்லை. முந்தைய நூலகம் பாதுகாக்கப்பட்டுள்ளது; பிறகு மீண்டும் முயலவும்.
+scan_folder_unreadable	%1$s ஐப் படிக்க முடியவில்லை. மீண்டும் தேர்ந்தெடுக்க இங்கே தட்டவும்; மீதமுள்ள நூலகம் புதுப்பிக்கப்பட்டது.
+playback_failed	இந்தப் பாடலை இயக்க முடியாது. கோப்பையும் அதன் கோப்புறை அனுமதியையும் சரிபார்க்கவும்.
+playback_connect_failed	பிளேயருடன் இணைக்க முடியவில்லை. Stone ஐ மீண்டும் திறக்கவும்.
+play	இயக்கு
+pause	இடைநிறுத்து
+next	அடுத்தது
+previous	முந்தையது
+back	பின்செல்
+shuffle	கலந்து இயக்கு
+repeat	மீண்டும் இயக்கு
+volume	ஒலியளவு
+queue	வரிசை
+now_playing	இப்போது இயங்குகிறது
+seek	இயக்க நிலை
+search_toggle	தேடு
+clear_search	தேடலை அழி
+no_songs	இன்னும் பாடல்கள் இல்லை
+videos	வீடியோக்கள்
+video_count#one	%1$d வீடியோ
+video_count#other	%1$d வீடியோக்கள்
+audio_only	ஆடியோ மட்டும்
+video_folders	வீடியோ கோப்புறைகள்
+video_layout_grid	கட்டமாகக் காட்டு
+video_layout_list	பட்டியலாகக் காட்டு
+playlists	பிளேலிஸ்ட்கள்
+sort	வரிசைப்படுத்து
+settings	அமைப்புகள்
+sort_title	தலைப்பு (A–Z)
+sort_duration	நீளம்
+sort_size	அளவு
+sort_most_played	அதிகம் கேட்டவை
+sort_lyrics	பாடல் வரிகள்
+ascending	ஏறுவரிசை
+descending	இறங்குவரிசை
+song_count#one	%1$d பாடல்
+song_count#other	%1$d பாடல்கள்
+tap_to_play	இயக்கத் தட்டவும்
+player_now	இப்போது இயங்குகிறது
+close_player	பிளேயரை மூடு
+favorite	பிடித்தவை
+more_options	மேலும் செயல்கள்
+equalizer	ஈக்வலைசர்
+analyze_audio	ஆடியோவைப் பகுப்பாய்வு செய்
+compare_original	மூலத்துடன் ஒப்பிடு
+lyrics	பாடல் வரிகள்
+lyrics_badge	வரிகள்
+lyrics_add	வரிகளைச் சேர்
+lyrics_edit	வரிகளைத் திருத்து
+lyrics_paste	ஒட்டு
+save	சேமி
+lyrics_placeholder	பாடல் வரிகளையோ LRC உள்ளடக்கத்தையோ ஒட்டவும்…
+no_lyrics	வரிகள் இல்லை
+search_lyrics	வரிகளைத் தேடு
+lyrics_browser_title	வரிகளைத் தேடு
+lyrics_browser_copy	நகலெடு
+lyrics_select_to_copy	முதலில் உரையைத் தேர்ந்தெடுக்கவும்.
+go_to_current_song	தற்போதைய பாடலுக்குச் செல்
+clear_queue	வரிசையை அழி
+clear_queue_title	இயக்க வரிசையை அழி
+clear_queue_message	தற்போதைய இயக்க வரிசையை அழிக்கவா?
+hold_to_reorder	வரிசையை மாற்ற அழுத்திப் பிடிக்கவும்
+repeat_one	ஒன்றை மீண்டும் இயக்கு
+repeat_all	அனைத்தையும் மீண்டும் இயக்கு
+tag_editor	குறிச்சொல் திருத்தி
+cover	அட்டைப்படம்
+add_to_playlist	பிளேலிஸ்டில் சேர்
+share	பகிர்
+speed	வேகம்
+set_ringtone	ரிங்டோனாக அமை
+sleep_timer	உறக்க நேரங்காட்டி
+sleep_timer_active	உறக்க நேரங்காட்டி இயக்கத்தில் உள்ளது
+delete	நீக்கு
+manage	நிர்வகி
+delete_album	ஆல்பத்தை நீக்கு
+select_all	அனைத்தையும் தேர்ந்தெடு
+selected_count#one	%1$d தேர்ந்தெடுக்கப்பட்டது
+selected_count#other	%1$d தேர்ந்தெடுக்கப்பட்டன
+delete_selected_message#one	தேர்ந்தெடுத்த %1$d பாடலை நீக்கவா?
+delete_selected_message#other	தேர்ந்தெடுத்த %1$d பாடல்களை நீக்கவா?
+video_scale	அளவுமுறை
+default_value	இயல்புநிலை
+off	முடக்கம்
+minutes_later#one	%1$d நிமிடத்தில்
+minutes_later#other	%1$d நிமிடங்களில்
+finish_current_track	கடைசி டிராக்கை முடி
+custom_sleep_time	வேறு நேரம்
+hours	ம
+minutes_short	நி
+set_sleep_timer	உறக்க நேரங்காட்டியை அமை
+custom	தனிப்பயன்
+set_custom	அமை
+artist	கலைஞர்
+album	ஆல்பம்
+genre	வகை
+ringtone_start	துண்டின் தொடக்கம்: %1$s
+ringtone_ready	ரிங்டோன் அமைக்கப்பட்டது
+ringtone_failed	ரிங்டோனை அமைக்க முடியவில்லை
+allow_and_continue	அனுமதித்துத் தொடர்
+delete_song_title	பாடலை நீக்கவா?
+delete_song_message	பாடல் «சமீபத்தில் நீக்கியவை» க்குச் செல்லும். கோப்பு இன்னும் நீக்கப்படாது.
+cancel	ரத்துசெய்
+eq_normal	இயல்பு
+eq_bass	பேஸை அதிகரி
+eq_voice	குரலை அதிகரி
+eq_treble	டிரெபிளை அதிகரி
+eq_pop	பாப்
+eq_custom	தனிப்பயன்
+eq_by_genre	வகைப்படி
+eq_by_genre_hint	பாடல் மாறும்போது அதன் வகைக்கான அமைப்பு பயன்படுத்தப்படும் (எலக்ட்ரானிக், ராக், லத்தீன்…). வகை இல்லையெனில் உங்கள் அமைப்பே இருக்கும்.
+eq_hiphop	ஹிப்-ஹாப்
+eq_rock	ராக்
+eq_electronic	எலக்ட்ரானிக்
+eq_heavy_metal	ஹெவி மெட்டல்
+eq_folk	நாட்டுப்புறம்
+eq_dance	நடனம்
+eq_jazz	ஜாஸ்
+eq_classical	செவ்வியல்
+eq_latin	லத்தீன்
+favorite_songs	பிடித்த பாடல்கள்
+recently_played	சமீபத்தில் கேட்டவை
+most_played	அதிகம் கேட்டவை
+with_lyrics	வரிகளுடன்
+new_playlist	புதிய பிளேலிஸ்ட்
+playlist_name	பிளேலிஸ்ட் பெயர்
+create	உருவாக்கு
+add_to_playlist_title	பிளேலிஸ்டில் சேர்
+no_playlists	முதலில் ஒரு பிளேலிஸ்டை உருவாக்கவும்
+recently_deleted	சமீபத்தில் நீக்கியவை
+restore	மீட்டமை
+recently_deleted_hint	மீட்டமைக்கவும் அல்லது சாதனத்திலிருந்து நிரந்தரமாக நீக்கவும்.
+trash_empty	குப்பைத்தொட்டி காலியாக உள்ளது.
+empty_trash	காலியாக்கு
+delete_forever	நிரந்தரமாக நீக்கு
+delete_forever_title	நிரந்தரமாக நீக்கவா?
+delete_forever_message#one	%1$d பாடலின் கோப்பு சாதனத்திலிருந்து நீக்கப்படும். இதைத் திரும்பப் பெற முடியாது.
+delete_forever_message#other	%1$d பாடல்களின் கோப்புகள் சாதனத்திலிருந்து நீக்கப்படும். இதைத் திரும்பப் பெற முடியாது.
+delete_forever_failed#one	%1$d கோப்பை நீக்க முடியவில்லை. கோப்புறை அனுமதியைச் சரிபார்க்கவும்.
+delete_forever_failed#other	%1$d கோப்புகளை நீக்க முடியவில்லை. கோப்புறை அனுமதியைச் சரிபார்க்கவும்.
+video_media	வீடியோக்கள்
+no_videos	இன்னும் வீடியோக்கள் இல்லை
+choose_video_folder	வீடியோ கோப்புறையைத் தேர்ந்தெடு
+hardware_acceleration	வன்பொருள் முடுக்கம்
+hardware_acceleration_intro	கிடைப்பது சாதனம், ஆடியோ வெளியீடு, வடிவம் ஆகியவற்றைப் பொறுத்தது.
+accel_automatic	தானியங்கு
+accel_disabled	முடக்கப்பட்டது
+accel_decoding	டிகோடிங் முடுக்கம்
+accel_full	முழு முடுக்கம்
+accel_adaptive	அதிகபட்ச பேட்டரி சேமிப்பு
+accel_automatic_info	Android இணக்கமான வழியைத் தேர்ந்தெடுக்கும்.
+accel_disabled_info	கூடுதல் முடுக்கம் கோரப்படாது.
+accel_decoding_info	முடிந்தால் வன்பொருள் டிகோடிங்கிற்கு முன்னுரிமை.
+accel_full_info	வன்பொருள் ஆதரித்தால் ஆடியோ offload க்கு முன்னுரிமை.
+accel_adaptive_info	தொடர்ச்சியான வேலையைக் குறைக்கிறது: ஆடியோ வெளியீடு அனுமதிக்கும்போது செயலியை விடுவித்து, பாதுகாப்பான மாற்று வழியை வைத்திருக்கிறது.
+hardware_acceleration_note	டிகோடிங் முடுக்கமும் ஆடியோ offload உம் ஒன்றல்ல. Android வழக்கமான வழிக்குத் திரும்பலாம்.
+settings_theme	தீம்
+immersive_screen	முழுத்திரை
+immersive_screen_hint	முழு ஆப்பிலும் சிஸ்டம் பட்டைகளை மறைக்கிறது: முகப்பு, நூலகம், பிளேயர், வீடியோ, பிளேலிஸ்ட்கள், அமைப்புகள். Android சைகை மூலம் அவற்றைச் சிறிது நேரம் காட்டலாம்.
+settings_language	மொழி
+settings_playback	இயக்க அமைப்புகள்
+video_settings	வீடியோ
+video_settings_hint	கிடைமட்ட வீடியோக்கள் முழுத்திரையில் திறந்து, சிதைவின்றி அதை நிரப்பும். வெட்டுதலை பிளேயர் கட்டுப்பாடுகளில் மாற்றலாம்.
+video_controls	வீடியோ கட்டுப்பாடுகள்
+video_controls_hint	முன்னோட்டத்துக்கும் வீடியோ பிளேயருக்கும் கீழுள்ள ஐகான்களைத் தேர்ந்தெடுத்து வரிசைப்படுத்தவும்.
+video_preview_empty	வீடியோ முன்னோட்டம்
+video_preview_empty_hint	முதலில் ஒரு வீடியோவைத் தேர்ந்தெடுக்கவும். கடைசியாக இயக்கியதை Stone இங்கே சேமிக்கும்.
+move_up	மேலே நகர்த்து
+move_down	கீழே நகர்த்து
+video_scale_auto	தானியங்கு (கிடைமட்டமெனில் ZOOM, செங்குத்தெனில் FIT)
+video_scale_fit	பொருத்து (FIT, வெட்டாமல்)
+video_scale_zoom	நிரப்பு (ZOOM, விகிதம் மாறாது)
+video_scale_fill	நீட்டு (FILL, சிதையலாம்)
+video_scale_toggle	வெட்டுதலை மாற்று
+settings_search_hint	அமைப்புகளைத் தேடு…
+settings_no_results	இந்தத் தேடலுக்கு அமைப்புகள் இல்லை.
+settings_section_library	நூலகம்
+settings_section_system	சிஸ்டம்
+settings_section_appearance	தனிப்பயனாக்கம்
+settings_section_about	உதவியும் Stone பற்றியும்
+playback_section_mode	பயன்முறையும் தரமும்
+playback_section_behavior	நடத்தை
+audio_mode	இயக்கப் பயன்முறை
+system_diagnostics	மேம்பட்ட சிஸ்டம் கண்டறிதல்
+system_diagnostics_hint	Stone நிலை, நினைவகம், CPU, ஆடியோ, பேட்டரி, வெப்பநிலை — தேவைப்படும்போது.
+diagnostics_system_status	சிஸ்டம் நிலை
+diagnostics_device	சாதனம்
+diagnostics_device_model	மாடல்
+diagnostics_api_level	API நிலை
+audio_diagnostics_intro	இந்தத் திரையைத் திறக்கும்போது மட்டுமே இந்தத் தரவு படிக்கப்படும். Stone பின்னணியில் எதையும் கண்காணிப்பதில்லை.
+refresh_metrics	தரவைப் புதுப்பி
+device_ram_used	சாதனத்தில் பயன்படுத்திய RAM
+ram_available	கிடைக்கும் RAM
+process_heap	Stone நினைவகம்
+battery_level	பேட்டரி
+diagnostics_running	பகுப்பாய்வு நடக்கிறது…
+start_diagnostics	கண்டறிதலைத் தொடங்கு
+diagnostics_summary	சுருக்கம்
+device_memory	சாதன நினைவகம்
+diagnostics_audio	ஆடியோ
+audio_ab_title	ஆடியோ A/B சோதனை (கண்டறிதலுக்கு மட்டும்)
+audio_ab_hint	A தற்போதைய நடத்தையை வைத்திருக்கும். B Android அல்லது Stone ஒலியளவை மாற்றாமல் LoudnessEnhancer ஐத் தவிர்க்கும்.
+audio_ab_mode_a	பயன்முறை A: தற்போதைய நடத்தை
+audio_ab_mode_b	பயன்முறை B: LoudnessEnhancer இல்லாமல்
+audio_ab_mark_loud	அதிகரிப்பைக் குறி
+audio_ab_mark_normal	சமநிலையைக் குறி
+diagnostics_energy	ஆற்றல்
+diagnostics_advanced	மேம்பட்ட கண்டறிதல்
+diagnostic_status	நிலை
+cpu_stone	Stone CPU
+cpu_threads	செயலில் உள்ள த்ரெட்கள்
+pss_total	மொத்த PSS
+pss_native	நேட்டிவ் PSS
+pss_dalvik	நிர்வகிக்கப்பட்ட PSS
+native_heap	நேட்டிவ் heap
+audio_route	ஆடியோ வழி
+audio_errors	இயக்கப் பிழைகள்
+audio_latency	தாமதம்
+battery_temperature	பேட்டரி வெப்பநிலை
+charging_state	சார்ஜிங்
+charging	சார்ஜ் ஆகிறது
+not_charging	சார்ஜ் ஆகவில்லை
+thermal_status	வெப்ப நிலை
+low_memory	நினைவகம் குறைவு
+low_memory_threshold	குறைந்த நினைவக வரம்பு
+session_samples	அமர்வில் மாதிரிகள்
+not_available	கிடைக்கவில்லை
+stone_consumption	Stone பயன்பாடு
+stone_consumption_hint	Stone செயல்முறையின் தரவு மட்டும்; போனின் மொத்தப் பயன்பாடு அல்ல.
+diagnostics_limitations	உண்மையான தாமதம், mAh இல் துல்லியமான பயன்பாடு, சாதனத்தின் சில அம்சங்கள் பொது Android API மூலம் கிடைக்காது. அவை உண்மையான அளவீடுகளாகக் காட்டப்படுவதில்லை.
+export_diagnostics	JSON அறிக்கையைப் பகிர்
+audio_mode_intro	இசையை எப்படிக் கேட்க விரும்புகிறீர்கள் என்பதைத் தேர்ந்தெடுக்கவும்.
+audio_mode_battery	பேட்டரி சேமிப்பு
+audio_mode_balanced	சமநிலை
+audio_mode_hifi	சினிமா
+audio_mode_battery_info	பேட்டரி நீண்ட நேரம் நீடிக்க, செயலில் இருக்கும்போது CPU சுமையைக் குறைத்து ஆடியோ விளைவுகளை முடக்கும்.
+audio_mode_balanced_info	பயன்பாடு, நிலைத்தன்மை, தரம் இடையே சமநிலை.
+audio_mode_hifi_info	சாதனம் அனுமதித்தால் தரத்துக்கும் முழு முடுக்கத்துக்கும் முன்னுரிமை.
+quick_action_activated	%1$s இயக்கப்பட்டது
+about_stone	Stone பற்றி
+feedback_title	கருத்துகளும் பரிந்துரைகளும்
+feedback_report_bug	பிழையைப் புகாரளி
+feedback_suggest_feature	அம்சத்தைப் பரிந்துரை
+feedback_send_opinion	கருத்தை அனுப்பு
+feedback_category	வகை
+feedback_add_attachment	ஸ்கிரீன்ஷாட்டைச் சேர்
+feedback_remove_attachment	இணைப்பை அகற்று
+feedback_include_technical	பதிப்பு, Android, தற்போதைய திரையைச் சேர் (விருப்பத்தேர்வு)
+feedback_review_before_share	எதுவும் தானாக அனுப்பப்படாது. எந்த ஆப் மூலம் அனுப்புவது என்பதை நீங்களே தேர்ந்தெடுக்கிறீர்கள்.
+feedback_share_title	Stone அறிக்கையைப் பகிர்
+feedback_subject	Stone அறிக்கை
+feedback_no_share_app	அறிக்கையைப் பகிர ஆப் எதுவும் இல்லை.
+feedback_type_line	வகை: %1$s
+feedback_category_line	பிரிவு: %1$s
+feedback_technical_header	அனுமதிக்கப்பட்ட தொழில்நுட்பத் தரவு
+feedback_app_version	Stone பதிப்பு: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	திரை: %1$s
+feedback_shake_title	புகாரளிக்கக் குலுக்கவும்
+feedback_shake_hint	போனை வேண்டுமென்றே குலுக்கும்போது படிவம் திறக்கும்.
+feedback_lyrics	பாடல் வரிகள்
+feedback_ads	விளம்பரங்கள்
+feedback_missing_file	கோப்பு கிடைக்கவில்லை
+feedback_unplayable	கோப்பு இயங்கவில்லை
+feedback_stops	இசை நின்றுவிடுகிறது
+feedback_slow	ஆப் மெதுவாக இயங்குகிறது
+feedback_other	மற்றவை
+feedback_details	விவரங்கள் *
+feedback_details_hint	உங்கள் கருத்து, யோசனை அல்லது சிக்கலை விவரிக்கவும்…
+feedback_attachments	ஸ்கிரீன்ஷாட் அல்லது வீடியோ (விருப்பத்தேர்வு)
+music_reminders	இசை நினைவூட்டல்கள்
+version_label	பதிப்பு %1$s
+rate_stone	எங்களை மதிப்பிடுங்கள்
+privacy_policy	தனியுரிமைக் கொள்கை
+terms_service	சேவை விதிமுறைகள்
+open_source_licenses	திறந்த மூல உரிமங்கள்
+theme_dark	கிராஃபைட்
+theme_gray	சாம்பல்
+theme_midnight	நள்ளிரவு
+theme_amoled	AMOLED கருப்பு
+theme_light	வெளிர்
+play_with_others	பிற ஆப்களுடன் இயக்கு
+play_with_others_hint	Stone இன் ஒலியைப் பிற ஆப்களுடன் கலக்க அனுமதிக்கிறது.
+gapless	இடைவெளியற்ற இயக்கம்
+gapless_hint	பாடல்களை இடையில் அமைதியின்றி இணைத்து, ஒவ்வொரு கோப்பின் தொடக்கத்திலும் முடிவிலும் பதிவான அமைதியைத் தவிர்க்கிறது.
+crossfade	மென்மையான மாற்றம்
+crossfade_hint	அடுத்த பாடல் தொடங்கும்போது ஒவ்வொரு பாடலின் முடிவிலும் ஒலியைக் குறைக்கிறது.
+notify_new_files	புதிய கோப்புகள் பற்றிய அறிவிப்புகள்
+audio_output_intro	Android இப்போது எந்த வெளியீட்டைப் பயன்படுத்துகிறது என்று பாருங்கள். மேம்பட்ட தேர்வு சிஸ்டத்தையும் இணைத்த சாதனங்களையும் பொறுத்தது.
+audio_output_current	தற்போதைய வெளியீடு
+audio_output_open_settings	சிஸ்டம் ஆடியோ அமைப்புகளைத் திற
+restore_defaults	இயல்புநிலைகளை மீட்டமை
+playlist_cover_title	பிளேலிஸ்ட் அட்டைப்படம்
+playlist_cover_message	உங்கள் அட்டைப்படத்தைத் தேர்ந்தெடுக்கவும் அல்லது தானியங்கு அட்டைப்படத் தொகுப்புக்குத் திரும்பவும்.
+choose_cover	அட்டைப்படத்தைத் தேர்ந்தெடு
+restore_automatic_cover	தானியங்கை மீட்டமை
+playing	இயங்குகிறது
+empty_playlist	காலியான பிளேலிஸ்ட்
+video_metadata_description	விளக்கம் அல்லது கருத்து
+video_metadata_author	ஆசிரியர் அல்லது படைப்பாளர்
+video_metadata_date	தேதி
+video_metadata_genre	வகை
+video_metadata_frame	தற்போதைய சட்டகத்தைப் பயன்படுத்து
+video_metadata_internal_status	.mmpt5 வீடியோக்களில் மாற்றங்கள் கோப்பை மீண்டும் எழுதாமல் Stone இல் சேமிக்கப்படும்.
+video_metadata_saved_native	மெட்டாடேட்டா கோப்பில் எழுதப்பட்டு Stone இல் சேமிக்கப்பட்டது.
+video_metadata_saved_internal	மெட்டாடேட்டா Stone இல் சேமிக்கப்பட்டது; மூலக் கோப்பு மாற்றப்படவில்லை.
+video_metadata_native_failed	கோப்பை மாற்ற முடியவில்லை. மாற்றங்கள் Stone இல் சேமிக்கப்பட்டன.
+video_metadata_keywords	குறிச்சொற்கள் (முக்கியச் சொற்கள்)
+video_metadata_keywords_hint	கச்சேரி, நேரலை, 2024
+video_metadata_date_hint	2024 அல்லது 2024-05-31
+video_metadata_remove_cover	சிறுபடத்தை அகற்று
+video_metadata_image_failed	படத்தைச் சேமிக்க முடியவில்லை
+video_metadata_save_failed	மெட்டாடேட்டாவைச் சேமிக்க முடியவில்லை
+device_scan	முழுச் சாதனத்தையும் ஸ்கேன் செய்
+device_scan_subtitle	உங்கள் .mmpt2, .mmpt5 கோப்புகளை Android அட்டவணையில் தேடுகிறது. தெரியவில்லையெனில் அவற்றின் கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+device_scan_hint	Stone Android மீடியா அட்டவணையைப் பயன்படுத்துகிறது: வேகமானது, ஒவ்வொரு கோப்பையும் திறப்பதில்லை. கைமுறையாகத் தேர்ந்தெடுத்த கோப்புறைகளும் வேலை செய்யும்.
+auto_rescan	தானியங்கு ஸ்கேன்
+auto_rescan_subtitle	Stone ஐத் திறக்கும்போது நூலகத்தைப் புதுப்பிக்கும் (அதிகபட்சம் 15 நிமிடங்களுக்கு ஒருமுறை).
+device_scan_granted	அணுகல் வழங்கப்பட்டது: முழுச் சாதனமும் ஸ்கேன் ஆகிறது.
+device_scan_missing	இசை, வீடியோ அனுமதி இல்லை.
+device_scan_grant	அணுகலை வழங்கு
+device_scan_open_settings	ஆப் அமைப்புகளைத் திற
+tags_saved_in_file	குறிச்சொற்கள் மூலக் கோப்பில் சேமிக்கப்பட்டன.
+tags_format_unsupported	குறிச்சொற்களை .mmpt2 கோப்புகளில் மட்டுமே திருத்த முடியும். முதலில் இந்தக் கோப்பை மாற்றவும்.
+audio_mode_sleepy	உறக்கம்
+audio_mode_sleepy_info	படுக்கையில் தொந்தரவின்றிக் கேட்க: அதிகபட்ச ஒலி 10 % இல் இருக்கும், மிகக் குறைந்த நிலைகள் மென்மையாக ஒலிக்கும். பேட்டரியைச் சேமிக்கும்.
+audio_mode_sports	விளையாட்டு
+audio_mode_sports_info	நகரும்போது கவனம்: நல்ல தரமும் நிலையான இயக்கமும். சத்தம் நீக்கத்துக்குத் தயார்.
+anc_coming_soon	சத்தம் நீக்கம் கம்பி ஹெட்ஃபோன்களுடன் வரும். இன்னும் கிடைக்கவில்லை.
+anc	சத்தம் நீக்கம் (ANC)
+folder_count#one	%1$d கோப்புறை
+folder_count#other	%1$d கோப்புறைகள்
+video_rotate	திரையைச் சுழற்று
+video_rewind_10	10 வி பின்னால்
+video_forward_10	10 வி முன்னால்
+video_mute	ஒலியடக்கு
+play_mode	இயக்கப் பயன்முறை
+information	தகவல்
+video_scale_short_auto	தானியங்கு
+video_scale_short_fit	அசல்
+video_scale_short_zoom	நிரப்பு
+video_scale_short_fill	நீட்டு
+repeat_off	மீண்டும் இயக்கல் முடக்கம்
+hold_speed_banner	இயக்க வேகம்
+selection_add_to	இதில் சேர்…
+selection_play_next	அடுத்ததாக இயக்கு
+selection_no_playlists	இன்னும் பிளேலிஸ்ட்கள் இல்லை. பிளேலிஸ்ட்கள் தாவலில் ஒன்றை உருவாக்கவும்.
+close	மூடு
+tags_edit_title	குறிச்சொற்களைத் திருத்து
+video_edit_title	வீடியோ தரவைத் திருத்து
+tags_suggestion	பரிந்துரைக்கப்பட்ட பாடல் தரவு
+tags_suggestion_name	பெயர்: %1$s
+tags_suggestion_artist	கலைஞர்: %1$s
+tags_replace	மாற்றீடு செய்
+tags_name	பெயர்
+tags_artist_hint	கலைஞரின் பெயரை எழுதவும்
+tags_change	மாற்று
+tags_path	கோப்புப் பாதை
+tags_duration	நீளம்
+tags_size	அளவு
+video_more_details	மேலும் விவரங்கள்
+color_gold	பொன்னிறம்
+color_blue	நீலம்
+color_white	வெள்ளை
+color_coffee	காபி
+color_green	பச்சை
+color_red	சிவப்பு
+color_purple	ஊதா
+color_pink	இளஞ்சிவப்பு
+color_soft	மென் சாம்பல்
+color_accent	சிறப்பு நிறம் போல
+theme_coffee	காபி
+theme_golden	அடர் பொன்னிறம்
+custom_intro	நிறங்கள், அளவுகள், படங்கள், Stone இன் பெயரை மாற்றவும். மாற்றங்கள் உடனே தெரியும்.
+custom_accent	சிறப்பு நிறம் (கோடுகள், தேர்வு, செயலில் உள்ள ஐகான்கள்)
+custom_text_color	உரை நிறம்
+custom_icon_color	ஐகான் நிறம்
+custom_font_size	எழுத்துரு அளவு
+custom_icon_size	ஐகான் அளவு
+custom_background	பின்னணிப் படம்
+custom_avatar	உங்கள் புகைப்படம் (Stone இல் மட்டும்)
+custom_pick_image	கேலரியிலிருந்து தேர்ந்தெடு
+custom_remove_image	அகற்று
+custom_app_name	ஆப் பெயர்
+custom_app_name_hint	Stone இலும் குறுக்குவழியிலும் தெரியும்.
+custom_shortcut	இந்தப் பெயர், படத்துடன் குறுக்குவழியை உருவாக்கு
+custom_shortcut_hint	ஆப் பட்டியலில் ஆப் தன் ஐகானையோ பெயரையோ மாற்ற Android அனுமதிப்பதில்லை; குறுக்குவழி முகப்புத் திரையில் நீங்கள் தேர்ந்த படம், பெயருடன் தெரியும்.
+custom_shortcut_unsupported	உங்கள் லாஞ்சர் பின் செய்த குறுக்குவழிகளை ஆதரிக்கவில்லை.
+custom_reset	தனிப்பயனாக்கத்தை மீட்டமை
+audio_mode_custom	தனிப்பயன்
+audio_mode_custom_info	உங்கள் அதிகபட்ச ஒலியும் அதிகரிப்பும் (அமைப்புகள் › ஆடியோ நிலைகள்).
+audio_levels_title	ஆடியோ நிலைகள்
+audio_levels_intro	ஒவ்வொரு பயன்முறைக்கும் அதிகபட்ச ஒலியையும் அதிகரிப்பையும் சரிசெய்யவும். அதிகரிப்பு Android ஒலிக்கு மேல் ஒலியைக் குறைக்கும் அல்லது கூட்டும்.
+audio_levels_battery	பேட்டரி சேமிப்பு எப்போதும் Android இன் 100 % ஐ விளைவுகளின்றிப் பயன்படுத்தும்.
+audio_levels_reset	நிலைகளை மீட்டமை
+layout_compact_action	சுருக்கப் பட்டியலாகக் காட்டு
+theme_ocean	கடல்
+theme_forest	காடு
+theme_wine	ஒயின்
+theme_violet	கத்தரிப்பூ
+theme_slate	ஸ்லேட்
+api_copied	நகலெடுக்கப்பட்டது
+api_confirm_title	ஒரு ஏஜென்ட் மாற்றம் செய்ய விரும்புகிறது
+api_confirm_allow	அனுமதி
+api_confirm_deny	மறு
+color_orange	ஆரஞ்சு
+color_teal	நீலப்பச்சை
+color_custom	என்னுடையது
+custom_hue	சாயல்
+custom_saturation	செறிவு
+custom_brightness	பிரகாசம்
+custom_color_hint	ஸ்லைடர்களை நகர்த்தவும் அல்லது #3FA7FF போன்ற நிறத்தை எழுதவும்.
+custom_launcher_icon	சின்னமும் முகப்புத் திரை ஐகானும்
+custom_launcher_icon_hint	தேர்ந்த சின்னம் Stone இலும் முகப்புத் திரை ஐகானாகவும் தெரியும். சில லாஞ்சர்கள் புதுப்பிக்கச் சில வினாடிகள் எடுக்கும்.
+sleep_timer_remaining	%1$s மீதம் · %2$s வரை
+sleep_add_minutes	+%1$d நி
+sleep_fade_out	இறுதியில் மெதுவாகக் குறை
+sleep_fade_out_hint	கடைசி நிமிடத்தில் ஒலி படிப்படியாக மங்கும்.
+sleep_end_of_track	இந்தப் பாடலின் முடிவில்
+crossfade_seconds	%1$d வி
+mascot_penguin	பென்குயின்
+mascot_panda	பாண்டா
+mascot_koala	கோலா
+mascot_otter	நீர்நாய்
+feedback_header_hint	உங்கள் பரிந்துரை, யோசனை அல்லது சிக்கலைச் சொல்லி ஆப்பை மேம்படுத்த உதவுங்கள்.
+feedback_send_report	அறிக்கையை அனுப்பு
+feedback_send_suggestion	பரிந்துரையை அனுப்பு
+onboarding_choose_language	உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்
+onboarding_start	தொடங்கு
+onboarding_permission_title	உங்கள் இசையையும் வீடியோக்களையும் இயக்க
+onboarding_permission_hint	இந்த போனில் உள்ள உங்கள் இசைக்கும் வீடியோக்களுக்கும் Stone க்கு அணுகல் வழங்கவும். அனுமதித்தவுடன் தேடல் தொடங்கும், உள்ளே வரும்போது எல்லாம் தயாராக இருக்கும்.
+lyrics_auto_title	தானாகத் தேடு
+lyrics_auto_searching	lrclib.net இல் தேடுகிறது…
+lyrics_auto_none	இந்தப் பாடல் கிடைக்கவில்லை. இணையத்தில் முயலவும்.
+lyrics_auto_offline	lrclib.net உடன் இணைப்பு இல்லை. இணையத்தில் முயலவும்.
+lyrics_auto_web	இணையத்தில் தேடு
+lyrics_auto_synced	ஒத்திசைந்தவை
+lyrics_auto_plain	உரை
+lyrics_auto_match	பொருத்தம்: %1$d %%
+lyrics_browser_select_hint	நகலெடு என்பதை அழுத்தவும்: Stone வரிகளைக் கண்டுபிடித்துத் திருத்தியில் கொண்டுவரும். கிடைக்கவில்லையெனில் பக்கத்தில் தேர்ந்தெடுக்கவும்.
+custom_background_wallpaper	பின்னணி
+custom_background_focus	கவனம்
+custom_background_opacity	ஒளிபுகாமை: %1$d %%
+custom_background_hint	அதிக ஒளிபுகாமையுடன் படம் நன்றாகத் தெரியும், ஆனால் உரையைப் படிப்பது கடினமாகும். கவனம் நடுப்பகுதியை ஒளிரச் செய்து ஓரங்களை இருட்டாக்கும்.
+lyrics_browser_failed	பக்கம் ஏற்றப்படவில்லை. இணைப்பைச் சரிபார்க்கவும் அல்லது மேலே வேறு மூலத்தைத் தேர்ந்தெடுக்கவும்.
+new_files_split	பாடல்கள்: %1$d · வீடியோக்கள்: %2$d
+notify_new_files_hint	ஸ்கேன் புதிய பாடல்களையோ வீடியோக்களையோ கண்டால் தெரிவிக்கும்.
+new_files_title#one	Stone இல் %1$d புதிய கோப்பு
+new_files_title#other	Stone இல் %1$d புதிய கோப்புகள்
+play_mode_all	அனைத்தையும் மீண்டும் இயக்கு
+play_mode_one	ஒரு பாடலை மீண்டும் இயக்கு
+play_mode_shuffle	அனைத்தையும் கலந்து இயக்கு
+playlist_no_songs_yet	இன்னும் பாடல்கள் இல்லை
+artwork_shape	அட்டைப்பட வடிவம்
+artwork_round	வட்ட வடிவம்
+artwork_square	சதுர வடிவம்
+artwork_fullscreen	முழுத்திரை
+artwork_fullscreen_hint	அட்டைப்படம் கட்டுப்பாடுகளுக்குப் பின்னால் முழு பிளேயரையும் நிரப்பும்
+genres	வகைகள்
+genre_unknown	வகையில்லை
+genre_count#one	%1$d வகை
+genre_count#other	%1$d வகைகள்
+custom_font_style	எழுத்துரு பாணி
+custom_font_roman	இயல்பு
+custom_font_italic	சாய்வு
+widget_idle	Stone ஐத் திறக்கத் தட்டவும்
+widget_description	முகப்புத் திரையிலிருந்து உங்கள் இசையைக் கட்டுப்படுத்துங்கள்
+recommendations_title	உங்களுக்கான பரிந்துரைகள்
+recommendations_empty	பரிந்துரைகளுக்கு மேலும் இசையைச் சேர்க்கவும்.
+lyrics_follow	பாடலுடன் தொடர்
+lyrics_file_saved	வரிகள் கோப்பிலும் சேமிக்கப்பட்டன: பாடலை அனுப்பும்போது உடன் செல்லும்.
+lyrics_file_failed	வரிகள் Stone இல் சேமிக்கப்பட்டன, ஆனால் கோப்பில் இல்லை: %1$s
+lyrics_file_unsupported	வரிகள் Stone இல் சேமிக்கப்பட்டன. .mmpt2 கோப்புகள் மட்டுமே வரிகளைத் தம்முள் வைத்திருக்கும்.
+settings_section_audio	ஆடியோ
+settings_section_video	வீடியோ
+settings_section_notifications	அறிவிப்புகள்
+personalization_title	தீமும் தனிப்பயனாக்கமும்
+notify_songs	புதிய பாடல்கள்
+notify_videos	புதிய வீடியோக்கள்
+notify_when	எப்போது தெரிவிப்பது
+notify_instant	உடனே
+notify_scheduled	திட்டமிட்ட தினசரிச் சுருக்கத்தில்
+notify_time	சுருக்க நேரம்
+reminder_time	நினைவூட்டல் நேரம்
+music_reminders_hint	நீங்கள் தேர்ந்த நேரத்தில் இசை கேட்க தினசரி அழைப்பு.
+reminder_title	உங்கள் இசைக்கான நேரம்
+reminder_text	Stone ஐத் திறந்து தொடர்ந்து கேட்கத் தட்டவும்.
+notify_inexact	பேட்டரியைச் சேமிக்க Android திட்டமிட்ட அறிவிப்புகளைச் சில நிமிடங்கள் முன்னோ பின்னோ காட்டலாம்.
+settings_output_and_alerts	ஆடியோ வெளியீடு
+audio_levels_pick	பயன்முறையைத் தேர்ந்தெடுத்து ஒலியைச் சரிசெய்யவும்.
+audio_levels_sleepy_hint	மென்மையான ஒலி
+audio_levels_balanced_hint	அன்றாடம்
+audio_levels_hifi_hint	அதிக சக்தி
+audio_levels_custom_hint	உங்கள் விருப்பப்படி
+audio_levels_active	செயலில்
+audio_levels_independent	இந்தப் பயன்முறைக்குத் தனி அமைப்புகள்
+audio_levels_max	அதிகபட்ச ஒலி
+audio_levels_gain	அதிகரிப்பு
+audio_levels_saved	மாற்றங்கள் இந்தப் பயன்முறையில் மட்டுமே சேமிக்கப்படும்.
+tags_auto_title	தானாக நிரப்பு
+tags_auto_searching	பாடலைத் தேடுகிறது…
+tags_auto_none	இந்தப் பாடல் கிடைக்கவில்லை.
+tags_auto_offline	அட்டவணையுடன் இணைப்பு இல்லை. இணையத்தைச் சரிபார்க்கவும்.
+video_unlock	திற
+video_lock	திரையைப் பூட்டு
+video_size	அளவு
+video_background_play	பின்னணியில் இயக்கு
+video_night_mode	இரவுப் பயன்முறை
+video_brightness	பிரகாசம்
+video_volume	ஒலியளவு
+video_properties	பண்புகள்
+video_duration	நீளம்
+video_resolution	தெளிவுத்திறன்
+video_file_size	கோப்பு அளவு
+video_modified	மாற்றப்பட்டது
+crash_last_title	கடைசி எதிர்பாராத மூடல்
+crash_last_hint	நாங்கள் சரிசெய்ய நகலெடுக்கவும் அல்லது பகிரவும். இந்த போனில் மட்டுமே சேமிக்கப்படும்.
+crash_copy	நகலெடு
+hub_link_permission	Gateway Hub உடன் இணைப்பு
+act_permission	குடும்ப ஆப்களுக்கிடையே கட்டளைகள்
+quick_tools	விரைவுக் கருவிகள்
+mode_on	இயக்கம்
+mode_off	முடக்கம்
+look_tab_appearance	தோற்றம்
+look_tab_player	பிளேயர்
+look_tab_identity	அடையாளம்
+artwork_spin	இயங்கும்போது சுழற்று
+look_preview	முன்னோட்டம்
+look_preview_song	மாதிரிப் பாடல்
+genre_sort_name	பெயர் (A–Z)
+genre_sort_name_reverse	பெயர் (Z–A)
+genre_sort_most	அதிகப் பாடல்கள் உள்ளவை முதலில்
+genre_sort_least	குறைந்த பாடல்கள் உள்ளவை முதலில்
+hub_ipc_title	Gateway Hub உடன் IPC இணைப்பு
+hub_ipc_intro	Stone போர்ட்களைத் திறப்பதில்லை, பொது முகவரியும் இல்லை: அதன் கருவிகள் Android இன் நேட்டிவ் IPC மூலம் Arka (Gateway Hub) க்கு மட்டுமே கிடைக்கும். குரல், அரட்டை அல்லது உங்கள் வெளிப்புறப் பாலம் மூலம் எதைப் பயன்படுத்துவது என்பதை Arka முடிவு செய்யும்.
+hub_ipc_on	Arka Stone இன் கருவிகளைப் பயன்படுத்தலாம்
+hub_ipc_off	Stone க்கு வெளியே யாரும் அதன் கருவிகளைப் பயன்படுத்த முடியாது
+hub_ipc_secure	கையொப்பம் சரிபார்க்கப்பட்டது · அங்கீகரிக்கப்பட்ட IPC சேனல்
+hub_ipc_secure_hint	உங்கள் கையொப்பமுள்ள அதிகாரப்பூர்வ Arka தொகுப்பு மட்டும். ஒவ்வொரு கோரிக்கையும் கையொப்பமிடப்படும் (ஒவ்வொரு அமர்வுக்கும் HMAC-SHA256). திறந்த போர்ட்கள்: 0.
+hub_ipc_go	Hub க்குச் செல்
+hub_ipc_activity	சமீபத்திய செயல்பாடு
+hub_ipc_none	Arka இன்னும் எதையும் அழைக்கவில்லை.
+hub_ipc_denied	மறுக்கப்பட்டது
+hub_ipc_no_arka	Stone ஐ இணைக்க Arka (Gateway Hub) ஐ நிறுவவும்.
+hub_ipc_status_on	IPC மூலம் இணைந்துள்ளது
+hub_ipc_status_off	முடக்கம்
+motor_folder	இலக்குக் கோப்புறை
+conv_menu	மாற்றி
+conv_hint	இசையை .mmpt2 ஆகவும் வீடியோக்களை .mmpt5 ஆகவும் — Stone இன் சொந்த வடிவங்களுக்கு — மாற்றவும்: அது இவற்றை மட்டுமே இயக்கும். மூல, இலக்குக் கோப்புறைகளைத் தேர்ந்தெடுக்கவும்; அசல் கோப்புகள் மாறாது.
+conv_formats	MP3, M4A, AAC, FLAC, OGG, WAV (.mmpt2 ஆக), MP4, MOV, M4V, 3GP வீடியோக்களை (.mmpt5 ஆக, சொந்த வீடியோ கோடெக்குடன்; ஒவ்வொரு வீடியோவுக்கும் சில நிமிடங்கள்) ஏற்கும்.
+conv_source	மூலக் கோப்புறை
+conv_destination	இலக்குக் கோப்புறை
+conv_no_folder	தேர்ந்தெடுக்கவில்லை
+conv_pick	கோப்புறையைத் தேர்ந்தெடு
+conv_change	மாற்று
+conv_start	மாற்றத்தைத் தொடங்கு
+conv_stop	நிறுத்து
+conv_slow	மெதுவாக மாற்று
+conv_slow_hint	ஒரு நேரத்தில் ஒரு பாடல், இடைவெளிகளுடன்: போன் சூடாகாது, பிற ஆப்கள் சீராக இயங்கும். அதிக நேரம் எடுக்கும்.
+conv_same_folder	மூலமும் இலக்கும் ஒரே கோப்புறையாக இருக்க முடியாது.
+conv_progress	%2$d இல் %1$d மாற்றப்படுகிறது: %3$s
+conv_done	முடிந்தது: %1$d மாற்றப்பட்டன, %2$d ஏற்கனவே இருந்தன, %3$d இல் பிழை.
+conv_completed#one	முன்பு மாற்றிய %1$d பாடலுக்கு அசல் அட்டைப்படமும் குறிச்சொற்களும் கிடைத்தன.
+conv_completed#other	முன்பு மாற்றிய %1$d பாடல்களுக்கு அசல் அட்டைப்படமும் குறிச்சொற்களும் கிடைத்தன.
+conv_stopped	நிறுத்தப்பட்டது: %1$d மாற்றப்பட்டன, %2$d ஏற்கனவே இருந்தன, %3$d இல் பிழை. மீதியைத் தொடரலாம்.
+conv_empty	மூலக் கோப்புறையில் ஆதரிக்கப்படும் வடிவ ஆடியோவோ வீடியோவோ இல்லை.
+conv_no_engine	Stone இன்ஜின் இந்த போனில் கிடைக்கவில்லை.
+conv_no_access	Stone மூலக் கோப்புறையைப் படிக்கவோ இலக்குக் கோப்புறையில் எழுதவோ முடியவில்லை.
+new_music_channel	மாற்ற வேண்டிய புதிய இசை
+new_music_text	.mmpt2 / .mmpt5 ஆக மாற்றவா? இந்த இசை மட்டுமே மாற்றப்படும், முழுக் கோப்புறையும் அல்ல.
+new_music_convert	மாற்று
+new_music_busy	மாற்றி ஏற்கனவே இயங்குகிறது. அமைப்புகள் › மாற்றி என்பதைப் பாருங்கள்.
+new_music_title#one	மாற்றப்படாத %1$d புதிய பாடல்
+new_music_title#other	மாற்றப்படாத %1$d புதிய பாடல்கள்
+new_music_converting#one	%1$d புதிய கோப்பு மாற்றப்படுகிறது…
+new_music_converting#other	%1$d புதிய கோப்புகள் மாற்றப்படுகின்றன…
+color_palette	வண்ணத் தட்டு
+sort_language	மொழி
+tags_language_hint	எ.கா.: tam, eng, தமிழ்
+playlist_edit	திருத்து
+playlist_change_image	படத்தை மாற்று
+add_songs	பாடல்களைச் சேர்
+add_action	சேர்
+delete_playlist	பிளேலிஸ்டை நீக்கு
+delete_playlist_message	பிளேலிஸ்ட் நீக்கப்படும்; பாடல்கள் உங்கள் நூலகத்தில் இருக்கும்.
+sort_added	சேர்த்த வரிசையில்
+rename	மறுபெயரிடு
+playlist_remove_selected	அகற்று (%1$d)
+state_error_title	ஏதோ தவறு நடந்தது
+state_error_message	முடிக்க முடியவில்லை. நீங்கள் திரும்பிச் செல்லலாம் அல்லது மீண்டும் முயலலாம்.
+state_retry	மீண்டும் முயல்க
+state_back	பின்செல்
+state_offline	இணைப்பு இல்லை. இணையம் தேவைப்படுபவை இணைப்பு திரும்பியதும் செய்யப்படும்.
+state_loading	ஏற்றுகிறது
+state_songs_message	இசையை வைத்திருக்கும் கோப்புறையைத் தேர்ந்தெடுங்கள், Stone அதை இங்கே காட்டும்.
+state_songs_action	இசைக் கோப்புறையைத் தேர்ந்தெடு
+state_videos_message	வீடியோக்களை வைத்திருக்கும் கோப்புறையைத் தேர்ந்தெடுங்கள், அவை இங்கே தோன்றும்.
+state_videos_action	வீடியோ கோப்புறையைத் தேர்ந்தெடு
+state_search_message	வேறு சொற்களை முயலுங்கள் அல்லது தேடலை அழியுங்கள்.
+state_smart_empty_title	இங்கே இன்னும் பாடல்கள் இல்லை
+state_favorites_message	பாடலின் இதயத்தைத் தட்டுங்கள், அது இங்கே தோன்றும்.
+state_recent_message	நீங்கள் கேட்கும் பாடல்கள் இங்கே தோன்றும்.
+state_most_message	இசை கேளுங்கள், அதிகம் ஒலிப்பவற்றை இங்கே காண்பீர்கள்.
+state_lyrics_message	சேமித்த வரிகள் உள்ள பாடல்கள் இங்கே தோன்றும்.
+state_picker_empty_title	சேர்க்க பாடல்கள் எதுவும் இல்லை
+state_picker_empty_message	உங்கள் பாடல்கள் அனைத்தும் ஏற்கெனவே இந்தப் பிளேலிஸ்ட்டில் உள்ளன.
+state_playlist_name_required	பிளேலிஸ்ட்டுக்கு ஒரு பெயரை எழுதுங்கள்.
+state_video_date_invalid	உள்ள ஒரு தேதியுடன் 2024, 2024-05 அல்லது 2024-05-31 ஐப் பயன்படுத்துங்கள்.
+state_hex_invalid	#RRGGBB வடிவத்தைப் பயன்படுத்துங்கள், எ.கா. #C5A65C.
+state_cover_download_failed	அட்டையைப் பதிவிறக்க முடியவில்லை. இணையத்தைச் சரிபாருங்கள் அல்லது உங்கள் கேலரியிலிருந்து ஒன்றைத் தேர்ந்தெடுங்கள்.

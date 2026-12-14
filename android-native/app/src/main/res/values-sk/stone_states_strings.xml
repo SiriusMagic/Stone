@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Niečo sa pokazilo</string>
+    <string name="state_error_message">Nepodarilo sa to dokončiť. Môžete sa vrátiť alebo to skúsiť znova.</string>
+    <string name="state_retry">Skúsiť znova</string>
+    <string name="state_back">Späť</string>
+    <string name="state_offline">Bez pripojenia. Čo potrebuje internet, sa urobí po opätovnom pripojení.</string>
+    <string name="state_loading">Načítava sa</string>
+    <string name="state_songs_message">Vyberte priečinok, kde máte hudbu, a Stone ju zobrazí tu.</string>
+    <string name="state_songs_action">Vybrať priečinok s hudbou</string>
+    <string name="state_videos_message">Vyberte priečinok, kde máte videá, a zobrazia sa tu.</string>
+    <string name="state_videos_action">Vybrať priečinok s videami</string>
+    <string name="state_search_message">Skúste iné slová alebo vymažte vyhľadávanie.</string>
+    <string name="state_smart_empty_title">Zatiaľ tu nie sú žiadne skladby</string>
+    <string name="state_favorites_message">Ťuknite na srdce pri skladbe a zobrazí sa tu.</string>
+    <string name="state_recent_message">Skladby, ktoré počúvate, sa zobrazia tu.</string>
+    <string name="state_most_message">Počúvajte hudbu a tu uvidíte, čo hrá najviac.</string>
+    <string name="state_lyrics_message">Skladby s uloženým textom sa zobrazia tu.</string>
+    <string name="state_picker_empty_title">Nezostali žiadne skladby na pridanie</string>
+    <string name="state_picker_empty_message">Všetky vaše skladby už sú v tomto playliste.</string>
+    <string name="state_playlist_name_required">Napíšte názov playlistu.</string>
+    <string name="state_video_date_invalid">Použite RRRR, RRRR-MM alebo RRRR-MM-DD s dátumom, ktorý existuje.</string>
+    <string name="state_hex_invalid">Použite formát #RRGGBB, napríklad #C5A65C.</string>
+    <string name="state_cover_download_failed">Obal sa nepodarilo stiahnuť. Skontrolujte internet alebo vyberte jeden z galérie.</string>
+</resources>

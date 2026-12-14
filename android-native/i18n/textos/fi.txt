@@ -1,0 +1,621 @@
+home	Koti
+choose_song_to_play	Valitse toistettava kappale
+open_player	Avaa soitin
+open_video	Avaa video
+playback_channel	Toisto
+choose_folder	Lisää kansio
+search	Hae kappaleita, esittäjiä, albumeita…
+songs	Kappaleet
+folders	Kansiot
+artists	Esittäjät
+albums	Albumit
+no_results	Kappaleita ei löytynyt.
+scan_failed	Kirjastoa ei voitu päivittää. Edellinen kirjasto säilytettiin; yritä myöhemmin uudelleen.
+scan_folder_unreadable	Kohdetta %1$s ei voi lukea. Valitse se uudelleen napauttamalla tästä; muu kirjasto on ajan tasalla.
+playback_failed	Tätä kappaletta ei voi toistaa. Tarkista tiedosto ja sen kansion käyttöoikeus.
+playback_connect_failed	Soittimeen ei saatu yhteyttä. Avaa Stone uudelleen.
+play	Toista
+pause	Tauko
+next	Seuraava
+previous	Edellinen
+back	Takaisin
+shuffle	Sekoita
+repeat	Toista uudelleen
+volume	Äänenvoimakkuus
+queue	Seuraavana
+now_playing	Nyt soi
+seek	Toistokohta
+search_toggle	Hae
+clear_search	Tyhjennä haku
+no_songs	Ei vielä kappaleita
+videos	Videot
+video_count#one	%1$d video
+video_count#other	%1$d videota
+audio_only	Vain ääni
+video_folders	Videokansiot
+video_layout_grid	Näytä ruudukkona
+video_layout_list	Näytä luettelona
+playlists	Soittolistat
+sort	Lajittele
+settings	Asetukset
+sort_title	Nimi (A-Ö)
+sort_duration	Kesto
+sort_size	Koko
+sort_most_played	Kuunnelluimmat
+sort_lyrics	Sanoitukset
+ascending	Nouseva
+descending	Laskeva
+song_count#one	%1$d kappale
+song_count#other	%1$d kappaletta
+tap_to_play	Toista napauttamalla
+player_now	Nyt soi
+close_player	Sulje soitin
+favorite	Suosikki
+more_options	Lisää
+equalizer	Taajuuskorjain
+analyze_audio	Analysoi ääni
+compare_original	Vertaa alkuperäiseen
+lyrics	Sanoitus
+lyrics_badge	Sanat
+lyrics_add	Lisää sanoitus
+lyrics_edit	Muokkaa sanoitusta
+lyrics_paste	Liitä
+save	Tallenna
+lyrics_placeholder	Liitä sanoitus tai LRC-sisältö…
+no_lyrics	Ei sanoitusta
+search_lyrics	Hae sanoitusta
+lyrics_browser_title	Hae sanoitusta
+lyrics_browser_copy	Kopioi
+lyrics_select_to_copy	Valitse ensin sanoitus.
+go_to_current_song	Siirry nykyiseen kappaleeseen
+clear_queue	Tyhjennä jono
+clear_queue_title	Tyhjennä toistojono
+clear_queue_message	Tyhjennetäänkö nykyinen toistojono?
+hold_to_reorder	Järjestä pitämällä painettuna
+repeat_one	Toista yksi
+repeat_all	Toista kaikki
+tag_editor	Tunnisteiden muokkain
+cover	Kansikuva
+add_to_playlist	Lisää soittolistaan
+share	Jaa
+speed	Nopeus
+set_ringtone	Aseta soittoääneksi
+sleep_timer	Uniajastin
+sleep_timer_active	Uniajastin on käytössä
+delete	Poista
+manage	Hallinnoi
+delete_album	Poista albumi
+select_all	Valitse kaikki
+selected_count#one	%1$d valittu
+selected_count#other	%1$d valittu
+delete_selected_message#one	Poistetaanko %1$d valittu kappale?
+delete_selected_message#other	Poistetaanko %1$d valittua kappaletta?
+video_scale	Skaalaus
+default_value	Oletus
+off	Pois
+minutes_later#one	%1$d minuutin päästä
+minutes_later#other	%1$d minuutin päästä
+finish_current_track	Soita viimeinen kappale loppuun
+custom_sleep_time	Mukautettu aika
+hours	t
+minutes_short	min
+set_sleep_timer	Aseta uniajastin
+custom	Mukautettu
+set_custom	Aseta
+artist	Esittäjä
+album	Albumi
+genre	Tyylilaji
+ringtone_start	Katkelman alku: %1$s
+ringtone_ready	Soittoääni asetettu
+ringtone_failed	Soittoääntä ei voitu asettaa
+allow_and_continue	Salli ja jatka
+delete_song_title	Poistetaanko kappale?
+delete_song_message	Kappale siirretään kohtaan Äskettäin poistetut. Itse tiedostoa ei vielä poisteta.
+cancel	Peruuta
+eq_normal	Normaali
+eq_bass	Bassonvahvistus
+eq_voice	Puheenvahvistus
+eq_treble	Diskantinvahvistus
+eq_pop	Pop
+eq_custom	Mukautettu
+eq_by_genre	Tyylilajin mukaan
+eq_by_genre_hint	Kun kappale vaihtuu, käytetään sen tyylilajin asetusta (elektroninen, rock, latin…). Jos tyylilajia ei ole, oma asetuksesi säilyy.
+eq_hiphop	Hiphop
+eq_rock	Rock
+eq_electronic	Elektroninen
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Klassinen
+eq_latin	Latin
+favorite_songs	Suosikkikappaleet
+recently_played	Äskettäin soitetut
+most_played	Eniten soitetut
+with_lyrics	Sanoituksella
+new_playlist	Uusi soittolista
+playlist_name	Soittolistan nimi
+create	Luo
+add_to_playlist_title	Lisää soittolistaan
+no_playlists	Luo ensin soittolista
+recently_deleted	Äskettäin poistetut
+restore	Palauta
+recently_deleted_hint	Palauta tai poista pysyvästi laitteesta.
+trash_empty	Roskakori on tyhjä.
+empty_trash	Tyhjennä
+delete_forever	Poista pysyvästi
+delete_forever_title	Poistetaanko pysyvästi?
+delete_forever_message#one	%1$d kappaleen tiedosto poistetaan laitteesta. Tätä ei voi kumota.
+delete_forever_message#other	%1$d kappaleen tiedostot poistetaan laitteesta. Tätä ei voi kumota.
+delete_forever_failed#one	%1$d tiedostoa ei voitu poistaa. Tarkista kansion käyttöoikeus.
+delete_forever_failed#other	%1$d tiedostoa ei voitu poistaa. Tarkista kansion käyttöoikeus.
+video_media	Videot
+no_videos	Ei vielä videoita
+choose_video_folder	Valitse videokansio
+hardware_acceleration	Laitteistokiihdytys
+hardware_acceleration_intro	Saatavuus riippuu laitteesta, äänilähdöstä ja muodosta.
+accel_automatic	Automaattinen
+accel_disabled	Pois käytöstä
+accel_decoding	Dekoodauksen kiihdytys
+accel_full	Täysi kiihdytys
+accel_adaptive	Äärimmäinen virransäästö
+accel_automatic_info	Android valitsee yhteensopivan reitin.
+accel_disabled_info	Ei pyydä lisäkiihdytystä.
+accel_decoding_info	Suosii laitteistodekoodausta, kun mahdollista.
+accel_full_info	Suosii audio offloadia, jos laitteisto on yhteensopiva.
+accel_adaptive_info	Vähentää jatkuvaa työtä: vapauttaa suorittimen, kun äänilähtö sallii, ja säilyttää turvallisen varareitin.
+hardware_acceleration_note	Dekoodauksen kiihdytys ei ole sama asia kuin audio offload. Android voi palata tavalliseen reittiin.
+settings_theme	Teema
+immersive_screen	Koko näyttö
+immersive_screen_hint	Piilottaa järjestelmäpalkit koko sovelluksessa: koti, kirjasto, soitin, videot, soittolistat ja asetukset. Android voi näyttää ne hetkeksi eleellä.
+settings_language	Kieli
+settings_playback	Toistoasetukset
+video_settings	Video
+video_settings_hint	Vaakavideot avautuvat koko näytölle ja täyttävät sen vääristämättä. Voit muuttaa rajausta soittimen säätimistä.
+video_controls	Videon säätimet
+video_controls_hint	Valitse ja järjestä esikatselun alla ja videosoittimessa olevat kuvakkeet.
+video_preview_empty	Videon esikatselu
+video_preview_empty_hint	Aloita valitsemalla video. Stone pitää viimeksi toistetun tässä.
+move_up	Siirrä ylös
+move_down	Siirrä alas
+video_scale_auto	Auto (ZOOM vaaka, FIT pysty)
+video_scale_fit	Sovita (FIT, ilman rajausta)
+video_scale_zoom	Täytä (ZOOM, säilyttää mittasuhteen)
+video_scale_fill	Venytä (FILL, voi vääristää)
+video_scale_toggle	Vaihda rajausta
+settings_search_hint	Hae asetuksista…
+settings_no_results	Tälle haulle ei ole asetuksia.
+settings_section_library	Kirjasto
+settings_section_system	Järjestelmä
+settings_section_appearance	Mukauttaminen
+settings_section_about	Ohje ja tietoja Stonesta
+playback_section_mode	Tila ja laatu
+playback_section_behavior	Toiminta
+audio_mode	Toistotila
+system_diagnostics	Järjestelmän lisädiagnostiikka
+system_diagnostics_hint	Stonen tila, muisti, suoritin, ääni, akku ja lämpötila pyydettäessä.
+diagnostics_system_status	Järjestelmän tila
+diagnostics_device	Laite
+diagnostics_device_model	Malli
+diagnostics_api_level	API-taso
+audio_diagnostics_intro	Nämä tiedot luetaan vain, kun avaat tämän näytön. Stone ei seuraa mitään taustalla.
+refresh_metrics	Päivitä tiedot
+device_ram_used	Laitteen käytetty RAM
+ram_available	Vapaa RAM
+process_heap	Stonen muisti
+battery_level	Akku
+diagnostics_running	Analysoidaan…
+start_diagnostics	Aloita diagnostiikka
+diagnostics_summary	Yhteenveto
+device_memory	Laitteen muisti
+diagnostics_audio	Ääni
+audio_ab_title	A/B-äänitesti (vain diagnostiikka)
+audio_ab_hint	A säilyttää nykyisen toiminnan. B ohittaa LoudnessEnhancerin muuttamatta Androidin tai Stonen äänenvoimakkuutta.
+audio_ab_mode_a	Tila A: nykyinen toiminta
+audio_ab_mode_b	Tila B: ilman LoudnessEnhanceria
+audio_ab_mark_loud	Merkitse vahvistus
+audio_ab_mark_normal	Merkitse normalisointi
+diagnostics_energy	Energia
+diagnostics_advanced	Lisädiagnostiikka
+diagnostic_status	Tila
+cpu_stone	Stonen suoritin
+cpu_threads	Aktiiviset säikeet
+pss_total	PSS yhteensä
+pss_native	Natiivi PSS
+pss_dalvik	Hallittu PSS
+native_heap	Natiivi keko
+audio_route	Äänireitti
+audio_errors	Toistovirheet
+audio_latency	Viive
+battery_temperature	Akun lämpötila
+charging_state	Lataus
+charging	Latautuu
+not_charging	Ei lataudu
+thermal_status	Lämpötila
+low_memory	Vähän muistia
+low_memory_threshold	Vähäisen muistin raja
+session_samples	Mittaukset istunnossa
+not_available	Ei saatavilla
+stone_consumption	Stonen kulutus
+stone_consumption_hint	Vain Stonen prosessin tiedot; ei puhelimen kokonaiskulutus.
+diagnostics_limitations	Todellinen viive, tarkka kulutus mAh:na ja jotkin laitteen ominaisuudet eivät ole saatavilla tavallisten Android-rajapintojen kautta. Niitä ei näytetä todellisina mittauksina.
+export_diagnostics	Jaa JSON-raportti
+audio_mode_intro	Valitse, miten haluat kuunnella musiikkia.
+audio_mode_battery	Virransäästö
+audio_mode_balanced	Tasapainoinen
+audio_mode_hifi	Elokuva
+audio_mode_battery_info	Jotta akku kestäisi pidempään, se vähentää suorittimen kuormaa ja keskeyttää äänitehosteet ollessaan päällä.
+audio_mode_balanced_info	Tasapaino kulutuksen, vakauden ja laadun välillä.
+audio_mode_hifi_info	Asettaa etusijalle laadun ja täyden kiihdytyksen, jos laite sallii.
+quick_action_activated	%1$s päällä
+about_stone	Tietoja Stonesta
+feedback_title	Palaute ja ehdotukset
+feedback_report_bug	Ilmoita virheestä
+feedback_suggest_feature	Ehdota ominaisuutta
+feedback_send_opinion	Lähetä mielipide
+feedback_category	Luokka
+feedback_add_attachment	Lisää kuvakaappaus
+feedback_remove_attachment	Poista liite
+feedback_include_technical	Liitä versio, Android ja nykyinen näyttö (valinnainen)
+feedback_review_before_share	Mitään ei lähetetä automaattisesti. Valitset itse sovelluksen, jolla lähetät.
+feedback_share_title	Jaa Stone-raportti
+feedback_subject	Stone-raportti
+feedback_no_share_app	Raportin jakamiseen ei ole sovellusta.
+feedback_type_line	Tyyppi: %1$s
+feedback_category_line	Luokka: %1$s
+feedback_technical_header	Sallitut tekniset tiedot
+feedback_app_version	Stonen versio: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Näyttö: %1$s
+feedback_shake_title	Ravista ilmoittaaksesi
+feedback_shake_hint	Avaa lomakkeen, kun ravistat tarkoituksella.
+feedback_lyrics	Sanoitukset
+feedback_ads	Mainokset
+feedback_missing_file	Tiedostoa ei löydy
+feedback_unplayable	Tiedostoa ei voi toistaa
+feedback_stops	Musiikki pysähtyy
+feedback_slow	Sovellus on hidas
+feedback_other	Muu
+feedback_details	Lisätiedot *
+feedback_details_hint	Kerro mielipiteesi, ideasi tai ongelmasi…
+feedback_attachments	Kuvakaappaukset tai videot (valinnainen)
+music_reminders	Musiikkimuistutukset
+version_label	Versio %1$s
+rate_stone	Arvioi meidät
+privacy_policy	Tietosuojakäytäntö
+terms_service	Käyttöehdot
+open_source_licenses	Avoimen lähdekoodin lisenssit
+theme_dark	Hiili
+theme_gray	Harmaa
+theme_midnight	Keskiyö
+theme_amoled	AMOLED-musta
+theme_light	Vaalea
+play_with_others	Toista muiden sovellusten kanssa
+play_with_others_hint	Antaa Stonen äänen sekoittua muiden sovellusten kanssa.
+gapless	Tauoton toisto
+gapless_hint	Yhdistää kappaleet ilman hiljaisuutta ja ohittaa jokaisen tiedoston alkuun ja loppuun tallennetun hiljaisuuden.
+crossfade	Ristihäivytys
+crossfade_hint	Häivyttää kunkin kappaleen lopun samalla kun seuraava alkaa.
+notify_new_files	Ilmoita uusista tiedostoista
+audio_output_intro	Katso, mitä lähtöä Android käyttää nyt. Edistynyt valinta riippuu järjestelmästä ja yhdistetyistä laitteista.
+audio_output_current	Nykyinen lähtö
+audio_output_open_settings	Avaa järjestelmän ääniasetukset
+restore_defaults	Palauta oletukset
+playlist_cover_title	Soittolistan kansikuva
+playlist_cover_message	Valitse oma kansikuva tai palaa automaattiseen kansikuvamosaiikkiin.
+choose_cover	Valitse kansikuva
+restore_automatic_cover	Palauta automaattinen
+playing	Soi
+empty_playlist	Tyhjä soittolista
+video_metadata_description	Kuvaus tai kommentti
+video_metadata_author	Tekijä
+video_metadata_date	Päivämäärä
+video_metadata_genre	Tyylilaji
+video_metadata_frame	Käytä nykyistä kuvaa
+video_metadata_internal_status	.mmpt5-videoiden muutokset tallennetaan Stoneen tiedostoa korvaamatta.
+video_metadata_saved_native	Metatiedot kirjoitettu tiedostoon ja tallennettu Stoneen.
+video_metadata_saved_internal	Metatiedot tallennettu Stoneen; alkuperäinen tiedosto ei muuttunut.
+video_metadata_native_failed	Tiedostoa ei voitu muuttaa. Muutokset on tallennettu Stoneen.
+video_metadata_keywords	Tunnisteet (avainsanat)
+video_metadata_keywords_hint	konsertti, live, 2024
+video_metadata_date_hint	VVVV tai VVVV-KK-PP
+video_metadata_remove_cover	Poista pikkukuva
+video_metadata_image_failed	Kuvaa ei voitu tallentaa
+video_metadata_save_failed	Metatietoja ei voitu tallentaa
+device_scan	Tarkista koko laite
+device_scan_subtitle	Etsii .mmpt2- ja .mmpt5-tiedostojasi Androidin hakemistosta. Jos ne eivät näy, valitse niiden kansio.
+device_scan_hint	Stone käyttää Androidin mediahakemistoa: se on nopea eikä avaa jokaista tiedostoa. Käsin valitut kansiot toimivat edelleen.
+auto_rescan	Tarkista automaattisesti
+auto_rescan_subtitle	Päivittää kirjaston, kun Stone avataan (enintään kerran 15 minuutissa).
+device_scan_granted	Käyttöoikeus myönnetty: koko laite tarkistetaan.
+device_scan_missing	Musiikin ja videon käyttöoikeus puuttuu.
+device_scan_grant	Myönnä käyttöoikeus
+device_scan_open_settings	Avaa sovelluksen asetukset
+tags_saved_in_file	Tunnisteet tallennettu alkuperäiseen tiedostoon.
+tags_format_unsupported	Tunnisteita voi muokata vain .mmpt2-tiedostoissa. Muunna tämä tiedosto ensin.
+audio_mode_sleepy	Uni
+audio_mode_sleepy_info	Sängyssä kuunteluun häiritsemättä muita: suurin äänenvoimakkuus pysyy 10 %:ssa ja hiljaisimmat tasot kuulostavat pehmeiltä. Säästää akkua.
+audio_mode_sports	Urheilu
+audio_mode_sports_info	Keskittymiseen liikkeellä: hyvä laatu ja vakaa toisto. Valmiina vastamelulle.
+anc_coming_soon	Vastamelu tulee langallisten kuulokkeiden mukana. Ei vielä saatavilla.
+anc	Vastamelu (ANC)
+folder_count#one	%1$d kansio
+folder_count#other	%1$d kansiota
+video_rotate	Kierrä näyttöä
+video_rewind_10	Taaksepäin 10 s
+video_forward_10	Eteenpäin 10 s
+video_mute	Mykistä
+play_mode	Toistotila
+information	Tiedot
+video_scale_short_auto	Auto
+video_scale_short_fit	Alkuperäinen
+video_scale_short_zoom	Täytä
+video_scale_short_fill	Venytä
+repeat_off	Uudelleentoisto pois
+hold_speed_banner	Toistonopeus
+selection_add_to	Lisää kohteeseen
+selection_play_next	Toista seuraavaksi
+selection_no_playlists	Sinulla ei vielä ole listoja. Luo sellainen Soittolistat-välilehdellä.
+close	Sulje
+tags_edit_title	Muokkaa tunnisteita
+video_edit_title	Muokkaa videon tietoja
+tags_suggestion	Ehdotetut kappaleen tiedot
+tags_suggestion_name	Nimi: %1$s
+tags_suggestion_artist	Esittäjä: %1$s
+tags_replace	Korvaa
+tags_name	Nimi
+tags_artist_hint	Kirjoita esittäjän nimi
+tags_change	Vaihda
+tags_path	Tiedostopolku
+tags_duration	Kesto
+tags_size	Koko
+video_more_details	Lisätietoja
+color_gold	Kulta
+color_blue	Sininen
+color_white	Valkoinen
+color_coffee	Kahvi
+color_green	Vihreä
+color_red	Punainen
+color_purple	Violetti
+color_pink	Pinkki
+color_soft	Pehmeä harmaa
+color_accent	Kuten korostus
+theme_coffee	Kahvi
+theme_golden	Tumma kulta
+custom_intro	Muuta Stonen värejä, kokoja, kuvia ja nimeä. Näet muutokset heti.
+custom_accent	Korostusväri (viivat, valinta, aktiiviset kuvakkeet)
+custom_text_color	Tekstin väri
+custom_icon_color	Kuvakkeiden väri
+custom_font_size	Fonttikoko
+custom_icon_size	Kuvakekoko
+custom_background	Taustakuva
+custom_avatar	Oma kuva (vain Stonessa)
+custom_pick_image	Valitse galleriasta
+custom_remove_image	Poista
+custom_app_name	Sovelluksen nimi
+custom_app_name_hint	Näkyy Stonessa ja pikakuvakkeessa.
+custom_shortcut	Luo pikakuvake tällä nimellä ja kuvalla
+custom_shortcut_hint	Android ei anna sovelluksen vaihtaa kuvakettaan tai nimeään sovellusluettelossa; pikakuvake ilmestyy aloitusnäytölle valitsemallasi kuvalla ja nimellä.
+custom_shortcut_unsupported	Käynnistysohjelmasi ei tue kiinnitettyjä pikakuvakkeita.
+custom_reset	Palauta mukautus
+audio_mode_custom	Mukautettu
+audio_mode_custom_info	Oma suurin äänenvoimakkuus ja vahvistus (Asetukset › Äänitasot).
+audio_levels_title	Äänitasot
+audio_levels_intro	Säädä suurin äänenvoimakkuus ja vahvistus kullekin tilalle. Vahvistus hiljentää tai voimistaa ääntä Androidin äänenvoimakkuuden lisäksi.
+audio_levels_battery	Virransäästö käyttää aina 100 % Androidista, ilman tehosteita.
+audio_levels_reset	Palauta tasot
+layout_compact_action	Näytä tiiviinä luettelona
+theme_ocean	Meri
+theme_forest	Metsä
+theme_wine	Viini
+theme_violet	Orvokki
+theme_slate	Liuske
+api_copied	Kopioitu
+api_confirm_title	Agentti haluaa tehdä muutoksen
+api_confirm_allow	Salli
+api_confirm_deny	Estä
+color_orange	Oranssi
+color_teal	Sinivihreä
+color_custom	Oma
+custom_hue	Sävy
+custom_saturation	Kylläisyys
+custom_brightness	Kirkkaus
+custom_color_hint	Siirrä liukusäätimiä tai kirjoita väri, esimerkiksi #3FA7FF.
+custom_launcher_icon	Maskotti ja aloitusnäytön kuvake
+custom_launcher_icon_hint	Valittu maskotti näkyy Stonessa ja kuvakkeena aloitusnäytöllä. Jotkin käynnistysohjelmat tarvitsevat muutaman sekunnin päivittyäkseen.
+sleep_timer_remaining	%1$s jäljellä · klo %2$s asti
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Hiljennä vähitellen lopussa
+sleep_fade_out_hint	Ääni hiljenee hitaasti viimeisen puolen minuutin aikana.
+sleep_end_of_track	Tämän kappaleen lopussa
+crossfade_seconds	%1$d s
+mascot_penguin	Pingviini
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Saukko
+feedback_header_hint	Kerro ehdotuksestasi, ideastasi tai ongelmastasi ja auta meitä parantamaan sovellusta.
+feedback_send_report	Lähetä raportti
+feedback_send_suggestion	Lähetä ehdotus
+onboarding_choose_language	Valitse kieli
+onboarding_start	Aloita
+onboarding_permission_title	Musiikkisi ja videoidesi toistamiseen
+onboarding_permission_hint	Salli Stonen käyttää tämän puhelimen musiikkia ja videoita. Haku alkaa heti, kun annat luvan, jotta kaikki on valmiina, kun tulet sisään.
+lyrics_auto_title	Etsi automaattisesti
+lyrics_auto_searching	Haetaan lrclib.netistä…
+lyrics_auto_none	Tätä kappaletta ei löytynyt. Kokeile verkosta.
+lyrics_auto_offline	Ei yhteyttä lrclib.netiin. Kokeile verkosta.
+lyrics_auto_web	Hae verkosta
+lyrics_auto_synced	Synkronoitu
+lyrics_auto_plain	Teksti
+lyrics_auto_match	Osuvuus: %1$d %%
+lyrics_browser_select_hint	Paina Kopioi: Stone etsii sanoituksen ja vie sen muokkaimeen. Jos sitä ei löydy, valitse se sivulta.
+custom_background_wallpaper	Tausta
+custom_background_focus	Kohdistus
+custom_background_opacity	Peittävyys: %1$d %%
+custom_background_hint	Mitä suurempi peittävyys, sitä paremmin kuva näkyy, mutta sitä vaikeampi tekstiä on lukea. Kohdistus vaalentaa keskustaa ja tummentaa reunoja.
+lyrics_browser_failed	Sivu ei latautunut. Tarkista yhteys tai valitse toinen lähde yllä.
+new_files_split	Kappaleet: %1$d · Videot: %2$d
+notify_new_files_hint	Ilmoittaa, kun tarkistus löytää uusia kappaleita tai videoita.
+new_files_title#one	%1$d uusi tiedosto Stonessa
+new_files_title#other	%1$d uutta tiedostoa Stonessa
+play_mode_all	Toista kaikki
+play_mode_one	Toista yksi kappale
+play_mode_shuffle	Sekoita kaikki
+playlist_no_songs_yet	Ei vielä kappaleita
+artwork_shape	Kansikuvan muoto
+artwork_round	Pyöreä muoto
+artwork_square	Neliön muoto
+artwork_fullscreen	Koko näyttö
+artwork_fullscreen_hint	Kansikuva täyttää koko soittimen, säätimien takana
+genres	Tyylilajit
+genre_unknown	Ei tyylilajia
+genre_count#one	%1$d tyylilaji
+genre_count#other	%1$d tyylilajia
+custom_font_style	Fonttityyli
+custom_font_roman	Normaali
+custom_font_italic	Kursiivi
+widget_idle	Avaa Stone napauttamalla
+widget_description	Ohjaa musiikkia aloitusnäytöltä
+recommendations_title	Suositeltu sinulle
+recommendations_empty	Lisää musiikkia saadaksesi suosituksia.
+lyrics_follow	Seuraa kappaletta
+lyrics_file_saved	Sanoitus tallennettu myös tiedostoon: se kulkee kappaleen mukana, kun lähetät sen.
+lyrics_file_failed	Sanoitus tallennettu Stoneen mutta ei tiedostoon: %1$s
+lyrics_file_unsupported	Sanoitus tallennettu Stoneen. Vain .mmpt2-tiedostot voivat säilyttää sanoituksen tiedoston sisällä.
+settings_section_audio	Ääni
+settings_section_video	Video
+settings_section_notifications	Ilmoitukset
+personalization_title	Teema ja mukautus
+notify_songs	Uudet kappaleet
+notify_videos	Uudet videot
+notify_when	Milloin ilmoitetaan
+notify_instant	Heti
+notify_scheduled	Ajastetussa päivittäisessä yhteenvedossa
+notify_time	Yhteenvedon aika
+reminder_time	Muistutuksen aika
+music_reminders_hint	Päivittäinen kutsu kuunnella musiikkia valitsemanasi aikana.
+reminder_title	Musiikkisi aika
+reminder_text	Avaa Stone napauttamalla ja jatka kuuntelua.
+notify_inexact	Akun säästämiseksi Android voi näyttää ajastetut ilmoitukset muutaman minuutin aiemmin tai myöhemmin.
+settings_output_and_alerts	Äänilähtö
+audio_levels_pick	Valitse tila ja säädä ääntä.
+audio_levels_sleepy_hint	Pehmeä ääni
+audio_levels_balanced_hint	Joka päivälle
+audio_levels_hifi_hint	Enemmän voimaa
+audio_levels_custom_hint	Mielesi mukaan
+audio_levels_active	Käytössä
+audio_levels_independent	Tämän tilan omat asetukset
+audio_levels_max	Suurin äänenvoimakkuus
+audio_levels_gain	Vahvistus
+audio_levels_saved	Muutokset tallennetaan vain tähän tilaan.
+tags_auto_title	Täytä automaattisesti
+tags_auto_searching	Haetaan kappaletta…
+tags_auto_none	Tätä kappaletta ei löytynyt.
+tags_auto_offline	Ei yhteyttä luetteloon. Tarkista internet.
+video_unlock	Avaa lukitus
+video_lock	Lukitse näyttö
+video_size	Koko
+video_background_play	Toisto taustalla
+video_night_mode	Yötila
+video_brightness	Kirkkaus
+video_volume	Äänenvoimakkuus
+video_properties	Ominaisuudet
+video_duration	Kesto
+video_resolution	Resoluutio
+video_file_size	Tiedostokoko
+video_modified	Muokattu
+crash_last_title	Viimeisin odottamaton sulkeutuminen
+crash_last_hint	Kopioi tai jaa, jotta voimme korjata sen. Tallennettu vain tähän puhelimeen.
+crash_copy	Kopioi
+hub_link_permission	Yhteys Gateway Hubiin
+act_permission	Komennot perheen sovellusten välillä
+quick_tools	Pikatyökalut
+mode_on	Päällä
+mode_off	Pois
+look_tab_appearance	Ulkoasu
+look_tab_player	Soitin
+look_tab_identity	Identiteetti
+artwork_spin	Pyöritä toiston aikana
+look_preview	Esikatselu
+look_preview_song	Esimerkkikappale
+genre_sort_name	Nimi (A–Ö)
+genre_sort_name_reverse	Nimi (Ö–A)
+genre_sort_most	Eniten kappaleita ensin
+genre_sort_least	Vähiten kappaleita ensin
+hub_ipc_title	IPC-yhteys Gateway Hubiin
+hub_ipc_intro	Stone ei avaa portteja eikä sillä ole julkista linkkiä: sen työkalut ovat vain Arkan (Gateway Hub) käytettävissä Androidin natiivin IPC:n kautta. Arka päättää, mitä se käyttää äänellä, chatissa tai ulkoisen siltansa kautta.
+hub_ipc_on	Arka voi käyttää Stonen työkaluja
+hub_ipc_off	Kukaan Stonen ulkopuolella ei voi käyttää sen työkaluja
+hub_ipc_secure	Allekirjoitus vahvistettu · todennettu IPC-kanava
+hub_ipc_secure_hint	Vain virallinen Arka-paketti omalla allekirjoituksellasi. Jokainen pyyntö on allekirjoitettu (HMAC-SHA256 istuntoa kohden). 0 avointa porttia.
+hub_ipc_go	Siirry Hubiin
+hub_ipc_activity	Viimeaikainen toiminta
+hub_ipc_none	Arka ei ole vielä kutsunut mitään.
+hub_ipc_denied	estetty
+hub_ipc_no_arka	Asenna Arka (Gateway Hub) yhdistääksesi Stonen.
+hub_ipc_status_on	Yhdistetty IPC:n kautta
+hub_ipc_status_off	Pois
+motor_folder	Kohdekansio
+conv_menu	Muunnin
+conv_hint	Muunna musiikki .mmpt2-muotoon ja video .mmpt5-muotoon, Stonen omiin muotoihin: vain niitä se toistaa. Valitse lähde- ja kohdekansio; alkuperäiset säilyvät ennallaan.
+conv_formats	Hyväksyy MP3, M4A, AAC, FLAC, OGG ja WAV (.mmpt2:een) sekä videot MP4, MOV, M4V ja 3GP (.mmpt5:een, omalla videokoodekilla; jokainen video kestää muutaman minuutin).
+conv_source	Lähdekansio
+conv_destination	Kohdekansio
+conv_no_folder	Ei valittu
+conv_pick	Valitse kansio
+conv_change	Vaihda
+conv_start	Aloita muunnos
+conv_stop	Pysäytä
+conv_slow	Muunna rauhassa
+conv_slow_hint	Yksi kappale kerrallaan, tauoin: puhelin ei kuumene ja muut sovellukset toimivat sujuvasti. Kestää pidempään.
+conv_same_folder	Lähde ja kohde eivät voi olla sama kansio.
+conv_progress	Muunnetaan %1$d / %2$d: %3$s
+conv_done	Valmis: %1$d muunnettu, %2$d oli jo olemassa, %3$d virheellistä.
+conv_completed#one	%1$d jo muunnettu kappale sai alkuperäisen kansikuvan ja tunnisteet.
+conv_completed#other	%1$d jo muunnettua kappaletta sai alkuperäisen kansikuvan ja tunnisteet.
+conv_stopped	Pysäytetty: %1$d muunnettu, %2$d oli jo olemassa, %3$d virheellistä. Voit jatkaa loput.
+conv_empty	Lähdekansiossa ei ole tuetun muotoista ääntä tai videota.
+conv_no_engine	Stonen moottori ei ole käytettävissä tässä puhelimessa.
+conv_no_access	Stone ei voi lukea lähdekansiota tai kirjoittaa kohdekansioon.
+new_music_channel	Uutta muunnettavaa musiikkia
+new_music_text	Muunnetaanko .mmpt2 / .mmpt5 -muotoon? Vain tämä musiikki muunnetaan, ei koko kansiota.
+new_music_convert	Muunna
+new_music_busy	Muunnin on jo käynnissä. Katso Asetukset › Muunnin.
+new_music_title#one	%1$d uusi muuntamaton kappale
+new_music_title#other	%1$d uutta muuntamatonta kappaletta
+new_music_converting#one	Muunnetaan %1$d uutta tiedostoa…
+new_music_converting#other	Muunnetaan %1$d uutta tiedostoa…
+color_palette	Paletti
+sort_language	Kieli
+tags_language_hint	Esim.: fin, eng, suomi
+playlist_edit	Muokkaa
+playlist_change_image	Vaihda kuva
+add_songs	Lisää kappaleita
+add_action	Lisää
+delete_playlist	Poista soittolista
+delete_playlist_message	Lista poistetaan; kappaleet jäävät kirjastoosi.
+sort_added	Lisäysjärjestys
+rename	Nimeä uudelleen
+playlist_remove_selected	Poista (%1$d)
+state_error_title	Jokin meni pieleen
+state_error_message	Sitä ei voitu suorittaa loppuun. Voit palata tai yrittää uudelleen.
+state_retry	Yritä uudelleen
+state_back	Takaisin
+state_offline	Ei yhteyttä. Internetiä vaativat asiat tehdään, kun yhteys palaa.
+state_loading	Ladataan
+state_songs_message	Valitse kansio, jossa säilytät musiikkiasi, niin Stone näyttää sen tässä.
+state_songs_action	Valitse musiikkikansio
+state_videos_message	Valitse kansio, jossa säilytät videoitasi, niin ne näkyvät tässä.
+state_videos_action	Valitse videokansio
+state_search_message	Kokeile muita sanoja tai tyhjennä haku.
+state_smart_empty_title	Täällä ei ole vielä kappaleita
+state_favorites_message	Napauta kappaleen sydäntä, niin se näkyy tässä.
+state_recent_message	Kuuntelemasi kappaleet näkyvät tässä.
+state_most_message	Kuuntele musiikkia, niin näet tässä, mikä soi eniten.
+state_lyrics_message	Kappaleet, joiden sanat on tallennettu, näkyvät tässä.
+state_picker_empty_title	Lisättäviä kappaleita ei ole jäljellä
+state_picker_empty_message	Kaikki kappaleesi ovat jo tällä soittolistalla.
+state_playlist_name_required	Kirjoita soittolistalle nimi.
+state_video_date_invalid	Käytä muotoa VVVV, VVVV-KK tai VVVV-KK-PP ja olemassa olevaa päivämäärää.
+state_hex_invalid	Käytä muotoa #RRGGBB, esimerkiksi #C5A65C.
+state_cover_download_failed	Kansikuvaa ei voitu ladata. Tarkista internet tai valitse kuva galleriastasi.

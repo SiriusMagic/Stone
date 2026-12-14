@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.settings
 
 import androidx.compose.foundation.clickable
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
@@ -94,7 +95,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             Text(stringResource(R.string.hardware_acceleration), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
             Text(label, color = StonePalette.Muted, fontSize = 14.sp)
         }
-        Icon(Icons.Default.ChevronRight, null, tint = StonePalette.Muted)
+        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = StonePalette.Muted)
     }
 }
 
@@ -115,7 +116,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             Text(stringResource(R.string.audio_mode), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
             Text(label, color = StonePalette.Muted, fontSize = 14.sp)
         }
-        Icon(Icons.Default.ChevronRight, null, tint = StonePalette.Muted)
+        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = StonePalette.Muted)
     }
 }
 

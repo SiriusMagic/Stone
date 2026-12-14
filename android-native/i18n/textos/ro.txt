@@ -1,0 +1,634 @@
+home	Acasă
+choose_song_to_play	Alegeți o melodie de redat
+open_player	Deschideți playerul
+open_video	Deschideți videoclipul
+playback_channel	Redare
+choose_folder	Adăugați un dosar
+search	Căutați melodii, artiști, albume…
+songs	Melodii
+folders	Dosare
+artists	Artiști
+albums	Albume
+no_results	Nu s-au găsit melodii.
+scan_failed	Biblioteca nu a putut fi actualizată. Biblioteca anterioară a fost păstrată; încercați mai târziu.
+scan_folder_unreadable	%1$s nu poate fi citit. Atingeți aici pentru a-l alege din nou; restul bibliotecii este actualizat.
+playback_failed	Această melodie nu poate fi redată. Verificați fișierul și permisiunea pentru dosarul său.
+playback_connect_failed	Nu s-a putut conecta la player. Deschideți din nou Stone.
+play	Redați
+pause	Pauză
+next	Următoarea
+previous	Anterioara
+back	Înapoi
+shuffle	Aleatoriu
+repeat	Repetare
+volume	Volum
+queue	Urmează
+now_playing	Se redă acum
+seek	Poziția redării
+search_toggle	Căutare
+clear_search	Ștergeți căutarea
+no_songs	Încă nu există melodii
+videos	Videoclipuri
+video_count#one	%1$d videoclip
+video_count#few	%1$d videoclipuri
+video_count#other	%1$d de videoclipuri
+audio_only	Doar audio
+video_folders	Dosare cu videoclipuri
+video_layout_grid	Afișare ca grilă
+video_layout_list	Afișare ca listă
+playlists	Playlisturi
+sort	Sortare
+settings	Setări
+sort_title	Titlu (A-Z)
+sort_duration	Durată
+sort_size	Dimensiune
+sort_most_played	Cele mai ascultate
+sort_lyrics	Versuri
+ascending	Crescător
+descending	Descrescător
+song_count#one	%1$d melodie
+song_count#few	%1$d melodii
+song_count#other	%1$d de melodii
+tap_to_play	Atingeți pentru a reda
+player_now	Se redă acum
+close_player	Închideți playerul
+favorite	Favorite
+more_options	Mai multe
+equalizer	Egalizator
+analyze_audio	Analizați sunetul
+compare_original	Comparați cu originalul
+lyrics	Versuri
+lyrics_badge	Versuri
+lyrics_add	Adăugați versuri
+lyrics_edit	Editați versurile
+lyrics_paste	Lipiți
+save	Salvați
+lyrics_placeholder	Lipiți versurile sau conținutul LRC…
+no_lyrics	Fără versuri
+search_lyrics	Căutați versuri
+lyrics_browser_title	Căutați versuri
+lyrics_browser_copy	Copiați
+lyrics_select_to_copy	Selectați mai întâi versurile.
+go_to_current_song	Mergeți la melodia curentă
+clear_queue	Goliți coada
+clear_queue_title	Goliți coada de redare
+clear_queue_message	Goliți coada de redare curentă?
+hold_to_reorder	Țineți apăsat pentru a reordona
+repeat_one	Repetă una
+repeat_all	Repetă tot
+tag_editor	Editor de etichete
+cover	Copertă
+add_to_playlist	Adăugați în playlist
+share	Distribuiți
+speed	Viteză
+set_ringtone	Setați ca ton de apel
+sleep_timer	Temporizator de somn
+sleep_timer_active	Temporizatorul de somn este activ
+delete	Ștergeți
+manage	Gestionați
+delete_album	Ștergeți albumul
+select_all	Selectați tot
+selected_count#one	%1$d selectată
+selected_count#few	%1$d selectate
+selected_count#other	%1$d selectate
+delete_selected_message#one	Ștergeți %1$d melodie selectată?
+delete_selected_message#few	Ștergeți %1$d melodii selectate?
+delete_selected_message#other	Ștergeți %1$d de melodii selectate?
+video_scale	Scalare
+default_value	Implicit
+off	Dezactivat
+minutes_later#one	Peste %1$d minut
+minutes_later#few	Peste %1$d minute
+minutes_later#other	Peste %1$d de minute
+finish_current_track	Termină ultima melodie
+custom_sleep_time	Timp personalizat
+hours	h
+minutes_short	min
+set_sleep_timer	Setați temporizatorul de somn
+custom	Personalizat
+set_custom	Setați
+artist	Artist
+album	Album
+genre	Gen
+ringtone_start	Începutul fragmentului: %1$s
+ringtone_ready	Ton de apel setat
+ringtone_failed	Tonul de apel nu a putut fi setat
+allow_and_continue	Permiteți și continuați
+delete_song_title	Ștergeți melodia?
+delete_song_message	Melodia va fi mutată în Șterse recent. Fișierul nu este încă șters.
+cancel	Anulați
+eq_normal	Normal
+eq_bass	Amplificare bas
+eq_voice	Amplificare voce
+eq_treble	Amplificare înalte
+eq_pop	Pop
+eq_custom	Personalizat
+eq_by_genre	După gen
+eq_by_genre_hint	Când schimbați melodia, se aplică setarea genului ei (electronică, rock, latino…). Dacă nu are gen, se folosește setarea dvs.
+eq_hiphop	Hip-hop
+eq_rock	Rock
+eq_electronic	Electronică
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dance
+eq_jazz	Jazz
+eq_classical	Clasică
+eq_latin	Latino
+favorite_songs	Melodii favorite
+recently_played	Redate recent
+most_played	Cele mai redate
+with_lyrics	Cu versuri
+new_playlist	Playlist nou
+playlist_name	Numele playlistului
+create	Creați
+add_to_playlist_title	Adăugați în playlist
+no_playlists	Creați mai întâi un playlist
+recently_deleted	Șterse recent
+restore	Restabiliți
+recently_deleted_hint	Restabiliți sau ștergeți definitiv de pe dispozitiv.
+trash_empty	Coșul este gol.
+empty_trash	Goliți
+delete_forever	Ștergeți definitiv
+delete_forever_title	Ștergeți definitiv?
+delete_forever_message#one	Fișierul a %1$d melodie va fi șters de pe dispozitiv. Această acțiune nu poate fi anulată.
+delete_forever_message#few	Fișierele a %1$d melodii vor fi șterse de pe dispozitiv. Această acțiune nu poate fi anulată.
+delete_forever_message#other	Fișierele a %1$d de melodii vor fi șterse de pe dispozitiv. Această acțiune nu poate fi anulată.
+delete_forever_failed#one	%1$d fișier nu a putut fi șters. Verificați permisiunea dosarului.
+delete_forever_failed#few	%1$d fișiere nu au putut fi șterse. Verificați permisiunea dosarului.
+delete_forever_failed#other	%1$d de fișiere nu au putut fi șterse. Verificați permisiunea dosarului.
+video_media	Videoclipuri
+no_videos	Încă nu există videoclipuri
+choose_video_folder	Alegeți un dosar cu videoclipuri
+hardware_acceleration	Accelerare hardware
+hardware_acceleration_intro	Disponibilitatea depinde de dispozitiv, de ieșirea audio și de format.
+accel_automatic	Automat
+accel_disabled	Dezactivată
+accel_decoding	Accelerarea decodării
+accel_full	Accelerare completă
+accel_adaptive	Economisire extremă a bateriei
+accel_automatic_info	Android alege calea compatibilă.
+accel_disabled_info	Nu solicită accelerare suplimentară.
+accel_decoding_info	Preferă decodarea hardware când este posibil.
+accel_full_info	Preferă audio offload dacă hardware-ul este compatibil.
+accel_adaptive_info	Reduce munca continuă: eliberează procesorul când ieșirea audio permite și păstrează o cale de rezervă sigură.
+hardware_acceleration_note	Accelerarea decodării nu este același lucru cu audio offload. Android poate reveni la calea obișnuită.
+settings_theme	Temă
+immersive_screen	Ecran complet
+immersive_screen_hint	Ascunde barele sistemului în toată aplicația: acasă, bibliotecă, player, videoclipuri, playlisturi și setări. Android le poate afișa temporar cu un gest.
+settings_language	Limbă
+settings_playback	Setări de redare
+video_settings	Video
+video_settings_hint	Videoclipurile orizontale se deschid pe tot ecranul și îl umplu fără deformare. Puteți schimba decuparea din comenzile playerului.
+video_controls	Comenzi video
+video_controls_hint	Alegeți și ordonați pictogramele de sub previzualizare și din playerul video.
+video_preview_empty	Previzualizare video
+video_preview_empty_hint	Începeți prin a alege un videoclip. Stone va păstra aici ultimul redat.
+move_up	Mutați în sus
+move_down	Mutați în jos
+video_scale_auto	Auto (ZOOM orizontal, FIT vertical)
+video_scale_fit	Încadrare (FIT, fără decupare)
+video_scale_zoom	Umplere (ZOOM, păstrează proporția)
+video_scale_fill	Întindere (FILL, poate deforma)
+video_scale_toggle	Schimbați decuparea
+settings_search_hint	Căutați în setări…
+settings_no_results	Nu există setări pentru această căutare.
+settings_section_library	Bibliotecă
+settings_section_system	Sistem
+settings_section_appearance	Personalizare
+settings_section_about	Ajutor și despre Stone
+playback_section_mode	Mod și calitate
+playback_section_behavior	Comportament
+audio_mode	Mod de redare
+system_diagnostics	Diagnosticare avansată a sistemului
+system_diagnostics_hint	Starea Stone, memorie, CPU, audio, baterie și temperatură la cerere.
+diagnostics_system_status	Starea sistemului
+diagnostics_device	Dispozitiv
+diagnostics_device_model	Model
+diagnostics_api_level	Nivel API
+audio_diagnostics_intro	Aceste date se citesc doar când deschideți acest ecran. Stone nu monitorizează nimic în fundal.
+refresh_metrics	Actualizați datele
+device_ram_used	RAM folosită pe dispozitiv
+ram_available	RAM disponibilă
+process_heap	Memoria Stone
+battery_level	Baterie
+diagnostics_running	Se analizează…
+start_diagnostics	Porniți diagnosticarea
+diagnostics_summary	Rezumat
+device_memory	Memoria dispozitivului
+diagnostics_audio	Audio
+audio_ab_title	Test audio A/B (doar diagnosticare)
+audio_ab_hint	A păstrează comportamentul actual. B omite LoudnessEnhancer fără a schimba volumul Android sau Stone.
+audio_ab_mode_a	Modul A: comportamentul actual
+audio_ab_mode_b	Modul B: fără LoudnessEnhancer
+audio_ab_mark_loud	Marcați amplificarea
+audio_ab_mark_normal	Marcați normalizarea
+diagnostics_energy	Energie
+diagnostics_advanced	Diagnosticare avansată
+diagnostic_status	Stare
+cpu_stone	CPU Stone
+cpu_threads	Fire active
+pss_total	PSS total
+pss_native	PSS nativ
+pss_dalvik	PSS gestionat
+native_heap	Heap nativ
+audio_route	Traseu audio
+audio_errors	Erori de redare
+audio_latency	Latență
+battery_temperature	Temperatura bateriei
+charging_state	Încărcare
+charging	Se încarcă
+not_charging	Nu se încarcă
+thermal_status	Stare termică
+low_memory	Memorie redusă
+low_memory_threshold	Prag de memorie redusă
+session_samples	Măsurători din sesiune
+not_available	Indisponibil
+stone_consumption	Consumul Stone
+stone_consumption_hint	Date doar ale procesului Stone; nu este consumul total al telefonului.
+diagnostics_limitations	Latența reală, consumul exact în mAh și unele proprietăți ale dispozitivului nu sunt disponibile prin API-urile Android obișnuite. Nu sunt afișate ca măsurători reale.
+export_diagnostics	Distribuiți raportul JSON
+audio_mode_intro	Alegeți cum vreți să ascultați muzica.
+audio_mode_battery	Economisire baterie
+audio_mode_balanced	Echilibrat
+audio_mode_hifi	Cinema
+audio_mode_battery_info	Ca bateria să țină mai mult, cât timp este activ reduce sarcina CPU și oprește efectele audio.
+audio_mode_balanced_info	Echilibru între consum, stabilitate și calitate.
+audio_mode_hifi_info	Prioritate calității și accelerării complete, dacă dispozitivul permite.
+quick_action_activated	%1$s activat
+about_stone	Despre Stone
+feedback_title	Feedback și sugestii
+feedback_report_bug	Raportați o eroare
+feedback_suggest_feature	Sugerați o funcție
+feedback_send_opinion	Trimiteți o părere
+feedback_category	Categorie
+feedback_add_attachment	Adăugați o captură de ecran
+feedback_remove_attachment	Eliminați atașamentul
+feedback_include_technical	Includeți versiunea, Android și ecranul curent (opțional)
+feedback_review_before_share	Nimic nu se trimite automat. Dvs. alegeți aplicația cu care trimiteți.
+feedback_share_title	Distribuiți raportul Stone
+feedback_subject	Raport Stone
+feedback_no_share_app	Nu există nicio aplicație pentru a distribui raportul.
+feedback_type_line	Tip: %1$s
+feedback_category_line	Categorie: %1$s
+feedback_technical_header	Date tehnice permise
+feedback_app_version	Versiunea Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Ecran: %1$s
+feedback_shake_title	Scuturați pentru a raporta
+feedback_shake_hint	Deschide formularul când scuturați intenționat.
+feedback_lyrics	Versuri
+feedback_ads	Reclame
+feedback_missing_file	Fișier negăsit
+feedback_unplayable	Fișierul nu poate fi redat
+feedback_stops	Muzica se oprește
+feedback_slow	Aplicația este lentă
+feedback_other	Altele
+feedback_details	Detalii *
+feedback_details_hint	Spuneți-ne părerea, ideea sau problema dvs…
+feedback_attachments	Capturi de ecran sau videoclipuri (opțional)
+music_reminders	Mementouri muzicale
+version_label	Versiunea %1$s
+rate_stone	Evaluați-ne
+privacy_policy	Politica de confidențialitate
+terms_service	Termeni de utilizare
+open_source_licenses	Licențe open source
+theme_dark	Cărbune
+theme_gray	Gri
+theme_midnight	Miezul nopții
+theme_amoled	Negru AMOLED
+theme_light	Luminos
+play_with_others	Redați împreună cu alte aplicații
+play_with_others_hint	Permite amestecarea sunetului Stone cu alte aplicații.
+gapless	Redare fără pauze
+gapless_hint	Leagă melodiile fără liniște între ele și sare peste liniștea înregistrată la începutul și sfârșitul fiecărui fișier.
+crossfade	Tranziție lină
+crossfade_hint	Estompează finalul fiecărei melodii în timp ce intră următoarea.
+notify_new_files	Notificați fișierele noi
+audio_output_intro	Vedeți ce ieșire folosește Android acum. Selecția avansată depinde de sistem și de dispozitivele conectate.
+audio_output_current	Ieșirea curentă
+audio_output_open_settings	Deschideți setările audio ale sistemului
+restore_defaults	Restabiliți valorile implicite
+playlist_cover_title	Coperta playlistului
+playlist_cover_message	Alegeți o copertă proprie sau reveniți la mozaicul automat de coperte.
+choose_cover	Alegeți coperta
+restore_automatic_cover	Restabiliți automată
+playing	Se redă
+empty_playlist	Playlist gol
+video_metadata_description	Descriere sau comentariu
+video_metadata_author	Autor sau creator
+video_metadata_date	Dată
+video_metadata_genre	Gen
+video_metadata_frame	Folosiți cadrul curent
+video_metadata_internal_status	Modificările videoclipurilor .mmpt5 se salvează în Stone fără a rescrie fișierul.
+video_metadata_saved_native	Metadate scrise în fișier și salvate în Stone.
+video_metadata_saved_internal	Metadate salvate în Stone; fișierul original nu s-a schimbat.
+video_metadata_native_failed	Fișierul nu a putut fi modificat. Modificările sunt salvate în Stone.
+video_metadata_keywords	Etichete (cuvinte cheie)
+video_metadata_keywords_hint	concert, live, 2024
+video_metadata_date_hint	AAAA sau AAAA-LL-ZZ
+video_metadata_remove_cover	Eliminați miniatura
+video_metadata_image_failed	Imaginea nu a putut fi salvată
+video_metadata_save_failed	Metadatele nu au putut fi salvate
+device_scan	Scanați tot dispozitivul
+device_scan_subtitle	Caută fișierele dvs. .mmpt2 și .mmpt5 în indexul Android. Dacă nu apar, alegeți dosarul lor.
+device_scan_hint	Stone folosește indexul media Android: este rapid și nu deschide fiecare fișier. Dosarele alese manual funcționează în continuare.
+auto_rescan	Scanare automată
+auto_rescan_subtitle	Actualizează biblioteca la deschiderea Stone (cel mult o dată la 15 minute).
+device_scan_granted	Acces acordat: se scanează tot dispozitivul.
+device_scan_missing	Lipsește permisiunea pentru muzică și video.
+device_scan_grant	Acordați acces
+device_scan_open_settings	Deschideți setările aplicației
+tags_saved_in_file	Etichete salvate în fișierul original.
+tags_format_unsupported	Etichetele pot fi editate doar în fișiere .mmpt2. Convertiți mai întâi acest fișier.
+audio_mode_sleepy	Somn
+audio_mode_sleepy_info	Pentru a asculta în pat fără a deranja: volumul maxim rămâne la 10% și nivelurile cele mai joase sună blând. Economisește bateria.
+audio_mode_sports	Sport
+audio_mode_sports_info	Pentru concentrare în mișcare: calitate bună și redare stabilă. Pregătit pentru anularea zgomotului.
+anc_coming_soon	Anularea zgomotului va veni cu căștile cu fir. Încă nu este disponibilă.
+anc	Anularea zgomotului (ANC)
+folder_count#one	%1$d dosar
+folder_count#few	%1$d dosare
+folder_count#other	%1$d de dosare
+video_rotate	Rotiți ecranul
+video_rewind_10	Înapoi 10 s
+video_forward_10	Înainte 10 s
+video_mute	Fără sunet
+play_mode	Mod de redare
+information	Informații
+video_scale_short_auto	Auto
+video_scale_short_fit	Original
+video_scale_short_zoom	Umplere
+video_scale_short_fill	Întindere
+repeat_off	Repetare dezactivată
+hold_speed_banner	Viteza de redare
+selection_add_to	Adăugați la
+selection_play_next	Redați următoarea
+selection_no_playlists	Nu aveți încă liste. Creați una în fila Playlisturi.
+close	Închideți
+tags_edit_title	Editați etichetele
+video_edit_title	Editați datele videoclipului
+tags_suggestion	Date sugerate pentru melodie
+tags_suggestion_name	Nume: %1$s
+tags_suggestion_artist	Artist: %1$s
+tags_replace	Înlocuiți
+tags_name	Nume
+tags_artist_hint	Introduceți numele artistului
+tags_change	Schimbați
+tags_path	Calea fișierului
+tags_duration	Durată
+tags_size	Dimensiune
+video_more_details	Mai multe detalii
+color_gold	Auriu
+color_blue	Albastru
+color_white	Alb
+color_coffee	Cafea
+color_green	Verde
+color_red	Roșu
+color_purple	Mov
+color_pink	Roz
+color_soft	Gri deschis
+color_accent	Ca accentul
+theme_coffee	Cafea
+theme_golden	Auriu închis
+custom_intro	Schimbați culorile, dimensiunile, imaginile și numele Stone. Vedeți modificările imediat.
+custom_accent	Culoarea de accent (linii, selecție, pictograme active)
+custom_text_color	Culoarea textului
+custom_icon_color	Culoarea pictogramelor
+custom_font_size	Mărimea fontului
+custom_icon_size	Mărimea pictogramelor
+custom_background	Imagine de fundal
+custom_avatar	Imagine proprie (doar în Stone)
+custom_pick_image	Alegeți din galerie
+custom_remove_image	Eliminați
+custom_app_name	Numele aplicației
+custom_app_name_hint	Apare în Stone și pe comandă rapidă.
+custom_shortcut	Creați o comandă rapidă cu acest nume și această imagine
+custom_shortcut_hint	Android nu permite unei aplicații să-și schimbe pictograma sau numele din lista de aplicații; comanda rapidă apare pe ecranul de pornire cu imaginea și numele alese de dvs.
+custom_shortcut_unsupported	Lansatorul dvs. nu acceptă comenzi rapide fixate.
+custom_reset	Resetați personalizarea
+audio_mode_custom	Personalizat
+audio_mode_custom_info	Volumul maxim și amplificarea dvs. (Setări › Niveluri audio).
+audio_levels_title	Niveluri audio
+audio_levels_intro	Ajustați volumul maxim și amplificarea pentru fiecare mod. Amplificarea reduce sau crește sunetul peste volumul Android.
+audio_levels_battery	Economisirea bateriei folosește mereu 100% din Android, fără efecte.
+audio_levels_reset	Restabiliți nivelurile
+layout_compact_action	Afișare ca listă compactă
+theme_ocean	Ocean
+theme_forest	Pădure
+theme_wine	Vin
+theme_violet	Violet
+theme_slate	Ardezie
+api_copied	Copiat
+api_confirm_title	Un agent vrea să facă o modificare
+api_confirm_allow	Permiteți
+api_confirm_deny	Refuzați
+color_orange	Portocaliu
+color_teal	Turcoaz
+color_custom	A mea
+custom_hue	Nuanță
+custom_saturation	Saturație
+custom_brightness	Luminozitate
+custom_color_hint	Mutați cursoarele sau introduceți o culoare, de exemplu #3FA7FF.
+custom_launcher_icon	Mascota și pictograma de pe ecran
+custom_launcher_icon_hint	Mascota aleasă apare în Stone și ca pictogramă pe ecranul de pornire. Unele lansatoare au nevoie de câteva secunde pentru actualizare.
+sleep_timer_remaining	Mai rămân %1$s · până la %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Reducere treptată la final
+sleep_fade_out_hint	Sunetul scade încet în ultima jumătate de minut.
+sleep_end_of_track	La finalul acestei melodii
+crossfade_seconds	%1$d s
+mascot_penguin	Pinguin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Vidră
+feedback_header_hint	Spuneți-ne sugestia, ideea sau problema dvs. și ajutați-ne să îmbunătățim aplicația.
+feedback_send_report	Trimiteți raportul
+feedback_send_suggestion	Trimiteți sugestia
+onboarding_choose_language	Alegeți limba
+onboarding_start	Începeți
+onboarding_permission_title	Pentru a reda muzica și videoclipurile dvs.
+onboarding_permission_hint	Permiteți Stone să acceseze muzica și videoclipurile de pe acest telefon. Căutarea începe imediat ce permiteți, ca totul să fie gata când intrați.
+lyrics_auto_title	Găsiți automat
+lyrics_auto_searching	Se caută pe lrclib.net…
+lyrics_auto_none	Această melodie nu a fost găsită. Încercați pe web.
+lyrics_auto_offline	Fără conexiune la lrclib.net. Încercați pe web.
+lyrics_auto_web	Căutați pe web
+lyrics_auto_synced	Sincronizate
+lyrics_auto_plain	Text
+lyrics_auto_match	Potrivire: %1$d%%
+lyrics_browser_select_hint	Apăsați Copiați: Stone găsește versurile și le trece în editor. Dacă nu le găsește, selectați-le pe pagină.
+custom_background_wallpaper	Fundal
+custom_background_focus	Focalizare
+custom_background_opacity	Opacitate: %1$d%%
+custom_background_hint	Cu cât opacitatea e mai mare, cu atât fotografia se vede mai bine, dar textul se citește mai greu. Focalizarea luminează centrul și întunecă marginile.
+lyrics_browser_failed	Pagina nu s-a încărcat. Verificați conexiunea sau alegeți altă sursă de mai sus.
+new_files_split	Melodii: %1$d · Videoclipuri: %2$d
+notify_new_files_hint	Anunță când scanarea găsește melodii sau videoclipuri noi.
+new_files_title#one	%1$d fișier nou în Stone
+new_files_title#few	%1$d fișiere noi în Stone
+new_files_title#other	%1$d de fișiere noi în Stone
+play_mode_all	Repetă tot
+play_mode_one	Repetă o melodie
+play_mode_shuffle	Redare aleatorie a tuturor
+playlist_no_songs_yet	Încă nu există melodii
+artwork_shape	Forma copertei
+artwork_round	Formă rotundă
+artwork_square	Formă pătrată
+artwork_fullscreen	Ecran complet
+artwork_fullscreen_hint	Coperta umple tot playerul, în spatele comenzilor
+genres	Genuri
+genre_unknown	Fără gen
+genre_count#one	%1$d gen
+genre_count#few	%1$d genuri
+genre_count#other	%1$d de genuri
+custom_font_style	Stilul fontului
+custom_font_roman	Normal
+custom_font_italic	Cursiv
+widget_idle	Atingeți pentru a deschide Stone
+widget_description	Controlați muzica de pe ecranul de pornire
+recommendations_title	Recomandate pentru dvs.
+recommendations_empty	Adăugați mai multă muzică pentru a primi recomandări.
+lyrics_follow	Urmăriți melodia
+lyrics_file_saved	Versuri salvate și în fișier: călătoresc cu melodia când o trimiteți.
+lyrics_file_failed	Versuri salvate în Stone, dar nu în fișier: %1$s
+lyrics_file_unsupported	Versuri salvate în Stone. Doar fișierele .mmpt2 pot păstra versurile în interiorul fișierului.
+settings_section_audio	Audio
+settings_section_video	Video
+settings_section_notifications	Notificări
+personalization_title	Temă și personalizare
+notify_songs	Melodii noi
+notify_videos	Videoclipuri noi
+notify_when	Când să anunțe
+notify_instant	Imediat
+notify_scheduled	Într-un rezumat zilnic programat
+notify_time	Ora rezumatului
+reminder_time	Ora mementoului
+music_reminders_hint	O invitație zilnică de a asculta muzică la ora aleasă de dvs.
+reminder_title	E timpul pentru muzica dvs.
+reminder_text	Atingeți pentru a deschide Stone și a continua să ascultați.
+notify_inexact	Pentru a economisi bateria, Android poate afișa notificările programate cu câteva minute mai devreme sau mai târziu.
+settings_output_and_alerts	Ieșire audio
+audio_levels_pick	Alegeți un mod și ajustați sunetul.
+audio_levels_sleepy_hint	Sunet blând
+audio_levels_balanced_hint	Pentru fiecare zi
+audio_levels_hifi_hint	Mai multă forță
+audio_levels_custom_hint	După gustul dvs.
+audio_levels_active	Activ
+audio_levels_independent	Setări independente pentru acest mod
+audio_levels_max	Volum maxim
+audio_levels_gain	Amplificare
+audio_levels_saved	Modificările se salvează doar în acest mod.
+tags_auto_title	Completați automat
+tags_auto_searching	Se caută melodia…
+tags_auto_none	Această melodie nu a fost găsită.
+tags_auto_offline	Fără conexiune la catalog. Verificați internetul.
+video_unlock	Deblocați
+video_lock	Blocați ecranul
+video_size	Dimensiune
+video_background_play	Redare în fundal
+video_night_mode	Mod noapte
+video_brightness	Luminozitate
+video_volume	Volum
+video_properties	Proprietăți
+video_duration	Durată
+video_resolution	Rezoluție
+video_file_size	Dimensiunea fișierului
+video_modified	Modificat
+crash_last_title	Ultima închidere neașteptată
+crash_last_hint	Copiați sau distribuiți ca să o putem remedia. Salvată doar pe acest telefon.
+crash_copy	Copiați
+hub_link_permission	Conexiune la Gateway Hub
+act_permission	Comenzi între aplicațiile familiei
+quick_tools	Instrumente rapide
+mode_on	Activ
+mode_off	Inactiv
+look_tab_appearance	Aspect
+look_tab_player	Player
+look_tab_identity	Identitate
+artwork_spin	Rotire în timpul redării
+look_preview	Previzualizare
+look_preview_song	Melodie de exemplu
+genre_sort_name	Nume (A–Z)
+genre_sort_name_reverse	Nume (Z–A)
+genre_sort_most	Mai întâi cu mai multe melodii
+genre_sort_least	Mai întâi cu mai puține melodii
+hub_ipc_title	Conexiune IPC la Gateway Hub
+hub_ipc_intro	Stone nu deschide porturi și nu are o legătură publică: instrumentele sale sunt disponibile doar pentru Arka (Gateway Hub) prin IPC-ul nativ Android. Arka decide ce folosește prin voce, în chat sau prin puntea sa externă.
+hub_ipc_on	Arka poate folosi instrumentele Stone
+hub_ipc_off	Nimeni din afara Stone nu poate folosi instrumentele sale
+hub_ipc_secure	Semnătură verificată · canal IPC autentificat
+hub_ipc_secure_hint	Doar pachetul oficial Arka, cu semnătura dvs. Fiecare cerere este semnată (HMAC-SHA256 pe sesiune). 0 porturi deschise.
+hub_ipc_go	Mergeți la Hub
+hub_ipc_activity	Activitate recentă
+hub_ipc_none	Arka nu a apelat încă nimic.
+hub_ipc_denied	refuzat
+hub_ipc_no_arka	Instalați Arka (Gateway Hub) pentru a conecta Stone.
+hub_ipc_status_on	Conectat prin IPC
+hub_ipc_status_off	Dezactivat
+motor_folder	Dosarul de destinație
+conv_menu	Convertor
+conv_hint	Convertiți muzica în .mmpt2 și videoclipurile în .mmpt5, formatele proprii Stone: doar pe acestea le redă. Alegeți dosarul sursă și cel de destinație; originalele rămân neschimbate.
+conv_formats	Acceptă MP3, M4A, AAC, FLAC, OGG și WAV (în .mmpt2) și video MP4, MOV, M4V și 3GP (în .mmpt5, cu codecul video propriu; fiecare videoclip durează câteva minute).
+conv_source	Dosarul sursă
+conv_destination	Dosarul de destinație
+conv_no_folder	Neales
+conv_pick	Alegeți dosarul
+conv_change	Schimbați
+conv_start	Porniți conversia
+conv_stop	Opriți
+conv_slow	Conversie liniștită
+conv_slow_hint	Câte o melodie, cu pauze: telefonul nu se încălzește și celelalte aplicații merg fluent. Durează mai mult.
+conv_same_folder	Sursa și destinația nu pot fi același dosar.
+conv_progress	Se convertește %1$d din %2$d: %3$s
+conv_done	Gata: %1$d convertite, %2$d existau deja, %3$d cu eroare.
+conv_completed#one	%1$d melodie deja convertită a primit coperta și etichetele originalului.
+conv_completed#few	%1$d melodii deja convertite au primit coperta și etichetele originalului.
+conv_completed#other	%1$d de melodii deja convertite au primit coperta și etichetele originalului.
+conv_stopped	Oprit: %1$d convertite, %2$d existau deja, %3$d cu eroare. Puteți relua restul.
+conv_empty	Dosarul sursă nu conține audio sau video într-un format acceptat.
+conv_no_engine	Motorul Stone nu este disponibil pe acest telefon.
+conv_no_access	Stone nu poate citi dosarul sursă sau nu poate scrie în cel de destinație.
+new_music_channel	Muzică nouă de convertit
+new_music_text	Convertiți în .mmpt2 / .mmpt5? Se convertește doar această muzică, nu tot dosarul.
+new_music_convert	Convertiți
+new_music_busy	Convertorul rulează deja. Vedeți în Setări › Convertor.
+new_music_title#one	%1$d melodie nouă neconvertită
+new_music_title#few	%1$d melodii noi neconvertite
+new_music_title#other	%1$d de melodii noi neconvertite
+new_music_converting#one	Se convertește %1$d fișier nou…
+new_music_converting#few	Se convertesc %1$d fișiere noi…
+new_music_converting#other	Se convertesc %1$d de fișiere noi…
+color_palette	Paletă
+sort_language	Limbă
+tags_language_hint	Ex.: ron, eng, română
+playlist_edit	Editați
+playlist_change_image	Schimbați imaginea
+add_songs	Adăugați melodii
+add_action	Adăugați
+delete_playlist	Ștergeți playlistul
+delete_playlist_message	Lista va fi ștearsă; melodiile rămân în biblioteca dvs.
+sort_added	Ordinea adăugării
+rename	Redenumiți
+playlist_remove_selected	Eliminați (%1$d)
+state_error_title	Ceva nu a mers bine
+state_error_message	Nu s-a putut finaliza. Poți să te întorci sau să încerci din nou.
+state_retry	Încearcă din nou
+state_back	Înapoi
+state_offline	Fără conexiune. Ce are nevoie de internet se va face când te reconectezi.
+state_loading	Se încarcă
+state_songs_message	Alege folderul în care îți ții muzica și Stone o va afișa aici.
+state_songs_action	Alege folderul cu muzică
+state_videos_message	Alege folderul în care îți ții videoclipurile și vor apărea aici.
+state_videos_action	Alege folderul cu videoclipuri
+state_search_message	Încearcă alte cuvinte sau șterge căutarea.
+state_smart_empty_title	Încă nu sunt melodii aici
+state_favorites_message	Atinge inima unei melodii și va apărea aici.
+state_recent_message	Melodiile pe care le asculți vor apărea aici.
+state_most_message	Ascultă muzică și aici vei vedea ce se aude cel mai des.
+state_lyrics_message	Melodiile cu versuri salvate vor apărea aici.
+state_picker_empty_title	Nu mai sunt melodii de adăugat
+state_picker_empty_message	Toate melodiile tale sunt deja în acest playlist.
+state_playlist_name_required	Scrie un nume pentru playlist.
+state_video_date_invalid	Folosește AAAA, AAAA-LL sau AAAA-LL-ZZ cu o dată care există.
+state_hex_invalid	Folosește formatul #RRGGBB, de exemplu #C5A65C.
+state_cover_download_failed	Coperta nu s-a putut descărca. Verifică internetul sau alege una din galerie.

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Đã xảy ra lỗi</string>
+    <string name="state_error_message">Không thể hoàn tất. Bạn có thể quay lại hoặc thử lại.</string>
+    <string name="state_retry">Thử lại</string>
+    <string name="state_back">Quay lại</string>
+    <string name="state_offline">Không có kết nối. Những việc cần internet sẽ được thực hiện khi có mạng lại.</string>
+    <string name="state_loading">Đang tải</string>
+    <string name="state_songs_message">Chọn thư mục chứa nhạc của bạn và Stone sẽ hiển thị ở đây.</string>
+    <string name="state_songs_action">Chọn thư mục nhạc</string>
+    <string name="state_videos_message">Chọn thư mục chứa video của bạn và chúng sẽ xuất hiện ở đây.</string>
+    <string name="state_videos_action">Chọn thư mục video</string>
+    <string name="state_search_message">Thử từ khác hoặc xóa nội dung tìm kiếm.</string>
+    <string name="state_smart_empty_title">Chưa có bài hát nào ở đây</string>
+    <string name="state_favorites_message">Chạm vào trái tim của bài hát và nó sẽ xuất hiện ở đây.</string>
+    <string name="state_recent_message">Những bài hát bạn nghe sẽ xuất hiện ở đây.</string>
+    <string name="state_most_message">Hãy nghe nhạc và ở đây bạn sẽ thấy bài phát nhiều nhất.</string>
+    <string name="state_lyrics_message">Những bài hát có lời đã lưu sẽ xuất hiện ở đây.</string>
+    <string name="state_picker_empty_title">Không còn bài hát nào để thêm</string>
+    <string name="state_picker_empty_message">Tất cả bài hát của bạn đã có trong danh sách phát này.</string>
+    <string name="state_playlist_name_required">Hãy nhập tên cho danh sách phát.</string>
+    <string name="state_video_date_invalid">Dùng YYYY, YYYY-MM hoặc YYYY-MM-DD với ngày có thật.</string>
+    <string name="state_hex_invalid">Dùng định dạng #RRGGBB, ví dụ #C5A65C.</string>
+    <string name="state_cover_download_failed">Không thể tải ảnh bìa. Hãy kiểm tra internet hoặc chọn một ảnh từ thư viện.</string>
+</resources>

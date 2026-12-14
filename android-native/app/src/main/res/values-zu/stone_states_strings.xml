@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Kukhona okungahambanga kahle</string>
+    <string name="state_error_message">Akukwazanga ukuqedwa. Ungabuyela emuva noma uzame futhi.</string>
+    <string name="state_retry">Zama futhi</string>
+    <string name="state_back">Emuva</string>
+    <string name="state_offline">Akukho ukuxhumana. Okudinga i-inthanethi kuzokwenziwa uma usuxhumeke futhi.</string>
+    <string name="state_loading">Iyalayisha</string>
+    <string name="state_songs_message">Khetha ifolda ogcina kuyo umculo wakho futhi i-Stone izowubonisa lapha.</string>
+    <string name="state_songs_action">Khetha ifolda yomculo</string>
+    <string name="state_videos_message">Khetha ifolda ogcina kuyo amavidiyo akho futhi azovela lapha.</string>
+    <string name="state_videos_action">Khetha ifolda yamavidiyo</string>
+    <string name="state_search_message">Zama amanye amagama noma usule ukusesha.</string>
+    <string name="state_smart_empty_title">Azikho izingoma lapha okwamanje</string>
+    <string name="state_favorites_message">Thepha inhliziyo yengoma futhi izovela lapha.</string>
+    <string name="state_recent_message">Izingoma ozilalelayo zizovela lapha.</string>
+    <string name="state_most_message">Lalela umculo futhi lapha uzobona okudlalwa kakhulu.</string>
+    <string name="state_lyrics_message">Izingoma ezinamagama alondoloziwe zizovela lapha.</string>
+    <string name="state_picker_empty_title">Azisekho izingoma ongazengeza</string>
+    <string name="state_picker_empty_message">Zonke izingoma zakho sezikulolu hlu lokudlala.</string>
+    <string name="state_playlist_name_required">Bhala igama lohlu lokudlala.</string>
+    <string name="state_video_date_invalid">Sebenzisa 2024, 2024-05 noma 2024-05-31 ngosuku olukhona.</string>
+    <string name="state_hex_invalid">Sebenzisa ifomethi ethi #RRGGBB, isibonelo #C5A65C.</string>
+    <string name="state_cover_download_failed">Ikhava ayikwazanga ukulandwa. Hlola i-inthanethi noma ukhethe eyodwa kugalari yakho.</string>
+</resources>

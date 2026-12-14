@@ -1,0 +1,608 @@
+home	ទំព័រដើម
+choose_song_to_play	ជ្រើសរើសបទចម្រៀងដើម្បីចាក់
+open_player	បើកកម្មវិធីចាក់
+open_video	បើកវីដេអូ
+playback_channel	ការចាក់
+choose_folder	បន្ថែមថត
+search	ស្វែងរកបទចម្រៀង សិល្បករ អាល់ប៊ុម…
+songs	បទចម្រៀង
+folders	ថត
+artists	សិល្បករ
+albums	អាល់ប៊ុម
+no_results	រកមិនឃើញបទចម្រៀងទេ។
+scan_failed	មិនអាចធ្វើបច្ចុប្បន្នភាពបណ្ណាល័យបានទេ។ បណ្ណាល័យមុននៅតែមានសុវត្ថិភាព។ សូមព្យាយាមម្តងទៀតពេលក្រោយ។
+scan_folder_unreadable	មិនអាចអាន %1$s បានទេ។ ចុចទីនេះដើម្បីជ្រើសម្តងទៀត។ បណ្ណាល័យដែលនៅសល់ត្រូវបានធ្វើបច្ចុប្បន្នភាពហើយ។
+playback_failed	មិនអាចចាក់បទនេះបានទេ។ សូមពិនិត្យឯកសារ និងការអនុញ្ញាតថតរបស់វា។
+playback_connect_failed	មិនអាចភ្ជាប់ទៅកម្មវិធីចាក់បានទេ។ សូមបើក Stone ម្តងទៀត។
+play	ចាក់
+pause	ផ្អាក
+next	បន្ទាប់
+previous	មុន
+back	ថយក្រោយ
+shuffle	ចាក់ចៃដន្យ
+repeat	ចាក់ឡើងវិញ
+volume	កម្រិតសំឡេង
+queue	ជួរ
+now_playing	កំពុងចាក់
+seek	ទីតាំងចាក់
+search_toggle	ស្វែងរក
+clear_search	សម្អាតការស្វែងរក
+no_songs	មិនទាន់មានបទចម្រៀងទេ
+videos	វីដេអូ
+video_count#other	វីដេអូ %1$d
+audio_only	តែសំឡេង
+video_folders	ថតវីដេអូ
+video_layout_grid	បង្ហាញជាក្រឡា
+video_layout_list	បង្ហាញជាបញ្ជី
+playlists	បញ្ជីចាក់
+sort	តម្រៀប
+settings	ការកំណត់
+sort_title	ចំណងជើង (A–Z)
+sort_duration	រយៈពេល
+sort_size	ទំហំ
+sort_most_played	ស្តាប់ច្រើនបំផុត
+sort_lyrics	ទំនុកច្រៀង
+ascending	តូចទៅធំ
+descending	ធំទៅតូច
+song_count#other	បទចម្រៀង %1$d
+tap_to_play	ចុចដើម្បីចាក់
+player_now	កំពុងចាក់
+close_player	បិទកម្មវិធីចាក់
+favorite	ចូលចិត្ត
+more_options	សកម្មភាពបន្ថែម
+equalizer	អេគ្វាលីហ្សឺ
+analyze_audio	វិភាគសំឡេង
+compare_original	ប្រៀបធៀបជាមួយច្បាប់ដើម
+lyrics	ទំនុកច្រៀង
+lyrics_badge	ទំនុក
+lyrics_add	បន្ថែមទំនុកច្រៀង
+lyrics_edit	កែទំនុកច្រៀង
+lyrics_paste	បិទភ្ជាប់
+save	រក្សាទុក
+lyrics_placeholder	បិទភ្ជាប់ទំនុកច្រៀង ឬមាតិកា LRC…
+no_lyrics	គ្មានទំនុកច្រៀង
+search_lyrics	ស្វែងរកទំនុកច្រៀង
+lyrics_browser_title	ស្វែងរកទំនុកច្រៀង
+lyrics_browser_copy	ចម្លង
+lyrics_select_to_copy	សូមជ្រើសអត្ថបទជាមុនសិន។
+go_to_current_song	ទៅបទបច្ចុប្បន្ន
+clear_queue	សម្អាតជួរ
+clear_queue_title	សម្អាតជួរចាក់
+clear_queue_message	សម្អាតជួរចាក់បច្ចុប្បន្នឬ?
+hold_to_reorder	ចុចឱ្យជាប់ដើម្បីប្តូរលំដាប់
+repeat_one	ចាក់មួយបទឡើងវិញ
+repeat_all	ចាក់ទាំងអស់ឡើងវិញ
+tag_editor	កម្មវិធីកែស្លាក
+cover	គម្រប
+add_to_playlist	បន្ថែមទៅបញ្ជីចាក់
+share	ចែករំលែក
+speed	ល្បឿន
+set_ringtone	កំណត់ជាសំឡេងរោទ៍
+sleep_timer	កម្មវិធីកំណត់ម៉ោងគេង
+sleep_timer_active	កម្មវិធីកំណត់ម៉ោងគេងកំពុងដំណើរការ
+delete	លុប
+manage	គ្រប់គ្រង
+delete_album	លុបអាល់ប៊ុម
+select_all	ជ្រើសទាំងអស់
+selected_count#other	បានជ្រើស %1$d
+delete_selected_message#other	លុបបទចម្រៀង %1$d ដែលបានជ្រើសឬ?
+video_scale	មាត្រដ្ឋាន
+default_value	លំនាំដើម
+off	បិទ
+minutes_later#other	ក្នុងរយៈពេល %1$d នាទី
+finish_current_track	បញ្ចប់បទចុងក្រោយ
+custom_sleep_time	ពេលវេលាផ្សេង
+hours	ម៉ោង
+minutes_short	នាទី
+set_sleep_timer	កំណត់ម៉ោងគេង
+custom	ផ្ទាល់ខ្លួន
+set_custom	កំណត់
+artist	សិល្បករ
+album	អាល់ប៊ុម
+genre	ប្រភេទ
+ringtone_start	ចំណុចចាប់ផ្តើម: %1$s
+ringtone_ready	បានកំណត់សំឡេងរោទ៍
+ringtone_failed	មិនអាចកំណត់សំឡេងរោទ៍បានទេ
+allow_and_continue	អនុញ្ញាត ហើយបន្ត
+delete_song_title	លុបបទចម្រៀងឬ?
+delete_song_message	បទចម្រៀងនឹងទៅកាន់ «ទើបលុប»។ ឯកសារមិនត្រូវបានលុបឥឡូវនេះទេ។
+cancel	បោះបង់
+eq_normal	ធម្មតា
+eq_bass	បង្កើនបាស
+eq_voice	បង្កើនសំឡេងច្រៀង
+eq_treble	បង្កើនសំឡេងខ្ពស់
+eq_pop	ប៉ុប
+eq_custom	ផ្ទាល់ខ្លួន
+eq_by_genre	តាមប្រភេទ
+eq_by_genre_hint	ពេលប្តូរបទ វានឹងប្រើការកំណត់តាមប្រភេទរបស់បទ (អេឡិចត្រូនិក រ៉ុក ឡាទីន…)។ បើគ្មានប្រភេទ ការកំណត់របស់អ្នកនៅដដែល។
+eq_hiphop	ហ៊ីបហប
+eq_rock	រ៉ុក
+eq_electronic	អេឡិចត្រូនិក
+eq_heavy_metal	ហេវីមេថល
+eq_folk	ប្រពៃណី
+eq_dance	រាំ
+eq_jazz	ចាស
+eq_classical	បុរាណ
+eq_latin	ឡាទីន
+favorite_songs	បទចម្រៀងដែលចូលចិត្ត
+recently_played	ទើបស្តាប់
+most_played	ស្តាប់ច្រើនបំផុត
+with_lyrics	មានទំនុកច្រៀង
+new_playlist	បញ្ជីចាក់ថ្មី
+playlist_name	ឈ្មោះបញ្ជីចាក់
+create	បង្កើត
+add_to_playlist_title	បន្ថែមទៅបញ្ជីចាក់
+no_playlists	សូមបង្កើតបញ្ជីចាក់ជាមុនសិន
+recently_deleted	ទើបលុប
+restore	ស្តារ
+recently_deleted_hint	ស្តារ ឬលុបជាអចិន្ត្រៃយ៍ពីឧបករណ៍។
+trash_empty	ធុងសំរាមទទេ។
+empty_trash	សម្អាត
+delete_forever	លុបជាអចិន្ត្រៃយ៍
+delete_forever_title	លុបជាអចិន្ត្រៃយ៍ឬ?
+delete_forever_message#other	ឯកសារនៃបទចម្រៀង %1$d នឹងត្រូវលុបពីឧបករណ៍។ មិនអាចត្រឡប់វិញបានទេ។
+delete_forever_failed#other	មិនអាចលុបឯកសារ %1$d បានទេ។ សូមពិនិត្យការអនុញ្ញាតថត។
+video_media	វីដេអូ
+no_videos	មិនទាន់មានវីដេអូទេ
+choose_video_folder	ជ្រើសថតវីដេអូ
+hardware_acceleration	ការពន្លឿនដោយផ្នែករឹង
+hardware_acceleration_intro	ភាពអាចប្រើបានអាស្រ័យលើឧបករណ៍ ច្រកចេញសំឡេង និងទម្រង់។
+accel_automatic	ស្វ័យប្រវត្តិ
+accel_disabled	បានបិទ
+accel_decoding	ពន្លឿនការឌិកូដ
+accel_full	ពន្លឿនពេញលេញ
+accel_adaptive	សន្សំថ្មអតិបរមា
+accel_automatic_info	Android ជ្រើសផ្លូវដែលសមស្រប។
+accel_disabled_info	មិនស្នើការពន្លឿនបន្ថែមទេ។
+accel_decoding_info	ផ្តល់អាទិភាពដល់ការឌិកូដដោយផ្នែករឹងពេលអាចធ្វើបាន។
+accel_full_info	ផ្តល់អាទិភាពដល់ offload សំឡេង ប្រសិនបើផ្នែករឹងគាំទ្រ។
+accel_adaptive_info	កាត់បន្ថយការងារជាប់លាប់: ដោះលែងប្រព័ន្ធដំណើរការពេលច្រកចេញសំឡេងអនុញ្ញាត ហើយរក្សាផ្លូវបម្រុងដែលមានសុវត្ថិភាព។
+hardware_acceleration_note	ការពន្លឿនការឌិកូដ និង offload សំឡេងមិនដូចគ្នាទេ។ Android អាចត្រឡប់ទៅផ្លូវធម្មតាវិញ។
+settings_theme	រចនាបថ
+immersive_screen	ពេញអេក្រង់
+immersive_screen_hint	លាក់របារប្រព័ន្ធនៅទូទាំងកម្មវិធី: ទំព័រដើម បណ្ណាល័យ កម្មវិធីចាក់ វីដេអូ បញ្ជីចាក់ និងការកំណត់។ Android អាចបង្ហាញវាមួយភ្លែតដោយកាយវិការ។
+settings_language	ភាសា
+settings_playback	ការកំណត់ការចាក់
+video_settings	វីដេអូ
+video_settings_hint	បើកវីដេអូផ្តេកពេញអេក្រង់ ហើយបំពេញវាដោយមិនបង្ខូចរូប។ ការកាត់អាចប្តូរនៅក្នុងការគ្រប់គ្រងកម្មវិធីចាក់។
+video_controls	ការគ្រប់គ្រងវីដេអូ
+video_controls_hint	ជ្រើស និងតម្រៀបរូបតំណាងដែលនៅក្រោមការមើលជាមុន និងកម្មវិធីចាក់វីដេអូ។
+video_preview_empty	មើលវីដេអូជាមុន
+video_preview_empty_hint	សូមជ្រើសវីដេអូជាមុនសិន។ Stone នឹងរក្សាវីដេអូដែលបានចាក់ចុងក្រោយនៅទីនេះ។
+move_up	ផ្លាស់ទីឡើង
+move_down	ផ្លាស់ទីចុះ
+video_scale_auto	ស្វ័យប្រវត្តិ (ZOOM ពេលផ្តេក FIT ពេលបញ្ឈរ)
+video_scale_fit	សម (FIT គ្មានការកាត់)
+video_scale_zoom	បំពេញ (ZOOM រក្សាសមាមាត្រ)
+video_scale_fill	ពង្រីក (FILL អាចបង្ខូចរូប)
+video_scale_toggle	ប្តូរការកាត់
+settings_search_hint	ស្វែងរកការកំណត់…
+settings_no_results	គ្មានការកំណត់សម្រាប់ការស្វែងរកនេះទេ។
+settings_section_library	បណ្ណាល័យ
+settings_section_system	ប្រព័ន្ធ
+settings_section_appearance	ការប្តូរតាមបំណង
+settings_section_about	ជំនួយ និងអំពី Stone
+playback_section_mode	របៀប និងគុណភាព
+playback_section_behavior	ឥរិយាបថ
+audio_mode	របៀបចាក់
+system_diagnostics	ការវិនិច្ឆ័យប្រព័ន្ធកម្រិតខ្ពស់
+system_diagnostics_hint	ស្ថានភាព Stone អង្គចងចាំ CPU សំឡេង ថ្ម និងសីតុណ្ហភាព — ពេលអ្នកត្រូវការ។
+diagnostics_system_status	ស្ថានភាពប្រព័ន្ធ
+diagnostics_device	ឧបករណ៍
+diagnostics_device_model	ម៉ូដែល
+diagnostics_api_level	កម្រិត API
+audio_diagnostics_intro	ទិន្នន័យនេះត្រូវបានអានតែពេលបើកអេក្រង់នេះប៉ុណ្ណោះ។ Stone មិនតាមដានអ្វីនៅផ្ទៃខាងក្រោយទេ។
+refresh_metrics	ធ្វើឱ្យទិន្នន័យថ្មី
+device_ram_used	RAM ដែលបានប្រើក្នុងឧបករណ៍
+ram_available	RAM ដែលនៅសល់
+process_heap	អង្គចងចាំ Stone
+battery_level	ថ្ម
+diagnostics_running	កំពុងវិភាគ…
+start_diagnostics	ចាប់ផ្តើមការវិនិច្ឆ័យ
+diagnostics_summary	សេចក្តីសង្ខេប
+device_memory	អង្គចងចាំឧបករណ៍
+diagnostics_audio	សំឡេង
+audio_ab_title	ការសាកល្បងសំឡេង A/B (សម្រាប់វិនិច្ឆ័យតែប៉ុណ្ណោះ)
+audio_ab_hint	A រក្សាឥរិយាបថបច្ចុប្បន្ន។ B រំលង LoudnessEnhancer ដោយមិនប្តូរកម្រិតសំឡេង Android ឬ Stone។
+audio_ab_mode_a	របៀប A: ឥរិយាបថបច្ចុប្បន្ន
+audio_ab_mode_b	របៀប B: គ្មាន LoudnessEnhancer
+audio_ab_mark_loud	សម្គាល់ថាខ្លាំងជាង
+audio_ab_mark_normal	សម្គាល់ថាស្មើគ្នា
+diagnostics_energy	ថាមពល
+diagnostics_advanced	ការវិនិច្ឆ័យកម្រិតខ្ពស់
+diagnostic_status	ស្ថានភាព
+cpu_stone	CPU របស់ Stone
+cpu_threads	thread កំពុងដំណើរការ
+pss_total	PSS សរុប
+pss_native	PSS ដើម
+pss_dalvik	PSS ដែលបានគ្រប់គ្រង
+native_heap	heap ដើម
+audio_route	ផ្លូវសំឡេង
+audio_errors	កំហុសចាក់
+audio_latency	ភាពយឺត
+battery_temperature	សីតុណ្ហភាពថ្ម
+charging_state	ការសាក
+charging	កំពុងសាក
+not_charging	មិនកំពុងសាក
+thermal_status	ស្ថានភាពកម្ដៅ
+low_memory	អង្គចងចាំទាប
+low_memory_threshold	កម្រិតអង្គចងចាំទាប
+session_samples	គំរូក្នុងវគ្គ
+not_available	មិនមាន
+stone_consumption	ការប្រើប្រាស់របស់ Stone
+stone_consumption_hint	ទិន្នន័យរបស់ដំណើរការ Stone តែប៉ុណ្ណោះ មិនមែនការប្រើប្រាស់សរុបរបស់ទូរសព្ទទេ។
+diagnostics_limitations	ភាពយឺតពិតប្រាកដ ការប្រើប្រាស់ជាក់លាក់ជា mAh និងព័ត៌មានលម្អិតមួយចំនួនរបស់ឧបករណ៍ មិនមានតាម API សាធារណៈរបស់ Android ទេ។ វាមិនត្រូវបានបង្ហាញជាការវាស់វែងពិតទេ។
+export_diagnostics	ចែករំលែករបាយការណ៍ JSON
+audio_mode_intro	ជ្រើសរបៀបដែលអ្នកចង់ស្តាប់តន្ត្រី។
+audio_mode_battery	សន្សំថ្ម
+audio_mode_balanced	តុល្យភាព
+audio_mode_hifi	ភាពយន្ត
+audio_mode_battery_info	បិទបែបផែនសំឡេង និងកាត់បន្ថយបន្ទុក CPU ពេលសកម្ម ដើម្បីឱ្យថ្មប្រើបានយូរជាង។
+audio_mode_balanced_info	តុល្យភាពរវាងការប្រើប្រាស់ ស្ថិរភាព និងគុណភាព។
+audio_mode_hifi_info	ផ្តល់អាទិភាពដល់គុណភាព និងការពន្លឿនពេញលេញ ប្រសិនបើឧបករណ៍អនុញ្ញាត។
+quick_action_activated	បានបើក %1$s
+about_stone	អំពី Stone
+feedback_title	មតិយោបល់ និងសំណូមពរ
+feedback_report_bug	រាយការណ៍កំហុស
+feedback_suggest_feature	ស្នើមុខងារ
+feedback_send_opinion	ផ្ញើមតិ
+feedback_category	ប្រភេទ
+feedback_add_attachment	ភ្ជាប់រូបថតអេក្រង់
+feedback_remove_attachment	ដកឯកសារភ្ជាប់
+feedback_include_technical	រួមបញ្ចូលកំណែ Android និងអេក្រង់បច្ចុប្បន្ន (ស្រេចចិត្ត)
+feedback_review_before_share	គ្មានអ្វីត្រូវបានផ្ញើដោយស្វ័យប្រវត្តិទេ។ អ្នកជ្រើសកម្មវិធីដែលប្រើផ្ញើ។
+feedback_share_title	ចែករំលែករបាយការណ៍ Stone
+feedback_subject	របាយការណ៍ Stone
+feedback_no_share_app	គ្មានកម្មវិធីសម្រាប់ចែករំលែករបាយការណ៍ទេ។
+feedback_type_line	ប្រភេទ: %1$s
+feedback_category_line	ផ្នែក: %1$s
+feedback_technical_header	ទិន្នន័យបច្ចេកទេសដែលបានអនុញ្ញាត
+feedback_app_version	កំណែ Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	អេក្រង់: %1$s
+feedback_shake_title	អង្រួនដើម្បីរាយការណ៍
+feedback_shake_hint	បើកទម្រង់ពេលអ្នកអង្រួនទូរសព្ទដោយចេតនា។
+feedback_lyrics	ទំនុកច្រៀង
+feedback_ads	ការផ្សាយពាណិជ្ជកម្ម
+feedback_missing_file	រកមិនឃើញឯកសារ
+feedback_unplayable	ឯកសារមិនចាក់
+feedback_stops	តន្ត្រីឈប់
+feedback_slow	កម្មវិធីយឺត
+feedback_other	ផ្សេងៗ
+feedback_details	ព័ត៌មានលម្អិត *
+feedback_details_hint	ពិពណ៌នាមតិ គំនិត ឬបញ្ហារបស់អ្នក…
+feedback_attachments	រូបថតអេក្រង់ ឬវីដេអូ (ស្រេចចិត្ត)
+music_reminders	ការរំលឹកតន្ត្រី
+version_label	កំណែ %1$s
+rate_stone	វាយតម្លៃយើង
+privacy_policy	គោលការណ៍ឯកជនភាព
+terms_service	លក្ខខណ្ឌសេវាកម្ម
+open_source_licenses	អាជ្ញាប័ណ្ណកូដចំហ
+theme_dark	ក្រាហ្វីត
+theme_gray	ប្រផេះ
+theme_midnight	អធ្រាត្រ
+theme_amoled	ខ្មៅ AMOLED
+theme_light	ភ្លឺ
+play_with_others	ចាក់ជាមួយកម្មវិធីផ្សេង
+play_with_others_hint	អនុញ្ញាតឱ្យសំឡេង Stone លាយជាមួយកម្មវិធីផ្សេង។
+gapless	ចាក់គ្មានចន្លោះ
+gapless_hint	ភ្ជាប់បទចម្រៀងដោយគ្មានភាពស្ងាត់នៅចន្លោះ ហើយរំលងភាពស្ងាត់ដែលបានថតនៅដើម និងចុងនៃឯកសារនីមួយៗ។
+crossfade	ការផ្លាស់ប្តូររលូន
+crossfade_hint	បន្ថយសំឡេងនៅចុងបទនីមួយៗ ពេលបទបន្ទាប់ចាប់ផ្តើម។
+notify_new_files	ការជូនដំណឹងឯកសារថ្មី
+audio_output_intro	មើលថា Android កំពុងប្រើច្រកចេញសំឡេងណា។ ការជ្រើសកម្រិតខ្ពស់អាស្រ័យលើប្រព័ន្ធ និងឧបករណ៍ដែលបានភ្ជាប់។
+audio_output_current	ច្រកចេញបច្ចុប្បន្ន
+audio_output_open_settings	បើកការកំណត់សំឡេងប្រព័ន្ធ
+restore_defaults	ស្តារលំនាំដើម
+playlist_cover_title	គម្របបញ្ជីចាក់
+playlist_cover_message	ជ្រើសគម្របរបស់អ្នក ឬត្រឡប់ទៅម៉ូសាអ៊ិកគម្របស្វ័យប្រវត្តិ។
+choose_cover	ជ្រើសគម្រប
+restore_automatic_cover	ស្តារស្វ័យប្រវត្តិ
+playing	កំពុងចាក់
+empty_playlist	បញ្ជីចាក់ទទេ
+video_metadata_description	ការពិពណ៌នា ឬមតិ
+video_metadata_author	អ្នកនិពន្ធ ឬអ្នកបង្កើត
+video_metadata_date	កាលបរិច្ឆេទ
+video_metadata_genre	ប្រភេទ
+video_metadata_frame	ប្រើស៊ុមបច្ចុប្បន្ន
+video_metadata_internal_status	នៅក្នុងវីដេអូ .mmpt5 ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកក្នុង Stone ដោយមិនសរសេរឯកសារឡើងវិញ។
+video_metadata_saved_native	បានសរសេរទិន្នន័យមេតាចូលឯកសារ ហើយរក្សាទុកក្នុង Stone។
+video_metadata_saved_internal	បានរក្សាទុកទិន្នន័យមេតាក្នុង Stone។ ឯកសារដើមមិនត្រូវបានកែទេ។
+video_metadata_native_failed	មិនអាចកែឯកសារបានទេ។ ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកក្នុង Stone។
+video_metadata_keywords	ស្លាក (ពាក្យគន្លឹះ)
+video_metadata_keywords_hint	ការប្រគុំតន្ត្រី ផ្សាយផ្ទាល់ 2024
+video_metadata_date_hint	2024 ឬ 2024-05-31
+video_metadata_remove_cover	ដករូបតូច
+video_metadata_image_failed	មិនអាចរក្សាទុករូបភាពបានទេ
+video_metadata_save_failed	មិនអាចរក្សាទុកទិន្នន័យមេតាបានទេ
+device_scan	ស្កេនឧបករណ៍ទាំងមូល
+device_scan_subtitle	ស្វែងរកឯកសារ .mmpt2 និង .mmpt5 របស់អ្នកក្នុងសន្ទស្សន៍ Android។ បើមិនឃើញ សូមជ្រើសថតរបស់វា។
+device_scan_hint	Stone ប្រើសន្ទស្សន៍មេឌៀរបស់ Android: លឿន និងមិនបើកឯកសារម្តងមួយៗ។ ថតដែលជ្រើសដោយដៃក៏ដំណើរការដែរ។
+auto_rescan	ស្កេនស្វ័យប្រវត្តិ
+auto_rescan_subtitle	ធ្វើបច្ចុប្បន្នភាពបណ្ណាល័យពេលបើក Stone (យ៉ាងច្រើនរៀងរាល់ 15 នាទី)។
+device_scan_granted	បានអនុញ្ញាត: កំពុងស្កេនឧបករណ៍ទាំងមូល។
+device_scan_missing	គ្មានការអនុញ្ញាតសម្រាប់តន្ត្រី និងវីដេអូទេ។
+device_scan_grant	អនុញ្ញាតការចូលប្រើ
+device_scan_open_settings	បើកការកំណត់កម្មវិធី
+tags_saved_in_file	ស្លាកត្រូវបានរក្សាទុកក្នុងឯកសារដើម។
+tags_format_unsupported	ស្លាកអាចកែបានតែក្នុងឯកសារ .mmpt2 ប៉ុណ្ណោះ។ សូមបម្លែងឯកសារនេះជាមុន។
+audio_mode_sleepy	គេង
+audio_mode_sleepy_info	សម្រាប់ស្តាប់នៅលើគ្រែដោយមិនរំខាន: កម្រិតសំឡេងអតិបរមានៅត្រឹម 10 % ហើយកម្រិតទាបខ្លាំងស្តាប់ទៅទន់ភ្លន់។ សន្សំថ្ម។
+audio_mode_sports	កីឡា
+audio_mode_sports_info	ផ្តោតពេលធ្វើចលនា: គុណភាពល្អ និងការចាក់ស្ថិរភាព។ ត្រៀមសម្រាប់ការលុបសំឡេងរំខាន។
+anc_coming_soon	ការលុបសំឡេងរំខាននឹងមកជាមួយកាសមានខ្សែ។ មិនទាន់មាននៅឡើយទេ។
+anc	ការលុបសំឡេងរំខាន (ANC)
+folder_count#other	ថត %1$d
+video_rotate	បង្វិលអេក្រង់
+video_rewind_10	ថយក្រោយ 10 វិ
+video_forward_10	ទៅមុខ 10 វិ
+video_mute	បិទសំឡេង
+play_mode	របៀបចាក់
+information	ព័ត៌មាន
+video_scale_short_auto	ស្វ័យប្រវត្តិ
+video_scale_short_fit	ដើម
+video_scale_short_zoom	បំពេញ
+video_scale_short_fill	ពង្រីក
+repeat_off	បិទការចាក់ឡើងវិញ
+hold_speed_banner	ល្បឿនចាក់
+selection_add_to	បន្ថែមទៅ…
+selection_play_next	ចាក់បន្ទាប់
+selection_no_playlists	មិនទាន់មានបញ្ជីចាក់ទេ។ បង្កើតមួយនៅផ្ទាំងបញ្ជីចាក់។
+close	បិទ
+tags_edit_title	កែស្លាក
+video_edit_title	កែទិន្នន័យវីដេអូ
+tags_suggestion	ទិន្នន័យបទដែលបានណែនាំ
+tags_suggestion_name	ឈ្មោះ: %1$s
+tags_suggestion_artist	សិល្បករ: %1$s
+tags_replace	ជំនួស
+tags_name	ឈ្មោះ
+tags_artist_hint	វាយឈ្មោះសិល្បករ
+tags_change	ប្តូរ
+tags_path	ផ្លូវឯកសារ
+tags_duration	រយៈពេល
+tags_size	ទំហំ
+video_more_details	ព័ត៌មានលម្អិតបន្ថែម
+color_gold	មាស
+color_blue	ខៀវ
+color_white	ស
+color_coffee	កាហ្វេ
+color_green	បៃតង
+color_red	ក្រហម
+color_purple	ស្វាយ
+color_pink	ផ្កាឈូក
+color_soft	ប្រផេះស្រាល
+color_accent	ដូចពណ៌សង្កត់
+theme_coffee	កាហ្វេ
+theme_golden	មាសចាស់
+custom_intro	ប្តូរពណ៌ ទំហំ រូបភាព និងឈ្មោះរបស់ Stone។ ការផ្លាស់ប្តូរមើលឃើញភ្លាមៗ។
+custom_accent	ពណ៌សង្កត់ (បន្ទាត់ ការជ្រើស និងរូបតំណាងសកម្ម)
+custom_text_color	ពណ៌អត្ថបទ
+custom_icon_color	ពណ៌រូបតំណាង
+custom_font_size	ទំហំអក្សរ
+custom_icon_size	ទំហំរូបតំណាង
+custom_background	រូបភាពផ្ទៃខាងក្រោយ
+custom_avatar	រូបថតរបស់អ្នក (ក្នុង Stone តែប៉ុណ្ណោះ)
+custom_pick_image	ជ្រើសពីវិចិត្រសាល
+custom_remove_image	ដកចេញ
+custom_app_name	ឈ្មោះកម្មវិធី
+custom_app_name_hint	មើលឃើញក្នុង Stone និងផ្លូវកាត់។
+custom_shortcut	បង្កើតផ្លូវកាត់ដោយប្រើឈ្មោះ និងរូបភាពនេះ
+custom_shortcut_hint	Android មិនអនុញ្ញាតឱ្យកម្មវិធីប្តូររូបតំណាង ឬឈ្មោះខ្លួនឯងក្នុងបញ្ជីកម្មវិធីទេ។ ផ្លូវកាត់នឹងបង្ហាញនៅអេក្រង់ដើមជាមួយរូបភាព និងឈ្មោះដែលអ្នកជ្រើស។
+custom_shortcut_unsupported	launcher របស់អ្នកមិនគាំទ្រផ្លូវកាត់ដែលបានខ្ទាស់ទេ។
+custom_reset	កំណត់ការប្តូរតាមបំណងឡើងវិញ
+audio_mode_custom	ផ្ទាល់ខ្លួន
+audio_mode_custom_info	កម្រិតសំឡេងអតិបរមា និងការបង្កើនសំឡេងរបស់អ្នក (ការកំណត់ › កម្រិតសំឡេង)។
+audio_levels_title	កម្រិតសំឡេង
+audio_levels_intro	លៃតម្រូវកម្រិតសំឡេងអតិបរមា និងការបង្កើនសំឡេងនៃរបៀបនីមួយៗ។ ការបង្កើនសំឡេងបន្ថយ ឬបង្កើនសំឡេងលើសកម្រិតសំឡេង Android។
+audio_levels_battery	របៀបសន្សំថ្មតែងតែប្រើ 100 % របស់ Android ដោយគ្មានបែបផែន។
+audio_levels_reset	ស្តារកម្រិត
+layout_compact_action	បង្ហាញជាបញ្ជីបង្រួម
+theme_ocean	មហាសមុទ្រ
+theme_forest	ព្រៃឈើ
+theme_wine	ស្រាទំពាំងបាយជូរ
+theme_violet	ពណ៌ត្រប់
+theme_slate	ថ្មក្តារ
+api_copied	បានចម្លង
+api_confirm_title	ភ្នាក់ងារមួយចង់ធ្វើការផ្លាស់ប្តូរ
+api_confirm_allow	អនុញ្ញាត
+api_confirm_deny	បដិសេធ
+color_orange	ទឹកក្រូច
+color_teal	បៃតងខៀវ
+color_custom	របស់ខ្ញុំ
+custom_hue	ពណ៌លាំ
+custom_saturation	ភាពឆ្អែតពណ៌
+custom_brightness	ពន្លឺ
+custom_color_hint	រំកិលរបារ ឬវាយពណ៌ដូចជា #3FA7FF។
+custom_launcher_icon	និមិត្តសញ្ញា និងរូបតំណាងអេក្រង់ដើម
+custom_launcher_icon_hint	និមិត្តសញ្ញាដែលបានជ្រើសនឹងបង្ហាញក្នុង Stone និងជារូបតំណាងអេក្រង់ដើម។ launcher ខ្លះត្រូវការពីរបីវិនាទីដើម្បីធ្វើបច្ចុប្បន្នភាព។
+sleep_timer_remaining	នៅសល់ %1$s · រហូតដល់ %2$s
+sleep_add_minutes	+%1$d នាទី
+sleep_fade_out	បន្ថយបន្តិចម្តងៗនៅចុងក្រោយ
+sleep_fade_out_hint	សំឡេងបន្ថយបន្តិចម្តងៗក្នុងនាទីចុងក្រោយ។
+sleep_end_of_track	នៅចុងបទនេះ
+crossfade_seconds	%1$d វិ
+mascot_penguin	ភេនឃ្វីន
+mascot_panda	ផេនដា
+mascot_koala	កូអាឡា
+mascot_otter	ភេ
+feedback_header_hint	ជួយយើងកែលម្អកម្មវិធីដោយប្រាប់សំណូមពរ គំនិត ឬបញ្ហារបស់អ្នក។
+feedback_send_report	ផ្ញើរបាយការណ៍
+feedback_send_suggestion	ផ្ញើសំណូមពរ
+onboarding_choose_language	ជ្រើសភាសារបស់អ្នក
+onboarding_start	ចាប់ផ្តើម
+onboarding_permission_title	ដើម្បីចាក់តន្ត្រី និងវីដេអូរបស់អ្នក
+onboarding_permission_hint	អនុញ្ញាតឱ្យ Stone ចូលប្រើតន្ត្រី និងវីដេអូរបស់អ្នកក្នុងទូរសព្ទនេះ។ ការស្វែងរកចាប់ផ្តើមភ្លាមៗពេលអ្នកអនុញ្ញាត ហើយអ្វីៗនឹងរួចរាល់ពេលអ្នកចូល។
+lyrics_auto_title	ស្វែងរកស្វ័យប្រវត្តិ
+lyrics_auto_searching	កំពុងស្វែងរកក្នុង lrclib.net…
+lyrics_auto_none	រកមិនឃើញបទនេះទេ។ សាកល្បងលើវេប។
+lyrics_auto_offline	មិនអាចភ្ជាប់ទៅ lrclib.net បានទេ។ សាកល្បងលើវេប។
+lyrics_auto_web	ស្វែងរកលើវេប
+lyrics_auto_synced	បានធ្វើសមកាលកម្ម
+lyrics_auto_plain	អត្ថបទ
+lyrics_auto_match	ភាពត្រូវគ្នា: %1$d %%
+lyrics_browser_select_hint	ចុចចម្លង: Stone នឹងរកទំនុកច្រៀង ហើយនាំវាទៅកម្មវិធីកែ។ បើមិនឃើញ សូមជ្រើសវានៅលើទំព័រ។
+custom_background_wallpaper	ផ្ទៃខាងក្រោយ
+custom_background_focus	ការផ្តោត
+custom_background_opacity	ភាពស្រអាប់: %1$d %%
+custom_background_hint	ភាពស្រអាប់ខ្ពស់ធ្វើឱ្យរូបភាពច្បាស់ជាង ប៉ុន្តែអត្ថបទពិបាកអានជាង។ ការផ្តោតធ្វើឱ្យកណ្តាលភ្លឺ ហើយគែមងងឹត។
+lyrics_browser_failed	ទំព័រមិនផ្ទុកទេ។ សូមពិនិត្យការតភ្ជាប់ ឬជ្រើសប្រភពផ្សេងនៅខាងលើ។
+new_files_split	បទចម្រៀង: %1$d · វីដេអូ: %2$d
+notify_new_files_hint	ជូនដំណឹងពេលការស្កេនរកឃើញបទចម្រៀង ឬវីដេអូថ្មី។
+new_files_title#other	ឯកសារថ្មី %1$d ក្នុង Stone
+play_mode_all	ចាក់ទាំងអស់ឡើងវិញ
+play_mode_one	ចាក់មួយបទឡើងវិញ
+play_mode_shuffle	ចាក់ទាំងអស់ដោយចៃដន្យ
+playlist_no_songs_yet	មិនទាន់មានបទចម្រៀងទេ
+artwork_shape	រាងគម្រប
+artwork_round	មូល
+artwork_square	ការ៉េ
+artwork_fullscreen	ពេញអេក្រង់
+artwork_fullscreen_hint	គម្របបំពេញកម្មវិធីចាក់ទាំងមូលនៅពីក្រោយការគ្រប់គ្រង
+genres	ប្រភេទ
+genre_unknown	គ្មានប្រភេទ
+genre_count#other	ប្រភេទ %1$d
+custom_font_style	រចនាបថអក្សរ
+custom_font_roman	ធម្មតា
+custom_font_italic	ទ្រេត
+widget_idle	ចុចដើម្បីបើក Stone
+widget_description	គ្រប់គ្រងតន្ត្រីរបស់អ្នកពីអេក្រង់ដើម
+recommendations_title	ការណែនាំសម្រាប់អ្នក
+recommendations_empty	បន្ថែមតន្ត្រីបន្ថែមដើម្បីទទួលបានការណែនាំ។
+lyrics_follow	ធ្វើតាមបទចម្រៀង
+lyrics_file_saved	ទំនុកច្រៀងក៏ត្រូវបានរក្សាទុកក្នុងឯកសារដែរ: វានឹងទៅជាមួយបទពេលអ្នកផ្ញើវា។
+lyrics_file_failed	ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone ប៉ុន្តែមិនមែនក្នុងឯកសារទេ: %1$s
+lyrics_file_unsupported	ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone។ មានតែឯកសារ .mmpt2 ទេដែលអាចផ្ទុកទំនុកច្រៀងនៅខាងក្នុង។
+settings_section_audio	សំឡេង
+settings_section_video	វីដេអូ
+settings_section_notifications	ការជូនដំណឹង
+personalization_title	រចនាបថ និងការប្តូរតាមបំណង
+notify_songs	បទចម្រៀងថ្មី
+notify_videos	វីដេអូថ្មី
+notify_when	ពេលណាត្រូវជូនដំណឹង
+notify_instant	ភ្លាមៗ
+notify_scheduled	ក្នុងសេចក្តីសង្ខេបប្រចាំថ្ងៃតាមកាលវិភាគ
+notify_time	ម៉ោងសេចក្តីសង្ខេប
+reminder_time	ម៉ោងរំលឹក
+music_reminders_hint	ការអញ្ជើញប្រចាំថ្ងៃឱ្យស្តាប់តន្ត្រីនៅម៉ោងដែលអ្នកជ្រើស។
+reminder_title	ដល់ពេលស្តាប់តន្ត្រីរបស់អ្នកហើយ
+reminder_text	ចុចដើម្បីបើក Stone ហើយបន្តស្តាប់។
+notify_inexact	ដើម្បីសន្សំថ្ម Android អាចបង្ហាញការជូនដំណឹងតាមកាលវិភាគមុន ឬក្រោយពីរបីនាទី។
+settings_output_and_alerts	ច្រកចេញសំឡេង
+audio_levels_pick	ជ្រើសរបៀប ហើយលៃតម្រូវសំឡេង។
+audio_levels_sleepy_hint	សំឡេងទន់
+audio_levels_balanced_hint	ប្រចាំថ្ងៃ
+audio_levels_hifi_hint	ថាមពលច្រើនជាង
+audio_levels_custom_hint	តាមរបៀបរបស់អ្នក
+audio_levels_active	សកម្ម
+audio_levels_independent	ការកំណត់ដាច់ដោយឡែកសម្រាប់របៀបនេះ
+audio_levels_max	កម្រិតសំឡេងអតិបរមា
+audio_levels_gain	ការបង្កើនសំឡេង
+audio_levels_saved	ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកតែក្នុងរបៀបនេះ។
+tags_auto_title	បំពេញស្វ័យប្រវត្តិ
+tags_auto_searching	កំពុងស្វែងរកបទ…
+tags_auto_none	រកមិនឃើញបទនេះទេ។
+tags_auto_offline	មិនអាចភ្ជាប់ទៅកាតាឡុកបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត។
+video_unlock	ដោះសោ
+video_lock	ចាក់សោអេក្រង់
+video_size	ទំហំ
+video_background_play	ចាក់នៅផ្ទៃខាងក្រោយ
+video_night_mode	របៀបពេលយប់
+video_brightness	ពន្លឺ
+video_volume	កម្រិតសំឡេង
+video_properties	លក្ខណៈសម្បត្តិ
+video_duration	រយៈពេល
+video_resolution	គុណភាពបង្ហាញ
+video_file_size	ទំហំឯកសារ
+video_modified	បានកែប្រែ
+crash_last_title	ការបិទដោយមិនរំពឹងចុងក្រោយ
+crash_last_hint	ចម្លង ឬចែករំលែកដើម្បីឱ្យយើងជួសជុល។ រក្សាទុកតែក្នុងទូរសព្ទនេះប៉ុណ្ណោះ។
+crash_copy	ចម្លង
+hub_link_permission	ការតភ្ជាប់ជាមួយ Gateway Hub
+act_permission	ពាក្យបញ្ជារវាងកម្មវិធីក្នុងគ្រួសារ
+quick_tools	ឧបករណ៍រហ័ស
+mode_on	បើក
+mode_off	បិទ
+look_tab_appearance	រូបរាង
+look_tab_player	កម្មវិធីចាក់
+look_tab_identity	អត្តសញ្ញាណ
+artwork_spin	បង្វិលពេលចាក់
+look_preview	មើលជាមុន
+look_preview_song	បទគំរូ
+genre_sort_name	ឈ្មោះ (A–Z)
+genre_sort_name_reverse	ឈ្មោះ (Z–A)
+genre_sort_most	បទច្រើនបំផុតមុន
+genre_sort_least	បទតិចបំផុតមុន
+hub_ipc_title	ការតភ្ជាប់ IPC ជាមួយ Gateway Hub
+hub_ipc_intro	Stone មិនបើកច្រក និងគ្មានអាសយដ្ឋានសាធារណៈទេ: ឧបករណ៍របស់វាមានសម្រាប់តែ Arka (Gateway Hub) តាម IPC ដើមរបស់ Android។ Arka សម្រេចថាត្រូវប្រើអ្វីតាមសំឡេង ការជជែក ឬស្ពានខាងក្រៅរបស់អ្នក។
+hub_ipc_on	Arka អាចប្រើឧបករណ៍របស់ Stone
+hub_ipc_off	គ្មាននរណានៅក្រៅ Stone អាចប្រើឧបករណ៍របស់វាទេ
+hub_ipc_secure	ហត្ថលេខាបានផ្ទៀងផ្ទាត់ · ឆានែល IPC ដែលបានផ្ទៀងផ្ទាត់
+hub_ipc_secure_hint	មានតែកញ្ចប់ Arka ផ្លូវការដែលមានហត្ថលេខារបស់អ្នក។ សំណើនីមួយៗមានហត្ថលេខា (HMAC-SHA256 ក្នុងមួយវគ្គ)។ ច្រកបើក: 0។
+hub_ipc_go	ទៅកាន់ Hub
+hub_ipc_activity	សកម្មភាពថ្មីៗ
+hub_ipc_none	Arka មិនទាន់ហៅអ្វីនៅឡើយទេ។
+hub_ipc_denied	បានបដិសេធ
+hub_ipc_no_arka	ដំឡើង Arka (Gateway Hub) ដើម្បីភ្ជាប់ Stone។
+hub_ipc_status_on	បានភ្ជាប់តាម IPC
+hub_ipc_status_off	បិទ
+motor_folder	ថតគោលដៅ
+conv_menu	កម្មវិធីបម្លែង
+conv_hint	បម្លែងតន្ត្រីទៅ .mmpt2 និងវីដេអូទៅ .mmpt5 — ទម្រង់ផ្ទាល់របស់ Stone: វាចាក់តែទម្រង់ទាំងនេះប៉ុណ្ណោះ។ ជ្រើសថតប្រភព និងគោលដៅ។ ឯកសារដើមមិនផ្លាស់ប្តូរទេ។
+conv_formats	ទទួលយក MP3, M4A, AAC, FLAC, OGG, WAV (ទៅ .mmpt2) និងវីដេអូ MP4, MOV, M4V, 3GP (ទៅ .mmpt5 ជាមួយកូដិកវីដេអូផ្ទាល់ខ្លួន ពីរបីនាទីក្នុងមួយវីដេអូ)។
+conv_source	ថតប្រភព
+conv_destination	ថតគោលដៅ
+conv_no_folder	មិនទាន់បានជ្រើស
+conv_pick	ជ្រើសថត
+conv_change	ប្តូរ
+conv_start	ចាប់ផ្តើមបម្លែង
+conv_stop	បញ្ឈប់
+conv_slow	បម្លែងយឺតៗ
+conv_slow_hint	ម្តងមួយបទ មានការសម្រាក: ទូរសព្ទមិនក្តៅ ហើយកម្មវិធីផ្សេងដំណើរការរលូន។ ចំណាយពេលយូរជាង។
+conv_same_folder	ប្រភព និងគោលដៅមិនអាចជាថតតែមួយបានទេ។
+conv_progress	កំពុងបម្លែង %1$d ក្នុងចំណោម %2$d: %3$s
+conv_done	រួចរាល់: បានបម្លែង %1$d មានរួចហើយ %2$d កំហុស %3$d។
+conv_completed#other	បទចម្រៀង %1$d ដែលបានបម្លែងពីមុនបានទទួលគម្រប និងស្លាកដើមហើយ។
+conv_stopped	បានបញ្ឈប់: បានបម្លែង %1$d មានរួចហើយ %2$d កំហុស %3$d។ អាចបន្តផ្នែកដែលនៅសល់។
+conv_empty	ថតប្រភពគ្មានសំឡេង ឬវីដេអូក្នុងទម្រង់ដែលគាំទ្រទេ។
+conv_no_engine	ម៉ាស៊ីនរបស់ Stone មិនមាននៅលើទូរសព្ទនេះទេ។
+conv_no_access	Stone មិនអាចអានថតប្រភព ឬសរសេរក្នុងថតគោលដៅបានទេ។
+new_music_channel	តន្ត្រីថ្មីដែលត្រូវបម្លែង
+new_music_text	បម្លែងទៅ .mmpt2 / .mmpt5 ឬ? នឹងបម្លែងតែតន្ត្រីនេះប៉ុណ្ណោះ មិនមែនថតទាំងមូលទេ។
+new_music_convert	បម្លែង
+new_music_busy	កម្មវិធីបម្លែងកំពុងដំណើរការរួចហើយ។ មើល ការកំណត់ › កម្មវិធីបម្លែង។
+new_music_title#other	បទចម្រៀងថ្មី %1$d ដែលមិនទាន់បម្លែង
+new_music_converting#other	កំពុងបម្លែងឯកសារថ្មី %1$d…
+color_palette	ក្ដារលាយពណ៌
+sort_language	ភាសា
+tags_language_hint	ឧ. khm, eng, ខ្មែរ
+playlist_edit	កែ
+playlist_change_image	ប្តូររូបភាព
+add_songs	បន្ថែមបទចម្រៀង
+add_action	បន្ថែម
+delete_playlist	លុបបញ្ជីចាក់
+delete_playlist_message	បញ្ជីចាក់នឹងត្រូវលុប។ បទចម្រៀងនៅតែក្នុងបណ្ណាល័យរបស់អ្នក។
+sort_added	តាមលំដាប់ដែលបានបន្ថែម
+rename	ប្តូរឈ្មោះ
+playlist_remove_selected	ដកចេញ (%1$d)
+state_error_title	មានអ្វីមួយខុសប្រក្រតី
+state_error_message	មិនអាចបញ្ចប់បានទេ។ អ្នកអាចត្រឡប់ក្រោយ ឬព្យាយាមម្ដងទៀត។
+state_retry	ព្យាយាមម្ដងទៀត
+state_back	ត្រឡប់ក្រោយ
+state_offline	គ្មានការតភ្ជាប់។ អ្វីដែលត្រូវការអ៊ីនធឺណិតនឹងធ្វើនៅពេលតភ្ជាប់វិញ។
+state_loading	កំពុងផ្ទុក
+state_songs_message	ជ្រើសថតដែលអ្នករក្សាទុកតន្ត្រី ហើយ Stone នឹងបង្ហាញវានៅទីនេះ។
+state_songs_action	ជ្រើសថតតន្ត្រី
+state_videos_message	ជ្រើសថតដែលអ្នករក្សាទុកវីដេអូ ហើយវានឹងបង្ហាញនៅទីនេះ។
+state_videos_action	ជ្រើសថតវីដេអូ
+state_search_message	សាកល្បងពាក្យផ្សេង ឬសម្អាតការស្វែងរក។
+state_smart_empty_title	មិនទាន់មានបទចម្រៀងនៅទីនេះទេ
+state_favorites_message	ចុចបេះដូងរបស់បទចម្រៀង ហើយវានឹងបង្ហាញនៅទីនេះ។
+state_recent_message	បទចម្រៀងដែលអ្នកស្ដាប់នឹងបង្ហាញនៅទីនេះ។
+state_most_message	ស្ដាប់តន្ត្រី ហើយអ្នកនឹងឃើញអ្វីដែលចាក់ច្រើនបំផុតនៅទីនេះ។
+state_lyrics_message	បទចម្រៀងដែលមានទំនុកច្រៀងរក្សាទុកនឹងបង្ហាញនៅទីនេះ។
+state_picker_empty_title	គ្មានបទចម្រៀងនៅសល់សម្រាប់បន្ថែមទេ
+state_picker_empty_message	បទចម្រៀងទាំងអស់របស់អ្នកមាននៅក្នុងបញ្ជីចាក់នេះរួចហើយ។
+state_playlist_name_required	សរសេរឈ្មោះសម្រាប់បញ្ជីចាក់។
+state_video_date_invalid	ប្រើ 2024, 2024-05 ឬ 2024-05-31 ជាមួយកាលបរិច្ឆេទដែលមានពិត។
+state_hex_invalid	ប្រើទម្រង់ #RRGGBB ឧទាហរណ៍ #C5A65C។
+state_cover_download_failed	មិនអាចទាញយករូបគម្របបានទេ។ ពិនិត្យអ៊ីនធឺណិត ឬជ្រើសមួយពីវិចិត្រសាលរបស់អ្នក។

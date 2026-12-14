@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Jokin meni pieleen</string>
+    <string name="state_error_message">Sitä ei voitu suorittaa loppuun. Voit palata tai yrittää uudelleen.</string>
+    <string name="state_retry">Yritä uudelleen</string>
+    <string name="state_back">Takaisin</string>
+    <string name="state_offline">Ei yhteyttä. Internetiä vaativat asiat tehdään, kun yhteys palaa.</string>
+    <string name="state_loading">Ladataan</string>
+    <string name="state_songs_message">Valitse kansio, jossa säilytät musiikkiasi, niin Stone näyttää sen tässä.</string>
+    <string name="state_songs_action">Valitse musiikkikansio</string>
+    <string name="state_videos_message">Valitse kansio, jossa säilytät videoitasi, niin ne näkyvät tässä.</string>
+    <string name="state_videos_action">Valitse videokansio</string>
+    <string name="state_search_message">Kokeile muita sanoja tai tyhjennä haku.</string>
+    <string name="state_smart_empty_title">Täällä ei ole vielä kappaleita</string>
+    <string name="state_favorites_message">Napauta kappaleen sydäntä, niin se näkyy tässä.</string>
+    <string name="state_recent_message">Kuuntelemasi kappaleet näkyvät tässä.</string>
+    <string name="state_most_message">Kuuntele musiikkia, niin näet tässä, mikä soi eniten.</string>
+    <string name="state_lyrics_message">Kappaleet, joiden sanat on tallennettu, näkyvät tässä.</string>
+    <string name="state_picker_empty_title">Lisättäviä kappaleita ei ole jäljellä</string>
+    <string name="state_picker_empty_message">Kaikki kappaleesi ovat jo tällä soittolistalla.</string>
+    <string name="state_playlist_name_required">Kirjoita soittolistalle nimi.</string>
+    <string name="state_video_date_invalid">Käytä muotoa VVVV, VVVV-KK tai VVVV-KK-PP ja olemassa olevaa päivämäärää.</string>
+    <string name="state_hex_invalid">Käytä muotoa #RRGGBB, esimerkiksi #C5A65C.</string>
+    <string name="state_cover_download_failed">Kansikuvaa ei voitu ladata. Tarkista internet tai valitse kuva galleriastasi.</string>
+</resources>

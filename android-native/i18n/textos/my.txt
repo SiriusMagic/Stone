@@ -1,0 +1,608 @@
+home	ပင်မ
+choose_song_to_play	ဖွင့်ရန် သီချင်းတစ်ပုဒ် ရွေးပါ
+open_player	ဖွင့်စက်ကို ဖွင့်ရန်
+open_video	ဗီဒီယို ဖွင့်ရန်
+playback_channel	ဖွင့်ခြင်း
+choose_folder	ဖိုင်တွဲ ထည့်ရန်
+search	သီချင်း၊ အနုပညာရှင်၊ အယ်လ်ဘမ် ရှာရန်…
+songs	သီချင်းများ
+folders	ဖိုင်တွဲများ
+artists	အနုပညာရှင်များ
+albums	အယ်လ်ဘမ်များ
+no_results	သီချင်း မတွေ့ပါ။
+scan_failed	စာကြည့်တိုက်ကို အပ်ဒိတ်လုပ်၍ မရပါ။ ယခင်စာကြည့်တိုက် လုံခြုံပါသည်၊ နောက်မှ ထပ်စမ်းပါ။
+scan_folder_unreadable	%1$s ကို ဖတ်၍ မရပါ။ ပြန်ရွေးရန် ဤနေရာကို နှိပ်ပါ၊ ကျန်စာကြည့်တိုက်ကို အပ်ဒိတ်လုပ်ပြီးပါပြီ။
+playback_failed	ဤသီချင်းကို ဖွင့်၍ မရပါ။ ဖိုင်နှင့် ၎င်း၏ ဖိုင်တွဲခွင့်ပြုချက်ကို စစ်ပါ။
+playback_connect_failed	ဖွင့်စက်နှင့် ချိတ်ဆက်၍ မရပါ။ Stone ကို ပြန်ဖွင့်ပါ။
+play	ဖွင့်ရန်
+pause	ခဏရပ်ရန်
+next	နောက်တစ်ပုဒ်
+previous	ယခင်တစ်ပုဒ်
+back	နောက်သို့
+shuffle	ရောမွှေ
+repeat	ထပ်ဖွင့်
+volume	အသံ
+queue	တန်းစီ
+now_playing	ယခု ဖွင့်နေသည်
+seek	ဖွင့်နေသည့် နေရာ
+search_toggle	ရှာရန်
+clear_search	ရှာဖွေမှု ရှင်းရန်
+no_songs	သီချင်း မရှိသေးပါ
+videos	ဗီဒီယိုများ
+video_count#other	ဗီဒီယို %1$d ခု
+audio_only	အသံသာ
+video_folders	ဗီဒီယို ဖိုင်တွဲများ
+video_layout_grid	ဇယားကွက်ဖြင့် ပြရန်
+video_layout_list	စာရင်းဖြင့် ပြရန်
+playlists	ပလေးလစ်များ
+sort	စီရန်
+settings	ဆက်တင်များ
+sort_title	ခေါင်းစဉ် (A–Z)
+sort_duration	ကြာချိန်
+sort_size	အရွယ်အစား
+sort_most_played	အများဆုံး နားထောင်ထားသော
+sort_lyrics	သီချင်းစာသား
+ascending	ငယ်မှ ကြီး
+descending	ကြီးမှ ငယ်
+song_count#other	သီချင်း %1$d ပုဒ်
+tap_to_play	ဖွင့်ရန် နှိပ်ပါ
+player_now	ယခု ဖွင့်နေသည်
+close_player	ဖွင့်စက် ပိတ်ရန်
+favorite	အကြိုက်ဆုံး
+more_options	နောက်ထပ် လုပ်ဆောင်ချက်များ
+equalizer	အီကွာလိုက်ဇာ
+analyze_audio	အသံ ခွဲခြမ်းစိတ်ဖြာရန်
+compare_original	မူရင်းနှင့် နှိုင်းယှဉ်ရန်
+lyrics	စာသား
+lyrics_badge	စာသား
+lyrics_add	စာသား ထည့်ရန်
+lyrics_edit	စာသား ပြင်ရန်
+lyrics_paste	ကူးထည့်ရန်
+save	သိမ်းရန်
+lyrics_placeholder	သီချင်းစာသား သို့မဟုတ် LRC အကြောင်းအရာ ကူးထည့်ပါ…
+no_lyrics	စာသား မရှိပါ
+search_lyrics	စာသား ရှာရန်
+lyrics_browser_title	စာသား ရှာရန်
+lyrics_browser_copy	ကူးယူရန်
+lyrics_select_to_copy	စာသားကို အရင် ရွေးပါ။
+go_to_current_song	လက်ရှိသီချင်းသို့ သွားရန်
+clear_queue	တန်းစီ ရှင်းရန်
+clear_queue_title	ဖွင့်မည့်တန်းစီ ရှင်းရန်
+clear_queue_message	လက်ရှိ ဖွင့်မည့်တန်းစီကို ရှင်းမလား။
+hold_to_reorder	အစီအစဉ်ပြောင်းရန် ဖိထားပါ
+repeat_one	တစ်ပုဒ် ထပ်ဖွင့်
+repeat_all	အားလုံး ထပ်ဖွင့်
+tag_editor	တဂ် တည်းဖြတ်ကိရိယာ
+cover	မျက်နှာဖုံး
+add_to_playlist	ပလေးလစ်သို့ ထည့်ရန်
+share	မျှဝေရန်
+speed	အမြန်နှုန်း
+set_ringtone	ဖုန်းမြည်သံအဖြစ် သတ်မှတ်ရန်
+sleep_timer	အိပ်ချိန်တိုင်မာ
+sleep_timer_active	အိပ်ချိန်တိုင်မာ ဖွင့်ထားသည်
+delete	ဖျက်ရန်
+manage	စီမံရန်
+delete_album	အယ်လ်ဘမ် ဖျက်ရန်
+select_all	အားလုံး ရွေးရန်
+selected_count#other	%1$d ခု ရွေးထားသည်
+delete_selected_message#other	ရွေးထားသော သီချင်း %1$d ပုဒ်ကို ဖျက်မလား။
+video_scale	အချိုး
+default_value	မူလ
+off	ပိတ်
+minutes_later#other	%1$d မိနစ်အကြာ
+finish_current_track	နောက်ဆုံးသီချင်း ပြီးသည်အထိ
+custom_sleep_time	အခြားအချိန်
+hours	နာရီ
+minutes_short	မိနစ်
+set_sleep_timer	အိပ်ချိန်တိုင်မာ သတ်မှတ်ရန်
+custom	စိတ်ကြိုက်
+set_custom	သတ်မှတ်ရန်
+artist	အနုပညာရှင်
+album	အယ်လ်ဘမ်
+genre	အမျိုးအစား
+ringtone_start	အပိုင်းအစ: %1$s
+ringtone_ready	ဖုန်းမြည်သံ သတ်မှတ်ပြီးပါပြီ
+ringtone_failed	ဖုန်းမြည်သံ သတ်မှတ်၍ မရပါ
+allow_and_continue	ခွင့်ပြုပြီး ဆက်လုပ်ရန်
+delete_song_title	သီချင်းကို ဖျက်မလား။
+delete_song_message	သီချင်းကို «မကြာသေးမီ ဖျက်ထားသော» သို့ ရွှေ့မည်။ ဖိုင်ကို ယခု မဖျက်ပါ။
+cancel	မလုပ်တော့
+eq_normal	ပုံမှန်
+eq_bass	ဘေ့စ် မြှင့်
+eq_voice	အသံ မြှင့်
+eq_treble	အသံစူး မြှင့်
+eq_pop	ပေါ့ပ်
+eq_custom	စိတ်ကြိုက်
+eq_by_genre	အမျိုးအစားအလိုက်
+eq_by_genre_hint	သီချင်းပြောင်းသည့်အခါ ၎င်း၏ အမျိုးအစား ဆက်တင်ကို အသုံးပြုမည် (အီလက်ထရောနစ်၊ ရော့ခ်၊ လက်တင်…)။ အမျိုးအစား မရှိလျှင် သင့်ဆက်တင် ဆက်ရှိမည်။
+eq_hiphop	ဟစ်ဟော့
+eq_rock	ရော့ခ်
+eq_electronic	အီလက်ထရောနစ်
+eq_heavy_metal	ဟဲဗီးမက်တယ်
+eq_folk	ရိုးရာ
+eq_dance	ကခုန်
+eq_jazz	ဂျက်ဇ်
+eq_classical	ဂန္ထဝင်
+eq_latin	လက်တင်
+favorite_songs	အကြိုက်ဆုံး သီချင်းများ
+recently_played	မကြာသေးမီ နားထောင်ခဲ့သော
+most_played	အများဆုံး နားထောင်ထားသော
+with_lyrics	စာသားပါသော
+new_playlist	ပလေးလစ် အသစ်
+playlist_name	ပလေးလစ် အမည်
+create	ဖန်တီးရန်
+add_to_playlist_title	ပလေးလစ်သို့ ထည့်ရန်
+no_playlists	ပလေးလစ်တစ်ခု အရင် ဖန်တီးပါ
+recently_deleted	မကြာသေးမီ ဖျက်ထားသော
+restore	ပြန်ယူရန်
+recently_deleted_hint	ပြန်ယူပါ သို့မဟုတ် စက်ထဲမှ အပြီးဖျက်ပါ။
+trash_empty	အမှိုက်ပုံး ဗလာဖြစ်နေသည်။
+empty_trash	ရှင်းလင်းရန်
+delete_forever	အပြီးဖျက်ရန်
+delete_forever_title	အပြီးဖျက်မလား။
+delete_forever_message#other	သီချင်း %1$d ပုဒ်၏ ဖိုင်များကို စက်ထဲမှ ဖျက်မည်။ ပြန်ယူ၍ မရပါ။
+delete_forever_failed#other	ဖိုင် %1$d ခုကို ဖျက်၍ မရပါ။ ဖိုင်တွဲခွင့်ပြုချက်ကို စစ်ပါ။
+video_media	ဗီဒီယိုများ
+no_videos	ဗီဒီယို မရှိသေးပါ
+choose_video_folder	ဗီဒီယို ဖိုင်တွဲ ရွေးရန်
+hardware_acceleration	ဟာ့ဒ်ဝဲ အရှိန်မြှင့်ခြင်း
+hardware_acceleration_intro	ရရှိနိုင်မှုသည် စက်၊ အသံထွက်ပေါက်နှင့် ဖော်မတ်ပေါ် မူတည်သည်။
+accel_automatic	အလိုအလျောက်
+accel_disabled	ပိတ်ထားသည်
+accel_decoding	ဒီကုဒ်လုပ်ခြင်း အရှိန်မြှင့်
+accel_full	အပြည့်အဝ အရှိန်မြှင့်
+accel_adaptive	ဘက်ထရီ အများဆုံး ချွေတာ
+accel_automatic_info	Android က သင့်လျော်သော လမ်းကြောင်းကို ရွေးသည်။
+accel_disabled_info	အပို အရှိန်မြှင့်ခြင်း မတောင်းပါ။
+accel_decoding_info	ဖြစ်နိုင်လျှင် ဟာ့ဒ်ဝဲ ဒီကုဒ်လုပ်ခြင်းကို ဦးစားပေးသည်။
+accel_full_info	ဟာ့ဒ်ဝဲ ပံ့ပိုးလျှင် အသံ offload ကို ဦးစားပေးသည်။
+accel_adaptive_info	ဆက်တိုက်အလုပ်ကို လျှော့ချသည်: အသံထွက်ပေါက် ခွင့်ပြုလျှင် ပရိုဆက်ဆာကို လွှတ်ပေးပြီး လုံခြုံသော အရန်လမ်းကြောင်း ထားရှိသည်။
+hardware_acceleration_note	ဒီကုဒ် အရှိန်မြှင့်ခြင်းနှင့် အသံ offload သည် တူညီသည် မဟုတ်ပါ။ Android သည် ပုံမှန်လမ်းကြောင်းသို့ ပြန်သွားနိုင်သည်။
+settings_theme	အပြင်အဆင်
+immersive_screen	မျက်နှာပြင်အပြည့်
+immersive_screen_hint	အက်ပ်တစ်ခုလုံးတွင် စနစ်ဘားများကို ဖျောက်ထားသည်: ပင်မ၊ စာကြည့်တိုက်၊ ဖွင့်စက်၊ ဗီဒီယို၊ ပလေးလစ်နှင့် ဆက်တင်များ။ Android က လက်ဟန်ဖြင့် ခဏ ပြနိုင်သည်။
+settings_language	ဘာသာစကား
+settings_playback	ဖွင့်ခြင်း ဆက်တင်များ
+video_settings	ဗီဒီယို
+video_settings_hint	အလျားလိုက် ဗီဒီယိုများကို မျက်နှာပြင်အပြည့် ဖွင့်ပြီး ပုံမပျက်ဘဲ ဖြည့်သည်။ ဖြတ်ပုံကို ဖွင့်စက်ထိန်းချုပ်မှုတွင် ပြောင်းနိုင်သည်။
+video_controls	ဗီဒီယို ထိန်းချုပ်မှုများ
+video_controls_hint	အစမ်းကြည့်ရှုမှုနှင့် ဗီဒီယိုဖွင့်စက်အောက်ရှိ အိုင်ကွန်များကို ရွေးပြီး စီပါ။
+video_preview_empty	ဗီဒီယို အစမ်းကြည့်
+video_preview_empty_hint	ဗီဒီယိုတစ်ခု အရင် ရွေးပါ။ နောက်ဆုံးဖွင့်ခဲ့သည်ကို Stone က ဤနေရာတွင် သိမ်းထားမည်။
+move_up	အပေါ်သို့ ရွှေ့ရန်
+move_down	အောက်သို့ ရွှေ့ရန်
+video_scale_auto	အလိုအလျောက် (အလျားလိုက်ဆိုလျှင် ZOOM၊ ဒေါင်လိုက်ဆိုလျှင် FIT)
+video_scale_fit	ကွက်တိ (FIT၊ မဖြတ်)
+video_scale_zoom	ဖြည့် (ZOOM၊ အချိုးအစား ထိန်းထားသည်)
+video_scale_fill	ဆွဲဆန့် (FILL၊ ပုံပျက်နိုင်သည်)
+video_scale_toggle	ဖြတ်ပုံ ပြောင်းရန်
+settings_search_hint	ဆက်တင်များ ရှာရန်…
+settings_no_results	ဤရှာဖွေမှုအတွက် ဆက်တင် မရှိပါ။
+settings_section_library	စာကြည့်တိုက်
+settings_section_system	စနစ်
+settings_section_appearance	စိတ်ကြိုက်ပြင်ဆင်ခြင်း
+settings_section_about	အကူအညီနှင့် Stone အကြောင်း
+playback_section_mode	မုဒ်နှင့် အရည်အသွေး
+playback_section_behavior	အပြုအမူ
+audio_mode	ဖွင့်ခြင်း မုဒ်
+system_diagnostics	အဆင့်မြင့် စနစ်စစ်ဆေးချက်
+system_diagnostics_hint	Stone အခြေအနေ၊ မှတ်ဉာဏ်၊ CPU၊ အသံ၊ ဘက်ထရီနှင့် အပူချိန် — သင်လိုအပ်သည့်အခါ။
+diagnostics_system_status	စနစ် အခြေအနေ
+diagnostics_device	စက်
+diagnostics_device_model	မော်ဒယ်
+diagnostics_api_level	API အဆင့်
+audio_diagnostics_intro	ဤဒေတာကို ဤမျက်နှာပြင်ကို ဖွင့်သည့်အခါသာ ဖတ်သည်။ Stone သည် နောက်ခံတွင် ဘာမျှ စောင့်ကြည့်မနေပါ။
+refresh_metrics	ဒေတာ ပြန်လည်ရယူရန်
+device_ram_used	စက်တွင် သုံးထားသော RAM
+ram_available	ရရှိနိုင်သော RAM
+process_heap	Stone မှတ်ဉာဏ်
+battery_level	ဘက်ထရီ
+diagnostics_running	ခွဲခြမ်းစိတ်ဖြာနေသည်…
+start_diagnostics	စစ်ဆေးမှု စတင်ရန်
+diagnostics_summary	အနှစ်ချုပ်
+device_memory	စက် မှတ်ဉာဏ်
+diagnostics_audio	အသံ
+audio_ab_title	အသံ A/B စမ်းသပ်မှု (စစ်ဆေးရန်သာ)
+audio_ab_hint	A သည် လက်ရှိအပြုအမူကို ထိန်းထားသည်။ B သည် Android သို့မဟုတ် Stone အသံကို မပြောင်းဘဲ LoudnessEnhancer ကို ကျော်သည်။
+audio_ab_mode_a	မုဒ် A: လက်ရှိအပြုအမူ
+audio_ab_mode_b	မုဒ် B: LoudnessEnhancer မပါ
+audio_ab_mark_loud	အသံကျယ်လာကြောင်း မှတ်ရန်
+audio_ab_mark_normal	တူညီကြောင်း မှတ်ရန်
+diagnostics_energy	စွမ်းအင်
+diagnostics_advanced	အဆင့်မြင့် စစ်ဆေးချက်
+diagnostic_status	အခြေအနေ
+cpu_stone	Stone CPU
+cpu_threads	အလုပ်လုပ်နေသော thread များ
+pss_total	PSS စုစုပေါင်း
+pss_native	Native PSS
+pss_dalvik	စီမံထားသော PSS
+native_heap	Native heap
+audio_route	အသံ လမ်းကြောင်း
+audio_errors	ဖွင့်ခြင်း အမှားများ
+audio_latency	နှောင့်နှေးချိန်
+battery_temperature	ဘက်ထရီ အပူချိန်
+charging_state	အားသွင်းခြင်း
+charging	အားသွင်းနေသည်
+not_charging	အားမသွင်းပါ
+thermal_status	အပူ အခြေအနေ
+low_memory	မှတ်ဉာဏ် နည်းနေသည်
+low_memory_threshold	မှတ်ဉာဏ်နည်း အကန့်အသတ်
+session_samples	ဆက်ရှင်ရှိ နမူနာများ
+not_available	မရရှိနိုင်ပါ
+stone_consumption	Stone သုံးစွဲမှု
+stone_consumption_hint	Stone လုပ်ငန်းစဉ်၏ ဒေတာသာ ဖြစ်သည်၊ ဖုန်းတစ်ခုလုံး၏ သုံးစွဲမှု မဟုတ်ပါ။
+diagnostics_limitations	အမှန်တကယ် နှောင့်နှေးချိန်၊ mAh ဖြင့် တိကျသော သုံးစွဲမှုနှင့် စက်အချို့၏ အသေးစိတ်များကို Android ၏ အများသုံး API မှ မရနိုင်ပါ။ ၎င်းတို့ကို အမှန်တကယ် တိုင်းတာချက်အဖြစ် မပြပါ။
+export_diagnostics	JSON အစီရင်ခံစာ မျှဝေရန်
+audio_mode_intro	သီချင်းကို မည်သို့ နားထောင်လိုကြောင်း ရွေးပါ။
+audio_mode_battery	ဘက်ထရီ ချွေတာ
+audio_mode_balanced	မျှတ
+audio_mode_hifi	ရုပ်ရှင်
+audio_mode_battery_info	ဘက်ထရီ ပိုကြာစေရန် အသံ effect များကို ပိတ်ပြီး အလုပ်လုပ်နေစဉ် CPU ဝန်ကို လျှော့ချသည်။
+audio_mode_balanced_info	သုံးစွဲမှု၊ တည်ငြိမ်မှုနှင့် အရည်အသွေး ကြား မျှတမှု။
+audio_mode_hifi_info	စက်က ခွင့်ပြုလျှင် အရည်အသွေးနှင့် အပြည့်အဝ အရှိန်မြှင့်ခြင်းကို ဦးစားပေးသည်။
+quick_action_activated	%1$s ဖွင့်ပြီးပါပြီ
+about_stone	Stone အကြောင်း
+feedback_title	အကြံပြုချက်နှင့် အကြံဥာဏ်များ
+feedback_report_bug	ချို့ယွင်းချက် တိုင်ကြားရန်
+feedback_suggest_feature	လုပ်ဆောင်ချက် အကြံပြုရန်
+feedback_send_opinion	ထင်မြင်ချက် ပို့ရန်
+feedback_category	အမျိုးအစား
+feedback_add_attachment	ဖန်သားပြင်ဓာတ်ပုံ ပူးတွဲရန်
+feedback_remove_attachment	ပူးတွဲဖိုင် ဖယ်ရှားရန်
+feedback_include_technical	ဗားရှင်း၊ Android နှင့် လက်ရှိမျက်နှာပြင် ထည့်ရန် (မဖြစ်မနေ မဟုတ်)
+feedback_review_before_share	ဘာမျှ အလိုအလျောက် မပို့ပါ။ ပို့မည့် အက်ပ်ကို သင်ကိုယ်တိုင် ရွေးပါ။
+feedback_share_title	Stone အစီရင်ခံစာ မျှဝေရန်
+feedback_subject	Stone အစီရင်ခံစာ
+feedback_no_share_app	အစီရင်ခံစာ မျှဝေရန် အက်ပ် မရှိပါ။
+feedback_type_line	အမျိုးအစား: %1$s
+feedback_category_line	ကဏ္ဍ: %1$s
+feedback_technical_header	ခွင့်ပြုထားသော နည်းပညာဒေတာ
+feedback_app_version	Stone ဗားရှင်း: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	မျက်နှာပြင်: %1$s
+feedback_shake_title	တိုင်ကြားရန် လှုပ်ပါ
+feedback_shake_hint	ဖုန်းကို ရည်ရွယ်ချက်ရှိရှိ လှုပ်သည့်အခါ ပုံစံကို ဖွင့်သည်။
+feedback_lyrics	သီချင်းစာသား
+feedback_ads	ကြော်ငြာများ
+feedback_missing_file	ဖိုင် မတွေ့ပါ
+feedback_unplayable	ဖိုင် မဖွင့်နိုင်ပါ
+feedback_stops	သီချင်း ရပ်သွားသည်
+feedback_slow	အက်ပ် နှေးသည်
+feedback_other	အခြား
+feedback_details	အသေးစိတ် *
+feedback_details_hint	သင့်ထင်မြင်ချက်၊ အကြံ သို့မဟုတ် ပြဿနာကို ဖော်ပြပါ…
+feedback_attachments	ဖန်သားပြင်ဓာတ်ပုံ သို့မဟုတ် ဗီဒီယို (မဖြစ်မနေ မဟုတ်)
+music_reminders	သီချင်း သတိပေးချက်များ
+version_label	ဗားရှင်း %1$s
+rate_stone	ကျွန်ုပ်တို့ကို အဆင့်သတ်မှတ်ပါ
+privacy_policy	ကိုယ်ရေးကိုယ်တာ မူဝါဒ
+terms_service	ဝန်ဆောင်မှု စည်းကမ်းချက်များ
+open_source_licenses	open source လိုင်စင်များ
+theme_dark	ဂရပ်ဖိုက်
+theme_gray	မီးခိုး
+theme_midnight	သန်းခေါင်
+theme_amoled	AMOLED အနက်
+theme_light	အလင်း
+play_with_others	အခြားအက်ပ်များနှင့် အတူ ဖွင့်ရန်
+play_with_others_hint	Stone အသံကို အခြားအက်ပ်များနှင့် ရောနှောခွင့်ပြုသည်။
+gapless	ကြားမပြတ် ဖွင့်ခြင်း
+gapless_hint	သီချင်းများကို ကြားတွင် တိတ်ဆိတ်မှုမရှိဘဲ ဆက်ပြီး ဖိုင်တစ်ခုစီ၏ အစနှင့် အဆုံးတွင် ရိုက်ကူးထားသော တိတ်ဆိတ်မှုကို ကျော်သည်။
+crossfade	ချောမွေ့သော ကူးပြောင်းမှု
+crossfade_hint	နောက်သီချင်း စသည့်အခါ သီချင်းတစ်ပုဒ်စီ၏ အဆုံးတွင် အသံကို လျှော့ချသည်။
+notify_new_files	ဖိုင်အသစ် အသိပေးချက်များ
+audio_output_intro	Android ယခု မည်သည့် အသံထွက်ပေါက်ကို သုံးနေကြောင်း ကြည့်ပါ။ အဆင့်မြင့် ရွေးချယ်မှုသည် စနစ်နှင့် ချိတ်ဆက်ထားသော စက်များပေါ် မူတည်သည်။
+audio_output_current	လက်ရှိ အသံထွက်ပေါက်
+audio_output_open_settings	စနစ် အသံဆက်တင်များ ဖွင့်ရန်
+restore_defaults	မူလအတိုင်း ပြန်ထားရန်
+playlist_cover_title	ပလေးလစ် မျက်နှာဖုံး
+playlist_cover_message	သင့်မျက်နှာဖုံးကို ရွေးပါ သို့မဟုတ် အလိုအလျောက် မျက်နှာဖုံး မိုဇိုက်သို့ ပြန်သွားပါ။
+choose_cover	မျက်နှာဖုံး ရွေးရန်
+restore_automatic_cover	အလိုအလျောက်ကို ပြန်ထားရန်
+playing	ဖွင့်နေသည်
+empty_playlist	ဗလာ ပလေးလစ်
+video_metadata_description	ဖော်ပြချက် သို့မဟုတ် မှတ်ချက်
+video_metadata_author	ရေးသူ သို့မဟုတ် ဖန်တီးသူ
+video_metadata_date	ရက်စွဲ
+video_metadata_genre	အမျိုးအစား
+video_metadata_frame	လက်ရှိ frame ကို သုံးရန်
+video_metadata_internal_status	.mmpt5 ဗီဒီယိုများတွင် ပြောင်းလဲမှုများကို ဖိုင်ကို ပြန်မရေးဘဲ Stone တွင် သိမ်းသည်။
+video_metadata_saved_native	မက်တာဒေတာကို ဖိုင်ထဲ ရေးပြီး Stone တွင် သိမ်းပြီးပါပြီ။
+video_metadata_saved_internal	မက်တာဒေတာကို Stone တွင် သိမ်းပြီးပါပြီ၊ မူရင်းဖိုင်ကို မပြောင်းပါ။
+video_metadata_native_failed	ဖိုင်ကို ပြောင်း၍ မရပါ။ ပြောင်းလဲမှုများကို Stone တွင် သိမ်းထားသည်။
+video_metadata_keywords	တဂ်များ (သော့ချက်စကားလုံးများ)
+video_metadata_keywords_hint	ဖျော်ဖြေပွဲ၊ တိုက်ရိုက်၊ 2024
+video_metadata_date_hint	2024 သို့မဟုတ် 2024-05-31
+video_metadata_remove_cover	ပုံသေး ဖယ်ရှားရန်
+video_metadata_image_failed	ပုံကို သိမ်း၍ မရပါ
+video_metadata_save_failed	မက်တာဒေတာကို သိမ်း၍ မရပါ
+device_scan	စက်တစ်ခုလုံး စကင်ဖတ်ရန်
+device_scan_subtitle	သင့် .mmpt2 နှင့် .mmpt5 ဖိုင်များကို Android အညွှန်းတွင် ရှာသည်။ မတွေ့လျှင် ၎င်းတို့၏ ဖိုင်တွဲကို ရွေးပါ။
+device_scan_hint	Stone သည် Android မီဒီယာအညွှန်းကို သုံးသည်: မြန်ပြီး ဖိုင်တစ်ခုချင်း မဖွင့်ပါ။ ကိုယ်တိုင်ရွေးထားသော ဖိုင်တွဲများလည်း အလုပ်လုပ်သည်။
+auto_rescan	အလိုအလျောက် စကင်ဖတ်ခြင်း
+auto_rescan_subtitle	Stone ကို ဖွင့်သည့်အခါ စာကြည့်တိုက်ကို အပ်ဒိတ်လုပ်သည် (အများဆုံး ၁၅ မိနစ်တစ်ကြိမ်)။
+device_scan_granted	ခွင့်ပြုပြီး: စက်တစ်ခုလုံး စကင်ဖတ်နေသည်။
+device_scan_missing	သီချင်းနှင့် ဗီဒီယိုအတွက် ခွင့်ပြုချက် မရှိပါ။
+device_scan_grant	ခွင့်ပြုရန်
+device_scan_open_settings	အက်ပ်ဆက်တင်များ ဖွင့်ရန်
+tags_saved_in_file	တဂ်များကို မူရင်းဖိုင်ထဲ သိမ်းပြီးပါပြီ။
+tags_format_unsupported	တဂ်များကို .mmpt2 ဖိုင်များတွင်သာ ပြင်နိုင်သည်။ ဤဖိုင်ကို အရင် ပြောင်းပါ။
+audio_mode_sleepy	အိပ်ရေး
+audio_mode_sleepy_info	အိပ်ရာပေါ်တွင် မနှောင့်ယှက်ဘဲ နားထောင်ရန်: အမြင့်ဆုံးအသံ 10 % တွင်ရှိပြီး အလွန်နိမ့်သော အဆင့်များကို ညင်သာစွာ ကြားရသည်။ ဘက်ထရီ ချွေတာသည်။
+audio_mode_sports	အားကစား
+audio_mode_sports_info	လှုပ်ရှားနေစဉ် အာရုံစိုက်: အရည်အသွေးကောင်းပြီး တည်ငြိမ်စွာ ဖွင့်သည်။ ဆူညံသံ ဖယ်ရှားခြင်းအတွက် အဆင်သင့်။
+anc_coming_soon	ဆူညံသံ ဖယ်ရှားခြင်းသည် ကြိုးပါနားကြပ်များနှင့် လာမည်။ ယခု မရရှိနိုင်သေးပါ။
+anc	ဆူညံသံ ဖယ်ရှားခြင်း (ANC)
+folder_count#other	ဖိုင်တွဲ %1$d ခု
+video_rotate	မျက်နှာပြင် လှည့်ရန်
+video_rewind_10	၁၀ စက္ကန့် နောက်ဆုတ်
+video_forward_10	၁၀ စက္ကန့် ရှေ့တိုး
+video_mute	အသံပိတ်ရန်
+play_mode	ဖွင့်ခြင်း မုဒ်
+information	အချက်အလက်
+video_scale_short_auto	အလိုအလျောက်
+video_scale_short_fit	မူရင်း
+video_scale_short_zoom	ဖြည့်
+video_scale_short_fill	ဆန့်
+repeat_off	ထပ်ဖွင့်ခြင်း ပိတ်
+hold_speed_banner	ဖွင့်နှုန်း
+selection_add_to	သို့ ထည့်ရန်…
+selection_play_next	နောက်တစ်ပုဒ်အဖြစ် ဖွင့်ရန်
+selection_no_playlists	ပလေးလစ် မရှိသေးပါ။ ပလေးလစ် တက်ဘ်တွင် တစ်ခု ဖန်တီးပါ။
+close	ပိတ်ရန်
+tags_edit_title	တဂ် ပြင်ရန်
+video_edit_title	ဗီဒီယို ဒေတာ ပြင်ရန်
+tags_suggestion	အကြံပြုထားသော သီချင်းဒေတာ
+tags_suggestion_name	အမည်: %1$s
+tags_suggestion_artist	အနုပညာရှင်: %1$s
+tags_replace	အစားထိုးရန်
+tags_name	အမည်
+tags_artist_hint	အနုပညာရှင် အမည် ရိုက်ပါ
+tags_change	ပြောင်းရန်
+tags_path	ဖိုင် လမ်းကြောင်း
+tags_duration	ကြာချိန်
+tags_size	အရွယ်အစား
+video_more_details	နောက်ထပ် အသေးစိတ်
+color_gold	ရွှေ
+color_blue	အပြာ
+color_white	အဖြူ
+color_coffee	ကော်ဖီ
+color_green	အစိမ်း
+color_red	အနီ
+color_purple	ခရမ်း
+color_pink	ပန်းရောင်
+color_soft	မီးခိုးနု
+color_accent	အလေးပေးအရောင်ကဲ့သို့
+theme_coffee	ကော်ဖီ
+theme_golden	ရွှေရင့်
+custom_intro	Stone ၏ အရောင်၊ အရွယ်အစား၊ ပုံနှင့် အမည်ကို ပြောင်းပါ။ ပြောင်းလဲမှုများကို ချက်ချင်း မြင်ရသည်။
+custom_accent	အလေးပေးအရောင် (မျဉ်းများ၊ ရွေးချယ်မှုနှင့် အလုပ်လုပ်နေသော အိုင်ကွန်များ)
+custom_text_color	စာသား အရောင်
+custom_icon_color	အိုင်ကွန် အရောင်
+custom_font_size	စာလုံး အရွယ်
+custom_icon_size	အိုင်ကွန် အရွယ်
+custom_background	နောက်ခံပုံ
+custom_avatar	သင့်ဓာတ်ပုံ (Stone တွင်သာ)
+custom_pick_image	ဓာတ်ပုံပြခန်းမှ ရွေးရန်
+custom_remove_image	ဖယ်ရှားရန်
+custom_app_name	အက်ပ် အမည်
+custom_app_name_hint	Stone နှင့် ဖြတ်လမ်းတွင် မြင်ရသည်။
+custom_shortcut	ဤအမည်နှင့် ပုံဖြင့် ဖြတ်လမ်း ဖန်တီးရန်
+custom_shortcut_hint	Android သည် အက်ပ်စာရင်းတွင် အက်ပ်ကို ၎င်း၏ အိုင်ကွန် သို့မဟုတ် အမည် ပြောင်းခွင့် မပြုပါ၊ ဖြတ်လမ်းသည် ပင်မမျက်နှာပြင်တွင် သင်ရွေးသော ပုံနှင့် အမည်ဖြင့် ပေါ်မည်။
+custom_shortcut_unsupported	သင့် launcher သည် ပင်ထိုးထားသော ဖြတ်လမ်းများကို မပံ့ပိုးပါ။
+custom_reset	စိတ်ကြိုက်ပြင်ဆင်မှု ပြန်စရန်
+audio_mode_custom	စိတ်ကြိုက်
+audio_mode_custom_info	သင့် အမြင့်ဆုံးအသံနှင့် အသံမြှင့်မှု (ဆက်တင်များ › အသံအဆင့်များ)။
+audio_levels_title	အသံအဆင့်များ
+audio_levels_intro	မုဒ်တစ်ခုစီ၏ အမြင့်ဆုံးအသံနှင့် အသံမြှင့်မှုကို ချိန်ညှိပါ။ အသံမြှင့်မှုသည် Android အသံအပေါ်တွင် အသံကို လျှော့ သို့မဟုတ် မြှင့်သည်။
+audio_levels_battery	ဘက်ထရီ ချွေတာ မုဒ်သည် Android ၏ 100 % ကို effect မပါဘဲ အမြဲ သုံးသည်။
+audio_levels_reset	အဆင့်များ ပြန်ထားရန်
+layout_compact_action	ကျစ်လျစ်သော စာရင်းဖြင့် ပြရန်
+theme_ocean	သမုဒ္ဒရာ
+theme_forest	သစ်တော
+theme_wine	ဝိုင်
+theme_violet	ခရမ်းသီး
+theme_slate	ကျောက်သင်ပုန်း
+api_copied	ကူးယူပြီးပါပြီ
+api_confirm_title	ကိုယ်စားလှယ်တစ်ခုက ပြောင်းလဲလိုသည်
+api_confirm_allow	ခွင့်ပြုရန်
+api_confirm_deny	ငြင်းရန်
+color_orange	လိမ္မော်
+color_teal	စိမ်းပြာ
+color_custom	ကျွန်ုပ်၏
+custom_hue	အရောင်သွေး
+custom_saturation	ရင့်ရော်မှု
+custom_brightness	တောက်ပမှု
+custom_color_hint	ဆလိုက်ဒါများကို ရွှေ့ပါ သို့မဟုတ် #3FA7FF ကဲ့သို့ အရောင်ကို ရိုက်ပါ။
+custom_launcher_icon	သင်္ကေတနှင့် ပင်မမျက်နှာပြင် အိုင်ကွန်
+custom_launcher_icon_hint	ရွေးထားသော သင်္ကေတသည် Stone တွင်နှင့် ပင်မမျက်နှာပြင် အိုင်ကွန်အဖြစ် ပေါ်မည်။ launcher အချို့ အပ်ဒိတ်ရန် စက္ကန့်အနည်းငယ် ကြာသည်။
+sleep_timer_remaining	%1$s ကျန် · %2$s အထိ
+sleep_add_minutes	+%1$d မိနစ်
+sleep_fade_out	အဆုံးတွင် ဖြည်းဖြည်း လျှော့ရန်
+sleep_fade_out_hint	နောက်ဆုံးမိနစ်တွင် အသံ ဖြည်းဖြည်း မှိန်သွားသည်။
+sleep_end_of_track	ဤသီချင်း၏ အဆုံးတွင်
+crossfade_seconds	%1$d စက္ကန့်
+mascot_penguin	ပင်ဂွင်း
+mascot_panda	ပန်ဒါ
+mascot_koala	ကိုအာလာ
+mascot_otter	ဖျံ
+feedback_header_hint	သင့်အကြံပြုချက်၊ အကြံဥာဏ် သို့မဟုတ် ပြဿနာကို ပြောပြပြီး အက်ပ်ကို ပိုကောင်းအောင် ကူညီပါ။
+feedback_send_report	အစီရင်ခံစာ ပို့ရန်
+feedback_send_suggestion	အကြံပြုချက် ပို့ရန်
+onboarding_choose_language	သင့်ဘာသာစကား ရွေးပါ
+onboarding_start	စတင်ရန်
+onboarding_permission_title	သင့်သီချင်းနှင့် ဗီဒီယိုများ ဖွင့်ရန်
+onboarding_permission_hint	ဤဖုန်းရှိ သင့်သီချင်းနှင့် ဗီဒီယိုများကို Stone ဝင်ကြည့်ခွင့်ပေးပါ။ ခွင့်ပြုသည်နှင့် ရှာဖွေမှု စတင်ပြီး ဝင်လာသည့်အခါ အားလုံး အဆင်သင့် ဖြစ်နေမည်။
+lyrics_auto_title	အလိုအလျောက် ရှာရန်
+lyrics_auto_searching	lrclib.net တွင် ရှာနေသည်…
+lyrics_auto_none	ဤသီချင်းကို မတွေ့ပါ။ ဝဘ်တွင် စမ်းပါ။
+lyrics_auto_offline	lrclib.net နှင့် ချိတ်ဆက်မှု မရှိပါ။ ဝဘ်တွင် စမ်းပါ။
+lyrics_auto_web	ဝဘ်တွင် ရှာရန်
+lyrics_auto_synced	ချိန်ကိုက်ထားသော
+lyrics_auto_plain	စာသား
+lyrics_auto_match	ကိုက်ညီမှု: %1$d %%
+lyrics_browser_select_hint	ကူးယူရန် နှိပ်ပါ: Stone က စာသားကို ရှာပြီး တည်းဖြတ်ကိရိယာသို့ ယူလာမည်။ မတွေ့လျှင် စာမျက်နှာတွင် ရွေးပါ။
+custom_background_wallpaper	နောက်ခံ
+custom_background_focus	အာရုံစူးစိုက်
+custom_background_opacity	အလင်းပိတ်မှု: %1$d %%
+custom_background_hint	အလင်းပိတ်မှု ပိုများလျှင် ပုံကို ပိုမြင်ရသော်လည်း စာသား ဖတ်ရခက်သည်။ အာရုံစူးစိုက်မှုသည် အလယ်ကို လင်းစေပြီး အစွန်းများကို မှောင်စေသည်။
+lyrics_browser_failed	စာမျက်နှာ မပွင့်ပါ။ ချိတ်ဆက်မှုကို စစ်ပါ သို့မဟုတ် အပေါ်တွင် အခြားရင်းမြစ် ရွေးပါ။
+new_files_split	သီချင်း: %1$d · ဗီဒီယို: %2$d
+notify_new_files_hint	စကင်ဖတ်ရာတွင် သီချင်း သို့မဟုတ် ဗီဒီယို အသစ်တွေ့သည့်အခါ အသိပေးသည်။
+new_files_title#other	Stone တွင် ဖိုင်အသစ် %1$d ခု
+play_mode_all	အားလုံး ထပ်ဖွင့်
+play_mode_one	သီချင်းတစ်ပုဒ် ထပ်ဖွင့်
+play_mode_shuffle	အားလုံး ရောမွှေဖွင့်
+playlist_no_songs_yet	သီချင်း မရှိသေးပါ
+artwork_shape	မျက်နှာဖုံး ပုံသဏ္ဌာန်
+artwork_round	အဝိုင်း
+artwork_square	စတုရန်း
+artwork_fullscreen	မျက်နှာပြင်အပြည့်
+artwork_fullscreen_hint	မျက်နှာဖုံးသည် ထိန်းချုပ်မှုများနောက်တွင် ဖွင့်စက်တစ်ခုလုံးကို ဖြည့်သည်
+genres	အမျိုးအစားများ
+genre_unknown	အမျိုးအစား မရှိ
+genre_count#other	အမျိုးအစား %1$d ခု
+custom_font_style	စာလုံးပုံစံ
+custom_font_roman	ပုံမှန်
+custom_font_italic	စာလုံးစောင်း
+widget_idle	Stone ဖွင့်ရန် နှိပ်ပါ
+widget_description	ပင်မမျက်နှာပြင်မှ သင့်သီချင်းကို ထိန်းချုပ်ပါ
+recommendations_title	သင့်အတွက် အကြံပြုချက်များ
+recommendations_empty	အကြံပြုချက်များ ရရန် သီချင်း ထပ်ထည့်ပါ။
+lyrics_follow	သီချင်းနှင့်အတူ လိုက်ရန်
+lyrics_file_saved	စာသားကို ဖိုင်ထဲတွင်လည်း သိမ်းပြီးပါပြီ: သီချင်းကို ပို့သည့်အခါ အတူပါသွားမည်။
+lyrics_file_failed	စာသားကို Stone တွင် သိမ်းပြီးသော်လည်း ဖိုင်ထဲ မသိမ်းရပါ: %1$s
+lyrics_file_unsupported	စာသားကို Stone တွင် သိမ်းပြီးပါပြီ။ .mmpt2 ဖိုင်များသာ စာသားကို အတွင်း၌ သိမ်းနိုင်သည်။
+settings_section_audio	အသံ
+settings_section_video	ဗီဒီယို
+settings_section_notifications	အသိပေးချက်များ
+personalization_title	အပြင်အဆင်နှင့် စိတ်ကြိုက်ပြင်ဆင်ခြင်း
+notify_songs	သီချင်းအသစ်များ
+notify_videos	ဗီဒီယိုအသစ်များ
+notify_when	မည်သည့်အချိန် အသိပေးမည်
+notify_instant	ချက်ချင်း
+notify_scheduled	အချိန်ဇယားဆွဲထားသော နေ့စဉ်အနှစ်ချုပ်တွင်
+notify_time	အနှစ်ချုပ် အချိန်
+reminder_time	သတိပေးချိန်
+music_reminders_hint	သင်ရွေးထားသော အချိန်တွင် သီချင်းနားထောင်ရန် နေ့စဉ် ဖိတ်ခေါ်ချက်။
+reminder_title	သင့်သီချင်းအတွက် အချိန်ရောက်ပြီ
+reminder_text	Stone ဖွင့်ပြီး ဆက်နားထောင်ရန် နှိပ်ပါ။
+notify_inexact	ဘက်ထရီ ချွေတာရန် Android သည် အချိန်ဇယားဆွဲထားသော အသိပေးချက်များကို မိနစ်အနည်းငယ် စော သို့မဟုတ် နောက်ကျ၍ ပြနိုင်သည်။
+settings_output_and_alerts	အသံထွက်ပေါက်
+audio_levels_pick	မုဒ်တစ်ခု ရွေးပြီး အသံကို ချိန်ညှိပါ။
+audio_levels_sleepy_hint	ညင်သာသော အသံ
+audio_levels_balanced_hint	နေ့စဉ်
+audio_levels_hifi_hint	စွမ်းအား ပိုများ
+audio_levels_custom_hint	သင့်နည်းဖြင့်
+audio_levels_active	အလုပ်လုပ်နေသည်
+audio_levels_independent	ဤမုဒ်အတွက် သီးခြား ဆက်တင်များ
+audio_levels_max	အမြင့်ဆုံး အသံ
+audio_levels_gain	အသံမြှင့်မှု
+audio_levels_saved	ပြောင်းလဲမှုများကို ဤမုဒ်တွင်သာ သိမ်းသည်။
+tags_auto_title	အလိုအလျောက် ဖြည့်ရန်
+tags_auto_searching	သီချင်းကို ရှာနေသည်…
+tags_auto_none	ဤသီချင်းကို မတွေ့ပါ။
+tags_auto_offline	ကတ်တလောက်နှင့် ချိတ်ဆက်မှု မရှိပါ။ အင်တာနက်ကို စစ်ပါ။
+video_unlock	သော့ဖွင့်ရန်
+video_lock	မျက်နှာပြင် သော့ခတ်ရန်
+video_size	အရွယ်အစား
+video_background_play	နောက်ခံတွင် ဖွင့်ရန်
+video_night_mode	ညမုဒ်
+video_brightness	တောက်ပမှု
+video_volume	အသံ
+video_properties	ဂုဏ်သတ္တိများ
+video_duration	ကြာချိန်
+video_resolution	ရုပ်ထွက်
+video_file_size	ဖိုင် အရွယ်အစား
+video_modified	ပြင်ဆင်ခဲ့သည့်ရက်
+crash_last_title	နောက်ဆုံး မမျှော်လင့်ဘဲ ပိတ်သွားမှု
+crash_last_hint	ကျွန်ုပ်တို့ ပြင်နိုင်ရန် ကူးယူ သို့မဟုတ် မျှဝေပါ။ ဤဖုန်းတွင်သာ သိမ်းထားသည်။
+crash_copy	ကူးယူရန်
+hub_link_permission	Gateway Hub နှင့် ချိတ်ဆက်မှု
+act_permission	မိသားစုအက်ပ်များကြား အမိန့်များ
+quick_tools	အမြန်ကိရိယာများ
+mode_on	ဖွင့်
+mode_off	ပိတ်
+look_tab_appearance	အသွင်အပြင်
+look_tab_player	ဖွင့်စက်
+look_tab_identity	ကိုယ်ပိုင်လက္ခဏာ
+artwork_spin	ဖွင့်နေစဉ် လှည့်ရန်
+look_preview	အစမ်းကြည့်
+look_preview_song	နမူနာ သီချင်း
+genre_sort_name	အမည် (A–Z)
+genre_sort_name_reverse	အမည် (Z–A)
+genre_sort_most	သီချင်းအများဆုံး အရင်
+genre_sort_least	သီချင်းအနည်းဆုံး အရင်
+hub_ipc_title	Gateway Hub နှင့် IPC ချိတ်ဆက်မှု
+hub_ipc_intro	Stone သည် port မဖွင့်ပါ၊ အများသုံးလိပ်စာလည်း မရှိပါ: ၎င်း၏ ကိရိယာများကို Android ၏ native IPC မှတစ်ဆင့် Arka (Gateway Hub) သာ သုံးနိုင်သည်။ အသံ၊ ချတ် သို့မဟုတ် သင့်ပြင်ပ တံတားဖြင့် ဘာသုံးမည်ကို Arka က ဆုံးဖြတ်သည်။
+hub_ipc_on	Arka သည် Stone ၏ ကိရိယာများကို သုံးနိုင်သည်
+hub_ipc_off	Stone အပြင်ဘက်မှ မည်သူမျှ ၎င်း၏ ကိရိယာများကို မသုံးနိုင်ပါ
+hub_ipc_secure	လက်မှတ် စစ်ဆေးပြီး · အတည်ပြုထားသော IPC ချန်နယ်
+hub_ipc_secure_hint	သင့်လက်မှတ်ပါသော တရားဝင် Arka package သာ။ တောင်းဆိုမှုတိုင်းတွင် လက်မှတ်ပါသည် (ဆက်ရှင်တစ်ခုစီ HMAC-SHA256)။ ဖွင့်ထားသော port: 0။
+hub_ipc_go	Hub သို့ သွားရန်
+hub_ipc_activity	မကြာသေးမီ လုပ်ဆောင်ချက်
+hub_ipc_none	Arka သည် ဘာမျှ မခေါ်ရသေးပါ။
+hub_ipc_denied	ငြင်းပယ်ထားသည်
+hub_ipc_no_arka	Stone ကို ချိတ်ဆက်ရန် Arka (Gateway Hub) ကို ထည့်သွင်းပါ။
+hub_ipc_status_on	IPC ဖြင့် ချိတ်ဆက်ထားသည်
+hub_ipc_status_off	ပိတ်
+motor_folder	ဦးတည်ရာ ဖိုင်တွဲ
+conv_menu	ပြောင်းလဲကိရိယာ
+conv_hint	သီချင်းကို .mmpt2 နှင့် ဗီဒီယိုကို .mmpt5 သို့ — Stone ၏ ကိုယ်ပိုင်ဖော်မတ်များ — ပြောင်းပါ: ၎င်းတို့ကိုသာ ဖွင့်နိုင်သည်။ မူရင်းနှင့် ဦးတည်ရာ ဖိုင်တွဲများကို ရွေးပါ၊ မူရင်းဖိုင်များ မပြောင်းပါ။
+conv_formats	MP3, M4A, AAC, FLAC, OGG, WAV (.mmpt2 သို့) နှင့် MP4, MOV, M4V, 3GP ဗီဒီယိုများ (.mmpt5 သို့၊ ကိုယ်ပိုင် ဗီဒီယိုကုဒ်ဖြင့်၊ ဗီဒီယိုတစ်ခုလျှင် မိနစ်အနည်းငယ်) ကို လက်ခံသည်။
+conv_source	မူရင်း ဖိုင်တွဲ
+conv_destination	ဦးတည်ရာ ဖိုင်တွဲ
+conv_no_folder	မရွေးရသေးပါ
+conv_pick	ဖိုင်တွဲ ရွေးရန်
+conv_change	ပြောင်းရန်
+conv_start	ပြောင်းခြင်း စတင်ရန်
+conv_stop	ရပ်ရန်
+conv_slow	ဖြည်းဖြည်း ပြောင်းရန်
+conv_slow_hint	တစ်ကြိမ်လျှင် သီချင်းတစ်ပုဒ်၊ အနားယူချိန်ပါ: ဖုန်း မပူဘဲ အခြားအက်ပ်များ ချောမွေ့စွာ အလုပ်လုပ်သည်။ ပိုကြာသည်။
+conv_same_folder	မူရင်းနှင့် ဦးတည်ရာသည် ဖိုင်တွဲတစ်ခုတည်း မဖြစ်ရပါ။
+conv_progress	%2$d ခုအနက် %1$d ကို ပြောင်းနေသည်: %3$s
+conv_done	ပြီးပါပြီ: %1$d ခု ပြောင်းပြီး၊ %2$d ခု ရှိပြီးသား၊ %3$d ခု အမှား။
+conv_completed#other	ယခင်က ပြောင်းထားသော သီချင်း %1$d ပုဒ်သည် မူရင်း မျက်နှာဖုံးနှင့် တဂ်များကို ရရှိပြီးပါပြီ။
+conv_stopped	ရပ်ထားသည်: %1$d ခု ပြောင်းပြီး၊ %2$d ခု ရှိပြီးသား၊ %3$d ခု အမှား။ ကျန်တာကို ဆက်လုပ်နိုင်သည်။
+conv_empty	မူရင်းဖိုင်တွဲတွင် ပံ့ပိုးသော ဖော်မတ်ဖြင့် အသံ သို့မဟုတ် ဗီဒီယို မရှိပါ။
+conv_no_engine	Stone အင်ဂျင်သည် ဤဖုန်းတွင် မရရှိနိုင်ပါ။
+conv_no_access	Stone သည် မူရင်းဖိုင်တွဲကို ဖတ်၍ သို့မဟုတ် ဦးတည်ရာဖိုင်တွဲတွင် ရေး၍ မရပါ။
+new_music_channel	ပြောင်းရန် သီချင်းအသစ်
+new_music_text	.mmpt2 / .mmpt5 သို့ ပြောင်းမလား။ ဤသီချင်းကိုသာ ပြောင်းမည်၊ ဖိုင်တွဲတစ်ခုလုံးကို မဟုတ်ပါ။
+new_music_convert	ပြောင်းရန်
+new_music_busy	ပြောင်းလဲကိရိယာ အလုပ်လုပ်နေပြီ။ ဆက်တင်များ › ပြောင်းလဲကိရိယာ ကို ကြည့်ပါ။
+new_music_title#other	မပြောင်းရသေးသော သီချင်းအသစ် %1$d ပုဒ်
+new_music_converting#other	ဖိုင်အသစ် %1$d ခုကို ပြောင်းနေသည်…
+color_palette	အရောင်ဇယား
+sort_language	ဘာသာစကား
+tags_language_hint	ဥပမာ: mya, eng, မြန်မာ
+playlist_edit	ပြင်ရန်
+playlist_change_image	ပုံ ပြောင်းရန်
+add_songs	သီချင်း ထည့်ရန်
+add_action	ထည့်ရန်
+delete_playlist	ပလေးလစ် ဖျက်ရန်
+delete_playlist_message	ပလေးလစ်ကို ဖျက်မည်၊ သီချင်းများသည် သင့်စာကြည့်တိုက်တွင် ကျန်ရှိမည်။
+sort_added	ထည့်သည့် အစီအစဉ်အတိုင်း
+rename	အမည်ပြောင်းရန်
+playlist_remove_selected	ဖယ်ရှားရန် (%1$d)
+state_error_title	တစ်ခုခု မှားသွားသည်
+state_error_message	မပြီးမြောက်နိုင်ပါ။ နောက်သို့ ပြန်သွားနိုင်သည် သို့မဟုတ် ထပ်စမ်းနိုင်သည်။
+state_retry	ထပ်စမ်းရန်
+state_back	နောက်သို့
+state_offline	ချိတ်ဆက်မှု မရှိပါ။ အင်တာနက်လိုသည့်အရာများကို ချိတ်ဆက်မှု ပြန်ရလျှင် လုပ်ပါမည်။
+state_loading	ဖွင့်နေသည်
+state_songs_message	သီချင်းသိမ်းထားသော ဖိုင်တွဲကို ရွေးပါ၊ Stone က ဤနေရာတွင် ပြပါမည်။
+state_songs_action	သီချင်းဖိုင်တွဲ ရွေးရန်
+state_videos_message	ဗီဒီယိုသိမ်းထားသော ဖိုင်တွဲကို ရွေးပါ၊ ၎င်းတို့ ဤနေရာတွင် ပေါ်လာပါမည်။
+state_videos_action	ဗီဒီယိုဖိုင်တွဲ ရွေးရန်
+state_search_message	အခြားစကားလုံးများဖြင့် စမ်းပါ သို့မဟုတ် ရှာဖွေမှုကို ဖျက်ပါ။
+state_smart_empty_title	ဤနေရာတွင် သီချင်း မရှိသေးပါ
+state_favorites_message	သီချင်း၏ နှလုံးပုံကို နှိပ်ပါ၊ ဤနေရာတွင် ပေါ်လာပါမည်။
+state_recent_message	သင်နားထောင်သော သီချင်းများ ဤနေရာတွင် ပေါ်လာပါမည်။
+state_most_message	သီချင်းနားထောင်ပါ၊ အများဆုံးဖွင့်သည့်အရာကို ဤနေရာတွင် မြင်ရပါမည်။
+state_lyrics_message	သီချင်းစာသား သိမ်းထားသော သီချင်းများ ဤနေရာတွင် ပေါ်လာပါမည်။
+state_picker_empty_title	ထည့်ရန် သီချင်း မကျန်တော့ပါ
+state_picker_empty_message	သင့်သီချင်းအားလုံး ဤပလေးလစ်တွင် ရှိပြီးဖြစ်သည်။
+state_playlist_name_required	ပလေးလစ်အတွက် အမည်ရေးပါ။
+state_video_date_invalid	တကယ်ရှိသော ရက်စွဲဖြင့် 2024၊ 2024-05 သို့မဟုတ် 2024-05-31 ကို သုံးပါ။
+state_hex_invalid	#RRGGBB ပုံစံကို သုံးပါ၊ ဥပမာ #C5A65C။
+state_cover_download_failed	မျက်နှာဖုံးကို ဒေါင်းလုဒ် မလုပ်နိုင်ပါ။ အင်တာနက်ကို စစ်ပါ သို့မဟုတ် သင့်ဓာတ်ပုံပြခန်းမှ တစ်ခု ရွေးပါ။

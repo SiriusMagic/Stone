@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Щось пішло не так</string>
+    <string name="state_error_message">Не вдалося завершити. Можна повернутися або спробувати ще раз.</string>
+    <string name="state_retry">Спробувати ще раз</string>
+    <string name="state_back">Назад</string>
+    <string name="state_offline">Немає з\'єднання. Те, що потребує інтернету, виконається, коли зв\'язок з\'явиться.</string>
+    <string name="state_loading">Завантаження</string>
+    <string name="state_songs_message">Виберіть папку, де зберігаєте музику, і Stone покаже її тут.</string>
+    <string name="state_songs_action">Вибрати папку з музикою</string>
+    <string name="state_videos_message">Виберіть папку, де зберігаєте відео, і вони з\'являться тут.</string>
+    <string name="state_videos_action">Вибрати папку з відео</string>
+    <string name="state_search_message">Спробуйте інші слова або очистьте пошук.</string>
+    <string name="state_smart_empty_title">Тут поки немає пісень</string>
+    <string name="state_favorites_message">Торкніться серця біля пісні, і вона з\'явиться тут.</string>
+    <string name="state_recent_message">Тут з\'являтимуться пісні, які ви слухаєте.</string>
+    <string name="state_most_message">Слухайте музику, і тут ви побачите, що звучить найчастіше.</string>
+    <string name="state_lyrics_message">Тут з\'являтимуться пісні зі збереженим текстом.</string>
+    <string name="state_picker_empty_title">Більше немає пісень для додавання</string>
+    <string name="state_picker_empty_message">Усі ваші пісні вже є в цьому плейлисті.</string>
+    <string name="state_playlist_name_required">Введіть назву плейлиста.</string>
+    <string name="state_video_date_invalid">Використовуйте РРРР, РРРР-ММ або РРРР-ММ-ДД з датою, що існує.</string>
+    <string name="state_hex_invalid">Використовуйте формат #RRGGBB, наприклад #C5A65C.</string>
+    <string name="state_cover_download_failed">Не вдалося завантажити обкладинку. Перевірте інтернет або виберіть обкладинку з галереї.</string>
+</resources>

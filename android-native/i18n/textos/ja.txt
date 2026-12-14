@@ -1,0 +1,608 @@
+home	ホーム
+choose_song_to_play	再生する曲を選んでください
+open_player	プレーヤーを開く
+open_video	動画を開く
+playback_channel	再生
+choose_folder	フォルダを追加
+search	曲、アーティスト、アルバムを検索…
+songs	曲
+folders	フォルダ
+artists	アーティスト
+albums	アルバム
+no_results	曲が見つかりません。
+scan_failed	ライブラリを更新できませんでした。以前のライブラリはそのままです。しばらくしてからもう一度お試しください。
+scan_folder_unreadable	%1$s を読み込めませんでした。ここをタップしてもう一度選択してください。ライブラリの残りは最新です。
+playback_failed	この曲を再生できませんでした。ファイルとフォルダの権限を確認してください。
+playback_connect_failed	プレーヤーに接続できませんでした。Stone をもう一度開いてください。
+play	再生
+pause	一時停止
+next	次へ
+previous	前へ
+back	戻る
+shuffle	シャッフル
+repeat	リピート
+volume	音量
+queue	次に再生
+now_playing	再生中
+seek	再生位置
+search_toggle	検索
+clear_search	検索をクリア
+no_songs	まだ曲がありません
+videos	動画
+video_count#other	動画 %1$d 本
+audio_only	音声のみ
+video_folders	動画フォルダ
+video_layout_grid	グリッド表示に切り替え
+video_layout_list	リスト表示に切り替え
+playlists	プレイリスト
+sort	並べ替え
+settings	設定
+sort_title	タイトル (A-Z)
+sort_duration	再生時間
+sort_size	サイズ
+sort_most_played	よく聴く順
+sort_lyrics	歌詞
+ascending	昇順
+descending	降順
+song_count#other	%1$d 曲
+tap_to_play	タップして再生
+player_now	再生中
+close_player	プレーヤーを閉じる
+favorite	お気に入り
+more_options	その他のオプション
+equalizer	イコライザー
+analyze_audio	音声を分析
+compare_original	元の音と比較
+lyrics	歌詞
+lyrics_badge	歌詞
+lyrics_add	歌詞を追加
+lyrics_edit	歌詞を編集
+lyrics_paste	貼り付け
+save	保存
+lyrics_placeholder	歌詞または LRC の内容を貼り付け…
+no_lyrics	歌詞なし
+search_lyrics	歌詞を検索
+lyrics_browser_title	歌詞を検索
+lyrics_browser_copy	コピー
+lyrics_select_to_copy	先に歌詞のテキストを選択してください。
+go_to_current_song	再生中の曲へ移動
+clear_queue	キューをクリア
+clear_queue_title	再生キューをクリア
+clear_queue_message	現在の再生キューをクリアしますか？
+hold_to_reorder	長押しで並べ替え
+repeat_one	1 曲リピート
+repeat_all	全曲リピート
+tag_editor	タグエディタ
+cover	カバー
+add_to_playlist	プレイリストに追加
+share	共有
+speed	速度
+set_ringtone	着信音に設定
+sleep_timer	スリープタイマー
+sleep_timer_active	タイマー作動中
+delete	削除
+manage	管理
+delete_album	アルバムを削除
+select_all	すべて選択
+selected_count#other	%1$d 件選択中
+delete_selected_message#other	選択した %1$d 曲を削除しますか？
+video_scale	表示サイズを調整
+default_value	デフォルト
+off	オフにする
+minutes_later#other	%1$d 分後
+finish_current_track	最後の曲を最後まで再生
+custom_sleep_time	時間を指定
+hours	時間
+minutes_short	分
+set_sleep_timer	タイマーを設定
+custom	カスタム
+set_custom	設定
+artist	アーティスト
+album	アルバム
+genre	ジャンル
+ringtone_start	切り取り開始：%1$s
+ringtone_ready	着信音を設定しました
+ringtone_failed	着信音を設定できませんでした
+allow_and_continue	許可して続ける
+delete_song_title	曲を削除しますか？
+delete_song_message	この曲は「最近削除した項目」に移動します。実際のファイルはまだ削除されません。
+cancel	キャンセル
+eq_normal	ノーマル
+eq_bass	低音ブースト
+eq_voice	ボーカルブースト
+eq_treble	高音ブースト
+eq_pop	ポップ
+eq_custom	カスタム
+eq_by_genre	ジャンル別
+eq_by_genre_hint	曲が変わると、そのジャンル（エレクトロニック、ロック、ラテン…）の設定が適用されます。ジャンルがない場合はあなたの設定を使います。
+eq_hiphop	ヒップホップ
+eq_rock	ロック
+eq_electronic	エレクトロニック
+eq_heavy_metal	ヘビーメタル
+eq_folk	フォーク
+eq_dance	ダンス
+eq_jazz	ジャズ
+eq_classical	クラシック
+eq_latin	ラテン
+favorite_songs	お気に入りの曲
+recently_played	最近再生した曲
+most_played	よく再生する曲
+with_lyrics	歌詞あり
+new_playlist	新しいプレイリスト
+playlist_name	プレイリスト名
+create	作成
+add_to_playlist_title	プレイリストに追加
+no_playlists	まずプレイリストを作成してください
+recently_deleted	最近削除した項目
+restore	復元
+recently_deleted_hint	復元するか、デバイスから完全に削除します。
+trash_empty	ゴミ箱は空です。
+empty_trash	空にする
+delete_forever	完全に削除
+delete_forever_title	完全に削除しますか？
+delete_forever_message#other	%1$d 曲のファイルがデバイスから削除されます。この操作は元に戻せません。
+delete_forever_failed#other	%1$d 件のファイルを削除できませんでした。フォルダの権限を確認してください。
+video_media	動画
+no_videos	まだ動画がありません
+choose_video_folder	動画フォルダを選択
+hardware_acceleration	ハードウェアアクセラレーション
+hardware_acceleration_intro	利用できるかどうかは、デバイス、音声出力、フォーマットによって異なります。
+accel_automatic	自動
+accel_disabled	オフ
+accel_decoding	デコードの高速化
+accel_full	フルアクセラレーション
+accel_adaptive	ウルトラ省電力
+accel_automatic_info	Android が互換性のある方法を選びます。
+accel_disabled_info	追加の高速化を要求しません。
+accel_decoding_info	利用できる場合はハードウェアデコードを優先します。
+accel_full_info	ハードウェアが対応していればオーディオオフロードを優先します。
+accel_adaptive_info	常時の処理を最小限にします。音声出力が許せば CPU を解放し、安全な代替手段を残します。
+hardware_acceleration_note	デコードの高速化とオーディオオフロードは別のものです。Android は代替として通常の方法を使うことがあります。
+settings_theme	テーマ
+immersive_screen	没入型画面
+immersive_screen_hint	アプリ全体でシステムバーを隠します：ホーム、ライブラリ、プレーヤー、動画、プレイリスト、設定。Android ではジェスチャーで一時的に表示できます。
+settings_language	言語
+settings_playback	再生設定
+video_settings	動画
+video_settings_hint	横向きの動画は没入モードで開き、歪まずに画面いっぱいに表示されます。表示範囲はプレーヤーの操作ボタンで変更できます。
+video_controls	動画の操作ボタン
+video_controls_hint	プレビューの下と動画プレーヤーに表示するアイコンを選んで並べ替えます。
+video_preview_empty	動画のプレビュー
+video_preview_empty_hint	動画を選んで始めましょう。Stone は最後に再生した動画をここに残します。
+move_up	上へ移動
+move_down	下へ移動
+video_scale_auto	自動（横向きは ZOOM、縦向きは FIT）
+video_scale_fit	フィット（FIT、切り取りなし）
+video_scale_zoom	全面表示（ZOOM、比率を維持）
+video_scale_fill	引き伸ばし（FILL、歪むことがあります）
+video_scale_toggle	表示範囲を変更
+settings_search_hint	設定を検索…
+settings_no_results	この検索に一致する設定はありません。
+settings_section_library	ライブラリ
+settings_section_system	システム
+settings_section_appearance	カスタマイズ
+settings_section_about	ヘルプと Stone について
+playback_section_mode	モードと音質
+playback_section_behavior	動作
+audio_mode	再生モード
+system_diagnostics	高度なシステム診断
+system_diagnostics_hint	必要なときに Stone の状態、メモリ、CPU、音声、バッテリー、温度を確認します。
+diagnostics_system_status	システムの状態
+diagnostics_device	デバイス
+diagnostics_device_model	モデル
+diagnostics_api_level	API レベル
+audio_diagnostics_intro	これらの指標はこの画面を開いたときだけ読み取られます。Stone はバックグラウンドで監視を続けません。
+refresh_metrics	指標を更新
+device_ram_used	デバイスの使用中 RAM
+ram_available	空き RAM
+process_heap	Stone のメモリ
+battery_level	バッテリー
+diagnostics_running	分析中…
+start_diagnostics	診断を開始
+diagnostics_summary	概要
+device_memory	デバイスのメモリ
+diagnostics_audio	音声
+audio_ab_title	音声 A/B テスト（診断のみ）
+audio_ab_hint	A は現在の動作のままです。B は Android や Stone の音量を変えずに LoudnessEnhancer を省きます。
+audio_ab_mode_a	モード A：現在の動作
+audio_ab_mode_b	モード B：LoudnessEnhancer を省略
+audio_ab_mark_loud	ブーストをマーク
+audio_ab_mark_normal	正規化をマーク
+diagnostics_energy	電力
+diagnostics_advanced	高度な診断
+diagnostic_status	状態
+cpu_stone	Stone の CPU
+cpu_threads	アクティブなスレッド
+pss_total	PSS 合計
+pss_native	ネイティブ PSS
+pss_dalvik	マネージド PSS
+native_heap	ネイティブヒープ
+audio_route	音声ルート
+audio_errors	再生エラー
+audio_latency	レイテンシ
+battery_temperature	バッテリー温度
+charging_state	充電
+charging	充電中
+not_charging	充電していません
+thermal_status	温度の状態
+low_memory	メモリ不足
+low_memory_threshold	メモリ不足のしきい値
+session_samples	セッションのサンプル
+not_available	利用不可
+stone_consumption	Stone の消費
+stone_consumption_hint	Stone のプロセスだけの指標です。スマートフォン全体の消費ではありません。
+diagnostics_limitations	実際のレイテンシ、mAh 単位の正確な消費量、一部のデバイス特性は Android の通常の API では取得できません。実測値としては表示しません。
+export_diagnostics	JSON レポートを共有
+audio_mode_intro	音楽の聴き方を選んでください。
+audio_mode_battery	省電力
+audio_mode_balanced	バランス
+audio_mode_hifi	シネマ
+audio_mode_battery_info	バッテリー持ちを優先するため、このモードがオンの間はプロセッサの負荷を減らし、オーディオエフェクトを一時停止します。
+audio_mode_balanced_info	消費電力、安定性、音質のバランスを取ります。
+audio_mode_hifi_info	音質を優先し、デバイスが対応していればフルアクセラレーションを使います。
+quick_action_activated	%1$sをオンにしました
+about_stone	Stone について
+feedback_title	ご意見・ご提案
+feedback_report_bug	不具合を報告
+feedback_suggest_feature	機能を提案
+feedback_send_opinion	意見を送る
+feedback_category	カテゴリ
+feedback_add_attachment	スクリーンショットを追加
+feedback_remove_attachment	添付を削除
+feedback_include_technical	バージョン、Android、現在の画面を含める（任意）
+feedback_review_before_share	自動では何も送信されません。共有するアプリはあなたが選びます。
+feedback_share_title	Stone のレポートを共有
+feedback_subject	Stone のレポート
+feedback_no_share_app	レポートを共有できるアプリがありません。
+feedback_type_line	種類：%1$s
+feedback_category_line	カテゴリ：%1$s
+feedback_technical_header	許可された技術情報
+feedback_app_version	Stone のバージョン：%1$s
+feedback_android_version	Android：%1$s (API %2$d)
+feedback_current_screen	画面：%1$s
+feedback_shake_title	振って報告
+feedback_shake_hint	意図的に振ったことを検出するとフォームを開きます。
+feedback_lyrics	歌詞
+feedback_ads	広告
+feedback_missing_file	ファイルが見つからない
+feedback_unplayable	ファイルが再生できない
+feedback_stops	音楽が止まる
+feedback_slow	アプリが遅い
+feedback_other	その他
+feedback_details	詳細 *
+feedback_details_hint	ご意見、アイデア、問題点をお書きください…
+feedback_attachments	スクリーンショットまたは動画（任意）
+music_reminders	音楽のリマインダー
+version_label	バージョン %1$s
+rate_stone	評価する
+privacy_policy	プライバシーポリシー
+terms_service	利用規約
+open_source_licenses	オープンソースライセンス
+theme_dark	チャコール
+theme_gray	グレー
+theme_midnight	ミッドナイト
+theme_amoled	AMOLED ブラック
+theme_light	ライト
+play_with_others	他のアプリと同時に再生
+play_with_others_hint	Stone の音声を他のアプリの音声と混ぜて再生できます。
+gapless	ギャップレス再生
+gapless_hint	曲と曲の間を無音なしでつなぎ、各ファイルの最初と最後に録音された無音を飛ばします。
+crossfade	クロスフェード
+crossfade_hint	曲の終わりで音量を下げ、次の曲の始まりで徐々に上げます。
+notify_new_files	新しいファイルを通知
+audio_output_intro	Android が現在使っている出力を確認できます。詳細な選択はシステムと接続中のデバイスによります。
+audio_output_current	現在の出力
+audio_output_open_settings	システムのサウンド設定を開く
+restore_defaults	デフォルト設定に戻す
+playlist_cover_title	プレイリストのカバー
+playlist_cover_message	カスタムカバーを選ぶか、カバーの自動モザイクに戻します。
+choose_cover	カバーを選択
+restore_automatic_cover	自動に戻す
+playing	再生中
+empty_playlist	空のプレイリスト
+video_metadata_description	説明またはコメント
+video_metadata_author	作成者
+video_metadata_date	日付
+video_metadata_genre	ジャンル
+video_metadata_frame	現在のフレームを使用
+video_metadata_internal_status	.mmpt5 動画の変更は、ファイルを書き換えずに Stone に保存されます。
+video_metadata_saved_native	メタデータをファイルに書き込み、Stone に保存しました。
+video_metadata_saved_internal	メタデータを Stone に保存しました。元のファイルは変更されていません。
+video_metadata_native_failed	ファイルを変更できませんでした。変更は Stone に保存されています。
+video_metadata_keywords	タグ（キーワード）
+video_metadata_keywords_hint	コンサート, ライブ, 2024
+video_metadata_date_hint	YYYY または YYYY-MM-DD
+video_metadata_remove_cover	サムネイルを削除
+video_metadata_image_failed	画像を保存できませんでした
+video_metadata_save_failed	メタデータを保存できませんでした
+device_scan	デバイス全体をスキャン
+device_scan_subtitle	Android のインデックスから .mmpt2 と .mmpt5 ファイルを探します。表示されない場合はそのフォルダを選んでください。
+device_scan_hint	Stone は Android のメディアインデックスを使います。高速で、ファイルを 1 つずつ開くことはありません。手動で選んだフォルダも引き続き使えます。
+auto_rescan	自動でスキャン
+auto_rescan_subtitle	Stone を開いたときにライブラリを更新します（最大 15 分に 1 回）。
+device_scan_granted	アクセスを許可済み：デバイス全体をスキャンしています。
+device_scan_missing	音楽と動画へのアクセス権限がありません。
+device_scan_grant	アクセスを許可
+device_scan_open_settings	アプリの設定を開く
+tags_saved_in_file	タグを元のファイルに保存しました。
+tags_format_unsupported	タグを編集できるのは .mmpt2 ファイルだけです。先にこのファイルを変換してください。
+audio_mode_sleepy	おやすみ
+audio_mode_sleepy_info	ベッドで誰の邪魔もせずに聴くためのモード：最大音量は 10 % にとどまり、最小レベルもやわらかく聞こえます。バッテリーを節約します。
+audio_mode_sports	スポーツ
+audio_mode_sports_info	動きながら集中するためのモード：良い音質で安定した再生。ノイズキャンセリングとの併用を想定しています。
+anc_coming_soon	ノイズキャンセリングは有線ヘッドホンに対応予定です。まだ利用できません。
+anc	ノイズキャンセリング (ANC)
+folder_count#other	%1$d 個のフォルダ
+video_rotate	画面を回転
+video_rewind_10	10 秒戻る
+video_forward_10	10 秒進む
+video_mute	ミュート
+play_mode	再生モード
+information	情報
+video_scale_short_auto	自動
+video_scale_short_fit	オリジナル
+video_scale_short_zoom	全面
+video_scale_short_fill	引き伸ばし
+repeat_off	リピートオフ
+hold_speed_banner	再生速度
+selection_add_to	追加先
+selection_play_next	次に再生
+selection_no_playlists	まだリストがありません。プレイリストのタブで作成してください。
+close	閉じる
+tags_edit_title	タグを編集
+video_edit_title	動画の情報を編集
+tags_suggestion	曲情報の候補
+tags_suggestion_name	名前：%1$s
+tags_suggestion_artist	アーティスト：%1$s
+tags_replace	置き換え
+tags_name	名前
+tags_artist_hint	アーティスト名を入力
+tags_change	変更
+tags_path	ファイルのパス
+tags_duration	再生時間
+tags_size	サイズ
+video_more_details	詳細を表示
+color_gold	ゴールド
+color_blue	ブルー
+color_white	ホワイト
+color_coffee	コーヒー
+color_green	グリーン
+color_red	レッド
+color_purple	パープル
+color_pink	ピンク
+color_soft	ソフトグレー
+color_accent	アクセントと同じ
+theme_coffee	コーヒー
+theme_golden	ダークゴールド
+custom_intro	Stone の色、サイズ、画像、名前を変更できます。変更はすぐに反映されます。
+custom_accent	アクセントカラー（線、選択、アクティブなアイコン）
+custom_text_color	文字の色
+custom_icon_color	アイコンの色
+custom_font_size	文字サイズ
+custom_icon_size	アイコンサイズ
+custom_background	背景画像
+custom_avatar	自分の画像（Stone 内のみ）
+custom_pick_image	ギャラリーから選ぶ
+custom_remove_image	削除
+custom_app_name	アプリ名
+custom_app_name_hint	Stone 内とショートカットに表示されます。
+custom_shortcut	この名前と画像でショートカットを作成
+custom_shortcut_hint	Android ではアプリがアプリ一覧のアイコンや名前を変更できません。ショートカットは選んだ画像と名前でホーム画面に表示されます。
+custom_shortcut_unsupported	お使いのランチャーは固定ショートカットに対応していません。
+custom_reset	カスタマイズをリセット
+audio_mode_custom	カスタム
+audio_mode_custom_info	あなた独自の最大音量とゲイン（設定 › オーディオレベル）。
+audio_levels_title	オーディオレベル
+audio_levels_intro	モードごとに最大音量とゲインを調整します。ゲインは Android の音量に加えて音を下げたり上げたりします。
+audio_levels_battery	省電力は常に Android の 100 % を使い、エフェクトはかけません。
+audio_levels_reset	レベルをリセット
+layout_compact_action	コンパクトなリストに切り替え
+theme_ocean	オーシャン
+theme_forest	フォレスト
+theme_wine	ワイン
+theme_violet	バイオレット
+theme_slate	スレート
+api_copied	コピーしました
+api_confirm_title	エージェントが変更を求めています
+api_confirm_allow	許可
+api_confirm_deny	拒否
+color_orange	オレンジ
+color_teal	ティール
+color_custom	マイカラー
+custom_hue	色相
+custom_saturation	彩度
+custom_brightness	明るさ
+custom_color_hint	スライダーを動かすか、#3FA7FF のように色を入力してください。
+custom_launcher_icon	マスコットとホームのアイコン
+custom_launcher_icon_hint	選んだマスコットが Stone 内とホーム画面のアイコンに表示されます。ランチャーによっては反映に数秒かかります。
+sleep_timer_remaining	残り %1$s · %2$s まで
+sleep_add_minutes	+%1$d 分
+sleep_fade_out	最後に音量を徐々に下げる
+sleep_fade_out_hint	最後の 30 秒で音が徐々に消えます。
+sleep_end_of_track	この曲が終わったら
+crossfade_seconds	%1$d 秒
+mascot_penguin	ペンギン
+mascot_panda	パンダ
+mascot_koala	コアラ
+mascot_otter	カワウソ
+feedback_header_hint	アプリの改善のため、ご提案、アイデア、問題点をお聞かせください。
+feedback_send_report	レポートを送信
+feedback_send_suggestion	提案を送信
+onboarding_choose_language	言語を選んでください
+onboarding_start	始める
+onboarding_permission_title	音楽と動画を再生するために
+onboarding_permission_hint	このスマートフォンの音楽と動画へのアクセスを Stone に許可してください。許可するとすぐに検索が始まり、開いたときにはすべて準備ができています。
+lyrics_auto_title	自動で検索
+lyrics_auto_searching	lrclib.net で検索中…
+lyrics_auto_none	この曲は見つかりませんでした。ウェブで試してください。
+lyrics_auto_offline	lrclib.net に接続できません。ウェブで試してください。
+lyrics_auto_web	ウェブで検索
+lyrics_auto_synced	同期歌詞
+lyrics_auto_plain	テキスト
+lyrics_auto_match	一致度：%1$d%%
+lyrics_browser_select_hint	「コピー」を押すと、Stone が歌詞を見つけてエディタに入れます。見つからない場合はページ上で選択してください。
+custom_background_wallpaper	壁紙
+custom_background_focus	フォーカス
+custom_background_opacity	不透明度：%1$d%%
+custom_background_hint	不透明度を上げると写真がよく見えますが、文字が読みにくくなります。フォーカスは中央を明るく、端を暗くします。
+lyrics_browser_failed	ページを読み込めませんでした。接続を確認するか、上の別のソースを試してください。
+new_files_split	曲：%1$d · 動画：%2$d
+notify_new_files_hint	スキャンで新しい曲や動画が見つかったときに通知します。
+new_files_title#other	Stone に新しいファイルが %1$d 件
+play_mode_all	全曲リピート
+play_mode_one	1 曲リピート
+play_mode_shuffle	すべてシャッフル
+playlist_no_songs_yet	まだ曲がありません
+artwork_shape	カバーの形
+artwork_round	丸型
+artwork_square	四角形
+artwork_fullscreen	全画面
+artwork_fullscreen_hint	カバーが操作ボタンの後ろでプレーヤー全体に表示されます
+genres	ジャンル
+genre_unknown	ジャンルなし
+genre_count#other	%1$d ジャンル
+custom_font_style	文字のスタイル
+custom_font_roman	標準
+custom_font_italic	斜体
+widget_idle	タップして Stone を開く
+widget_description	ホーム画面から音楽を操作
+recommendations_title	あなたへのおすすめ
+recommendations_empty	おすすめを表示するには、さらに音楽を追加してください。
+lyrics_follow	曲に合わせる
+lyrics_file_saved	歌詞はファイル内にも保存されました。共有すると曲と一緒に送られます。
+lyrics_file_failed	歌詞は Stone に保存されましたが、ファイルには保存されませんでした：%1$s
+lyrics_file_unsupported	歌詞は Stone に保存されました。歌詞をファイル内に保存できるのは .mmpt2 ファイルだけです。
+settings_section_audio	音声
+settings_section_video	動画
+settings_section_notifications	通知
+personalization_title	テーマとカスタマイズ
+notify_songs	新しい曲
+notify_videos	新しい動画
+notify_when	通知のタイミング
+notify_instant	すぐに
+notify_scheduled	決まった時刻の毎日のまとめで
+notify_time	まとめの時刻
+reminder_time	リマインダーの時刻
+music_reminders_hint	選んだ時刻に、毎日音楽を聴くお誘いをします。
+reminder_title	音楽の時間です
+reminder_text	タップして Stone を開き、続きを聴きましょう。
+notify_inexact	バッテリー節約のため、Android は予定された通知を数分前後して表示することがあります。
+settings_output_and_alerts	音声出力
+audio_levels_pick	音を調整するモードを選んでください。
+audio_levels_sleepy_hint	やわらかい音
+audio_levels_balanced_hint	普段使い
+audio_levels_hifi_hint	迫力重視
+audio_levels_custom_hint	お好みで
+audio_levels_active	使用中
+audio_levels_independent	このモード専用の設定
+audio_levels_max	最大音量
+audio_levels_gain	ゲイン
+audio_levels_saved	変更はこのモードにのみ保存されます。
+tags_auto_title	自動で入力
+tags_auto_searching	曲を検索中…
+tags_auto_none	この曲は見つかりませんでした。
+tags_auto_offline	カタログに接続できません。インターネットを確認してください。
+video_unlock	ロック解除
+video_lock	画面をロック
+video_size	サイズ
+video_background_play	バックグラウンド再生
+video_night_mode	ナイトモード
+video_brightness	明るさ
+video_volume	音量
+video_properties	プロパティ
+video_duration	再生時間
+video_resolution	解像度
+video_file_size	ファイルサイズ
+video_modified	更新日時
+crash_last_title	最後の強制終了
+crash_last_hint	修正のためにコピーまたは共有してください。このスマートフォンにのみ保存されています。
+crash_copy	コピー
+hub_link_permission	Gateway Hub への接続
+act_permission	ファミリーアプリ間のコマンド
+quick_tools	クイックツール
+mode_on	オン
+mode_off	オフ
+look_tab_appearance	外観
+look_tab_player	プレーヤー
+look_tab_identity	アイデンティティ
+artwork_spin	再生中に回転
+look_preview	プレビュー
+look_preview_song	サンプル曲
+genre_sort_name	名前 (A–Z)
+genre_sort_name_reverse	名前 (Z–A)
+genre_sort_most	曲が多い順
+genre_sort_least	曲が少ない順
+hub_ipc_title	Gateway Hub との IPC 接続
+hub_ipc_intro	Stone はポートを開かず、公開リンクもありません。ツールは Android のネイティブ IPC を通じて Arka (Gateway Hub) からのみ利用できます。音声、チャット、外部ブリッジで何を使うかは Arka が決めます。
+hub_ipc_on	Arka は Stone のツールを使えます
+hub_ipc_off	Stone の外からはツールを使えません
+hub_ipc_secure	署名を確認済み · 認証された IPC チャネル
+hub_ipc_secure_hint	あなた自身の署名がある公式の Arka パッケージのみ。各リクエストは署名されます（セッションごとに HMAC-SHA256）。開いているポートは 0。
+hub_ipc_go	Hub へ移動
+hub_ipc_activity	最近のアクティビティ
+hub_ipc_none	Arka からの呼び出しはまだありません。
+hub_ipc_denied	拒否
+hub_ipc_no_arka	Stone を接続するには Arka (Gateway Hub) をインストールしてください。
+hub_ipc_status_on	IPC で接続中
+hub_ipc_status_off	オフ
+motor_folder	保存先フォルダ
+conv_menu	コンバーター
+conv_hint	音楽を .mmpt2 に、動画を .mmpt5 に変換します。これは Stone 独自のフォーマットで、Stone はこれだけを再生します。元のフォルダと保存先フォルダを選んでください。元のファイルには手を加えません。
+conv_formats	MP3、M4A、AAC、FLAC、OGG、WAV（.mmpt2 へ）と、MP4、MOV、M4V、3GP の動画（.mmpt5 へ、独自のビデオコーデックで。動画 1 本に数分かかります）に対応しています。
+conv_source	元のフォルダ
+conv_destination	保存先フォルダ
+conv_no_folder	未選択
+conv_pick	フォルダを選択
+conv_change	変更
+conv_start	変換を開始
+conv_stop	停止
+conv_slow	ゆっくり変換
+conv_slow_hint	1 曲ずつ休みを入れて変換します。スマートフォンが熱くならず、他のアプリもスムーズに動きます。時間は長くかかります。
+conv_same_folder	元のフォルダと保存先フォルダを同じにはできません。
+conv_progress	%2$d 件中 %1$d 件目を変換中：%3$s
+conv_done	完了：%1$d 件を変換、%2$d 件は既存、%3$d 件はエラー。
+conv_completed#other	変換済みの %1$d 曲に、元のファイルからカバーとタグを取り込みました。
+conv_stopped	停止しました：%1$d 件を変換、%2$d 件は既存、%3$d 件はエラー。残りは再開できます。
+conv_empty	元のフォルダに対応フォーマットの音声や動画がありません。
+conv_no_engine	このスマートフォンでは Stone のエンジンを利用できません。
+conv_no_access	Stone が元のフォルダを読み込めないか、保存先フォルダに書き込めません。
+new_music_channel	変換する新しい音楽
+new_music_text	.mmpt2 / .mmpt5 に変換しますか？フォルダ全体ではなく、この音楽だけを変換します。
+new_music_convert	変換
+new_music_busy	コンバーターはすでに動作中です。設定 › コンバーター で確認してください。
+new_music_title#other	未変換の新しい曲が %1$d 曲あります
+new_music_converting#other	新しいファイル %1$d 件を変換中…
+color_palette	パレット
+sort_language	言語
+tags_language_hint	例：jpn, eng, 日本語
+playlist_edit	編集
+playlist_change_image	画像を変更
+add_songs	曲を追加
+add_action	追加
+delete_playlist	プレイリストを削除
+delete_playlist_message	リストは削除されますが、曲はライブラリに残ります。
+sort_added	追加順
+rename	名前を変更
+playlist_remove_selected	削除 (%1$d)
+state_error_title	問題が発生しました
+state_error_message	完了できませんでした。戻るか、もう一度お試しください。
+state_retry	再試行
+state_back	戻る
+state_offline	オフラインです。インターネットが必要な操作は接続が戻ったときに行われます。
+state_loading	読み込み中
+state_songs_message	音楽を保存しているフォルダを選ぶと、Stone がここに表示します。
+state_songs_action	音楽フォルダを選ぶ
+state_videos_message	動画を保存しているフォルダを選ぶと、ここに表示されます。
+state_videos_action	動画フォルダを選ぶ
+state_search_message	別の言葉で試すか、検索をクリアしてください。
+state_smart_empty_title	まだ曲がありません
+state_favorites_message	曲のハートをタップすると、ここに表示されます。
+state_recent_message	再生した曲がここに表示されます。
+state_most_message	音楽を聴くと、よく再生される曲がここに表示されます。
+state_lyrics_message	歌詞を保存した曲がここに表示されます。
+state_picker_empty_title	追加できる曲はありません
+state_picker_empty_message	すべての曲がすでにこのプレイリストに入っています。
+state_playlist_name_required	プレイリストの名前を入力してください。
+state_video_date_invalid	実在する日付で YYYY、YYYY-MM、または YYYY-MM-DD を使用してください。
+state_hex_invalid	#RRGGBB の形式で入力してください（例: #C5A65C）。
+state_cover_download_failed	カバーをダウンロードできませんでした。インターネットを確認するか、ギャラリーから選んでください。

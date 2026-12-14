@@ -1,0 +1,621 @@
+home	Hem
+choose_song_to_play	Välj en låt att spela
+open_player	Öppna spelaren
+open_video	Öppna video
+playback_channel	Uppspelning
+choose_folder	Lägg till mapp
+search	Sök låtar, artister, album…
+songs	Låtar
+folders	Mappar
+artists	Artister
+albums	Album
+no_results	Inga låtar hittades.
+scan_failed	Biblioteket kunde inte uppdateras. Det tidigare biblioteket behölls; försök igen senare.
+scan_folder_unreadable	%1$s kan inte läsas. Tryck här för att välja den igen; resten av biblioteket är uppdaterat.
+playback_failed	Den här låten kan inte spelas. Kontrollera filen och behörigheten till dess mapp.
+playback_connect_failed	Det gick inte att ansluta till spelaren. Öppna Stone igen.
+play	Spela
+pause	Pausa
+next	Nästa
+previous	Föregående
+back	Tillbaka
+shuffle	Blanda
+repeat	Upprepa
+volume	Volym
+queue	Härnäst
+now_playing	Spelas nu
+seek	Uppspelningsposition
+search_toggle	Sök
+clear_search	Rensa sökning
+no_songs	Inga låtar ännu
+videos	Videor
+video_count#one	%1$d video
+video_count#other	%1$d videor
+audio_only	Endast ljud
+video_folders	Videomappar
+video_layout_grid	Visa som rutnät
+video_layout_list	Visa som lista
+playlists	Spellistor
+sort	Sortera
+settings	Inställningar
+sort_title	Titel (A-Ö)
+sort_duration	Längd
+sort_size	Storlek
+sort_most_played	Mest lyssnade
+sort_lyrics	Låttexter
+ascending	Stigande
+descending	Fallande
+song_count#one	%1$d låt
+song_count#other	%1$d låtar
+tap_to_play	Tryck för att spela
+player_now	Spelas nu
+close_player	Stäng spelaren
+favorite	Favorit
+more_options	Mer
+equalizer	Equalizer
+analyze_audio	Analysera ljud
+compare_original	Jämför med originalet
+lyrics	Låttext
+lyrics_badge	Text
+lyrics_add	Lägg till låttext
+lyrics_edit	Redigera låttext
+lyrics_paste	Klistra in
+save	Spara
+lyrics_placeholder	Klistra in låttexten eller LRC-innehållet…
+no_lyrics	Ingen låttext
+search_lyrics	Sök låttext
+lyrics_browser_title	Sök låttext
+lyrics_browser_copy	Kopiera
+lyrics_select_to_copy	Markera låttexten först.
+go_to_current_song	Gå till aktuell låt
+clear_queue	Rensa kön
+clear_queue_title	Rensa uppspelningskön
+clear_queue_message	Rensa den aktuella uppspelningskön?
+hold_to_reorder	Håll ned för att ändra ordning
+repeat_one	Upprepa en
+repeat_all	Upprepa alla
+tag_editor	Taggredigerare
+cover	Omslag
+add_to_playlist	Lägg till i spellista
+share	Dela
+speed	Hastighet
+set_ringtone	Ange som ringsignal
+sleep_timer	Insomningstimer
+sleep_timer_active	Insomningstimern är aktiv
+delete	Radera
+manage	Hantera
+delete_album	Radera album
+select_all	Markera alla
+selected_count#one	%1$d markerad
+selected_count#other	%1$d markerade
+delete_selected_message#one	Radera %1$d markerad låt?
+delete_selected_message#other	Radera %1$d markerade låtar?
+video_scale	Skala
+default_value	Standard
+off	Stäng av
+minutes_later#one	Om %1$d minut
+minutes_later#other	Om %1$d minuter
+finish_current_track	Spela klart sista låten
+custom_sleep_time	Anpassad tid
+hours	h
+minutes_short	min
+set_sleep_timer	Ställ in insomningstimer
+custom	Anpassad
+set_custom	Ställ in
+artist	Artist
+album	Album
+genre	Genre
+ringtone_start	Klippets början: %1$s
+ringtone_ready	Ringsignal angiven
+ringtone_failed	Ringsignalen kunde inte anges
+allow_and_continue	Tillåt och fortsätt
+delete_song_title	Radera låten?
+delete_song_message	Låten flyttas till Nyligen raderade. Själva filen raderas inte ännu.
+cancel	Avbryt
+eq_normal	Normal
+eq_bass	Basförstärkning
+eq_voice	Röstförstärkning
+eq_treble	Diskantförstärkning
+eq_pop	Pop
+eq_custom	Anpassad
+eq_by_genre	Efter genre
+eq_by_genre_hint	När låten byts används inställningen för dess genre (elektroniskt, rock, latin…). Om den saknar genre behålls din inställning.
+eq_hiphop	Hiphop
+eq_rock	Rock
+eq_electronic	Elektroniskt
+eq_heavy_metal	Heavy metal
+eq_folk	Folk
+eq_dance	Dans
+eq_jazz	Jazz
+eq_classical	Klassiskt
+eq_latin	Latin
+favorite_songs	Favoritlåtar
+recently_played	Nyligen spelade
+most_played	Mest spelade
+with_lyrics	Med låttext
+new_playlist	Ny spellista
+playlist_name	Spellistans namn
+create	Skapa
+add_to_playlist_title	Lägg till i spellista
+no_playlists	Skapa en spellista först
+recently_deleted	Nyligen raderade
+restore	Återställ
+recently_deleted_hint	Återställ eller radera permanent från enheten.
+trash_empty	Papperskorgen är tom.
+empty_trash	Töm
+delete_forever	Radera permanent
+delete_forever_title	Radera permanent?
+delete_forever_message#one	Filen för %1$d låt raderas från enheten. Detta kan inte ångras.
+delete_forever_message#other	Filerna för %1$d låtar raderas från enheten. Detta kan inte ångras.
+delete_forever_failed#one	%1$d fil kunde inte raderas. Kontrollera mappens behörighet.
+delete_forever_failed#other	%1$d filer kunde inte raderas. Kontrollera mappens behörighet.
+video_media	Videor
+no_videos	Inga videor ännu
+choose_video_folder	Välj videomapp
+hardware_acceleration	Maskinvaruacceleration
+hardware_acceleration_intro	Tillgängligheten beror på enheten, ljudutgången och formatet.
+accel_automatic	Automatisk
+accel_disabled	Avstängd
+accel_decoding	Avkodningsacceleration
+accel_full	Full acceleration
+accel_adaptive	Extrem batterisparning
+accel_automatic_info	Android väljer den kompatibla vägen.
+accel_disabled_info	Begär ingen extra acceleration.
+accel_decoding_info	Föredrar maskinvaruavkodning när det går.
+accel_full_info	Föredrar audio offload om maskinvaran är kompatibel.
+accel_adaptive_info	Minskar kontinuerligt arbete: frigör processorn när ljudutgången tillåter och behåller en säker reservväg.
+hardware_acceleration_note	Avkodningsacceleration är inte samma sak som audio offload. Android kan återgå till den vanliga vägen.
+settings_theme	Tema
+immersive_screen	Helskärm
+immersive_screen_hint	Döljer systemfälten i hela appen: hem, bibliotek, spelare, videor, spellistor och inställningar. Android kan visa dem tillfälligt med en gest.
+settings_language	Språk
+settings_playback	Uppspelningsinställningar
+video_settings	Video
+video_settings_hint	Liggande videor öppnas i helskärm och fyller den utan förvrängning. Du kan ändra beskärningen i spelarens kontroller.
+video_controls	Videokontroller
+video_controls_hint	Välj och ordna ikonerna under förhandsvisningen och i videospelaren.
+video_preview_empty	Videoförhandsvisning
+video_preview_empty_hint	Börja med att välja en video. Stone behåller den senast spelade här.
+move_up	Flytta upp
+move_down	Flytta ned
+video_scale_auto	Auto (ZOOM liggande, FIT stående)
+video_scale_fit	Anpassa (FIT, utan beskärning)
+video_scale_zoom	Fyll (ZOOM, behåller proportionen)
+video_scale_fill	Sträck ut (FILL, kan förvränga)
+video_scale_toggle	Ändra beskärning
+settings_search_hint	Sök i inställningar…
+settings_no_results	Inga inställningar för den här sökningen.
+settings_section_library	Bibliotek
+settings_section_system	System
+settings_section_appearance	Anpassning
+settings_section_about	Hjälp och om Stone
+playback_section_mode	Läge och kvalitet
+playback_section_behavior	Beteende
+audio_mode	Uppspelningsläge
+system_diagnostics	Avancerad systemdiagnostik
+system_diagnostics_hint	Stones status, minne, CPU, ljud, batteri och temperatur vid behov.
+diagnostics_system_status	Systemstatus
+diagnostics_device	Enhet
+diagnostics_device_model	Modell
+diagnostics_api_level	API-nivå
+audio_diagnostics_intro	Dessa data läses bara när du öppnar den här skärmen. Stone övervakar inget i bakgrunden.
+refresh_metrics	Uppdatera data
+device_ram_used	Använt RAM på enheten
+ram_available	Tillgängligt RAM
+process_heap	Stones minne
+battery_level	Batteri
+diagnostics_running	Analyserar…
+start_diagnostics	Starta diagnostik
+diagnostics_summary	Sammanfattning
+device_memory	Enhetens minne
+diagnostics_audio	Ljud
+audio_ab_title	A/B-ljudtest (endast diagnostik)
+audio_ab_hint	A behåller nuvarande beteende. B hoppar över LoudnessEnhancer utan att ändra Androids eller Stones volym.
+audio_ab_mode_a	Läge A: nuvarande beteende
+audio_ab_mode_b	Läge B: utan LoudnessEnhancer
+audio_ab_mark_loud	Markera förstärkning
+audio_ab_mark_normal	Markera normalisering
+diagnostics_energy	Energi
+diagnostics_advanced	Avancerad diagnostik
+diagnostic_status	Status
+cpu_stone	Stone CPU
+cpu_threads	Aktiva trådar
+pss_total	Total PSS
+pss_native	Inbyggd PSS
+pss_dalvik	Hanterad PSS
+native_heap	Inbyggd heap
+audio_route	Ljudväg
+audio_errors	Uppspelningsfel
+audio_latency	Latens
+battery_temperature	Batteritemperatur
+charging_state	Laddning
+charging	Laddar
+not_charging	Laddar inte
+thermal_status	Termisk status
+low_memory	Lite minne
+low_memory_threshold	Tröskel för lite minne
+session_samples	Mätningar i sessionen
+not_available	Inte tillgänglig
+stone_consumption	Stones förbrukning
+stone_consumption_hint	Data endast för Stone-processen; inte telefonens totala förbrukning.
+diagnostics_limitations	Verklig latens, exakt förbrukning i mAh och vissa enhetsegenskaper är inte tillgängliga via vanliga Android-API:er. De visas inte som verkliga mätningar.
+export_diagnostics	Dela JSON-rapport
+audio_mode_intro	Välj hur du vill lyssna på musik.
+audio_mode_battery	Batterisparläge
+audio_mode_balanced	Balanserat
+audio_mode_hifi	Bio
+audio_mode_battery_info	För att batteriet ska räcka längre minskar det CPU-belastningen och pausar ljudeffekter medan det är på.
+audio_mode_balanced_info	Balans mellan förbrukning, stabilitet och kvalitet.
+audio_mode_hifi_info	Prioriterar kvalitet och full acceleration om enheten tillåter.
+quick_action_activated	%1$s på
+about_stone	Om Stone
+feedback_title	Feedback och förslag
+feedback_report_bug	Rapportera ett fel
+feedback_suggest_feature	Föreslå en funktion
+feedback_send_opinion	Skicka åsikt
+feedback_category	Kategori
+feedback_add_attachment	Lägg till skärmbild
+feedback_remove_attachment	Ta bort bilaga
+feedback_include_technical	Inkludera version, Android och aktuell skärm (valfritt)
+feedback_review_before_share	Inget skickas automatiskt. Du väljer själv appen att skicka med.
+feedback_share_title	Dela Stone-rapport
+feedback_subject	Stone-rapport
+feedback_no_share_app	Det finns ingen app att dela rapporten med.
+feedback_type_line	Typ: %1$s
+feedback_category_line	Kategori: %1$s
+feedback_technical_header	Tillåtna tekniska data
+feedback_app_version	Stone-version: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Skärm: %1$s
+feedback_shake_title	Skaka för att rapportera
+feedback_shake_hint	Öppnar formuläret när du skakar med avsikt.
+feedback_lyrics	Låttexter
+feedback_ads	Annonser
+feedback_missing_file	Filen hittades inte
+feedback_unplayable	Filen kan inte spelas
+feedback_stops	Musiken stannar
+feedback_slow	Appen är långsam
+feedback_other	Annat
+feedback_details	Detaljer *
+feedback_details_hint	Berätta din åsikt, idé eller ditt problem…
+feedback_attachments	Skärmbilder eller videor (valfritt)
+music_reminders	Musikpåminnelser
+version_label	Version %1$s
+rate_stone	Betygsätt oss
+privacy_policy	Integritetspolicy
+terms_service	Användarvillkor
+open_source_licenses	Licenser för öppen källkod
+theme_dark	Kol
+theme_gray	Grå
+theme_midnight	Midnatt
+theme_amoled	AMOLED-svart
+theme_light	Ljus
+play_with_others	Spela tillsammans med andra appar
+play_with_others_hint	Låter Stones ljud blandas med andra appar.
+gapless	Uppspelning utan pauser
+gapless_hint	Binder ihop låtar utan tystnad emellan och hoppar över tystnaden som spelats in i början och slutet av varje fil.
+crossfade	Övertoning
+crossfade_hint	Tonar ned slutet av varje låt medan nästa kommer in.
+notify_new_files	Avisera om nya filer
+audio_output_intro	Se vilken utgång Android använder nu. Avancerat val beror på systemet och anslutna enheter.
+audio_output_current	Aktuell utgång
+audio_output_open_settings	Öppna systemets ljudinställningar
+restore_defaults	Återställ standard
+playlist_cover_title	Spellistans omslag
+playlist_cover_message	Välj ett eget omslag eller gå tillbaka till den automatiska omslagsmosaiken.
+choose_cover	Välj omslag
+restore_automatic_cover	Återställ automatiskt
+playing	Spelas
+empty_playlist	Tom spellista
+video_metadata_description	Beskrivning eller kommentar
+video_metadata_author	Upphovsperson eller skapare
+video_metadata_date	Datum
+video_metadata_genre	Genre
+video_metadata_frame	Använd aktuell bildruta
+video_metadata_internal_status	Ändringar i .mmpt5-videor sparas i Stone utan att filen skrivs om.
+video_metadata_saved_native	Metadata skrivna till filen och sparade i Stone.
+video_metadata_saved_internal	Metadata sparade i Stone; originalfilen ändrades inte.
+video_metadata_native_failed	Filen kunde inte ändras. Ändringarna är sparade i Stone.
+video_metadata_keywords	Etiketter (nyckelord)
+video_metadata_keywords_hint	konsert, live, 2024
+video_metadata_date_hint	ÅÅÅÅ eller ÅÅÅÅ-MM-DD
+video_metadata_remove_cover	Ta bort miniatyr
+video_metadata_image_failed	Bilden kunde inte sparas
+video_metadata_save_failed	Metadata kunde inte sparas
+device_scan	Sök igenom hela enheten
+device_scan_subtitle	Söker efter dina .mmpt2- och .mmpt5-filer i Androids index. Om de inte visas, välj deras mapp.
+device_scan_hint	Stone använder Androids medieindex: det är snabbt och öppnar inte varje fil. Manuellt valda mappar fortsätter att fungera.
+auto_rescan	Sök automatiskt
+auto_rescan_subtitle	Uppdaterar biblioteket när Stone öppnas (högst en gång var 15:e minut).
+device_scan_granted	Åtkomst beviljad: hela enheten genomsöks.
+device_scan_missing	Behörighet för musik och video saknas.
+device_scan_grant	Ge åtkomst
+device_scan_open_settings	Öppna appinställningar
+tags_saved_in_file	Taggar sparade i originalfilen.
+tags_format_unsupported	Taggar kan bara redigeras i .mmpt2-filer. Konvertera den här filen först.
+audio_mode_sleepy	Sömn
+audio_mode_sleepy_info	För att lyssna i sängen utan att störa: maxvolymen stannar på 10 % och de lägsta nivåerna låter mjukt. Sparar batteri.
+audio_mode_sports	Sport
+audio_mode_sports_info	För fokus i rörelse: bra kvalitet och stabil uppspelning. Förberett för brusreducering.
+anc_coming_soon	Brusreducering kommer med trådbundna hörlurar. Inte tillgänglig ännu.
+anc	Brusreducering (ANC)
+folder_count#one	%1$d mapp
+folder_count#other	%1$d mappar
+video_rotate	Rotera skärmen
+video_rewind_10	Bakåt 10 s
+video_forward_10	Framåt 10 s
+video_mute	Ljud av
+play_mode	Uppspelningsläge
+information	Information
+video_scale_short_auto	Auto
+video_scale_short_fit	Original
+video_scale_short_zoom	Fyll
+video_scale_short_fill	Sträck ut
+repeat_off	Upprepning av
+hold_speed_banner	Uppspelningshastighet
+selection_add_to	Lägg till i
+selection_play_next	Spela härnäst
+selection_no_playlists	Du har inga listor ännu. Skapa en på fliken Spellistor.
+close	Stäng
+tags_edit_title	Redigera taggar
+video_edit_title	Redigera videodata
+tags_suggestion	Föreslagna låtdata
+tags_suggestion_name	Namn: %1$s
+tags_suggestion_artist	Artist: %1$s
+tags_replace	Ersätt
+tags_name	Namn
+tags_artist_hint	Ange artistens namn
+tags_change	Ändra
+tags_path	Filsökväg
+tags_duration	Längd
+tags_size	Storlek
+video_more_details	Fler detaljer
+color_gold	Guld
+color_blue	Blå
+color_white	Vit
+color_coffee	Kaffe
+color_green	Grön
+color_red	Röd
+color_purple	Lila
+color_pink	Rosa
+color_soft	Mjukt grå
+color_accent	Som accenten
+theme_coffee	Kaffe
+theme_golden	Mörkt guld
+custom_intro	Ändra Stones färger, storlekar, bilder och namn. Du ser ändringarna direkt.
+custom_accent	Accentfärg (linjer, markering, aktiva ikoner)
+custom_text_color	Textfärg
+custom_icon_color	Ikonfärg
+custom_font_size	Teckenstorlek
+custom_icon_size	Ikonstorlek
+custom_background	Bakgrundsbild
+custom_avatar	Egen bild (endast i Stone)
+custom_pick_image	Välj från galleriet
+custom_remove_image	Ta bort
+custom_app_name	Appens namn
+custom_app_name_hint	Visas i Stone och på genvägen.
+custom_shortcut	Skapa genväg med detta namn och denna bild
+custom_shortcut_hint	Android låter inte en app ändra sin ikon eller sitt namn i applistan; genvägen visas på startskärmen med den bild och det namn du valt.
+custom_shortcut_unsupported	Din startprogram stöder inte fästa genvägar.
+custom_reset	Återställ anpassning
+audio_mode_custom	Anpassad
+audio_mode_custom_info	Din egen maxvolym och förstärkning (Inställningar › Ljudnivåer).
+audio_levels_title	Ljudnivåer
+audio_levels_intro	Justera maxvolym och förstärkning för varje läge. Förstärkningen sänker eller höjer ljudet utöver Androids volym.
+audio_levels_battery	Batterisparläget använder alltid 100 % av Android, utan effekter.
+audio_levels_reset	Återställ nivåer
+layout_compact_action	Visa som kompakt lista
+theme_ocean	Hav
+theme_forest	Skog
+theme_wine	Vin
+theme_violet	Viol
+theme_slate	Skiffer
+api_copied	Kopierat
+api_confirm_title	En agent vill göra en ändring
+api_confirm_allow	Tillåt
+api_confirm_deny	Neka
+color_orange	Orange
+color_teal	Blågrön
+color_custom	Min
+custom_hue	Nyans
+custom_saturation	Mättnad
+custom_brightness	Ljusstyrka
+custom_color_hint	Flytta reglagen eller ange en färg, till exempel #3FA7FF.
+custom_launcher_icon	Maskot och startskärmsikon
+custom_launcher_icon_hint	Den valda maskoten visas i Stone och som ikon på startskärmen. Vissa startprogram behöver några sekunder för att uppdatera.
+sleep_timer_remaining	%1$s kvar · till %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Tona ned gradvis på slutet
+sleep_fade_out_hint	Ljudet tystnar sakta under den sista halvminuten.
+sleep_end_of_track	I slutet av den här låten
+crossfade_seconds	%1$d s
+mascot_penguin	Pingvin
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Utter
+feedback_header_hint	Berätta om ditt förslag, din idé eller ditt problem och hjälp oss att förbättra appen.
+feedback_send_report	Skicka rapport
+feedback_send_suggestion	Skicka förslag
+onboarding_choose_language	Välj ditt språk
+onboarding_start	Börja
+onboarding_permission_title	För att spela din musik och dina videor
+onboarding_permission_hint	Låt Stone komma åt musik och videor på den här telefonen. Sökningen börjar så fort du tillåter, så att allt är klart när du går in.
+lyrics_auto_title	Hitta automatiskt
+lyrics_auto_searching	Söker på lrclib.net…
+lyrics_auto_none	Den här låten hittades inte. Försök på webben.
+lyrics_auto_offline	Ingen anslutning till lrclib.net. Försök på webben.
+lyrics_auto_web	Sök på webben
+lyrics_auto_synced	Synkroniserad
+lyrics_auto_plain	Text
+lyrics_auto_match	Matchning: %1$d %%
+lyrics_browser_select_hint	Tryck på Kopiera: Stone hittar låttexten och för över den till redigeraren. Om den inte hittas, markera den på sidan.
+custom_background_wallpaper	Bakgrund
+custom_background_focus	Fokus
+custom_background_opacity	Opacitet: %1$d %%
+custom_background_hint	Ju högre opacitet, desto mer syns fotot, men desto svårare blir texten att läsa. Fokus ljusar upp mitten och mörkar kanterna.
+lyrics_browser_failed	Sidan laddades inte. Kontrollera anslutningen eller välj en annan källa ovan.
+new_files_split	Låtar: %1$d · Videor: %2$d
+notify_new_files_hint	Meddelar när sökningen hittar nya låtar eller videor.
+new_files_title#one	%1$d ny fil i Stone
+new_files_title#other	%1$d nya filer i Stone
+play_mode_all	Upprepa alla
+play_mode_one	Upprepa en låt
+play_mode_shuffle	Blanda alla
+playlist_no_songs_yet	Inga låtar ännu
+artwork_shape	Omslagets form
+artwork_round	Rund form
+artwork_square	Kvadratisk form
+artwork_fullscreen	Helskärm
+artwork_fullscreen_hint	Omslaget fyller hela spelaren, bakom kontrollerna
+genres	Genrer
+genre_unknown	Utan genre
+genre_count#one	%1$d genre
+genre_count#other	%1$d genrer
+custom_font_style	Typsnittsstil
+custom_font_roman	Normal
+custom_font_italic	Kursiv
+widget_idle	Tryck för att öppna Stone
+widget_description	Styr musiken från startskärmen
+recommendations_title	Rekommenderat för dig
+recommendations_empty	Lägg till mer musik för att få rekommendationer.
+lyrics_follow	Följ låten
+lyrics_file_saved	Låttext sparad även i filen: den följer med låten när du skickar den.
+lyrics_file_failed	Låttext sparad i Stone men inte i filen: %1$s
+lyrics_file_unsupported	Låttext sparad i Stone. Endast .mmpt2-filer kan behålla låttexten inuti filen.
+settings_section_audio	Ljud
+settings_section_video	Video
+settings_section_notifications	Aviseringar
+personalization_title	Tema och anpassning
+notify_songs	Nya låtar
+notify_videos	Nya videor
+notify_when	När aviseringen ska visas
+notify_instant	Direkt
+notify_scheduled	I en schemalagd daglig sammanfattning
+notify_time	Tid för sammanfattning
+reminder_time	Tid för påminnelse
+music_reminders_hint	En daglig inbjudan att lyssna på musik vid den tid du väljer.
+reminder_title	Dags för din musik
+reminder_text	Tryck för att öppna Stone och fortsätta lyssna.
+notify_inexact	För att spara batteri kan Android visa schemalagda aviseringar några minuter tidigare eller senare.
+settings_output_and_alerts	Ljudutgång
+audio_levels_pick	Välj ett läge och justera ljudet.
+audio_levels_sleepy_hint	Mjukt ljud
+audio_levels_balanced_hint	För varje dag
+audio_levels_hifi_hint	Mer kraft
+audio_levels_custom_hint	Som du vill
+audio_levels_active	Aktivt
+audio_levels_independent	Egna inställningar för detta läge
+audio_levels_max	Maxvolym
+audio_levels_gain	Förstärkning
+audio_levels_saved	Ändringarna sparas bara i detta läge.
+tags_auto_title	Fyll i automatiskt
+tags_auto_searching	Söker efter låten…
+tags_auto_none	Den här låten hittades inte.
+tags_auto_offline	Ingen anslutning till katalogen. Kontrollera internet.
+video_unlock	Lås upp
+video_lock	Lås skärmen
+video_size	Storlek
+video_background_play	Uppspelning i bakgrunden
+video_night_mode	Nattläge
+video_brightness	Ljusstyrka
+video_volume	Volym
+video_properties	Egenskaper
+video_duration	Längd
+video_resolution	Upplösning
+video_file_size	Filstorlek
+video_modified	Ändrad
+crash_last_title	Senaste oväntade avslut
+crash_last_hint	Kopiera eller dela så att vi kan åtgärda det. Sparas bara på den här telefonen.
+crash_copy	Kopiera
+hub_link_permission	Anslutning till Gateway Hub
+act_permission	Kommandon mellan familjens appar
+quick_tools	Snabbverktyg
+mode_on	På
+mode_off	Av
+look_tab_appearance	Utseende
+look_tab_player	Spelare
+look_tab_identity	Identitet
+artwork_spin	Snurra under uppspelning
+look_preview	Förhandsvisning
+look_preview_song	Exempellåt
+genre_sort_name	Namn (A–Ö)
+genre_sort_name_reverse	Namn (Ö–A)
+genre_sort_most	Flest låtar först
+genre_sort_least	Minst låtar först
+hub_ipc_title	IPC-anslutning till Gateway Hub
+hub_ipc_intro	Stone öppnar inga portar och har ingen offentlig länk: dess verktyg är bara tillgängliga för Arka (Gateway Hub) via Androids inbyggda IPC. Arka avgör vad den använder med röst, i chatten eller via sin externa brygga.
+hub_ipc_on	Arka kan använda Stones verktyg
+hub_ipc_off	Ingen utanför Stone kan använda dess verktyg
+hub_ipc_secure	Signatur verifierad · autentiserad IPC-kanal
+hub_ipc_secure_hint	Endast det officiella Arka-paketet, med din egen signatur. Varje begäran är signerad (HMAC-SHA256 per session). 0 öppna portar.
+hub_ipc_go	Gå till Hub
+hub_ipc_activity	Senaste aktivitet
+hub_ipc_none	Arka har inte anropat något ännu.
+hub_ipc_denied	nekad
+hub_ipc_no_arka	Installera Arka (Gateway Hub) för att ansluta Stone.
+hub_ipc_status_on	Ansluten via IPC
+hub_ipc_status_off	Av
+motor_folder	Målmapp
+conv_menu	Konverterare
+conv_hint	Konvertera musik till .mmpt2 och video till .mmpt5, Stones egna format: det är bara dem den spelar. Välj käll- och målmapp; originalen förblir oförändrade.
+conv_formats	Tar emot MP3, M4A, AAC, FLAC, OGG och WAV (till .mmpt2) och video MP4, MOV, M4V och 3GP (till .mmpt5, med egen videokodek; varje video tar några minuter).
+conv_source	Källmapp
+conv_destination	Målmapp
+conv_no_folder	Inte vald
+conv_pick	Välj mapp
+conv_change	Ändra
+conv_start	Starta konvertering
+conv_stop	Stoppa
+conv_slow	Konvertera i lugnt tempo
+conv_slow_hint	En låt i taget, med pauser: telefonen blir inte varm och andra appar flyter på. Tar längre tid.
+conv_same_folder	Källa och mål kan inte vara samma mapp.
+conv_progress	Konverterar %1$d av %2$d: %3$s
+conv_done	Klart: %1$d konverterade, %2$d fanns redan, %3$d med fel.
+conv_completed#one	%1$d redan konverterad låt fick omslag och taggar från originalet.
+conv_completed#other	%1$d redan konverterade låtar fick omslag och taggar från originalet.
+conv_stopped	Stoppad: %1$d konverterade, %2$d fanns redan, %3$d med fel. Du kan återuppta resten.
+conv_empty	Källmappen innehåller inget ljud eller video i ett format som stöds.
+conv_no_engine	Stones motor är inte tillgänglig på den här telefonen.
+conv_no_access	Stone kan inte läsa källmappen eller skriva till målmappen.
+new_music_channel	Ny musik att konvertera
+new_music_text	Konvertera till .mmpt2 / .mmpt5? Bara den här musiken konverteras, inte hela mappen.
+new_music_convert	Konvertera
+new_music_busy	Konverteraren körs redan. Se Inställningar › Konverterare.
+new_music_title#one	%1$d ny låt inte konverterad
+new_music_title#other	%1$d nya låtar inte konverterade
+new_music_converting#one	Konverterar %1$d ny fil…
+new_music_converting#other	Konverterar %1$d nya filer…
+color_palette	Palett
+sort_language	Språk
+tags_language_hint	T.ex.: swe, eng, svenska
+playlist_edit	Redigera
+playlist_change_image	Byt bild
+add_songs	Lägg till låtar
+add_action	Lägg till
+delete_playlist	Radera spellista
+delete_playlist_message	Listan raderas; låtarna finns kvar i ditt bibliotek.
+sort_added	Ordning tillagda
+rename	Byt namn
+playlist_remove_selected	Ta bort (%1$d)
+state_error_title	Något gick fel
+state_error_message	Det kunde inte slutföras. Du kan gå tillbaka eller försöka igen.
+state_retry	Försök igen
+state_back	Tillbaka
+state_offline	Ingen anslutning. Det som kräver internet görs när du är ansluten igen.
+state_loading	Läser in
+state_songs_message	Välj mappen där du sparar din musik så visar Stone den här.
+state_songs_action	Välj mapp med musik
+state_videos_message	Välj mappen där du sparar dina videor så visas de här.
+state_videos_action	Välj mapp med videor
+state_search_message	Prova andra ord eller rensa sökningen.
+state_smart_empty_title	Inga låtar här än
+state_favorites_message	Tryck på hjärtat för en låt så visas den här.
+state_recent_message	Låtarna du lyssnar på visas här.
+state_most_message	Lyssna på musik så ser du här vad som spelas mest.
+state_lyrics_message	Låtar med sparad låttext visas här.
+state_picker_empty_title	Inga fler låtar att lägga till
+state_picker_empty_message	Alla dina låtar finns redan i den här spellistan.
+state_playlist_name_required	Skriv ett namn på spellistan.
+state_video_date_invalid	Använd ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med ett datum som finns.
+state_hex_invalid	Använd formatet #RRGGBB, till exempel #C5A65C.
+state_cover_download_failed	Omslaget kunde inte laddas ned. Kontrollera internet eller välj ett från ditt galleri.
