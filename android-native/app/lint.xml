@@ -15,4 +15,17 @@
          until the crash log from a phone shows the cause. -->
     <issue id="OldTargetApi" severity="ignore" />
     <issue id="NewerVersionAvailable" severity="ignore" />
+    <!-- Idiomas: en las traducciones, "2024-05-31" es una fecha ISO (el guion es correcto, no un rango). -->
+    <issue id="TypographyDashes">
+        <ignore path="src/main/res/values-*/*strings.xml" />
+    </issue>
+    <!-- tools/i18n.py usa las carpetas antiguas in/iw/tl (Android las sigue leyendo) y las declara como id/he/fil
+         en locales_config.xml; lint no ve la equivalencia. -->
+    <issue id="UnusedTranslation">
+        <ignore regexp="`(in|iw|tl) \(" />
+    </issue>
+    <!-- Turco: "tek tek" significa "uno por uno", no es una palabra repetida por error. -->
+    <issue id="Typos">
+        <ignore regexp="Repeated word &quot;tek&quot;" />
+    </issue>
 </lint>
