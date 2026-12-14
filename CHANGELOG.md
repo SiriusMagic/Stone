@@ -1,4 +1,4 @@
-# Stone Kotlin 1.8.31
+# Stone Kotlin 1.8.32
 
 - **Idiomas:** Stone ahora está en 61 idiomas, con las cadenas nuevas traducidas en cada uno.
 - **Reproductor, aviones en anterior y siguiente:** el avión vuela en arco sobre Play y aterriza en su botón, y la canción cambia al instante.
