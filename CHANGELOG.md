@@ -1,5 +1,8 @@
 # Stone Kotlin 1.8.31
 
+- **Idiomas:** Stone ahora está en 61 idiomas, con las cadenas nuevas traducidas en cada uno.
+- **Reproductor, aviones en anterior y siguiente:** el avión vuela en arco sobre Play y aterriza en su botón, y la canción cambia al instante.
+- **Lint:** sin avisos nuevos en las traducciones.
 - **Biblioteca vacía con salida:** dice qué va ahí y trae el botón «Elegir carpeta con música» (o «con videos»); una
   búsqueda sin resultados explica cómo ampliarla.
 - **Silueta de carga:** al abrir Stone y mientras actualiza la biblioteca, la lista (y los videos) muestran la forma de
