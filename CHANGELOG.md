@@ -1,4 +1,4 @@
-## Sin publicar
+# Stone Kotlin 1.8.31
 
 - **Biblioteca vacía con salida:** dice qué va ahí y trae el botón «Elegir carpeta con música» (o «con videos»); una
   búsqueda sin resultados explica cómo ampliarla.
