@@ -121,7 +121,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `HomeNavigationRail.kt` (75) Landscape rail, as clean as the portrait header:
 - `LandscapeLibraryHeading.kt` (35)
 - `LayoutSelector.kt` (68) Order of the single layout button:
-- `LibraryContent.kt` (247) Callbacks used by long-press selection in the library lists.
+- `LibraryContent.kt` (248) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (28) Nothing in the library yet:
 - `LibraryHeader.kt` (55) On top:
 - `LibraryLayoutFrame.kt` (27) One content call site keeps the library alive when its surrounding layout changes.
