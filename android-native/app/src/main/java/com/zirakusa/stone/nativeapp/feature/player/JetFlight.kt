@@ -7,6 +7,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -45,7 +46,7 @@ internal class JetFlight(private val scope: CoroutineScope, private val reducedM
     /** 0–1 while flying, up to 1 + [TRAIL] while the trail fades. */
     private val time = Animatable(0f)
     private var job: Job? = null
-    var direction by mutableStateOf(0); private set
+    var direction by mutableIntStateOf(0); private set
     private var path by mutableStateOf<JetFlightPath?>(null)
     private var dome = 1f
     var previousCentre = Offset.Zero
