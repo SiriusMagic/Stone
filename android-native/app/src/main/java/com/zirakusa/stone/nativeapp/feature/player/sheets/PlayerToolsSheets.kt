@@ -1,6 +1,8 @@
 package com.zirakusa.stone.nativeapp.feature.player.sheets
 
 import android.widget.Toast
+import androidx.compose.material.icons.automirrored.filled.QueueMusic
+import androidx.compose.material.icons.automirrored.filled.PlaylistAdd
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -96,7 +98,7 @@ internal data class PlayerOptionExtra(val icon: androidx.compose.ui.graphics.vec
     val headerTitle = song?.title?.takeIf { it.isNotBlank() } ?: state.title
     val headerArtist = song?.artist?.takeIf { it.isNotBlank() } ?: state.artist
     val rows = buildList {
-        add(ToolRow(Icons.Default.PlaylistAdd, R.string.add_to_playlist, PlayerTool.Playlist))
+        add(ToolRow(Icons.AutoMirrored.Filled.PlaylistAdd, R.string.add_to_playlist, PlayerTool.Playlist))
         add(ToolRow(Icons.Default.Share, R.string.share, PlayerTool.Share))
         add(ToolRow(Icons.Default.Speed, R.string.speed, PlayerTool.Speed))
         add(ToolRow(Icons.Default.Notifications, R.string.set_ringtone, PlayerTool.Ringtone))
@@ -365,7 +367,7 @@ private fun verticalBandValue(y: Float, height: Float): Int =
             playlists.forEach { playlist -> Row(Modifier.fillMaxWidth().height(58.dp).clickable {
                 add(playlist.id, song); close()
             }, verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Default.QueueMusic, null); Text(playlist.name, Modifier.padding(start = 16.dp).weight(1f))
+                Icon(Icons.AutoMirrored.Filled.QueueMusic, null); Text(playlist.name, Modifier.padding(start = 16.dp).weight(1f))
                 if (song.id in playlist.songIds) Icon(Icons.Default.Check, null)
             } }
         }

@@ -10,11 +10,11 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.setValue
+import com.zirakusa.stone.nativeapp.data.persistence.StoneLanguages
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnostics
 import com.zirakusa.stone.nativeapp.playback.StonePlaybackService
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveSystemBarsController
-import java.util.Locale
 
 @SuppressLint("RestrictedApi")
 class MainActivity : ComponentActivity() {
@@ -32,9 +32,12 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun attachBaseContext(newBase: Context) {
-        val language = runCatching { StoneSettingsStore(newBase).read().language }.getOrDefault("es")
+        val language = runCatching {
+            StoneSettingsStore(newBase).apply { adoptSystemLanguage() }.read().language
+        }.getOrDefault("es")
         val configuration = Configuration(newBase.resources.configuration)
-        configuration.setLocale(Locale.forLanguageTag(language))
+        // setLocale also sets the layout direction: Arabic, Hebrew, Persian, Urdu and Shahmukhi read right to left.
+        configuration.setLocale(StoneLanguages.locale(language))
         super.attachBaseContext(newBase.createConfigurationContext(configuration))
     }
 

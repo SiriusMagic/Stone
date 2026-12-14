@@ -1,6 +1,8 @@
 package com.zirakusa.stone.nativeapp.feature.settings
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.foundation.clickable
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
@@ -170,7 +172,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
             } else {
                 Row(Modifier.fillMaxWidth().padding(bottom = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                     IconButton(onClick = { onPage(if (shown in legalPages) "about" else null) }) {
-                        Icon(Icons.Default.ArrowBack, stringResource(R.string.back)) }
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back)) }
                     Text(pageTitle(shown), fontSize = 24.sp, fontWeight = FontWeight.Black)
                 }
                 when (shown) {
@@ -253,7 +255,7 @@ private val legalPages = setOf("privacy", "terms", "licenses")
         Text(stringResource(label), Modifier.weight(1f).padding(horizontal = 18.dp), fontSize = 16.sp,
             fontWeight = FontWeight.SemiBold)
         if (value.isNotEmpty()) Text(value, color = StonePalette.Muted)
-        Icon(Icons.Default.ChevronRight, null, tint = StonePalette.Muted)
+        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = StonePalette.Muted)
     }
 }
 
@@ -264,6 +266,6 @@ private val legalPages = setOf("privacy", "terms", "licenses")
         Text(item.label, Modifier.weight(1f).padding(horizontal = 18.dp), fontSize = 16.sp,
             fontWeight = FontWeight.SemiBold)
         if (item.value.isNotEmpty()) Text(item.value, color = StonePalette.Muted)
-        Icon(Icons.Default.ChevronRight, null, tint = StonePalette.Muted)
+        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = StonePalette.Muted)
     }
 }

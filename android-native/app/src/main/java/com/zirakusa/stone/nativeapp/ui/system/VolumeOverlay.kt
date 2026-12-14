@@ -1,6 +1,8 @@
 package com.zirakusa.stone.nativeapp.ui.system
 
 import androidx.compose.foundation.background
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import androidx.compose.material.icons.automirrored.filled.VolumeMute
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -11,8 +13,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bedtime
 import androidx.compose.material.icons.filled.VolumeDown
-import androidx.compose.material.icons.filled.VolumeMute
-import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -64,9 +64,9 @@ import kotlin.math.roundToInt
                 verticalAlignment = Alignment.CenterVertically) {
                 Icon(when {
                     StonePlaybackService.currentMode == com.zirakusa.stone.nativeapp.playback.control.AudioMode.SLEEPY -> Icons.Default.Bedtime
-                    percent == 0 -> Icons.Default.VolumeMute
+                    percent == 0 -> Icons.AutoMirrored.Filled.VolumeMute
                     percent < 50 -> Icons.Default.VolumeDown
-                    else -> Icons.Default.VolumeUp
+                    else -> Icons.AutoMirrored.Filled.VolumeUp
                 }, stringResource(R.string.volume), tint = if (boosted) accent else Color(0xFFDADAE0),
                     modifier = Modifier.size(26.dp))
                 if (boosted) Text(stringResource(R.string.volume), Modifier.padding(start = 8.dp),

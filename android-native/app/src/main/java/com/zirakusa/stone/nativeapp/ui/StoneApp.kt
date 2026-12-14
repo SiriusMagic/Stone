@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.ui
 
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.material.icons.automirrored.filled.QueueMusic
 import androidx.compose.ui.graphics.Color
 import com.zirakusa.stone.nativeapp.ui.theme.stoneBackdrop
 import android.app.Activity
@@ -13,7 +14,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Headphones
-import androidx.compose.material.icons.filled.QueueMusic
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.ui.Alignment
@@ -423,7 +423,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                         playerOpen = true
                     }
                 })
-                add(PlayerOptionExtra(Icons.Default.QueueMusic, R.string.queue) {
+                add(PlayerOptionExtra(Icons.AutoMirrored.Filled.QueueMusic, R.string.queue) {
                     closeMiniOptions()
                     playerSheets.queueVisible = true
                 })

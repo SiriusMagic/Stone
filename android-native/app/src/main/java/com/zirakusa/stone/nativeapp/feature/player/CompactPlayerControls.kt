@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.material.icons.automirrored.filled.QueueMusic
 import androidx.compose.foundation.background
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
@@ -66,7 +67,7 @@ data class CompactPlayerActions(
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
             if (!wide) ShuffleControl(state, actions)
             IconButton(onClick = actions.lyrics) { Icon(Icons.Default.ChatBubbleOutline, stringResource(R.string.lyrics)) }
-            IconButton(onClick = actions.queue) { Icon(Icons.Default.QueueMusic, stringResource(R.string.queue)) }
+            IconButton(onClick = actions.queue) { Icon(Icons.AutoMirrored.Filled.QueueMusic, stringResource(R.string.queue)) }
             if (!wide) RepeatControl(state, actions)
         }
     }

@@ -1,6 +1,8 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import androidx.compose.foundation.background
+import androidx.compose.material.icons.automirrored.filled.PlaylistAdd
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
@@ -53,7 +55,7 @@ private val PanelColor = Color(0xFF0E0D12)
                 Box(Modifier.weight(1f).fillMaxHeight().clickable(
                     interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onClose),
                     contentAlignment = Alignment.CenterEnd) {
-                    Icon(Icons.Default.ChevronRight, null, tint = Color(0x99FFFFFF), modifier = Modifier.size(40.dp))
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Color(0x99FFFFFF), modifier = Modifier.size(40.dp))
                 }
                 Box(Modifier.fillMaxHeight().widthIn(min = 300.dp, max = 400.dp).fillMaxWidth(.40f).background(PanelColor)
                     .windowInsetsPadding(WindowInsets.displayCutout)) { content() }
@@ -99,7 +101,7 @@ private val PanelColor = Color(0xFF0E0D12)
             })) { player?.let { it.repeatMode = (it.repeatMode + 1) % 3 } }
         }
         item { HorizontalDivider(Modifier.padding(vertical = 6.dp), color = StonePalette.Border) }
-        item { OptionRow(Icons.Default.PlaylistAdd, stringResource(R.string.add_to_playlist)) { onSelect(PlayerTool.Playlist) } }
+        item { OptionRow(Icons.AutoMirrored.Filled.PlaylistAdd, stringResource(R.string.add_to_playlist)) { onSelect(PlayerTool.Playlist) } }
         item { OptionRow(Icons.Default.Edit, stringResource(R.string.information)) { onSelect(PlayerTool.Tags) } }
         item { OptionRow(Icons.Default.Delete, stringResource(R.string.delete)) { onSelect(PlayerTool.Delete) } }
     }

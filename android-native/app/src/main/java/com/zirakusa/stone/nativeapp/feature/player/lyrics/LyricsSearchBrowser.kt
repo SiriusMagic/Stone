@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player.lyrics
 
 import android.annotation.SuppressLint
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import android.net.Uri
 import android.view.ViewGroup
 import android.webkit.CookieManager
@@ -15,7 +16,6 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -62,7 +62,7 @@ private val lyricsSites = listOf(
     Column(Modifier.fillMaxSize()) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = { browserView?.takeIf { it.canGoBack() }?.goBack() ?: onClose() }) {
-                Icon(Icons.Default.ArrowBack, stringResource(R.string.back))
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back))
             }
             Text(stringResource(R.string.lyrics_browser_title), fontSize = 24.sp, fontWeight = FontWeight.Black)
         }

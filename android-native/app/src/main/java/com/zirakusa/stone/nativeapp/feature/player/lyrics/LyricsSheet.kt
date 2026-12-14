@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player.lyrics
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -115,7 +116,7 @@ private fun LyricsDocument.editableText(): String = if (synced.isNotEmpty()) {
         if (editor) {
             Column(Modifier.fillMaxSize().padding(24.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = { editor = false }) { Icon(Icons.Default.ArrowBack, stringResource(R.string.back)) }
+                    IconButton(onClick = { editor = false }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back)) }
                     Text(stringResource(
                         if (document.synced.isNotEmpty() || document.plain.isNotEmpty()) R.string.lyrics_edit
                         else R.string.lyrics_add

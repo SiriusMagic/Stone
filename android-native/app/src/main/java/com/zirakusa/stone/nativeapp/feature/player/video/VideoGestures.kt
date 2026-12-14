@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player.video
 
 import android.content.Context
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -121,7 +122,7 @@ internal data class VideoAdjustment(val side: VideoAdjustmentSide, val value: Fl
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Icon(
-                if (left) Icons.Default.WbSunny else Icons.Default.VolumeUp,
+                if (left) Icons.Default.WbSunny else Icons.AutoMirrored.Filled.VolumeUp,
                 contentDescription = if (left) "Brillo" else "Volumen",
                 tint = StonePalette.Yellow,
                 modifier = Modifier.size(20.dp)

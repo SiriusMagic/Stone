@@ -1,0 +1,619 @@
+home	Inicio
+choose_song_to_play	Elige una canción para reproducir
+open_player	Abrir reproductor
+open_video	Abrir vídeo
+app_name	Stone
+playback_channel	Reproducción
+stone	Stone
+choose_folder	Agregar carpeta
+search	Buscar canciones, artistas, álbumes…
+songs	Canciones
+folders	Carpetas
+artists	Artistas
+albums	Álbumes
+no_results	No se encontraron canciones.
+scan_failed	No se pudo actualizar la biblioteca. Se conserva la anterior; vuelve a intentarlo en un momento.
+scan_folder_unreadable	No se pudo leer %1$s. Toca aquí para elegirla de nuevo; el resto de la biblioteca sí está al día.
+playback_failed	No se pudo reproducir esta canción. Comprueba el archivo y el acceso a su carpeta.
+playback_connect_failed	No se pudo conectar con el reproductor. Vuelve a abrir Stone.
+play	Reproducir
+pause	Pausar
+next	Siguiente
+previous	Anterior
+back	Volver
+shuffle	Aleatorio
+repeat	Repetir
+volume	Volumen
+queue	A continuación
+now_playing	Reproduciendo
+seek	Posición de reproducción
+search_toggle	Buscar
+clear_search	Borrar búsqueda
+no_songs	No hay canciones todavía
+videos	Videos
+video_count#one	%1$d video
+video_count#many	%1$d videos
+video_count#other	%1$d videos
+video_details	%1$s | %2$s
+audio_only	Solo audio
+video_folders	Carpetas de videos
+video_layout_grid	Cambiar a cuadrícula
+video_layout_list	Cambiar a lista
+playlists	Playlists
+sort	Ordenar
+settings	Ajustes
+sort_title	Título (A-Z)
+sort_duration	Duración
+sort_size	Tamaño
+sort_most_played	Más escuchado
+sort_lyrics	Letras
+ascending	Ascendente
+descending	Descendente
+song_count#one	%1$d canción
+song_count#many	%1$d canciones
+song_count#other	%1$d canciones
+tap_to_play	Toca para reproducir
+player_now	REPRODUCIENDO AHORA
+close_player	Cerrar reproductor
+favorite	Favorito
+more_options	Más opciones
+equalizer	Ecualizador
+analyze_audio	Analizar audio
+compare_original	Comparar original
+lyrics	Letras
+lyrics_badge	LETRAS
+lyrics_add	Agregar letras
+lyrics_edit	Editar letras
+lyrics_paste	Pegar
+save	Guardar
+lyrics_placeholder	Pega letras o contenido LRC…
+no_lyrics	Sin letras
+search_lyrics	Buscar letras
+lyrics_browser_title	Buscar letras
+lyrics_browser_copy	Copiar
+lyrics_select_to_copy	Selecciona primero el texto de la letra.
+go_to_current_song	Ir a la canción actual
+clear_queue	Limpiar cola
+clear_queue_title	Limpiar cola de reproducción
+clear_queue_message	¿Quieres borrar la cola de reproducción actual?
+hold_to_reorder	Mantén pulsado para reordenar
+repeat_one	Repetir una
+repeat_all	Repetir todo
+tag_editor	Editor de etiquetas
+cover	Portada
+add_to_playlist	Agregar a la lista de reproducción
+share	Compartir
+speed	Velocidad
+set_ringtone	Establecer como tono de llamada
+sleep_timer	Temporizador para dormir
+sleep_timer_active	Temporizador activo
+delete	Borrar
+manage	Administrar
+delete_album	Eliminar álbum
+select_all	Seleccionar todos
+selected_count#one	%1$d seleccionada
+selected_count#many	%1$d seleccionadas
+selected_count#other	%1$d seleccionadas
+delete_selected_message#one	¿Borrar %1$d canción seleccionada?
+delete_selected_message#many	¿Borrar %1$d canciones seleccionadas?
+delete_selected_message#other	¿Borrar %1$d canciones seleccionadas?
+video_scale	Ajustar escala
+default_value	Por defecto
+off	Apagar
+minutes_later#one	%1$d minuto más tarde
+minutes_later#many	%1$d minutos más tarde
+minutes_later#other	%1$d minutos más tarde
+finish_current_track	Reproducir la última hasta el final
+custom_sleep_time	Tiempo personalizado
+hours	Hora
+minutes_short	Min
+set_sleep_timer	Establecer temporizador
+custom	Personalizado
+set_custom	Establecer
+artist	Artista
+album	Álbum
+genre	Género
+ringtone_start	Inicio del recorte: %1$s
+ringtone_ready	Tono de llamada establecido
+ringtone_failed	No se pudo establecer el tono de llamada
+allow_and_continue	Permitir y continuar
+delete_song_title	¿Borrar canción?
+delete_song_message	Esta canción se moverá a “Eliminado recientemente”. El archivo físico no se borrará ahora.
+cancel	Cancelar
+eq_normal	Normal
+eq_bass	Aumento de graves
+eq_voice	Aumento de voz
+eq_treble	Aumento de agudos
+eq_pop	Pop
+eq_custom	Personalizado
+eq_by_genre	Según el género
+eq_by_genre_hint	Al cambiar de canción aplica el ajuste de su género (Electrónica, Rock, Latín…). Sin género, usa tu ajuste.
+eq_hiphop	HipHop
+eq_rock	Rock
+eq_electronic	Electrónica
+eq_heavy_metal	Heavy metal
+eq_rnb	R&B
+eq_folk	Folk
+eq_dance	Baile
+eq_jazz	Jazz
+eq_classical	Clásico
+eq_latin	Latín
+favorite_songs	Canciones favoritas
+recently_played	Recientemente reproducidas
+most_played	Más reproducido
+with_lyrics	Con letras
+new_playlist	Nueva playlist
+playlist_name	Nombre de la playlist
+create	Crear
+add_to_playlist_title	Agregar a playlist
+no_playlists	Crea una playlist primero
+recently_deleted	Eliminado recientemente
+restore	Restaurar
+recently_deleted_hint	Restaura o borra permanentemente del dispositivo.
+trash_empty	La papelera está vacía.
+empty_trash	Vaciar
+delete_forever	Eliminar para siempre
+delete_forever_title	¿Eliminar para siempre?
+delete_forever_message#one	El archivo de %1$d canción se borrará del dispositivo. No se puede deshacer.
+delete_forever_message#many	Los archivos de %1$d canciones se borrarán del dispositivo. No se puede deshacer.
+delete_forever_message#other	Los archivos de %1$d canciones se borrarán del dispositivo. No se puede deshacer.
+delete_forever_failed#one	No se pudo borrar %1$d archivo. Comprueba el permiso de la carpeta.
+delete_forever_failed#many	No se pudieron borrar %1$d archivos. Comprueba el permiso de la carpeta.
+delete_forever_failed#other	No se pudieron borrar %1$d archivos. Comprueba el permiso de la carpeta.
+video_media	Video
+no_videos	No hay videos todavía
+choose_video_folder	Elegir carpeta de videos
+hardware_acceleration	Aceleración de hardware
+hardware_acceleration_intro	La disponibilidad depende del dispositivo, la salida de audio y el formato.
+accel_automatic	Automático
+accel_disabled	Deshabilitado
+accel_decoding	Aceleración de decodificación
+accel_full	Aceleración completa
+accel_adaptive	Ultra ahorro de batería
+accel_automatic_info	Android selecciona la ruta compatible.
+accel_disabled_info	No solicita aceleración adicional.
+accel_decoding_info	Prefiere decodificación por hardware cuando está disponible.
+accel_full_info	Prioriza el offload de audio cuando el hardware es compatible.
+accel_adaptive_info	Reduce al máximo el trabajo sostenido: libera la CPU cuando la salida de audio lo permite y mantiene un fallback seguro.
+hardware_acceleration_note	La aceleración de decodificación y el audio offload no son equivalentes. Android puede usar una ruta convencional como fallback.
+settings_theme	Tema
+immersive_screen	Pantalla inmersiva
+immersive_screen_hint	Oculta las barras del sistema en toda la aplicación: inicio, biblioteca, reproductores, vídeos, playlists y ajustes. Android puede mostrarlas temporalmente mediante un gesto.
+settings_language	Idioma
+settings_playback	Ajustes de reproducción
+video_settings	Vídeo
+video_settings_hint	Los vídeos horizontales se abren en modo inmersivo y llenan la pantalla sin deformarse. Puedes cambiar el encuadre desde los controles del reproductor.
+video_controls	Controles de vídeo
+video_controls_hint	Elige y ordena los iconos que aparecen debajo de la vista previa y en el reproductor de vídeo.
+video_preview_empty	Vista previa de vídeo
+video_preview_empty_hint	Elige un vídeo para comenzar. Stone conservará aquí el último que reproduzcas.
+move_up	Subir
+move_down	Bajar
+video_scale_auto	Automático (ZOOM horizontal, FIT vertical)
+video_scale_fit	Ajustar (FIT, sin recortar)
+video_scale_zoom	Llenar (ZOOM, conserva proporción)
+video_scale_fill	Estirar (FILL, puede deformar)
+video_scale_toggle	Cambiar encuadre
+settings_search_hint	Buscar un ajuste…
+settings_no_results	No se encontraron ajustes con esa búsqueda.
+settings_section_library	Biblioteca
+settings_section_system	Sistema
+settings_section_appearance	Personalización
+settings_section_about	Ayuda y acerca de Stone
+playback_section_mode	Modo y calidad
+playback_section_behavior	Comportamiento
+audio_mode	Modo de reproducción
+system_diagnostics	Diagnóstico avanzado del sistema
+system_diagnostics_hint	Estado de Stone, memoria, CPU, audio, batería y temperatura bajo demanda.
+diagnostics_system_status	Estado del sistema
+diagnostics_device	Dispositivo
+diagnostics_device_model	Modelo
+diagnostics_android	Android
+diagnostics_api_level	Nivel de API
+audio_diagnostics_intro	Estas métricas solo se leen cuando abres esta pantalla. Stone no mantiene un monitor en segundo plano.
+refresh_metrics	Actualizar métricas
+device_ram_used	RAM utilizada del dispositivo
+ram_available	RAM disponible
+process_heap	Memoria de Stone
+battery_level	Batería
+diagnostics_running	Analizando…
+start_diagnostics	Iniciar diagnóstico
+diagnostics_summary	Resumen
+device_memory	Memoria del dispositivo
+diagnostics_audio	Audio
+audio_ab_title	Prueba A/B de audio (solo diagnóstico)
+audio_ab_hint	A conserva el comportamiento actual. B libera LoudnessEnhancer sin cambiar el volumen de Android ni el de Stone.
+audio_ab_mode_a	Modo A: comportamiento actual
+audio_ab_mode_b	Modo B: LoudnessEnhancer liberado
+audio_ab_mark_loud	Marcar aumento
+audio_ab_mark_normal	Marcar normalización
+diagnostics_energy	Energía
+diagnostics_advanced	Diagnóstico avanzado
+diagnostic_status	Estado
+cpu_stone	CPU de Stone
+cpu_threads	Hilos activos
+pss_total	PSS total
+pss_native	PSS nativa
+pss_dalvik	PSS administrada
+native_heap	Heap nativo
+audio_route	Ruta de audio
+audio_errors	Errores de reproducción
+audio_latency	Latencia
+battery_temperature	Temperatura de batería
+charging_state	Carga
+charging	Cargando
+not_charging	No cargando
+thermal_status	Estado térmico
+low_memory	Memoria baja
+low_memory_threshold	Umbral de memoria baja
+session_samples	Muestras de sesión
+not_available	No disponible
+stone_consumption	Consumo de Stone
+stone_consumption_hint	Solo métricas del proceso de Stone; no representan el consumo total del teléfono.
+diagnostics_limitations	La latencia física, el consumo exacto en mAh y algunas propiedades del dispositivo no están disponibles mediante APIs universales de Android. No se interpretan como mediciones reales.
+export_diagnostics	Compartir informe JSON
+audio_mode_intro	Elige cómo quieres escuchar tu música.
+audio_mode_battery	Ahorro de batería
+audio_mode_balanced	Balanceado
+audio_mode_hifi	Cine
+audio_mode_battery_info	Reduce el trabajo del procesador y suspende los efectos de audio mientras este modo está activo para priorizar la autonomía.
+audio_mode_balanced_info	Equilibrio entre consumo, estabilidad y calidad.
+audio_mode_hifi_info	Calidad prioritaria y aceleración completa cuando el dispositivo lo permite.
+quick_action_activated	%1$s activado
+about_stone	Sobre Stone
+feedback_title	Opiniones y sugerencias
+feedback_report_bug	Reportar error
+feedback_suggest_feature	Sugerir función
+feedback_send_opinion	Enviar opinión
+feedback_category	Categoría
+feedback_add_attachment	Agregar captura
+feedback_remove_attachment	Quitar adjunto
+feedback_include_technical	Incluir versión, Android y pantalla actual (opcional)
+feedback_review_before_share	Nada se envía automáticamente. Tú eliges la aplicación para compartirlo.
+feedback_share_title	Compartir reporte de Stone
+feedback_subject	Reporte de Stone
+feedback_no_share_app	No hay una aplicación disponible para compartir el reporte.
+feedback_type_line	Tipo: %1$s
+feedback_category_line	Categoría: %1$s
+feedback_technical_header	Información técnica autorizada
+feedback_app_version	Versión de Stone: %1$s
+feedback_android_version	Android: %1$s (API %2$d)
+feedback_current_screen	Pantalla: %1$s
+feedback_shake_title	Agitar para reportar
+feedback_shake_hint	Abre el formulario al detectar una sacudida deliberada.
+feedback_lyrics	Letras
+feedback_ads	Anuncios
+feedback_missing_file	Archivo no encontrado
+feedback_unplayable	El archivo no se puede reproducir
+feedback_stops	Se detiene la música
+feedback_slow	Aplicación lenta
+feedback_other	Otros
+feedback_details	Detalles *
+feedback_details_hint	Describe tu opinión, sugerencia o problema…
+feedback_attachments	Capturas de pantalla o videos (opcional)
+music_reminders	Recordatorios musicales
+version_label	Versión %1$s
+rate_stone	Calificarnos
+privacy_policy	Política de privacidad
+terms_service	Términos de servicio
+open_source_licenses	Licencias de código abierto
+copyright_stone	© 2026 Stone.
+theme_dark	Carbón
+theme_gray	Gris
+theme_midnight	Medianoche
+theme_amoled	Negro AMOLED
+theme_light	Claro
+play_with_others	Reproduce junto con otras aplicaciones
+play_with_others_hint	Permite mezclar el audio de Stone con otras aplicaciones.
+gapless	Reproducción sin pausas
+gapless_hint	Une las canciones sin silencio entre ellas y salta el silencio grabado al principio y al final de cada archivo.
+crossfade	Crossfade
+crossfade_hint	Baja el volumen al final de cada canción y lo sube al empezar la siguiente.
+notify_new_files	Notificación de nuevos archivos
+audio_output_intro	Consulta la salida que Android está usando actualmente. La selección avanzada depende del sistema y del dispositivo conectado.
+audio_output_current	Salida actual
+audio_output_open_settings	Abrir ajustes de sonido del sistema
+restore_defaults	Restaurar configuración predeterminada
+playlist_cover_title	Portada de la playlist
+playlist_cover_message	Elige una portada personalizada o vuelve al mosaico automático de carátulas.
+choose_cover	Elegir portada
+restore_automatic_cover	Restaurar automática
+playing	Reproduciendo
+empty_playlist	Playlist vacía
+video_metadata_description	Descripción o comentario
+video_metadata_author	Autor o creador
+video_metadata_date	Fecha
+video_metadata_genre	Género
+video_metadata_frame	Usar fotograma actual
+video_metadata_internal_status	Los cambios de un video .mmpt5 se guardan en Stone, sin reescribir el archivo.
+video_metadata_saved_native	Metadatos escritos en el archivo y guardados en Stone.
+video_metadata_saved_internal	Metadatos guardados en Stone; el archivo original no se modificó.
+video_metadata_native_failed	No se pudo modificar el archivo. Los cambios se guardaron en Stone.
+video_metadata_keywords	Etiquetas (palabras clave)
+video_metadata_keywords_hint	concierto, en vivo, 2024
+video_metadata_date_hint	AAAA o AAAA-MM-DD
+video_metadata_remove_cover	Quitar miniatura
+video_metadata_image_failed	No se pudo guardar la imagen
+video_metadata_save_failed	No se pudieron guardar los metadatos
+device_scan	Escanear todo el dispositivo
+device_scan_subtitle	Busca tus .mmpt2 y .mmpt5 en el índice de Android. Si no aparecen, elige su carpeta.
+device_scan_hint	Stone usa el índice multimedia de Android: es rápido y no abre cada archivo. Las carpetas elegidas a mano siguen funcionando.
+auto_rescan	Escanear automáticamente
+auto_rescan_subtitle	Actualiza la biblioteca al abrir Stone (como máximo cada 15 minutos).
+device_scan_granted	Permiso concedido: se escanea todo el dispositivo.
+device_scan_missing	Falta el permiso de música y vídeos.
+device_scan_grant	Conceder permiso
+device_scan_open_settings	Abrir ajustes de la aplicación
+tags_saved_in_file	Etiquetas guardadas en el archivo original.
+tags_format_unsupported	Solo se editan las etiquetas de los .mmpt2. Convierte este archivo primero.
+audio_mode_sleepy	Dormilón
+audio_mode_sleepy_info	Para escuchar en la cama sin molestar: el volumen máximo queda en el 10 % y hasta el nivel más bajo suena suave. Ahorra batería.
+audio_mode_sports	Deportes
+audio_mode_sports_info	Para concentrarse al moverse: buena calidad y reproducción estable. Pensado para usar con cancelación de ruido.
+anc_coming_soon	La cancelación de ruido llegará con audífonos cableados. Aún no está disponible.
+anc	Cancelación de ruido (ANC)
+folder_count#one	%1$d carpeta
+folder_count#many	%1$d carpetas
+folder_count#other	%1$d carpetas
+video_rotate	Rotar pantalla
+video_rewind_10	Retroceder 10 s
+video_forward_10	Avanzar 10 s
+video_mute	Silenciar
+play_mode	Modo de reproducción
+information	Información
+video_scale_short_auto	Automático
+video_scale_short_fit	Original
+video_scale_short_zoom	Llenar
+video_scale_short_fill	Estirar
+repeat_off	Sin repetir
+hold_speed_banner	velocidad de reproducción
+selection_add_to	Agregar a
+selection_play_next	Reproducir a continuación
+selection_no_playlists	Aún no tienes listas. Créalas en la pestaña Playlists.
+close	Cerrar
+tags_edit_title	Editar etiquetas
+video_edit_title	Editar información de video
+tags_suggestion	Información de la canción recomendada
+tags_suggestion_name	Nombre: %1$s
+tags_suggestion_artist	Artista: %1$s
+tags_replace	Reemplazar
+tags_name	Nombre
+tags_artist_hint	Escribe el nombre del artista
+tags_change	Cambiar
+tags_path	Ruta del archivo
+tags_duration	Duración
+tags_size	Tamaño
+video_more_details	Más detalles
+color_gold	Dorado
+color_blue	Azul
+color_white	Blanco
+color_coffee	Café
+color_green	Verde
+color_red	Rojo
+color_purple	Morado
+color_pink	Rosa
+color_soft	Gris suave
+color_accent	Igual que el acento
+theme_coffee	Café
+theme_golden	Dorado oscuro
+custom_intro	Cambia colores, tamaños, imágenes y nombre de Stone. Los cambios se ven al instante.
+custom_accent	Color de acento (líneas, marcados, iconos activos)
+custom_text_color	Color de las letras
+custom_icon_color	Color de los iconos
+custom_font_size	Tamaño de letra
+custom_icon_size	Tamaño de iconos
+custom_background	Imagen de fondo
+custom_avatar	Tu propia imagen (solo dentro de Stone)
+custom_pick_image	Elegir de la galería
+custom_remove_image	Quitar
+custom_app_name	Nombre de la app
+custom_app_name_hint	Se muestra dentro de Stone y en el acceso directo.
+custom_shortcut	Crear acceso directo con este nombre e imagen
+custom_shortcut_hint	Android no permite que una app cambie su propio icono o nombre del cajón; el acceso directo aparece en tu pantalla de inicio con la imagen y el nombre que elijas.
+custom_shortcut_unsupported	Tu lanzador no admite accesos directos fijados.
+custom_reset	Restablecer personalización
+audio_mode_custom	Personalizado
+audio_mode_custom_info	Tu propio volumen máximo y ganancia (Ajustes › Niveles de audio).
+audio_levels_title	Niveles de audio
+audio_levels_intro	Ajusta el volumen máximo y la ganancia de cada modo. La ganancia baja o sube el sonido por encima del volumen de Android.
+audio_levels_battery	Ahorro de batería usa siempre el 100 % de Android, sin efectos.
+audio_levels_reset	Restablecer niveles
+layout_compact_action	Cambiar a lista compacta
+theme_ocean	Océano
+theme_forest	Bosque
+theme_wine	Vino
+theme_violet	Violeta
+theme_slate	Pizarra
+api_copied	Copiado
+api_confirm_title	Un agente quiere hacer un cambio
+api_confirm_allow	Permitir
+api_confirm_deny	Denegar
+color_orange	Naranja
+color_teal	Turquesa
+color_custom	Mío
+custom_hex	Hex
+custom_hue	Tono
+custom_saturation	Saturación
+custom_brightness	Brillo
+custom_color_hint	Mueve los deslizadores o escribe un color como #3FA7FF.
+custom_launcher_icon	Mascota e icono de inicio
+custom_launcher_icon_hint	La mascota elegida aparece dentro de Stone y como icono en tu pantalla de inicio. Algunos lanzadores tardan unos segundos en actualizarlo.
+sleep_timer_remaining	Quedan %1$s · hasta las %2$s
+sleep_add_minutes	+%1$d min
+sleep_fade_out	Bajar el volumen poco a poco al final
+sleep_fade_out_hint	Durante el último medio minuto el sonido se apaga suavemente.
+sleep_end_of_track	Al terminar esta canción
+crossfade_seconds	%1$d s
+mascot_penguin	Pingüino
+mascot_panda	Panda
+mascot_koala	Koala
+mascot_otter	Nutria
+feedback_header_hint	Cuéntanos tu sugerencia, idea o problema para ayudarnos a mejorar la app.
+feedback_send_report	Enviar reporte
+feedback_send_suggestion	Enviar sugerencia
+onboarding_choose_language	Elige tu idioma
+onboarding_start	Empezar
+onboarding_permission_title	Para reproducir tu música y tus vídeos
+onboarding_permission_hint	Permite que Stone acceda a la música y los vídeos de este teléfono. La búsqueda empieza en cuanto lo permites, para que al entrar ya estén listos.
+lyrics_auto_title	Buscar automáticamente
+lyrics_auto_searching	Buscando en lrclib.net…
+lyrics_auto_none	No se encontró esta canción. Prueba en la web.
+lyrics_auto_offline	Sin conexión con lrclib.net. Prueba en la web.
+lyrics_auto_web	Buscar en la web
+lyrics_auto_synced	sincronizada
+lyrics_auto_plain	texto
+lyrics_auto_match	Coincidencia: %1$d%%
+lyrics_browser_select_hint	Pulsa Copiar: Stone detecta la letra y la lleva al editor. Si no la encuentra, selecciónala en la página.
+custom_background_wallpaper	Fondo de pantalla
+custom_background_focus	Foco
+custom_background_opacity	Opacidad: %1$d%%
+custom_background_hint	Con más opacidad la foto se ve más, pero el texto se lee peor. Foco aclara el centro y oscurece los bordes.
+lyrics_browser_failed	La página no cargó. Revisa la conexión o prueba otra fuente arriba.
+new_files_split	Canciones: %1$d · Vídeos: %2$d
+notify_new_files_hint	Avisa cuando un escaneo encuentra canciones o vídeos nuevos.
+new_files_title#one	%1$d archivo nuevo en Stone
+new_files_title#many	%1$d archivos nuevos en Stone
+new_files_title#other	%1$d archivos nuevos en Stone
+play_mode_all	Repetir todo
+play_mode_one	Repetir una canción
+play_mode_shuffle	Mezclar todo
+playlist_no_songs_yet	Sin canciones aún
+artwork_shape	Forma de portada
+artwork_round	Forma redonda
+artwork_square	Forma cuadrada
+artwork_fullscreen	Pantalla completa
+artwork_fullscreen_hint	La portada ocupa todo el reproductor, detrás de los controles
+genres	Géneros
+genre_unknown	Sin género
+genre_count#one	%1$d género
+genre_count#many	%1$d géneros
+genre_count#other	%1$d géneros
+custom_font_style	Tipo de letra
+custom_font_roman	Romana
+custom_font_italic	Cursiva
+widget_idle	Toca para abrir Stone
+widget_description	Controla la música desde la pantalla de inicio
+recommendations_title	Recomendaciones para ti
+recommendations_empty	Añade más música para recibir recomendaciones.
+lyrics_follow	Seguir la canción
+lyrics_file_saved	Letras guardadas también dentro del archivo: viajan con la canción al compartirla.
+lyrics_file_failed	Letras guardadas en Stone, pero no en el archivo: %1$s
+lyrics_file_unsupported	Letras guardadas en Stone. Solo los .mmpt2 guardan la letra dentro del archivo.
+settings_section_audio	Audio
+settings_section_video	Vídeo
+settings_section_notifications	Notificaciones
+personalization_title	Temas y personalización
+notify_songs	Canciones nuevas
+notify_videos	Vídeos nuevos
+notify_when	Cuándo avisar
+notify_instant	Al momento
+notify_scheduled	En un resumen diario a una hora
+notify_time	Hora del resumen
+reminder_time	Hora del recordatorio
+music_reminders_hint	Una invitación diaria a escuchar música, a la hora que elijas.
+reminder_title	Hora de tu música
+reminder_text	Toca para abrir Stone y seguir escuchando.
+notify_inexact	Android puede adelantar o retrasar unos minutos los avisos programados para ahorrar batería.
+settings_output_and_alerts	Salida de audio
+audio_levels_pick	Selecciona un modo para ajustar su sonido.
+audio_levels_sleepy_hint	Sonido suave
+audio_levels_balanced_hint	Uso diario
+audio_levels_hifi_hint	Mayor intensidad
+audio_levels_custom_hint	A tu medida
+audio_levels_active	Activo
+audio_levels_independent	Configuración independiente de este modo
+audio_levels_max	Volumen máximo
+audio_levels_gain	Ganancia
+audio_levels_saved	Los cambios se guardan en este modo.
+tags_auto_title	Completar automáticamente
+tags_auto_searching	Buscando la canción…
+tags_auto_none	No se encontró esta canción.
+tags_auto_offline	Sin conexión con el catálogo. Revisa internet.
+video_unlock	Desbloquear
+video_lock	Bloquear pantalla
+video_size	Tamaño
+video_background_play	Reproducción en segundo plano
+video_night_mode	Modo nocturno
+video_brightness	Brillo
+video_volume	Volumen
+video_properties	Propiedades
+video_duration	Duración
+video_resolution	Resolución
+video_file_size	Tamaño del archivo
+video_modified	Modificado
+crash_last_title	Último cierre inesperado
+crash_last_hint	Cópialo o compártelo para que podamos arreglarlo. Solo está guardado en este teléfono.
+crash_copy	Copiar
+hub_link_permission	Vincular con Gateway Hub
+act_permission	Órdenes entre apps de la familia
+quick_tools	Herramientas rápidas
+mode_on	Activado
+mode_off	Desactivado
+look_tab_appearance	Apariencia
+look_tab_player	Reproductor
+look_tab_identity	Identidad
+artwork_spin	Girar al reproducir
+look_preview	Vista previa
+look_preview_song	Canción de ejemplo
+genre_sort_name	Nombre (A–Z)
+genre_sort_name_reverse	Nombre (Z–A)
+genre_sort_most	Más canciones primero
+genre_sort_least	Menos canciones primero
+hub_ipc_title	Conexión IPC con Gateway Hub
+hub_ipc_intro	Stone no abre puertos ni tiene enlace público: sus herramientas solo llegan a Arka (Gateway Hub) por IPC nativo de Android. Arka decide qué se usa por voz, por chat o por su puente externo.
+hub_ipc_on	Arka puede usar las herramientas de Stone
+hub_ipc_off	Nadie fuera de Stone puede usar sus herramientas
+hub_ipc_secure	Firma verificada · Canal IPC autenticado
+hub_ipc_secure_hint	Solo el paquete oficial de Arka, con tu misma firma. Cada petición va firmada (HMAC-SHA256 por sesión). 0 puertos abiertos.
+hub_ipc_go	Ir al Hub
+hub_ipc_activity	Actividad reciente
+hub_ipc_none	Aún no hay llamadas de Arka.
+hub_ipc_denied	Rechazada
+hub_ipc_no_arka	Instala Arka (Gateway Hub) para conectar Stone.
+hub_ipc_status_on	Conectado por IPC
+hub_ipc_status_off	Apagada
+motor_folder	Carpeta de destino
+conv_menu	Convertidor
+conv_hint	Convierte tu música a .mmpt2 y tus videos a .mmpt5, los formatos propios de Stone: él solo reproduce esos. Elige la carpeta de origen y la de destino; los originales no se tocan.
+conv_formats	Entra MP3, M4A, AAC, FLAC, OGG y WAV (a .mmpt2) y videos MP4, MOV, M4V y 3GP (a .mmpt5, con el códec de video propio; tarda unos minutos por video).
+conv_source	Carpeta de origen
+conv_destination	Carpeta de destino
+conv_no_folder	Sin elegir
+conv_pick	Elegir carpeta
+conv_change	Cambiar
+conv_start	Iniciar conversión
+conv_stop	Detener
+conv_slow	Convertir sin prisa
+conv_slow_hint	Una canción a la vez, con pausas: el teléfono va más fresco y el resto de apps, fluidas. Tarda más.
+conv_same_folder	El origen y el destino no pueden ser la misma carpeta.
+conv_progress	Convirtiendo %1$d de %2$d: %3$s
+conv_done	Listo: %1$d convertidos, %2$d ya estaban, %3$d con error.
+conv_completed#one	%1$d ya convertida recibió portada y etiquetas del original.
+conv_completed#many	%1$d ya convertidas recibieron portada y etiquetas del original.
+conv_completed#other	%1$d ya convertidas recibieron portada y etiquetas del original.
+conv_stopped	Detenido: %1$d convertidos, %2$d ya estaban, %3$d con error. Lo que falta se puede retomar.
+conv_empty	No hay audio ni video en un formato soportado en la carpeta de origen.
+conv_no_engine	El motor de Stone no está disponible en este teléfono.
+conv_no_access	Stone no puede leer la carpeta de origen o escribir en la de destino.
+new_music_channel	Música nueva para convertir
+new_music_text	¿Convertirla a .mmpt2 / .mmpt5? Solo se convierte esta música, no toda la carpeta.
+new_music_convert	Convertir
+new_music_busy	El convertidor ya está trabajando. Míralo en Ajustes › Convertidor.
+new_music_title#one	%1$d canción nueva sin convertir
+new_music_title#many	%1$d canciones nuevas sin convertir
+new_music_title#other	%1$d canciones nuevas sin convertir
+new_music_converting#one	Convirtiendo %1$d archivo nuevo…
+new_music_converting#many	Convirtiendo %1$d archivos nuevos…
+new_music_converting#other	Convirtiendo %1$d archivos nuevos…
+color_palette	Paleta
+sort_language	Idioma
+tags_language_hint	Ej.: spa, eng, Español
+playlist_edit	Editar
+playlist_change_image	Cambiar imagen
+add_songs	Agregar canciones
+add_action	Agregar
+delete_playlist	Eliminar lista de reproducción
+delete_playlist_message	Se elimina la lista; las canciones se quedan en tu biblioteca.
+sort_added	Orden de agregado
+rename	Cambiar nombre
+playlist_remove_selected	Quitar (%1$d)

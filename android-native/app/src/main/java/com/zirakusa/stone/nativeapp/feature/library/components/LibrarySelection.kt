@@ -1,6 +1,8 @@
 package com.zirakusa.stone.nativeapp.feature.library.components
 
 import androidx.compose.foundation.clickable
+import com.zirakusa.stone.nativeapp.ui.components.mirrorInRtl
+import androidx.compose.material.icons.automirrored.filled.PlaylistAdd
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -35,7 +37,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 @Composable internal fun SelectionHeader(selected: Int, total: Int, onExit: () -> Unit, onToggleAll: () -> Unit) {
     Column(Modifier.fillMaxWidth()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = onExit) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back)) }
+            IconButton(onClick = onExit) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back), modifier = Modifier.mirrorInRtl()) }
             Text(pluralStringResource(R.plurals.selected_count, selected, selected), fontSize = 20.sp,
                 fontWeight = FontWeight.Bold)
         }
@@ -55,7 +57,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
         Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(vertical = 8.dp),
             horizontalArrangement = Arrangement.SpaceEvenly) {
             if (!videos) {
-                SelectionAction(Icons.Default.PlaylistAdd, R.string.selection_add_to, enabled, onAddTo)
+                SelectionAction(Icons.AutoMirrored.Filled.PlaylistAdd, R.string.selection_add_to, enabled, onAddTo)
                 SelectionAction(Icons.Default.QueuePlayNext, R.string.selection_play_next, enabled, onPlayNext)
             }
             SelectionAction(R.string.share, enabled, onShare) { pressed, tint ->

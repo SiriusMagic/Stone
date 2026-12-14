@@ -1,6 +1,7 @@
 package com.zirakusa.stone.nativeapp.feature.player.tags
 
 import androidx.compose.foundation.border
+import com.zirakusa.stone.nativeapp.ui.components.mirrorInRtl
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
@@ -33,7 +34,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
                 Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back)) }
+                    IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBackIosNew, stringResource(R.string.back), modifier = Modifier.mirrorInRtl()) }
                     Text(stringResource(title), Modifier.weight(1f), fontSize = 21.sp, fontWeight = FontWeight.Bold)
                     Button(onClick = onSave, enabled = canSave && !busy, colors = ButtonDefaults.buttonColors(
                         containerColor = StonePalette.Yellow, contentColor = StonePalette.OnAccent)) { Text(stringResource(R.string.save)) }
