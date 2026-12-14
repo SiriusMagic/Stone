@@ -161,8 +161,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `MiniPlayerOptionsPanel.kt` (70) Right-side options panel used only by the horizontal mini player.
 - `PlayerArtwork.kt` (63) Cover in the portrait player, in the shape chosen in Ajustes › Personalizado:
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
+- `PlayerBarIcons.kt` (58) The two icons of the player's bottom bar, drawn to match the reference:
 - `PlayerProgress.kt` (107)
-- `PlayerScreen.kt` (233) Horizontal swipe changes tracks;
+- `PlayerScreen.kt` (227) Horizontal swipe changes tracks;
 - `PlayerTransport.kt` (78) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
@@ -174,7 +175,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricsSearchBrowser.kt` (118) Search engines offered as chips;
 - `LyricsSheet.kt` (227)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
-- `PlayerLyricChip.kt` (88) Compact lyric window under the player controls:
+- `PlayerLyricChip.kt` (86) Compact lyric window under the player controls:
 
 ## app/feature/player/sheets
 - `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
