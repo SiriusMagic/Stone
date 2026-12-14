@@ -11,6 +11,7 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -31,6 +32,8 @@ import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsMatcher
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsTextCleaner
+import com.zirakusa.stone.nativeapp.ui.components.StoneErrorState
+import com.zirakusa.stone.nativeapp.ui.components.StoneOfflineBanner
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
 /** Search engines offered as chips; each turns "title artist" into a search URL. */
@@ -71,34 +74,41 @@ private val lyricsSites = listOf(
                 FilterChip(site == index, { site = index; browserView?.loadUrl(url(query)) }, { Text(name) })
             }
         }
+        StoneOfflineBanner()
         if (loading in 1..99) LinearProgressIndicator({ loading / 100f }, Modifier.fillMaxWidth(), color = StonePalette.Yellow)
-        if (failed) Text(stringResource(R.string.lyrics_browser_failed), Modifier.padding(16.dp), color = StonePalette.Muted)
-        AndroidView(factory = { webContext ->
-            WebView(webContext).apply {
-                layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
-                setBackgroundColor(android.graphics.Color.WHITE)
-                settings.javaScriptEnabled = true
-                settings.domStorageEnabled = true
-                settings.loadWithOverviewMode = true
-                settings.useWideViewPort = true
-                settings.builtInZoomControls = true
-                settings.displayZoomControls = false
-                CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
-                webChromeClient = object : WebChromeClient() {
-                    override fun onProgressChanged(view: WebView, newProgress: Int) { loading = newProgress }
-                }
-                webViewClient = object : WebViewClient() {
-                    override fun onPageStarted(view: WebView, url: String?, favicon: android.graphics.Bitmap?) { failed = false }
-                    override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
-                        if (request.isForMainFrame) failed = true
+        Box(Modifier.weight(1f).fillMaxWidth()) {
+            AndroidView(factory = { webContext ->
+                WebView(webContext).apply {
+                    layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+                    setBackgroundColor(android.graphics.Color.WHITE)
+                    settings.javaScriptEnabled = true
+                    settings.domStorageEnabled = true
+                    settings.loadWithOverviewMode = true
+                    settings.useWideViewPort = true
+                    settings.builtInZoomControls = true
+                    settings.displayZoomControls = false
+                    CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
+                    webChromeClient = object : WebChromeClient() {
+                        override fun onProgressChanged(view: WebView, newProgress: Int) { loading = newProgress }
                     }
-                    // Links stay inside this browser, except app links (intent:, market:) which are ignored.
-                    override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest) =
-                        request.url.scheme !in setOf("http", "https")
-                }
-                loadUrl(lyricsSites[0].second(query))
-            }.also { browserView = it }
-        }, modifier = Modifier.weight(1f).fillMaxWidth())
+                    webViewClient = object : WebViewClient() {
+                        override fun onPageStarted(view: WebView, url: String?, favicon: android.graphics.Bitmap?) { failed = false }
+                        override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
+                            if (request.isForMainFrame) failed = true
+                        }
+                        // Links stay inside this browser, except app links (intent:, market:) which are ignored.
+                        override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest) =
+                            request.url.scheme !in setOf("http", "https")
+                    }
+                    loadUrl(lyricsSites[0].second(query))
+                }.also { browserView = it }
+            }, modifier = Modifier.fillMaxSize())
+            // The page did not load: say so over the blank page, with a way back and «Reintentar».
+            if (failed) StoneErrorState(onBack = { browserView?.takeIf { it.canGoBack() }?.goBack() ?: onClose() },
+                modifier = Modifier.background(StonePalette.Background),
+                message = stringResource(R.string.lyrics_browser_failed),
+                onRetry = { failed = false; browserView?.reload() })
+        }
         Text(stringResource(R.string.lyrics_browser_select_hint), color = StonePalette.Muted,
             fontSize = 12.sp, modifier = Modifier.padding(horizontal = 18.dp, vertical = 6.dp))
         Button(enabled = browserView != null, onClick = {

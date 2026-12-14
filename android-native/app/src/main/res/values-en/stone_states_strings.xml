@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Something went wrong</string>
+    <string name="state_error_message">It couldn\'t be completed. You can go back or try again.</string>
+    <string name="state_retry">Try again</string>
+    <string name="state_back">Back</string>
+    <string name="state_offline">No connection. Anything that needs the internet will happen when you are back online.</string>
+    <string name="state_loading">Loading</string>
+    <string name="state_songs_message">Choose the folder where you keep your music and Stone will show it here.</string>
+    <string name="state_songs_action">Pick a folder with music</string>
+    <string name="state_videos_message">Choose the folder where you keep your videos and they will show up here.</string>
+    <string name="state_videos_action">Pick a folder with videos</string>
+    <string name="state_search_message">Try other words or clear the search.</string>
+    <string name="state_smart_empty_title">No songs here yet</string>
+    <string name="state_favorites_message">Tap the heart on a song and it will show up here.</string>
+    <string name="state_recent_message">Songs you listen to will show up here.</string>
+    <string name="state_most_message">Listen to music and your most played songs will show up here.</string>
+    <string name="state_lyrics_message">Songs with saved lyrics will show up here.</string>
+    <string name="state_picker_empty_title">No songs left to add</string>
+    <string name="state_picker_empty_message">All your songs are already in this playlist.</string>
+    <string name="state_playlist_name_required">Type a name for the playlist.</string>
+    <string name="state_video_date_invalid">Use YYYY, YYYY-MM or YYYY-MM-DD with a date that exists.</string>
+    <string name="state_hex_invalid">Use the #RRGGBB format, for example #C5A65C.</string>
+    <string name="state_cover_download_failed">The cover could not be downloaded. Check the internet or pick one from your gallery.</string>
+</resources>
