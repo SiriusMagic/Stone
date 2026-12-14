@@ -1,18 +1,13 @@
 package com.zirakusa.stone.nativeapp.feature.library.video
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.pluralStringResource
-import androidx.compose.ui.res.stringResource
 import com.zirakusa.stone.core.Song
-import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.user.SongActions
 import com.zirakusa.stone.nativeapp.feature.player.sheets.TagEditorSheet
-import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
+import com.zirakusa.stone.nativeapp.feature.library.components.BinAnchor
+import com.zirakusa.stone.nativeapp.feature.library.components.DeleteSelectionDialog
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectionActionBar
 
 /** Long-press selection for video grids/lists (Videos, Shorts, Movies). */
@@ -21,6 +16,7 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionActionBa
     var ids by mutableStateOf(emptySet<String>())
     var editing by mutableStateOf<Song?>(null)
     var confirmDelete by mutableStateOf(false)
+    val bin = BinAnchor()
 
     fun start(song: Song) { active = true; ids = setOf(song.id) }
     fun toggle(song: Song) { ids = if (song.id in ids) ids - song.id else ids + song.id }
@@ -40,14 +36,11 @@ internal fun VideoSelectionState.click(song: Song, play: () -> Unit) = if (activ
         TagEditorSheet(song, close = { selection.editing = null },
             saved = { selection.editing = null; selection.exit(); onTagsSaved() })
     }
-    if (selection.confirmDelete) AlertDialog(onDismissRequest = { selection.confirmDelete = false },
-        title = { ImmersiveWindowEffect(); Text(stringResource(R.string.delete)) },
-        text = { Text(pluralStringResource(R.plurals.delete_selected_message, selection.ids.size, selection.ids.size)) },
-        confirmButton = { TextButton(onClick = {
-            videos.filter { it.id in selection.ids }.forEach(onDelete)
-            selection.confirmDelete = false; selection.exit()
-        }) { Text(stringResource(R.string.delete)) } },
-        dismissButton = { TextButton(onClick = { selection.confirmDelete = false }) { Text(stringResource(R.string.cancel)) } })
+    if (selection.confirmDelete) DeleteSelectionDialog(count = selection.ids.size, bin = selection.bin,
+        onDismiss = { selection.confirmDelete = false }) {
+        videos.filter { it.id in selection.ids }.forEach(onDelete)
+        selection.confirmDelete = false; selection.exit()
+    }
 }
 
 @Composable internal fun VideoSelectionBar(selection: VideoSelectionState, videos: List<Song>) {
@@ -55,5 +48,5 @@ internal fun VideoSelectionState.click(song: Song, play: () -> Unit) = if (activ
     if (selection.active) SelectionActionBar(videos = true, enabled = selection.ids.isNotEmpty(),
         onAddTo = {}, onPlayNext = {},
         onShare = { runCatching { SongActions.shareMany(context, videos.filter { it.id in selection.ids }) } },
-        onDelete = { selection.confirmDelete = true })
+        onDelete = { selection.confirmDelete = true }, bin = selection.bin)
 }

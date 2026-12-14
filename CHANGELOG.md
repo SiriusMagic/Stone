@@ -1,3 +1,8 @@
+# Sin publicar
+
+- **Borrar selección, con burbujas al basurero:** al confirmar «Borrar» en canciones o videos, unas burbujas vuelan
+  desde el botón hasta la papelera de la barra de abajo, y solo entonces se borra.
+
 # Stone Kotlin 1.8.32
 
 - **Idiomas:** Stone ahora está en 61 idiomas, con las cadenas nuevas traducidas en cada uno.

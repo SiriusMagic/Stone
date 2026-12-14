@@ -26,6 +26,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
@@ -52,7 +54,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
 /** Bottom actions for the selection. Songs: add to, play next, share, delete. Videos: share, delete. */
 @Composable internal fun SelectionActionBar(videos: Boolean, enabled: Boolean, onAddTo: () -> Unit,
-    onPlayNext: () -> Unit, onShare: () -> Unit, onDelete: () -> Unit) {
+    onPlayNext: () -> Unit, onShare: () -> Unit, onDelete: () -> Unit, bin: BinAnchor? = null) {
     Surface(color = StonePalette.Surface, shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp), tonalElevation = 8.dp) {
         Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(vertical = 8.dp),
             horizontalArrangement = Arrangement.SpaceEvenly) {
@@ -66,7 +68,9 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                 LaunchedEffect(Unit) { delay(350); hello = false }
                 LetterEnvelopeIcon(pressed || hello, tint, StonePalette.Surface)
             }
-            SelectionAction(R.string.delete, enabled, onDelete) { pressed, tint -> AnimatedBinIcon(pressed, tint) }
+            SelectionAction(R.string.delete, enabled, onDelete) { pressed, tint ->
+                AnimatedBinIcon(pressed, tint, Modifier.onGloballyPositioned { bin?.center = it.boundsInRoot().center })
+            }
         }
     }
 }

@@ -74,6 +74,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
     var selectedIds by remember(collection) { mutableStateOf<Set<String>>(emptySet()) }
     var menuVisible by remember(collection) { mutableStateOf(false) }
     var deleteConfirmVisible by remember(collection) { mutableStateOf(false) }
+    val bin = remember { BinAnchor() }
     var pickPlaylist by remember { mutableStateOf(false) }
     var tagSong by remember { mutableStateOf<Song?>(null) }
     val context = androidx.compose.ui.platform.LocalContext.current
@@ -206,7 +207,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
         onAddTo = { pickPlaylist = true },
         onPlayNext = { selectionActions.onPlayNext(selectedSongs); managing = false; selectedIds = emptySet() },
         onShare = { runCatching { com.zirakusa.stone.nativeapp.data.library.user.SongActions.shareMany(context, selectedSongs) } },
-        onDelete = { deleteConfirmVisible = true })
+        onDelete = { deleteConfirmVisible = true }, bin = bin)
     }
     if (menuVisible) ModalBottomSheet(onDismissRequest = { menuVisible = false }) {
         ImmersiveWindowEffect()
@@ -227,16 +228,11 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
         com.zirakusa.stone.nativeapp.feature.player.sheets.TagEditorSheet(song, close = { tagSong = null },
             saved = { tagSong = null; managing = false; selectedIds = emptySet(); selectionActions.onTagsSaved() })
     }
-    if (deleteConfirmVisible) AlertDialog(onDismissRequest = { deleteConfirmVisible = false },
-        title = { ImmersiveWindowEffect(); Text(stringResource(R.string.delete)) },
-        text = { Text(pluralStringResource(R.plurals.delete_selected_message, selectedIds.size, selectedIds.size)) },
-        confirmButton = { TextButton(onClick = {
-            visible.filter { it.id in selectedIds }.forEach(onDelete)
-            deleteConfirmVisible = false; managing = false; selectedIds = emptySet()
-        }) { Text(stringResource(R.string.delete)) } },
-        dismissButton = { TextButton(onClick = { deleteConfirmVisible = false }) {
-            Text(stringResource(R.string.cancel))
-        } })
+    if (deleteConfirmVisible) DeleteSelectionDialog(count = selectedIds.size, bin = bin,
+        onDismiss = { deleteConfirmVisible = false }) {
+        visible.filter { it.id in selectedIds }.forEach(onDelete)
+        deleteConfirmVisible = false; managing = false; selectedIds = emptySet()
+    }
 }
 
 /** Callbacks used by long-press selection in the library lists. */
