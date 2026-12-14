@@ -156,6 +156,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/player
 - `ActivityLookup.kt` (13) The Activity behind a Compose context (rotation, brightness, picture-in-picture).
 - `CompactPlayerControls.kt` (89)
+- `JetFlight.kt` (142) Time the jet takes to go round Play;
+- `JetFlightPath.kt` (55) Route of the jet that leaves the previous or next button when it is tapped:
 - `LandscapePlayerPanel.kt` (89)
 - `LandscapeVinylPlayer.kt` (193) One full turn of the record moves the song this far (like scratching a real vinyl).
 - `LibraryPlaybackPane.kt` (79)
@@ -166,7 +168,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlayerBarIcons.kt` (58) The two icons of the player's bottom bar, drawn to match the reference:
 - `PlayerProgress.kt` (107)
 - `PlayerScreen.kt` (227) Horizontal swipe changes tracks;
-- `PlayerTransport.kt` (78) Shuffle · previous · PLAY · next · repeat.
+- `PlayerTransport.kt` (90) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
 ## app/feature/player/lyrics
@@ -305,7 +307,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LauncherIcon.kt` (73) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
 - `StoneLook.kt` (150) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
-- `StoneTheme.kt` (108) Depth by tone:
+- `StoneTheme.kt` (110) Depth by tone:
 
 ## core/
 - `GenreOrder.kt` (37) The «Géneros» grid:

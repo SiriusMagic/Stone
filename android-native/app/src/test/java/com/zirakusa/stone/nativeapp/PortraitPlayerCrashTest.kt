@@ -4,6 +4,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
 import com.github.takahirom.roborazzi.captureRoboImage
 import androidx.test.core.app.ApplicationProvider
 import com.zirakusa.stone.core.Song
@@ -65,6 +66,12 @@ class PortraitPlayerCrashTest {
             repeat(30) { compose.mainClock.advanceTimeBy(100) }
         }
         StoneLook.artworkShape = "square"
+        // Next changes the song at once; its jet flies over Play and lands back on the button.
+        compose.onAllNodesWithContentDescription(text(R.string.next))[0].performClick()
+        repeat(7) { compose.mainClock.advanceTimeBy(100) }
+        compose.onRoot().captureRoboImage("build/screenshots/stone-player-jet.png")
+        repeat(25) { compose.mainClock.advanceTimeBy(100) }
+        compose.onAllNodesWithContentDescription(text(R.string.next))[0].assertExists()
     }
 
     /** Opening a video from the mini player in portrait (the landscape player already worked). */

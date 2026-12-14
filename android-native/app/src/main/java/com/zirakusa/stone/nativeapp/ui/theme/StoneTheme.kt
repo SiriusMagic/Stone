@@ -26,6 +26,8 @@ object StonePalette {
     val Danger = Color(0xFFEF4444)
     /** Filled destructive button; darker so white text keeps its contrast. */
     val DangerStrong = Color(0xFFDC2626)
+    /** Flame behind the jet that flies over Play when skipping songs (it is fire, not an accent). */
+    val Afterburner = Color(0xFFFF9124)
     /** Text and icon colours chosen in Personalizado. */
     var Text by mutableStateOf(Color.White)
     var IconTint by mutableStateOf(Color.White)
