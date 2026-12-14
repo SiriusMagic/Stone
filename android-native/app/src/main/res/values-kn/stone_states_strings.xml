@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">ಏನೋ ತಪ್ಪಾಗಿದೆ</string>
+    <string name="state_error_message">ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನೀವು ಹಿಂದಕ್ಕೆ ಹೋಗಬಹುದು ಅಥವಾ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಬಹುದು.</string>
+    <string name="state_retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="state_back">ಹಿಂದೆ</string>
+    <string name="state_offline">ಸಂಪರ್ಕವಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಬೇಕಾದವು ಸಂಪರ್ಕ ಮರಳಿದಾಗ ನಡೆಯುತ್ತವೆ.</string>
+    <string name="state_loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="state_songs_message">ನೀವು ಸಂಗೀತ ಇಡುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ, Stone ಅದನ್ನು ಇಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.</string>
+    <string name="state_songs_action">ಸಂಗೀತ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="state_videos_message">ನೀವು ವೀಡಿಯೊಗಳನ್ನು ಇಡುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ, ಅವು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="state_videos_action">ವೀಡಿಯೊ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="state_search_message">ಬೇರೆ ಪದಗಳನ್ನು ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಹುಡುಕಾಟವನ್ನು ತೆರವುಗೊಳಿಸಿ.</string>
+    <string name="state_smart_empty_title">ಇಲ್ಲಿ ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ</string>
+    <string name="state_favorites_message">ಹಾಡಿನ ಹೃದಯವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ಅದು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.</string>
+    <string name="state_recent_message">ನೀವು ಕೇಳುವ ಹಾಡುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="state_most_message">ಸಂಗೀತ ಕೇಳಿ, ಹೆಚ್ಚು ಮೊಳಗುವುದನ್ನು ಇಲ್ಲಿ ನೋಡುತ್ತೀರಿ.</string>
+    <string name="state_lyrics_message">ಉಳಿಸಿದ ಸಾಹಿತ್ಯವಿರುವ ಹಾಡುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="state_picker_empty_title">ಸೇರಿಸಲು ಯಾವ ಹಾಡೂ ಉಳಿದಿಲ್ಲ</string>
+    <string name="state_picker_empty_message">ನಿಮ್ಮ ಎಲ್ಲಾ ಹಾಡುಗಳು ಈಗಾಗಲೇ ಈ ಪ್ಲೇಲಿಸ್ಟ್‌ನಲ್ಲಿವೆ.</string>
+    <string name="state_playlist_name_required">ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಹೆಸರು ಬರೆಯಿರಿ.</string>
+    <string name="state_video_date_invalid">ಇರುವ ದಿನಾಂಕದೊಂದಿಗೆ 2024, 2024-05 ಅಥವಾ 2024-05-31 ಬಳಸಿ.</string>
+    <string name="state_hex_invalid">#RRGGBB ಸ್ವರೂಪ ಬಳಸಿ, ಉದಾ. #C5A65C.</string>
+    <string name="state_cover_download_failed">ಕವರ್ ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಗ್ಯಾಲರಿಯಿಂದ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+</resources>

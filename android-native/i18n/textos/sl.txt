@@ -623,3 +623,25 @@ delete_playlist_message	Seznam bo izbrisan; skladbe ostanejo v vaši knjižnici.
 sort_added	Vrstni red dodajanja
 rename	Preimenuj
 playlist_remove_selected	Odstrani (%1$d)
+state_error_title	Nekaj je šlo narobe
+state_error_message	Tega ni bilo mogoče dokončati. Lahko se vrnete ali poskusite znova.
+state_retry	Poskusi znova
+state_back	Nazaj
+state_offline	Ni povezave. Kar potrebuje internet, bo opravljeno, ko se znova povežete.
+state_loading	Nalaganje
+state_songs_message	Izberite mapo, v kateri hranite glasbo, in Stone jo bo prikazal tukaj.
+state_songs_action	Izberi mapo z glasbo
+state_videos_message	Izberite mapo, v kateri hranite videe, in prikazali se bodo tukaj.
+state_videos_action	Izberi mapo z videi
+state_search_message	Poskusite z drugimi besedami ali počistite iskanje.
+state_smart_empty_title	Tukaj še ni skladb
+state_favorites_message	Tapnite srce pri skladbi in prikazala se bo tukaj.
+state_recent_message	Skladbe, ki jih poslušate, se bodo prikazale tukaj.
+state_most_message	Poslušajte glasbo in tukaj boste videli, kaj se največ predvaja.
+state_lyrics_message	Skladbe s shranjenim besedilom se bodo prikazale tukaj.
+state_picker_empty_title	Ni več skladb za dodajanje
+state_picker_empty_message	Vse vaše skladbe so že na tem seznamu predvajanja.
+state_playlist_name_required	Vpišite ime seznama predvajanja.
+state_video_date_invalid	Uporabite LLLL, LLLL-MM ali LLLL-MM-DD z datumom, ki obstaja.
+state_hex_invalid	Uporabite obliko #RRGGBB, na primer #C5A65C.
+state_cover_download_failed	Naslovnice ni bilo mogoče prenesti. Preverite internet ali izberite eno iz galerije.

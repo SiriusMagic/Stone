@@ -597,3 +597,25 @@ delete_playlist_message	A lista törlődik; a dalok a könyvtárában maradnak.
 sort_added	Hozzáadás sorrendje
 rename	Átnevezés
 playlist_remove_selected	Eltávolítás (%1$d)
+state_error_title	Hiba történt
+state_error_message	Nem sikerült befejezni. Visszaléphetsz vagy újrapróbálhatod.
+state_retry	Újra
+state_back	Vissza
+state_offline	Nincs kapcsolat. Ami internetet igényel, az a kapcsolat visszatérésekor történik meg.
+state_loading	Betöltés
+state_songs_message	Válaszd ki a mappát, ahol a zenéidet tartod, és a Stone itt mutatja meg.
+state_songs_action	Zenemappa kiválasztása
+state_videos_message	Válaszd ki a mappát, ahol a videóidat tartod, és itt jelennek meg.
+state_videos_action	Videómappa kiválasztása
+state_search_message	Próbálj más szavakat, vagy töröld a keresést.
+state_smart_empty_title	Még nincsenek itt dalok
+state_favorites_message	Koppints egy dal szívére, és itt jelenik meg.
+state_recent_message	A meghallgatott dalok itt jelennek meg.
+state_most_message	Hallgass zenét, és itt látod, mi szól a legtöbbet.
+state_lyrics_message	A mentett dalszövegű dalok itt jelennek meg.
+state_picker_empty_title	Nincs több hozzáadható dal
+state_picker_empty_message	Minden dalod már szerepel ezen a lejátszási listán.
+state_playlist_name_required	Írj nevet a lejátszási listának.
+state_video_date_invalid	Használd az ÉÉÉÉ, ÉÉÉÉ-HH vagy ÉÉÉÉ-HH-NN formát létező dátummal.
+state_hex_invalid	Használd a #RRGGBB formátumot, például #C5A65C.
+state_cover_download_failed	Nem sikerült letölteni a borítót. Ellenőrizd az internetet, vagy válassz egyet a galériádból.

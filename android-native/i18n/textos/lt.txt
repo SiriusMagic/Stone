@@ -623,3 +623,25 @@ delete_playlist_message	Grojaraštis bus ištrintas; dainos liks jūsų bibliote
 sort_added	Pridėjimo tvarka
 rename	Pervadinti
 playlist_remove_selected	Pašalinti (%1$d)
+state_error_title	Kažkas nepavyko
+state_error_message	Nepavyko užbaigti. Galite grįžti arba bandyti dar kartą.
+state_retry	Bandyti dar kartą
+state_back	Atgal
+state_offline	Nėra ryšio. Tai, kam reikia interneto, bus atlikta, kai vėl prisijungsite.
+state_loading	Įkeliama
+state_songs_message	Pasirinkite aplanką, kuriame laikote muziką, ir Stone ją parodys čia.
+state_songs_action	Pasirinkti aplanką su muzika
+state_videos_message	Pasirinkite aplanką, kuriame laikote vaizdo įrašus, ir jie atsiras čia.
+state_videos_action	Pasirinkti aplanką su vaizdo įrašais
+state_search_message	Pabandykite kitus žodžius arba išvalykite paiešką.
+state_smart_empty_title	Čia dar nėra dainų
+state_favorites_message	Palieskite dainos širdelę ir ji atsiras čia.
+state_recent_message	Dainos, kurių klausotės, atsiras čia.
+state_most_message	Klausykitės muzikos ir čia matysite, kas skamba dažniausiai.
+state_lyrics_message	Dainos su išsaugotais žodžiais atsiras čia.
+state_picker_empty_title	Nebeliko dainų, kurias būtų galima pridėti
+state_picker_empty_message	Visos jūsų dainos jau yra šiame grojaraštyje.
+state_playlist_name_required	Įrašykite grojaraščio pavadinimą.
+state_video_date_invalid	Naudokite 2024, 2024-05 arba 2024-05-31 su egzistuojančia data.
+state_hex_invalid	Naudokite formatą #RRGGBB, pavyzdžiui, #C5A65C.
+state_cover_download_failed	Nepavyko atsisiųsti viršelio. Patikrinkite internetą arba pasirinkite vieną iš galerijos.

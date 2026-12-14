@@ -610,3 +610,25 @@ delete_playlist_message	Popis će biti izbrisan; pjesme ostaju u vašoj knjižni
 sort_added	Redoslijed dodavanja
 rename	Preimenuj
 playlist_remove_selected	Ukloni (%1$d)
+state_error_title	Nešto je pošlo po zlu
+state_error_message	Nije se moglo dovršiti. Možeš se vratiti ili pokušati ponovno.
+state_retry	Pokušaj ponovno
+state_back	Natrag
+state_offline	Nema veze. Ono što treba internet obavit će se kad se ponovno povežeš.
+state_loading	Učitavanje
+state_songs_message	Odaberi mapu u kojoj držiš glazbu i Stone će je prikazati ovdje.
+state_songs_action	Odaberi mapu s glazbom
+state_videos_message	Odaberi mapu u kojoj držiš videozapise i pojavit će se ovdje.
+state_videos_action	Odaberi mapu s videozapisima
+state_search_message	Pokušaj s drugim riječima ili obriši pretragu.
+state_smart_empty_title	Ovdje još nema pjesama
+state_favorites_message	Dodirni srce pjesme i pojavit će se ovdje.
+state_recent_message	Pjesme koje slušaš pojavit će se ovdje.
+state_most_message	Slušaj glazbu i ovdje ćeš vidjeti što se najviše pušta.
+state_lyrics_message	Pjesme sa spremljenim tekstom pojavit će se ovdje.
+state_picker_empty_title	Nema više pjesama za dodavanje
+state_picker_empty_message	Sve tvoje pjesme već su na ovom popisu za reprodukciju.
+state_playlist_name_required	Upiši naziv popisa za reprodukciju.
+state_video_date_invalid	Koristi GGGG, GGGG-MM ili GGGG-MM-DD s datumom koji postoji.
+state_hex_invalid	Koristi format #RRGGBB, na primjer #C5A65C.
+state_cover_download_failed	Omot se nije mogao preuzeti. Provjeri internet ili odaberi jedan iz galerije.

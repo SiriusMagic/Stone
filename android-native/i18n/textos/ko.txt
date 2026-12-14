@@ -584,3 +584,25 @@ delete_playlist_message	목록은 삭제되지만 노래는 라이브러리에 �
 sort_added	추가한 순서
 rename	이름 변경
 playlist_remove_selected	삭제 (%1$d)
+state_error_title	문제가 발생했습니다
+state_error_message	완료할 수 없습니다. 돌아가거나 다시 시도할 수 있습니다.
+state_retry	다시 시도
+state_back	돌아가기
+state_offline	연결되어 있지 않습니다. 인터넷이 필요한 작업은 연결되면 진행됩니다.
+state_loading	불러오는 중
+state_songs_message	음악을 저장한 폴더를 선택하면 Stone이 여기에 표시합니다.
+state_songs_action	음악 폴더 선택
+state_videos_message	동영상을 저장한 폴더를 선택하면 여기에 표시됩니다.
+state_videos_action	동영상 폴더 선택
+state_search_message	다른 검색어를 사용하거나 검색을 지우세요.
+state_smart_empty_title	아직 노래가 없습니다
+state_favorites_message	노래의 하트를 탭하면 여기에 표시됩니다.
+state_recent_message	들은 노래가 여기에 표시됩니다.
+state_most_message	음악을 들으면 가장 많이 재생한 곡이 여기에 표시됩니다.
+state_lyrics_message	가사가 저장된 노래가 여기에 표시됩니다.
+state_picker_empty_title	추가할 노래가 없습니다
+state_picker_empty_message	모든 노래가 이미 이 재생목록에 있습니다.
+state_playlist_name_required	재생목록 이름을 입력하세요.
+state_video_date_invalid	실제 날짜로 YYYY, YYYY-MM 또는 YYYY-MM-DD 형식을 사용하세요.
+state_hex_invalid	#RRGGBB 형식을 사용하세요(예: #C5A65C).
+state_cover_download_failed	커버를 다운로드할 수 없습니다. 인터넷을 확인하거나 갤러리에서 선택하세요.

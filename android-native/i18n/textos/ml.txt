@@ -597,3 +597,25 @@ delete_playlist_message	പ്ലേലിസ്റ്റ് ഇല്ലാത�
 sort_added	ചേർത്ത ക്രമത്തിൽ
 rename	പേര് മാറ്റുക
 playlist_remove_selected	നീക്കം ചെയ്യുക (%1$d)
+state_error_title	എന്തോ പിശക് സംഭവിച്ചു
+state_error_message	പൂർത്തിയാക്കാനായില്ല. നിങ്ങൾക്ക് മടങ്ങാം അല്ലെങ്കിൽ വീണ്ടും ശ്രമിക്കാം.
+state_retry	വീണ്ടും ശ്രമിക്കുക
+state_back	മടങ്ങുക
+state_offline	കണക്ഷനില്ല. ഇന്റർനെറ്റ് വേണ്ടവ കണക്ഷൻ തിരികെ വരുമ്പോൾ ചെയ്യും.
+state_loading	ലോഡ് ചെയ്യുന്നു
+state_songs_message	നിങ്ങൾ സംഗീതം സൂക്ഷിക്കുന്ന ഫോൾഡർ തിരഞ്ഞെടുക്കുക, Stone അത് ഇവിടെ കാണിക്കും.
+state_songs_action	സംഗീത ഫോൾഡർ തിരഞ്ഞെടുക്കുക
+state_videos_message	നിങ്ങൾ വീഡിയോകൾ സൂക്ഷിക്കുന്ന ഫോൾഡർ തിരഞ്ഞെടുക്കുക, അവ ഇവിടെ കാണാം.
+state_videos_action	വീഡിയോ ഫോൾഡർ തിരഞ്ഞെടുക്കുക
+state_search_message	മറ്റ് വാക്കുകൾ ശ്രമിക്കുക അല്ലെങ്കിൽ തിരയൽ മായ്ക്കുക.
+state_smart_empty_title	ഇവിടെ ഇതുവരെ ഗാനങ്ങളില്ല
+state_favorites_message	ഒരു ഗാനത്തിന്റെ ഹൃദയത്തിൽ ടാപ്പ് ചെയ്യുക, അത് ഇവിടെ കാണാം.
+state_recent_message	നിങ്ങൾ കേൾക്കുന്ന ഗാനങ്ങൾ ഇവിടെ കാണാം.
+state_most_message	സംഗീതം കേൾക്കുക, ഏറ്റവും കൂടുതൽ കേട്ടവ ഇവിടെ കാണാം.
+state_lyrics_message	സംരക്ഷിച്ച വരികളുള്ള ഗാനങ്ങൾ ഇവിടെ കാണാം.
+state_picker_empty_title	ചേർക്കാൻ ഗാനങ്ങളൊന്നും ബാക്കിയില്ല
+state_picker_empty_message	നിങ്ങളുടെ എല്ലാ ഗാനങ്ങളും ഇതിനകം ഈ പ്ലേലിസ്റ്റിലുണ്ട്.
+state_playlist_name_required	പ്ലേലിസ്റ്റിന് ഒരു പേര് എഴുതുക.
+state_video_date_invalid	നിലവിലുള്ള തീയതിയോടെ 2024, 2024-05 അല്ലെങ്കിൽ 2024-05-31 ഉപയോഗിക്കുക.
+state_hex_invalid	#RRGGBB ഫോർമാറ്റ് ഉപയോഗിക്കുക, ഉദാ. #C5A65C.
+state_cover_download_failed	കവർ ഡൗൺലോഡ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിക്കുക അല്ലെങ്കിൽ ഗാലറിയിൽ നിന്ന് ഒന്ന് തിരഞ്ഞെടുക്കുക.

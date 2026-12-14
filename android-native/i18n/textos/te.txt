@@ -597,3 +597,25 @@ delete_playlist_message	ప్లేలిస్ట్ తొలగించబ�
 sort_added	జోడించిన క్రమంలో
 rename	పేరు మార్చండి
 playlist_remove_selected	తీసివేయండి (%1$d)
+state_error_title	ఏదో తప్పు జరిగింది
+state_error_message	పూర్తి చేయడం సాధ్యం కాలేదు. మీరు వెనక్కి వెళ్లవచ్చు లేదా మళ్లీ ప్రయత్నించవచ్చు.
+state_retry	మళ్లీ ప్రయత్నించండి
+state_back	వెనుకకు
+state_offline	కనెక్షన్ లేదు. ఇంటర్నెట్ అవసరమైనవి కనెక్షన్ తిరిగి వచ్చినప్పుడు జరుగుతాయి.
+state_loading	లోడ్ అవుతోంది
+state_songs_message	మీరు సంగీతం ఉంచే ఫోల్డర్‌ను ఎంచుకోండి, Stone దాన్ని ఇక్కడ చూపిస్తుంది.
+state_songs_action	సంగీత ఫోల్డర్‌ను ఎంచుకోండి
+state_videos_message	మీరు వీడియోలు ఉంచే ఫోల్డర్‌ను ఎంచుకోండి, అవి ఇక్కడ కనిపిస్తాయి.
+state_videos_action	వీడియో ఫోల్డర్‌ను ఎంచుకోండి
+state_search_message	వేరే పదాలు ప్రయత్నించండి లేదా శోధనను క్లియర్ చేయండి.
+state_smart_empty_title	ఇక్కడ ఇంకా పాటలు లేవు
+state_favorites_message	పాట హృదయాన్ని నొక్కండి, అది ఇక్కడ కనిపిస్తుంది.
+state_recent_message	మీరు వినే పాటలు ఇక్కడ కనిపిస్తాయి.
+state_most_message	సంగీతం వినండి, ఎక్కువగా ఏది మోగుతుందో ఇక్కడ చూస్తారు.
+state_lyrics_message	సేవ్ చేసిన సాహిత్యం ఉన్న పాటలు ఇక్కడ కనిపిస్తాయి.
+state_picker_empty_title	జోడించడానికి పాటలు ఏవీ మిగలలేదు
+state_picker_empty_message	మీ పాటలన్నీ ఇప్పటికే ఈ ప్లేలిస్ట్‌లో ఉన్నాయి.
+state_playlist_name_required	ప్లేలిస్ట్‌కు ఒక పేరు రాయండి.
+state_video_date_invalid	ఉన్న తేదీతో 2024, 2024-05 లేదా 2024-05-31 ఉపయోగించండి.
+state_hex_invalid	#RRGGBB ఫార్మాట్ ఉపయోగించండి, ఉదా. #C5A65C.
+state_cover_download_failed	కవర్‌ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. ఇంటర్నెట్ చూడండి లేదా మీ గ్యాలరీ నుండి ఒకటి ఎంచుకోండి.

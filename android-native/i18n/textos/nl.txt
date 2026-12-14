@@ -597,3 +597,25 @@ delete_playlist_message	De lijst wordt verwijderd; de nummers blijven in je bibl
 sort_added	Volgorde van toevoegen
 rename	Naam wijzigen
 playlist_remove_selected	Verwijderen (%1$d)
+state_error_title	Er ging iets mis
+state_error_message	Het kon niet worden voltooid. Je kunt teruggaan of het opnieuw proberen.
+state_retry	Opnieuw proberen
+state_back	Terug
+state_offline	Geen verbinding. Wat internet nodig heeft, gebeurt zodra je weer verbonden bent.
+state_loading	Laden
+state_songs_message	Kies de map waarin je je muziek bewaart en Stone toont die hier.
+state_songs_action	Map met muziek kiezen
+state_videos_message	Kies de map waarin je je video's bewaart en ze verschijnen hier.
+state_videos_action	Map met video's kiezen
+state_search_message	Probeer andere woorden of wis de zoekopdracht.
+state_smart_empty_title	Hier staan nog geen nummers
+state_favorites_message	Tik op het hartje van een nummer en het verschijnt hier.
+state_recent_message	De nummers die je beluistert, verschijnen hier.
+state_most_message	Luister muziek en hier zie je wat het meest speelt.
+state_lyrics_message	Nummers met opgeslagen songtekst verschijnen hier.
+state_picker_empty_title	Geen nummers meer om toe te voegen
+state_picker_empty_message	Al je nummers staan al in deze afspeellijst.
+state_playlist_name_required	Typ een naam voor de afspeellijst.
+state_video_date_invalid	Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met een datum die bestaat.
+state_hex_invalid	Gebruik het formaat #RRGGBB, bijvoorbeeld #C5A65C.
+state_cover_download_failed	De hoes kon niet worden gedownload. Controleer het internet of kies er een uit je galerij.

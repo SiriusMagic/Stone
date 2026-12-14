@@ -597,3 +597,25 @@ delete_playlist_message	Pleýlist pozular; aýdymlar kitaphanaňyzda galar.
 sort_added	Goşulan tertibinde
 rename	Adyny üýtget
 playlist_remove_selected	Aýyr (%1$d)
+state_error_title	Bir zat ýalňyş boldy
+state_error_message	Tamamlap bolmady. Yza gaýdyp ýa-da täzeden synanyşyp bilersiňiz.
+state_retry	Täzeden synanyş
+state_back	Yza
+state_offline	Baglanyşyk ýok. Internet gerek zatlar baglanyşyk dikelende ýerine ýetiriler.
+state_loading	Ýüklenýär
+state_songs_message	Sazyňyzy saklaýan bukjaňyzy saýlaň, Stone ony şu ýerde görkezer.
+state_songs_action	Saz bukjasyny saýla
+state_videos_message	Wideolaryňyzy saklaýan bukjaňyzy saýlaň, olar şu ýerde peýda bolar.
+state_videos_action	Wideo bukjasyny saýla
+state_search_message	Başga sözler bilen synanyşyň ýa-da gözlegi arassalaň.
+state_smart_empty_title	Bu ýerde entek aýdym ýok
+state_favorites_message	Aýdymyň ýüregine basyň, ol şu ýerde peýda bolar.
+state_recent_message	Diňleýän aýdymlaryňyz şu ýerde peýda bolar.
+state_most_message	Saz diňläň, bu ýerde iň köp ýaňlanýanlary görersiňiz.
+state_lyrics_message	Sözleri saklanan aýdymlar şu ýerde peýda bolar.
+state_picker_empty_title	Goşmak üçin aýdym galmady
+state_picker_empty_message	Ähli aýdymlaryňyz eýýäm bu pleýlistde.
+state_playlist_name_required	Pleýlist üçin at ýazyň.
+state_video_date_invalid	Bar bolan sene bilen 2024, 2024-05 ýa-da 2024-05-31 görnüşini ulanyň.
+state_hex_invalid	#RRGGBB formatyny ulanyň, mysal üçin #C5A65C.
+state_cover_download_failed	Örtügi ýükläp bolmady. Interneti barlaň ýa-da galereýaňyzdan birini saýlaň.

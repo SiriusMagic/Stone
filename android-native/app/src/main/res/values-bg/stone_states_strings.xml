@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Нещо се обърка</string>
+    <string name="state_error_message">Не можа да се завърши. Можете да се върнете или да опитате отново.</string>
+    <string name="state_retry">Опитай отново</string>
+    <string name="state_back">Назад</string>
+    <string name="state_offline">Няма връзка. Това, което изисква интернет, ще се изпълни при повторна връзка.</string>
+    <string name="state_loading">Зарежда се</string>
+    <string name="state_songs_message">Изберете папката, в която пазите музиката си, и Stone ще я покаже тук.</string>
+    <string name="state_songs_action">Избери папка с музика</string>
+    <string name="state_videos_message">Изберете папката, в която пазите видеоклиповете си, и те ще се появят тук.</string>
+    <string name="state_videos_action">Избери папка с видеоклипове</string>
+    <string name="state_search_message">Опитайте с други думи или изчистете търсенето.</string>
+    <string name="state_smart_empty_title">Тук все още няма песни</string>
+    <string name="state_favorites_message">Докоснете сърцето на песен и тя ще се появи тук.</string>
+    <string name="state_recent_message">Песните, които слушате, ще се появяват тук.</string>
+    <string name="state_most_message">Слушайте музика и тук ще виждате какво звучи най-често.</string>
+    <string name="state_lyrics_message">Песните със запазен текст ще се появяват тук.</string>
+    <string name="state_picker_empty_title">Няма останали песни за добавяне</string>
+    <string name="state_picker_empty_message">Всичките ви песни вече са в този плейлист.</string>
+    <string name="state_playlist_name_required">Напишете име за плейлиста.</string>
+    <string name="state_video_date_invalid">Използвайте ГГГГ, ГГГГ-ММ или ГГГГ-ММ-ДД със съществуваща дата.</string>
+    <string name="state_hex_invalid">Използвайте формата #RRGGBB, например #C5A65C.</string>
+    <string name="state_cover_download_failed">Обложката не можа да се изтегли. Проверете интернета или изберете една от галерията.</string>
+</resources>

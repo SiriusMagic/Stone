@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Nimadir xato ketdi</string>
+    <string name="state_error_message">Yakunlab bo‘lmadi. Orqaga qaytishingiz yoki qayta urinishingiz mumkin.</string>
+    <string name="state_retry">Qayta urinish</string>
+    <string name="state_back">Orqaga</string>
+    <string name="state_offline">Aloqa yo‘q. Internet talab qiladigan ishlar aloqa tiklanganda bajariladi.</string>
+    <string name="state_loading">Yuklanmoqda</string>
+    <string name="state_songs_message">Musiqangizni saqlaydigan jildni tanlang, Stone uni shu yerda ko‘rsatadi.</string>
+    <string name="state_songs_action">Musiqa jildini tanlash</string>
+    <string name="state_videos_message">Videolaringizni saqlaydigan jildni tanlang, ular shu yerda chiqadi.</string>
+    <string name="state_videos_action">Video jildini tanlash</string>
+    <string name="state_search_message">Boshqa so‘zlarni sinab ko‘ring yoki qidiruvni tozalang.</string>
+    <string name="state_smart_empty_title">Bu yerda hali qo‘shiqlar yo‘q</string>
+    <string name="state_favorites_message">Qo‘shiqning yurakchasiga teging, u shu yerda chiqadi.</string>
+    <string name="state_recent_message">Tinglagan qo‘shiqlaringiz shu yerda chiqadi.</string>
+    <string name="state_most_message">Musiqa tinglang, bu yerda eng ko‘p yangraganlarni ko‘rasiz.</string>
+    <string name="state_lyrics_message">Matni saqlangan qo‘shiqlar shu yerda chiqadi.</string>
+    <string name="state_picker_empty_title">Qo‘shish uchun qo‘shiq qolmadi</string>
+    <string name="state_picker_empty_message">Barcha qo‘shiqlaringiz allaqachon shu pleylistda.</string>
+    <string name="state_playlist_name_required">Pleylist uchun nom yozing.</string>
+    <string name="state_video_date_invalid">Mavjud sana bilan 2024, 2024-05 yoki 2024-05-31 shaklidan foydalaning.</string>
+    <string name="state_hex_invalid">#RRGGBB formatidan foydalaning, masalan #C5A65C.</string>
+    <string name="state_cover_download_failed">Muqovani yuklab bo‘lmadi. Internetni tekshiring yoki galereyangizdan birini tanlang.</string>
+</resources>

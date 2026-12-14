@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Κάτι πήγε στραβά</string>
+    <string name="state_error_message">Δεν ήταν δυνατή η ολοκλήρωση. Μπορείτε να επιστρέψετε ή να δοκιμάσετε ξανά.</string>
+    <string name="state_retry">Δοκιμή ξανά</string>
+    <string name="state_back">Πίσω</string>
+    <string name="state_offline">Χωρίς σύνδεση. Ό,τι χρειάζεται internet θα γίνει όταν συνδεθείτε ξανά.</string>
+    <string name="state_loading">Φόρτωση</string>
+    <string name="state_songs_message">Επιλέξτε τον φάκελο όπου κρατάτε τη μουσική σας και το Stone θα τη δείξει εδώ.</string>
+    <string name="state_songs_action">Επιλογή φακέλου μουσικής</string>
+    <string name="state_videos_message">Επιλέξτε τον φάκελο όπου κρατάτε τα βίντεό σας και θα εμφανιστούν εδώ.</string>
+    <string name="state_videos_action">Επιλογή φακέλου βίντεο</string>
+    <string name="state_search_message">Δοκιμάστε άλλες λέξεις ή διαγράψτε την αναζήτηση.</string>
+    <string name="state_smart_empty_title">Δεν υπάρχουν ακόμα τραγούδια εδώ</string>
+    <string name="state_favorites_message">Πατήστε την καρδιά ενός τραγουδιού και θα εμφανιστεί εδώ.</string>
+    <string name="state_recent_message">Τα τραγούδια που ακούτε θα εμφανίζονται εδώ.</string>
+    <string name="state_most_message">Ακούστε μουσική και εδώ θα βλέπετε τι παίζει περισσότερο.</string>
+    <string name="state_lyrics_message">Τα τραγούδια με αποθηκευμένους στίχους θα εμφανίζονται εδώ.</string>
+    <string name="state_picker_empty_title">Δεν έμειναν τραγούδια για προσθήκη</string>
+    <string name="state_picker_empty_message">Όλα τα τραγούδια σας είναι ήδη σε αυτή τη λίστα αναπαραγωγής.</string>
+    <string name="state_playlist_name_required">Γράψτε ένα όνομα για τη λίστα αναπαραγωγής.</string>
+    <string name="state_video_date_invalid">Χρησιμοποιήστε ΕΕΕΕ, ΕΕΕΕ-ΜΜ ή ΕΕΕΕ-ΜΜ-ΗΗ με ημερομηνία που υπάρχει.</string>
+    <string name="state_hex_invalid">Χρησιμοποιήστε τη μορφή #RRGGBB, για παράδειγμα #C5A65C.</string>
+    <string name="state_cover_download_failed">Δεν ήταν δυνατή η λήψη του εξωφύλλου. Ελέγξτε το internet ή επιλέξτε ένα από τη συλλογή σας.</string>
+</resources>

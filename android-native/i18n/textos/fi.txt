@@ -597,3 +597,25 @@ delete_playlist_message	Lista poistetaan; kappaleet jäävät kirjastoosi.
 sort_added	Lisäysjärjestys
 rename	Nimeä uudelleen
 playlist_remove_selected	Poista (%1$d)
+state_error_title	Jokin meni pieleen
+state_error_message	Sitä ei voitu suorittaa loppuun. Voit palata tai yrittää uudelleen.
+state_retry	Yritä uudelleen
+state_back	Takaisin
+state_offline	Ei yhteyttä. Internetiä vaativat asiat tehdään, kun yhteys palaa.
+state_loading	Ladataan
+state_songs_message	Valitse kansio, jossa säilytät musiikkiasi, niin Stone näyttää sen tässä.
+state_songs_action	Valitse musiikkikansio
+state_videos_message	Valitse kansio, jossa säilytät videoitasi, niin ne näkyvät tässä.
+state_videos_action	Valitse videokansio
+state_search_message	Kokeile muita sanoja tai tyhjennä haku.
+state_smart_empty_title	Täällä ei ole vielä kappaleita
+state_favorites_message	Napauta kappaleen sydäntä, niin se näkyy tässä.
+state_recent_message	Kuuntelemasi kappaleet näkyvät tässä.
+state_most_message	Kuuntele musiikkia, niin näet tässä, mikä soi eniten.
+state_lyrics_message	Kappaleet, joiden sanat on tallennettu, näkyvät tässä.
+state_picker_empty_title	Lisättäviä kappaleita ei ole jäljellä
+state_picker_empty_message	Kaikki kappaleesi ovat jo tällä soittolistalla.
+state_playlist_name_required	Kirjoita soittolistalle nimi.
+state_video_date_invalid	Käytä muotoa VVVV, VVVV-KK tai VVVV-KK-PP ja olemassa olevaa päivämäärää.
+state_hex_invalid	Käytä muotoa #RRGGBB, esimerkiksi #C5A65C.
+state_cover_download_failed	Kansikuvaa ei voitu ladata. Tarkista internet tai valitse kuva galleriastasi.

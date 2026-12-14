@@ -649,3 +649,25 @@ delete_playlist_message	تُحذف القائمة؛ تبقى الأغاني في
 sort_added	ترتيب الإضافة
 rename	إعادة التسمية
 playlist_remove_selected	إزالة (%1$d)
+state_error_title	حدث خطأ ما
+state_error_message	تعذّر الإكمال. يمكنك الرجوع أو المحاولة مرة أخرى.
+state_retry	إعادة المحاولة
+state_back	رجوع
+state_offline	لا يوجد اتصال. ما يحتاج إلى الإنترنت سيتم عند عودة الاتصال.
+state_loading	جارٍ التحميل
+state_songs_message	اختر المجلد الذي تحفظ فيه موسيقاك وسيعرضها Stone هنا.
+state_songs_action	اختيار مجلد الموسيقى
+state_videos_message	اختر المجلد الذي تحفظ فيه مقاطع الفيديو وستظهر هنا.
+state_videos_action	اختيار مجلد الفيديو
+state_search_message	جرّب كلمات أخرى أو امسح البحث.
+state_smart_empty_title	لا توجد أغانٍ هنا بعد
+state_favorites_message	اضغط على قلب الأغنية وستظهر هنا.
+state_recent_message	ستظهر هنا الأغاني التي تستمع إليها.
+state_most_message	استمع إلى الموسيقى وسترى هنا الأكثر تشغيلًا.
+state_lyrics_message	ستظهر هنا الأغاني التي لها كلمات محفوظة.
+state_picker_empty_title	لم تتبقَّ أغانٍ لإضافتها
+state_picker_empty_message	جميع أغانيك موجودة بالفعل في قائمة التشغيل هذه.
+state_playlist_name_required	اكتب اسمًا لقائمة التشغيل.
+state_video_date_invalid	استخدم YYYY أو YYYY-MM أو YYYY-MM-DD بتاريخ موجود.
+state_hex_invalid	استخدم التنسيق ‎#RRGGBB، مثلًا ‎#C5A65C.
+state_cover_download_failed	تعذّر تنزيل الغلاف. تحقق من الإنترنت أو اختر واحدًا من معرضك.

@@ -597,3 +597,25 @@ delete_playlist_message	Listen slettes; sangene bliver i dit bibliotek.
 sort_added	Rækkefølge tilføjet
 rename	Omdøb
 playlist_remove_selected	Fjern (%1$d)
+state_error_title	Noget gik galt
+state_error_message	Det kunne ikke gennemføres. Du kan gå tilbage eller prøve igen.
+state_retry	Prøv igen
+state_back	Tilbage
+state_offline	Ingen forbindelse. Det, der kræver internet, sker, når du er online igen.
+state_loading	Indlæser
+state_songs_message	Vælg mappen, hvor du gemmer din musik, så viser Stone den her.
+state_songs_action	Vælg mappe med musik
+state_videos_message	Vælg mappen, hvor du gemmer dine videoer, så vises de her.
+state_videos_action	Vælg mappe med videoer
+state_search_message	Prøv med andre ord, eller ryd søgningen.
+state_smart_empty_title	Ingen sange her endnu
+state_favorites_message	Tryk på hjertet ved en sang, så vises den her.
+state_recent_message	De sange, du lytter til, vises her.
+state_most_message	Lyt til musik, så ser du her, hvad der spilles mest.
+state_lyrics_message	Sange med gemt tekst vises her.
+state_picker_empty_title	Der er ingen sange tilbage at tilføje
+state_picker_empty_message	Alle dine sange er allerede på denne playliste.
+state_playlist_name_required	Skriv et navn til playlisten.
+state_video_date_invalid	Brug ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med en dato, der findes.
+state_hex_invalid	Brug formatet #RRGGBB, for eksempel #C5A65C.
+state_cover_download_failed	Omslaget kunne ikke hentes. Tjek internettet, eller vælg et fra dit galleri.

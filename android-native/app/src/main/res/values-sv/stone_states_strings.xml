@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Något gick fel</string>
+    <string name="state_error_message">Det kunde inte slutföras. Du kan gå tillbaka eller försöka igen.</string>
+    <string name="state_retry">Försök igen</string>
+    <string name="state_back">Tillbaka</string>
+    <string name="state_offline">Ingen anslutning. Det som kräver internet görs när du är ansluten igen.</string>
+    <string name="state_loading">Läser in</string>
+    <string name="state_songs_message">Välj mappen där du sparar din musik så visar Stone den här.</string>
+    <string name="state_songs_action">Välj mapp med musik</string>
+    <string name="state_videos_message">Välj mappen där du sparar dina videor så visas de här.</string>
+    <string name="state_videos_action">Välj mapp med videor</string>
+    <string name="state_search_message">Prova andra ord eller rensa sökningen.</string>
+    <string name="state_smart_empty_title">Inga låtar här än</string>
+    <string name="state_favorites_message">Tryck på hjärtat för en låt så visas den här.</string>
+    <string name="state_recent_message">Låtarna du lyssnar på visas här.</string>
+    <string name="state_most_message">Lyssna på musik så ser du här vad som spelas mest.</string>
+    <string name="state_lyrics_message">Låtar med sparad låttext visas här.</string>
+    <string name="state_picker_empty_title">Inga fler låtar att lägga till</string>
+    <string name="state_picker_empty_message">Alla dina låtar finns redan i den här spellistan.</string>
+    <string name="state_playlist_name_required">Skriv ett namn på spellistan.</string>
+    <string name="state_video_date_invalid">Använd ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med ett datum som finns.</string>
+    <string name="state_hex_invalid">Använd formatet #RRGGBB, till exempel #C5A65C.</string>
+    <string name="state_cover_download_failed">Omslaget kunde inte laddas ned. Kontrollera internet eller välj ett från ditt galleri.</string>
+</resources>

@@ -623,3 +623,25 @@ delete_playlist_message	Seznam se smaže; skladby zůstanou ve vaší knihovně.
 sort_added	Pořadí přidání
 rename	Přejmenovat
 playlist_remove_selected	Odebrat (%1$d)
+state_error_title	Něco se pokazilo
+state_error_message	Nepodařilo se to dokončit. Můžete se vrátit nebo to zkusit znovu.
+state_retry	Zkusit znovu
+state_back	Zpět
+state_offline	Bez připojení. Co potřebuje internet, se provede po opětovném připojení.
+state_loading	Načítání
+state_songs_message	Vyberte složku, kde máte hudbu, a Stone ji zobrazí tady.
+state_songs_action	Vybrat složku s hudbou
+state_videos_message	Vyberte složku, kde máte videa, a zobrazí se tady.
+state_videos_action	Vybrat složku s videi
+state_search_message	Zkuste jiná slova nebo vymažte hledání.
+state_smart_empty_title	Zatím tu nejsou žádné skladby
+state_favorites_message	Klepněte na srdce u skladby a zobrazí se tady.
+state_recent_message	Skladby, které posloucháte, se zobrazí tady.
+state_most_message	Poslouchejte hudbu a tady uvidíte, co hraje nejvíc.
+state_lyrics_message	Skladby s uloženým textem se zobrazí tady.
+state_picker_empty_title	Nezbývají žádné skladby k přidání
+state_picker_empty_message	Všechny vaše skladby už jsou v tomto playlistu.
+state_playlist_name_required	Napište název playlistu.
+state_video_date_invalid	Použijte RRRR, RRRR-MM nebo RRRR-MM-DD s datem, které existuje.
+state_hex_invalid	Použijte formát #RRGGBB, například #C5A65C.
+state_cover_download_failed	Obal se nepodařilo stáhnout. Zkontrolujte internet nebo vyberte jeden z galerie.

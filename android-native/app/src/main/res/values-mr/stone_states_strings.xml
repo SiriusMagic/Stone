@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">काहीतरी चुकले</string>
+    <string name="state_error_message">पूर्ण होऊ शकले नाही. तुम्ही मागे जाऊ शकता किंवा पुन्हा प्रयत्न करू शकता.</string>
+    <string name="state_retry">पुन्हा प्रयत्न करा</string>
+    <string name="state_back">मागे</string>
+    <string name="state_offline">कनेक्शन नाही. ज्याला इंटरनेट लागते ते कनेक्शन परत आल्यावर होईल.</string>
+    <string name="state_loading">लोड होत आहे</string>
+    <string name="state_songs_message">तुम्ही संगीत ठेवता ते फोल्डर निवडा आणि Stone ते इथे दाखवेल.</string>
+    <string name="state_songs_action">संगीताचे फोल्डर निवडा</string>
+    <string name="state_videos_message">तुम्ही व्हिडिओ ठेवता ते फोल्डर निवडा आणि ते इथे दिसतील.</string>
+    <string name="state_videos_action">व्हिडिओचे फोल्डर निवडा</string>
+    <string name="state_search_message">इतर शब्द वापरून पाहा किंवा शोध साफ करा.</string>
+    <string name="state_smart_empty_title">इथे अजून गाणी नाहीत</string>
+    <string name="state_favorites_message">गाण्याच्या हृदयावर टॅप करा आणि ते इथे दिसेल.</string>
+    <string name="state_recent_message">तुम्ही ऐकलेली गाणी इथे दिसतील.</string>
+    <string name="state_most_message">संगीत ऐका आणि सर्वाधिक काय वाजते ते इथे दिसेल.</string>
+    <string name="state_lyrics_message">जतन केलेले बोल असलेली गाणी इथे दिसतील.</string>
+    <string name="state_picker_empty_title">जोडण्यासाठी गाणी उरली नाहीत</string>
+    <string name="state_picker_empty_message">तुमची सर्व गाणी आधीच या प्लेलिस्टमध्ये आहेत.</string>
+    <string name="state_playlist_name_required">प्लेलिस्टसाठी नाव लिहा.</string>
+    <string name="state_video_date_invalid">अस्तित्वात असलेल्या तारखेसह 2024, 2024-05 किंवा 2024-05-31 वापरा.</string>
+    <string name="state_hex_invalid">#RRGGBB स्वरूप वापरा, उदा. #C5A65C.</string>
+    <string name="state_cover_download_failed">मुखपृष्ठ डाउनलोड झाले नाही. इंटरनेट तपासा किंवा तुमच्या गॅलरीतून एक निवडा.</string>
+</resources>

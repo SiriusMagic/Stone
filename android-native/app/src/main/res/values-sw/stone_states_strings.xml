@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Hitilafu imetokea</string>
+    <string name="state_error_message">Haikuweza kukamilika. Unaweza kurudi nyuma au kujaribu tena.</string>
+    <string name="state_retry">Jaribu tena</string>
+    <string name="state_back">Rudi</string>
+    <string name="state_offline">Hakuna muunganisho. Kinachohitaji intaneti kitafanywa utakapounganishwa tena.</string>
+    <string name="state_loading">Inapakia</string>
+    <string name="state_songs_message">Chagua folda unayohifadhi muziki wako na Stone itauonyesha hapa.</string>
+    <string name="state_songs_action">Chagua folda ya muziki</string>
+    <string name="state_videos_message">Chagua folda unayohifadhi video zako na zitaonekana hapa.</string>
+    <string name="state_videos_action">Chagua folda ya video</string>
+    <string name="state_search_message">Jaribu maneno mengine au futa utafutaji.</string>
+    <string name="state_smart_empty_title">Bado hakuna nyimbo hapa</string>
+    <string name="state_favorites_message">Gusa moyo wa wimbo na utaonekana hapa.</string>
+    <string name="state_recent_message">Nyimbo unazosikiliza zitaonekana hapa.</string>
+    <string name="state_most_message">Sikiliza muziki na hapa utaona kinachochezwa zaidi.</string>
+    <string name="state_lyrics_message">Nyimbo zenye maneno yaliyohifadhiwa zitaonekana hapa.</string>
+    <string name="state_picker_empty_title">Hakuna nyimbo zaidi za kuongeza</string>
+    <string name="state_picker_empty_message">Nyimbo zako zote tayari ziko kwenye orodha hii ya kucheza.</string>
+    <string name="state_playlist_name_required">Andika jina la orodha ya kucheza.</string>
+    <string name="state_video_date_invalid">Tumia 2024, 2024-05 au 2024-05-31 na tarehe iliyopo.</string>
+    <string name="state_hex_invalid">Tumia muundo #RRGGBB, kwa mfano #C5A65C.</string>
+    <string name="state_cover_download_failed">Jalada halikuweza kupakuliwa. Kagua intaneti au chagua moja kutoka kwenye matunzio yako.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Kažkas nepavyko</string>
+    <string name="state_error_message">Nepavyko užbaigti. Galite grįžti arba bandyti dar kartą.</string>
+    <string name="state_retry">Bandyti dar kartą</string>
+    <string name="state_back">Atgal</string>
+    <string name="state_offline">Nėra ryšio. Tai, kam reikia interneto, bus atlikta, kai vėl prisijungsite.</string>
+    <string name="state_loading">Įkeliama</string>
+    <string name="state_songs_message">Pasirinkite aplanką, kuriame laikote muziką, ir Stone ją parodys čia.</string>
+    <string name="state_songs_action">Pasirinkti aplanką su muzika</string>
+    <string name="state_videos_message">Pasirinkite aplanką, kuriame laikote vaizdo įrašus, ir jie atsiras čia.</string>
+    <string name="state_videos_action">Pasirinkti aplanką su vaizdo įrašais</string>
+    <string name="state_search_message">Pabandykite kitus žodžius arba išvalykite paiešką.</string>
+    <string name="state_smart_empty_title">Čia dar nėra dainų</string>
+    <string name="state_favorites_message">Palieskite dainos širdelę ir ji atsiras čia.</string>
+    <string name="state_recent_message">Dainos, kurių klausotės, atsiras čia.</string>
+    <string name="state_most_message">Klausykitės muzikos ir čia matysite, kas skamba dažniausiai.</string>
+    <string name="state_lyrics_message">Dainos su išsaugotais žodžiais atsiras čia.</string>
+    <string name="state_picker_empty_title">Nebeliko dainų, kurias būtų galima pridėti</string>
+    <string name="state_picker_empty_message">Visos jūsų dainos jau yra šiame grojaraštyje.</string>
+    <string name="state_playlist_name_required">Įrašykite grojaraščio pavadinimą.</string>
+    <string name="state_video_date_invalid">Naudokite 2024, 2024-05 arba 2024-05-31 su egzistuojančia data.</string>
+    <string name="state_hex_invalid">Naudokite formatą #RRGGBB, pavyzdžiui, #C5A65C.</string>
+    <string name="state_cover_download_failed">Nepavyko atsisiųsti viršelio. Patikrinkite internetą arba pasirinkite vieną iš galerijos.</string>
+</resources>

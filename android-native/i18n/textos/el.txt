@@ -597,3 +597,25 @@ delete_playlist_message	Η λίστα θα διαγραφεί· τα τραγο�
 sort_added	Σειρά προσθήκης
 rename	Μετονομασία
 playlist_remove_selected	Αφαίρεση (%1$d)
+state_error_title	Κάτι πήγε στραβά
+state_error_message	Δεν ήταν δυνατή η ολοκλήρωση. Μπορείτε να επιστρέψετε ή να δοκιμάσετε ξανά.
+state_retry	Δοκιμή ξανά
+state_back	Πίσω
+state_offline	Χωρίς σύνδεση. Ό,τι χρειάζεται internet θα γίνει όταν συνδεθείτε ξανά.
+state_loading	Φόρτωση
+state_songs_message	Επιλέξτε τον φάκελο όπου κρατάτε τη μουσική σας και το Stone θα τη δείξει εδώ.
+state_songs_action	Επιλογή φακέλου μουσικής
+state_videos_message	Επιλέξτε τον φάκελο όπου κρατάτε τα βίντεό σας και θα εμφανιστούν εδώ.
+state_videos_action	Επιλογή φακέλου βίντεο
+state_search_message	Δοκιμάστε άλλες λέξεις ή διαγράψτε την αναζήτηση.
+state_smart_empty_title	Δεν υπάρχουν ακόμα τραγούδια εδώ
+state_favorites_message	Πατήστε την καρδιά ενός τραγουδιού και θα εμφανιστεί εδώ.
+state_recent_message	Τα τραγούδια που ακούτε θα εμφανίζονται εδώ.
+state_most_message	Ακούστε μουσική και εδώ θα βλέπετε τι παίζει περισσότερο.
+state_lyrics_message	Τα τραγούδια με αποθηκευμένους στίχους θα εμφανίζονται εδώ.
+state_picker_empty_title	Δεν έμειναν τραγούδια για προσθήκη
+state_picker_empty_message	Όλα τα τραγούδια σας είναι ήδη σε αυτή τη λίστα αναπαραγωγής.
+state_playlist_name_required	Γράψτε ένα όνομα για τη λίστα αναπαραγωγής.
+state_video_date_invalid	Χρησιμοποιήστε ΕΕΕΕ, ΕΕΕΕ-ΜΜ ή ΕΕΕΕ-ΜΜ-ΗΗ με ημερομηνία που υπάρχει.
+state_hex_invalid	Χρησιμοποιήστε τη μορφή #RRGGBB, για παράδειγμα #C5A65C.
+state_cover_download_failed	Δεν ήταν δυνατή η λήψη του εξωφύλλου. Ελέγξτε το internet ή επιλέξτε ένα από τη συλλογή σας.

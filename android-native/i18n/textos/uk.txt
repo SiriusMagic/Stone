@@ -623,3 +623,25 @@ delete_playlist_message	Список видаляється; пісні лиша
 sort_added	Порядок додавання
 rename	Перейменувати
 playlist_remove_selected	Прибрати (%1$d)
+state_error_title	Щось пішло не так
+state_error_message	Не вдалося завершити. Можна повернутися або спробувати ще раз.
+state_retry	Спробувати ще раз
+state_back	Назад
+state_offline	Немає з'єднання. Те, що потребує інтернету, виконається, коли зв'язок з'явиться.
+state_loading	Завантаження
+state_songs_message	Виберіть папку, де зберігаєте музику, і Stone покаже її тут.
+state_songs_action	Вибрати папку з музикою
+state_videos_message	Виберіть папку, де зберігаєте відео, і вони з'являться тут.
+state_videos_action	Вибрати папку з відео
+state_search_message	Спробуйте інші слова або очистьте пошук.
+state_smart_empty_title	Тут поки немає пісень
+state_favorites_message	Торкніться серця біля пісні, і вона з'явиться тут.
+state_recent_message	Тут з'являтимуться пісні, які ви слухаєте.
+state_most_message	Слухайте музику, і тут ви побачите, що звучить найчастіше.
+state_lyrics_message	Тут з'являтимуться пісні зі збереженим текстом.
+state_picker_empty_title	Більше немає пісень для додавання
+state_picker_empty_message	Усі ваші пісні вже є в цьому плейлисті.
+state_playlist_name_required	Введіть назву плейлиста.
+state_video_date_invalid	Використовуйте РРРР, РРРР-ММ або РРРР-ММ-ДД з датою, що існує.
+state_hex_invalid	Використовуйте формат #RRGGBB, наприклад #C5A65C.
+state_cover_download_failed	Не вдалося завантажити обкладинку. Перевірте інтернет або виберіть обкладинку з галереї.

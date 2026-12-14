@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">משהו השתבש</string>
+    <string name="state_error_message">לא ניתן היה להשלים. אפשר לחזור או לנסות שוב.</string>
+    <string name="state_retry">ניסיון חוזר</string>
+    <string name="state_back">חזרה</string>
+    <string name="state_offline">אין חיבור. מה שדורש אינטרנט יתבצע כשהחיבור יחזור.</string>
+    <string name="state_loading">בטעינה</string>
+    <string name="state_songs_message">בחרו את התיקייה שבה אתם שומרים מוזיקה ו־Stone יציג אותה כאן.</string>
+    <string name="state_songs_action">בחירת תיקייה עם מוזיקה</string>
+    <string name="state_videos_message">בחרו את התיקייה שבה אתם שומרים סרטונים והם יופיעו כאן.</string>
+    <string name="state_videos_action">בחירת תיקייה עם סרטונים</string>
+    <string name="state_search_message">נסו מילים אחרות או נקו את החיפוש.</string>
+    <string name="state_smart_empty_title">עדיין אין כאן שירים</string>
+    <string name="state_favorites_message">הקישו על הלב של שיר והוא יופיע כאן.</string>
+    <string name="state_recent_message">השירים שאתם מאזינים להם יופיעו כאן.</string>
+    <string name="state_most_message">האזינו למוזיקה וכאן תראו מה מתנגן הכי הרבה.</string>
+    <string name="state_lyrics_message">שירים עם מילים שמורות יופיעו כאן.</string>
+    <string name="state_picker_empty_title">לא נשארו שירים להוספה</string>
+    <string name="state_picker_empty_message">כל השירים שלכם כבר ברשימת ההשמעה הזו.</string>
+    <string name="state_playlist_name_required">כתבו שם לרשימת ההשמעה.</string>
+    <string name="state_video_date_invalid">השתמשו ב־YYYY, ‏YYYY-MM או YYYY-MM-DD עם תאריך שקיים.</string>
+    <string name="state_hex_invalid">השתמשו בפורמט ‎#RRGGBB, לדוגמה ‎#C5A65C.</string>
+    <string name="state_cover_download_failed">לא ניתן היה להוריד את העטיפה. בדקו את האינטרנט או בחרו אחת מהגלריה.</string>
+</resources>

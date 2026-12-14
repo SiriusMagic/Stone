@@ -610,3 +610,25 @@ delete_playlist_message	Плејлиста ће бити избрисана; п�
 sort_added	Редослед додавања
 rename	Преименуј
 playlist_remove_selected	Уклони (%1$d)
+state_error_title	Нешто је пошло наопако
+state_error_message	Није могло да се заврши. Можете да се вратите или покушате поново.
+state_retry	Покушај поново
+state_back	Назад
+state_offline	Нема везе. Оно што захтева интернет урадиће се када се поново повежете.
+state_loading	Учитава се
+state_songs_message	Изаберите фасциклу у којој чувате музику и Stone ће је приказати овде.
+state_songs_action	Изабери фасциклу са музиком
+state_videos_message	Изаберите фасциклу у којој чувате видео снимке и појавиће се овде.
+state_videos_action	Изабери фасциклу са видео снимцима
+state_search_message	Покушајте са другим речима или обришите претрагу.
+state_smart_empty_title	Овде још нема песама
+state_favorites_message	Додирните срце песме и појавиће се овде.
+state_recent_message	Песме које слушате појавиће се овде.
+state_most_message	Слушајте музику и овде ћете видети шта се највише пушта.
+state_lyrics_message	Песме са сачуваним текстом појавиће се овде.
+state_picker_empty_title	Нема више песама за додавање
+state_picker_empty_message	Све ваше песме су већ на овој плејлисти.
+state_playlist_name_required	Упишите назив плејлисте.
+state_video_date_invalid	Користите ГГГГ, ГГГГ-ММ или ГГГГ-ММ-ДД са датумом који постоји.
+state_hex_invalid	Користите формат #RRGGBB, на пример #C5A65C.
+state_cover_download_failed	Омот није могао да се преузме. Проверите интернет или изаберите један из галерије.

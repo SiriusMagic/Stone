@@ -610,3 +610,25 @@ delete_playlist_message	Lista va fi ștearsă; melodiile rămân în biblioteca 
 sort_added	Ordinea adăugării
 rename	Redenumiți
 playlist_remove_selected	Eliminați (%1$d)
+state_error_title	Ceva nu a mers bine
+state_error_message	Nu s-a putut finaliza. Poți să te întorci sau să încerci din nou.
+state_retry	Încearcă din nou
+state_back	Înapoi
+state_offline	Fără conexiune. Ce are nevoie de internet se va face când te reconectezi.
+state_loading	Se încarcă
+state_songs_message	Alege folderul în care îți ții muzica și Stone o va afișa aici.
+state_songs_action	Alege folderul cu muzică
+state_videos_message	Alege folderul în care îți ții videoclipurile și vor apărea aici.
+state_videos_action	Alege folderul cu videoclipuri
+state_search_message	Încearcă alte cuvinte sau șterge căutarea.
+state_smart_empty_title	Încă nu sunt melodii aici
+state_favorites_message	Atinge inima unei melodii și va apărea aici.
+state_recent_message	Melodiile pe care le asculți vor apărea aici.
+state_most_message	Ascultă muzică și aici vei vedea ce se aude cel mai des.
+state_lyrics_message	Melodiile cu versuri salvate vor apărea aici.
+state_picker_empty_title	Nu mai sunt melodii de adăugat
+state_picker_empty_message	Toate melodiile tale sunt deja în acest playlist.
+state_playlist_name_required	Scrie un nume pentru playlist.
+state_video_date_invalid	Folosește AAAA, AAAA-LL sau AAAA-LL-ZZ cu o dată care există.
+state_hex_invalid	Folosește formatul #RRGGBB, de exemplu #C5A65C.
+state_cover_download_failed	Coperta nu s-a putut descărca. Verifică internetul sau alege una din galerie.

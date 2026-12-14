@@ -597,3 +597,25 @@ delete_playlist_message	Liste silinir; şarkılar kitaplığınızda kalır.
 sort_added	Eklenme sırası
 rename	Yeniden adlandır
 playlist_remove_selected	Kaldır (%1$d)
+state_error_title	Bir şeyler ters gitti
+state_error_message	Tamamlanamadı. Geri dönebilir veya tekrar deneyebilirsiniz.
+state_retry	Tekrar dene
+state_back	Geri
+state_offline	Bağlantı yok. İnternet gerektirenler bağlantı geri geldiğinde yapılacak.
+state_loading	Yükleniyor
+state_songs_message	Müziğinizi sakladığınız klasörü seçin, Stone onu burada gösterecek.
+state_songs_action	Müzik klasörü seç
+state_videos_message	Videolarınızı sakladığınız klasörü seçin, burada görünecekler.
+state_videos_action	Video klasörü seç
+state_search_message	Başka kelimeler deneyin veya aramayı temizleyin.
+state_smart_empty_title	Burada henüz şarkı yok
+state_favorites_message	Bir şarkının kalbine dokunun, burada görünecek.
+state_recent_message	Dinlediğiniz şarkılar burada görünecek.
+state_most_message	Müzik dinleyin, burada en çok çalınanları göreceksiniz.
+state_lyrics_message	Sözleri kaydedilmiş şarkılar burada görünecek.
+state_picker_empty_title	Eklenecek şarkı kalmadı
+state_picker_empty_message	Tüm şarkılarınız zaten bu çalma listesinde.
+state_playlist_name_required	Çalma listesi için bir ad yazın.
+state_video_date_invalid	Var olan bir tarihle YYYY, YYYY-AA veya YYYY-AA-GG kullanın.
+state_hex_invalid	#RRGGBB biçimini kullanın, örneğin #C5A65C.
+state_cover_download_failed	Kapak indirilemedi. İnterneti kontrol edin veya galerinizden birini seçin.

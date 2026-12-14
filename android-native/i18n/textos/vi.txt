@@ -584,3 +584,25 @@ delete_playlist_message	Danh sách bị xóa; bài hát vẫn ở trong thư vi�
 sort_added	Thứ tự thêm
 rename	Đổi tên
 playlist_remove_selected	Bỏ (%1$d)
+state_error_title	Đã xảy ra lỗi
+state_error_message	Không thể hoàn tất. Bạn có thể quay lại hoặc thử lại.
+state_retry	Thử lại
+state_back	Quay lại
+state_offline	Không có kết nối. Những việc cần internet sẽ được thực hiện khi có mạng lại.
+state_loading	Đang tải
+state_songs_message	Chọn thư mục chứa nhạc của bạn và Stone sẽ hiển thị ở đây.
+state_songs_action	Chọn thư mục nhạc
+state_videos_message	Chọn thư mục chứa video của bạn và chúng sẽ xuất hiện ở đây.
+state_videos_action	Chọn thư mục video
+state_search_message	Thử từ khác hoặc xóa nội dung tìm kiếm.
+state_smart_empty_title	Chưa có bài hát nào ở đây
+state_favorites_message	Chạm vào trái tim của bài hát và nó sẽ xuất hiện ở đây.
+state_recent_message	Những bài hát bạn nghe sẽ xuất hiện ở đây.
+state_most_message	Hãy nghe nhạc và ở đây bạn sẽ thấy bài phát nhiều nhất.
+state_lyrics_message	Những bài hát có lời đã lưu sẽ xuất hiện ở đây.
+state_picker_empty_title	Không còn bài hát nào để thêm
+state_picker_empty_message	Tất cả bài hát của bạn đã có trong danh sách phát này.
+state_playlist_name_required	Hãy nhập tên cho danh sách phát.
+state_video_date_invalid	Dùng YYYY, YYYY-MM hoặc YYYY-MM-DD với ngày có thật.
+state_hex_invalid	Dùng định dạng #RRGGBB, ví dụ #C5A65C.
+state_cover_download_failed	Không thể tải ảnh bìa. Hãy kiểm tra internet hoặc chọn một ảnh từ thư viện.

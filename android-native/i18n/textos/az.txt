@@ -597,3 +597,25 @@ delete_playlist_message	Pleylist silinəcək; mahnılar kitabxananızda qalacaq.
 sort_added	Əlavə olunma sırası
 rename	Adını dəyiş
 playlist_remove_selected	Sil (%1$d)
+state_error_title	Nəsə səhv getdi
+state_error_message	Tamamlamaq mümkün olmadı. Geri qayıda və ya yenidən cəhd edə bilərsiniz.
+state_retry	Yenidən cəhd et
+state_back	Geri
+state_offline	Bağlantı yoxdur. İnternet tələb edənlər bağlantı qayıdanda ediləcək.
+state_loading	Yüklənir
+state_songs_message	Musiqinizi saxladığınız qovluğu seçin, Stone onu burada göstərəcək.
+state_songs_action	Musiqi qovluğunu seç
+state_videos_message	Videolarınızı saxladığınız qovluğu seçin, onlar burada görünəcək.
+state_videos_action	Video qovluğunu seç
+state_search_message	Başqa sözlərlə yoxlayın və ya axtarışı silin.
+state_smart_empty_title	Burada hələ mahnı yoxdur
+state_favorites_message	Mahnının ürəyinə toxunun, o burada görünəcək.
+state_recent_message	Dinlədiyiniz mahnılar burada görünəcək.
+state_most_message	Musiqi dinləyin, burada ən çox səslənənləri görəcəksiniz.
+state_lyrics_message	Sözləri saxlanmış mahnılar burada görünəcək.
+state_picker_empty_title	Əlavə ediləcək mahnı qalmayıb
+state_picker_empty_message	Bütün mahnılarınız artıq bu pleylistdədir.
+state_playlist_name_required	Pleylist üçün ad yazın.
+state_video_date_invalid	Mövcud tarixlə İİİİ, İİİİ-AA və ya İİİİ-AA-GG istifadə edin.
+state_hex_invalid	#RRGGBB formatından istifadə edin, məsələn #C5A65C.
+state_cover_download_failed	Üz qabığını yükləmək mümkün olmadı. İnterneti yoxlayın və ya qalereyanızdan birini seçin.

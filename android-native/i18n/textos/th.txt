@@ -584,3 +584,25 @@ delete_playlist_message	รายการจะถูกลบ เพลงย�
 sort_added	ลำดับที่เพิ่ม
 rename	เปลี่ยนชื่อ
 playlist_remove_selected	นำออก (%1$d)
+state_error_title	เกิดข้อผิดพลาด
+state_error_message	ดำเนินการไม่สำเร็จ คุณกลับไปหรือลองอีกครั้งได้
+state_retry	ลองอีกครั้ง
+state_back	กลับ
+state_offline	ไม่มีการเชื่อมต่อ สิ่งที่ต้องใช้อินเทอร์เน็ตจะทำเมื่อเชื่อมต่อได้อีกครั้ง
+state_loading	กำลังโหลด
+state_songs_message	เลือกโฟลเดอร์ที่คุณเก็บเพลงไว้ แล้ว Stone จะแสดงไว้ที่นี่
+state_songs_action	เลือกโฟลเดอร์เพลง
+state_videos_message	เลือกโฟลเดอร์ที่คุณเก็บวิดีโอไว้ แล้ววิดีโอจะแสดงที่นี่
+state_videos_action	เลือกโฟลเดอร์วิดีโอ
+state_search_message	ลองใช้คำอื่นหรือล้างการค้นหา
+state_smart_empty_title	ยังไม่มีเพลงที่นี่
+state_favorites_message	แตะรูปหัวใจของเพลง แล้วเพลงจะแสดงที่นี่
+state_recent_message	เพลงที่คุณฟังจะแสดงที่นี่
+state_most_message	ฟังเพลงแล้วคุณจะเห็นเพลงที่เปิดบ่อยที่สุดที่นี่
+state_lyrics_message	เพลงที่มีเนื้อเพลงบันทึกไว้จะแสดงที่นี่
+state_picker_empty_title	ไม่มีเพลงเหลือให้เพิ่มแล้ว
+state_picker_empty_message	เพลงทั้งหมดของคุณอยู่ในเพลย์ลิสต์นี้แล้ว
+state_playlist_name_required	พิมพ์ชื่อเพลย์ลิสต์
+state_video_date_invalid	ใช้ YYYY, YYYY-MM หรือ YYYY-MM-DD กับวันที่ที่มีอยู่จริง
+state_hex_invalid	ใช้รูปแบบ #RRGGBB เช่น #C5A65C
+state_cover_download_failed	ดาวน์โหลดปกไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตหรือเลือกรูปจากแกลเลอรีของคุณ

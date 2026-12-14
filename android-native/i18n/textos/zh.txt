@@ -584,3 +584,25 @@ delete_playlist_message	列表会被删除；歌曲仍保留在你的音乐库�
 sort_added	添加顺序
 rename	重命名
 playlist_remove_selected	移除 (%1$d)
+state_error_title	出了点问题
+state_error_message	无法完成。你可以返回或重试。
+state_retry	重试
+state_back	返回
+state_offline	没有网络连接。需要联网的操作会在恢复连接后进行。
+state_loading	正在加载
+state_songs_message	选择你存放音乐的文件夹，Stone 会在这里显示它们。
+state_songs_action	选择音乐文件夹
+state_videos_message	选择你存放视频的文件夹，视频会显示在这里。
+state_videos_action	选择视频文件夹
+state_search_message	试试其他关键词，或清除搜索。
+state_smart_empty_title	这里还没有歌曲
+state_favorites_message	点按歌曲的爱心，它就会出现在这里。
+state_recent_message	你听过的歌曲会出现在这里。
+state_most_message	听听音乐，这里会显示播放最多的歌曲。
+state_lyrics_message	保存了歌词的歌曲会出现在这里。
+state_picker_empty_title	没有可添加的歌曲了
+state_picker_empty_message	你的所有歌曲都已在此播放列表中。
+state_playlist_name_required	请为播放列表输入名称。
+state_video_date_invalid	请使用 YYYY、YYYY-MM 或 YYYY-MM-DD，且日期必须存在。
+state_hex_invalid	请使用 #RRGGBB 格式，例如 #C5A65C。
+state_cover_download_failed	无法下载封面。请检查网络，或从图库中选择一张。

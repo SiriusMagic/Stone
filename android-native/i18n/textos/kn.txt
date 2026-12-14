@@ -597,3 +597,25 @@ delete_playlist_message	ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸಲಾಗು�
 sort_added	ಸೇರಿಸಿದ ಕ್ರಮದಲ್ಲಿ
 rename	ಮರುಹೆಸರಿಸಿ
 playlist_remove_selected	ತೆಗೆದುಹಾಕಿ (%1$d)
+state_error_title	ಏನೋ ತಪ್ಪಾಗಿದೆ
+state_error_message	ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನೀವು ಹಿಂದಕ್ಕೆ ಹೋಗಬಹುದು ಅಥವಾ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಬಹುದು.
+state_retry	ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ
+state_back	ಹಿಂದೆ
+state_offline	ಸಂಪರ್ಕವಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಬೇಕಾದವು ಸಂಪರ್ಕ ಮರಳಿದಾಗ ನಡೆಯುತ್ತವೆ.
+state_loading	ಲೋಡ್ ಆಗುತ್ತಿದೆ
+state_songs_message	ನೀವು ಸಂಗೀತ ಇಡುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ, Stone ಅದನ್ನು ಇಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.
+state_songs_action	ಸಂಗೀತ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+state_videos_message	ನೀವು ವೀಡಿಯೊಗಳನ್ನು ಇಡುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ, ಅವು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+state_videos_action	ವೀಡಿಯೊ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+state_search_message	ಬೇರೆ ಪದಗಳನ್ನು ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಹುಡುಕಾಟವನ್ನು ತೆರವುಗೊಳಿಸಿ.
+state_smart_empty_title	ಇಲ್ಲಿ ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ
+state_favorites_message	ಹಾಡಿನ ಹೃದಯವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ಅದು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.
+state_recent_message	ನೀವು ಕೇಳುವ ಹಾಡುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+state_most_message	ಸಂಗೀತ ಕೇಳಿ, ಹೆಚ್ಚು ಮೊಳಗುವುದನ್ನು ಇಲ್ಲಿ ನೋಡುತ್ತೀರಿ.
+state_lyrics_message	ಉಳಿಸಿದ ಸಾಹಿತ್ಯವಿರುವ ಹಾಡುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+state_picker_empty_title	ಸೇರಿಸಲು ಯಾವ ಹಾಡೂ ಉಳಿದಿಲ್ಲ
+state_picker_empty_message	ನಿಮ್ಮ ಎಲ್ಲಾ ಹಾಡುಗಳು ಈಗಾಗಲೇ ಈ ಪ್ಲೇಲಿಸ್ಟ್‌ನಲ್ಲಿವೆ.
+state_playlist_name_required	ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಹೆಸರು ಬರೆಯಿರಿ.
+state_video_date_invalid	ಇರುವ ದಿನಾಂಕದೊಂದಿಗೆ 2024, 2024-05 ಅಥವಾ 2024-05-31 ಬಳಸಿ.
+state_hex_invalid	#RRGGBB ಸ್ವರೂಪ ಬಳಸಿ, ಉದಾ. #C5A65C.
+state_cover_download_failed	ಕವರ್ ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಗ್ಯಾಲರಿಯಿಂದ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ.

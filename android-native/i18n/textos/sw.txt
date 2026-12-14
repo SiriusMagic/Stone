@@ -597,3 +597,25 @@ delete_playlist_message	Orodha itafutwa; nyimbo zitabaki kwenye maktaba yako.
 sort_added	Mpangilio wa kuongezwa
 rename	Badilisha jina
 playlist_remove_selected	Ondoa (%1$d)
+state_error_title	Hitilafu imetokea
+state_error_message	Haikuweza kukamilika. Unaweza kurudi nyuma au kujaribu tena.
+state_retry	Jaribu tena
+state_back	Rudi
+state_offline	Hakuna muunganisho. Kinachohitaji intaneti kitafanywa utakapounganishwa tena.
+state_loading	Inapakia
+state_songs_message	Chagua folda unayohifadhi muziki wako na Stone itauonyesha hapa.
+state_songs_action	Chagua folda ya muziki
+state_videos_message	Chagua folda unayohifadhi video zako na zitaonekana hapa.
+state_videos_action	Chagua folda ya video
+state_search_message	Jaribu maneno mengine au futa utafutaji.
+state_smart_empty_title	Bado hakuna nyimbo hapa
+state_favorites_message	Gusa moyo wa wimbo na utaonekana hapa.
+state_recent_message	Nyimbo unazosikiliza zitaonekana hapa.
+state_most_message	Sikiliza muziki na hapa utaona kinachochezwa zaidi.
+state_lyrics_message	Nyimbo zenye maneno yaliyohifadhiwa zitaonekana hapa.
+state_picker_empty_title	Hakuna nyimbo zaidi za kuongeza
+state_picker_empty_message	Nyimbo zako zote tayari ziko kwenye orodha hii ya kucheza.
+state_playlist_name_required	Andika jina la orodha ya kucheza.
+state_video_date_invalid	Tumia 2024, 2024-05 au 2024-05-31 na tarehe iliyopo.
+state_hex_invalid	Tumia muundo #RRGGBB, kwa mfano #C5A65C.
+state_cover_download_failed	Jalada halikuweza kupakuliwa. Kagua intaneti au chagua moja kutoka kwenye matunzio yako.

@@ -597,3 +597,25 @@ delete_playlist_message	सूची हट जाती है; गाने �
 sort_added	जोड़ने का क्रम
 rename	नाम बदलें
 playlist_remove_selected	हटाएँ (%1$d)
+state_error_title	कुछ गलत हो गया
+state_error_message	पूरा नहीं हो सका। आप वापस जा सकते हैं या फिर से कोशिश कर सकते हैं।
+state_retry	फिर से कोशिश करें
+state_back	वापस
+state_offline	कनेक्शन नहीं है। जिन कामों को इंटरनेट चाहिए, वे कनेक्शन लौटने पर होंगे।
+state_loading	लोड हो रहा है
+state_songs_message	वह फ़ोल्डर चुनें जहाँ आप संगीत रखते हैं और Stone उसे यहाँ दिखाएगा।
+state_songs_action	संगीत वाला फ़ोल्डर चुनें
+state_videos_message	वह फ़ोल्डर चुनें जहाँ आप वीडियो रखते हैं और वे यहाँ दिखेंगे।
+state_videos_action	वीडियो वाला फ़ोल्डर चुनें
+state_search_message	दूसरे शब्द आज़माएँ या खोज साफ़ करें।
+state_smart_empty_title	यहाँ अभी कोई गाना नहीं है
+state_favorites_message	किसी गाने के दिल पर टैप करें और वह यहाँ दिखेगा।
+state_recent_message	आप जो गाने सुनते हैं वे यहाँ दिखेंगे।
+state_most_message	संगीत सुनें और यहाँ देखें कि सबसे ज़्यादा क्या बजता है।
+state_lyrics_message	सहेजे गए बोल वाले गाने यहाँ दिखेंगे।
+state_picker_empty_title	जोड़ने के लिए कोई गाना नहीं बचा
+state_picker_empty_message	आपके सभी गाने पहले से इस प्लेलिस्ट में हैं।
+state_playlist_name_required	प्लेलिस्ट का नाम लिखें।
+state_video_date_invalid	किसी असली तारीख के साथ YYYY, YYYY-MM या YYYY-MM-DD का उपयोग करें।
+state_hex_invalid	#RRGGBB फ़ॉर्मेट का उपयोग करें, जैसे #C5A65C।
+state_cover_download_failed	कवर डाउनलोड नहीं हो सका। इंटरनेट जाँचें या अपनी गैलरी से कोई चुनें।

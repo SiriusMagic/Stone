@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Něco se pokazilo</string>
+    <string name="state_error_message">Nepodařilo se to dokončit. Můžete se vrátit nebo to zkusit znovu.</string>
+    <string name="state_retry">Zkusit znovu</string>
+    <string name="state_back">Zpět</string>
+    <string name="state_offline">Bez připojení. Co potřebuje internet, se provede po opětovném připojení.</string>
+    <string name="state_loading">Načítání</string>
+    <string name="state_songs_message">Vyberte složku, kde máte hudbu, a Stone ji zobrazí tady.</string>
+    <string name="state_songs_action">Vybrat složku s hudbou</string>
+    <string name="state_videos_message">Vyberte složku, kde máte videa, a zobrazí se tady.</string>
+    <string name="state_videos_action">Vybrat složku s videi</string>
+    <string name="state_search_message">Zkuste jiná slova nebo vymažte hledání.</string>
+    <string name="state_smart_empty_title">Zatím tu nejsou žádné skladby</string>
+    <string name="state_favorites_message">Klepněte na srdce u skladby a zobrazí se tady.</string>
+    <string name="state_recent_message">Skladby, které posloucháte, se zobrazí tady.</string>
+    <string name="state_most_message">Poslouchejte hudbu a tady uvidíte, co hraje nejvíc.</string>
+    <string name="state_lyrics_message">Skladby s uloženým textem se zobrazí tady.</string>
+    <string name="state_picker_empty_title">Nezbývají žádné skladby k přidání</string>
+    <string name="state_picker_empty_message">Všechny vaše skladby už jsou v tomto playlistu.</string>
+    <string name="state_playlist_name_required">Napište název playlistu.</string>
+    <string name="state_video_date_invalid">Použijte RRRR, RRRR-MM nebo RRRR-MM-DD s datem, které existuje.</string>
+    <string name="state_hex_invalid">Použijte formát #RRGGBB, například #C5A65C.</string>
+    <string name="state_cover_download_failed">Obal se nepodařilo stáhnout. Zkontrolujte internet nebo vyberte jeden z galerie.</string>
+</resources>

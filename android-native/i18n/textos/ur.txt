@@ -597,3 +597,25 @@ delete_playlist_message	فہرست حذف ہو جائے گی؛ گانے آپ ک�
 sort_added	شامل کرنے کی ترتیب
 rename	نام بدلیں
 playlist_remove_selected	ہٹائیں (%1$d)
+state_error_title	کچھ غلط ہو گیا
+state_error_message	مکمل نہیں ہو سکا۔ آپ واپس جا سکتے ہیں یا دوبارہ کوشش کر سکتے ہیں۔
+state_retry	دوبارہ کوشش کریں
+state_back	واپس
+state_offline	کنکشن نہیں ہے۔ جن کاموں کو انٹرنیٹ چاہیے وہ کنکشن واپس آنے پر ہوں گے۔
+state_loading	لوڈ ہو رہا ہے
+state_songs_message	وہ فولڈر منتخب کریں جہاں آپ موسیقی رکھتے ہیں اور Stone اسے یہاں دکھائے گا۔
+state_songs_action	موسیقی والا فولڈر منتخب کریں
+state_videos_message	وہ فولڈر منتخب کریں جہاں آپ ویڈیوز رکھتے ہیں اور وہ یہاں نظر آئیں گی۔
+state_videos_action	ویڈیوز والا فولڈر منتخب کریں
+state_search_message	دوسرے الفاظ آزمائیں یا تلاش صاف کریں۔
+state_smart_empty_title	یہاں ابھی کوئی گانا نہیں
+state_favorites_message	کسی گانے کے دل پر ٹیپ کریں اور وہ یہاں نظر آئے گا۔
+state_recent_message	جو گانے آپ سنتے ہیں وہ یہاں نظر آئیں گے۔
+state_most_message	موسیقی سنیں اور یہاں آپ دیکھیں گے کہ سب سے زیادہ کیا بجتا ہے۔
+state_lyrics_message	محفوظ بول والے گانے یہاں نظر آئیں گے۔
+state_picker_empty_title	شامل کرنے کے لیے کوئی گانا نہیں بچا
+state_picker_empty_message	آپ کے تمام گانے پہلے ہی اس پلے لسٹ میں ہیں۔
+state_playlist_name_required	پلے لسٹ کا نام لکھیں۔
+state_video_date_invalid	کسی موجود تاریخ کے ساتھ YYYY، YYYY-MM یا YYYY-MM-DD استعمال کریں۔
+state_hex_invalid	‎#RRGGBB فارمیٹ استعمال کریں، مثلاً ‎#C5A65C۔
+state_cover_download_failed	سرورق ڈاؤن لوڈ نہیں ہو سکا۔ انٹرنیٹ چیک کریں یا اپنی گیلری سے ایک منتخب کریں۔

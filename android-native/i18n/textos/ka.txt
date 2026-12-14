@@ -597,3 +597,25 @@ delete_playlist_message	სია წაიშლება; სიმღერ�
 sort_added	დამატების თანმიმდევრობით
 rename	გადარქმევა
 playlist_remove_selected	წაშლა (%1$d)
+state_error_title	რაღაც შეცდომა მოხდა
+state_error_message	ვერ დასრულდა. შეგიძლიათ დაბრუნდეთ ან ხელახლა სცადოთ.
+state_retry	ხელახლა ცდა
+state_back	უკან
+state_offline	კავშირი არ არის. რაც ინტერნეტს საჭიროებს, კავშირის აღდგენისას შესრულდება.
+state_loading	იტვირთება
+state_songs_message	აირჩიეთ საქაღალდე, სადაც მუსიკას ინახავთ, და Stone მას აქ აჩვენებს.
+state_songs_action	მუსიკის საქაღალდის არჩევა
+state_videos_message	აირჩიეთ საქაღალდე, სადაც ვიდეოებს ინახავთ, და ისინი აქ გამოჩნდება.
+state_videos_action	ვიდეოების საქაღალდის არჩევა
+state_search_message	სცადეთ სხვა სიტყვები ან გაასუფთავეთ ძიება.
+state_smart_empty_title	აქ ჯერ სიმღერები არ არის
+state_favorites_message	შეეხეთ სიმღერის გულს და ის აქ გამოჩნდება.
+state_recent_message	სიმღერები, რომლებსაც უსმენთ, აქ გამოჩნდება.
+state_most_message	მოუსმინეთ მუსიკას და აქ ნახავთ, რა ჟღერს ყველაზე ხშირად.
+state_lyrics_message	შენახული ტექსტის მქონე სიმღერები აქ გამოჩნდება.
+state_picker_empty_title	დასამატებელი სიმღერა აღარ დარჩა
+state_picker_empty_message	თქვენი ყველა სიმღერა უკვე ამ დასაკრავ სიაშია.
+state_playlist_name_required	დაწერეთ დასაკრავი სიის სახელი.
+state_video_date_invalid	გამოიყენეთ 2024, 2024-05 ან 2024-05-31 არსებული თარიღით.
+state_hex_invalid	გამოიყენეთ ფორმატი #RRGGBB, მაგალითად #C5A65C.
+state_cover_download_failed	გარეკანი ვერ ჩამოიტვირთა. შეამოწმეთ ინტერნეტი ან აირჩიეთ ერთ-ერთი თქვენი გალერეიდან.

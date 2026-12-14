@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">কিছু ভুল হয়েছে</string>
+    <string name="state_error_message">সম্পূর্ণ করা যায়নি। আপনি ফিরে যেতে বা আবার চেষ্টা করতে পারেন।</string>
+    <string name="state_retry">আবার চেষ্টা করুন</string>
+    <string name="state_back">ফিরে যান</string>
+    <string name="state_offline">সংযোগ নেই। যা ইন্টারনেট দরকার তা সংযোগ ফিরলে করা হবে।</string>
+    <string name="state_loading">লোড হচ্ছে</string>
+    <string name="state_songs_message">যে ফোল্ডারে আপনি গান রাখেন সেটি বেছে নিন, Stone সেগুলো এখানে দেখাবে।</string>
+    <string name="state_songs_action">গানের ফোল্ডার বেছে নিন</string>
+    <string name="state_videos_message">যে ফোল্ডারে আপনি ভিডিও রাখেন সেটি বেছে নিন, সেগুলো এখানে দেখাবে।</string>
+    <string name="state_videos_action">ভিডিওর ফোল্ডার বেছে নিন</string>
+    <string name="state_search_message">অন্য শব্দ দিয়ে চেষ্টা করুন বা খোঁজ মুছুন।</string>
+    <string name="state_smart_empty_title">এখানে এখনো কোনো গান নেই</string>
+    <string name="state_favorites_message">গানের হার্টে ট্যাপ করুন, সেটি এখানে দেখাবে।</string>
+    <string name="state_recent_message">আপনি যে গান শোনেন সেগুলো এখানে দেখাবে।</string>
+    <string name="state_most_message">গান শুনুন, এখানে দেখবেন কোনটি সবচেয়ে বেশি বাজে।</string>
+    <string name="state_lyrics_message">সংরক্ষিত লিরিক্সসহ গান এখানে দেখাবে।</string>
+    <string name="state_picker_empty_title">যোগ করার মতো আর কোনো গান নেই</string>
+    <string name="state_picker_empty_message">আপনার সব গান ইতিমধ্যে এই প্লেলিস্টে আছে।</string>
+    <string name="state_playlist_name_required">প্লেলিস্টের একটি নাম লিখুন।</string>
+    <string name="state_video_date_invalid">বাস্তব তারিখসহ YYYY, YYYY-MM বা YYYY-MM-DD ব্যবহার করুন।</string>
+    <string name="state_hex_invalid">#RRGGBB ফরম্যাট ব্যবহার করুন, যেমন #C5A65C।</string>
+    <string name="state_cover_download_failed">কভার ডাউনলোড করা যায়নি। ইন্টারনেট দেখুন বা আপনার গ্যালারি থেকে একটি বেছে নিন।</string>
+</resources>

@@ -597,3 +597,25 @@ delete_playlist_message	فهرست حذف می‌شود؛ آهنگ‌ها در �
 sort_added	ترتیب افزودن
 rename	تغییر نام
 playlist_remove_selected	حذف (%1$d)
+state_error_title	مشکلی پیش آمد
+state_error_message	تکمیل نشد. می‌توانید برگردید یا دوباره امتحان کنید.
+state_retry	تلاش دوباره
+state_back	بازگشت
+state_offline	اتصال وجود ندارد. کارهایی که به اینترنت نیاز دارند پس از وصل شدن انجام می‌شوند.
+state_loading	در حال بارگیری
+state_songs_message	پوشه‌ای را که موسیقی‌تان را در آن نگه می‌دارید انتخاب کنید تا Stone آن را اینجا نشان دهد.
+state_songs_action	انتخاب پوشهٔ موسیقی
+state_videos_message	پوشه‌ای را که ویدیوهایتان را در آن نگه می‌دارید انتخاب کنید تا اینجا نمایش داده شوند.
+state_videos_action	انتخاب پوشهٔ ویدیو
+state_search_message	کلمات دیگری را امتحان کنید یا جستجو را پاک کنید.
+state_smart_empty_title	هنوز آهنگی اینجا نیست
+state_favorites_message	روی قلب یک آهنگ بزنید تا اینجا نمایش داده شود.
+state_recent_message	آهنگ‌هایی که گوش می‌دهید اینجا نمایش داده می‌شوند.
+state_most_message	موسیقی گوش دهید تا اینجا ببینید چه چیزی بیشتر پخش می‌شود.
+state_lyrics_message	آهنگ‌هایی که متن ذخیره‌شده دارند اینجا نمایش داده می‌شوند.
+state_picker_empty_title	آهنگی برای افزودن باقی نمانده
+state_picker_empty_message	همهٔ آهنگ‌های شما از قبل در این فهرست پخش هستند.
+state_playlist_name_required	یک نام برای فهرست پخش بنویسید.
+state_video_date_invalid	از YYYY، YYYY-MM یا YYYY-MM-DD با تاریخی که وجود دارد استفاده کنید.
+state_hex_invalid	از قالب ‎#RRGGBB استفاده کنید، مثلاً ‎#C5A65C.
+state_cover_download_failed	بارگیری جلد ممکن نشد. اینترنت را بررسی کنید یا یکی از گالری خود انتخاب کنید.

@@ -597,3 +597,25 @@ delete_playlist_message	ዝርዝሩ ይሰረዛል፤ ዘፈኖቹ በቤተ-�
 sort_added	በተጨመሩበት ቅደም ተከተል
 rename	ዳግም ሰይም
 playlist_remove_selected	አስወግድ (%1$d)
+state_error_title	የሆነ ችግር ተፈጥሯል
+state_error_message	ማጠናቀቅ አልተቻለም። መመለስ ወይም እንደገና መሞከር ይችላሉ።
+state_retry	እንደገና ሞክር
+state_back	ተመለስ
+state_offline	ግንኙነት የለም። ኢንተርኔት የሚያስፈልጋቸው ነገሮች ግንኙነት ሲመለስ ይከናወናሉ።
+state_loading	በመጫን ላይ
+state_songs_message	ሙዚቃ የሚያስቀምጡበትን አቃፊ ይምረጡ፣ Stone እዚህ ያሳየዋል።
+state_songs_action	የሙዚቃ አቃፊ ምረጥ
+state_videos_message	ቪዲዮዎችን የሚያስቀምጡበትን አቃፊ ይምረጡ፣ እዚህ ይታያሉ።
+state_videos_action	የቪዲዮ አቃፊ ምረጥ
+state_search_message	ሌሎች ቃላትን ይሞክሩ ወይም ፍለጋውን ያጽዱ።
+state_smart_empty_title	እዚህ ገና ዘፈኖች የሉም
+state_favorites_message	የአንድ ዘፈን ልብ ይንኩ፣ እዚህ ይታያል።
+state_recent_message	የሚያዳምጧቸው ዘፈኖች እዚህ ይታያሉ።
+state_most_message	ሙዚቃ ያዳምጡ፣ በብዛት የሚጫወተውን እዚህ ያያሉ።
+state_lyrics_message	የተቀመጠ ግጥም ያላቸው ዘፈኖች እዚህ ይታያሉ።
+state_picker_empty_title	የሚታከል ዘፈን አልቀረም
+state_picker_empty_message	ሁሉም ዘፈኖችዎ አስቀድመው በዚህ የአጫዋች ዝርዝር ውስጥ ናቸው።
+state_playlist_name_required	ለአጫዋች ዝርዝሩ ስም ይጻፉ።
+state_video_date_invalid	ያለ ቀን በመጠቀም 2024፣ 2024-05 ወይም 2024-05-31 ይጠቀሙ።
+state_hex_invalid	#RRGGBB ቅርጸትን ይጠቀሙ፣ ለምሳሌ #C5A65C።
+state_cover_download_failed	ሽፋኑን ማውረድ አልተቻለም። ኢንተርኔትን ያረጋግጡ ወይም ከማዕከለ-ስዕላትዎ አንዱን ይምረጡ።

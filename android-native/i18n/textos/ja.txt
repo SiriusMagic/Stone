@@ -584,3 +584,25 @@ delete_playlist_message	リストは削除されますが、曲はライブラ�
 sort_added	追加順
 rename	名前を変更
 playlist_remove_selected	削除 (%1$d)
+state_error_title	問題が発生しました
+state_error_message	完了できませんでした。戻るか、もう一度お試しください。
+state_retry	再試行
+state_back	戻る
+state_offline	オフラインです。インターネットが必要な操作は接続が戻ったときに行われます。
+state_loading	読み込み中
+state_songs_message	音楽を保存しているフォルダを選ぶと、Stone がここに表示します。
+state_songs_action	音楽フォルダを選ぶ
+state_videos_message	動画を保存しているフォルダを選ぶと、ここに表示されます。
+state_videos_action	動画フォルダを選ぶ
+state_search_message	別の言葉で試すか、検索をクリアしてください。
+state_smart_empty_title	まだ曲がありません
+state_favorites_message	曲のハートをタップすると、ここに表示されます。
+state_recent_message	再生した曲がここに表示されます。
+state_most_message	音楽を聴くと、よく再生される曲がここに表示されます。
+state_lyrics_message	歌詞を保存した曲がここに表示されます。
+state_picker_empty_title	追加できる曲はありません
+state_picker_empty_message	すべての曲がすでにこのプレイリストに入っています。
+state_playlist_name_required	プレイリストの名前を入力してください。
+state_video_date_invalid	実在する日付で YYYY、YYYY-MM、または YYYY-MM-DD を使用してください。
+state_hex_invalid	#RRGGBB の形式で入力してください（例: #C5A65C）。
+state_cover_download_failed	カバーをダウンロードできませんでした。インターネットを確認するか、ギャラリーから選んでください。

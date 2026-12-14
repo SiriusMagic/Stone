@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Ceva nu a mers bine</string>
+    <string name="state_error_message">Nu s-a putut finaliza. Poți să te întorci sau să încerci din nou.</string>
+    <string name="state_retry">Încearcă din nou</string>
+    <string name="state_back">Înapoi</string>
+    <string name="state_offline">Fără conexiune. Ce are nevoie de internet se va face când te reconectezi.</string>
+    <string name="state_loading">Se încarcă</string>
+    <string name="state_songs_message">Alege folderul în care îți ții muzica și Stone o va afișa aici.</string>
+    <string name="state_songs_action">Alege folderul cu muzică</string>
+    <string name="state_videos_message">Alege folderul în care îți ții videoclipurile și vor apărea aici.</string>
+    <string name="state_videos_action">Alege folderul cu videoclipuri</string>
+    <string name="state_search_message">Încearcă alte cuvinte sau șterge căutarea.</string>
+    <string name="state_smart_empty_title">Încă nu sunt melodii aici</string>
+    <string name="state_favorites_message">Atinge inima unei melodii și va apărea aici.</string>
+    <string name="state_recent_message">Melodiile pe care le asculți vor apărea aici.</string>
+    <string name="state_most_message">Ascultă muzică și aici vei vedea ce se aude cel mai des.</string>
+    <string name="state_lyrics_message">Melodiile cu versuri salvate vor apărea aici.</string>
+    <string name="state_picker_empty_title">Nu mai sunt melodii de adăugat</string>
+    <string name="state_picker_empty_message">Toate melodiile tale sunt deja în acest playlist.</string>
+    <string name="state_playlist_name_required">Scrie un nume pentru playlist.</string>
+    <string name="state_video_date_invalid">Folosește AAAA, AAAA-LL sau AAAA-LL-ZZ cu o dată care există.</string>
+    <string name="state_hex_invalid">Folosește formatul #RRGGBB, de exemplu #C5A65C.</string>
+    <string name="state_cover_download_failed">Coperta nu s-a putut descărca. Verifică internetul sau alege una din galerie.</string>
+</resources>

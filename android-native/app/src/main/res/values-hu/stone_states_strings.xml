@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Hiba történt</string>
+    <string name="state_error_message">Nem sikerült befejezni. Visszaléphetsz vagy újrapróbálhatod.</string>
+    <string name="state_retry">Újra</string>
+    <string name="state_back">Vissza</string>
+    <string name="state_offline">Nincs kapcsolat. Ami internetet igényel, az a kapcsolat visszatérésekor történik meg.</string>
+    <string name="state_loading">Betöltés</string>
+    <string name="state_songs_message">Válaszd ki a mappát, ahol a zenéidet tartod, és a Stone itt mutatja meg.</string>
+    <string name="state_songs_action">Zenemappa kiválasztása</string>
+    <string name="state_videos_message">Válaszd ki a mappát, ahol a videóidat tartod, és itt jelennek meg.</string>
+    <string name="state_videos_action">Videómappa kiválasztása</string>
+    <string name="state_search_message">Próbálj más szavakat, vagy töröld a keresést.</string>
+    <string name="state_smart_empty_title">Még nincsenek itt dalok</string>
+    <string name="state_favorites_message">Koppints egy dal szívére, és itt jelenik meg.</string>
+    <string name="state_recent_message">A meghallgatott dalok itt jelennek meg.</string>
+    <string name="state_most_message">Hallgass zenét, és itt látod, mi szól a legtöbbet.</string>
+    <string name="state_lyrics_message">A mentett dalszövegű dalok itt jelennek meg.</string>
+    <string name="state_picker_empty_title">Nincs több hozzáadható dal</string>
+    <string name="state_picker_empty_message">Minden dalod már szerepel ezen a lejátszási listán.</string>
+    <string name="state_playlist_name_required">Írj nevet a lejátszási listának.</string>
+    <string name="state_video_date_invalid">Használd az ÉÉÉÉ, ÉÉÉÉ-HH vagy ÉÉÉÉ-HH-NN formát létező dátummal.</string>
+    <string name="state_hex_invalid">Használd a #RRGGBB formátumot, például #C5A65C.</string>
+    <string name="state_cover_download_failed">Nem sikerült letölteni a borítót. Ellenőrizd az internetet, vagy válassz egyet a galériádból.</string>
+</resources>

@@ -597,3 +597,25 @@ delete_playlist_message	Loend kustutatakse; lood jäävad teie kogusse.
 sort_added	Lisamise järjekord
 rename	Nimeta ümber
 playlist_remove_selected	Eemalda (%1$d)
+state_error_title	Midagi läks valesti
+state_error_message	Seda ei õnnestunud lõpetada. Võid tagasi minna või uuesti proovida.
+state_retry	Proovi uuesti
+state_back	Tagasi
+state_offline	Ühendus puudub. Internetti vajav tehakse, kui ühendus taastub.
+state_loading	Laadimine
+state_songs_message	Vali kaust, kus hoiad oma muusikat, ja Stone näitab seda siin.
+state_songs_action	Vali muusikaga kaust
+state_videos_message	Vali kaust, kus hoiad oma videoid, ja need ilmuvad siia.
+state_videos_action	Vali videotega kaust
+state_search_message	Proovi teisi sõnu või kustuta otsing.
+state_smart_empty_title	Siin pole veel lugusid
+state_favorites_message	Puuduta loo südant ja see ilmub siia.
+state_recent_message	Lood, mida kuulad, ilmuvad siia.
+state_most_message	Kuula muusikat ja siin näed, mis kõige rohkem mängib.
+state_lyrics_message	Salvestatud sõnadega lood ilmuvad siia.
+state_picker_empty_title	Lisamiseks pole rohkem lugusid
+state_picker_empty_message	Kõik su lood on juba selles esitusloendis.
+state_playlist_name_required	Kirjuta esitusloendile nimi.
+state_video_date_invalid	Kasuta AAAA, AAAA-KK või AAAA-KK-PP koos olemasoleva kuupäevaga.
+state_hex_invalid	Kasuta vormingut #RRGGBB, näiteks #C5A65C.
+state_cover_download_failed	Kaanepilti ei õnnestunud alla laadida. Kontrolli internetti või vali üks oma galeriist.

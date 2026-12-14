@@ -597,3 +597,25 @@ delete_playlist_message	Плейлист нест карда мешавад; с�
 sort_added	Аз рӯи тартиби илова
 rename	Иваз кардани ном
 playlist_remove_selected	Хориҷ кардан (%1$d)
+state_error_title	Чизе хато шуд
+state_error_message	Анҷом додан нашуд. Метавонед бозгардед ё бори дигар кӯшиш кунед.
+state_retry	Боз кӯшиш кардан
+state_back	Бозгашт
+state_offline	Пайваст нест. Он чи интернет талаб мекунад, ҳангоми пайвастшавӣ иҷро мешавад.
+state_loading	Бор шуда истодааст
+state_songs_message	Ҷузвдонеро, ки мусиқиатонро дар он нигоҳ медоред, интихоб кунед ва Stone онро дар ин ҷо нишон медиҳад.
+state_songs_action	Интихоби ҷузвдони мусиқӣ
+state_videos_message	Ҷузвдонеро, ки видеоҳоятонро дар он нигоҳ медоред, интихоб кунед ва онҳо дар ин ҷо пайдо мешаванд.
+state_videos_action	Интихоби ҷузвдони видео
+state_search_message	Калимаҳои дигарро санҷед ё ҷустуҷӯро тоза кунед.
+state_smart_empty_title	Дар ин ҷо ҳоло суруд нест
+state_favorites_message	Ба дили суруд зер кунед ва он дар ин ҷо пайдо мешавад.
+state_recent_message	Сурудҳое, ки гӯш мекунед, дар ин ҷо пайдо мешаванд.
+state_most_message	Мусиқӣ гӯш кунед ва дар ин ҷо бештар садододаҳоро мебинед.
+state_lyrics_message	Сурудҳои дорои матни захирашуда дар ин ҷо пайдо мешаванд.
+state_picker_empty_title	Суруде барои илова кардан намонд
+state_picker_empty_message	Ҳамаи сурудҳои шумо аллакай дар ин рӯйхати пахш ҳастанд.
+state_playlist_name_required	Барои рӯйхати пахш ном нависед.
+state_video_date_invalid	Бо санаи воқеӣ 2024, 2024-05 ё 2024-05-31-ро истифода баред.
+state_hex_invalid	Формати #RRGGBB-ро истифода баред, масалан #C5A65C.
+state_cover_download_failed	Муқоваро боргирӣ кардан нашуд. Интернетро санҷед ё яктоашро аз галерея интихоб кунед.

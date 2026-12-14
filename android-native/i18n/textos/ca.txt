@@ -610,3 +610,25 @@ delete_playlist_message	La llista se suprimirà; les cançons es queden a la tev
 sort_added	Ordre d'addició
 rename	Canvia el nom
 playlist_remove_selected	Treu (%1$d)
+state_error_title	Alguna cosa ha anat malament
+state_error_message	No s'ha pogut completar. Pots tornar enrere o tornar-ho a provar.
+state_retry	Torna-ho a provar
+state_back	Enrere
+state_offline	Sense connexió. El que necessiti internet es farà quan tornis a estar connectat.
+state_loading	Carregant
+state_songs_message	Tria la carpeta on guardes la música i Stone la mostrarà aquí.
+state_songs_action	Tria una carpeta amb música
+state_videos_message	Tria la carpeta on guardes els vídeos i apareixeran aquí.
+state_videos_action	Tria una carpeta amb vídeos
+state_search_message	Prova amb altres paraules o esborra la cerca.
+state_smart_empty_title	Encara no hi ha cançons aquí
+state_favorites_message	Toca el cor d'una cançó i apareixerà aquí.
+state_recent_message	Les cançons que escoltis apareixeran aquí.
+state_most_message	Escolta música i aquí veuràs el que sona més.
+state_lyrics_message	Les cançons amb lletra desada apareixeran aquí.
+state_picker_empty_title	No queden cançons per afegir
+state_picker_empty_message	Totes les teves cançons ja són en aquesta llista.
+state_playlist_name_required	Escriu un nom per a la llista.
+state_video_date_invalid	Fes servir AAAA, AAAA-MM o AAAA-MM-DD amb una data que existeixi.
+state_hex_invalid	Fes servir el format #RRGGBB, per exemple #C5A65C.
+state_cover_download_failed	No s'ha pogut baixar la portada. Revisa internet o tria'n una de la galeria.

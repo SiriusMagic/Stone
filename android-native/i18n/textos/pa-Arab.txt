@@ -597,3 +597,25 @@ delete_playlist_message	پلے لسٹ مٹ جاوے گی؛ گانے تہاڈی �
 sort_added	شامل کرن دی ترتیب
 rename	ناں بدلو
 playlist_remove_selected	ہٹاؤ (%1$d)
+state_error_title	کجھ غلط ہو گیا
+state_error_message	پورا نہیں ہو سکیا۔ تسیں پچھے جا سکدے او یا فیر کوشش کر سکدے او۔
+state_retry	فیر کوشش کرو
+state_back	پچھے
+state_offline	کنکشن نہیں۔ جیہڑے کم انٹرنیٹ منگدے نیں اوہ کنکشن واپس آن تے ہون گے۔
+state_loading	لوڈ ہو رہیا اے
+state_songs_message	اوہ فولڈر چنو جتھے تسیں سنگیت رکھدے او تے Stone اونوں ایتھے وکھائے گا۔
+state_songs_action	سنگیت والا فولڈر چنو
+state_videos_message	اوہ فولڈر چنو جتھے تسیں ویڈیوز رکھدے او تے اوہ ایتھے دسن گیاں۔
+state_videos_action	ویڈیوز والا فولڈر چنو
+state_search_message	ہور لفظ ورتو یا کھوج صاف کرو۔
+state_smart_empty_title	ایتھے حالے کوئی گانا نہیں
+state_favorites_message	کسے گانے دے دل تے ٹیپ کرو تے اوہ ایتھے دسے گا۔
+state_recent_message	جیہڑے گانے تسیں سندے او اوہ ایتھے دسن گے۔
+state_most_message	سنگیت سنو تے ایتھے ویکھو گے کہ سبھ توں ودھ کیہ وجدا اے۔
+state_lyrics_message	سانبھے بولاں والے گانے ایتھے دسن گے۔
+state_picker_empty_title	جوڑن لئی کوئی گانا نہیں بچیا
+state_picker_empty_message	تہاڈے سارے گانے پہلاں ای ایس پلے لسٹ وچ نیں۔
+state_playlist_name_required	پلے لسٹ دا ناں لکھو۔
+state_video_date_invalid	کسے اصلی تاریخ نال 2024، 2024-05 یا 2024-05-31 ورتو۔
+state_hex_invalid	‎#RRGGBB فارمیٹ ورتو، جیویں ‎#C5A65C۔
+state_cover_download_failed	سرورق ڈاؤن لوڈ نہیں ہو سکیا۔ انٹرنیٹ ویکھو یا اپنی گیلری وچوں اک چنو۔

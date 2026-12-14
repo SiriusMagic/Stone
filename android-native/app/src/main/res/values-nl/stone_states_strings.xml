@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Er ging iets mis</string>
+    <string name="state_error_message">Het kon niet worden voltooid. Je kunt teruggaan of het opnieuw proberen.</string>
+    <string name="state_retry">Opnieuw proberen</string>
+    <string name="state_back">Terug</string>
+    <string name="state_offline">Geen verbinding. Wat internet nodig heeft, gebeurt zodra je weer verbonden bent.</string>
+    <string name="state_loading">Laden</string>
+    <string name="state_songs_message">Kies de map waarin je je muziek bewaart en Stone toont die hier.</string>
+    <string name="state_songs_action">Map met muziek kiezen</string>
+    <string name="state_videos_message">Kies de map waarin je je video\'s bewaart en ze verschijnen hier.</string>
+    <string name="state_videos_action">Map met video\'s kiezen</string>
+    <string name="state_search_message">Probeer andere woorden of wis de zoekopdracht.</string>
+    <string name="state_smart_empty_title">Hier staan nog geen nummers</string>
+    <string name="state_favorites_message">Tik op het hartje van een nummer en het verschijnt hier.</string>
+    <string name="state_recent_message">De nummers die je beluistert, verschijnen hier.</string>
+    <string name="state_most_message">Luister muziek en hier zie je wat het meest speelt.</string>
+    <string name="state_lyrics_message">Nummers met opgeslagen songtekst verschijnen hier.</string>
+    <string name="state_picker_empty_title">Geen nummers meer om toe te voegen</string>
+    <string name="state_picker_empty_message">Al je nummers staan al in deze afspeellijst.</string>
+    <string name="state_playlist_name_required">Typ een naam voor de afspeellijst.</string>
+    <string name="state_video_date_invalid">Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met een datum die bestaat.</string>
+    <string name="state_hex_invalid">Gebruik het formaat #RRGGBB, bijvoorbeeld #C5A65C.</string>
+    <string name="state_cover_download_failed">De hoes kon niet worden gedownload. Controleer het internet of kies er een uit je galerij.</string>
+</resources>

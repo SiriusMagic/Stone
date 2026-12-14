@@ -584,3 +584,25 @@ delete_playlist_message	បញ្ជីចាក់នឹងត្រូវល�
 sort_added	តាមលំដាប់ដែលបានបន្ថែម
 rename	ប្តូរឈ្មោះ
 playlist_remove_selected	ដកចេញ (%1$d)
+state_error_title	មានអ្វីមួយខុសប្រក្រតី
+state_error_message	មិនអាចបញ្ចប់បានទេ។ អ្នកអាចត្រឡប់ក្រោយ ឬព្យាយាមម្ដងទៀត។
+state_retry	ព្យាយាមម្ដងទៀត
+state_back	ត្រឡប់ក្រោយ
+state_offline	គ្មានការតភ្ជាប់។ អ្វីដែលត្រូវការអ៊ីនធឺណិតនឹងធ្វើនៅពេលតភ្ជាប់វិញ។
+state_loading	កំពុងផ្ទុក
+state_songs_message	ជ្រើសថតដែលអ្នករក្សាទុកតន្ត្រី ហើយ Stone នឹងបង្ហាញវានៅទីនេះ។
+state_songs_action	ជ្រើសថតតន្ត្រី
+state_videos_message	ជ្រើសថតដែលអ្នករក្សាទុកវីដេអូ ហើយវានឹងបង្ហាញនៅទីនេះ។
+state_videos_action	ជ្រើសថតវីដេអូ
+state_search_message	សាកល្បងពាក្យផ្សេង ឬសម្អាតការស្វែងរក។
+state_smart_empty_title	មិនទាន់មានបទចម្រៀងនៅទីនេះទេ
+state_favorites_message	ចុចបេះដូងរបស់បទចម្រៀង ហើយវានឹងបង្ហាញនៅទីនេះ។
+state_recent_message	បទចម្រៀងដែលអ្នកស្ដាប់នឹងបង្ហាញនៅទីនេះ។
+state_most_message	ស្ដាប់តន្ត្រី ហើយអ្នកនឹងឃើញអ្វីដែលចាក់ច្រើនបំផុតនៅទីនេះ។
+state_lyrics_message	បទចម្រៀងដែលមានទំនុកច្រៀងរក្សាទុកនឹងបង្ហាញនៅទីនេះ។
+state_picker_empty_title	គ្មានបទចម្រៀងនៅសល់សម្រាប់បន្ថែមទេ
+state_picker_empty_message	បទចម្រៀងទាំងអស់របស់អ្នកមាននៅក្នុងបញ្ជីចាក់នេះរួចហើយ។
+state_playlist_name_required	សរសេរឈ្មោះសម្រាប់បញ្ជីចាក់។
+state_video_date_invalid	ប្រើ 2024, 2024-05 ឬ 2024-05-31 ជាមួយកាលបរិច្ឆេទដែលមានពិត។
+state_hex_invalid	ប្រើទម្រង់ #RRGGBB ឧទាហរណ៍ #C5A65C។
+state_cover_download_failed	មិនអាចទាញយករូបគម្របបានទេ។ ពិនិត្យអ៊ីនធឺណិត ឬជ្រើសមួយពីវិចិត្រសាលរបស់អ្នក។

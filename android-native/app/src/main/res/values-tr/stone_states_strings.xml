@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Bir şeyler ters gitti</string>
+    <string name="state_error_message">Tamamlanamadı. Geri dönebilir veya tekrar deneyebilirsiniz.</string>
+    <string name="state_retry">Tekrar dene</string>
+    <string name="state_back">Geri</string>
+    <string name="state_offline">Bağlantı yok. İnternet gerektirenler bağlantı geri geldiğinde yapılacak.</string>
+    <string name="state_loading">Yükleniyor</string>
+    <string name="state_songs_message">Müziğinizi sakladığınız klasörü seçin, Stone onu burada gösterecek.</string>
+    <string name="state_songs_action">Müzik klasörü seç</string>
+    <string name="state_videos_message">Videolarınızı sakladığınız klasörü seçin, burada görünecekler.</string>
+    <string name="state_videos_action">Video klasörü seç</string>
+    <string name="state_search_message">Başka kelimeler deneyin veya aramayı temizleyin.</string>
+    <string name="state_smart_empty_title">Burada henüz şarkı yok</string>
+    <string name="state_favorites_message">Bir şarkının kalbine dokunun, burada görünecek.</string>
+    <string name="state_recent_message">Dinlediğiniz şarkılar burada görünecek.</string>
+    <string name="state_most_message">Müzik dinleyin, burada en çok çalınanları göreceksiniz.</string>
+    <string name="state_lyrics_message">Sözleri kaydedilmiş şarkılar burada görünecek.</string>
+    <string name="state_picker_empty_title">Eklenecek şarkı kalmadı</string>
+    <string name="state_picker_empty_message">Tüm şarkılarınız zaten bu çalma listesinde.</string>
+    <string name="state_playlist_name_required">Çalma listesi için bir ad yazın.</string>
+    <string name="state_video_date_invalid">Var olan bir tarihle YYYY, YYYY-AA veya YYYY-AA-GG kullanın.</string>
+    <string name="state_hex_invalid">#RRGGBB biçimini kullanın, örneğin #C5A65C.</string>
+    <string name="state_cover_download_failed">Kapak indirilemedi. İnterneti kontrol edin veya galerinizden birini seçin.</string>
+</resources>

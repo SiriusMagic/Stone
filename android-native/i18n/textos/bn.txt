@@ -597,3 +597,25 @@ delete_playlist_message	তালিকাটি মুছে যাবে; গ�
 sort_added	যোগ করার ক্রম
 rename	নাম বদলান
 playlist_remove_selected	সরান (%1$d)
+state_error_title	কিছু ভুল হয়েছে
+state_error_message	সম্পূর্ণ করা যায়নি। আপনি ফিরে যেতে বা আবার চেষ্টা করতে পারেন।
+state_retry	আবার চেষ্টা করুন
+state_back	ফিরে যান
+state_offline	সংযোগ নেই। যা ইন্টারনেট দরকার তা সংযোগ ফিরলে করা হবে।
+state_loading	লোড হচ্ছে
+state_songs_message	যে ফোল্ডারে আপনি গান রাখেন সেটি বেছে নিন, Stone সেগুলো এখানে দেখাবে।
+state_songs_action	গানের ফোল্ডার বেছে নিন
+state_videos_message	যে ফোল্ডারে আপনি ভিডিও রাখেন সেটি বেছে নিন, সেগুলো এখানে দেখাবে।
+state_videos_action	ভিডিওর ফোল্ডার বেছে নিন
+state_search_message	অন্য শব্দ দিয়ে চেষ্টা করুন বা খোঁজ মুছুন।
+state_smart_empty_title	এখানে এখনো কোনো গান নেই
+state_favorites_message	গানের হার্টে ট্যাপ করুন, সেটি এখানে দেখাবে।
+state_recent_message	আপনি যে গান শোনেন সেগুলো এখানে দেখাবে।
+state_most_message	গান শুনুন, এখানে দেখবেন কোনটি সবচেয়ে বেশি বাজে।
+state_lyrics_message	সংরক্ষিত লিরিক্সসহ গান এখানে দেখাবে।
+state_picker_empty_title	যোগ করার মতো আর কোনো গান নেই
+state_picker_empty_message	আপনার সব গান ইতিমধ্যে এই প্লেলিস্টে আছে।
+state_playlist_name_required	প্লেলিস্টের একটি নাম লিখুন।
+state_video_date_invalid	বাস্তব তারিখসহ YYYY, YYYY-MM বা YYYY-MM-DD ব্যবহার করুন।
+state_hex_invalid	#RRGGBB ফরম্যাট ব্যবহার করুন, যেমন #C5A65C।
+state_cover_download_failed	কভার ডাউনলোড করা যায়নি। ইন্টারনেট দেখুন বা আপনার গ্যালারি থেকে একটি বেছে নিন।

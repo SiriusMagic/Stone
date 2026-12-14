@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">ஏதோ தவறு நடந்தது</string>
+    <string name="state_error_message">முடிக்க முடியவில்லை. நீங்கள் திரும்பிச் செல்லலாம் அல்லது மீண்டும் முயலலாம்.</string>
+    <string name="state_retry">மீண்டும் முயல்க</string>
+    <string name="state_back">பின்செல்</string>
+    <string name="state_offline">இணைப்பு இல்லை. இணையம் தேவைப்படுபவை இணைப்பு திரும்பியதும் செய்யப்படும்.</string>
+    <string name="state_loading">ஏற்றுகிறது</string>
+    <string name="state_songs_message">இசையை வைத்திருக்கும் கோப்புறையைத் தேர்ந்தெடுங்கள், Stone அதை இங்கே காட்டும்.</string>
+    <string name="state_songs_action">இசைக் கோப்புறையைத் தேர்ந்தெடு</string>
+    <string name="state_videos_message">வீடியோக்களை வைத்திருக்கும் கோப்புறையைத் தேர்ந்தெடுங்கள், அவை இங்கே தோன்றும்.</string>
+    <string name="state_videos_action">வீடியோ கோப்புறையைத் தேர்ந்தெடு</string>
+    <string name="state_search_message">வேறு சொற்களை முயலுங்கள் அல்லது தேடலை அழியுங்கள்.</string>
+    <string name="state_smart_empty_title">இங்கே இன்னும் பாடல்கள் இல்லை</string>
+    <string name="state_favorites_message">பாடலின் இதயத்தைத் தட்டுங்கள், அது இங்கே தோன்றும்.</string>
+    <string name="state_recent_message">நீங்கள் கேட்கும் பாடல்கள் இங்கே தோன்றும்.</string>
+    <string name="state_most_message">இசை கேளுங்கள், அதிகம் ஒலிப்பவற்றை இங்கே காண்பீர்கள்.</string>
+    <string name="state_lyrics_message">சேமித்த வரிகள் உள்ள பாடல்கள் இங்கே தோன்றும்.</string>
+    <string name="state_picker_empty_title">சேர்க்க பாடல்கள் எதுவும் இல்லை</string>
+    <string name="state_picker_empty_message">உங்கள் பாடல்கள் அனைத்தும் ஏற்கெனவே இந்தப் பிளேலிஸ்ட்டில் உள்ளன.</string>
+    <string name="state_playlist_name_required">பிளேலிஸ்ட்டுக்கு ஒரு பெயரை எழுதுங்கள்.</string>
+    <string name="state_video_date_invalid">உள்ள ஒரு தேதியுடன் 2024, 2024-05 அல்லது 2024-05-31 ஐப் பயன்படுத்துங்கள்.</string>
+    <string name="state_hex_invalid">#RRGGBB வடிவத்தைப் பயன்படுத்துங்கள், எ.கா. #C5A65C.</string>
+    <string name="state_cover_download_failed">அட்டையைப் பதிவிறக்க முடியவில்லை. இணையத்தைச் சரிபாருங்கள் அல்லது உங்கள் கேலரியிலிருந்து ஒன்றைத் தேர்ந்தெடுங்கள்.</string>
+</resources>

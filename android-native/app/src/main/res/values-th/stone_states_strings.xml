@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">เกิดข้อผิดพลาด</string>
+    <string name="state_error_message">ดำเนินการไม่สำเร็จ คุณกลับไปหรือลองอีกครั้งได้</string>
+    <string name="state_retry">ลองอีกครั้ง</string>
+    <string name="state_back">กลับ</string>
+    <string name="state_offline">ไม่มีการเชื่อมต่อ สิ่งที่ต้องใช้อินเทอร์เน็ตจะทำเมื่อเชื่อมต่อได้อีกครั้ง</string>
+    <string name="state_loading">กำลังโหลด</string>
+    <string name="state_songs_message">เลือกโฟลเดอร์ที่คุณเก็บเพลงไว้ แล้ว Stone จะแสดงไว้ที่นี่</string>
+    <string name="state_songs_action">เลือกโฟลเดอร์เพลง</string>
+    <string name="state_videos_message">เลือกโฟลเดอร์ที่คุณเก็บวิดีโอไว้ แล้ววิดีโอจะแสดงที่นี่</string>
+    <string name="state_videos_action">เลือกโฟลเดอร์วิดีโอ</string>
+    <string name="state_search_message">ลองใช้คำอื่นหรือล้างการค้นหา</string>
+    <string name="state_smart_empty_title">ยังไม่มีเพลงที่นี่</string>
+    <string name="state_favorites_message">แตะรูปหัวใจของเพลง แล้วเพลงจะแสดงที่นี่</string>
+    <string name="state_recent_message">เพลงที่คุณฟังจะแสดงที่นี่</string>
+    <string name="state_most_message">ฟังเพลงแล้วคุณจะเห็นเพลงที่เปิดบ่อยที่สุดที่นี่</string>
+    <string name="state_lyrics_message">เพลงที่มีเนื้อเพลงบันทึกไว้จะแสดงที่นี่</string>
+    <string name="state_picker_empty_title">ไม่มีเพลงเหลือให้เพิ่มแล้ว</string>
+    <string name="state_picker_empty_message">เพลงทั้งหมดของคุณอยู่ในเพลย์ลิสต์นี้แล้ว</string>
+    <string name="state_playlist_name_required">พิมพ์ชื่อเพลย์ลิสต์</string>
+    <string name="state_video_date_invalid">ใช้ YYYY, YYYY-MM หรือ YYYY-MM-DD กับวันที่ที่มีอยู่จริง</string>
+    <string name="state_hex_invalid">ใช้รูปแบบ #RRGGBB เช่น #C5A65C</string>
+    <string name="state_cover_download_failed">ดาวน์โหลดปกไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตหรือเลือกรูปจากแกลเลอรีของคุณ</string>
+</resources>

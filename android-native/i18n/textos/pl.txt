@@ -623,3 +623,25 @@ delete_playlist_message	Lista zostanie usunięta; utwory pozostaną w bibliotece
 sort_added	Kolejność dodania
 rename	Zmień nazwę
 playlist_remove_selected	Usuń (%1$d)
+state_error_title	Coś poszło nie tak
+state_error_message	Nie udało się dokończyć. Możesz wrócić lub spróbować ponownie.
+state_retry	Spróbuj ponownie
+state_back	Wstecz
+state_offline	Brak połączenia. To, co wymaga internetu, zostanie wykonane po ponownym połączeniu.
+state_loading	Wczytywanie
+state_songs_message	Wybierz folder, w którym trzymasz muzykę, a Stone pokaże ją tutaj.
+state_songs_action	Wybierz folder z muzyką
+state_videos_message	Wybierz folder, w którym trzymasz filmy, a pojawią się tutaj.
+state_videos_action	Wybierz folder z filmami
+state_search_message	Spróbuj innych słów lub wyczyść wyszukiwanie.
+state_smart_empty_title	Nie ma tu jeszcze utworów
+state_favorites_message	Dotknij serca przy utworze, a pojawi się tutaj.
+state_recent_message	Utwory, których słuchasz, pojawią się tutaj.
+state_most_message	Słuchaj muzyki, a tutaj zobaczysz, co gra najczęściej.
+state_lyrics_message	Utwory z zapisanym tekstem pojawią się tutaj.
+state_picker_empty_title	Nie ma już utworów do dodania
+state_picker_empty_message	Wszystkie Twoje utwory są już na tej playliście.
+state_playlist_name_required	Wpisz nazwę playlisty.
+state_video_date_invalid	Użyj RRRR, RRRR-MM lub RRRR-MM-DD z istniejącą datą.
+state_hex_invalid	Użyj formatu #RRGGBB, na przykład #C5A65C.
+state_cover_download_failed	Nie udało się pobrać okładki. Sprawdź internet lub wybierz jedną z galerii.

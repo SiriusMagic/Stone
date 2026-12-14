@@ -597,3 +597,25 @@ delete_playlist_message	Die speellys sal uitgevee word; die liedjies bly in jou 
 sort_added	Volgorde bygevoeg
 rename	Hernoem
 playlist_remove_selected	Verwyder (%1$d)
+state_error_title	Iets het verkeerd geloop
+state_error_message	Dit kon nie voltooi word nie. Jy kan teruggaan of weer probeer.
+state_retry	Probeer weer
+state_back	Terug
+state_offline	Geen verbinding nie. Wat internet nodig het, gebeur sodra jy weer koppel.
+state_loading	Laai tans
+state_songs_message	Kies die vouer waar jy jou musiek hou en Stone sal dit hier wys.
+state_songs_action	Kies vouer met musiek
+state_videos_message	Kies die vouer waar jy jou video's hou en hulle sal hier verskyn.
+state_videos_action	Kies vouer met video's
+state_search_message	Probeer ander woorde of vee die soektog uit.
+state_smart_empty_title	Nog geen liedjies hier nie
+state_favorites_message	Tik op die hart van 'n liedjie en dit sal hier verskyn.
+state_recent_message	Die liedjies waarna jy luister, sal hier verskyn.
+state_most_message	Luister na musiek en hier sien jy wat die meeste speel.
+state_lyrics_message	Liedjies met gestoorde lirieke sal hier verskyn.
+state_picker_empty_title	Geen liedjies oor om by te voeg nie
+state_picker_empty_message	Al jou liedjies is reeds in hierdie snitlys.
+state_playlist_name_required	Tik 'n naam vir die snitlys.
+state_video_date_invalid	Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met 'n datum wat bestaan.
+state_hex_invalid	Gebruik die formaat #RRGGBB, byvoorbeeld #C5A65C.
+state_cover_download_failed	Kon nie die omslag aflaai nie. Kontroleer die internet of kies een uit jou galery.

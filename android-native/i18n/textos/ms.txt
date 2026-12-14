@@ -584,3 +584,25 @@ delete_playlist_message	Senarai dipadam; lagu kekal dalam pustaka anda.
 sort_added	Susunan ditambah
 rename	Namakan semula
 playlist_remove_selected	Alih keluar (%1$d)
+state_error_title	Sesuatu tidak kena
+state_error_message	Tidak dapat diselesaikan. Anda boleh kembali atau cuba lagi.
+state_retry	Cuba lagi
+state_back	Kembali
+state_offline	Tiada sambungan. Perkara yang memerlukan internet akan dibuat apabila bersambung semula.
+state_loading	Memuatkan
+state_songs_message	Pilih folder tempat anda menyimpan muzik dan Stone akan memaparkannya di sini.
+state_songs_action	Pilih folder muzik
+state_videos_message	Pilih folder tempat anda menyimpan video dan ia akan muncul di sini.
+state_videos_action	Pilih folder video
+state_search_message	Cuba perkataan lain atau padam carian.
+state_smart_empty_title	Belum ada lagu di sini
+state_favorites_message	Ketik hati pada lagu dan ia akan muncul di sini.
+state_recent_message	Lagu yang anda dengar akan muncul di sini.
+state_most_message	Dengar muzik dan di sini anda akan nampak yang paling kerap dimainkan.
+state_lyrics_message	Lagu dengan lirik yang disimpan akan muncul di sini.
+state_picker_empty_title	Tiada lagi lagu untuk ditambah
+state_picker_empty_message	Semua lagu anda sudah ada dalam senarai main ini.
+state_playlist_name_required	Tulis nama untuk senarai main.
+state_video_date_invalid	Gunakan YYYY, YYYY-MM atau YYYY-MM-DD dengan tarikh yang wujud.
+state_hex_invalid	Gunakan format #RRGGBB, contohnya #C5A65C.
+state_cover_download_failed	Kulit tidak dapat dimuat turun. Semak internet atau pilih satu daripada galeri anda.

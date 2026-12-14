@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">មានអ្វីមួយខុសប្រក្រតី</string>
+    <string name="state_error_message">មិនអាចបញ្ចប់បានទេ។ អ្នកអាចត្រឡប់ក្រោយ ឬព្យាយាមម្ដងទៀត។</string>
+    <string name="state_retry">ព្យាយាមម្ដងទៀត</string>
+    <string name="state_back">ត្រឡប់ក្រោយ</string>
+    <string name="state_offline">គ្មានការតភ្ជាប់។ អ្វីដែលត្រូវការអ៊ីនធឺណិតនឹងធ្វើនៅពេលតភ្ជាប់វិញ។</string>
+    <string name="state_loading">កំពុងផ្ទុក</string>
+    <string name="state_songs_message">ជ្រើសថតដែលអ្នករក្សាទុកតន្ត្រី ហើយ Stone នឹងបង្ហាញវានៅទីនេះ។</string>
+    <string name="state_songs_action">ជ្រើសថតតន្ត្រី</string>
+    <string name="state_videos_message">ជ្រើសថតដែលអ្នករក្សាទុកវីដេអូ ហើយវានឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="state_videos_action">ជ្រើសថតវីដេអូ</string>
+    <string name="state_search_message">សាកល្បងពាក្យផ្សេង ឬសម្អាតការស្វែងរក។</string>
+    <string name="state_smart_empty_title">មិនទាន់មានបទចម្រៀងនៅទីនេះទេ</string>
+    <string name="state_favorites_message">ចុចបេះដូងរបស់បទចម្រៀង ហើយវានឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="state_recent_message">បទចម្រៀងដែលអ្នកស្ដាប់នឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="state_most_message">ស្ដាប់តន្ត្រី ហើយអ្នកនឹងឃើញអ្វីដែលចាក់ច្រើនបំផុតនៅទីនេះ។</string>
+    <string name="state_lyrics_message">បទចម្រៀងដែលមានទំនុកច្រៀងរក្សាទុកនឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="state_picker_empty_title">គ្មានបទចម្រៀងនៅសល់សម្រាប់បន្ថែមទេ</string>
+    <string name="state_picker_empty_message">បទចម្រៀងទាំងអស់របស់អ្នកមាននៅក្នុងបញ្ជីចាក់នេះរួចហើយ។</string>
+    <string name="state_playlist_name_required">សរសេរឈ្មោះសម្រាប់បញ្ជីចាក់។</string>
+    <string name="state_video_date_invalid">ប្រើ 2024, 2024-05 ឬ 2024-05-31 ជាមួយកាលបរិច្ឆេទដែលមានពិត។</string>
+    <string name="state_hex_invalid">ប្រើទម្រង់ #RRGGBB ឧទាហរណ៍ #C5A65C។</string>
+    <string name="state_cover_download_failed">មិនអាចទាញយករូបគម្របបានទេ។ ពិនិត្យអ៊ីនធឺណិត ឬជ្រើសមួយពីវិចិត្រសាលរបស់អ្នក។</string>
+</resources>

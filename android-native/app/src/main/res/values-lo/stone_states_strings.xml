@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">ມີບາງຢ່າງຜິດພາດ</string>
+    <string name="state_error_message">ບໍ່ສາມາດເຮັດໃຫ້ສຳເລັດໄດ້. ທ່ານສາມາດກັບຄືນ ຫຼື ລອງໃໝ່ໄດ້.</string>
+    <string name="state_retry">ລອງໃໝ່</string>
+    <string name="state_back">ກັບຄືນ</string>
+    <string name="state_offline">ບໍ່ມີການເຊື່ອມຕໍ່. ສິ່ງທີ່ຕ້ອງໃຊ້ອິນເຕີເນັດຈະເຮັດເມື່ອເຊື່ອມຕໍ່ໄດ້ຄືນ.</string>
+    <string name="state_loading">ກຳລັງໂຫຼດ</string>
+    <string name="state_songs_message">ເລືອກໂຟນເດີທີ່ທ່ານເກັບເພງໄວ້ ແລ້ວ Stone ຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="state_songs_action">ເລືອກໂຟນເດີເພງ</string>
+    <string name="state_videos_message">ເລືອກໂຟນເດີທີ່ທ່ານເກັບວິດີໂອໄວ້ ແລ້ວວິດີໂອຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="state_videos_action">ເລືອກໂຟນເດີວິດີໂອ</string>
+    <string name="state_search_message">ລອງໃຊ້ຄຳອື່ນ ຫຼື ລຶບການຊອກຫາ.</string>
+    <string name="state_smart_empty_title">ຍັງບໍ່ມີເພງຢູ່ບ່ອນນີ້</string>
+    <string name="state_favorites_message">ແຕະຫົວໃຈຂອງເພງ ແລ້ວເພງຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="state_recent_message">ເພງທີ່ທ່ານຟັງຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="state_most_message">ຟັງເພງ ແລ້ວທ່ານຈະເຫັນເພງທີ່ຫຼິ້ນຫຼາຍທີ່ສຸດຢູ່ບ່ອນນີ້.</string>
+    <string name="state_lyrics_message">ເພງທີ່ມີເນື້ອເພງບັນທຶກໄວ້ຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="state_picker_empty_title">ບໍ່ມີເພງເຫຼືອໃຫ້ເພີ່ມແລ້ວ</string>
+    <string name="state_picker_empty_message">ເພງທັງໝົດຂອງທ່ານຢູ່ໃນເພລລິສນີ້ແລ້ວ.</string>
+    <string name="state_playlist_name_required">ຂຽນຊື່ໃຫ້ເພລລິສ.</string>
+    <string name="state_video_date_invalid">ໃຊ້ 2024, 2024-05 ຫຼື 2024-05-31 ກັບວັນທີທີ່ມີຢູ່ແທ້.</string>
+    <string name="state_hex_invalid">ໃຊ້ຮູບແບບ #RRGGBB ເຊັ່ນ #C5A65C.</string>
+    <string name="state_cover_download_failed">ດາວໂຫຼດໜ້າປົກບໍ່ໄດ້. ກວດອິນເຕີເນັດ ຫຼື ເລືອກຮູບຈາກຄັງຮູບຂອງທ່ານ.</string>
+</resources>

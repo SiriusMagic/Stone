@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Sesuatu tidak kena</string>
+    <string name="state_error_message">Tidak dapat diselesaikan. Anda boleh kembali atau cuba lagi.</string>
+    <string name="state_retry">Cuba lagi</string>
+    <string name="state_back">Kembali</string>
+    <string name="state_offline">Tiada sambungan. Perkara yang memerlukan internet akan dibuat apabila bersambung semula.</string>
+    <string name="state_loading">Memuatkan</string>
+    <string name="state_songs_message">Pilih folder tempat anda menyimpan muzik dan Stone akan memaparkannya di sini.</string>
+    <string name="state_songs_action">Pilih folder muzik</string>
+    <string name="state_videos_message">Pilih folder tempat anda menyimpan video dan ia akan muncul di sini.</string>
+    <string name="state_videos_action">Pilih folder video</string>
+    <string name="state_search_message">Cuba perkataan lain atau padam carian.</string>
+    <string name="state_smart_empty_title">Belum ada lagu di sini</string>
+    <string name="state_favorites_message">Ketik hati pada lagu dan ia akan muncul di sini.</string>
+    <string name="state_recent_message">Lagu yang anda dengar akan muncul di sini.</string>
+    <string name="state_most_message">Dengar muzik dan di sini anda akan nampak yang paling kerap dimainkan.</string>
+    <string name="state_lyrics_message">Lagu dengan lirik yang disimpan akan muncul di sini.</string>
+    <string name="state_picker_empty_title">Tiada lagi lagu untuk ditambah</string>
+    <string name="state_picker_empty_message">Semua lagu anda sudah ada dalam senarai main ini.</string>
+    <string name="state_playlist_name_required">Tulis nama untuk senarai main.</string>
+    <string name="state_video_date_invalid">Gunakan YYYY, YYYY-MM atau YYYY-MM-DD dengan tarikh yang wujud.</string>
+    <string name="state_hex_invalid">Gunakan format #RRGGBB, contohnya #C5A65C.</string>
+    <string name="state_cover_download_failed">Kulit tidak dapat dimuat turun. Semak internet atau pilih satu daripada galeri anda.</string>
+</resources>

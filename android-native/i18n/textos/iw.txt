@@ -610,3 +610,25 @@ delete_playlist_message	הרשימה נמחקת; השירים נשארים בס�
 sort_added	סדר ההוספה
 rename	שינוי שם
 playlist_remove_selected	הסרה (%1$d)
+state_error_title	משהו השתבש
+state_error_message	לא ניתן היה להשלים. אפשר לחזור או לנסות שוב.
+state_retry	ניסיון חוזר
+state_back	חזרה
+state_offline	אין חיבור. מה שדורש אינטרנט יתבצע כשהחיבור יחזור.
+state_loading	בטעינה
+state_songs_message	בחרו את התיקייה שבה אתם שומרים מוזיקה ו־Stone יציג אותה כאן.
+state_songs_action	בחירת תיקייה עם מוזיקה
+state_videos_message	בחרו את התיקייה שבה אתם שומרים סרטונים והם יופיעו כאן.
+state_videos_action	בחירת תיקייה עם סרטונים
+state_search_message	נסו מילים אחרות או נקו את החיפוש.
+state_smart_empty_title	עדיין אין כאן שירים
+state_favorites_message	הקישו על הלב של שיר והוא יופיע כאן.
+state_recent_message	השירים שאתם מאזינים להם יופיעו כאן.
+state_most_message	האזינו למוזיקה וכאן תראו מה מתנגן הכי הרבה.
+state_lyrics_message	שירים עם מילים שמורות יופיעו כאן.
+state_picker_empty_title	לא נשארו שירים להוספה
+state_picker_empty_message	כל השירים שלכם כבר ברשימת ההשמעה הזו.
+state_playlist_name_required	כתבו שם לרשימת ההשמעה.
+state_video_date_invalid	השתמשו ב־YYYY, ‏YYYY-MM או YYYY-MM-DD עם תאריך שקיים.
+state_hex_invalid	השתמשו בפורמט ‎#RRGGBB, לדוגמה ‎#C5A65C.
+state_cover_download_failed	לא ניתן היה להוריד את העטיפה. בדקו את האינטרנט או בחרו אחת מהגלריה.

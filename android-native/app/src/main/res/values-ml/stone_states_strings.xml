@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">എന്തോ പിശക് സംഭവിച്ചു</string>
+    <string name="state_error_message">പൂർത്തിയാക്കാനായില്ല. നിങ്ങൾക്ക് മടങ്ങാം അല്ലെങ്കിൽ വീണ്ടും ശ്രമിക്കാം.</string>
+    <string name="state_retry">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="state_back">മടങ്ങുക</string>
+    <string name="state_offline">കണക്ഷനില്ല. ഇന്റർനെറ്റ് വേണ്ടവ കണക്ഷൻ തിരികെ വരുമ്പോൾ ചെയ്യും.</string>
+    <string name="state_loading">ലോഡ് ചെയ്യുന്നു</string>
+    <string name="state_songs_message">നിങ്ങൾ സംഗീതം സൂക്ഷിക്കുന്ന ഫോൾഡർ തിരഞ്ഞെടുക്കുക, Stone അത് ഇവിടെ കാണിക്കും.</string>
+    <string name="state_songs_action">സംഗീത ഫോൾഡർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="state_videos_message">നിങ്ങൾ വീഡിയോകൾ സൂക്ഷിക്കുന്ന ഫോൾഡർ തിരഞ്ഞെടുക്കുക, അവ ഇവിടെ കാണാം.</string>
+    <string name="state_videos_action">വീഡിയോ ഫോൾഡർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="state_search_message">മറ്റ് വാക്കുകൾ ശ്രമിക്കുക അല്ലെങ്കിൽ തിരയൽ മായ്ക്കുക.</string>
+    <string name="state_smart_empty_title">ഇവിടെ ഇതുവരെ ഗാനങ്ങളില്ല</string>
+    <string name="state_favorites_message">ഒരു ഗാനത്തിന്റെ ഹൃദയത്തിൽ ടാപ്പ് ചെയ്യുക, അത് ഇവിടെ കാണാം.</string>
+    <string name="state_recent_message">നിങ്ങൾ കേൾക്കുന്ന ഗാനങ്ങൾ ഇവിടെ കാണാം.</string>
+    <string name="state_most_message">സംഗീതം കേൾക്കുക, ഏറ്റവും കൂടുതൽ കേട്ടവ ഇവിടെ കാണാം.</string>
+    <string name="state_lyrics_message">സംരക്ഷിച്ച വരികളുള്ള ഗാനങ്ങൾ ഇവിടെ കാണാം.</string>
+    <string name="state_picker_empty_title">ചേർക്കാൻ ഗാനങ്ങളൊന്നും ബാക്കിയില്ല</string>
+    <string name="state_picker_empty_message">നിങ്ങളുടെ എല്ലാ ഗാനങ്ങളും ഇതിനകം ഈ പ്ലേലിസ്റ്റിലുണ്ട്.</string>
+    <string name="state_playlist_name_required">പ്ലേലിസ്റ്റിന് ഒരു പേര് എഴുതുക.</string>
+    <string name="state_video_date_invalid">നിലവിലുള്ള തീയതിയോടെ 2024, 2024-05 അല്ലെങ്കിൽ 2024-05-31 ഉപയോഗിക്കുക.</string>
+    <string name="state_hex_invalid">#RRGGBB ഫോർമാറ്റ് ഉപയോഗിക്കുക, ഉദാ. #C5A65C.</string>
+    <string name="state_cover_download_failed">കവർ ഡൗൺലോഡ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിക്കുക അല്ലെങ്കിൽ ഗാലറിയിൽ നിന്ന് ഒന്ന് തിരഞ്ഞെടുക്കുക.</string>
+</resources>

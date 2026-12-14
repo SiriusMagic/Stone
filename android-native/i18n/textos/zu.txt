@@ -597,3 +597,25 @@ delete_playlist_message	Uhlu luzosuswa; izingoma zizohlala emtapweni wakho.
 sort_added	Ukulandelana kokwengezwa
 rename	Qamba kabusha
 playlist_remove_selected	Susa (%1$d)
+state_error_title	Kukhona okungahambanga kahle
+state_error_message	Akukwazanga ukuqedwa. Ungabuyela emuva noma uzame futhi.
+state_retry	Zama futhi
+state_back	Emuva
+state_offline	Akukho ukuxhumana. Okudinga i-inthanethi kuzokwenziwa uma usuxhumeke futhi.
+state_loading	Iyalayisha
+state_songs_message	Khetha ifolda ogcina kuyo umculo wakho futhi i-Stone izowubonisa lapha.
+state_songs_action	Khetha ifolda yomculo
+state_videos_message	Khetha ifolda ogcina kuyo amavidiyo akho futhi azovela lapha.
+state_videos_action	Khetha ifolda yamavidiyo
+state_search_message	Zama amanye amagama noma usule ukusesha.
+state_smart_empty_title	Azikho izingoma lapha okwamanje
+state_favorites_message	Thepha inhliziyo yengoma futhi izovela lapha.
+state_recent_message	Izingoma ozilalelayo zizovela lapha.
+state_most_message	Lalela umculo futhi lapha uzobona okudlalwa kakhulu.
+state_lyrics_message	Izingoma ezinamagama alondoloziwe zizovela lapha.
+state_picker_empty_title	Azisekho izingoma ongazengeza
+state_picker_empty_message	Zonke izingoma zakho sezikulolu hlu lokudlala.
+state_playlist_name_required	Bhala igama lohlu lokudlala.
+state_video_date_invalid	Sebenzisa 2024, 2024-05 noma 2024-05-31 ngosuku olukhona.
+state_hex_invalid	Sebenzisa ifomethi ethi #RRGGBB, isibonelo #C5A65C.
+state_cover_download_failed	Ikhava ayikwazanga ukulandwa. Hlola i-inthanethi noma ukhethe eyodwa kugalari yakho.

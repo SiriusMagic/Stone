@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">کجھ غلط ہو گیا</string>
+    <string name="state_error_message">پورا نہیں ہو سکیا۔ تسیں پچھے جا سکدے او یا فیر کوشش کر سکدے او۔</string>
+    <string name="state_retry">فیر کوشش کرو</string>
+    <string name="state_back">پچھے</string>
+    <string name="state_offline">کنکشن نہیں۔ جیہڑے کم انٹرنیٹ منگدے نیں اوہ کنکشن واپس آن تے ہون گے۔</string>
+    <string name="state_loading">لوڈ ہو رہیا اے</string>
+    <string name="state_songs_message">اوہ فولڈر چنو جتھے تسیں سنگیت رکھدے او تے Stone اونوں ایتھے وکھائے گا۔</string>
+    <string name="state_songs_action">سنگیت والا فولڈر چنو</string>
+    <string name="state_videos_message">اوہ فولڈر چنو جتھے تسیں ویڈیوز رکھدے او تے اوہ ایتھے دسن گیاں۔</string>
+    <string name="state_videos_action">ویڈیوز والا فولڈر چنو</string>
+    <string name="state_search_message">ہور لفظ ورتو یا کھوج صاف کرو۔</string>
+    <string name="state_smart_empty_title">ایتھے حالے کوئی گانا نہیں</string>
+    <string name="state_favorites_message">کسے گانے دے دل تے ٹیپ کرو تے اوہ ایتھے دسے گا۔</string>
+    <string name="state_recent_message">جیہڑے گانے تسیں سندے او اوہ ایتھے دسن گے۔</string>
+    <string name="state_most_message">سنگیت سنو تے ایتھے ویکھو گے کہ سبھ توں ودھ کیہ وجدا اے۔</string>
+    <string name="state_lyrics_message">سانبھے بولاں والے گانے ایتھے دسن گے۔</string>
+    <string name="state_picker_empty_title">جوڑن لئی کوئی گانا نہیں بچیا</string>
+    <string name="state_picker_empty_message">تہاڈے سارے گانے پہلاں ای ایس پلے لسٹ وچ نیں۔</string>
+    <string name="state_playlist_name_required">پلے لسٹ دا ناں لکھو۔</string>
+    <string name="state_video_date_invalid">کسے اصلی تاریخ نال 2024، 2024-05 یا 2024-05-31 ورتو۔</string>
+    <string name="state_hex_invalid">‎#RRGGBB فارمیٹ ورتو، جیویں ‎#C5A65C۔</string>
+    <string name="state_cover_download_failed">سرورق ڈاؤن لوڈ نہیں ہو سکیا۔ انٹرنیٹ ویکھو یا اپنی گیلری وچوں اک چنو۔</string>
+</resources>

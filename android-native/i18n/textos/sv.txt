@@ -597,3 +597,25 @@ delete_playlist_message	Listan raderas; låtarna finns kvar i ditt bibliotek.
 sort_added	Ordning tillagda
 rename	Byt namn
 playlist_remove_selected	Ta bort (%1$d)
+state_error_title	Något gick fel
+state_error_message	Det kunde inte slutföras. Du kan gå tillbaka eller försöka igen.
+state_retry	Försök igen
+state_back	Tillbaka
+state_offline	Ingen anslutning. Det som kräver internet görs när du är ansluten igen.
+state_loading	Läser in
+state_songs_message	Välj mappen där du sparar din musik så visar Stone den här.
+state_songs_action	Välj mapp med musik
+state_videos_message	Välj mappen där du sparar dina videor så visas de här.
+state_videos_action	Välj mapp med videor
+state_search_message	Prova andra ord eller rensa sökningen.
+state_smart_empty_title	Inga låtar här än
+state_favorites_message	Tryck på hjärtat för en låt så visas den här.
+state_recent_message	Låtarna du lyssnar på visas här.
+state_most_message	Lyssna på musik så ser du här vad som spelas mest.
+state_lyrics_message	Låtar med sparad låttext visas här.
+state_picker_empty_title	Inga fler låtar att lägga till
+state_picker_empty_message	Alla dina låtar finns redan i den här spellistan.
+state_playlist_name_required	Skriv ett namn på spellistan.
+state_video_date_invalid	Använd ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med ett datum som finns.
+state_hex_invalid	Använd formatet #RRGGBB, till exempel #C5A65C.
+state_cover_download_failed	Omslaget kunde inte laddas ned. Kontrollera internet eller välj ett från ditt galleri.

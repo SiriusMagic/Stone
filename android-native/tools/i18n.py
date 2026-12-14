@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Traducciones de Stone, y de cualquier app de la familia (solo biblioteca estándar de Python).
 
-Español en res/values/strings.xml es la fuente. Cada idioma vive en res/values-xx/strings.xml.
+Español en res/values/*strings.xml es la fuente (strings.xml y cualquier otro archivo cuyo nombre acabe en
+strings.xml). Cada idioma vive en res/values-xx/ con los mismos nombres de archivo.
 
     python3 tools/i18n.py check                    # todo completo, marcadores %1$s iguales, plurales correctos,
                                                    # lista de StoneLanguages = carpetas = locales_config.xml
@@ -97,11 +98,28 @@ def placeholders(text: str):
     return sorted(PLACEHOLDER.findall(text))
 
 
+def source_files(res: str):
+    """Spanish source files: strings.xml first, then every other values/*strings.xml."""
+    names = [n for n in os.listdir(os.path.join(res, "values")) if n.endswith("strings.xml")]
+    return sorted(names, key=lambda n: (n != "strings.xml", n))
+
+
+def load_all(res: str, code: str):
+    """Every source file of one language, merged: like load(), plus {key: file name}."""
+    strings, plurals, unformatted, order, where = {}, {}, set(), [], {}
+    for name in source_files(res):
+        s, p, u, o = load(os.path.join(res, folder(code), name))
+        strings.update(s); plurals.update(p); unformatted |= u; order += o
+        where.update({k: name for _, k in o})
+    return strings, plurals, unformatted, order, where
+
+
 def write(res: str, code: str, strings: dict, plurals: dict):
-    src_strings, src_plurals, unformatted, order = load(os.path.join(res, "values", "strings.xml"))
-    lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
+    _, _, unformatted, order, where = load_all(res, "es")
+    files = {}
     for tag, name in order:
         attr = ' formatted="false"' if name in unformatted else ""
+        lines = files.setdefault(where[name], [])
         if tag == "string":
             if name in strings:
                 lines.append(f'    <string name="{name}"{attr}>{escape(strings[name])}</string>')
@@ -109,10 +127,12 @@ def write(res: str, code: str, strings: dict, plurals: dict):
             items = "".join(f'<item quantity="{q}">{escape(plurals[name][q])}</item>'
                             for q in plural_forms(code) if q in plurals[name])
             lines.append(f'    <plurals name="{name}"{attr}>{items}</plurals>')
-    lines.append("</resources>")
     os.makedirs(os.path.join(res, folder(code)), exist_ok=True)
-    with open(os.path.join(res, folder(code), "strings.xml"), "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+    for file_name, lines in files.items():
+        if not lines:
+            continue
+        with open(os.path.join(res, folder(code), file_name), "w", encoding="utf-8") as f:
+            f.write("\n".join(['<?xml version="1.0" encoding="utf-8"?>', "<resources>"] + lines + ["</resources>"]) + "\n")
 
 
 def listed_codes(path: str):
@@ -143,11 +163,11 @@ def cmd_locales(res: str, codes):
 
 
 def cmd_check(res: str, list_path: str) -> int:
-    src_strings, src_plurals, unformatted, _ = load(os.path.join(res, "values", "strings.xml"))
+    src_strings, src_plurals, unformatted, _, _ = load_all(res, "es")
     problems = 0
     codes = res_codes(res)
     for code in codes:
-        strings, plurals, _, _ = load(os.path.join(res, folder(code), "strings.xml"))
+        strings, plurals, _, _, _ = load_all(res, code)
         missing = [k for k in src_strings if k not in strings] + [k for k in src_plurals if k not in plurals]
         extra = [k for k in strings if k not in src_strings] + [k for k in plurals if k not in src_plurals]
         bad = []
@@ -189,7 +209,7 @@ def cmd_check(res: str, list_path: str) -> int:
 
 
 def cmd_importar(res: str, directory: str):
-    src_strings, src_plurals, _, _ = load(os.path.join(res, "values", "strings.xml"))
+    src_strings, src_plurals, _, _, _ = load_all(res, "es")
     for name in sorted(os.listdir(directory)):
         if not name.endswith(".txt"):
             continue
@@ -217,9 +237,9 @@ def cmd_importar(res: str, directory: str):
 
 
 def cmd_memoria(res: str, out: str):
-    src_strings, src_plurals, _, _ = load(os.path.join(res, "values", "strings.xml"))
+    src_strings, src_plurals, _, _, _ = load_all(res, "es")
     codes = res_codes(res)
-    langs = {c: load(os.path.join(res, folder(c), "strings.xml")) for c in codes}
+    langs = {c: load_all(res, c) for c in codes}
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")
         w.writerow(["es"] + codes)
@@ -235,9 +255,9 @@ def cmd_rellenar(res: str, memory: str):
     rows = list(csv.reader(open(memory, encoding="utf-8"), delimiter="\t"))
     header, rows = rows[0], rows[1:]
     table = {r[0]: r for r in rows}
-    src_strings, src_plurals, _, _ = load(os.path.join(res, "values", "strings.xml"))
+    src_strings, src_plurals, _, _, _ = load_all(res, "es")
     for i, code in enumerate(header[1:], start=1):
-        strings, plurals, _, _ = load(os.path.join(res, folder(code), "strings.xml"))
+        strings, plurals, _, _, _ = load_all(res, code)
         added = 0
         for key, text in src_strings.items():
             if key not in strings and text in table and table[text][i]:

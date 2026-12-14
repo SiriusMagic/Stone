@@ -597,3 +597,25 @@ delete_playlist_message	Pleylist o'chiriladi; qo'shiqlar kutubxonangizda qoladi.
 sort_added	Qo'shilgan tartibda
 rename	Qayta nomlash
 playlist_remove_selected	Olib tashlash (%1$d)
+state_error_title	Nimadir xato ketdi
+state_error_message	Yakunlab bo‘lmadi. Orqaga qaytishingiz yoki qayta urinishingiz mumkin.
+state_retry	Qayta urinish
+state_back	Orqaga
+state_offline	Aloqa yo‘q. Internet talab qiladigan ishlar aloqa tiklanganda bajariladi.
+state_loading	Yuklanmoqda
+state_songs_message	Musiqangizni saqlaydigan jildni tanlang, Stone uni shu yerda ko‘rsatadi.
+state_songs_action	Musiqa jildini tanlash
+state_videos_message	Videolaringizni saqlaydigan jildni tanlang, ular shu yerda chiqadi.
+state_videos_action	Video jildini tanlash
+state_search_message	Boshqa so‘zlarni sinab ko‘ring yoki qidiruvni tozalang.
+state_smart_empty_title	Bu yerda hali qo‘shiqlar yo‘q
+state_favorites_message	Qo‘shiqning yurakchasiga teging, u shu yerda chiqadi.
+state_recent_message	Tinglagan qo‘shiqlaringiz shu yerda chiqadi.
+state_most_message	Musiqa tinglang, bu yerda eng ko‘p yangraganlarni ko‘rasiz.
+state_lyrics_message	Matni saqlangan qo‘shiqlar shu yerda chiqadi.
+state_picker_empty_title	Qo‘shish uchun qo‘shiq qolmadi
+state_picker_empty_message	Barcha qo‘shiqlaringiz allaqachon shu pleylistda.
+state_playlist_name_required	Pleylist uchun nom yozing.
+state_video_date_invalid	Mavjud sana bilan 2024, 2024-05 yoki 2024-05-31 shaklidan foydalaning.
+state_hex_invalid	#RRGGBB formatidan foydalaning, masalan #C5A65C.
+state_cover_download_failed	Muqovani yuklab bo‘lmadi. Internetni tekshiring yoki galereyangizdan birini tanlang.

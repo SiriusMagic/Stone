@@ -610,3 +610,25 @@ delete_playlist_message	Saraksts tiks dzēsts; dziesmas paliks jūsu bibliotēk�
 sort_added	Pievienošanas secība
 rename	Pārdēvēt
 playlist_remove_selected	Noņemt (%1$d)
+state_error_title	Kaut kas nogāja greizi
+state_error_message	To neizdevās pabeigt. Vari atgriezties vai mēģināt vēlreiz.
+state_retry	Mēģināt vēlreiz
+state_back	Atpakaļ
+state_offline	Nav savienojuma. Tas, kam vajag internetu, notiks, kad savienojums atjaunosies.
+state_loading	Ielādē
+state_songs_message	Izvēlies mapi, kurā glabā mūziku, un Stone to parādīs šeit.
+state_songs_action	Izvēlēties mapi ar mūziku
+state_videos_message	Izvēlies mapi, kurā glabā video, un tie parādīsies šeit.
+state_videos_action	Izvēlēties mapi ar video
+state_search_message	Mēģini citus vārdus vai notīri meklēšanu.
+state_smart_empty_title	Šeit vēl nav dziesmu
+state_favorites_message	Pieskaries dziesmas sirsniņai, un tā parādīsies šeit.
+state_recent_message	Dziesmas, ko klausies, parādīsies šeit.
+state_most_message	Klausies mūziku, un šeit redzēsi, kas skan visvairāk.
+state_lyrics_message	Dziesmas ar saglabātiem vārdiem parādīsies šeit.
+state_picker_empty_title	Nav vairs dziesmu, ko pievienot
+state_picker_empty_message	Visas tavas dziesmas jau ir šajā atskaņošanas sarakstā.
+state_playlist_name_required	Ieraksti atskaņošanas saraksta nosaukumu.
+state_video_date_invalid	Izmanto GGGG, GGGG-MM vai GGGG-MM-DD ar datumu, kas pastāv.
+state_hex_invalid	Izmanto formātu #RRGGBB, piemēram, #C5A65C.
+state_cover_download_failed	Vāciņu neizdevās lejupielādēt. Pārbaudi internetu vai izvēlies kādu no galerijas.

@@ -597,3 +597,25 @@ delete_playlist_message	Mabubura ang listahan; mananatili ang mga kanta sa iyong
 sort_added	Pagkakasunod ng pagdagdag
 rename	Palitan ang pangalan
 playlist_remove_selected	Alisin (%1$d)
+state_error_title	May nangyaring mali
+state_error_message	Hindi ito natapos. Puwede kang bumalik o subukan ulit.
+state_retry	Subukan ulit
+state_back	Bumalik
+state_offline	Walang koneksyon. Gagawin ang nangangailangan ng internet kapag nakakonekta ka na ulit.
+state_loading	Naglo-load
+state_songs_message	Piliin ang folder kung saan mo itinatago ang musika mo at ipapakita ito ng Stone dito.
+state_songs_action	Pumili ng folder ng musika
+state_videos_message	Piliin ang folder kung saan mo itinatago ang mga video mo at lalabas ang mga ito dito.
+state_videos_action	Pumili ng folder ng video
+state_search_message	Subukan ang ibang salita o burahin ang paghahanap.
+state_smart_empty_title	Wala pang kanta dito
+state_favorites_message	I-tap ang puso ng isang kanta at lalabas ito dito.
+state_recent_message	Lalabas dito ang mga kantang pinakikinggan mo.
+state_most_message	Makinig ng musika at dito mo makikita ang pinakamadalas tumugtog.
+state_lyrics_message	Lalabas dito ang mga kantang may naka-save na lyrics.
+state_picker_empty_title	Wala nang kantang maidaragdag
+state_picker_empty_message	Nasa playlist na ito na ang lahat ng kanta mo.
+state_playlist_name_required	Magsulat ng pangalan para sa playlist.
+state_video_date_invalid	Gamitin ang YYYY, YYYY-MM o YYYY-MM-DD na may totoong petsa.
+state_hex_invalid	Gamitin ang format na #RRGGBB, halimbawa #C5A65C.
+state_cover_download_failed	Hindi ma-download ang cover. Tingnan ang internet o pumili ng isa mula sa gallery mo.

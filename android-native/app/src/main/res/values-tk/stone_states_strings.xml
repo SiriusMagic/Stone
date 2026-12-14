@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Bir zat ýalňyş boldy</string>
+    <string name="state_error_message">Tamamlap bolmady. Yza gaýdyp ýa-da täzeden synanyşyp bilersiňiz.</string>
+    <string name="state_retry">Täzeden synanyş</string>
+    <string name="state_back">Yza</string>
+    <string name="state_offline">Baglanyşyk ýok. Internet gerek zatlar baglanyşyk dikelende ýerine ýetiriler.</string>
+    <string name="state_loading">Ýüklenýär</string>
+    <string name="state_songs_message">Sazyňyzy saklaýan bukjaňyzy saýlaň, Stone ony şu ýerde görkezer.</string>
+    <string name="state_songs_action">Saz bukjasyny saýla</string>
+    <string name="state_videos_message">Wideolaryňyzy saklaýan bukjaňyzy saýlaň, olar şu ýerde peýda bolar.</string>
+    <string name="state_videos_action">Wideo bukjasyny saýla</string>
+    <string name="state_search_message">Başga sözler bilen synanyşyň ýa-da gözlegi arassalaň.</string>
+    <string name="state_smart_empty_title">Bu ýerde entek aýdym ýok</string>
+    <string name="state_favorites_message">Aýdymyň ýüregine basyň, ol şu ýerde peýda bolar.</string>
+    <string name="state_recent_message">Diňleýän aýdymlaryňyz şu ýerde peýda bolar.</string>
+    <string name="state_most_message">Saz diňläň, bu ýerde iň köp ýaňlanýanlary görersiňiz.</string>
+    <string name="state_lyrics_message">Sözleri saklanan aýdymlar şu ýerde peýda bolar.</string>
+    <string name="state_picker_empty_title">Goşmak üçin aýdym galmady</string>
+    <string name="state_picker_empty_message">Ähli aýdymlaryňyz eýýäm bu pleýlistde.</string>
+    <string name="state_playlist_name_required">Pleýlist üçin at ýazyň.</string>
+    <string name="state_video_date_invalid">Bar bolan sene bilen 2024, 2024-05 ýa-da 2024-05-31 görnüşini ulanyň.</string>
+    <string name="state_hex_invalid">#RRGGBB formatyny ulanyň, mysal üçin #C5A65C.</string>
+    <string name="state_cover_download_failed">Örtügi ýükläp bolmady. Interneti barlaň ýa-da galereýaňyzdan birini saýlaň.</string>
+</resources>
