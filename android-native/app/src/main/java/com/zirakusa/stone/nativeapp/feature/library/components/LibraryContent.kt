@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
@@ -117,9 +118,15 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                     }
                 }
             }
-            if (visible.isEmpty() && !state.scanning) item {
-                if (searching) Text(stringResource(R.string.no_results), Modifier.padding(vertical = 32.dp), color = StonePalette.Muted)
-                else LibraryEmptyState(videos = tab.isVideo)
+            // Nothing to list: the silhouette of the songs while Stone is still reading them, else say why it is empty.
+            if (visible.isEmpty()) item {
+                when {
+                    searching && state.scanning -> Unit
+                    searching -> LibraryNoResults()
+                    state.loading || state.scanning || state.loadingMotor -> StoneSkeletonList(rows = 7, avatar = 52.dp,
+                        avatarShape = RoundedCornerShape(12.dp))
+                    else -> LibraryEmptyState(videos = tab.isVideo, onFolder = onFolder)
+                }
             }
             if (tab == LibraryTab.Genres && collection == null && !managing) {
                 val genres = GenreOrder.sort(mediaSongs.groupBy(groupKey).toList(), LibraryViewState.genreBy,

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Qualcosa è andato storto</string>
+    <string name="state_error_message">Non è stato possibile completare. Puoi tornare indietro o riprovare.</string>
+    <string name="state_retry">Riprova</string>
+    <string name="state_back">Indietro</string>
+    <string name="state_offline">Nessuna connessione. Ciò che richiede internet avverrà quando tornerà.</string>
+    <string name="state_loading">Caricamento</string>
+    <string name="state_songs_message">Scegli la cartella dove tieni la tua musica e Stone la mostrerà qui.</string>
+    <string name="state_songs_action">Scegli una cartella con la musica</string>
+    <string name="state_videos_message">Scegli la cartella dove tieni i tuoi video e appariranno qui.</string>
+    <string name="state_videos_action">Scegli una cartella con i video</string>
+    <string name="state_search_message">Prova con altre parole o cancella la ricerca.</string>
+    <string name="state_smart_empty_title">Ancora nessun brano qui</string>
+    <string name="state_favorites_message">Tocca il cuore di un brano e apparirà qui.</string>
+    <string name="state_recent_message">I brani che ascolti appariranno qui.</string>
+    <string name="state_most_message">Ascolta musica e qui vedrai i brani più ascoltati.</string>
+    <string name="state_lyrics_message">I brani con il testo salvato appariranno qui.</string>
+    <string name="state_picker_empty_title">Nessun brano da aggiungere</string>
+    <string name="state_picker_empty_message">Tutti i tuoi brani sono già in questa playlist.</string>
+    <string name="state_playlist_name_required">Scrivi un nome per la playlist.</string>
+    <string name="state_video_date_invalid">Usa AAAA, AAAA-MM o AAAA-MM-GG con una data che esista.</string>
+    <string name="state_hex_invalid">Usa il formato #RRGGBB, per esempio #C5A65C.</string>
+    <string name="state_cover_download_failed">Impossibile scaricare la copertina. Controlla internet o scegline una dalla galleria.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_error_title">Algo deu errado</string>
+    <string name="state_error_message">Não foi possível concluir. Você pode voltar ou tentar de novo.</string>
+    <string name="state_retry">Tentar de novo</string>
+    <string name="state_back">Voltar</string>
+    <string name="state_offline">Sem conexão. O que precisar de internet será feito quando ela voltar.</string>
+    <string name="state_loading">Carregando</string>
+    <string name="state_songs_message">Escolha a pasta onde você guarda suas músicas e o Stone vai mostrá-las aqui.</string>
+    <string name="state_songs_action">Escolher pasta com músicas</string>
+    <string name="state_videos_message">Escolha a pasta onde você guarda seus vídeos e eles vão aparecer aqui.</string>
+    <string name="state_videos_action">Escolher pasta com vídeos</string>
+    <string name="state_search_message">Tente outras palavras ou limpe a busca.</string>
+    <string name="state_smart_empty_title">Ainda não há músicas aqui</string>
+    <string name="state_favorites_message">Toque no coração de uma música e ela vai aparecer aqui.</string>
+    <string name="state_recent_message">As músicas que você ouvir vão aparecer aqui.</string>
+    <string name="state_most_message">Ouça música e aqui você verá as mais tocadas.</string>
+    <string name="state_lyrics_message">As músicas com letra salva vão aparecer aqui.</string>
+    <string name="state_picker_empty_title">Não há mais músicas para adicionar</string>
+    <string name="state_picker_empty_message">Todas as suas músicas já estão nesta playlist.</string>
+    <string name="state_playlist_name_required">Digite um nome para a playlist.</string>
+    <string name="state_video_date_invalid">Use AAAA, AAAA-MM ou AAAA-MM-DD com uma data que exista.</string>
+    <string name="state_hex_invalid">Use o formato #RRGGBB, por exemplo #C5A65C.</string>
+    <string name="state_cover_download_failed">Não foi possível baixar a capa. Verifique a internet ou escolha uma da galeria.</string>
+</resources>

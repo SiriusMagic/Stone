@@ -26,7 +26,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.data.library.FieldRules
 import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
+import com.zirakusa.stone.nativeapp.ui.components.StoneFieldError
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import java.text.Collator
@@ -177,7 +179,15 @@ internal fun LazyListScope.playlistDetail(id: String, name: String, tracks: List
     }
     if (editing) AlertDialog(onDismissRequest = { editing = false },
         title = { ImmersiveWindowEffect(); Text(stringResource(R.string.rename)) },
-        text = { OutlinedTextField(draft, { draft = it.take(200) }, singleLine = true, label = { Text(stringResource(R.string.playlist_name)) }) },
+        text = {
+            // The name starts filled in, so an empty one is always the person's doing: say it under the field.
+            val nameError = FieldRules.playlistName(draft)?.let { stringResource(R.string.state_playlist_name_required) }
+            Column {
+                OutlinedTextField(draft, { draft = it.take(200) }, singleLine = true, isError = nameError != null,
+                    label = { Text(stringResource(R.string.playlist_name)) })
+                StoneFieldError(nameError)
+            }
+        },
         confirmButton = { TextButton(enabled = draft.isNotBlank(), onClick = { onRename(draft.trim()); editing = false }) { Text(stringResource(R.string.save)) } },
         dismissButton = { TextButton(onClick = { editing = false }) { Text(stringResource(R.string.cancel)) } })
 }

@@ -5,7 +5,6 @@ import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -37,12 +36,11 @@ private const val LyricSlideMs = 650
     modifier: Modifier = Modifier, refreshKey: Any? = null) {
     val document = rememberLyricsDocument(song, refreshKey)
     val timeline = remember(document) { LyricTimeline(document) }
-    // Frosted glass over the cover's colours; the phrase alone, centred, so long lines fit.
+    // No background: the phrase alone, centred, with the whole width between the two icons.
     val label = stringResource(R.string.lyrics)
     Surface(onClick = onClick, modifier = modifier.height(52.dp).semantics { contentDescription = label },
-        shape = RoundedCornerShape(26.dp), color = Color.White.copy(alpha = .09f),
-        border = BorderStroke(1.dp, Color.White.copy(alpha = .08f))) {
-        Box(Modifier.fillMaxSize().padding(horizontal = 18.dp).clipToBounds(), contentAlignment = Alignment.Center) {
+        shape = RoundedCornerShape(26.dp), color = Color.Transparent) {
+        Box(Modifier.fillMaxSize().padding(horizontal = 4.dp).clipToBounds(), contentAlignment = Alignment.Center) {
             if (timeline.isTimed) {
                 val cursor by rememberLyricCursor(playback, timeline)
                 LyricStrip(song?.id, timeline.lines, cursor, centered = true)

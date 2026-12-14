@@ -153,24 +153,18 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
                 PlayerProgress(progress, playback)
                 PlayerTransport(state, playback)
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween) {
-                    // Labelled, and lit in yellow with a dot while the equalizer is on.
-                    IconButton(onClick = { sheets.tool = PlayerTool.Equalizer }, Modifier.width(92.dp).height(56.dp)) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Icon(Icons.Default.Tune, null, tint = if (state.equalizerEnabled) StonePalette.Yellow else Color.Unspecified)
-                            Text(stringResource(R.string.equalizer), fontSize = 10.sp, maxLines = 1, softWrap = false,
-                                color = if (state.equalizerEnabled) StonePalette.Yellow else Color.White.copy(alpha = .75f))
-                        }
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    // Icons only, so the lyric line gets the width; the equalizer is lit in yellow while on.
+                    IconButton(onClick = { sheets.tool = PlayerTool.Equalizer }) {
+                        Icon(PlayerBarIcons.Equalizer, stringResource(R.string.equalizer), Modifier.size(28.dp),
+                            tint = if (state.equalizerEnabled) StonePalette.Yellow else Color.White.copy(alpha = .8f))
                     }
                     // Reloads after the lyrics sheet closes, in case lyrics were edited there.
                     CurrentLyricChip(song, playback, { sheets.lyricsVisible = true }, Modifier.weight(1f),
                         refreshKey = sheets.lyricsVisible)
-                    IconButton(onClick = { sheets.queueVisible = true }, Modifier.width(92.dp).height(56.dp)) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Icon(Icons.Default.Menu, null)
-                            Text(stringResource(R.string.queue), fontSize = 10.sp, maxLines = 1, softWrap = false,
-                                color = Color.White.copy(alpha = .75f))
-                        }
+                    IconButton(onClick = { sheets.queueVisible = true }) {
+                        Icon(PlayerBarIcons.Queue, stringResource(R.string.queue), Modifier.size(28.dp),
+                            tint = Color.White)
                     }
                 }
             }
