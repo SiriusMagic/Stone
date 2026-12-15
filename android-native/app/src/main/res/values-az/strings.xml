@@ -90,7 +90,6 @@
     <string name="delete_album">Albomu sil</string>
     <string name="select_all">Hamısını seç</string>
     <plurals name="selected_count"><item quantity="one">%1$d seçilib</item><item quantity="other">%1$d seçilib</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">%1$d seçilmiş mahnı silinsin?</item><item quantity="other">%1$d seçilmiş mahnı silinsin?</item></plurals>
     <string name="video_scale">Miqyas</string>
     <string name="default_value">Defolt</string>
     <string name="off">Söndür</string>

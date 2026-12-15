@@ -90,7 +90,6 @@
     <string name="delete_album">Susa i-albhamu</string>
     <string name="select_all">Khetha konke</string>
     <plurals name="selected_count"><item quantity="one">Okukhethiwe okungu-%1$d</item><item quantity="other">Okukhethiwe okungu-%1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Susa ingoma ekhethiwe engu-%1$d?</item><item quantity="other">Susa izingoma ezikhethiwe ezingu-%1$d?</item></plurals>
     <string name="video_scale">Isikali</string>
     <string name="default_value">Okuzenzakalelayo</string>
     <string name="off">Vala</string>

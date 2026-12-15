@@ -90,7 +90,6 @@
     <string name="delete_album">ఆల్బమ్‌ను తొలగించండి</string>
     <string name="select_all">అన్నీ ఎంచుకోండి</string>
     <plurals name="selected_count"><item quantity="one">%1$d ఎంచుకోబడింది</item><item quantity="other">%1$d ఎంచుకోబడ్డాయి</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">ఎంచుకున్న %1$d పాటను తొలగించాలా?</item><item quantity="other">ఎంచుకున్న %1$d పాటలను తొలగించాలా?</item></plurals>
     <string name="video_scale">స్కేల్</string>
     <string name="default_value">డిఫాల్ట్</string>
     <string name="off">ఆఫ్</string>

@@ -90,7 +90,6 @@
     <string name="delete_album">Album verwijderen</string>
     <string name="select_all">Alles selecteren</string>
     <plurals name="selected_count"><item quantity="one">%1$d geselecteerd</item><item quantity="other">%1$d geselecteerd</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">%1$d geselecteerd nummer verwijderen?</item><item quantity="other">%1$d geselecteerde nummers verwijderen?</item></plurals>
     <string name="video_scale">Schaal</string>
     <string name="default_value">Standaard</string>
     <string name="off">Uitzetten</string>

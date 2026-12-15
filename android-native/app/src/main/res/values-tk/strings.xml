@@ -90,7 +90,6 @@
     <string name="delete_album">Albomy poz</string>
     <string name="select_all">Hemmesini saýla</string>
     <plurals name="selected_count"><item quantity="one">%1$d saýlandy</item><item quantity="other">%1$d saýlandy</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Saýlanan %1$d aýdym pozulsynmy?</item><item quantity="other">Saýlanan %1$d aýdym pozulsynmy?</item></plurals>
     <string name="video_scale">Masştab</string>
     <string name="default_value">Adaty</string>
     <string name="off">Öçük</string>

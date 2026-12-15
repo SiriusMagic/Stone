@@ -90,7 +90,6 @@
     <string name="delete_album">Burahin ang album</string>
     <string name="select_all">Piliin lahat</string>
     <plurals name="selected_count"><item quantity="one">%1$d ang napili</item><item quantity="other">%1$d ang napili</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Burahin ang %1$d napiling kanta?</item><item quantity="other">Burahin ang %1$d napiling kanta?</item></plurals>
     <string name="video_scale">Sukat</string>
     <string name="default_value">Default</string>
     <string name="off">I-off</string>

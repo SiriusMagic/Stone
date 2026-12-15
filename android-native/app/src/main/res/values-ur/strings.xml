@@ -90,7 +90,6 @@
     <string name="delete_album">البم حذف کریں</string>
     <string name="select_all">سب منتخب کریں</string>
     <plurals name="selected_count"><item quantity="one">%1$d منتخب</item><item quantity="other">%1$d منتخب</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">%1$d منتخب گانا حذف کریں؟</item><item quantity="other">%1$d منتخب گانے حذف کریں؟</item></plurals>
     <string name="video_scale">پیمانہ</string>
     <string name="default_value">ڈیفالٹ</string>
     <string name="off">بند کریں</string>

@@ -90,7 +90,6 @@
     <string name="delete_album">លុបអាល់ប៊ុម</string>
     <string name="select_all">ជ្រើសទាំងអស់</string>
     <plurals name="selected_count"><item quantity="other">បានជ្រើស %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="other">លុបបទចម្រៀង %1$d ដែលបានជ្រើសឬ?</item></plurals>
     <string name="video_scale">មាត្រដ្ឋាន</string>
     <string name="default_value">លំនាំដើម</string>
     <string name="off">បិទ</string>

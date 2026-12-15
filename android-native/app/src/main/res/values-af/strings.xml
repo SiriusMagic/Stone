@@ -90,7 +90,6 @@
     <string name="delete_album">Vee album uit</string>
     <string name="select_all">Kies alles</string>
     <plurals name="selected_count"><item quantity="one">%1$d gekies</item><item quantity="other">%1$d gekies</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Vee %1$d gekose liedjie uit?</item><item quantity="other">Vee %1$d gekose liedjies uit?</item></plurals>
     <string name="video_scale">Skaal</string>
     <string name="default_value">Verstek</string>
     <string name="off">Skakel af</string>

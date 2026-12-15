@@ -90,7 +90,6 @@
     <string name="delete_album">Albümü sil</string>
     <string name="select_all">Tümünü seç</string>
     <plurals name="selected_count"><item quantity="one">%1$d seçildi</item><item quantity="other">%1$d seçildi</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Seçili %1$d şarkı silinsin mi?</item><item quantity="other">Seçili %1$d şarkı silinsin mi?</item></plurals>
     <string name="video_scale">Ölçeği ayarla</string>
     <string name="default_value">Varsayılan</string>
     <string name="off">Kapat</string>

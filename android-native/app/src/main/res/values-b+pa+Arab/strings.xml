@@ -90,7 +90,6 @@
     <string name="delete_album">البم مٹاؤ</string>
     <string name="select_all">سارے چنو</string>
     <plurals name="selected_count"><item quantity="one">%1$d چنیا</item><item quantity="other">%1$d چنے</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">کیہ چنیا ہویا %1$d گانا مٹاؤنا اے؟</item><item quantity="other">کیہ چنے ہوئے %1$d گانے مٹاؤنے نیں؟</item></plurals>
     <string name="video_scale">پیمانہ</string>
     <string name="default_value">پہلوں مقرر</string>
     <string name="off">بند</string>

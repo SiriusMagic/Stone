@@ -90,7 +90,6 @@
     <string name="delete_album">Видалити альбом</string>
     <string name="select_all">Вибрати всі</string>
     <plurals name="selected_count"><item quantity="one">Вибрано %1$d</item><item quantity="few">Вибрано %1$d</item><item quantity="many">Вибрано %1$d</item><item quantity="other">Вибрано %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Видалити %1$d вибрану пісню?</item><item quantity="few">Видалити %1$d вибрані пісні?</item><item quantity="many">Видалити %1$d вибраних пісень?</item><item quantity="other">Видалити %1$d вибраної пісні?</item></plurals>
     <string name="video_scale">Масштаб</string>
     <string name="default_value">За замовчуванням</string>
     <string name="off">Вимкнути</string>

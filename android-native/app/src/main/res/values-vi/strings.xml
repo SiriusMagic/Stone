@@ -90,7 +90,6 @@
     <string name="delete_album">Xóa album</string>
     <string name="select_all">Chọn tất cả</string>
     <plurals name="selected_count"><item quantity="other">Đã chọn %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="other">Xóa %1$d bài hát đã chọn?</item></plurals>
     <string name="video_scale">Điều chỉnh tỷ lệ</string>
     <string name="default_value">Mặc định</string>
     <string name="off">Tắt</string>

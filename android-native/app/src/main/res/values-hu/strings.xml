@@ -90,7 +90,6 @@
     <string name="delete_album">Album törlése</string>
     <string name="select_all">Összes kijelölése</string>
     <plurals name="selected_count"><item quantity="one">%1$d kijelölve</item><item quantity="other">%1$d kijelölve</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Törli a kijelölt %1$d dalt?</item><item quantity="other">Törli a kijelölt %1$d dalt?</item></plurals>
     <string name="video_scale">Méretezés</string>
     <string name="default_value">Alapértelmezett</string>
     <string name="off">Kikapcsolás</string>

@@ -90,7 +90,6 @@
     <string name="delete_album">Избриши албум</string>
     <string name="select_all">Изабери све</string>
     <plurals name="selected_count"><item quantity="one">%1$d изабрана</item><item quantity="few">%1$d изабране</item><item quantity="other">%1$d изабраних</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Избрисати %1$d изабрану песму?</item><item quantity="few">Избрисати %1$d изабране песме?</item><item quantity="other">Избрисати %1$d изабраних песама?</item></plurals>
     <string name="video_scale">Размера</string>
     <string name="default_value">Подразумевано</string>
     <string name="off">Искључи</string>

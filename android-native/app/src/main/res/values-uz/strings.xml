@@ -90,7 +90,6 @@
     <string name="delete_album">Albomni o\'chirish</string>
     <string name="select_all">Hammasini tanlash</string>
     <plurals name="selected_count"><item quantity="one">%1$d ta tanlandi</item><item quantity="other">%1$d ta tanlandi</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Tanlangan %1$d ta qo\'shiq o\'chirilsinmi?</item><item quantity="other">Tanlangan %1$d ta qo\'shiq o\'chirilsinmi?</item></plurals>
     <string name="video_scale">Masshtab</string>
     <string name="default_value">Standart</string>
     <string name="off">O\'chiq</string>

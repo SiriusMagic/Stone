@@ -90,7 +90,6 @@
     <string name="delete_album">অ্যালবাম মুছুন</string>
     <string name="select_all">সব নির্বাচন করুন</string>
     <plurals name="selected_count"><item quantity="one">%1$dটি নির্বাচিত</item><item quantity="other">%1$dটি নির্বাচিত</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">নির্বাচিত %1$dটি গান মুছবেন?</item><item quantity="other">নির্বাচিত %1$dটি গান মুছবেন?</item></plurals>
     <string name="video_scale">স্কেল</string>
     <string name="default_value">ডিফল্ট</string>
     <string name="off">বন্ধ করুন</string>

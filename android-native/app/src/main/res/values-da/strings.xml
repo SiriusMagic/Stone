@@ -90,7 +90,6 @@
     <string name="delete_album">Slet album</string>
     <string name="select_all">Vælg alle</string>
     <plurals name="selected_count"><item quantity="one">%1$d valgt</item><item quantity="other">%1$d valgt</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Slet %1$d valgt sang?</item><item quantity="other">Slet %1$d valgte sange?</item></plurals>
     <string name="video_scale">Skalering</string>
     <string name="default_value">Standard</string>
     <string name="off">Slå fra</string>

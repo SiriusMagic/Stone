@@ -90,7 +90,6 @@
     <string name="delete_album">Izbriši album</string>
     <string name="select_all">Izberi vse</string>
     <plurals name="selected_count"><item quantity="one">%1$d izbrana</item><item quantity="two">%1$d izbrani</item><item quantity="few">%1$d izbrane</item><item quantity="other">%1$d izbranih</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Želite izbrisati %1$d izbrano skladbo?</item><item quantity="two">Želite izbrisati %1$d izbrani skladbi?</item><item quantity="few">Želite izbrisati %1$d izbrane skladbe?</item><item quantity="other">Želite izbrisati %1$d izbranih skladb?</item></plurals>
     <string name="video_scale">Merilo</string>
     <string name="default_value">Privzeto</string>
     <string name="off">Izklopi</string>

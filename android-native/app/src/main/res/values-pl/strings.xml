@@ -90,7 +90,6 @@
     <string name="delete_album">Usuń album</string>
     <string name="select_all">Zaznacz wszystko</string>
     <plurals name="selected_count"><item quantity="one">Zaznaczono %1$d</item><item quantity="few">Zaznaczono %1$d</item><item quantity="many">Zaznaczono %1$d</item><item quantity="other">Zaznaczono %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Usunąć %1$d zaznaczony utwór?</item><item quantity="few">Usunąć %1$d zaznaczone utwory?</item><item quantity="many">Usunąć %1$d zaznaczonych utworów?</item><item quantity="other">Usunąć %1$d zaznaczonego utworu?</item></plurals>
     <string name="video_scale">Skala</string>
     <string name="default_value">Domyślnie</string>
     <string name="off">Wyłącz</string>

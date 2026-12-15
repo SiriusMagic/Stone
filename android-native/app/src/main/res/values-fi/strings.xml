@@ -90,7 +90,6 @@
     <string name="delete_album">Poista albumi</string>
     <string name="select_all">Valitse kaikki</string>
     <plurals name="selected_count"><item quantity="one">%1$d valittu</item><item quantity="other">%1$d valittu</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Poistetaanko %1$d valittu kappale?</item><item quantity="other">Poistetaanko %1$d valittua kappaletta?</item></plurals>
     <string name="video_scale">Skaalaus</string>
     <string name="default_value">Oletus</string>
     <string name="off">Pois</string>

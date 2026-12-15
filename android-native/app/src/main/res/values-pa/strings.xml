@@ -90,7 +90,6 @@
     <string name="delete_album">ਐਲਬਮ ਮਿਟਾਓ</string>
     <string name="select_all">ਸਾਰੇ ਚੁਣੋ</string>
     <plurals name="selected_count"><item quantity="one">%1$d ਚੁਣਿਆ</item><item quantity="other">%1$d ਚੁਣੇ</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">ਕੀ ਚੁਣਿਆ %1$d ਗੀਤ ਮਿਟਾਉਣਾ ਹੈ?</item><item quantity="other">ਕੀ ਚੁਣੇ %1$d ਗੀਤ ਮਿਟਾਉਣੇ ਹਨ?</item></plurals>
     <string name="video_scale">ਪੈਮਾਨਾ</string>
     <string name="default_value">ਪੂਰਵ-ਨਿਰਧਾਰਤ</string>
     <string name="off">ਬੰਦ</string>

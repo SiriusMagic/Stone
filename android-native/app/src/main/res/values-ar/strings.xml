@@ -90,7 +90,6 @@
     <string name="delete_album">حذف الألبوم</string>
     <string name="select_all">تحديد الكل</string>
     <plurals name="selected_count"><item quantity="zero">لم يُحدَّد شيء</item><item quantity="one">تم تحديد واحدة</item><item quantity="two">تم تحديد اثنتين</item><item quantity="few">تم تحديد %1$d</item><item quantity="many">تم تحديد %1$d</item><item quantity="other">تم تحديد %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="zero">هل تريد حذف %1$d أغنية محددة؟</item><item quantity="one">هل تريد حذف الأغنية المحددة؟</item><item quantity="two">هل تريد حذف الأغنيتين المحددتين؟</item><item quantity="few">هل تريد حذف %1$d أغانٍ محددة؟</item><item quantity="many">هل تريد حذف %1$d أغنية محددة؟</item><item quantity="other">هل تريد حذف %1$d أغنية محددة؟</item></plurals>
     <string name="video_scale">ضبط الحجم</string>
     <string name="default_value">افتراضي</string>
     <string name="off">إيقاف</string>

@@ -90,7 +90,6 @@
     <string name="delete_album">Suprimeix l\'àlbum</string>
     <string name="select_all">Selecciona-ho tot</string>
     <plurals name="selected_count"><item quantity="one">%1$d seleccionada</item><item quantity="many">%1$d de seleccionades</item><item quantity="other">%1$d seleccionades</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Vols suprimir %1$d cançó seleccionada?</item><item quantity="many">Vols suprimir %1$d de cançons seleccionades?</item><item quantity="other">Vols suprimir %1$d cançons seleccionades?</item></plurals>
     <string name="video_scale">Escala</string>
     <string name="default_value">Per defecte</string>
     <string name="off">Desactiva</string>

@@ -90,7 +90,6 @@
     <string name="delete_album">Radera album</string>
     <string name="select_all">Markera alla</string>
     <plurals name="selected_count"><item quantity="one">%1$d markerad</item><item quantity="other">%1$d markerade</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Radera %1$d markerad låt?</item><item quantity="other">Radera %1$d markerade låtar?</item></plurals>
     <string name="video_scale">Skala</string>
     <string name="default_value">Standard</string>
     <string name="off">Stäng av</string>

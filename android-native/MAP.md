@@ -45,7 +45,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `NotificationAlarmReceiver.kt` (21) Fires the scheduled summary / reminder, and restores the alarms after a reboot or update.
 
 ## app/data/library/artwork
-- `ArtworkLoader.kt` (154) Only visible artwork is loaded.
+- `ArtworkLoader.kt` (157) Only visible artwork is loaded.
 - `CoverDownloader.kt` (78) Downloads a cover image from the internet (https only) and returns it as a JPEG of at most 1600 px, ready to embed in a file.
 
 ## app/data/library/convert
@@ -110,7 +110,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/library
 - `LibraryOrdering.kt` (60) Ascending:
 - `LibraryScreen.kt` (262) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (227) Revisando la carpeta del convertidor (las `.mmpt2`):
+- `LibraryViewModel.kt` (246) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
 
@@ -122,12 +122,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `HomeNavigationRail.kt` (75) Landscape rail, as clean as the portrait header:
 - `LandscapeLibraryHeading.kt` (35)
 - `LayoutSelector.kt` (68) Order of the single layout button:
-- `LibraryContent.kt` (248) Callbacks used by long-press selection in the library lists.
+- `LibraryContent.kt` (247) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (28) Nothing in the library yet:
 - `LibraryHeader.kt` (55) On top:
 - `LibraryLayoutFrame.kt` (27) One content call site keeps the library alive when its surrounding layout changes.
 - `LibrarySearch.kt` (44)
-- `LibrarySelection.kt` (110) "N seleccionado" header with back and select-all, shown after a long press.
+- `LibrarySelection.kt` (114) "N seleccionado" header with back and select-all, shown after a long press.
 - `LibrarySheets.kt` (59)
 - `LibrarySongRow.kt` (104) Songs sit straight on the background;
 - `LibraryTabs.kt` (86) Videos holds every video;
@@ -140,12 +140,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
 - `SelectionIcons.kt` (54) "Compartir":
 - `SongGridCard.kt` (34) Song card of the "Grande" layout:
+- `TrashCascade.kt` (168) Dónde está la papelera en pantalla.
+- `TrashCascadeRules.kt` (50) Reglas puras de la animación de borrado:
 
 ## app/feature/library/video
 - `VideoGridCard.kt` (208)
 - `VideoLibraryContent.kt` (133)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
-- `VideoSelection.kt` (60) Long-press selection for video grids/lists (Videos, Shorts, Movies).
+- `VideoSelection.kt` (56) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
 ## app/feature/motor
 - `MotorSettings.kt` (115) Ajustes › Convertidor:
@@ -156,7 +158,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/player
 - `ActivityLookup.kt` (13) The Activity behind a Compose context (rotation, brightness, picture-in-picture).
 - `CompactPlayerControls.kt` (89)
-- `JetFlight.kt` (142) Time the jet takes to go round Play;
+- `JetFlight.kt` (143) Time the jet takes to go round Play;
 - `JetFlightPath.kt` (55) Route of the jet that leaves the previous or next button when it is tapped:
 - `LandscapePlayerPanel.kt` (89)
 - `LandscapeVinylPlayer.kt` (193) One full turn of the record moves the song this far (like scratching a real vinyl).
@@ -185,12 +187,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlayerSheetsHost.kt` (87) Shared by the full player and the home dock;
 - `PlayerSheetsState.kt` (37) Item whose shared options menu is open;
 - `PlayerToolsSheets.kt` (393) Song currently played as audio only;
-- `QueueSheet.kt` (240) The library's small "LETRAS" badge, in front of the subtitle of songs that have lyrics.
+- `QueueSheet.kt` (241) The library's small "LETRAS" badge, in front of the subtitle of songs that have lyrics.
 - `RecommendationsSheet.kt` (80) Songs to play after [current]:
 - `SleepTimerSheet.kt` (134) Preset durations offered in the sheet (0 = off).
 
 ## app/feature/player/tags
-- `AudioTagEditorSheet.kt` (159) "Editar etiquetas":
+- `AudioTagEditorSheet.kt` (168) "Editar etiquetas":
 - `MediaWriteGate.kt` (35) Runs a write action on a media file, first asking Android for write consent when the file comes from the device-wide MediaStore index (Android 11+).
 - `TagEditorParts.kt` (101) Full-screen editor frame:
 - `TagSuggestDialog.kt` (91) Results of "Completar etiquetas":
@@ -228,12 +230,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/settings/feedback
 - `CrashReportCard.kt` (41) Ajustes › Diagnóstico:
 - `FeedbackFormParts.kt` (117) Visual pieces of the feedback form;
-- `FeedbackReport.kt` (166)
+- `FeedbackReport.kt` (167)
 - `ReportScreenshot.kt` (58) Captures what the user is looking at when they ask to report a problem, so they don't have to take a screenshot and attach it from the gallery.
 
 ## app/feature/settings/look
 - `LookArtworkShape.kt` (64) The three shapes offered;
-- `LookBackgroundEditor.kt` (67) Background photo options:
+- `LookBackgroundEditor.kt` (68) Background photo options:
 - `LookColorChoice.kt` (73) Two choices instead of a row of presets:
 - `LookColorEditor.kt` (61) Mixer for the free accent colour:
 - `LookColorPalette.kt` (51) Touch palette:
@@ -285,7 +287,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (166) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (513) Mini player button:
+- `StoneApp.kt` (515) Mini player button:
 
 ## app/ui/components
 - `BurstHeart.kt` (133) Un corazoncito del estallido:

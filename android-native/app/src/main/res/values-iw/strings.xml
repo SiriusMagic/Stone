@@ -90,7 +90,6 @@
     <string name="delete_album">מחיקת האלבום</string>
     <string name="select_all">בחירת הכול</string>
     <plurals name="selected_count"><item quantity="one">נבחר %1$d</item><item quantity="two">נבחרו %1$d</item><item quantity="other">נבחרו %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">למחוק את השיר שנבחר?</item><item quantity="two">למחוק %1$d שירים שנבחרו?</item><item quantity="other">למחוק %1$d שירים שנבחרו?</item></plurals>
     <string name="video_scale">קנה מידה</string>
     <string name="default_value">ברירת מחדל</string>
     <string name="off">כיבוי</string>

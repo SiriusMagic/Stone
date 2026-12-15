@@ -1,4 +1,4 @@
-# Sin publicar
+# Stone Kotlin 1.8.33
 
 - **Menos RAM y código más limpio:** el fondo de pantalla se guarda en 16 bits (la mitad de memoria) y la portada del
   editor de etiquetas se decodifica reducida; la caché de portadas se libera al salir de Stone. Se arreglan los avisos

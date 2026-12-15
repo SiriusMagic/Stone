@@ -90,7 +90,6 @@
     <string name="delete_album">ลบอัลบั้ม</string>
     <string name="select_all">เลือกทั้งหมด</string>
     <plurals name="selected_count"><item quantity="other">เลือกแล้ว %1$d รายการ</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="other">ลบเพลงที่เลือก %1$d เพลงไหม</item></plurals>
     <string name="video_scale">ขนาดภาพ</string>
     <string name="default_value">ค่าเริ่มต้น</string>
     <string name="off">ปิด</string>

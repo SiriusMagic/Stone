@@ -90,7 +90,6 @@
     <string name="delete_album">ລຶບອັນລະບັ້ມ</string>
     <string name="select_all">ເລືອກທັງໝົດ</string>
     <plurals name="selected_count"><item quantity="other">ເລືອກແລ້ວ %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="other">ລຶບ %1$d ເພງທີ່ເລືອກບໍ?</item></plurals>
     <string name="video_scale">ຂະໜາດ</string>
     <string name="default_value">ຄ່າເລີ່ມຕົ້ນ</string>
     <string name="off">ປິດ</string>

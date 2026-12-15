@@ -90,7 +90,6 @@
     <string name="delete_album">አልበሙን ሰርዝ</string>
     <string name="select_all">ሁሉንም ምረጥ</string>
     <plurals name="selected_count"><item quantity="one">%1$d ተመርጧል</item><item quantity="other">%1$d ተመርጠዋል</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">የተመረጠው %1$d ዘፈን ይሰረዝ?</item><item quantity="other">የተመረጡት %1$d ዘፈኖች ይሰረዙ?</item></plurals>
     <string name="video_scale">ልኬት</string>
     <string name="default_value">ነባሪ</string>
     <string name="off">ጠፍቷል</string>

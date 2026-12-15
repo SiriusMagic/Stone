@@ -90,7 +90,6 @@
     <string name="delete_album">Ištrinti albumą</string>
     <string name="select_all">Pasirinkti viską</string>
     <plurals name="selected_count"><item quantity="one">Pasirinkta %1$d</item><item quantity="few">Pasirinktos %1$d</item><item quantity="many">Pasirinkta %1$d</item><item quantity="other">Pasirinkta %1$d</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Ištrinti %1$d pasirinktą dainą?</item><item quantity="few">Ištrinti %1$d pasirinktas dainas?</item><item quantity="many">Ištrinti %1$d pasirinktos dainos?</item><item quantity="other">Ištrinti %1$d pasirinktų dainų?</item></plurals>
     <string name="video_scale">Mastelis</string>
     <string name="default_value">Numatytasis</string>
     <string name="off">Išjungti</string>

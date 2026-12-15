@@ -90,7 +90,6 @@
     <string name="delete_album">Нест кардани албом</string>
     <string name="select_all">Ҳамаро интихоб кардан</string>
     <plurals name="selected_count"><item quantity="one">%1$d интихоб шуд</item><item quantity="other">%1$d интихоб шуд</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">%1$d суруди интихобшуда нест карда шавад?</item><item quantity="other">%1$d суруди интихобшуда нест карда шаванд?</item></plurals>
     <string name="video_scale">Миқёс</string>
     <string name="default_value">Пешфарз</string>
     <string name="off">Хомӯш</string>

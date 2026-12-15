@@ -90,7 +90,6 @@
     <string name="delete_album">Kustuta album</string>
     <string name="select_all">Vali kõik</string>
     <plurals name="selected_count"><item quantity="one">%1$d valitud</item><item quantity="other">%1$d valitud</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Kas kustutada %1$d valitud lugu?</item><item quantity="other">Kas kustutada %1$d valitud lugu?</item></plurals>
     <string name="video_scale">Skaala</string>
     <string name="default_value">Vaikimisi</string>
     <string name="off">Lülita välja</string>

@@ -90,7 +90,6 @@
     <string name="delete_album">Supprimer l\'album</string>
     <string name="select_all">Tout sélectionner</string>
     <plurals name="selected_count"><item quantity="one">%1$d sélectionnée</item><item quantity="many">%1$d sélectionnées</item><item quantity="other">%1$d sélectionnées</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Supprimer %1$d chanson sélectionnée ?</item><item quantity="many">Supprimer %1$d chansons sélectionnées ?</item><item quantity="other">Supprimer %1$d chansons sélectionnées ?</item></plurals>
     <string name="video_scale">Ajuster l\'échelle</string>
     <string name="default_value">Par défaut</string>
     <string name="off">Désactiver</string>

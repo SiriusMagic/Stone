@@ -38,8 +38,7 @@
     <string name="repeat_all">Repeat all</string><string name="tag_editor">Tag editor</string>
     <string name="add_to_playlist">Add to playlist</string><string name="share">Share</string><string name="speed">Speed</string>
     <string name="set_ringtone">Set as ringtone</string><string name="sleep_timer">Sleep timer</string>    <string name="delete">Delete</string>
-    <string name="default_value">Default</string><string name="off">Off</string><string name="manage">Manage</string><string name="delete_album">Delete album</string><string name="select_all">Select all</string><plurals name="selected_count"><item quantity="one">%1$d selected</item><item quantity="other">%1$d selected</item></plurals><plurals name="delete_selected_message"><item quantity="one">Delete %1$d selected song?</item><item quantity="other">Delete %1$d selected songs?</item></plurals><string name="video_scale">Adjust scale</string><plurals name="minutes_later"><item quantity="one">In %1$d minute</item><item quantity="other">In %1$d minutes</item></plurals>
-    <string name="finish_current_track">Finish current track</string><string name="artist">Artist</string>
+    <string name="default_value">Default</string><string name="off">Off</string><string name="manage">Manage</string><string name="delete_album">Delete album</string><string name="select_all">Select all</string><plurals name="selected_count"><item quantity="one">%1$d selected</item><item quantity="other">%1$d selected</item></plurals>    <string name="finish_current_track">Finish current track</string><string name="artist">Artist</string>
     <string name="custom_sleep_time">Custom time</string><string name="hours">Hours</string>
     <string name="minutes_short">Min</string><string name="set_sleep_timer">Set timer</string>
     <string name="custom">Custom</string><string name="set_custom">Set</string>

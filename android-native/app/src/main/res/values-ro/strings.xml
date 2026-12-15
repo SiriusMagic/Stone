@@ -90,7 +90,6 @@
     <string name="delete_album">Ștergeți albumul</string>
     <string name="select_all">Selectați tot</string>
     <plurals name="selected_count"><item quantity="one">%1$d selectată</item><item quantity="few">%1$d selectate</item><item quantity="other">%1$d selectate</item></plurals>
-    <plurals name="delete_selected_message"><item quantity="one">Ștergeți %1$d melodie selectată?</item><item quantity="few">Ștergeți %1$d melodii selectate?</item><item quantity="other">Ștergeți %1$d de melodii selectate?</item></plurals>
     <string name="video_scale">Scalare</string>
     <string name="default_value">Implicit</string>
     <string name="off">Dezactivat</string>
