@@ -45,21 +45,28 @@ data class RowAnchor(val title: Rect, val titleLen: Int, val artist: Rect, val a
 
 /** Una animación pendiente. */
 class CascadeRequest(val anchor: RowAnchor, val title: String, val artist: String, val songIds: List<String>,
-    val bin: BinAnchor, val onDone: () -> Unit)
+    val bin: BinAnchor, val onDone: () -> Unit) {
+    /** Última posición conocida de la fila: si la lista la saca de pantalla, las letras siguen desde ahí. */
+    var lastKnown: RowAnchor = anchor
+}
 
 /**
  * Animaciones de borrado. Las letras salen del título real de la fila, vuelan a la papelera y la fila se oculta
  * mientras tanto. No bloquea la app: se puede navegar mientras caen las letras.
  */
 class TrashCascadeState {
-    private val rows = HashMap<String, RowAnchor>()
+    // Estado observable: cuando la lista se mueve, el dibujo de las letras se actualiza solo (sin recomponer filas).
+    private val rows = mutableStateMapOf<String, RowAnchor>()
     private val hidden = mutableStateMapOf<String, Boolean>()
     internal val queue = mutableStateListOf<CascadeRequest>()
 
-    /** Cada fila avisa dónde está; `null` cuando sale de pantalla. No recompone: solo guarda la posición. */
+    /** Cada fila avisa dónde está; `null` cuando sale de pantalla. */
     fun report(songId: String, anchor: RowAnchor?) {
         if (anchor == null) rows.remove(songId) else rows[songId] = anchor
     }
+
+    /** Posición actual de una fila, o `null` si no está en pantalla. */
+    internal fun anchorOf(songId: String): RowAnchor? = rows[songId]
 
     /** La fila se oculta mientras su animación está en marcha. */
     fun isHidden(songId: String): Boolean = hidden[songId] == true
@@ -88,16 +95,13 @@ val LocalTrashCascade = compositionLocalOf<TrashCascadeState?> { null }
 @Composable fun TrashCascadeHost(state: TrashCascadeState) {
     val current = state.queue.firstOrNull() ?: return
     key(current) {
-        CascadeOverlay(current, onDone = { state.queue.remove(current); current.onDone() })
+        CascadeOverlay(current, state, onDone = { state.queue.remove(current); current.onDone() })
     }
 }
 
 /** La animación: las letras salen del título y del artista de la fila, vuelan a la papelera; la portada cae al final. */
-@Composable private fun CascadeOverlay(req: CascadeRequest, onDone: () -> Unit) {
+@Composable private fun CascadeOverlay(req: CascadeRequest, state: TrashCascadeState, onDone: () -> Unit) {
     val glyphs = remember(req) { buildGlyphs(req.title, req.artist) }
-    val a = req.anchor
-    val starts = remember(req) { startPoints(req.title, req.artist, a) }
-    val coverFrom = remember(req) { a.cover.center }
     val coverDelay = R.coverDelay(glyphs.size)
     val totalMs = R.totalMs(glyphs.size)
     val elapsed = remember(req) { Animatable(0f) }
@@ -116,6 +120,10 @@ val LocalTrashCascade = compositionLocalOf<TrashCascadeState?> { null }
         Canvas(Modifier.fillMaxSize()) {
             val now = elapsed.value
             val target = req.bin.center ?: return@Canvas
+            // La posición se lee en cada cuadro: si la lista se mueve, las letras van con la fila.
+            val a = state.anchorOf(req.songIds.first())?.also { req.lastKnown = it } ?: req.lastKnown
+            val starts = startPoints(req.title, req.artist, a)
+            val coverFrom = a.cover.center
             glyphs.forEach { g ->
                 val from = starts[g.slot]
                 val t = R.flightT(now, R.letterDelay(g.order))
