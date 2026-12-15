@@ -4,7 +4,9 @@
   editor de etiquetas se decodifica reducida; la caché de portadas se libera al salir de Stone. Se arreglan los avisos
   del compilador (`!!` sobrantes, condiciones siempre verdaderas, iconos deprecados).
 - **Borrar con animación, sin diálogo:** «Borrar» en canciones o videos ya no pide confirmación. Las letras de la
-  canción salen una a una, vuelan hasta la papelera y al final cae la portada; cuando termina, se borra.
+  canción salen una a una, vuelan hasta la papelera y al final cae la portada. La canción pasa a «Eliminado
+  recientemente», desde donde se puede restaurar; el archivo solo se borra con «Eliminar para siempre», que sigue
+  pidiendo confirmación.
 - **Fuera de Stone, casi nada en memoria:** al salir se liberan la lista de canciones, la imagen de fondo y la caché de
   portadas; solo siguen activos la reproducción y los controles. Al volver se leen otra vez del índice guardado.
 
