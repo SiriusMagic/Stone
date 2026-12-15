@@ -30,6 +30,7 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeRules as R
 
 /** Dónde está la papelera en pantalla. La barra de acciones la mide; la animación la lee al empezar. */
@@ -108,7 +109,7 @@ val LocalTrashCascade = compositionLocalOf<TrashCascadeState?> { null }
     val finished by rememberUpdatedState(onDone)
     val measurer = rememberTextMeasurer()
     val unit = with(LocalDensity.current) { 1.dp.toPx() }
-    val coverPx = with(LocalDensity.current) { 48.dp.toPx() }
+    val coverFallback = with(LocalDensity.current) { 48.dp.toPx() }
 
     LaunchedEffect(req) {
         elapsed.animateTo(totalMs, tween(totalMs.toInt(), easing = LinearEasing))
@@ -123,28 +124,45 @@ val LocalTrashCascade = compositionLocalOf<TrashCascadeState?> { null }
             // La posición se lee en cada cuadro: si la lista se mueve, las letras van con la fila.
             val a = state.anchorOf(req.songIds.first())?.also { req.lastKnown = it } ?: req.lastKnown
             val starts = startPoints(req.title, req.artist, a)
-            val coverFrom = a.cover.center
+            // Antes de su turno cada pieza se ve en su sitio de la fila (mismo tamaño y color), y luego vuela.
             glyphs.forEach { g ->
                 val from = starts[g.slot]
                 val t = R.flightT(now, R.letterDelay(g.order))
-                if (t < 0f) return@forEach
-                val e = R.ease(t.coerceAtMost(1f))
-                val pos = R.quadBezier(from, R.control(from, target, unit), target, e)
-                val layout = measurer.measure(g.text, TextStyle(color = g.color.copy(alpha = (1f - t * .65f).coerceIn(0f, 1f)),
+                val pos: Offset
+                val alpha: Float
+                if (t < 0f) {
+                    pos = from
+                    alpha = 1f
+                } else {
+                    val e = R.ease(t.coerceAtMost(1f))
+                    pos = R.quadBezier(from, R.control(from, target, unit), target, e)
+                    alpha = (1f - t * .65f).coerceIn(0f, 1f)
+                }
+                val layout = measurer.measure(g.text, TextStyle(color = g.color.copy(alpha = alpha),
                     fontSize = g.sizeSp.sp, fontWeight = g.weight))
                 drawText(layout, topLeft = Offset(pos.x - layout.size.width / 2f, pos.y - layout.size.height / 2f))
             }
+            // La portada también está en su sitio desde el principio; cae después de la última letra.
+            val coverFrom = a.cover.center
+            val side = if (a.cover.width > 0f) a.cover.width else coverFallback
             val ct = R.flightT(now, coverDelay)
-            if (ct >= 0f) {
+            val pos: Offset
+            val s: Float
+            val alpha: Float
+            if (ct < 0f) {
+                pos = coverFrom
+                s = side
+                alpha = 1f
+            } else {
                 val e = R.ease(ct.coerceAtMost(1f))
-                val pos = R.quadBezier(coverFrom, R.control(coverFrom, target, unit), target, e)
-                val s = coverPx * (1f - e * .75f).coerceAtLeast(.2f)
-                val alpha = (1f - ct * .6f).coerceIn(0f, 1f)
-                drawRoundRect(Color(0xFF2A2310).copy(alpha = alpha), Offset(pos.x - s / 2f, pos.y - s / 2f), Size(s, s),
-                    CornerRadius(s * .2f))
-                drawRoundRect(Color(0xFFE5BE3B).copy(alpha = alpha), Offset(pos.x - s / 2f, pos.y - s / 2f), Size(s, s),
-                    CornerRadius(s * .2f), style = Stroke(1.5f * unit))
+                pos = R.quadBezier(coverFrom, R.control(coverFrom, target, unit), target, e)
+                s = side * (1f - e * .75f).coerceAtLeast(.2f)
+                alpha = (1f - ct * .6f).coerceIn(0f, 1f)
             }
+            drawRoundRect(Color(0xFF2A2310).copy(alpha = alpha), Offset(pos.x - s / 2f, pos.y - s / 2f), Size(s, s),
+                CornerRadius(s * .2f))
+            drawRoundRect(Color(0xFFE5BE3B).copy(alpha = alpha), Offset(pos.x - s / 2f, pos.y - s / 2f), Size(s, s),
+                CornerRadius(s * .2f), style = Stroke(1.5f * unit))
         }
     }
 }
@@ -156,9 +174,10 @@ private class Glyph(val text: String, val slot: Int, val order: Int, val color: 
 private fun buildGlyphs(title: String, artist: String): List<Glyph> {
     val out = ArrayList<Glyph>()
     var order = 0
-    title.forEachIndexed { i, ch -> if (!ch.isWhitespace()) out += Glyph(ch.toString(), i, order++, Color.White, 16f, FontWeight.Bold) }
+    // Mismos tamaños y colores que LibrarySongRow, para que la letra quede igual que el texto de la fila.
+    title.forEachIndexed { i, ch -> if (!ch.isWhitespace()) out += Glyph(ch.toString(), i, order++, Color.White, 15f, FontWeight.Bold) }
     artist.forEachIndexed { i, ch ->
-        if (!ch.isWhitespace()) out += Glyph(ch.toString(), title.length + i, order++, Color(0xFFD6D3D1), 13f, FontWeight.Medium)
+        if (!ch.isWhitespace()) out += Glyph(ch.toString(), title.length + i, order++, StonePalette.SongSubtitle, 12f, FontWeight.Medium)
     }
     return out
 }
