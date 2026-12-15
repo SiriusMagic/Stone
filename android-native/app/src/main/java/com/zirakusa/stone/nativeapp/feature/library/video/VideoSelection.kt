@@ -7,7 +7,7 @@ import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.user.SongActions
 import com.zirakusa.stone.nativeapp.feature.player.sheets.TagEditorSheet
 import com.zirakusa.stone.nativeapp.feature.library.components.BinAnchor
-import com.zirakusa.stone.nativeapp.feature.library.components.DeleteSelectionDialog
+import com.zirakusa.stone.nativeapp.feature.library.components.DeleteCascade
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectionActionBar
 
 /** Long-press selection for video grids/lists (Videos, Shorts, Movies). */
@@ -15,7 +15,7 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionActionBa
     var active by mutableStateOf(false)
     var ids by mutableStateOf(emptySet<String>())
     var editing by mutableStateOf<Song?>(null)
-    var confirmDelete by mutableStateOf(false)
+    var deleteRunning by mutableStateOf(false)
     val bin = BinAnchor()
 
     fun start(song: Song) { active = true; ids = setOf(song.id) }
@@ -36,10 +36,13 @@ internal fun VideoSelectionState.click(song: Song, play: () -> Unit) = if (activ
         TagEditorSheet(song, close = { selection.editing = null },
             saved = { selection.editing = null; selection.exit(); onTagsSaved() })
     }
-    if (selection.confirmDelete) DeleteSelectionDialog(count = selection.ids.size, bin = selection.bin,
-        onDismiss = { selection.confirmDelete = false }) {
-        videos.filter { it.id in selection.ids }.forEach(onDelete)
-        selection.confirmDelete = false; selection.exit()
+    if (selection.deleteRunning) {
+        val first = videos.firstOrNull { it.id in selection.ids }
+        DeleteCascade(title = first?.title.orEmpty(), artist = first?.artist.orEmpty(), bin = selection.bin) {
+            selection.deleteRunning = false
+            videos.filter { it.id in selection.ids }.forEach(onDelete)
+            selection.exit()
+        }
     }
 }
 
@@ -48,5 +51,5 @@ internal fun VideoSelectionState.click(song: Song, play: () -> Unit) = if (activ
     if (selection.active) SelectionActionBar(videos = true, enabled = selection.ids.isNotEmpty(),
         onAddTo = {}, onPlayNext = {},
         onShare = { runCatching { SongActions.shareMany(context, videos.filter { it.id in selection.ids }) } },
-        onDelete = { selection.confirmDelete = true }, bin = selection.bin)
+        onDelete = { selection.deleteRunning = true }, bin = selection.bin)
 }

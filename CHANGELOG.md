@@ -3,8 +3,10 @@
 - **Menos RAM y código más limpio:** el fondo de pantalla se guarda en 16 bits (la mitad de memoria) y la portada del
   editor de etiquetas se decodifica reducida; la caché de portadas se libera al salir de Stone. Se arreglan los avisos
   del compilador (`!!` sobrantes, condiciones siempre verdaderas, iconos deprecados).
-- **Borrar selección, con burbujas al basurero:** al confirmar «Borrar» en canciones o videos, unas burbujas vuelan
-  desde el botón hasta la papelera de la barra de abajo, y solo entonces se borra.
+- **Borrar con animación, sin diálogo:** «Borrar» en canciones o videos ya no pide confirmación. Las letras de la
+  canción salen una a una, vuelan hasta la papelera y al final cae la portada; cuando termina, se borra.
+- **Fuera de Stone, casi nada en memoria:** al salir se liberan la lista de canciones, la imagen de fondo y la caché de
+  portadas; solo siguen activos la reproducción y los controles. Al volver se leen otra vez del índice guardado.
 
 # Stone Kotlin 1.8.32
 

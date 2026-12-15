@@ -46,7 +46,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     val state = mutable.asStateFlow()
     private var active = false
     private var scanJob: Job? = null
-    private val loadJob = viewModelScope.launch {
+    /** Lee el índice guardado (sin escanear). Se repite al volver a Stone si la lista se había liberado. */
+    private fun loadCached(): Job = viewModelScope.launch {
         val cached = repository.cached()
         val songs = cached.songs
         val user = readUserSnapshot(songs)
@@ -55,6 +56,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
             playCounts = user.counts,
             deletedSongs = cached.deletedSongs, playlistCovers = user.playlistCovers, loading = false) }
     }
+    private var loadJob: Job = loadCached()
+    private var released = false
 
     private var lyricsJob: Job? = null
     private var motorJob: Job? = null
@@ -103,8 +106,24 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
-    fun onForeground() { active = true; if (settings.read().autoRescan) refresh(false) }
-    fun onBackground() { active = false; scanJob?.cancel() }
+    fun onForeground() {
+        active = true
+        if (released) { released = false; loadJob = loadCached() }
+        if (settings.read().autoRescan) refresh(false)
+    }
+
+    /**
+     * Fuera de Stone solo debe quedar la reproducción (el servicio y la notificación). Por eso la lista de canciones,
+     * con sus letras, se libera aquí y se vuelve a leer del índice guardado al abrir Stone.
+     */
+    fun onBackground() {
+        active = false
+        scanJob?.cancel()
+        if (!released && mutable.value.songs.isNotEmpty()) {
+            released = true
+            mutable.update { it.copy(songs = emptyList(), loading = true) }
+        }
+    }
 
     fun selectFolder(uri: Uri) {
         try {

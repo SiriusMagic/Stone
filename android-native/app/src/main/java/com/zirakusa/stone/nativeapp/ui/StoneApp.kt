@@ -167,10 +167,12 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
         mutableStateOf(settingsStore.onboardingDone() || settingsStore.mediaPermissionAsked())
     }
     val owner = LocalLifecycleOwner.current
+    // Fuera de Stone no se guarda la imagen de fondo en memoria: se vuelve a leer al abrir la app.
+    var inForeground by remember { mutableStateOf(owner.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) }
     DisposableEffect(owner, library) {
         val observer = LifecycleEventObserver { _, event ->
-            if (event == Lifecycle.Event.ON_START) library.onForeground()
-            if (event == Lifecycle.Event.ON_STOP) { library.onBackground(); playback.persist() }
+            if (event == Lifecycle.Event.ON_START) { inForeground = true; library.onForeground() }
+            if (event == Lifecycle.Event.ON_STOP) { inForeground = false; library.onBackground(); playback.persist() }
         }
         owner.lifecycle.addObserver(observer)
         if (owner.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) library.onForeground()
@@ -232,8 +234,8 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
         else Modifier
     )
     val backgroundImage by produceState<androidx.compose.ui.graphics.ImageBitmap?>(null,
-        com.zirakusa.stone.nativeapp.ui.theme.StoneLook.backgroundImage) {
-        value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+        com.zirakusa.stone.nativeapp.ui.theme.StoneLook.backgroundImage, inForeground) {
+        value = if (!inForeground) null else kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
             com.zirakusa.stone.nativeapp.data.persistence.LookImages.load(
                 com.zirakusa.stone.nativeapp.ui.theme.StoneLook.backgroundImage, 1600, android.graphics.Bitmap.Config.RGB_565)?.asImageBitmap()
         }
