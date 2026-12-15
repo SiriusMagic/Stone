@@ -1,3 +1,10 @@
+# Stone Kotlin 1.8.35
+
+- **Borrar sin bloquear la lista:** la animación ya no tapa la pantalla. Las letras salen del título de la canción que
+  borras, vuelan a la papelera y la fila se oculta mientras vuela.
+- **Las letras siguen a la canción:** si mueves la lista mientras caen, las letras van con la fila y no se quedan en el
+  sitio viejo.
+
 # Stone Kotlin 1.8.34
 
 - **Borrar sin bloquear la pantalla:** la animación de letras y portada ya no es un diálogo. Sale sobre la app,
