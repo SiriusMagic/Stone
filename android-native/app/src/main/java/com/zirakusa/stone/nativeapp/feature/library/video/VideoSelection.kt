@@ -48,7 +48,6 @@ internal fun VideoSelectionState.click(song: Song, play: () -> Unit) = if (activ
             val chosen = videos.filter { it.id in selection.ids }
             selection.exit()
             val remove = { chosen.forEach(onDelete) }
-            val first = chosen.firstOrNull()
-            if (cascade != null && first != null) cascade.start(first.title, first.artist, selection.bin, remove) else remove()
+            if (cascade != null) cascade.start(chosen, selection.bin, remove) else remove()
         }, bin = selection.bin)
 }

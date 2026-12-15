@@ -80,8 +80,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
         val chosen = visible.filter { it.id in selectedIds }
         managing = false; selectedIds = emptySet()
         val remove = { chosen.forEach(onDelete) }
-        val first = chosen.firstOrNull()
-        if (cascade != null && first != null) cascade.start(first.title, first.artist, bin, remove) else remove()
+        if (cascade != null) cascade.start(chosen, bin, remove) else remove()
     }
     var pickPlaylist by remember { mutableStateOf(false) }
     var tagSong by remember { mutableStateOf<Song?>(null) }
