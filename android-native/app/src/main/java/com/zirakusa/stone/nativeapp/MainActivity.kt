@@ -7,7 +7,12 @@ import android.os.Bundle
 import android.view.KeyEvent
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.setValue
 import com.zirakusa.stone.nativeapp.data.persistence.StoneLanguages
@@ -63,7 +68,15 @@ class MainActivity : ComponentActivity() {
         if (!com.zirakusa.stone.nativeapp.data.library.notifications.NewMusicOffer.handle(this, intent))
             com.zirakusa.stone.nativeapp.playback.ExternalOpen.handle(this, intent)
         setContent {
-            com.zirakusa.stone.nativeapp.ui.StoneApp(windowOrientation = windowOrientation)
+            val cascade = remember { com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeState() }
+            CompositionLocalProvider(
+                com.zirakusa.stone.nativeapp.feature.library.components.LocalTrashCascade provides cascade) {
+                Box(Modifier.fillMaxSize()) {
+                    com.zirakusa.stone.nativeapp.ui.StoneApp(windowOrientation = windowOrientation)
+                    // Encima de toda la app, sin bloquear toques.
+                    com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeHost(cascade)
+                }
+            }
         }
     }
 

@@ -1,3 +1,9 @@
+# Sin publicar
+
+- **Borrar sin bloquear la pantalla:** la animación de letras y portada ya no es un diálogo. Sale sobre la app,
+  no oscurece nada y no impide tocar la lista: puedes seguir navegando mientras las letras caen a la papelera. Si borras
+  varias seguidas, cada animación termina su borrado.
+
 # Stone Kotlin 1.8.33
 
 - **Menos RAM y código más limpio:** el fondo de pantalla se guarda en 16 bits (la mitad de memoria) y la portada del

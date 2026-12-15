@@ -73,8 +73,16 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
     var managing by remember(collection) { mutableStateOf(false) }
     var selectedIds by remember(collection) { mutableStateOf<Set<String>>(emptySet()) }
     var menuVisible by remember(collection) { mutableStateOf(false) }
-    var deleteRunning by remember(collection) { mutableStateOf(false) }
     val bin = remember { BinAnchor() }
+    val cascade = LocalTrashCascade.current
+    // Borra lo seleccionado. La animación sale sobre la app y el borrado se completa al terminar; se puede navegar mientras tanto.
+    fun deleteSelected() {
+        val chosen = visible.filter { it.id in selectedIds }
+        managing = false; selectedIds = emptySet()
+        val remove = { chosen.forEach(onDelete) }
+        val first = chosen.firstOrNull()
+        if (cascade != null && first != null) cascade.start(first.title, first.artist, bin, remove) else remove()
+    }
     var pickPlaylist by remember { mutableStateOf(false) }
     var tagSong by remember { mutableStateOf<Song?>(null) }
     val context = androidx.compose.ui.platform.LocalContext.current
@@ -207,7 +215,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
         onAddTo = { pickPlaylist = true },
         onPlayNext = { selectionActions.onPlayNext(selectedSongs); managing = false; selectedIds = emptySet() },
         onShare = { runCatching { com.zirakusa.stone.nativeapp.data.library.user.SongActions.shareMany(context, selectedSongs) } },
-        onDelete = { deleteRunning = true }, bin = bin)
+        onDelete = { deleteSelected() }, bin = bin)
     }
     if (menuVisible) ModalBottomSheet(onDismissRequest = { menuVisible = false }) {
         ImmersiveWindowEffect()
@@ -216,7 +224,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
                 Icon(Icons.Default.CheckCircle, null); Spacer(Modifier.width(12.dp)); Text(stringResource(R.string.manage))
             }
             TextButton(onClick = {
-                menuVisible = false; selectedIds = visible.map { it.id }.toSet(); managing = true; deleteRunning = true
+                menuVisible = false; selectedIds = visible.map { it.id }.toSet(); managing = true; deleteSelected()
             }) {
                 Icon(Icons.Default.Delete, null); Spacer(Modifier.width(12.dp)); Text(stringResource(R.string.delete_album))
             }
@@ -227,14 +235,6 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
     tagSong?.let { song ->
         com.zirakusa.stone.nativeapp.feature.player.sheets.TagEditorSheet(song, close = { tagSong = null },
             saved = { tagSong = null; managing = false; selectedIds = emptySet(); selectionActions.onTagsSaved() })
-    }
-    if (deleteRunning) {
-        val first = visible.firstOrNull { it.id in selectedIds }
-        DeleteCascade(title = first?.title.orEmpty(), artist = first?.artist.orEmpty(), bin = bin) {
-            deleteRunning = false
-            visible.filter { it.id in selectedIds }.forEach(onDelete)
-            managing = false; selectedIds = emptySet()
-        }
     }
 }
 

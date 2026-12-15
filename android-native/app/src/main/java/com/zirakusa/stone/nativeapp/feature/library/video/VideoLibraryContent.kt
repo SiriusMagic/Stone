@@ -127,6 +127,6 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHeader
                 }
             }
         }
-        VideoSelectionBar(selection, visible)
+        VideoSelectionBar(selection, visible, onDelete)
     }
 }
