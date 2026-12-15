@@ -4,7 +4,7 @@ Generado por `tools/update_map.py`. Lee este mapa, abre solo el archivo que nece
 si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/
-- `MainActivity.kt` (122) Volume keys drive Stone's own overlay;
+- `MainActivity.kt` (135) Volume keys drive Stone's own overlay;
 
 ## app/automation/actions
 - `AutomationHost.kt` (71) What the running app offers to automation.
@@ -140,14 +140,14 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
 - `SelectionIcons.kt` (54) "Compartir":
 - `SongGridCard.kt` (34) Song card of the "Grande" layout:
-- `TrashCascade.kt` (168) Dónde está la papelera en pantalla.
+- `TrashCascade.kt` (190) Dónde está la papelera en pantalla.
 - `TrashCascadeRules.kt` (50) Reglas puras de la animación de borrado:
 
 ## app/feature/library/video
 - `VideoGridCard.kt` (208)
 - `VideoLibraryContent.kt` (133)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
-- `VideoSelection.kt` (56) Long-press selection for video grids/lists (Videos, Shorts, Movies).
+- `VideoSelection.kt` (55) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
 ## app/feature/motor
 - `MotorSettings.kt` (115) Ajustes › Convertidor:
