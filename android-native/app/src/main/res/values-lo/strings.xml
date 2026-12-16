@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone ໃຊ້ດັດຊະນີສື່ຂອງ Android: ໄວ ແລະ ບໍ່ຕ້ອງເປີດແຕ່ລະໄຟລ໌. ໂຟນເດີທີ່ເລືອກເອງກໍໃຊ້ໄດ້ເຊັ່ນກັນ.</string>
     <string name="auto_rescan">ສະແກນອັດຕະໂນມັດ</string>
     <string name="auto_rescan_subtitle">ອັບເດດຄັງເພງເມື່ອເປີດ Stone (ສູງສຸດທຸກ 15 ນາທີ).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">ອະນຸຍາດແລ້ວ: ກຳລັງສະແກນທັງອຸປະກອນ.</string>
     <string name="device_scan_missing">ບໍ່ມີການອະນຸຍາດສຳລັບເພງ ແລະ ວິດີໂອ.</string>
     <string name="device_scan_grant">ອະນຸຍາດການເຂົ້າເຖິງ</string>

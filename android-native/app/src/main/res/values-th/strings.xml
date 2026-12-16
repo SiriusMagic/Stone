@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone ใช้ดัชนีสื่อของ Android: รวดเร็วและไม่ต้องเปิดทุกไฟล์ โฟลเดอร์ที่เลือกเองยังใช้งานได้</string>
     <string name="auto_rescan">สแกนอัตโนมัติ</string>
     <string name="auto_rescan_subtitle">อัปเดตคลังเมื่อเปิด Stone (ไม่เกินทุก 15 นาที)</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">ได้รับสิทธิ์แล้ว: กำลังสแกนทั้งอุปกรณ์</string>
     <string name="device_scan_missing">ไม่มีสิทธิ์เข้าถึงเพลงและวิดีโอ</string>
     <string name="device_scan_grant">ให้สิทธิ์</string>

@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone သည် Android မီဒီယာအညွှန်းကို သုံးသည်: မြန်ပြီး ဖိုင်တစ်ခုချင်း မဖွင့်ပါ။ ကိုယ်တိုင်ရွေးထားသော ဖိုင်တွဲများလည်း အလုပ်လုပ်သည်။</string>
     <string name="auto_rescan">အလိုအလျောက် စကင်ဖတ်ခြင်း</string>
     <string name="auto_rescan_subtitle">Stone ကို ဖွင့်သည့်အခါ စာကြည့်တိုက်ကို အပ်ဒိတ်လုပ်သည် (အများဆုံး ၁၅ မိနစ်တစ်ကြိမ်)။</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">ခွင့်ပြုပြီး: စက်တစ်ခုလုံး စကင်ဖတ်နေသည်။</string>
     <string name="device_scan_missing">သီချင်းနှင့် ဗီဒီယိုအတွက် ခွင့်ပြုချက် မရှိပါ။</string>
     <string name="device_scan_grant">ခွင့်ပြုရန်</string>

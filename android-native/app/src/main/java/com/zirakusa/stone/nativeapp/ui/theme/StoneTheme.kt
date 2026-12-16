@@ -91,15 +91,30 @@ enum class StoneThemeSpec(val key: String, val background: Color, val surface: C
             surfaceContainerHigh = spec.surface, outline = spec.border, outlineVariant = spec.border,
             onBackground = StonePalette.Text, onSurface = StonePalette.Text,
             onSurfaceVariant = Color(0xFFA0A0A5), error = Color(0xFFFF4C4C),
-        ), typography = stoneTypography(StoneLook.fontStyle), content = content)
+        ), typography = stoneTypography(StoneLook.fontStyle), content = { StoneTextStyle(StoneLook.fontStyle, content) })
     }
+}
+
+/** Los textos sin estilo de la escala (con tamaño propio) también llevan la letra elegida. */
+@Composable private fun StoneTextStyle(style: String, content: @Composable () -> Unit) {
+    val family = fontFamilyOf(style)
+    val italic = style == "italic"
+    val current = androidx.compose.material3.LocalTextStyle.current
+    val styled = if (family == null && !italic) current else current.copy(fontFamily = family ?: current.fontFamily,
+        fontStyle = if (italic) androidx.compose.ui.text.font.FontStyle.Italic else current.fontStyle)
+    androidx.compose.material3.ProvideTextStyle(styled, content)
+}
+
+private fun fontFamilyOf(style: String): androidx.compose.ui.text.font.FontFamily? = when (style) {
+    "serif" -> androidx.compose.ui.text.font.FontFamily.Serif
+    "mono" -> androidx.compose.ui.text.font.FontFamily.Monospace
+    else -> null
 }
 
 /** Material type scale; the letter style changes every style: "italic" slants it, "serif" and "mono" change the family. */
 private fun stoneTypography(style: String): androidx.compose.material3.Typography {
     val base = androidx.compose.material3.Typography()
-    val family = when (style) { "serif" -> androidx.compose.ui.text.font.FontFamily.Serif
-        "mono" -> androidx.compose.ui.text.font.FontFamily.Monospace; else -> null }
+    val family = fontFamilyOf(style)
     val italic = style == "italic"
     if (family == null && !italic) return base
     fun androidx.compose.ui.text.TextStyle.restyled() = copy(

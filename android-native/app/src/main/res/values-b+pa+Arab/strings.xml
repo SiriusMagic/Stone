@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone Android میڈیا فہرست ورتدا اے: تیز اے تے ہر فائل نہیں کھولدا۔ ہتھ نال چنے فولڈر وی کم کردے نیں۔</string>
     <string name="auto_rescan">آپے سکین</string>
     <string name="auto_rescan_subtitle">Stone کھولن تے لائبریری اپڈیٹ کردا اے (ودھ توں ودھ ہر 15 منٹ وچ اک واری)۔</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">رسائی ملی: پوری ڈیوائس سکین ہو رہی اے۔</string>
     <string name="device_scan_missing">موسیقی تے ویڈیو دی اجازت نہیں۔</string>
     <string name="device_scan_grant">رسائی دیو</string>

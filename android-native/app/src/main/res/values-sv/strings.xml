@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone använder Androids medieindex: det är snabbt och öppnar inte varje fil. Manuellt valda mappar fortsätter att fungera.</string>
     <string name="auto_rescan">Sök automatiskt</string>
     <string name="auto_rescan_subtitle">Uppdaterar biblioteket när Stone öppnas (högst en gång var 15:e minut).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Åtkomst beviljad: hela enheten genomsöks.</string>
     <string name="device_scan_missing">Behörighet för musik och video saknas.</string>
     <string name="device_scan_grant">Ge åtkomst</string>

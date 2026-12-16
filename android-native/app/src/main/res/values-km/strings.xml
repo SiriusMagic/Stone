@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone ប្រើសន្ទស្សន៍មេឌៀរបស់ Android: លឿន និងមិនបើកឯកសារម្តងមួយៗ។ ថតដែលជ្រើសដោយដៃក៏ដំណើរការដែរ។</string>
     <string name="auto_rescan">ស្កេនស្វ័យប្រវត្តិ</string>
     <string name="auto_rescan_subtitle">ធ្វើបច្ចុប្បន្នភាពបណ្ណាល័យពេលបើក Stone (យ៉ាងច្រើនរៀងរាល់ 15 នាទី)។</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">បានអនុញ្ញាត: កំពុងស្កេនឧបករណ៍ទាំងមូល។</string>
     <string name="device_scan_missing">គ្មានការអនុញ្ញាតសម្រាប់តន្ត្រី និងវីដេអូទេ។</string>
     <string name="device_scan_grant">អនុញ្ញាតការចូលប្រើ</string>

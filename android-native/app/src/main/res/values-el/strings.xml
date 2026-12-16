@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Το Stone χρησιμοποιεί το ευρετήριο πολυμέσων του Android: είναι γρήγορο και δεν ανοίγει κάθε αρχείο. Οι φάκελοι που επιλέξατε χειροκίνητα συνεχίζουν να λειτουργούν.</string>
     <string name="auto_rescan">Αυτόματη σάρωση</string>
     <string name="auto_rescan_subtitle">Ενημερώνει τη βιβλιοθήκη όταν ανοίγει το Stone (το πολύ μία φορά κάθε 15 λεπτά).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Δόθηκε πρόσβαση: γίνεται σάρωση όλης της συσκευής.</string>
     <string name="device_scan_missing">Λείπει η άδεια για μουσική και βίντεο.</string>
     <string name="device_scan_grant">Παροχή πρόσβασης</string>

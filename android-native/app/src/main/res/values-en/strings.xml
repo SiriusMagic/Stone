@@ -178,6 +178,8 @@
     <string name="device_scan_hint">Stone uses Android\'s media index: fast and without opening every file. Folders chosen by hand keep working.</string>
     <string name="auto_rescan">Scan automatically</string>
     <string name="auto_rescan_subtitle">Refreshes the library when Stone opens (at most every 15 minutes).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Permission granted: the whole device is scanned.</string>
     <string name="device_scan_missing">Music and video permission is missing.</string>
     <string name="device_scan_grant">Grant permission</string>

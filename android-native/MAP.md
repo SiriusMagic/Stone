@@ -105,12 +105,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
 - `StoneDatabase.kt` (91) Versioned source of truth for user-created Stone data.
 - `StoneLanguages.kt` (83) Languages with a complete translation in res/values-xx (Spanish, res/values, is the default), named in their own language and in the order of Android'
-- `StoneSettings.kt` (136) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (139) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
 - `LibraryOrdering.kt` (60) Ascending:
 - `LibraryScreen.kt` (262) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
-- `LibraryViewModel.kt` (246) Revisando la carpeta del convertidor (las `.mmpt2`):
+- `LibraryViewModel.kt` (250) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
 
@@ -216,7 +216,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `AudioLevelSettings.kt` (115) The «in range» green of the loudness readings.
 - `HubIpcSettings.kt` (99) Ajustes › «Conexión IPC con Gateway Hub»:
 - `LegalScreens.kt` (59) Where "Calificarnos" sends people until Stone is on Google Play.
-- `LibraryScanSettings.kt` (62) Whole-device scanning (MediaStore + permission) and automatic rescans on open.
+- `LibraryScanSettings.kt` (67) Whole-device scanning (MediaStore + permission) and automatic rescans on open.
 - `NotificationSettings.kt` (109) Ajustes › Notificaciones, in one place:
 - `ReorderButton.kt` (72) A tap moves once;
 - `SettingsMiscDetails.kt` (52)
@@ -305,7 +305,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LauncherIcon.kt` (79) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
 - `StoneLook.kt` (152) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
-- `StoneTheme.kt` (115) Depth by tone:
+- `StoneTheme.kt` (130) Depth by tone:
 
 ## core/
 - `GenreOrder.kt` (37) The «Géneros» grid:

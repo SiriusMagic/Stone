@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone Android media indeksini ulanýar: çalt we her faýly açmaýar. El bilen saýlanan bukjalar hem işleýär.</string>
     <string name="auto_rescan">Awtomatik skanirleme</string>
     <string name="auto_rescan_subtitle">Stone açylanda kitaphanany täzeleýär (azyndan 15 minutda bir gezek).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Rugsat berildi: tutuş enjam skanirlenýär.</string>
     <string name="device_scan_missing">Saz we wideo rugsady ýok.</string>
     <string name="device_scan_grant">Rugsat ber</string>

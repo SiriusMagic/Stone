@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone, Android का मीडिया इंडेक्स इस्तेमाल करता है: यह तेज़ है और हर फ़ाइल नहीं खोलता। हाथ से चुने गए फ़ोल्डर भी काम करते रहते हैं।</string>
     <string name="auto_rescan">अपने-आप स्कैन करें</string>
     <string name="auto_rescan_subtitle">Stone खोलने पर लाइब्रेरी अपडेट करता है (ज़्यादा से ज़्यादा हर 15 मिनट में)।</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">अनुमति मिल गई: पूरा डिवाइस स्कैन किया जा रहा है।</string>
     <string name="device_scan_missing">संगीत और वीडियो की अनुमति नहीं है।</string>
     <string name="device_scan_grant">अनुमति दें</string>

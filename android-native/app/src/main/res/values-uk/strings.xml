@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone використовує медіаіндекс Android: це швидко й не відкриває кожен файл. Вибрані вручну папки також працюють далі.</string>
     <string name="auto_rescan">Сканувати автоматично</string>
     <string name="auto_rescan_subtitle">Оновлює медіатеку під час відкриття Stone (не частіше ніж раз на 15 хвилин).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Доступ надано: сканується весь пристрій.</string>
     <string name="device_scan_missing">Немає дозволу на музику та відео.</string>
     <string name="device_scan_grant">Надати доступ</string>

@@ -20,6 +20,8 @@ data class StoneSettings(
     val sleepFadeOut: Boolean = true,
     val audioMode: String = "balanced",
     val autoRescan: Boolean = true,
+    /** Con [autoRescan]: escanear solo la primera vez que se abre Stone en cada arranque de la app. */
+    val scanOnceOnLaunch: Boolean = false,
     /** Index every song/video on the device through MediaStore (needs media permission). */
     val deviceScan: Boolean = true,
     val hardwareAcceleration: String = "automatic",
@@ -50,6 +52,7 @@ class StoneSettingsStore(context: Context) {
         audioMode = db.setting("audioMode", "balanced")
             .takeIf { it in setOf("battery", "balanced", "hifi", "sleepy", "custom") } ?: "balanced",
         autoRescan = db.setting("autoRescan", "true").toBoolean(),
+        scanOnceOnLaunch = db.setting("scanOnceOnLaunch", "false").toBoolean(),
         deviceScan = db.setting("deviceScan", "true").toBoolean(),
         hardwareAcceleration = db.setting("hardwareAcceleration", "automatic")
             .takeIf { it in setOf("automatic", "disabled", "decoding", "full", "adaptive") } ?: "automatic",

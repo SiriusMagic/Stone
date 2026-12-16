@@ -20,7 +20,7 @@ internal object StoneSettingsActions {
     private val adjustableKeys = AudioLevels.adjustable.map { it.key }
     private val accelerationKeys = HardwareAcceleration.entries.map { it.key }
     /** Simple on/off settings that are read from storage when used (some apply after reopening Stone). */
-    private val options = listOf("autoRescan", "notifyNewFiles", "musicReminders", "shakeToReport")
+    private val options = listOf("autoRescan", "scanOnceOnLaunch", "notifyNewFiles", "musicReminders", "shakeToReport")
 
     fun all(): List<StoneAction> = listOf(
         StoneAction("library.set_favorite", "Like / unlike any songs or videos by id (not only the one playing).",
@@ -78,7 +78,7 @@ internal object StoneSettingsActions {
             JSONObject().put("theme", s.theme).put("language", s.language).put("audioMode", s.audioMode)
                 .put("gapless", s.gapless).put("crossfade", s.crossfade).put("crossfadeSeconds", s.crossfadeSeconds)
                 .put("hardwareAcceleration", s.hardwareAcceleration).put("playWithOthers", s.playWithOthers)
-                .put("autoRescan", s.autoRescan).put("deviceScan", s.deviceScan).put("notifyNewFiles", s.notifyNewFiles)
+                .put("autoRescan", s.autoRescan).put("scanOnceOnLaunch", s.scanOnceOnLaunch).put("deviceScan", s.deviceScan).put("notifyNewFiles", s.notifyNewFiles)
                 .put("musicReminders", s.musicReminders).put("shakeToReport", s.shakeToReport)
                 .put("sleepFinishTrack", s.sleepFinishTrack).put("sleepFadeOut", s.sleepFadeOut)
                 .put("videoScale", s.videoScale).put("videoLibraryLayout", s.videoLibraryLayout)
@@ -106,7 +106,7 @@ internal object StoneSettingsActions {
             ActionRisk.REVERSIBLE, listOf(ActionParam("enabled", "boolean", "Mix with other apps.", true))) { args ->
             host().setPlayWithOthers(args.getBoolean("enabled")); ok("Play with other apps: ${args.getBoolean("enabled")}")
         },
-        StoneAction("settings.set_option", "Turn a simple setting on or off: autoRescan (rescan on open), notifyNewFiles, " +
+        StoneAction("settings.set_option", "Turn a simple setting on or off: autoRescan (rescan on open), scanOnceOnLaunch (only the first open per app start), notifyNewFiles, " +
             "musicReminders, shakeToReport. Some apply the next time Stone opens.", ActionRisk.REVERSIBLE, listOf(
             ActionParam("option", "string", "Setting.", true, options),
             ActionParam("enabled", "boolean", "On or off.", true))) { args ->

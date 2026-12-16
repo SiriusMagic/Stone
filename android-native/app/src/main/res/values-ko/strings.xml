@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone은 Android 미디어 색인을 사용합니다. 빠르고 파일을 하나하나 열지 않습니다. 직접 선택한 폴더도 계속 작동합니다.</string>
     <string name="auto_rescan">자동 검색</string>
     <string name="auto_rescan_subtitle">Stone을 열 때 라이브러리를 업데이트합니다(최대 15분에 한 번).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">접근 허용됨: 기기 전체를 검색하는 중입니다.</string>
     <string name="device_scan_missing">음악 및 동영상 접근 권한이 없습니다.</string>
     <string name="device_scan_grant">접근 허용</string>

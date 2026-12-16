@@ -280,6 +280,8 @@ device_scan_subtitle	Busca tus .mmpt2 y .mmpt5 en el índice de Android. Si no a
 device_scan_hint	Stone usa el índice multimedia de Android: es rápido y no abre cada archivo. Las carpetas elegidas a mano siguen funcionando.
 auto_rescan	Escanear automáticamente
 auto_rescan_subtitle	Actualiza la biblioteca al abrir Stone (como máximo cada 15 minutos).
+scan_once_launch	Escanear solo una vez al iniciar
+scan_once_launch_subtitle	Con «Escanear automáticamente»: busca cambios solo la primera vez que abres Stone en cada inicio de la app.
 device_scan_granted	Permiso concedido: se escanea todo el dispositivo.
 device_scan_missing	Falta el permiso de música y vídeos.
 device_scan_grant	Conceder permiso

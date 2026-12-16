@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone користи медијски индекс Андроида: брз је и не отвара сваку датотеку. Ручно изабране фасцикле и даље раде.</string>
     <string name="auto_rescan">Аутоматско скенирање</string>
     <string name="auto_rescan_subtitle">Ажурира библиотеку при отварању апликације Stone (највише једном на 15 минута).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Приступ одобрен: скенира се цео уређај.</string>
     <string name="device_scan_missing">Недостаје дозвола за музику и видео.</string>
     <string name="device_scan_grant">Одобри приступ</string>

@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone از فهرست رسانهٔ Android استفاده می‌کند: سریع است و هر فایل را باز نمی‌کند. پوشه‌هایی که دستی انتخاب کرده‌اید هم کار می‌کنند.</string>
     <string name="auto_rescan">اسکن خودکار</string>
     <string name="auto_rescan_subtitle">هنگام باز کردن Stone کتابخانه را به‌روز می‌کند (حداکثر هر ۱۵ دقیقه).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">دسترسی داده شد: کل دستگاه اسکن می‌شود.</string>
     <string name="device_scan_missing">اجازهٔ دسترسی به موسیقی و ویدیو نیست.</string>
     <string name="device_scan_grant">دادن دسترسی</string>

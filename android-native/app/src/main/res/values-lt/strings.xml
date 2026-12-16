@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone naudoja Android medijos rodyklę: ji greita ir neatidaro kiekvieno failo. Rankiniu būdu pasirinkti aplankai toliau veikia.</string>
     <string name="auto_rescan">Automatinis nuskaitymas</string>
     <string name="auto_rescan_subtitle">Atnaujina biblioteką atidarius Stone (ne dažniau kaip kas 15 minučių).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Prieiga suteikta: nuskaitomas visas įrenginys.</string>
     <string name="device_scan_missing">Trūksta muzikos ir vaizdo leidimo.</string>
     <string name="device_scan_grant">Suteikti prieigą</string>

@@ -25,6 +25,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     val context = LocalContext.current
     var deviceScan by remember { mutableStateOf(store?.read()?.deviceScan ?: true) }
     var autoRescan by remember { mutableStateOf(store?.read()?.autoRescan ?: true) }
+    var scanOnce by remember { mutableStateOf(store?.read()?.scanOnceOnLaunch ?: false) }
     var granted by remember { mutableStateOf(DeviceMediaAccess.audioGranted(context)) }
     val request = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
         granted = DeviceMediaAccess.audioGranted(context)
@@ -41,6 +42,10 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
         ToggleSetting(R.string.auto_rescan, R.string.auto_rescan_subtitle, autoRescan) { enabled ->
             autoRescan = enabled
             store?.setAutoRescan(enabled)
+        }
+        ToggleSetting(R.string.scan_once_launch, R.string.scan_once_launch_subtitle, scanOnce) { enabled ->
+            scanOnce = enabled
+            store?.setBoolean("scanOnceOnLaunch", enabled)
         }
     }
     if (deviceScan) {

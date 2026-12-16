@@ -45,6 +45,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     private val mutable = MutableStateFlow(LibraryState(hasFolder = repository.hasSource, loading = true))
     val state = mutable.asStateFlow()
     private var active = false
+    /** Ya se escaneó en este arranque de la app (para «Escanear solo una vez»). */
+    private companion object { var scannedThisLaunch = false }
     private var scanJob: Job? = null
     /** Lee el índice guardado (sin escanear). Se repite al volver a Stone si la lista se había liberado. */
     private fun loadCached(): Job = viewModelScope.launch {
@@ -109,7 +111,9 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     fun onForeground() {
         active = true
         if (released) { released = false; loadJob = loadCached() }
-        if (settings.read().autoRescan) refresh(false)
+        val s = settings.read()
+        // «Escanear solo una vez»: al arrancar la app se escanea; las veces siguientes, no.
+        if (s.autoRescan && !(s.scanOnceOnLaunch && scannedThisLaunch)) { scannedThisLaunch = true; refresh(false) }
     }
 
     /**

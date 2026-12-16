@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone dùng chỉ mục phương tiện của Android: nhanh và không mở từng tệp. Các thư mục chọn thủ công vẫn tiếp tục hoạt động.</string>
     <string name="auto_rescan">Tự động quét</string>
     <string name="auto_rescan_subtitle">Cập nhật thư viện khi mở Stone (tối đa 15 phút một lần).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Đã cấp quyền: đang quét toàn bộ thiết bị.</string>
     <string name="device_scan_missing">Thiếu quyền nhạc và video.</string>
     <string name="device_scan_grant">Cấp quyền truy cập</string>

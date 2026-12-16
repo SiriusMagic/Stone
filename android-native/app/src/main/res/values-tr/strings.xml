@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone, Android medya dizinini kullanır: hızlıdır ve her dosyayı açmaz. Elle seçilen klasörler de çalışmaya devam eder.</string>
     <string name="auto_rescan">Otomatik tara</string>
     <string name="auto_rescan_subtitle">Stone açıldığında kitaplığı günceller (en fazla 15 dakikada bir).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Erişim verildi: tüm cihaz taranıyor.</string>
     <string name="device_scan_missing">Müzik ve video izni eksik.</string>
     <string name="device_scan_grant">Erişime izin ver</string>

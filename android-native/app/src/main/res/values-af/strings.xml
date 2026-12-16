@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone gebruik Android se media-indeks: dit is vinnig en maak nie elke lêer oop nie. Vouers wat jy self gekies het, werk steeds.</string>
     <string name="auto_rescan">Outomatiese skandering</string>
     <string name="auto_rescan_subtitle">Werk die biblioteek by wanneer Stone oopmaak (hoogstens een keer elke 15 minute).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Toegang verleen: die hele toestel word geskandeer.</string>
     <string name="device_scan_missing">Toestemming vir musiek en video ontbreek.</string>
     <string name="device_scan_grant">Verleen toegang</string>

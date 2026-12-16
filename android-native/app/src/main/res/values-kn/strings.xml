@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone Android ಮೀಡಿಯಾ ಸೂಚಿ ಬಳಸುತ್ತದೆ: ವೇಗವಾಗಿದೆ ಮತ್ತು ಪ್ರತಿ ಫೈಲ್ ತೆರೆಯುವುದಿಲ್ಲ. ಕೈಯಾರೆ ಆಯ್ಕೆಮಾಡಿದ ಫೋಲ್ಡರ್‌ಗಳೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.</string>
     <string name="auto_rescan">ಸ್ವಯಂಚಾಲಿತ ಸ್ಕ್ಯಾನ್</string>
     <string name="auto_rescan_subtitle">Stone ತೆರೆದಾಗ ಲೈಬ್ರರಿ ನವೀಕರಿಸುತ್ತದೆ (ಗರಿಷ್ಠ ಪ್ರತಿ 15 ನಿಮಿಷಕ್ಕೆ ಒಮ್ಮೆ).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">ಪ್ರವೇಶ ನೀಡಲಾಗಿದೆ: ಇಡೀ ಸಾಧನ ಸ್ಕ್ಯಾನ್ ಆಗುತ್ತಿದೆ.</string>
     <string name="device_scan_missing">ಸಂಗೀತ ಮತ್ತು ವೀಡಿಯೊ ಅನುಮತಿ ಇಲ್ಲ.</string>
     <string name="device_scan_grant">ಪ್ರವೇಶ ನೀಡಿ</string>

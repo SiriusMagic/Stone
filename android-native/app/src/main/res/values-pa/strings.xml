@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone Android ਮੀਡੀਆ ਸੂਚਕਾਂਕ ਵਰਤਦਾ ਹੈ: ਤੇਜ਼ ਹੈ ਅਤੇ ਹਰ ਫ਼ਾਈਲ ਨਹੀਂ ਖੋਲ੍ਹਦਾ। ਹੱਥੀਂ ਚੁਣੇ ਫੋਲਡਰ ਵੀ ਕੰਮ ਕਰਦੇ ਹਨ।</string>
     <string name="auto_rescan">ਸਵੈਚਲਿਤ ਸਕੈਨ</string>
     <string name="auto_rescan_subtitle">Stone ਖੋਲ੍ਹਣ \'ਤੇ ਲਾਇਬ੍ਰੇਰੀ ਅੱਪਡੇਟ ਕਰਦਾ ਹੈ (ਵੱਧ ਤੋਂ ਵੱਧ ਹਰ 15 ਮਿੰਟ ਵਿੱਚ ਇੱਕ ਵਾਰ)।</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">ਪਹੁੰਚ ਦਿੱਤੀ ਗਈ: ਪੂਰੀ ਡਿਵਾਈਸ ਸਕੈਨ ਹੋ ਰਹੀ ਹੈ।</string>
     <string name="device_scan_missing">ਸੰਗੀਤ ਅਤੇ ਵੀਡੀਓ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।</string>
     <string name="device_scan_grant">ਪਹੁੰਚ ਦਿਓ</string>

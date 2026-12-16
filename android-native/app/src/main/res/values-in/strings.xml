@@ -267,6 +267,8 @@
     <string name="device_scan_hint">Stone memakai indeks media Android: cepat dan tidak membuka setiap file. Folder yang dipilih manual tetap berfungsi.</string>
     <string name="auto_rescan">Pindai otomatis</string>
     <string name="auto_rescan_subtitle">Memperbarui pustaka saat Stone dibuka (paling sering setiap 15 menit).</string>
+    <string name="scan_once_launch">Scan only once when the app starts</string>
+    <string name="scan_once_launch_subtitle">With «Scan automatically»: looks for changes only the first time you open Stone after the app starts.</string>
     <string name="device_scan_granted">Akses diberikan: memindai seluruh perangkat.</string>
     <string name="device_scan_missing">Izin musik dan video belum ada.</string>
     <string name="device_scan_grant">Izinkan akses</string>

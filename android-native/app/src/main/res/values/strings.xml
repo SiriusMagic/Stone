@@ -262,6 +262,8 @@
     <string name="device_scan_hint">Stone usa el índice multimedia de Android: es rápido y no abre cada archivo. Las carpetas elegidas a mano siguen funcionando.</string>
     <string name="auto_rescan">Escanear automáticamente</string>
     <string name="auto_rescan_subtitle">Actualiza la biblioteca al abrir Stone (como máximo cada 15 minutos).</string>
+    <string name="scan_once_launch">Escanear solo una vez al iniciar</string>
+    <string name="scan_once_launch_subtitle">Con «Escanear automáticamente»: busca cambios solo la primera vez que abres Stone en cada inicio de la app.</string>
     <string name="device_scan_granted">Permiso concedido: se escanea todo el dispositivo.</string>
     <string name="device_scan_missing">Falta el permiso de música y vídeos.</string>
     <string name="device_scan_grant">Conceder permiso</string>
