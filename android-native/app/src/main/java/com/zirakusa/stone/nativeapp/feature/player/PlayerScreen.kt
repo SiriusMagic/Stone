@@ -116,9 +116,6 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
             Text(stringResource(R.string.player_now), Modifier.align(Alignment.Center),
                 color = Color.White.copy(alpha = .75f), fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                 letterSpacing = 1.5.sp, maxLines = 1)
-            if (state.sleepMinutes > 0) SleepTimerIndicator(state.sleepMinutes,
-                Modifier.align(Alignment.CenterEnd).height(30.dp), endAtMillis = state.sleepEndAtMs,
-                onClick = { sheets.tool = PlayerTool.Sleep })
         }
         if (song?.isVideo == true) Box(Modifier.weight(1f).fillMaxWidth()) {
             AndroidView(factory = { context ->
@@ -168,6 +165,11 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
                     }
                 }
             }
+        }
+        // Temporizador de apagado: debajo de los controles, fuera de la barra superior (no tapa el título de arriba).
+        if (state.sleepMinutes > 0) Box(Modifier.fillMaxWidth().padding(top = 6.dp), contentAlignment = Alignment.Center) {
+            SleepTimerIndicator(state.sleepMinutes, Modifier.height(30.dp), endAtMillis = state.sleepEndAtMs,
+                onClick = { sheets.tool = PlayerTool.Sleep })
         }
     }
     }
