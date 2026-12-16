@@ -41,12 +41,44 @@ pub struct Metadatos {
     pub subtitulos: Vec<Line>,
     /// Idioma de los subtítulos (de su pista), si la pista lo declara.
     pub idioma_subtitulos: Option<String>,
+    /// Comentario de la fuente (`©cmt`).
+    pub comentario: Option<String>,
+    /// Ubicación de la grabación (`©xyz`, tal como la escribió la cámara o el teléfono).
+    pub ubicacion: Option<String>,
+    /// Cámara o teléfono: fabricante y modelo (`©mak`, `©mod`).
+    pub camara: Option<String>,
+    /// Datos técnicos de las pistas y capítulos; vacíos donde no se conocen.
+    pub tecnico: Tecnico,
+}
+
+/// Datos técnicos del vídeo y del sonido de la fuente, tal como los declara el contenedor.
+#[derive(Debug, Default, Clone, PartialEq)]
+pub struct Tecnico {
+    /// Códec de vídeo con nombre legible («H.264 (AVC)», «H.265 (HEVC)», «AV1»…).
+    pub codec_video: Option<String>,
+    /// Perfil y nivel («High, nivel 4.1»).
+    pub perfil: Option<String>,
+    /// Color: primarios / transferencia · rango («BT.709 / BT.709 · limitado»).
+    pub color: Option<String>,
+    /// Cuadros por segundo, como texto («29.97»).
+    pub fps: Option<String>,
+    /// Códec de sonido («AAC», «AC-3», «Opus»…).
+    pub codec_audio: Option<String>,
+    /// Canales del primer sonido (2 = estéreo).
+    pub canales: Option<u16>,
+    /// Frecuencia de muestreo del sonido, en Hz.
+    pub muestreo: Option<u32>,
+    /// Velocidad media del sonido, en kbit/s (bytes de todas sus muestras entre su duración).
+    pub bitrate_kbps: Option<u32>,
+    /// Capítulos: (inicio en ms, título).
+    pub capitulos: Vec<(u64, String)>,
 }
 
 /// Lee lo que haya en [entrada]. Nunca falla.
 pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
     let mut out = Metadatos::default();
     let Some(moov) = leer_moov(entrada) else { return out };
+    let (mut fabricante, mut modelo) = (None, None);
     if let Some(ilst) = hijo(&moov, b"udta").and_then(meta_ilst) {
         for (clave, item) in cajas(ilst) {
             match &clave {
@@ -56,10 +88,20 @@ pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
                 b"\xa9day" => out.fecha = texto(item),
                 b"\xa9gen" => out.genero = texto(item),
                 b"covr" => out.portada = imagen(item),
+                b"\xa9cmt" => out.comentario = texto(item),
+                b"\xa9xyz" => out.ubicacion = texto(item),
+                b"\xa9mak" => fabricante = texto(item),
+                b"\xa9mod" => modelo = texto(item),
                 _ => {}
             }
         }
+        out.camara = match (fabricante, modelo) {
+            (Some(f), Some(m)) if m.starts_with(&f) => Some(m),
+            (Some(f), Some(m)) => Some(format!("{f} {m}")),
+            (f, m) => f.or(m),
+        };
     }
+    out.tecnico.capitulos = hijo(&moov, b"udta").and_then(|u| hijo(u, b"chpl")).map(capitulos).unwrap_or_default();
     // Pistas: el idioma del video (o, si no hay, de la primera pista con idioma) y la primera pista de texto.
     let mut idioma_video = None;
     let mut idioma_otra = None;
@@ -72,7 +114,11 @@ pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
         let manejador = hijo(mdia, b"hdlr").and_then(|h| h.get(8..12)).unwrap_or_default();
         let idioma = idioma_de(mdia);
         match manejador {
-            b"vide" if idioma_video.is_none() => idioma_video = idioma.clone(),
+            b"vide" if idioma_video.is_none() => {
+                idioma_video = idioma.clone();
+                pista_video(&mut out.tecnico, mdia);
+            }
+            b"soun" if out.tecnico.codec_audio.is_none() => pista_sonido(&mut out.tecnico, mdia),
             b"text" | b"sbtl" if texto_pista.is_none() => texto_pista = Some((mdia, idioma.clone())),
             _ => {}
         }
@@ -311,6 +357,191 @@ fn u32_at(datos: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_be_bytes(datos.get(at..at + 4)?.try_into().ok()?))
 }
 
+/// Título de un códec de vídeo, o su código de cuatro letras si no se conoce.
+fn nombre_video(kind: &[u8; 4]) -> String {
+    match kind {
+        b"avc1" | b"avc3" => "H.264 (AVC)".into(),
+        b"hvc1" | b"hev1" => "H.265 (HEVC)".into(),
+        b"av01" => "AV1".into(),
+        b"vp09" => "VP9".into(),
+        b"mp4v" => "MPEG-4".into(),
+        otro => String::from_utf8_lossy(otro).into_owned(),
+    }
+}
+
+/// Título de un códec de sonido, o su código de cuatro letras si no se conoce.
+fn nombre_sonido(kind: &[u8; 4]) -> String {
+    match kind {
+        b"mp4a" => "AAC".into(),
+        b"ac-3" => "AC-3".into(),
+        b"ec-3" => "E-AC-3".into(),
+        b"Opus" => "Opus".into(),
+        b"fLaC" => "FLAC".into(),
+        b"alac" => "ALAC".into(),
+        otro => String::from_utf8_lossy(otro).into_owned(),
+    }
+}
+
+/// Primera entrada de `stsd` de una pista: su código y su cuerpo (sin la cabecera de la caja).
+fn entrada_stsd(mdia: &[u8]) -> Option<([u8; 4], &[u8])> {
+    let stbl = hijo(mdia, b"minf").and_then(|m| hijo(m, b"stbl"))?;
+    let stsd = hijo(stbl, b"stsd")?;
+    cajas(stsd.get(8..)?).next()
+}
+
+/// Vídeo: códec, perfil y nivel, color y cuadros por segundo de la primera pista de vídeo.
+fn pista_video(t: &mut Tecnico, mdia: &[u8]) {
+    let Some((kind, entrada)) = entrada_stsd(mdia) else { return };
+    t.codec_video = Some(nombre_video(&kind));
+    // Entrada visual: 78 bytes fijos antes de sus cajas hijas (avcC, hvcC, av1C, colr…).
+    let hijos: Vec<([u8; 4], &[u8])> = entrada.get(78..).map(|h| cajas(h).collect()).unwrap_or_default();
+    for (k, c) in &hijos {
+        match k {
+            b"avcC" => if let (Some(&p), Some(&nivel)) = (c.get(1), c.get(3)) {
+                t.perfil = Some(format!("{}, nivel {}.{}", perfil_avc(p), nivel / 10, nivel % 10));
+            },
+            b"hvcC" => if let (Some(&p), Some(&nivel)) = (c.get(1), c.get(12)) {
+                t.perfil = Some(format!("{}, nivel {}.{}", perfil_hevc(p & 0x1f), nivel / 30, (nivel % 30) / 3));
+            },
+            b"av1C" => if let Some(&b) = c.get(1) {
+                t.perfil = Some(match b >> 5 { 0 => "Main", 1 => "High", 2 => "Professional", _ => "AV1" }.into());
+            },
+            b"colr" if c.get(0..4) == Some(&b"nclx"[..]) => {
+                if let (Some(p), Some(tr), Some(m), Some(&rango)) = (u16_en(c, 4), u16_en(c, 6), u16_en(c, 8), c.get(10)) {
+                    t.color = Some(format!("{} / {} / {} · {}", primarios(p), transferencia(tr), matriz(m),
+                        if rango & 0x80 != 0 { "rango completo" } else { "rango limitado" }));
+                }
+            }
+            _ => {}
+        }
+    }
+    t.fps = fps_de(mdia);
+}
+
+/// Sonido: códec, canales y frecuencia de muestreo de la primera pista de sonido.
+fn pista_sonido(t: &mut Tecnico, mdia: &[u8]) {
+    let Some((kind, entrada)) = entrada_stsd(mdia) else { return };
+    t.codec_audio = Some(nombre_sonido(&kind));
+    // Entrada de sonido: canales a 16 bytes del cuerpo y la frecuencia (16.16) a 24.
+    t.canales = u16_en(entrada, 16).filter(|&c| c > 0);
+    t.muestreo = u32_at(entrada, 24).map(|v| v >> 16).filter(|&hz| hz > 0);
+    t.bitrate_kbps = bitrate_de(mdia);
+}
+
+/// Duración de una pista en milisegundos (`mdhd`).
+fn duracion_ms(mdia: &[u8]) -> Option<u64> {
+    let caja = hijo(mdia, b"mdhd")?;
+    let (escala, duracion) = if *caja.first()? == 1 {
+        (u32_at(caja, 4 + 16)?, u64::from_be_bytes(caja.get(4 + 20..4 + 28)?.try_into().ok()?))
+    } else {
+        (u32_at(caja, 4 + 8)?, u32_at(caja, 4 + 12)? as u64)
+    };
+    (escala > 0).then(|| duracion * 1000 / escala as u64)
+}
+
+/// Kbit/s medios de una pista: los bytes de todas sus muestras (`stsz`) entre su duración.
+fn bitrate_de(mdia: &[u8]) -> Option<u32> {
+    let stbl = hijo(mdia, b"minf").and_then(|m| hijo(m, b"stbl"))?;
+    let tamanos = tamanos_muestras(stbl)?;
+    let bytes: u64 = tamanos.iter().map(|&t| t as u64).sum();
+    let ms = duracion_ms(mdia).filter(|&ms| ms > 0)?;
+    // bytes × 8 bits / ms = kbit/s
+    u32::try_from(bytes * 8 / ms).ok().filter(|&k| k > 0)
+}
+
+fn u16_en(datos: &[u8], at: usize) -> Option<u16> {
+    Some(u16::from_be_bytes(datos.get(at..at + 2)?.try_into().ok()?))
+}
+
+fn perfil_avc(p: u8) -> &'static str {
+    match p {
+        66 => "Baseline",
+        77 => "Main",
+        88 => "Extended",
+        100 => "High",
+        110 => "High 10",
+        122 => "High 4:2:2",
+        244 => "High 4:4:4",
+        _ => "AVC",
+    }
+}
+
+fn perfil_hevc(p: u8) -> &'static str {
+    match p {
+        1 => "Main",
+        2 => "Main 10",
+        3 => "Main Still Picture",
+        _ => "HEVC",
+    }
+}
+
+fn primarios(p: u16) -> String {
+    match p {
+        1 => "BT.709".into(),
+        5 | 6 => "BT.601".into(),
+        9 => "BT.2020".into(),
+        otro => format!("código {otro}"),
+    }
+}
+
+fn transferencia(t: u16) -> String {
+    match t {
+        1 | 6 => "BT.709".into(),
+        13 => "sRGB".into(),
+        16 => "PQ".into(),
+        18 => "HLG".into(),
+        otro => format!("código {otro}"),
+    }
+}
+
+fn matriz(m: u16) -> String {
+    match m {
+        0 => "RGB".into(),
+        1 => "BT.709".into(),
+        5 | 6 => "BT.601".into(),
+        9 => "BT.2020".into(),
+        otro => format!("código {otro}"),
+    }
+}
+
+/// Cuadros por segundo de una pista de vídeo: muestras entre su duración, con la escala de `mdhd`.
+fn fps_de(mdia: &[u8]) -> Option<String> {
+    let (escala, _) = mdhd(mdia)?;
+    let stbl = hijo(mdia, b"minf").and_then(|m| hijo(m, b"stbl"))?;
+    let caja = hijo(stbl, b"stts")?;
+    let entradas = u32_at(caja, 4)? as usize;
+    let (mut muestras, mut ticks) = (0u64, 0u64);
+    for i in 0..entradas {
+        let (cuenta, delta) = (u32_at(caja, 8 + 8 * i)? as u64, u32_at(caja, 12 + 8 * i)? as u64);
+        muestras += cuenta;
+        ticks += cuenta * delta;
+    }
+    if muestras == 0 || ticks == 0 {
+        return None;
+    }
+    let fps = muestras as f64 * escala as f64 / ticks as f64;
+    let texto = format!("{fps:.2}");
+    Some(texto.trim_end_matches('0').trim_end_matches('.').to_owned())
+}
+
+/// Capítulos de la caja `chpl` (formato Nero): versión y marcas, cuatro bytes, número de capítulos (1 byte) y, por
+/// cada uno, su instante en unidades de 100 ns (8 bytes), la longitud del título (1 byte) y el título.
+fn capitulos(chpl: &[u8]) -> Vec<(u64, String)> {
+    let Some(&n) = chpl.get(8) else { return Vec::new() };
+    let mut out = Vec::new();
+    let mut pos = 9usize;
+    for _ in 0..n {
+        let Some(t) = chpl.get(pos..pos + 8) else { break };
+        let t = u64::from_be_bytes(t.try_into().unwrap_or([0; 8]));
+        let Some(&largo) = chpl.get(pos + 8) else { break };
+        let Some(titulo) = chpl.get(pos + 9..pos + 9 + largo as usize) else { break };
+        let titulo = String::from_utf8_lossy(titulo).trim().to_owned();
+        out.push((t / 10_000, titulo));
+        pos += 9 + largo as usize;
+    }
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -450,5 +681,95 @@ mod tests {
         assert_eq!(escala, 600);
         assert_eq!(idioma.as_deref(), Some("fra"));
         assert_eq!(mdhd(&mdhd_v0(600, b"und")).unwrap().1, None);
+    }
+
+    /// Pista de vídeo H.264 con su avcC (perfil High, nivel 4.1), colr nclx BT.709 de rango completo y 3000
+    /// muestras a 30000/1001 cuadros por segundo; pista de sonido AAC estéreo a 48 kHz.
+    fn pistas_tecnicas() -> (Vec<u8>, Vec<u8>) {
+        let mut video_cuerpo = vec![0u8; 78];
+        video_cuerpo.extend(caja(b"avcC", &[1, 100, 0, 41, 0xFF]));
+        let mut colr = b"nclx".to_vec();
+        colr.extend([0, 1, 0, 1, 0, 1, 0x80]);
+        video_cuerpo.extend(caja(b"colr", &colr));
+        let entrada_video = caja(b"avc1", &video_cuerpo);
+        let mut stsd_v = vec![0u8; 4];
+        stsd_v.extend(1u32.to_be_bytes());
+        stsd_v.extend(entrada_video);
+        let stts = be32(&[1, 3000, 1001]);
+        let mut stbl_v = caja(b"stsd", &stsd_v);
+        stbl_v.extend(caja(b"stts", &[&[0u8; 4][..], &stts].concat()));
+        let hdlr_v = completa(b"hdlr", &[&[0u8; 4][..], b"vide"].concat());
+        let video = caja(b"trak", &caja(b"mdia", &[
+            mdhd_v0(30000, b"eng"),
+            hdlr_v,
+            caja(b"minf", &caja(b"stbl", &stbl_v)),
+        ].concat()));
+
+        let mut audio_cuerpo = vec![0u8; 16];
+        audio_cuerpo.extend(2u16.to_be_bytes());
+        audio_cuerpo.extend([0u8; 6]);
+        audio_cuerpo.extend((48000u32 << 16).to_be_bytes());
+        let mut stsd_a = vec![0u8; 4];
+        stsd_a.extend(1u32.to_be_bytes());
+        stsd_a.extend(caja(b"mp4a", &audio_cuerpo));
+        let hdlr_a = completa(b"hdlr", &[&[0u8; 4][..], b"soun"].concat());
+        let audio = caja(b"trak", &caja(b"mdia", &[
+            mdhd_v0(48000, b"eng"),
+            hdlr_a,
+            caja(b"minf", &caja(b"stbl", &caja(b"stsd", &stsd_a))),
+        ].concat()));
+        (video, audio)
+    }
+
+    #[test]
+    fn lee_datos_tecnicos_capitulos_y_camara() {
+        let (video, audio) = pistas_tecnicas();
+        // chpl (Nero): versión y marcas, 4 bytes, número de capítulos y, por cada uno, instante (100 ns) y título.
+        let mut chpl = vec![0u8; 8];
+        chpl.push(2);
+        chpl.extend(0u64.to_be_bytes());
+        chpl.push(5);
+        chpl.extend(b"Intro");
+        chpl.extend(600_000_000u64.to_be_bytes());
+        chpl.push(5);
+        chpl.extend(b"Final");
+        let ilst = caja(b"ilst", &[
+            item(b"\xa9cmt", 1, b"Grabado en la playa"),
+            item(b"\xa9xyz", 1, b"-0.2201+078.5123/"),
+            item(b"\xa9mak", 1, b"Apple"),
+            item(b"\xa9mod", 1, b"iPhone 15"),
+        ].concat());
+        let udta = caja(b"udta", &[completa(b"meta", &[caja(b"hdlr", &[0u8; 25]), ilst].concat()), caja(b"chpl", &chpl)].concat());
+        let ftyp = caja(b"ftyp", b"isom\0\0\0\0isom");
+        let moov = caja(b"moov", &[udta, video, audio].concat());
+        let m = leer(&mut Cursor::new([ftyp, moov].concat()));
+
+        assert_eq!(m.comentario.as_deref(), Some("Grabado en la playa"));
+        assert_eq!(m.ubicacion.as_deref(), Some("-0.2201+078.5123/"));
+        assert_eq!(m.camara.as_deref(), Some("Apple iPhone 15"));
+        let t = m.tecnico;
+        assert_eq!(t.codec_video.as_deref(), Some("H.264 (AVC)"));
+        assert_eq!(t.perfil.as_deref(), Some("High, nivel 4.1"));
+        assert_eq!(t.color.as_deref(), Some("BT.709 / BT.709 / BT.709 · rango completo"));
+        assert_eq!(t.fps.as_deref(), Some("29.97"));
+        assert_eq!(t.codec_audio.as_deref(), Some("AAC"));
+        assert_eq!(t.canales, Some(2));
+        assert_eq!(t.muestreo, Some(48000));
+        assert_eq!(t.bitrate_kbps, None, "sin tabla de tamaños no se calcula");
+        assert_eq!(t.capitulos, vec![(0, "Intro".to_owned()), (60_000, "Final".to_owned())]);
+    }
+
+    #[test]
+    fn el_bitrate_sale_de_los_bytes_entre_la_duracion() {
+        // mdhd v0: creación, modificación, escala 1000 y duración 2000 (= 2 s); stsz con dos muestras de 1000 bytes.
+        let mut mdhd_cuerpo = vec![0u8; 8];
+        mdhd_cuerpo.extend(1000u32.to_be_bytes());
+        mdhd_cuerpo.extend(2000u32.to_be_bytes());
+        mdhd_cuerpo.extend([0u8; 4]);
+        let stsz = caja(b"stsz", &[&[0u8; 4][..], &be32(&[0, 2, 1000, 1000])].concat());
+        let mdia = [caja(b"mdhd", &[&[0u8; 4][..], &mdhd_cuerpo].concat()),
+            caja(b"minf", &caja(b"stbl", &stsz))].concat();
+        assert_eq!(duracion_ms(&mdia), Some(2000));
+        assert_eq!(bitrate_de(&mdia), Some(8));
     }
 }

@@ -262,6 +262,28 @@ fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> convertidor::mmpt:
     if let Some(genero) = &meta.genero {
         etiquetas.push(("GENRE".to_owned(), genero.clone()));
     }
+    let otras = [("COMMENT", &meta.comentario), ("LOCATION", &meta.ubicacion), ("CAMERA", &meta.camara),
+        ("VIDEO_CODEC", &meta.tecnico.codec_video), ("PROFILE", &meta.tecnico.perfil), ("COLOR", &meta.tecnico.color),
+        ("FPS", &meta.tecnico.fps), ("AUDIO_CODEC", &meta.tecnico.codec_audio)];
+    for (clave, valor) in otras {
+        if let Some(v) = valor {
+            etiquetas.push((clave.to_owned(), v.clone()));
+        }
+    }
+    if let Some(c) = meta.tecnico.canales {
+        etiquetas.push(("CHANNELS".to_owned(), c.to_string()));
+    }
+    if let Some(hz) = meta.tecnico.muestreo {
+        etiquetas.push(("SAMPLE_RATE".to_owned(), hz.to_string()));
+    }
+    if let Some(k) = meta.tecnico.bitrate_kbps {
+        etiquetas.push(("AUDIO_BITRATE".to_owned(), format!("{k} kbps")));
+    }
+    if !meta.tecnico.capitulos.is_empty() {
+        let lineas: Vec<String> = meta.tecnico.capitulos.iter()
+            .map(|(ms, t)| format!("{:02}:{:02}:{:02} {t}", ms / 3_600_000, ms / 60_000 % 60, ms / 1000 % 60)).collect();
+        etiquetas.push(("CHAPTERS".to_owned(), lineas.join("\n")));
+    }
     let letras = (!meta.subtitulos.is_empty()).then(|| Lyrics {
         lang: idioma_bytes(meta.idioma_subtitulos.as_deref().unwrap_or(mp4meta::IDIOMA_NINGUNO)),
         lines: meta.subtitulos.iter().map(|l| Line { start_ms: l.start_ms, text: l.text.clone(), words: Vec::new() }).collect(),
@@ -355,6 +377,31 @@ mod tests {
         assert_eq!(letras.lines.len(), 2);
         assert_eq!(letras.lines[1].start_ms, 2000);
         assert_eq!(f.portada.expect("portada").data, vec![1, 2]);
+    }
+
+    #[test]
+    fn ficha_lleva_los_datos_tecnicos_y_los_capitulos() {
+        let meta = Metadatos {
+            camara: Some("Apple iPhone 15".into()),
+            tecnico: crate::mp4meta::Tecnico {
+                codec_video: Some("H.264 (AVC)".into()),
+                fps: Some("29.97".into()),
+                canales: Some(2),
+                muestreo: Some(48000),
+                capitulos: vec![(0, "Intro".into()), (3_723_500, "Final".into())],
+                ..Default::default()
+            },
+            ..Default::default()
+        };
+        let f = super::ficha_de("archivo", "origen".into(), meta);
+        let valor = |clave: &str| f.etiquetas.iter().find(|(k, _)| k == clave).map(|(_, v)| v.clone());
+        assert_eq!(valor("CAMERA").as_deref(), Some("Apple iPhone 15"));
+        assert_eq!(valor("VIDEO_CODEC").as_deref(), Some("H.264 (AVC)"));
+        assert_eq!(valor("FPS").as_deref(), Some("29.97"));
+        assert_eq!(valor("CHANNELS").as_deref(), Some("2"));
+        assert_eq!(valor("SAMPLE_RATE").as_deref(), Some("48000"));
+        assert_eq!(valor("CHAPTERS").as_deref(), Some("00:00:00 Intro\n01:02:03 Final"));
+        assert_eq!(valor("COLOR"), None, "lo que no se conoce no genera etiqueta");
     }
 
     #[test]

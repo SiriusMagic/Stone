@@ -223,6 +223,7 @@ class VideoMetadataEditor(private val context: Context) {
     private fun readNative(value: String): NativeFields {
         val info = Mmpt2Songs(context).info(value.toUri()) ?: return NativeFields()
         return NativeFields(read = true, title = info.title, author = info.artist, album = info.album,
-            genre = info.genre, date = info.date.ifBlank { if (info.year > 0) info.year.toString() else "" })
+            genre = info.genre, date = info.date.ifBlank { if (info.year > 0) info.year.toString() else "" },
+            description = info.tags["COMMENT"].orEmpty())
     }
 }

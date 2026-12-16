@@ -22,8 +22,8 @@ class LauncherIconTest {
         Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setPackage(context.packageName), 0)
         .map { it.activityInfo.name.substringAfterLast('.') }
 
-    @Test fun freshInstallShowsOnlyTheOtter() {
-        assertEquals(listOf("HomeFox"), launcherEntries())
+    @Test fun freshInstallShowsOnlyTheDefaultMascot() {
+        assertEquals(listOf(LauncherIcon.DEFAULT.alias), launcherEntries())
     }
 
     @Test fun choosingAMascotKeepsOneEntry() {
@@ -39,6 +39,15 @@ class LauncherIconTest {
                 PackageManager.COMPONENT_ENABLED_STATE_DISABLED, PackageManager.DONT_KILL_APP)
         }
         LauncherIcon.load(context)
-        assertEquals(listOf("HomeFox"), launcherEntries())
+        assertEquals(listOf(LauncherIcon.DEFAULT.alias), launcherEntries())
+    }
+
+    /** The manifest must enable exactly the default alias: a change of mascot is one constant plus its manifest flag. */
+    @Test fun manifestEnablesOnlyTheDefaultMascot() {
+        val enabledInManifest = LauncherIcon.entries.filter {
+            context.packageManager.getActivityInfo(ComponentName(context, "com.zirakusa.stone.nativeapp.${it.alias}"),
+                PackageManager.MATCH_DISABLED_COMPONENTS).enabled
+        }
+        assertEquals(listOf(LauncherIcon.DEFAULT), enabledInManifest)
     }
 }

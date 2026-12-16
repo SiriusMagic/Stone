@@ -24,7 +24,9 @@ class Mmpt2Songs(context: Context) {
 
     /** Lo que Rust dice de un `.mmpt2`, sin reproducirlo. [lyrics]: (inicio en ms, texto); todo a 0 = sin tiempos. */
     data class Info(val title: String, val artist: String, val album: String, val durationMs: Long,
-        val genre: String = "", val language: String = "", val date: String = "", val year: Int = 0, val lyrics: List<Pair<Long, String>> = emptyList(),
+        val genre: String = "", val language: String = "", val date: String = "", val year: Int = 0,
+        /** Etiquetas técnicas y de origen del archivo (códec, fps, canales, cámara, capítulos…), tal como las escribió Rust. */
+        val tags: Map<String, String> = emptyMap(), val lyrics: List<Pair<Long, String>> = emptyList(),
         val hasCover: Boolean = false, val sourceRead: Boolean = false) {
         /** Letra para la pantalla de letras: siempre el texto; con tiempos, también las líneas sincronizadas. */
         val plainLyrics: List<String> get() = lyrics.map { it.second }
@@ -172,6 +174,7 @@ class Mmpt2Songs(context: Context) {
                 json.optLong("durationMs"), genre = tags?.optString("GENRE").orEmpty(),
                 language = tags?.optString("LANGUAGE").orEmpty(), date = tags?.optString("DATE").orEmpty(),
                 year = json.optInt("year"),
+                tags = tags?.keys()?.asSequence()?.associateWith { tags.optString(it) }.orEmpty(),
                 lyrics = lyrics, hasCover = json.optBoolean("hasCover"), sourceRead = json.optBoolean("sourceRead"))
         }
     }
