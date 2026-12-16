@@ -472,6 +472,8 @@
     <string name="custom_font_style">Şriftiň stili</string>
     <string name="custom_font_roman">Adaty</string>
     <string name="custom_font_italic">Kursiw</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone-y açmak üçin basyň</string>
     <string name="widget_description">Sazyňyzy baş ekrandan dolandyryň</string>
     <string name="recommendations_title">Size maslahatlar</string>

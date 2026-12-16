@@ -472,6 +472,8 @@
     <string name="custom_font_style">फॉन्ट शैली</string>
     <string name="custom_font_roman">सामान्य</string>
     <string name="custom_font_italic">तिरपा</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone उघडण्यासाठी टॅप करा</string>
     <string name="widget_description">मुख्य स्क्रीनवरून तुमचे संगीत नियंत्रित करा</string>
     <string name="recommendations_title">तुमच्यासाठी शिफारसी</string>

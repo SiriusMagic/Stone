@@ -472,6 +472,8 @@
     <string name="custom_font_style">Letterstyl</string>
     <string name="custom_font_roman">Normaal</string>
     <string name="custom_font_italic">Kursief</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tik om Stone oop te maak</string>
     <string name="widget_description">Beheer jou musiek vanaf die tuisskerm</string>
     <string name="recommendations_title">Aanbeveel vir jou</string>

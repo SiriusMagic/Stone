@@ -472,6 +472,8 @@
     <string name="custom_font_style">Kiểu chữ</string>
     <string name="custom_font_roman">Thường</string>
     <string name="custom_font_italic">Nghiêng</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Nhấn để mở Stone</string>
     <string name="widget_description">Điều khiển nhạc từ màn hình chính</string>
     <string name="recommendations_title">Gợi ý cho bạn</string>

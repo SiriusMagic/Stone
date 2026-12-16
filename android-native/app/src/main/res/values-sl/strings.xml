@@ -472,6 +472,8 @@
     <string name="custom_font_style">Slog pisave</string>
     <string name="custom_font_roman">Navadno</string>
     <string name="custom_font_italic">Ležeče</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tapnite, da odprete Stone</string>
     <string name="widget_description">Upravljajte glasbo z začetnega zaslona</string>
     <string name="recommendations_title">Priporočeno za vas</string>

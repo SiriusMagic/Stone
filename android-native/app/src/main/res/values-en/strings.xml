@@ -375,6 +375,8 @@
     <string name="custom_font_style">Letter style</string>
     <string name="custom_font_roman">Roman</string>
     <string name="custom_font_italic">Italic</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tap to open Stone</string>
     <string name="widget_description">Control music from the home screen</string>
     <string name="recommendations_title">Recommended for you</string>

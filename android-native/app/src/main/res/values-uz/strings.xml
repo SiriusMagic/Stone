@@ -472,6 +472,8 @@
     <string name="custom_font_style">Shrift uslubi</string>
     <string name="custom_font_roman">Oddiy</string>
     <string name="custom_font_italic">Kursiv</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone\'ni ochish uchun bosing</string>
     <string name="widget_description">Musiqangizni bosh ekrandan boshqaring</string>
     <string name="recommendations_title">Siz uchun tavsiyalar</string>

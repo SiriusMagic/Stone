@@ -472,6 +472,8 @@
     <string name="custom_font_style">Στυλ γραμματοσειράς</string>
     <string name="custom_font_roman">Κανονικά</string>
     <string name="custom_font_italic">Πλάγια</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Πατήστε για άνοιγμα του Stone</string>
     <string name="widget_description">Ελέγξτε τη μουσική από την αρχική οθόνη</string>
     <string name="recommendations_title">Προτάσεις για εσάς</string>

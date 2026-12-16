@@ -91,19 +91,24 @@ enum class StoneThemeSpec(val key: String, val background: Color, val surface: C
             surfaceContainerHigh = spec.surface, outline = spec.border, outlineVariant = spec.border,
             onBackground = StonePalette.Text, onSurface = StonePalette.Text,
             onSurfaceVariant = Color(0xFFA0A0A5), error = Color(0xFFFF4C4C),
-        ), typography = stoneTypography(StoneLook.fontStyle == "italic"), content = content)
+        ), typography = stoneTypography(StoneLook.fontStyle), content = content)
     }
 }
 
-/** Material type scale; "Cursiva" slants every style (Text inherits it unless it sets its own). */
-private fun stoneTypography(italic: Boolean): androidx.compose.material3.Typography {
+/** Material type scale; the letter style changes every style: "italic" slants it, "serif" and "mono" change the family. */
+private fun stoneTypography(style: String): androidx.compose.material3.Typography {
     val base = androidx.compose.material3.Typography()
-    if (!italic) return base
-    fun androidx.compose.ui.text.TextStyle.slanted() = copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic)
-    return base.copy(displayLarge = base.displayLarge.slanted(), displayMedium = base.displayMedium.slanted(),
-        displaySmall = base.displaySmall.slanted(), headlineLarge = base.headlineLarge.slanted(),
-        headlineMedium = base.headlineMedium.slanted(), headlineSmall = base.headlineSmall.slanted(),
-        titleLarge = base.titleLarge.slanted(), titleMedium = base.titleMedium.slanted(), titleSmall = base.titleSmall.slanted(),
-        bodyLarge = base.bodyLarge.slanted(), bodyMedium = base.bodyMedium.slanted(), bodySmall = base.bodySmall.slanted(),
-        labelLarge = base.labelLarge.slanted(), labelMedium = base.labelMedium.slanted(), labelSmall = base.labelSmall.slanted())
+    val family = when (style) { "serif" -> androidx.compose.ui.text.font.FontFamily.Serif
+        "mono" -> androidx.compose.ui.text.font.FontFamily.Monospace; else -> null }
+    val italic = style == "italic"
+    if (family == null && !italic) return base
+    fun androidx.compose.ui.text.TextStyle.restyled() = copy(
+        fontFamily = family ?: fontFamily,
+        fontStyle = if (italic) androidx.compose.ui.text.font.FontStyle.Italic else fontStyle)
+    return base.copy(displayLarge = base.displayLarge.restyled(), displayMedium = base.displayMedium.restyled(),
+        displaySmall = base.displaySmall.restyled(), headlineLarge = base.headlineLarge.restyled(),
+        headlineMedium = base.headlineMedium.restyled(), headlineSmall = base.headlineSmall.restyled(),
+        titleLarge = base.titleLarge.restyled(), titleMedium = base.titleMedium.restyled(), titleSmall = base.titleSmall.restyled(),
+        bodyLarge = base.bodyLarge.restyled(), bodyMedium = base.bodyMedium.restyled(), bodySmall = base.bodySmall.restyled(),
+        labelLarge = base.labelLarge.restyled(), labelMedium = base.labelMedium.restyled(), labelSmall = base.labelSmall.restyled())
 }

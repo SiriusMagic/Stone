@@ -472,6 +472,8 @@
     <string name="custom_font_style">Стил на шрифта</string>
     <string name="custom_font_roman">Нормален</string>
     <string name="custom_font_italic">Курсив</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Докоснете, за да отворите Stone</string>
     <string name="widget_description">Управлявайте музиката от началния екран</string>
     <string name="recommendations_title">Препоръчано за вас</string>

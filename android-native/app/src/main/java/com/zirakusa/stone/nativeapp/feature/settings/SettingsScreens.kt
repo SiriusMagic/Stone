@@ -118,10 +118,6 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                         SettingsMenuItem(Icons.Default.Timer, stringResource(R.string.sleep_timer), "",
                             "audio reproducción temporizador dormir", { onPage("sleep") })
                     )),
-                    SettingsMenuSection(R.string.settings_section_video, listOf(
-                        SettingsMenuItem(Icons.Default.Movie, stringResource(R.string.video_settings), "",
-                            "vídeo video inmersivo pantalla horizontal encuadre escala controles iconos", { onPage("video") })
-                    )),
                     SettingsMenuSection(R.string.settings_section_notifications, listOf(
                         SettingsMenuItem(Icons.Default.Notifications, stringResource(R.string.settings_section_notifications), "",
                             "notificaciones avisos archivos nuevos canciones vídeos hora horario resumen recordatorio", { onPage("notifications") })
@@ -139,9 +135,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                         SettingsMenuItem(Icons.Default.Hub, stringResource(R.string.hub_ipc_title),
                             stringResource(if (HubIpc.enabled) R.string.hub_ipc_status_on else R.string.hub_ipc_status_off),
                             "sistema mcp ipc arka gateway hub agente ia inteligencia artificial automatización conexión",
-                            { onPage("hub-ipc") }),
-                        SettingsMenuItem(Icons.Default.Memory, stringResource(R.string.system_diagnostics), "",
-                            "sistema diagnóstico avanzado cpu ram memoria batería temperatura", { onPage("system-diagnostics") })
+                            { onPage("hub-ipc") })
                     )),
                     SettingsMenuSection(R.string.settings_section_about, listOf(
                         SettingsMenuItem(Icons.Default.ThumbUp, stringResource(R.string.feedback_title), "",
@@ -194,20 +188,12 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                             fontWeight = FontWeight.Black, modifier = Modifier.padding(top = 18.dp, bottom = 6.dp))
                         AudioOutputDetail()
                     }
-                    // Framing and the icon row live together in one Vídeo section.
-                    "video", "video-controls" -> {
-                        VideoSettingsDetail(videoScale, onVideoScaleChange)
-                        Text(stringResource(R.string.video_controls), color = StonePalette.Yellow,
-                            fontWeight = FontWeight.Black, modifier = Modifier.padding(top = 22.dp, bottom = 6.dp))
-                        VideoControlSettingsDetail(store, onVideoControlChange)
-                    }
                     "audio-mode" -> AudioModeDetail(playback)
                     "hardware-acceleration" -> HardwareAccelerationDetail(playback)
                     "feedback" -> FeedbackDetail(shakeToReport, onShakeToReportChange)
                     "about" -> AboutDetail { onPage(it) }
                     "privacy", "terms", "licenses" -> LegalDocument(shown)
                     "sleep" -> SleepDetail(playback, onClose = { onPage(null) })
-                    "system-diagnostics", "audio-diagnostics" -> SystemDiagnosticsDetail(playback)
                 }
             }
         }
@@ -239,13 +225,12 @@ private val legalPages = setOf("privacy", "terms", "licenses")
     "audio-levels" -> R.string.audio_levels_title
     "hub-ipc" -> R.string.hub_ipc_title
     "playback" -> R.string.settings_playback; "audio-mode" -> R.string.audio_mode
-    "video", "video-controls" -> R.string.video_settings
     "hardware-acceleration" -> R.string.hardware_acceleration
     "feedback" -> R.string.feedback_title; "about" -> R.string.about_stone
     "privacy" -> R.string.privacy_policy; "terms" -> R.string.terms_service
     "licenses" -> R.string.open_source_licenses
     "sleep" -> R.string.sleep_timer
-    "system-diagnostics", "audio-diagnostics" -> R.string.system_diagnostics; else -> R.string.settings
+    else -> R.string.settings
 })
 
 @Composable internal fun SettingsRow(icon: androidx.compose.ui.graphics.vector.ImageVector, label: Int,

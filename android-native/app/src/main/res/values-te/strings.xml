@@ -472,6 +472,8 @@
     <string name="custom_font_style">ఫాంట్ శైలి</string>
     <string name="custom_font_roman">సాధారణం</string>
     <string name="custom_font_italic">ఇటాలిక్</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone తెరవడానికి నొక్కండి</string>
     <string name="widget_description">హోమ్ స్క్రీన్ నుండి మీ సంగీతాన్ని నియంత్రించండి</string>
     <string name="recommendations_title">మీ కోసం సిఫార్సులు</string>

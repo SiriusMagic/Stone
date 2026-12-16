@@ -472,6 +472,8 @@
     <string name="custom_font_style">סגנון הגופן</string>
     <string name="custom_font_roman">רגיל</string>
     <string name="custom_font_italic">נטוי</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">הקישו כדי לפתוח את Stone</string>
     <string name="widget_description">שליטה במוזיקה ממסך הבית</string>
     <string name="recommendations_title">המלצות בשבילכם</string>

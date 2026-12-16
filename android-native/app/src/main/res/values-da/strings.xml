@@ -472,6 +472,8 @@
     <string name="custom_font_style">Skrifttype</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Kursiv</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tryk for at åbne Stone</string>
     <string name="widget_description">Styr musikken fra startskærmen</string>
     <string name="recommendations_title">Anbefalet til dig</string>

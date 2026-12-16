@@ -472,6 +472,8 @@
     <string name="custom_font_style">ຮູບແບບຕົວອັກສອນ</string>
     <string name="custom_font_roman">ປົກກະຕິ</string>
     <string name="custom_font_italic">ຕົວອຽງ</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">ແຕະເພື່ອເປີດ Stone</string>
     <string name="widget_description">ຄວບຄຸມເພງຂອງທ່ານຈາກໜ້າຈໍຫຼັກ</string>
     <string name="recommendations_title">ແນະນຳສຳລັບທ່ານ</string>

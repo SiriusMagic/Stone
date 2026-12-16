@@ -472,6 +472,8 @@
     <string name="custom_font_style">စာလုံးပုံစံ</string>
     <string name="custom_font_roman">ပုံမှန်</string>
     <string name="custom_font_italic">စာလုံးစောင်း</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone ဖွင့်ရန် နှိပ်ပါ</string>
     <string name="widget_description">ပင်မမျက်နှာပြင်မှ သင့်သီချင်းကို ထိန်းချုပ်ပါ</string>
     <string name="recommendations_title">သင့်အတွက် အကြံပြုချက်များ</string>

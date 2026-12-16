@@ -472,6 +472,8 @@
     <string name="custom_font_style">Style de police</string>
     <string name="custom_font_roman">Romain</string>
     <string name="custom_font_italic">Italique</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Touche pour ouvrir Stone</string>
     <string name="widget_description">Contrôle la musique depuis l\'écran d\'accueil</string>
     <string name="recommendations_title">Recommandé pour toi</string>

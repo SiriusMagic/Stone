@@ -472,6 +472,8 @@
     <string name="custom_font_style">فونٹ انداز</string>
     <string name="custom_font_roman">عام</string>
     <string name="custom_font_italic">ٹیڑھا</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone کھولن لئی ٹیپ کرو</string>
     <string name="widget_description">مکھ سکرین توں اپنی موسیقی چلاؤ</string>
     <string name="recommendations_title">تہاڈے لئی سفارشاں</string>

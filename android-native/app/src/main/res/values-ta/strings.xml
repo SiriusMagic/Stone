@@ -472,6 +472,8 @@
     <string name="custom_font_style">எழுத்துரு பாணி</string>
     <string name="custom_font_roman">இயல்பு</string>
     <string name="custom_font_italic">சாய்வு</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone ஐத் திறக்கத் தட்டவும்</string>
     <string name="widget_description">முகப்புத் திரையிலிருந்து உங்கள் இசையைக் கட்டுப்படுத்துங்கள்</string>
     <string name="recommendations_title">உங்களுக்கான பரிந்துரைகள்</string>

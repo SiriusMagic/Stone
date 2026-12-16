@@ -26,7 +26,6 @@ import com.zirakusa.stone.nativeapp.playback.audio.AudioGenreAnalyzer
 import com.zirakusa.stone.nativeapp.playback.audio.GenreEqualizer
 import com.zirakusa.stone.nativeapp.playback.audio.PlaybackEqualizer
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnostics
-import com.zirakusa.stone.nativeapp.playback.diagnostics.PerformanceDiagnostics
 
 data class QueueEntry(val id: String, val title: String, val artist: String, val uri: String? = null, val album: String = "")
 /**
@@ -163,7 +162,6 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             AudioDiagnostics.log(getApplication(), "Player.onIsPlayingChanged($isPlaying)", state = diagnosticState(controller))
         }
         override fun onPlayerError(message: String) {
-            PerformanceDiagnostics.recordPlaybackError()
             AudioDiagnostics.log(getApplication(), "Player.onPlayerError($message)",
                 state = diagnosticState(controller), includeSystemEffects = true)
         }

@@ -472,6 +472,8 @@
     <string name="custom_font_style">Gaya fon</string>
     <string name="custom_font_roman">Biasa</string>
     <string name="custom_font_italic">Condong</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Ketik untuk membuka Stone</string>
     <string name="widget_description">Kawal muzik anda dari skrin utama</string>
     <string name="recommendations_title">Cadangan untuk anda</string>

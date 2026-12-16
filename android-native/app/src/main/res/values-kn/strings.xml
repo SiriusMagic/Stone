@@ -472,6 +472,8 @@
     <string name="custom_font_style">ಫಾಂಟ್ ಶೈಲಿ</string>
     <string name="custom_font_roman">ಸಾಮಾನ್ಯ</string>
     <string name="custom_font_italic">ಓರೆ</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone ತೆರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
     <string name="widget_description">ಮುಖಪುಟ ಪರದೆಯಿಂದ ನಿಮ್ಮ ಸಂಗೀತ ನಿಯಂತ್ರಿಸಿ</string>
     <string name="recommendations_title">ನಿಮಗಾಗಿ ಶಿಫಾರಸುಗಳು</string>

@@ -472,6 +472,8 @@
     <string name="custom_font_style">ફૉન્ટ શૈલી</string>
     <string name="custom_font_roman">સામાન્ય</string>
     <string name="custom_font_italic">ત્રાંસું</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone ખોલવા ટૅપ કરો</string>
     <string name="widget_description">મુખ્ય સ્ક્રીન પરથી તમારું સંગીત નિયંત્રિત કરો</string>
     <string name="recommendations_title">તમારા માટે ભલામણો</string>

@@ -472,6 +472,8 @@
     <string name="custom_font_style">Fonttityyli</string>
     <string name="custom_font_roman">Normaali</string>
     <string name="custom_font_italic">Kursiivi</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Avaa Stone napauttamalla</string>
     <string name="widget_description">Ohjaa musiikkia aloitusnäytöltä</string>
     <string name="recommendations_title">Suositeltu sinulle</string>

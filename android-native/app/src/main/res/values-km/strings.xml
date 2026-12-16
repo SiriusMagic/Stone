@@ -472,6 +472,8 @@
     <string name="custom_font_style">រចនាបថអក្សរ</string>
     <string name="custom_font_roman">ធម្មតា</string>
     <string name="custom_font_italic">ទ្រេត</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">ចុចដើម្បីបើក Stone</string>
     <string name="widget_description">គ្រប់គ្រងតន្ត្រីរបស់អ្នកពីអេក្រង់ដើម</string>
     <string name="recommendations_title">ការណែនាំសម្រាប់អ្នក</string>

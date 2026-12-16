@@ -40,28 +40,6 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     }
 }
 
-@Composable internal fun VideoSettingsDetail(scale: VideoScale,
-    onScaleChange: (VideoScale) -> Unit) {
-    Text(stringResource(R.string.video_settings_hint), color = StonePalette.Muted,
-        modifier = Modifier.padding(bottom = 14.dp))
-    Text(stringResource(R.string.video_scale), color = StonePalette.Yellow,
-        fontWeight = FontWeight.Black, modifier = Modifier.padding(bottom = 4.dp))
-    SettingsGroup {
-        SettingsChoice(R.string.video_scale_auto, scale == VideoScale.AUTO) {
-            onScaleChange(VideoScale.AUTO)
-        }
-        SettingsChoice(R.string.video_scale_fit, scale == VideoScale.FIT) {
-            onScaleChange(VideoScale.FIT)
-        }
-        SettingsChoice(R.string.video_scale_zoom, scale == VideoScale.ZOOM) {
-            onScaleChange(VideoScale.ZOOM)
-        }
-        SettingsChoice(R.string.video_scale_fill, scale == VideoScale.FILL) {
-            onScaleChange(VideoScale.FILL)
-        }
-    }
-}
-
 @Composable internal fun ImmersiveSettingsDetail(enabled: Boolean,
     onEnabledChange: (Boolean) -> Unit) {
     Text(stringResource(R.string.immersive_screen_hint), color = StonePalette.Muted,

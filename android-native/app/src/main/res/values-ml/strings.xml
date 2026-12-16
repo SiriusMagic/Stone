@@ -472,6 +472,8 @@
     <string name="custom_font_style">ഫോണ്ട് ശൈലി</string>
     <string name="custom_font_roman">സാധാരണം</string>
     <string name="custom_font_italic">ചരിഞ്ഞത്</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone തുറക്കാൻ ടാപ്പ് ചെയ്യുക</string>
     <string name="widget_description">ഹോം സ്‌ക്രീനിൽ നിന്ന് നിങ്ങളുടെ സംഗീതം നിയന്ത്രിക്കുക</string>
     <string name="recommendations_title">നിങ്ങൾക്കുള്ള ശുപാർശകൾ</string>

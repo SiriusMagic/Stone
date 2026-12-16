@@ -472,6 +472,8 @@
     <string name="custom_font_style">Fonta stils</string>
     <string name="custom_font_roman">Parasts</string>
     <string name="custom_font_italic">Slīpraksts</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Pieskarieties, lai atvērtu Stone</string>
     <string name="widget_description">Vadiet mūziku no sākuma ekrāna</string>
     <string name="recommendations_title">Ieteikts jums</string>

@@ -472,6 +472,8 @@
     <string name="custom_font_style">Styl czcionki</string>
     <string name="custom_font_roman">Zwykła</string>
     <string name="custom_font_italic">Kursywa</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Dotknij, aby otworzyć Stone</string>
     <string name="widget_description">Steruj muzyką z ekranu głównego</string>
     <string name="recommendations_title">Polecane dla Ciebie</string>

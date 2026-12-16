@@ -472,6 +472,8 @@
     <string name="custom_font_style">فونٹ کا انداز</string>
     <string name="custom_font_roman">عام</string>
     <string name="custom_font_italic">ترچھا</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone کھولنے کے لیے ٹیپ کریں</string>
     <string name="widget_description">ہوم اسکرین سے موسیقی کنٹرول کریں</string>
     <string name="recommendations_title">آپ کے لیے تجاویز</string>

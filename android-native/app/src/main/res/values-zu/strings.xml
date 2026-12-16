@@ -472,6 +472,8 @@
     <string name="custom_font_style">Isitayela sefonti</string>
     <string name="custom_font_roman">Okujwayelekile</string>
     <string name="custom_font_italic">Okutsheke</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Thepha ukuze uvule i-Stone</string>
     <string name="widget_description">Lawula umculo wakho esikrinini sasekhaya</string>
     <string name="recommendations_title">Okunconyelwe wena</string>

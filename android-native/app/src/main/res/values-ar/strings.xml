@@ -472,6 +472,8 @@
     <string name="custom_font_style">نوع الخط</string>
     <string name="custom_font_roman">عادي</string>
     <string name="custom_font_italic">مائل</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">انقر لفتح Stone</string>
     <string name="widget_description">تحكّم بالموسيقى من الشاشة الرئيسية</string>
     <string name="recommendations_title">توصيات لك</string>

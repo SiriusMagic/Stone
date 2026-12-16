@@ -472,6 +472,8 @@
     <string name="custom_font_style">Stil fonta</string>
     <string name="custom_font_roman">Normalno</string>
     <string name="custom_font_italic">Kurziv</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Dodirnite za otvaranje aplikacije Stone</string>
     <string name="widget_description">Upravljajte glazbom s početnog zaslona</string>
     <string name="recommendations_title">Preporučeno za vas</string>

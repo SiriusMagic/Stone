@@ -472,6 +472,8 @@
     <string name="custom_font_style">Stilul fontului</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Cursiv</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Atingeți pentru a deschide Stone</string>
     <string name="widget_description">Controlați muzica de pe ecranul de pornire</string>
     <string name="recommendations_title">Recomandate pentru dvs.</string>

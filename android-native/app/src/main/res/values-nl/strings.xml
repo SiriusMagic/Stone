@@ -472,6 +472,8 @@
     <string name="custom_font_style">Letterstijl</string>
     <string name="custom_font_roman">Normaal</string>
     <string name="custom_font_italic">Cursief</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tik om Stone te openen</string>
     <string name="widget_description">Bedien je muziek vanaf het startscherm</string>
     <string name="recommendations_title">Aanbevolen voor jou</string>

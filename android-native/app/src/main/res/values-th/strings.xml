@@ -472,6 +472,8 @@
     <string name="custom_font_style">รูปแบบตัวอักษร</string>
     <string name="custom_font_roman">ปกติ</string>
     <string name="custom_font_italic">ตัวเอียง</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">แตะเพื่อเปิด Stone</string>
     <string name="widget_description">ควบคุมเพลงจากหน้าจอหลัก</string>
     <string name="recommendations_title">แนะนำสำหรับคุณ</string>

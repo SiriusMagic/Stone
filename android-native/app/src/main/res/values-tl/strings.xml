@@ -472,6 +472,8 @@
     <string name="custom_font_style">Istilo ng font</string>
     <string name="custom_font_roman">Karaniwan</string>
     <string name="custom_font_italic">Italic</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">I-tap para buksan ang Stone</string>
     <string name="widget_description">Kontrolin ang musika mula sa home screen</string>
     <string name="recommendations_title">Mga rekomendasyon para sa iyo</string>

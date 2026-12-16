@@ -472,6 +472,8 @@
     <string name="custom_font_style">Stile del carattere</string>
     <string name="custom_font_roman">Tondo</string>
     <string name="custom_font_italic">Corsivo</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tocca per aprire Stone</string>
     <string name="widget_description">Controlla la musica dalla schermata Home</string>
     <string name="recommendations_title">Consigliati per te</string>

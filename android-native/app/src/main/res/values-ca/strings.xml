@@ -472,6 +472,8 @@
     <string name="custom_font_style">Estil de lletra</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Cursiva</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Toca per obrir Stone</string>
     <string name="widget_description">Controla la música des de la pantalla d\'inici</string>
     <string name="recommendations_title">Recomanades per a tu</string>

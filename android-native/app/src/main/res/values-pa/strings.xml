@@ -472,6 +472,8 @@
     <string name="custom_font_style">ਫੌਂਟ ਸ਼ੈਲੀ</string>
     <string name="custom_font_roman">ਸਧਾਰਨ</string>
     <string name="custom_font_italic">ਤਿਰਛਾ</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="widget_description">ਮੁੱਖ ਸਕ੍ਰੀਨ ਤੋਂ ਆਪਣਾ ਸੰਗੀਤ ਕੰਟਰੋਲ ਕਰੋ</string>
     <string name="recommendations_title">ਤੁਹਾਡੇ ਲਈ ਸਿਫ਼ਾਰਸ਼ਾਂ</string>

@@ -55,7 +55,7 @@ object StoneLook {
     /** Palette colours for letters and icons, used when the ink is [StoneInk.CUSTOM]. */
     var customText by mutableStateOf(Color.White)
     var customIcon by mutableStateOf(Color.White)
-    var fontScale by mutableFloatStateOf(1f)
+    var fontScale by mutableFloatStateOf(DEFAULT_FONT_SCALE)
     var iconScale by mutableFloatStateOf(1f)
     /** App-private copy of the chosen background image, or null. */
     var backgroundImage by mutableStateOf<String?>(null)
@@ -65,7 +65,7 @@ object StoneLook {
     var backgroundMode by mutableStateOf("wallpaper")
     /** Player artwork: "square", "round_spin" (turns while playing), "round" or "fullscreen". */
     var artworkShape by mutableStateOf("square")
-    /** Letter style of the whole app: "roman" (upright, the default) or "italic" (cursiva). */
+    /** Letter style of the whole app: "roman" (upright, the default), "italic", "serif" or "mono". */
     var fontStyle by mutableStateOf("roman")
     /** App-private copy of the image that replaces the penguin, or null. */
     var avatarImage by mutableStateOf<String?>(null)
@@ -93,7 +93,7 @@ object StoneLook {
         iconInk = StoneInk.from(store.look("iconInk", "white"), StoneInk.WHITE)
         customText = parseHex(store.look("customText", "")) ?: Color.White
         customIcon = parseHex(store.look("customIcon", "")) ?: Color.White
-        fontScale = store.look("fontScale", "1").toFloatOrNull()?.coerceIn(.8f, 1.4f) ?: 1f
+        fontScale = store.look("fontScale", DEFAULT_FONT_SCALE.toString()).toFloatOrNull()?.coerceIn(.8f, 1.4f) ?: DEFAULT_FONT_SCALE
         iconScale = store.look("iconScale", "1").toFloatOrNull()?.coerceIn(.8f, 1.5f) ?: 1f
         backgroundImage = store.look("backgroundImage", "").ifBlank { null }
         backgroundOpacity = store.look("backgroundOpacity", "").toFloatOrNull()?.coerceIn(.1f, .9f) ?: DEFAULT_OPACITY
@@ -128,13 +128,15 @@ object StoneLook {
     fun resetDefaults() {
         accent = StoneAccent.GOLD; customAccent = Color(0xFFC5A65C); textInk = StoneInk.WHITE; iconInk = StoneInk.WHITE
         customText = Color.White; customIcon = Color.White
-        fontScale = 1f; iconScale = 1f; backgroundImage = null; avatarImage = null; appTitle = ""
+        fontScale = DEFAULT_FONT_SCALE; iconScale = 1f; backgroundImage = null; avatarImage = null; appTitle = ""
         backgroundOpacity = DEFAULT_OPACITY; backgroundMode = "wallpaper"; artworkShape = "square"; fontStyle = "roman"
         persist()
     }
 
     const val DEFAULT_OPACITY = .38f
-    val FONT_STYLES = listOf("roman", "italic")
+    val FONT_STYLES = listOf("roman", "italic", "serif", "mono")
+    /** Text 2 % larger than the system size by default. */
+    const val DEFAULT_FONT_SCALE = 1.02f
     val ARTWORK_SHAPES = listOf("round_spin", "square", "round", "fullscreen")
 
     /** "#RRGGBB" for a colour (alpha is always opaque). */

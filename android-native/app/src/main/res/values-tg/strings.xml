@@ -472,6 +472,8 @@
     <string name="custom_font_style">Услуби ҳуруф</string>
     <string name="custom_font_roman">Муқаррарӣ</string>
     <string name="custom_font_italic">Курсив</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Барои кушодани Stone ламс кунед</string>
     <string name="widget_description">Мусиқии худро аз экрани асосӣ идора кунед</string>
     <string name="recommendations_title">Тавсияҳо барои шумо</string>

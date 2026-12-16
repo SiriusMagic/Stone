@@ -472,6 +472,8 @@
     <string name="custom_font_style">سبک قلم</string>
     <string name="custom_font_roman">معمولی</string>
     <string name="custom_font_italic">ایتالیک</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">برای باز کردن Stone ضربه بزنید</string>
     <string name="widget_description">موسیقی را از صفحهٔ اصلی کنترل کنید</string>
     <string name="recommendations_title">پیشنهادهایی برای شما</string>

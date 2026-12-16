@@ -472,6 +472,8 @@
     <string name="custom_font_style">Estilo da letra</string>
     <string name="custom_font_roman">Romana</string>
     <string name="custom_font_italic">Itálico</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Toque para abrir o Stone</string>
     <string name="widget_description">Controle a música pela tela inicial</string>
     <string name="recommendations_title">Recomendações para você</string>

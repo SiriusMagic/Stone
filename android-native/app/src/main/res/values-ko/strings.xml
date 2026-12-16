@@ -472,6 +472,8 @@
     <string name="custom_font_style">글꼴 스타일</string>
     <string name="custom_font_roman">보통</string>
     <string name="custom_font_italic">기울임꼴</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">눌러서 Stone 열기</string>
     <string name="widget_description">홈 화면에서 음악을 조작하세요</string>
     <string name="recommendations_title">추천 음악</string>

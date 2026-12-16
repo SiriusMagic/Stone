@@ -472,6 +472,8 @@
     <string name="custom_font_style">Yazı stili</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">İtalik</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone\'u açmak için dokunun</string>
     <string name="widget_description">Müziğinizi ana ekrandan kontrol edin</string>
     <string name="recommendations_title">Size önerilenler</string>

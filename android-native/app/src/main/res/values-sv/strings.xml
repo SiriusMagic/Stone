@@ -472,6 +472,8 @@
     <string name="custom_font_style">Typsnittsstil</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Kursiv</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Tryck för att öppna Stone</string>
     <string name="widget_description">Styr musiken från startskärmen</string>
     <string name="recommendations_title">Rekommenderat för dig</string>

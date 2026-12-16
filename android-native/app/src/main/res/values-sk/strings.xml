@@ -472,6 +472,8 @@
     <string name="custom_font_style">Štýl písma</string>
     <string name="custom_font_roman">Normálne</string>
     <string name="custom_font_italic">Kurzíva</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Klepnutím otvoríte Stone</string>
     <string name="widget_description">Ovládajte hudbu z plochy</string>
     <string name="recommendations_title">Odporúčané pre vás</string>

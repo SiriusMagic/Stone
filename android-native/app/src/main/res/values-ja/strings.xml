@@ -472,6 +472,8 @@
     <string name="custom_font_style">文字のスタイル</string>
     <string name="custom_font_roman">標準</string>
     <string name="custom_font_italic">斜体</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">タップして Stone を開く</string>
     <string name="widget_description">ホーム画面から音楽を操作</string>
     <string name="recommendations_title">あなたへのおすすめ</string>

@@ -472,6 +472,8 @@
     <string name="custom_font_style">字体样式</string>
     <string name="custom_font_roman">常规</string>
     <string name="custom_font_italic">斜体</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">点按打开 Stone</string>
     <string name="widget_description">在主屏幕上控制你的音乐</string>
     <string name="recommendations_title">为你推荐</string>

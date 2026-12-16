@@ -472,6 +472,8 @@
     <string name="custom_font_style">Fondi stiil</string>
     <string name="custom_font_roman">Tavaline</string>
     <string name="custom_font_italic">Kaldkiri</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Puudutage Stone\'i avamiseks</string>
     <string name="widget_description">Juhtige muusikat avakuvalt</string>
     <string name="recommendations_title">Teile soovitatud</string>

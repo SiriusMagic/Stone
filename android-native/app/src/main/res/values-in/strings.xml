@@ -472,6 +472,8 @@
     <string name="custom_font_style">Gaya huruf</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Miring</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Ketuk untuk membuka Stone</string>
     <string name="widget_description">Kendalikan musik dari layar utama</string>
     <string name="recommendations_title">Rekomendasi untuk Anda</string>

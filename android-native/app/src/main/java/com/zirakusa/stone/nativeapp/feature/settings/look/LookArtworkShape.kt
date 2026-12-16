@@ -7,6 +7,7 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -51,13 +52,21 @@ private val shapeChoices = listOf(
 
 /** "Tipo de letra" in Personalizado: Romana (upright, default) or Cursiva; each option shows its own style. */
 @Composable internal fun LookFontStyle(persist: () -> Unit) {
-    val options = listOf("roman" to R.string.custom_font_roman, "italic" to R.string.custom_font_italic)
-    SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
-        options.forEachIndexed { index, (key, label) ->
-            SegmentedButton(StoneLook.fontStyle == key, { StoneLook.fontStyle = key; persist() },
-                SegmentedButtonDefaults.itemShape(index, options.size)) {
-                Text(stringResource(label), fontStyle = if (key == "italic") FontStyle.Italic else FontStyle.Normal)
+    val options = listOf("roman" to R.string.custom_font_roman, "italic" to R.string.custom_font_italic,
+        "serif" to R.string.custom_font_serif, "mono" to R.string.custom_font_mono)
+    // Two rows of two, so every label stays readable at the largest text size.
+    Column(Modifier.fillMaxWidth()) {
+        options.chunked(2).forEachIndexed { row, pair ->
+            SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+                pair.forEachIndexed { column, (key, label) ->
+                    SegmentedButton(StoneLook.fontStyle == key, { StoneLook.fontStyle = key; persist() },
+                        SegmentedButtonDefaults.itemShape(column, pair.size)) {
+                        Text(stringResource(label), fontStyle = if (key == "italic") FontStyle.Italic else FontStyle.Normal,
+                            fontFamily = when (key) { "serif" -> FontFamily.Serif; "mono" -> FontFamily.Monospace; else -> null })
+                    }
+                }
             }
+            if (row == 0) Spacer(Modifier.height(6.dp))
         }
     }
 }

@@ -472,6 +472,8 @@
     <string name="custom_font_style">Şrift üslubu</string>
     <string name="custom_font_roman">Normal</string>
     <string name="custom_font_italic">Kursiv</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Stone-u açmaq üçün toxunun</string>
     <string name="widget_description">Musiqinizi əsas ekrandan idarə edin</string>
     <string name="recommendations_title">Sizin üçün tövsiyə olunur</string>

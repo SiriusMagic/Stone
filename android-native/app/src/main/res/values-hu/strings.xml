@@ -472,6 +472,8 @@
     <string name="custom_font_style">Betűstílus</string>
     <string name="custom_font_roman">Normál</string>
     <string name="custom_font_italic">Dőlt</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Koppintson a Stone megnyitásához</string>
     <string name="widget_description">Irányítsa a zenét a kezdőképernyőről</string>
     <string name="recommendations_title">Ajánlott Önnek</string>

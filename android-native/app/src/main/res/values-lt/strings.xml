@@ -472,6 +472,8 @@
     <string name="custom_font_style">Šrifto stilius</string>
     <string name="custom_font_roman">Įprastas</string>
     <string name="custom_font_italic">Kursyvas</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Palieskite, kad atidarytumėte Stone</string>
     <string name="widget_description">Valdykite muziką iš pagrindinio ekrano</string>
     <string name="recommendations_title">Rekomenduojama jums</string>

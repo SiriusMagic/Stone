@@ -472,6 +472,8 @@
     <string name="custom_font_style">Mtindo wa fonti</string>
     <string name="custom_font_roman">Kawaida</string>
     <string name="custom_font_italic">Italiki</string>
+    <string name="custom_font_serif">Serif</string>
+    <string name="custom_font_mono">Monospace</string>
     <string name="widget_idle">Gusa ili kufungua Stone</string>
     <string name="widget_description">Dhibiti muziki wako kutoka skrini ya kwanza</string>
     <string name="recommendations_title">Zinazopendekezwa kwako</string>

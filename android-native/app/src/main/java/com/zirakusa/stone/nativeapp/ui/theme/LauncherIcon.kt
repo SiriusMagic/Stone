@@ -25,13 +25,13 @@ enum class LauncherIcon(val key: String, val alias: String, val drawable: Int, v
 
     companion object {
         /** The mascot currently in use, read from the package manager at start-up. */
-        var current by mutableStateOf(PENGUIN)
+        var current by mutableStateOf(OTTER)
             private set
 
-        fun from(key: String) = entries.firstOrNull { it.key == key } ?: PENGUIN
+        fun from(key: String) = entries.firstOrNull { it.key == key } ?: OTTER
 
         /** The enabled mascot without changing anything (for the widget, which may run without the UI). */
-        fun enabled(context: Context): LauncherIcon = entries.firstOrNull { it.isEnabled(context) } ?: PENGUIN
+        fun enabled(context: Context): LauncherIcon = entries.firstOrNull { it.isEnabled(context) } ?: OTTER
 
         /**
          * Reads which alias is enabled. If none is (for example after updating from a build that
@@ -39,7 +39,7 @@ enum class LauncherIcon(val key: String, val alias: String, val drawable: Int, v
          */
         fun load(context: Context) {
             val enabled = entries.firstOrNull { it.isEnabled(context) }
-            if (enabled == null) apply(context, PENGUIN) else current = enabled
+            if (enabled == null) apply(context, OTTER) else current = enabled
         }
 
         /**
@@ -61,9 +61,9 @@ enum class LauncherIcon(val key: String, val alias: String, val drawable: Int, v
         private fun LauncherIcon.isEnabled(context: Context): Boolean {
             val state = runCatching { context.packageManager.getComponentEnabledSetting(component(context)) }
                 .getOrDefault(PackageManager.COMPONENT_ENABLED_STATE_DISABLED)
-            // DEFAULT means "as declared in the manifest": only the penguin alias starts enabled.
+            // DEFAULT means "as declared in the manifest": only the otter alias starts enabled.
             return state == PackageManager.COMPONENT_ENABLED_STATE_ENABLED ||
-                (state == PackageManager.COMPONENT_ENABLED_STATE_DEFAULT && this == PENGUIN)
+                (state == PackageManager.COMPONENT_ENABLED_STATE_DEFAULT && this == OTTER)
         }
 
         private fun LauncherIcon.component(context: Context) =
