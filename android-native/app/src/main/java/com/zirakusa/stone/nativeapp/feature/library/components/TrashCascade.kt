@@ -6,7 +6,11 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.compositionLocalOf
@@ -16,12 +20,9 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
@@ -30,6 +31,9 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.core.Song
+import com.zirakusa.stone.nativeapp.ui.components.ArtworkPlaceholder
+import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
+import com.zirakusa.stone.nativeapp.ui.components.StoneGlyph
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeRules as R
 
@@ -45,7 +49,7 @@ class BinAnchor {
 data class RowAnchor(val title: Rect, val titleLen: Int, val artist: Rect, val artistLen: Int, val cover: Rect)
 
 /** Una animación pendiente. */
-class CascadeRequest(val anchor: RowAnchor, val title: String, val artist: String, val songIds: List<String>,
+class CascadeRequest(val anchor: RowAnchor, val song: Song, val title: String, val artist: String, val songIds: List<String>,
     val bin: BinAnchor, val onDone: () -> Unit) {
     /** Última posición conocida de la fila: si la lista la saca de pantalla, las letras siguen desde ahí. */
     var lastKnown: RowAnchor = anchor
@@ -82,7 +86,7 @@ class TrashCascadeState {
         if (first == null || anchor == null || bin.center == null) { onDone(); return }
         val ids = chosen.map { it.id }
         ids.forEach { hidden[it] = true }
-        queue.add(CascadeRequest(anchor, first.title, first.artist, ids, bin) {
+        queue.add(CascadeRequest(anchor, first, first.title, first.artist, ids, bin) {
             ids.forEach { hidden.remove(it) }
             onDone()
         })
@@ -142,28 +146,48 @@ val LocalTrashCascade = compositionLocalOf<TrashCascadeState?> { null }
                     fontSize = g.sizeSp.sp, fontWeight = g.weight))
                 drawText(layout, topLeft = Offset(pos.x - layout.size.width / 2f, pos.y - layout.size.height / 2f))
             }
-            // La portada también está en su sitio desde el principio; cae después de la última letra.
-            val coverFrom = a.cover.center
-            val side = if (a.cover.width > 0f) a.cover.width else coverFallback
-            val ct = R.flightT(now, coverDelay)
-            val pos: Offset
-            val s: Float
-            val alpha: Float
-            if (ct < 0f) {
-                pos = coverFrom
-                s = side
-                alpha = 1f
-            } else {
-                val e = R.ease(ct.coerceAtMost(1f))
-                pos = R.quadBezier(coverFrom, R.control(coverFrom, target, unit), target, e)
-                s = side * (1f - e * .75f).coerceAtLeast(.2f)
-                alpha = (1f - ct * .6f).coerceIn(0f, 1f)
-            }
-            drawRoundRect(Color(0xFF2A2310).copy(alpha = alpha), Offset(pos.x - s / 2f, pos.y - s / 2f), Size(s, s),
-                CornerRadius(s * .2f))
-            drawRoundRect(Color(0xFFE5BE3B).copy(alpha = alpha), Offset(pos.x - s / 2f, pos.y - s / 2f), Size(s, s),
-                CornerRadius(s * .2f), style = Stroke(1.5f * unit))
         }
+        // La portada se dibuja con la carátula real (capa aparte, sin recortes): en reposo cubre exactamente su hueco.
+        CoverFlight(req, state, { elapsed.value }, coverDelay, unit, coverFallback)
+    }
+}
+
+/** La carátula real de la fila: en su sitio hasta su turno; luego vuela a la papelera encogiéndose. */
+@Composable private fun CoverFlight(req: CascadeRequest, state: TrashCascadeState, elapsedMs: () -> Float,
+    coverDelayMs: Float, unit: Float, fallbackPx: Float) {
+    val density = LocalDensity.current
+    val sidePx = req.anchor.cover.width.takeIf { it > 0f } ?: fallbackPx
+    val sideDp = with(density) { sidePx.toDp() }
+    val shape = RoundedCornerShape(percent = 20)
+    val song = req.song
+    Box(Modifier.size(sideDp).graphicsLayer {
+        // Se calcula en la fase de dibujo: cada cuadro se actualiza sin recomponer.
+        val target = req.bin.center
+        val from = (state.anchorOf(song.id) ?: req.lastKnown).cover.center
+        val ct = R.flightT(elapsedMs(), coverDelayMs)
+        var x = from.x
+        var y = from.y
+        var s = 1f
+        var a = 1f
+        if (target == null) a = 0f
+        else if (ct >= 0f) {
+            val e = R.ease(ct.coerceAtMost(1f))
+            val p = R.quadBezier(from, R.control(from, target, unit), target, e)
+            x = p.x
+            y = p.y
+            s = (1f - e * .75f).coerceAtLeast(.2f)
+            a = (1f - ct * .6f).coerceIn(0f, 1f)
+        }
+        translationX = x - sidePx / 2f
+        translationY = y - sidePx / 2f
+        scaleX = s
+        scaleY = s
+        alpha = a
+    }) {
+        val art = Modifier.fillMaxSize().clip(shape)
+        // Igual que la fila: los videos muestran su icono, las canciones su carátula.
+        if (song.isVideo) ArtworkPlaceholder(StoneGlyph.Video.name, art, StoneGlyph.Video)
+        else StoneArtwork(song.artworkSource, song.modifiedMs, art, seed = song.title.ifBlank { song.id })
     }
 }
 
