@@ -594,4 +594,20 @@
     <string name="sort_added">Hozzáadás sorrendje</string>
     <string name="rename">Átnevezés</string>
     <string name="playlist_remove_selected">Eltávolítás (%1$d)</string>
+    <string name="advanced_info">Advanced</string>
+    <string name="advanced_loading">Reading data…</string>
+    <string name="advanced_none">No technical data in this file.</string>
+    <string name="tech_video_codec">Video codec</string>
+    <string name="tech_profile">Profile</string>
+    <string name="tech_color">Color</string>
+    <string name="tech_fps">Frame rate</string>
+    <string name="tech_audio_codec">Audio codec</string>
+    <string name="tech_channels">Channels</string>
+    <string name="tech_sample_rate">Sample rate</string>
+    <string name="tech_audio_bitrate">Audio bitrate</string>
+    <string name="tech_chapters">Chapters</string>
+    <string name="tech_camera">Camera</string>
+    <string name="tech_location">Location</string>
+    <string name="tech_language">Language</string>
+    <string name="tech_date">Date</string>
 </resources>

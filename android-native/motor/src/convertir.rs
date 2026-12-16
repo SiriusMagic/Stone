@@ -253,6 +253,7 @@ pub mod android {
 /// que el tono sale del convertidor en un formato que el sistema sabe sonar; Stone nunca lo reproduce.
 /// La ficha del `.mmpt5`: lo que trae el MP4 (título, artista, álbum, fecha, género, portada, idioma y subtítulos).
 /// Lo que el MP4 no trae queda vacío; el título de reserva es el nombre del archivo.
+#[cfg_attr(not(target_os = "android"), allow(dead_code))]
 fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> convertidor::mmpt::Ficha {
     let idioma = meta.idioma.clone().unwrap_or_else(|| mp4meta::IDIOMA_NINGUNO.to_owned());
     let mut etiquetas = vec![("LANGUAGE".to_owned(), idioma.clone())];
@@ -301,6 +302,7 @@ fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> convertidor::mmpt:
 }
 
 /// Código de idioma de tres letras para el bloque de letras; si no es válido, «und».
+#[cfg_attr(not(target_os = "android"), allow(dead_code))]
 fn idioma_bytes(codigo: &str) -> [u8; 3] {
     let arr: Option<[u8; 3]> = codigo.as_bytes().try_into().ok();
     arr.filter(|b| b.iter().all(u8::is_ascii_lowercase)).unwrap_or(*b"und")

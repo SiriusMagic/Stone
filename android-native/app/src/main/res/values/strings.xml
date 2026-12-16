@@ -562,4 +562,20 @@
     <string name="sort_added">Orden de agregado</string>
     <string name="rename">Cambiar nombre</string>
     <string name="playlist_remove_selected">Quitar (%1$d)</string>
+    <string name="advanced_info">Avanzado</string>
+    <string name="advanced_loading">Leyendo datos…</string>
+    <string name="advanced_none">Sin datos técnicos en este archivo.</string>
+    <string name="tech_video_codec">Códec de vídeo</string>
+    <string name="tech_profile">Perfil</string>
+    <string name="tech_color">Color</string>
+    <string name="tech_fps">Cuadros por segundo</string>
+    <string name="tech_audio_codec">Códec de sonido</string>
+    <string name="tech_channels">Canales</string>
+    <string name="tech_sample_rate">Frecuencia de muestreo</string>
+    <string name="tech_audio_bitrate">Velocidad del sonido</string>
+    <string name="tech_chapters">Capítulos</string>
+    <string name="tech_camera">Cámara</string>
+    <string name="tech_location">Ubicación</string>
+    <string name="tech_language">Idioma</string>
+    <string name="tech_date">Fecha</string>
 </resources>
