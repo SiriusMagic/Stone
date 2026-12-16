@@ -86,7 +86,6 @@ delete_album	アルバムを削除
 select_all	すべて選択
 selected_count#other	%1$d 件選択中
 delete_selected_message#other	選択した %1$d 曲を削除しますか？
-video_scale	表示サイズを調整
 default_value	デフォルト
 off	オフにする
 minutes_later#other	%1$d 分後
@@ -163,18 +162,8 @@ immersive_screen	没入型画面
 immersive_screen_hint	アプリ全体でシステムバーを隠します：ホーム、ライブラリ、プレーヤー、動画、プレイリスト、設定。Android ではジェスチャーで一時的に表示できます。
 settings_language	言語
 settings_playback	再生設定
-video_settings	動画
-video_settings_hint	横向きの動画は没入モードで開き、歪まずに画面いっぱいに表示されます。表示範囲はプレーヤーの操作ボタンで変更できます。
-video_controls	動画の操作ボタン
-video_controls_hint	プレビューの下と動画プレーヤーに表示するアイコンを選んで並べ替えます。
 video_preview_empty	動画のプレビュー
 video_preview_empty_hint	動画を選んで始めましょう。Stone は最後に再生した動画をここに残します。
-move_up	上へ移動
-move_down	下へ移動
-video_scale_auto	自動（横向きは ZOOM、縦向きは FIT）
-video_scale_fit	フィット（FIT、切り取りなし）
-video_scale_zoom	全面表示（ZOOM、比率を維持）
-video_scale_fill	引き伸ばし（FILL、歪むことがあります）
 video_scale_toggle	表示範囲を変更
 settings_search_hint	設定を検索…
 settings_no_results	この検索に一致する設定はありません。
@@ -185,54 +174,7 @@ settings_section_about	ヘルプと Stone について
 playback_section_mode	モードと音質
 playback_section_behavior	動作
 audio_mode	再生モード
-system_diagnostics	高度なシステム診断
-system_diagnostics_hint	必要なときに Stone の状態、メモリ、CPU、音声、バッテリー、温度を確認します。
-diagnostics_system_status	システムの状態
-diagnostics_device	デバイス
-diagnostics_device_model	モデル
-diagnostics_api_level	API レベル
-audio_diagnostics_intro	これらの指標はこの画面を開いたときだけ読み取られます。Stone はバックグラウンドで監視を続けません。
-refresh_metrics	指標を更新
-device_ram_used	デバイスの使用中 RAM
-ram_available	空き RAM
-process_heap	Stone のメモリ
-battery_level	バッテリー
-diagnostics_running	分析中…
-start_diagnostics	診断を開始
-diagnostics_summary	概要
-device_memory	デバイスのメモリ
-diagnostics_audio	音声
-audio_ab_title	音声 A/B テスト（診断のみ）
-audio_ab_hint	A は現在の動作のままです。B は Android や Stone の音量を変えずに LoudnessEnhancer を省きます。
-audio_ab_mode_a	モード A：現在の動作
-audio_ab_mode_b	モード B：LoudnessEnhancer を省略
-audio_ab_mark_loud	ブーストをマーク
-audio_ab_mark_normal	正規化をマーク
-diagnostics_energy	電力
-diagnostics_advanced	高度な診断
-diagnostic_status	状態
-cpu_stone	Stone の CPU
-cpu_threads	アクティブなスレッド
-pss_total	PSS 合計
-pss_native	ネイティブ PSS
-pss_dalvik	マネージド PSS
-native_heap	ネイティブヒープ
-audio_route	音声ルート
-audio_errors	再生エラー
-audio_latency	レイテンシ
-battery_temperature	バッテリー温度
-charging_state	充電
-charging	充電中
-not_charging	充電していません
-thermal_status	温度の状態
-low_memory	メモリ不足
-low_memory_threshold	メモリ不足のしきい値
-session_samples	セッションのサンプル
 not_available	利用不可
-stone_consumption	Stone の消費
-stone_consumption_hint	Stone のプロセスだけの指標です。スマートフォン全体の消費ではありません。
-diagnostics_limitations	実際のレイテンシ、mAh 単位の正確な消費量、一部のデバイス特性は Android の通常の API では取得できません。実測値としては表示しません。
-export_diagnostics	JSON レポートを共有
 audio_mode_intro	音楽の聴き方を選んでください。
 audio_mode_battery	省電力
 audio_mode_balanced	バランス
@@ -293,7 +235,6 @@ notify_new_files	新しいファイルを通知
 audio_output_intro	Android が現在使っている出力を確認できます。詳細な選択はシステムと接続中のデバイスによります。
 audio_output_current	現在の出力
 audio_output_open_settings	システムのサウンド設定を開く
-restore_defaults	デフォルト設定に戻す
 playlist_cover_title	プレイリストのカバー
 playlist_cover_message	カスタムカバーを選ぶか、カバーの自動モザイクに戻します。
 choose_cover	カバーを選択
@@ -473,7 +414,6 @@ lyrics_file_saved	歌詞はファイル内にも保存されました。共有�
 lyrics_file_failed	歌詞は Stone に保存されましたが、ファイルには保存されませんでした：%1$s
 lyrics_file_unsupported	歌詞は Stone に保存されました。歌詞をファイル内に保存できるのは .mmpt2 ファイルだけです。
 settings_section_audio	音声
-settings_section_video	動画
 settings_section_notifications	通知
 personalization_title	テーマとカスタマイズ
 notify_songs	新しい曲

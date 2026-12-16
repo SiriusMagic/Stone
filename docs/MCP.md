@@ -1,7 +1,6 @@
 # Stone — herramientas MCP para agentes
 
-Las herramientas de Stone solo llegan a **Arka (Gateway Hub)**, por **IPC nativo de Android firmado** (`FAMILIA.md` §3
-del repo de Inicio). Stone no abre puertos ni tiene enlace público, relay ni tokens: un agente externo (Claude, ChatGPT…)
+Las herramientas de Stone solo llegan a **Arka (Gateway Hub)**, por **IPC nativo de Android firmado**. Stone no abre puertos ni tiene enlace público, relay ni tokens: un agente externo (Claude, ChatGPT…)
 entra por Arka, y Arka reparte cada llamada a Stone por IPC.
 
 ## Conectar

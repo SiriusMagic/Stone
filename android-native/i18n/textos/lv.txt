@@ -94,7 +94,6 @@ selected_count#other	Atlasītas %1$d
 delete_selected_message#zero	Vai dzēst %1$d atlasītās dziesmas?
 delete_selected_message#one	Vai dzēst %1$d atlasīto dziesmu?
 delete_selected_message#other	Vai dzēst %1$d atlasītās dziesmas?
-video_scale	Mērogs
 default_value	Noklusējums
 off	Izslēgt
 minutes_later#zero	Pēc %1$d minūtēm
@@ -177,18 +176,8 @@ immersive_screen	Pilnekrāna režīms
 immersive_screen_hint	Paslēpj sistēmas joslas visā lietotnē: sākums, bibliotēka, atskaņotājs, video, saraksti un iestatījumi. Android tās var īslaicīgi parādīt ar žestu.
 settings_language	Valoda
 settings_playback	Atskaņošanas iestatījumi
-video_settings	Video
-video_settings_hint	Horizontālie video tiek atvērti pilnekrānā un aizpilda to bez kropļojumiem. Apgriešanu var mainīt atskaņotāja vadīklās.
-video_controls	Video vadīklas
-video_controls_hint	Izvēlieties un sakārtojiet ikonas zem priekšskatījuma un video atskaņotājā.
 video_preview_empty	Video priekšskatījums
 video_preview_empty_hint	Sāciet, izvēloties video. Stone šeit saglabās pēdējo atskaņoto.
-move_up	Pārvietot uz augšu
-move_down	Pārvietot uz leju
-video_scale_auto	Automātiski (ZOOM horizontāli, FIT vertikāli)
-video_scale_fit	Ietilpināt (FIT, bez apgriešanas)
-video_scale_zoom	Aizpildīt (ZOOM, saglabā proporcijas)
-video_scale_fill	Izstiept (FILL, var kropļot)
 video_scale_toggle	Mainīt apgriešanu
 settings_search_hint	Meklēt iestatījumos…
 settings_no_results	Šim meklējumam nav iestatījumu.
@@ -199,54 +188,7 @@ settings_section_about	Palīdzība un par Stone
 playback_section_mode	Režīms un kvalitāte
 playback_section_behavior	Darbība
 audio_mode	Atskaņošanas režīms
-system_diagnostics	Papildu sistēmas diagnostika
-system_diagnostics_hint	Stone stāvoklis, atmiņa, CPU, audio, akumulators un temperatūra pēc pieprasījuma.
-diagnostics_system_status	Sistēmas stāvoklis
-diagnostics_device	Ierīce
-diagnostics_device_model	Modelis
-diagnostics_api_level	API līmenis
-audio_diagnostics_intro	Šie dati tiek nolasīti tikai tad, kad atverat šo ekrānu. Stone fonā neko neuzrauga.
-refresh_metrics	Atsvaidzināt datus
-device_ram_used	Izmantotā ierīces RAM
-ram_available	Pieejamā RAM
-process_heap	Stone atmiņa
-battery_level	Akumulators
-diagnostics_running	Analizē…
-start_diagnostics	Sākt diagnostiku
-diagnostics_summary	Kopsavilkums
-device_memory	Ierīces atmiņa
-diagnostics_audio	Audio
-audio_ab_title	Audio A/B tests (tikai diagnostika)
-audio_ab_hint	A saglabā pašreizējo darbību. B izlaiž LoudnessEnhancer, nemainot Android vai Stone skaļumu.
-audio_ab_mode_a	Režīms A: pašreizējā darbība
-audio_ab_mode_b	Režīms B: bez LoudnessEnhancer
-audio_ab_mark_loud	Atzīmēt pastiprinājumu
-audio_ab_mark_normal	Atzīmēt normalizāciju
-diagnostics_energy	Enerģija
-diagnostics_advanced	Papildu diagnostika
-diagnostic_status	Stāvoklis
-cpu_stone	Stone CPU
-cpu_threads	Aktīvie pavedieni
-pss_total	Kopējais PSS
-pss_native	Vietējais PSS
-pss_dalvik	Pārvaldītais PSS
-native_heap	Vietējā kaudze
-audio_route	Audio ceļš
-audio_errors	Atskaņošanas kļūdas
-audio_latency	Latentums
-battery_temperature	Akumulatora temperatūra
-charging_state	Uzlāde
-charging	Notiek uzlāde
-not_charging	Netiek uzlādēts
-thermal_status	Termiskais stāvoklis
-low_memory	Maz atmiņas
-low_memory_threshold	Zemas atmiņas slieksnis
-session_samples	Mērījumi sesijā
 not_available	Nav pieejams
-stone_consumption	Stone patēriņš
-stone_consumption_hint	Dati tikai par Stone procesu; tas nav kopējais tālruņa patēriņš.
-diagnostics_limitations	Faktiskais latentums, precīzs patēriņš mAh un dažas ierīces īpašības nav pieejamas ar parastajiem Android API. Tās netiek rādītas kā faktiski mērījumi.
-export_diagnostics	Kopīgot JSON pārskatu
 audio_mode_intro	Izvēlieties, kā vēlaties klausīties mūziku.
 audio_mode_battery	Akumulatora taupīšana
 audio_mode_balanced	Līdzsvarots
@@ -307,7 +249,6 @@ notify_new_files	Paziņojumi par jauniem failiem
 audio_output_intro	Skatiet, kuru izvadi Android pašlaik izmanto. Papildu izvēle ir atkarīga no sistēmas un pievienotajām ierīcēm.
 audio_output_current	Pašreizējā izvade
 audio_output_open_settings	Atvērt sistēmas skaņas iestatījumus
-restore_defaults	Atjaunot noklusējumu
 playlist_cover_title	Saraksta vāciņš
 playlist_cover_message	Izvēlieties savu vāciņu vai atgriezieties pie automātiskās vāciņu mozaīkas.
 choose_cover	Izvēlēties vāciņu
@@ -493,7 +434,6 @@ lyrics_file_saved	Vārdi saglabāti arī failā: tie ceļo kopā ar dziesmu, kad
 lyrics_file_failed	Vārdi saglabāti Stone, bet ne failā: %1$s
 lyrics_file_unsupported	Vārdi saglabāti Stone. Tikai .mmpt2 faili var glabāt vārdus faila iekšpusē.
 settings_section_audio	Audio
-settings_section_video	Video
 settings_section_notifications	Paziņojumi
 personalization_title	Motīvs un pielāgošana
 notify_songs	Jaunas dziesmas

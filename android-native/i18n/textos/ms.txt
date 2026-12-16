@@ -86,7 +86,6 @@ delete_album	Padam album
 select_all	Pilih semua
 selected_count#other	%1$d dipilih
 delete_selected_message#other	Padam %1$d lagu yang dipilih?
-video_scale	Laraskan skala
 default_value	Lalai
 off	Matikan
 minutes_later#other	Dalam %1$d minit
@@ -163,18 +162,8 @@ immersive_screen	Skrin imersif
 immersive_screen_hint	Menyembunyikan bar sistem di seluruh aplikasi: laman utama, pustaka, pemain, video, senarai main dan tetapan. Android boleh memaparkannya seketika dengan gerak isyarat.
 settings_language	Bahasa
 settings_playback	Tetapan main balik
-video_settings	Video
-video_settings_hint	Video mendatar dibuka dalam mod imersif dan memenuhi skrin tanpa herotan. Anda boleh menukar pembingkaian daripada kawalan pemain.
-video_controls	Kawalan video
-video_controls_hint	Pilih dan susun ikon yang muncul di bawah pratonton dan dalam pemain video.
 video_preview_empty	Pratonton video
 video_preview_empty_hint	Pilih video untuk bermula. Stone akan menyimpan video terakhir yang anda mainkan di sini.
-move_up	Alih ke atas
-move_down	Alih ke bawah
-video_scale_auto	Automatik (ZOOM semasa mendatar, FIT semasa menegak)
-video_scale_fit	Muat (FIT, tanpa dipotong)
-video_scale_zoom	Penuhkan (ZOOM, mengekalkan nisbah)
-video_scale_fill	Regang (FILL, mungkin herot)
 video_scale_toggle	Tukar pembingkaian
 settings_search_hint	Cari tetapan…
 settings_no_results	Tiada tetapan untuk carian ini.
@@ -185,54 +174,7 @@ settings_section_about	Bantuan dan tentang Stone
 playback_section_mode	Mod dan kualiti
 playback_section_behavior	Tingkah laku
 audio_mode	Mod main balik
-system_diagnostics	Diagnostik sistem lanjutan
-system_diagnostics_hint	Status Stone, memori, CPU, audio, bateri dan suhu atas permintaan.
-diagnostics_system_status	Status sistem
-diagnostics_device	Peranti
-diagnostics_device_model	Model
-diagnostics_api_level	Tahap API
-audio_diagnostics_intro	Metrik ini hanya dibaca apabila anda membuka skrin ini. Stone tidak menjalankan pemantauan di latar belakang.
-refresh_metrics	Muat semula metrik
-device_ram_used	RAM peranti digunakan
-ram_available	RAM tersedia
-process_heap	Memori Stone
-battery_level	Bateri
-diagnostics_running	Menganalisis…
-start_diagnostics	Mulakan diagnostik
-diagnostics_summary	Ringkasan
-device_memory	Memori peranti
-diagnostics_audio	Audio
-audio_ab_title	Ujian A/B audio (diagnostik sahaja)
-audio_ab_hint	A mengekalkan tingkah laku semasa. B melangkau LoudnessEnhancer tanpa menukar kelantangan Android atau Stone.
-audio_ab_mode_a	Mod A: tingkah laku semasa
-audio_ab_mode_b	Mod B: LoudnessEnhancer dilangkau
-audio_ab_mark_loud	Tandakan penguatan
-audio_ab_mark_normal	Tandakan penormalan
-diagnostics_energy	Tenaga
-diagnostics_advanced	Diagnostik lanjutan
-diagnostic_status	Status
-cpu_stone	CPU Stone
-cpu_threads	Bebenang aktif
-pss_total	Jumlah PSS
-pss_native	PSS natif
-pss_dalvik	PSS terurus
-native_heap	Timbunan natif
-audio_route	Laluan audio
-audio_errors	Ralat main balik
-audio_latency	Kependaman
-battery_temperature	Suhu bateri
-charging_state	Pengecasan
-charging	Sedang dicas
-not_charging	Tidak dicas
-thermal_status	Status terma
-low_memory	Memori rendah
-low_memory_threshold	Ambang memori rendah
-session_samples	Sampel sesi
 not_available	Tidak tersedia
-stone_consumption	Penggunaan Stone
-stone_consumption_hint	Metrik proses Stone sahaja; tidak menunjukkan jumlah penggunaan telefon.
-diagnostics_limitations	Kependaman sebenar, penggunaan tepat dalam mAh dan beberapa ciri peranti tidak tersedia melalui API biasa Android. Ia tidak dipaparkan sebagai ukuran sebenar.
-export_diagnostics	Kongsi laporan JSON
 audio_mode_intro	Pilih cara anda mahu mendengar muzik.
 audio_mode_battery	Penjimat bateri
 audio_mode_balanced	Seimbang
@@ -293,7 +235,6 @@ notify_new_files	Maklumkan fail baharu
 audio_output_intro	Lihat output yang sedang digunakan Android. Pilihan lanjutan bergantung pada sistem dan peranti yang disambungkan.
 audio_output_current	Output semasa
 audio_output_open_settings	Buka tetapan bunyi sistem
-restore_defaults	Pulihkan tetapan lalai
 playlist_cover_title	Kulit senarai main
 playlist_cover_message	Pilih kulit tersuai atau kembali ke mozek kulit automatik.
 choose_cover	Pilih kulit
@@ -473,7 +414,6 @@ lyrics_file_saved	Lirik juga disimpan dalam fail: ia ikut sekali dengan lagu apa
 lyrics_file_failed	Lirik disimpan dalam Stone, tetapi tidak dalam fail: %1$s
 lyrics_file_unsupported	Lirik disimpan dalam Stone. Hanya fail .mmpt2 menyimpan lirik di dalam fail.
 settings_section_audio	Audio
-settings_section_video	Video
 settings_section_notifications	Pemberitahuan
 personalization_title	Tema dan pemperibadian
 notify_songs	Lagu baharu

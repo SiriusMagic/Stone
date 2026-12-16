@@ -90,7 +90,6 @@ selected_count#one	%1$d ఎంచుకోబడింది
 selected_count#other	%1$d ఎంచుకోబడ్డాయి
 delete_selected_message#one	ఎంచుకున్న %1$d పాటను తొలగించాలా?
 delete_selected_message#other	ఎంచుకున్న %1$d పాటలను తొలగించాలా?
-video_scale	స్కేల్
 default_value	డిఫాల్ట్
 off	ఆఫ్
 minutes_later#one	%1$d నిమిషంలో
@@ -170,18 +169,8 @@ immersive_screen	పూర్తి స్క్రీన్
 immersive_screen_hint	యాప్ అంతటా సిస్టమ్ బార్‌లను దాచిపెడుతుంది: హోమ్, లైబ్రరీ, ప్లేయర్, వీడియో, ప్లేలిస్ట్‌లు, సెట్టింగ్‌లు. Android సంజ్ఞతో వాటిని కొద్దిసేపు చూపవచ్చు.
 settings_language	భాష
 settings_playback	ప్లేబ్యాక్ సెట్టింగ్‌లు
-video_settings	వీడియో
-video_settings_hint	అడ్డ వీడియోలు పూర్తి స్క్రీన్‌లో తెరుచుకుని, వక్రీకరణ లేకుండా దాన్ని నింపుతాయి. కత్తిరింపును ప్లేయర్ నియంత్రణల్లో మార్చవచ్చు.
-video_controls	వీడియో నియంత్రణలు
-video_controls_hint	ప్రివ్యూ, వీడియో ప్లేయర్ కింద ఉండే ఐకాన్‌లను ఎంచుకుని, క్రమం ఇవ్వండి.
 video_preview_empty	వీడియో ప్రివ్యూ
 video_preview_empty_hint	ముందుగా ఒక వీడియోను ఎంచుకోండి. చివరగా ప్లే చేసినదాన్ని Stone ఇక్కడ సేవ్ చేస్తుంది.
-move_up	పైకి జరపండి
-move_down	కిందికి జరపండి
-video_scale_auto	ఆటోమేటిక్ (అడ్డంగా ఉంటే ZOOM, నిలువుగా ఉంటే FIT)
-video_scale_fit	సరిపెట్టండి (FIT, కత్తిరించకుండా)
-video_scale_zoom	నింపండి (ZOOM, నిష్పత్తి మారదు)
-video_scale_fill	సాగదీయండి (FILL, వక్రీకరించవచ్చు)
 video_scale_toggle	కత్తిరింపు మార్చండి
 settings_search_hint	సెట్టింగ్‌లను వెతకండి…
 settings_no_results	ఈ శోధనకు సెట్టింగ్‌లు లేవు.
@@ -192,54 +181,7 @@ settings_section_about	సహాయం, Stone గురించి
 playback_section_mode	మోడ్, నాణ్యత
 playback_section_behavior	ప్రవర్తన
 audio_mode	ప్లేబ్యాక్ మోడ్
-system_diagnostics	అధునాతన సిస్టమ్ నిర్ధారణ
-system_diagnostics_hint	Stone స్థితి, మెమరీ, CPU, ఆడియో, బ్యాటరీ, ఉష్ణోగ్రత — అవసరమైనప్పుడు.
-diagnostics_system_status	సిస్టమ్ స్థితి
-diagnostics_device	పరికరం
-diagnostics_device_model	మోడల్
-diagnostics_api_level	API స్థాయి
-audio_diagnostics_intro	ఈ స్క్రీన్‌ను తెరిచినప్పుడే ఈ డేటా చదవబడుతుంది. Stone బ్యాక్‌గ్రౌండ్‌లో దేనినీ పర్యవేక్షించదు.
-refresh_metrics	డేటాను రిఫ్రెష్ చేయండి
-device_ram_used	పరికరంలో వాడిన RAM
-ram_available	అందుబాటులో ఉన్న RAM
-process_heap	Stone మెమరీ
-battery_level	బ్యాటరీ
-diagnostics_running	విశ్లేషిస్తోంది…
-start_diagnostics	నిర్ధారణ ప్రారంభించండి
-diagnostics_summary	సారాంశం
-device_memory	పరికర మెమరీ
-diagnostics_audio	ఆడియో
-audio_ab_title	ఆడియో A/B పరీక్ష (నిర్ధారణకు మాత్రమే)
-audio_ab_hint	A ప్రస్తుత ప్రవర్తనను ఉంచుతుంది. B Android లేదా Stone వాల్యూమ్ మార్చకుండా LoudnessEnhancer ను దాటవేస్తుంది.
-audio_ab_mode_a	మోడ్ A: ప్రస్తుత ప్రవర్తన
-audio_ab_mode_b	మోడ్ B: LoudnessEnhancer లేకుండా
-audio_ab_mark_loud	పెరుగుదలను గుర్తించండి
-audio_ab_mark_normal	సమానతను గుర్తించండి
-diagnostics_energy	శక్తి
-diagnostics_advanced	అధునాతన నిర్ధారణ
-diagnostic_status	స్థితి
-cpu_stone	Stone CPU
-cpu_threads	సక్రియ థ్రెడ్‌లు
-pss_total	మొత్తం PSS
-pss_native	నేటివ్ PSS
-pss_dalvik	నిర్వహించబడిన PSS
-native_heap	నేటివ్ heap
-audio_route	ఆడియో మార్గం
-audio_errors	ప్లేబ్యాక్ లోపాలు
-audio_latency	ఆలస్యం
-battery_temperature	బ్యాటరీ ఉష్ణోగ్రత
-charging_state	ఛార్జింగ్
-charging	ఛార్జ్ అవుతోంది
-not_charging	ఛార్జ్ కావడం లేదు
-thermal_status	ఉష్ణ స్థితి
-low_memory	మెమరీ తక్కువగా ఉంది
-low_memory_threshold	తక్కువ మెమరీ పరిమితి
-session_samples	సెషన్‌లో నమూనాలు
 not_available	అందుబాటులో లేదు
-stone_consumption	Stone వినియోగం
-stone_consumption_hint	Stone ప్రాసెస్ డేటా మాత్రమే; ఫోన్ మొత్తం వినియోగం కాదు.
-diagnostics_limitations	నిజమైన ఆలస్యం, mAh లో ఖచ్చితమైన వినియోగం, పరికరం యొక్క కొన్ని లక్షణాలు పబ్లిక్ Android API ద్వారా అందుబాటులో లేవు. వాటిని నిజమైన కొలతలుగా చూపించము.
-export_diagnostics	JSON నివేదికను షేర్ చేయండి
 audio_mode_intro	మీరు సంగీతాన్ని ఎలా వినాలనుకుంటున్నారో ఎంచుకోండి.
 audio_mode_battery	బ్యాటరీ ఆదా
 audio_mode_balanced	సమతుల్యం
@@ -300,7 +242,6 @@ notify_new_files	కొత్త ఫైల్‌ల నోటిఫికేష�
 audio_output_intro	Android ఇప్పుడు ఏ అవుట్‌పుట్ వాడుతోందో చూడండి. అధునాతన ఎంపిక సిస్టమ్, కనెక్ట్ చేసిన పరికరాలపై ఆధారపడి ఉంటుంది.
 audio_output_current	ప్రస్తుత అవుట్‌పుట్
 audio_output_open_settings	సిస్టమ్ ఆడియో సెట్టింగ్‌లను తెరవండి
-restore_defaults	డిఫాల్ట్‌లను పునరుద్ధరించండి
 playlist_cover_title	ప్లేలిస్ట్ కవర్
 playlist_cover_message	మీ కవర్‌ను ఎంచుకోండి లేదా ఆటోమేటిక్ కవర్‌ల మొజాయిక్‌కు తిరిగి వెళ్లండి.
 choose_cover	కవర్ ఎంచుకోండి
@@ -483,7 +424,6 @@ lyrics_file_saved	సాహిత్యం ఫైల్‌లో కూడా �
 lyrics_file_failed	సాహిత్యం Stone లో సేవ్ అయింది కానీ ఫైల్‌లో కాదు: %1$s
 lyrics_file_unsupported	సాహిత్యం Stone లో సేవ్ అయింది. .mmpt2 ఫైల్‌లు మాత్రమే సాహిత్యాన్ని లోపల ఉంచుకోగలవు.
 settings_section_audio	ఆడియో
-settings_section_video	వీడియో
 settings_section_notifications	నోటిఫికేషన్‌లు
 personalization_title	థీమ్, వ్యక్తిగతీకరణ
 notify_songs	కొత్త పాటలు

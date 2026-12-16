@@ -90,7 +90,6 @@ selected_count#one	%1$d saýlandy
 selected_count#other	%1$d saýlandy
 delete_selected_message#one	Saýlanan %1$d aýdym pozulsynmy?
 delete_selected_message#other	Saýlanan %1$d aýdym pozulsynmy?
-video_scale	Masştab
 default_value	Adaty
 off	Öçük
 minutes_later#one	%1$d minutdan soň
@@ -170,18 +169,8 @@ immersive_screen	Doly ekran
 immersive_screen_hint	Tutuş programmada ulgam panellerini gizleýär: baş sahypa, kitaphana, pleýer, wideolar, pleýlistler we sazlamalar. Android olary hereket bilen wagtlaýyn görkezip biler.
 settings_language	Dil
 settings_playback	Çalyş sazlamalary
-video_settings	Wideo
-video_settings_hint	Keseligine wideolar doly ekranda açylýar we ony bozmazdan doldurýar. Kesilmegi pleýeriň dolandyryşlarynda üýtgedip bilersiňiz.
-video_controls	Wideo dolandyryşlary
-video_controls_hint	Öňünden görkezişiň we wideo pleýeriň aşagyndaky nyşanlary saýlaň we tertipläň.
 video_preview_empty	Wideony öňünden görkeziş
 video_preview_empty_hint	Ilki wideo saýlaň. Stone şu ýerde iň soňky çalnanyny saklar.
-move_up	Ýokary süýşür
-move_down	Aşak süýşür
-video_scale_auto	Awtomatik (keseligine ZOOM, dikligine FIT)
-video_scale_fit	Laýyklaşdyr (FIT, kesmezden)
-video_scale_zoom	Doldur (ZOOM, gatnaşygy saklaýar)
-video_scale_fill	Uzalt (FILL, bozup biler)
 video_scale_toggle	Kesilmegi üýtget
 settings_search_hint	Sazlamalary gözle…
 settings_no_results	Bu gözleg boýunça sazlama ýok.
@@ -192,54 +181,7 @@ settings_section_about	Kömek we Stone barada
 playback_section_mode	Režim we hil
 playback_section_behavior	Özüňi alyp barşy
 audio_mode	Çalyş režimi
-system_diagnostics	Giňişleýin ulgam diagnostikasy
-system_diagnostics_hint	Stone-yň ýagdaýy, ýat, CPU, ses, batareýa we temperatura — gerek bolanda.
-diagnostics_system_status	Ulgam ýagdaýy
-diagnostics_device	Enjam
-diagnostics_device_model	Model
-diagnostics_api_level	API derejesi
-audio_diagnostics_intro	Bu maglumatlar diňe şu ekrany açanyňyzda okalýar. Stone fonda hiç zady yzarlamaýar.
-refresh_metrics	Maglumatlary täzele
-device_ram_used	Enjamda ulanylýan RAM
-ram_available	Elýeterli RAM
-process_heap	Stone-yň ýady
-battery_level	Batareýa
-diagnostics_running	Derňelýär…
-start_diagnostics	Diagnostikany başla
-diagnostics_summary	Jemleme
-device_memory	Enjamyň ýady
-diagnostics_audio	Ses
-audio_ab_title	Ses A/B synagy (diňe diagnostika)
-audio_ab_hint	A häzirki özüňi alyp barşy saklaýar. B Android-yň ýa-da Stone-yň ses güýjüni üýtgetmän LoudnessEnhancer-i aýlanyp geçýär.
-audio_ab_mode_a	A režimi: häzirki özüňi alyp barşy
-audio_ab_mode_b	B režimi: LoudnessEnhancer-siz
-audio_ab_mark_loud	Güýçlenmäni belle
-audio_ab_mark_normal	Deňligi belle
-diagnostics_energy	Energiýa
-diagnostics_advanced	Giňişleýin diagnostika
-diagnostic_status	Ýagdaý
-cpu_stone	Stone CPU
-cpu_threads	Işjeň akymlar
-pss_total	Umumy PSS
-pss_native	Ýerli PSS
-pss_dalvik	Dolandyrylýan PSS
-native_heap	Ýerli heap
-audio_route	Ses ýoly
-audio_errors	Çalyş ýalňyşlyklary
-audio_latency	Gijikme
-battery_temperature	Batareýanyň temperaturasy
-charging_state	Zarýad
-charging	Zarýad alýar
-not_charging	Zarýad almaýar
-thermal_status	Ýylylyk ýagdaýy
-low_memory	Ýat az
-low_memory_threshold	Az ýat çägi
-session_samples	Seansdaky ölçegler
 not_available	Elýeterli däl
-stone_consumption	Stone-yň sarp edişi
-stone_consumption_hint	Diňe Stone prosesiniň maglumatlary; telefonyň umumy sarp edişi däl.
-diagnostics_limitations	Hakyky gijikme, mAh-da takyk sarp ediş we enjamyň käbir aýratynlyklary umumy Android API-leri arkaly elýeterli däl. Olar hakyky ölçeg hökmünde görkezilmeýär.
-export_diagnostics	JSON hasabatyny paýlaş
 audio_mode_intro	Sazy nähili diňlemek isleýändigiňizi saýlaň.
 audio_mode_battery	Batareýa tygşytlamak
 audio_mode_balanced	Deňagramly
@@ -300,7 +242,6 @@ notify_new_files	Täze faýllar barada bildirişler
 audio_output_intro	Android-yň häzir haýsy çykyşy ulanýandygyny görüň. Giňişleýin saýlaw ulgama we birikdirilen enjamlara bagly.
 audio_output_current	Häzirki çykyş
 audio_output_open_settings	Ulgamyň ses sazlamalaryny aç
-restore_defaults	Adaty sazlamalary dikelt
 playlist_cover_title	Pleýlistiň daşlygy
 playlist_cover_message	Öz daşlygyňyzy saýlaň ýa-da awtomatik daşlyklar mozaikasyna gaýdyň.
 choose_cover	Daşlyk saýla
@@ -483,7 +424,6 @@ lyrics_file_saved	Sözler faýla hem saklandy: aýdymy iberseňiz, onuň bilen g
 lyrics_file_failed	Sözler Stone-da saklandy, ýöne faýlda däl: %1$s
 lyrics_file_unsupported	Sözler Stone-da saklandy. Diňe .mmpt2 faýllary sözleri öz içinde saklap bilýär.
 settings_section_audio	Ses
-settings_section_video	Wideo
 settings_section_notifications	Bildirişler
 personalization_title	Tema we şahsylaşdyrma
 notify_songs	Täze aýdymlar

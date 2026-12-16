@@ -37,7 +37,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `GosbiWriter.kt` (33) Writes the music library to Downloads/gosbi/stone/library.json atomically.
 
 ## app/automation/ipc
-- `HubIpc.kt` (174) Copy of `familia` › hub (Inicio repo), the same in every app of the family;
+- `HubIpc.kt` (174) Copy of Arka's `familia` › hub module, the same in every app of the family;
 - `StoneMcp.kt` (101) Stone's tools for Arka (Gateway Hub):
 
 ## app/data/library
@@ -52,7 +52,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ConvertService.kt` (130) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
 - `Mmpt2Converter.kt` (331) Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino, espejando las subcarpetas.
 - `Mmpt2Naming.kt` (62) Reglas puras del convertidor (sin Android):
-- `Mmpt2Songs.kt` (178) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
+- `Mmpt2Songs.kt` (182) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (44) Dada una canción o un video (su `content://`), abre lo que el motor reproduce:
 - `NewMusicRules.kt` (20) Reglas puras (sin Android) del aviso «Música nueva»:
 - `SafDir.kt` (100) Una carpeta de un árbol SAF leída con **una** consulta:
@@ -86,7 +86,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `MediaFileIo.kt` (138) Acceso a archivos para el editor de etiquetas (`.mmpt2`):
 - `TagSuggestions.kt` (34) A possible set of tags for a song, with how sure Stone is that it is the same song (0-1).
 - `TitleCleaner.kt` (43) Leaves only the real song title in names copied from YouTube and similar sites:
-- `VideoMetadata.kt` (229) Contenedor de un video de la biblioteca:
+- `VideoMetadata.kt` (230) Contenedor de un video de la biblioteca:
 
 ## app/data/library/user
 - `LibraryUserStore.kt` (70) One database read, with no zero-count entries retained in the UI state.
@@ -140,7 +140,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
 - `SelectionIcons.kt` (54) "Compartir":
 - `SongGridCard.kt` (34) Song card of the "Grande" layout:
-- `TrashCascade.kt` (177) Dónde está la papelera en pantalla.
+- `TrashCascade.kt` (220) Dónde está la papelera en pantalla.
 - `TrashCascadeRules.kt` (50) Reglas puras de la animación de borrado:
 
 ## app/feature/library/video
@@ -169,7 +169,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlayerBackdrop.kt` (65) Two colours of a cover:
 - `PlayerBarIcons.kt` (58) The two icons of the player's bottom bar, drawn to match the reference:
 - `PlayerProgress.kt` (107)
-- `PlayerScreen.kt` (227) Horizontal swipe changes tracks;
+- `PlayerScreen.kt` (229) Horizontal swipe changes tracks;
 - `PlayerTransport.kt` (90) Shuffle · previous · PLAY · next · repeat.
 - `SongTint.kt` (32) Colour taken from the current song's artwork, used by the queue and option sheets.
 
@@ -206,7 +206,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VideoControlPreferences.kt` (77) Secondary actions that can be shown below a video preview or player.
 - `VideoControlRow.kt` (98) Renders the user-configurable secondary video actions in their saved order.
 - `VideoGestures.kt` (221) Handles vertical brightness/volume adjustments and horizontal track changes.
-- `VideoOptionsSheet.kt` (127) Video ⋮ menu.
+- `VideoOptionsSheet.kt` (172) Video ⋮ menu.
 - `VideoPlayers.kt` (82) Controls stay visible;
 - `VideoPreferences.kt` (64) How the video is fitted inside its available bounds.
 - `VideoSidePanels.kt` (146) ⋮ menu of the landscape video:
@@ -214,18 +214,16 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/settings
 - `AudioLevelSettings.kt` (115) The «in range» green of the loudness readings.
-- `HubIpcSettings.kt` (99) Ajustes › «Conexión IPC con Gateway Hub» (FAMILIA.md §3):
+- `HubIpcSettings.kt` (99) Ajustes › «Conexión IPC con Gateway Hub»:
 - `LegalScreens.kt` (59) Where "Calificarnos" sends people until Stone is on Google Play.
 - `LibraryScanSettings.kt` (62) Whole-device scanning (MediaStore + permission) and automatic rescans on open.
 - `NotificationSettings.kt` (109) Ajustes › Notificaciones, in one place:
 - `ReorderButton.kt` (72) A tap moves once;
-- `SettingsMiscDetails.kt` (74)
+- `SettingsMiscDetails.kt` (52)
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (191)
-- `SettingsScreens.kt` (272) Languages Stone ships complete translations for (names in their own language).
-- `SystemDiagnosticsDetail.kt` (227)
+- `SettingsScreens.kt` (257) Languages Stone ships complete translations for (names in their own language).
 - `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
-- `VideoControlSettings.kt` (80)
 
 ## app/feature/settings/feedback
 - `CrashReportCard.kt` (41) Ajustes › Diagnóstico:
@@ -234,7 +232,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `ReportScreenshot.kt` (58) Captures what the user is looking at when they ask to report a problem, so they don't have to take a screenshot and attach it from the gallery.
 
 ## app/feature/settings/look
-- `LookArtworkShape.kt` (64) The three shapes offered;
+- `LookArtworkShape.kt` (73) The three shapes offered;
 - `LookBackgroundEditor.kt` (68) Background photo options:
 - `LookColorChoice.kt` (73) Two choices instead of a row of presets:
 - `LookColorEditor.kt` (61) Mixer for the free accent colour:
@@ -261,7 +259,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (660) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (658) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -269,8 +267,6 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/playback/diagnostics
 - `AudioDiagnostics.kt` (211) Read-only audio tracing used while investigating volume changes.
-- `DiagnosticsReportExporter.kt` (33)
-- `PerformanceDiagnostics.kt` (88) /proc exposes this count without allocating a stack trace for every thread.
 
 ## app/playback/engine
 - `StonePlayer.kt` (121) Una canción o un video de la cola:
@@ -306,15 +302,15 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `VolumeOverlay.kt` (110) Compact volume card.
 
 ## app/ui/theme
-- `LauncherIcon.kt` (73) Stone's mascots.
+- `LauncherIcon.kt` (79) Stone's mascots.
 - `StoneBackdrop.kt` (64) Theme backdrop:
-- `StoneLook.kt` (150) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
-- `StoneTheme.kt` (110) Depth by tone:
+- `StoneLook.kt` (152) Accent colour that replaces Stone's gold everywhere (lines, highlights, active icons).
+- `StoneTheme.kt` (115) Depth by tone:
 
 ## core/
 - `GenreOrder.kt` (37) The «Géneros» grid:
 - `HomeLayout.kt` (39) Pure window policy:
-- `HubSession.kt` (62) The signed IPC session with Arka (FAMILIA.md §3).
+- `HubSession.kt` (62) The signed IPC session with Arka.
 - `Language.kt` (25) The language of a song, from its tag:
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);

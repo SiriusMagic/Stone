@@ -86,7 +86,6 @@ delete_album	ລຶບອັນລະບັ້ມ
 select_all	ເລືອກທັງໝົດ
 selected_count#other	ເລືອກແລ້ວ %1$d
 delete_selected_message#other	ລຶບ %1$d ເພງທີ່ເລືອກບໍ?
-video_scale	ຂະໜາດ
 default_value	ຄ່າເລີ່ມຕົ້ນ
 off	ປິດ
 minutes_later#other	ໃນ %1$d ນາທີ
@@ -163,18 +162,8 @@ immersive_screen	ເຕັມຈໍ
 immersive_screen_hint	ເຊື່ອງແຖບລະບົບທົ່ວແອັບ: ໜ້າຫຼັກ, ຄັງເພງ, ເຄື່ອງຫຼິ້ນ, ວິດີໂອ, ລາຍການເພງ ແລະ ການຕັ້ງຄ່າ. Android ອາດສະແດງມັນຊົ່ວຄາວດ້ວຍທ່າທາງ.
 settings_language	ພາສາ
 settings_playback	ການຕັ້ງຄ່າການຫຼິ້ນ
-video_settings	ວິດີໂອ
-video_settings_hint	ເປີດວິດີໂອແນວນອນເຕັມຈໍ ແລະ ເຕີມເຕັມໂດຍບໍ່ບິດເບືອນ. ປ່ຽນການຕັດໄດ້ໃນການຄວບຄຸມຂອງເຄື່ອງຫຼິ້ນ.
-video_controls	ການຄວບຄຸມວິດີໂອ
-video_controls_hint	ເລືອກ ແລະ ຈັດລຽງໄອຄອນທີ່ຢູ່ລຸ່ມຕົວຢ່າງ ແລະ ເຄື່ອງຫຼິ້ນວິດີໂອ.
 video_preview_empty	ຕົວຢ່າງວິດີໂອ
 video_preview_empty_hint	ເລືອກວິດີໂອກ່ອນ. Stone ຈະເກັບວິດີໂອທີ່ຫຼິ້ນຫຼ້າສຸດໄວ້ທີ່ນີ້.
-move_up	ຍ້າຍຂຶ້ນ
-move_down	ຍ້າຍລົງ
-video_scale_auto	ອັດຕະໂນມັດ (ZOOM ຖ້າແນວນອນ, FIT ຖ້າແນວຕັ້ງ)
-video_scale_fit	ພໍດີ (FIT, ບໍ່ຕັດ)
-video_scale_zoom	ເຕີມເຕັມ (ZOOM, ຮັກສາສັດສ່ວນ)
-video_scale_fill	ຢືດ (FILL, ອາດບິດເບືອນ)
 video_scale_toggle	ປ່ຽນການຕັດ
 settings_search_hint	ຊອກຫາການຕັ້ງຄ່າ…
 settings_no_results	ບໍ່ມີການຕັ້ງຄ່າສຳລັບການຊອກຫານີ້.
@@ -185,54 +174,7 @@ settings_section_about	ຊ່ວຍເຫຼືອ ແລະ ກ່ຽວກັ�
 playback_section_mode	ໂໝດ ແລະ ຄຸນນະພາບ
 playback_section_behavior	ພຶດຕິກຳ
 audio_mode	ໂໝດການຫຼິ້ນ
-system_diagnostics	ການວິນິດໄສລະບົບຂັ້ນສູງ
-system_diagnostics_hint	ສະຖານະຂອງ Stone, ໜ່ວຍຄວາມຈຳ, CPU, ສຽງ, ແບັດເຕີຣີ ແລະ ອຸນຫະພູມ — ເມື່ອທ່ານຕ້ອງການ.
-diagnostics_system_status	ສະຖານະລະບົບ
-diagnostics_device	ອຸປະກອນ
-diagnostics_device_model	ລຸ້ນ
-diagnostics_api_level	ລະດັບ API
-audio_diagnostics_intro	ຂໍ້ມູນນີ້ອ່ານສະເພາະເມື່ອເປີດໜ້ານີ້ເທົ່ານັ້ນ. Stone ບໍ່ຕິດຕາມຫຍັງຢູ່ເບື້ອງຫຼັງ.
-refresh_metrics	ອັບເດດຂໍ້ມູນ
-device_ram_used	RAM ທີ່ໃຊ້ໃນອຸປະກອນ
-ram_available	RAM ທີ່ວ່າງ
-process_heap	ໜ່ວຍຄວາມຈຳຂອງ Stone
-battery_level	ແບັດເຕີຣີ
-diagnostics_running	ກຳລັງວິເຄາະ…
-start_diagnostics	ເລີ່ມການວິນິດໄສ
-diagnostics_summary	ສະຫຼຸບ
-device_memory	ໜ່ວຍຄວາມຈຳອຸປະກອນ
-diagnostics_audio	ສຽງ
-audio_ab_title	ການທົດສອບສຽງ A/B (ສຳລັບການວິນິດໄສເທົ່ານັ້ນ)
-audio_ab_hint	A ຮັກສາພຶດຕິກຳປັດຈຸບັນ. B ຂ້າມ LoudnessEnhancer ໂດຍບໍ່ປ່ຽນສຽງຂອງ Android ຫຼື Stone.
-audio_ab_mode_a	ໂໝດ A: ພຶດຕິກຳປັດຈຸບັນ
-audio_ab_mode_b	ໂໝດ B: ບໍ່ມີ LoudnessEnhancer
-audio_ab_mark_loud	ໝາຍວ່າດັງຂຶ້ນ
-audio_ab_mark_normal	ໝາຍວ່າເທົ່າກັນ
-diagnostics_energy	ພະລັງງານ
-diagnostics_advanced	ການວິນິດໄສຂັ້ນສູງ
-diagnostic_status	ສະຖານະ
-cpu_stone	CPU ຂອງ Stone
-cpu_threads	ເທຣດທີ່ເຮັດວຽກ
-pss_total	PSS ທັງໝົດ
-pss_native	PSS ເນທີຟ
-pss_dalvik	PSS ທີ່ຈັດການ
-native_heap	heap ເນທີຟ
-audio_route	ເສັ້ນທາງສຽງ
-audio_errors	ຂໍ້ຜິດພາດການຫຼິ້ນ
-audio_latency	ຄວາມໜ່ວງ
-battery_temperature	ອຸນຫະພູມແບັດເຕີຣີ
-charging_state	ການສາກ
-charging	ກຳລັງສາກ
-not_charging	ບໍ່ໄດ້ສາກ
-thermal_status	ສະຖານະຄວາມຮ້ອນ
-low_memory	ໜ່ວຍຄວາມຈຳຕ່ຳ
-low_memory_threshold	ເກນໜ່ວຍຄວາມຈຳຕ່ຳ
-session_samples	ຕົວຢ່າງໃນເຊດຊັນ
 not_available	ບໍ່ມີ
-stone_consumption	ການໃຊ້ຂອງ Stone
-stone_consumption_hint	ຂໍ້ມູນສະເພາະຂະບວນການຂອງ Stone; ບໍ່ແມ່ນການໃຊ້ທັງໝົດຂອງໂທລະສັບ.
-diagnostics_limitations	ຄວາມໜ່ວງຕົວຈິງ, ການໃຊ້ທີ່ແນ່ນອນເປັນ mAh ແລະ ລາຍລະອຽດບາງຢ່າງຂອງອຸປະກອນບໍ່ມີໃຫ້ຜ່ານ API ສາທາລະນະຂອງ Android. ຈຶ່ງບໍ່ສະແດງເປັນການວັດແທກຈິງ.
-export_diagnostics	ແບ່ງປັນລາຍງານ JSON
 audio_mode_intro	ເລືອກວິທີທີ່ທ່ານຕ້ອງການຟັງເພງ.
 audio_mode_battery	ປະຢັດແບັດເຕີຣີ
 audio_mode_balanced	ສົມດຸນ
@@ -293,7 +235,6 @@ notify_new_files	ແຈ້ງເຕືອນໄຟລ໌ໃໝ່
 audio_output_intro	ເບິ່ງວ່າ Android ກຳລັງໃຊ້ຊ່ອງສຽງອອກໃດ. ການເລືອກຂັ້ນສູງຂຶ້ນກັບລະບົບ ແລະ ອຸປະກອນທີ່ເຊື່ອມຕໍ່.
 audio_output_current	ຊ່ອງສຽງອອກປັດຈຸບັນ
 audio_output_open_settings	ເປີດການຕັ້ງຄ່າສຽງຂອງລະບົບ
-restore_defaults	ກູ້ຄືນຄ່າເລີ່ມຕົ້ນ
 playlist_cover_title	ໜ້າປົກລາຍການເພງ
 playlist_cover_message	ເລືອກໜ້າປົກຂອງທ່ານ ຫຼື ກັບໄປໃຊ້ໂມເຊອິກໜ້າປົກອັດຕະໂນມັດ.
 choose_cover	ເລືອກໜ້າປົກ
@@ -473,7 +414,6 @@ lyrics_file_saved	ບັນທຶກເນື້ອເພງລົງໃນໄ�
 lyrics_file_failed	ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ ແຕ່ບໍ່ແມ່ນໃນໄຟລ໌: %1$s
 lyrics_file_unsupported	ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ. ມີແຕ່ໄຟລ໌ .mmpt2 ທີ່ເກັບເນື້ອເພງໄວ້ພາຍໃນໄດ້.
 settings_section_audio	ສຽງ
-settings_section_video	ວິດີໂອ
 settings_section_notifications	ການແຈ້ງເຕືອນ
 personalization_title	ທີມ ແລະ ການປັບແຕ່ງ
 notify_songs	ເພງໃໝ່

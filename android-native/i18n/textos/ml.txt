@@ -90,7 +90,6 @@ selected_count#one	%1$d തിരഞ്ഞെടുത്തു
 selected_count#other	%1$d തിരഞ്ഞെടുത്തു
 delete_selected_message#one	തിരഞ്ഞെടുത്ത %1$d ഗാനം ഇല്ലാതാക്കണോ?
 delete_selected_message#other	തിരഞ്ഞെടുത്ത %1$d ഗാനങ്ങൾ ഇല്ലാതാക്കണോ?
-video_scale	സ്കെയിൽ
 default_value	ഡിഫോൾട്ട്
 off	ഓഫ്
 minutes_later#one	%1$d മിനിറ്റിൽ
@@ -170,18 +169,8 @@ immersive_screen	പൂർണ്ണ സ്‌ക്രീൻ
 immersive_screen_hint	ആപ്പിലുടനീളം സിസ്റ്റം ബാറുകൾ മറയ്ക്കുന്നു: ഹോം, ലൈബ്രറി, പ്ലേയർ, വീഡിയോ, പ്ലേലിസ്റ്റുകൾ, ക്രമീകരണങ്ങൾ. Android ആംഗ്യത്തിലൂടെ അവ അൽപ്പനേരം കാണിച്ചേക്കാം.
 settings_language	ഭാഷ
 settings_playback	പ്ലേബാക്ക് ക്രമീകരണങ്ങൾ
-video_settings	വീഡിയോ
-video_settings_hint	തിരശ്ചീന വീഡിയോകൾ പൂർണ്ണ സ്‌ക്രീനിൽ തുറന്ന് വികലമാകാതെ അത് നിറയ്ക്കുന്നു. ക്രോപ്പ് പ്ലേയർ നിയന്ത്രണങ്ങളിൽ മാറ്റാം.
-video_controls	വീഡിയോ നിയന്ത്രണങ്ങൾ
-video_controls_hint	പ്രിവ്യൂവിനും വീഡിയോ പ്ലേയറിനും താഴെയുള്ള ഐക്കണുകൾ തിരഞ്ഞെടുത്ത് ക്രമീകരിക്കുക.
 video_preview_empty	വീഡിയോ പ്രിവ്യൂ
 video_preview_empty_hint	ആദ്യം ഒരു വീഡിയോ തിരഞ്ഞെടുക്കുക. അവസാനം പ്ലേ ചെയ്തത് Stone ഇവിടെ സംരക്ഷിക്കും.
-move_up	മുകളിലേക്ക് നീക്കുക
-move_down	താഴേക്ക് നീക്കുക
-video_scale_auto	സ്വയമേവ (തിരശ്ചീനമെങ്കിൽ ZOOM, ലംബമെങ്കിൽ FIT)
-video_scale_fit	യോജിപ്പിക്കുക (FIT, ക്രോപ്പില്ലാതെ)
-video_scale_zoom	നിറയ്ക്കുക (ZOOM, അനുപാതം നിലനിർത്തുന്നു)
-video_scale_fill	വലിച്ചുനീട്ടുക (FILL, വികലമാക്കിയേക്കാം)
 video_scale_toggle	ക്രോപ്പ് മാറ്റുക
 settings_search_hint	ക്രമീകരണങ്ങൾ തിരയുക…
 settings_no_results	ഈ തിരയലിന് ക്രമീകരണങ്ങളില്ല.
@@ -192,54 +181,7 @@ settings_section_about	സഹായവും Stone നെക്കുറിച�
 playback_section_mode	മോഡും ഗുണനിലവാരവും
 playback_section_behavior	പെരുമാറ്റം
 audio_mode	പ്ലേബാക്ക് മോഡ്
-system_diagnostics	വിപുലമായ സിസ്റ്റം രോഗനിർണയം
-system_diagnostics_hint	Stone നില, മെമ്മറി, CPU, ഓഡിയോ, ബാറ്ററി, താപനില — ആവശ്യമുള്ളപ്പോൾ.
-diagnostics_system_status	സിസ്റ്റം നില
-diagnostics_device	ഉപകരണം
-diagnostics_device_model	മോഡൽ
-diagnostics_api_level	API ലെവൽ
-audio_diagnostics_intro	ഈ സ്‌ക്രീൻ തുറക്കുമ്പോൾ മാത്രമേ ഈ ഡാറ്റ വായിക്കൂ. Stone പശ്ചാത്തലത്തിൽ ഒന്നും നിരീക്ഷിക്കുന്നില്ല.
-refresh_metrics	ഡാറ്റ പുതുക്കുക
-device_ram_used	ഉപകരണത്തിൽ ഉപയോഗിച്ച RAM
-ram_available	ലഭ്യമായ RAM
-process_heap	Stone മെമ്മറി
-battery_level	ബാറ്ററി
-diagnostics_running	വിശകലനം ചെയ്യുന്നു…
-start_diagnostics	രോഗനിർണയം ആരംഭിക്കുക
-diagnostics_summary	സംഗ്രഹം
-device_memory	ഉപകരണ മെമ്മറി
-diagnostics_audio	ഓഡിയോ
-audio_ab_title	ഓഡിയോ A/B പരിശോധന (രോഗനിർണയത്തിന് മാത്രം)
-audio_ab_hint	A നിലവിലെ പെരുമാറ്റം നിലനിർത്തുന്നു. B Android അല്ലെങ്കിൽ Stone ശബ്ദം മാറ്റാതെ LoudnessEnhancer ഒഴിവാക്കുന്നു.
-audio_ab_mode_a	മോഡ് A: നിലവിലെ പെരുമാറ്റം
-audio_ab_mode_b	മോഡ് B: LoudnessEnhancer ഇല്ലാതെ
-audio_ab_mark_loud	വർദ്ധനവ് അടയാളപ്പെടുത്തുക
-audio_ab_mark_normal	തുല്യത അടയാളപ്പെടുത്തുക
-diagnostics_energy	ഊർജ്ജം
-diagnostics_advanced	വിപുലമായ രോഗനിർണയം
-diagnostic_status	നില
-cpu_stone	Stone CPU
-cpu_threads	സജീവ ത്രെഡുകൾ
-pss_total	ആകെ PSS
-pss_native	നേറ്റീവ് PSS
-pss_dalvik	നിയന്ത്രിത PSS
-native_heap	നേറ്റീവ് heap
-audio_route	ഓഡിയോ വഴി
-audio_errors	പ്ലേബാക്ക് പിശകുകൾ
-audio_latency	കാലതാമസം
-battery_temperature	ബാറ്ററി താപനില
-charging_state	ചാർജിംഗ്
-charging	ചാർജ് ചെയ്യുന്നു
-not_charging	ചാർജ് ചെയ്യുന്നില്ല
-thermal_status	താപ നില
-low_memory	മെമ്മറി കുറവാണ്
-low_memory_threshold	കുറഞ്ഞ മെമ്മറി പരിധി
-session_samples	സെഷനിലെ സാമ്പിളുകൾ
 not_available	ലഭ്യമല്ല
-stone_consumption	Stone ഉപഭോഗം
-stone_consumption_hint	Stone പ്രോസസിന്റെ ഡാറ്റ മാത്രം; ഫോണിന്റെ ആകെ ഉപഭോഗമല്ല.
-diagnostics_limitations	യഥാർത്ഥ കാലതാമസം, mAh ലെ കൃത്യമായ ഉപഭോഗം, ഉപകരണത്തിന്റെ ചില സവിശേഷതകൾ എന്നിവ പൊതു Android API വഴി ലഭ്യമല്ല. അവ യഥാർത്ഥ അളവുകളായി കാണിക്കുന്നില്ല.
-export_diagnostics	JSON റിപ്പോർട്ട് പങ്കിടുക
 audio_mode_intro	സംഗീതം എങ്ങനെ കേൾക്കണമെന്ന് തിരഞ്ഞെടുക്കുക.
 audio_mode_battery	ബാറ്ററി ലാഭം
 audio_mode_balanced	സന്തുലിതം
@@ -300,7 +242,6 @@ notify_new_files	പുതിയ ഫയലുകളുടെ അറിയിപ�
 audio_output_intro	Android ഇപ്പോൾ ഏത് ഔട്ട്‌പുട്ട് ഉപയോഗിക്കുന്നുവെന്ന് കാണുക. വിപുലമായ തിരഞ്ഞെടുപ്പ് സിസ്റ്റത്തെയും ബന്ധിപ്പിച്ച ഉപകരണങ്ങളെയും ആശ്രയിച്ചിരിക്കുന്നു.
 audio_output_current	നിലവിലെ ഔട്ട്‌പുട്ട്
 audio_output_open_settings	സിസ്റ്റം ഓഡിയോ ക്രമീകരണങ്ങൾ തുറക്കുക
-restore_defaults	ഡിഫോൾട്ടുകൾ പുനഃസ്ഥാപിക്കുക
 playlist_cover_title	പ്ലേലിസ്റ്റ് കവർ
 playlist_cover_message	നിങ്ങളുടെ കവർ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ സ്വയമേവയുള്ള കവറുകളുടെ മൊസൈക്കിലേക്ക് മടങ്ങുക.
 choose_cover	കവർ തിരഞ്ഞെടുക്കുക
@@ -483,7 +424,6 @@ lyrics_file_saved	വരികൾ ഫയലിലും സംരക്ഷിച
 lyrics_file_failed	വരികൾ Stone ൽ സംരക്ഷിച്ചു, പക്ഷേ ഫയലിൽ ഇല്ല: %1$s
 lyrics_file_unsupported	വരികൾ Stone ൽ സംരക്ഷിച്ചു. .mmpt2 ഫയലുകൾക്ക് മാത്രമേ വരികൾ ഉള്ളിൽ സൂക്ഷിക്കാനാകൂ.
 settings_section_audio	ഓഡിയോ
-settings_section_video	വീഡിയോ
 settings_section_notifications	അറിയിപ്പുകൾ
 personalization_title	തീമും വ്യക്തിഗതമാക്കലും
 notify_songs	പുതിയ ഗാനങ്ങൾ

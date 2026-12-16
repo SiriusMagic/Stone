@@ -15,7 +15,7 @@ import com.zirakusa.stone.core.Song
  * «Abrir con Stone» from another app (Luma, a file manager): the file is played at once in the full player, even when
  * it is not in the library. Only content:// links that the other app shared with Stone are accepted.
  *
- * Also what an assistant asks (FAMILIA.md §10): Android's «play from search» (an empty query = everything shuffled) and
+ * Also what an assistant asks: Android's «play from search» (an empty query = everything shuffled) and
  * the family's «recomendaciones del día» (only from apps signed by the same developer: see the manifest).
  */
 object ExternalOpen {

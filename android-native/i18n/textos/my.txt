@@ -86,7 +86,6 @@ delete_album	အယ်လ်ဘမ် ဖျက်ရန်
 select_all	အားလုံး ရွေးရန်
 selected_count#other	%1$d ခု ရွေးထားသည်
 delete_selected_message#other	ရွေးထားသော သီချင်း %1$d ပုဒ်ကို ဖျက်မလား။
-video_scale	အချိုး
 default_value	မူလ
 off	ပိတ်
 minutes_later#other	%1$d မိနစ်အကြာ
@@ -163,18 +162,8 @@ immersive_screen	မျက်နှာပြင်အပြည့်
 immersive_screen_hint	အက်ပ်တစ်ခုလုံးတွင် စနစ်ဘားများကို ဖျောက်ထားသည်: ပင်မ၊ စာကြည့်တိုက်၊ ဖွင့်စက်၊ ဗီဒီယို၊ ပလေးလစ်နှင့် ဆက်တင်များ။ Android က လက်ဟန်ဖြင့် ခဏ ပြနိုင်သည်။
 settings_language	ဘာသာစကား
 settings_playback	ဖွင့်ခြင်း ဆက်တင်များ
-video_settings	ဗီဒီယို
-video_settings_hint	အလျားလိုက် ဗီဒီယိုများကို မျက်နှာပြင်အပြည့် ဖွင့်ပြီး ပုံမပျက်ဘဲ ဖြည့်သည်။ ဖြတ်ပုံကို ဖွင့်စက်ထိန်းချုပ်မှုတွင် ပြောင်းနိုင်သည်။
-video_controls	ဗီဒီယို ထိန်းချုပ်မှုများ
-video_controls_hint	အစမ်းကြည့်ရှုမှုနှင့် ဗီဒီယိုဖွင့်စက်အောက်ရှိ အိုင်ကွန်များကို ရွေးပြီး စီပါ။
 video_preview_empty	ဗီဒီယို အစမ်းကြည့်
 video_preview_empty_hint	ဗီဒီယိုတစ်ခု အရင် ရွေးပါ။ နောက်ဆုံးဖွင့်ခဲ့သည်ကို Stone က ဤနေရာတွင် သိမ်းထားမည်။
-move_up	အပေါ်သို့ ရွှေ့ရန်
-move_down	အောက်သို့ ရွှေ့ရန်
-video_scale_auto	အလိုအလျောက် (အလျားလိုက်ဆိုလျှင် ZOOM၊ ဒေါင်လိုက်ဆိုလျှင် FIT)
-video_scale_fit	ကွက်တိ (FIT၊ မဖြတ်)
-video_scale_zoom	ဖြည့် (ZOOM၊ အချိုးအစား ထိန်းထားသည်)
-video_scale_fill	ဆွဲဆန့် (FILL၊ ပုံပျက်နိုင်သည်)
 video_scale_toggle	ဖြတ်ပုံ ပြောင်းရန်
 settings_search_hint	ဆက်တင်များ ရှာရန်…
 settings_no_results	ဤရှာဖွေမှုအတွက် ဆက်တင် မရှိပါ။
@@ -185,54 +174,7 @@ settings_section_about	အကူအညီနှင့် Stone အကြော�
 playback_section_mode	မုဒ်နှင့် အရည်အသွေး
 playback_section_behavior	အပြုအမူ
 audio_mode	ဖွင့်ခြင်း မုဒ်
-system_diagnostics	အဆင့်မြင့် စနစ်စစ်ဆေးချက်
-system_diagnostics_hint	Stone အခြေအနေ၊ မှတ်ဉာဏ်၊ CPU၊ အသံ၊ ဘက်ထရီနှင့် အပူချိန် — သင်လိုအပ်သည့်အခါ။
-diagnostics_system_status	စနစ် အခြေအနေ
-diagnostics_device	စက်
-diagnostics_device_model	မော်ဒယ်
-diagnostics_api_level	API အဆင့်
-audio_diagnostics_intro	ဤဒေတာကို ဤမျက်နှာပြင်ကို ဖွင့်သည့်အခါသာ ဖတ်သည်။ Stone သည် နောက်ခံတွင် ဘာမျှ စောင့်ကြည့်မနေပါ။
-refresh_metrics	ဒေတာ ပြန်လည်ရယူရန်
-device_ram_used	စက်တွင် သုံးထားသော RAM
-ram_available	ရရှိနိုင်သော RAM
-process_heap	Stone မှတ်ဉာဏ်
-battery_level	ဘက်ထရီ
-diagnostics_running	ခွဲခြမ်းစိတ်ဖြာနေသည်…
-start_diagnostics	စစ်ဆေးမှု စတင်ရန်
-diagnostics_summary	အနှစ်ချုပ်
-device_memory	စက် မှတ်ဉာဏ်
-diagnostics_audio	အသံ
-audio_ab_title	အသံ A/B စမ်းသပ်မှု (စစ်ဆေးရန်သာ)
-audio_ab_hint	A သည် လက်ရှိအပြုအမူကို ထိန်းထားသည်။ B သည် Android သို့မဟုတ် Stone အသံကို မပြောင်းဘဲ LoudnessEnhancer ကို ကျော်သည်။
-audio_ab_mode_a	မုဒ် A: လက်ရှိအပြုအမူ
-audio_ab_mode_b	မုဒ် B: LoudnessEnhancer မပါ
-audio_ab_mark_loud	အသံကျယ်လာကြောင်း မှတ်ရန်
-audio_ab_mark_normal	တူညီကြောင်း မှတ်ရန်
-diagnostics_energy	စွမ်းအင်
-diagnostics_advanced	အဆင့်မြင့် စစ်ဆေးချက်
-diagnostic_status	အခြေအနေ
-cpu_stone	Stone CPU
-cpu_threads	အလုပ်လုပ်နေသော thread များ
-pss_total	PSS စုစုပေါင်း
-pss_native	Native PSS
-pss_dalvik	စီမံထားသော PSS
-native_heap	Native heap
-audio_route	အသံ လမ်းကြောင်း
-audio_errors	ဖွင့်ခြင်း အမှားများ
-audio_latency	နှောင့်နှေးချိန်
-battery_temperature	ဘက်ထရီ အပူချိန်
-charging_state	အားသွင်းခြင်း
-charging	အားသွင်းနေသည်
-not_charging	အားမသွင်းပါ
-thermal_status	အပူ အခြေအနေ
-low_memory	မှတ်ဉာဏ် နည်းနေသည်
-low_memory_threshold	မှတ်ဉာဏ်နည်း အကန့်အသတ်
-session_samples	ဆက်ရှင်ရှိ နမူနာများ
 not_available	မရရှိနိုင်ပါ
-stone_consumption	Stone သုံးစွဲမှု
-stone_consumption_hint	Stone လုပ်ငန်းစဉ်၏ ဒေတာသာ ဖြစ်သည်၊ ဖုန်းတစ်ခုလုံး၏ သုံးစွဲမှု မဟုတ်ပါ။
-diagnostics_limitations	အမှန်တကယ် နှောင့်နှေးချိန်၊ mAh ဖြင့် တိကျသော သုံးစွဲမှုနှင့် စက်အချို့၏ အသေးစိတ်များကို Android ၏ အများသုံး API မှ မရနိုင်ပါ။ ၎င်းတို့ကို အမှန်တကယ် တိုင်းတာချက်အဖြစ် မပြပါ။
-export_diagnostics	JSON အစီရင်ခံစာ မျှဝေရန်
 audio_mode_intro	သီချင်းကို မည်သို့ နားထောင်လိုကြောင်း ရွေးပါ။
 audio_mode_battery	ဘက်ထရီ ချွေတာ
 audio_mode_balanced	မျှတ
@@ -293,7 +235,6 @@ notify_new_files	ဖိုင်အသစ် အသိပေးချက်မ�
 audio_output_intro	Android ယခု မည်သည့် အသံထွက်ပေါက်ကို သုံးနေကြောင်း ကြည့်ပါ။ အဆင့်မြင့် ရွေးချယ်မှုသည် စနစ်နှင့် ချိတ်ဆက်ထားသော စက်များပေါ် မူတည်သည်။
 audio_output_current	လက်ရှိ အသံထွက်ပေါက်
 audio_output_open_settings	စနစ် အသံဆက်တင်များ ဖွင့်ရန်
-restore_defaults	မူလအတိုင်း ပြန်ထားရန်
 playlist_cover_title	ပလေးလစ် မျက်နှာဖုံး
 playlist_cover_message	သင့်မျက်နှာဖုံးကို ရွေးပါ သို့မဟုတ် အလိုအလျောက် မျက်နှာဖုံး မိုဇိုက်သို့ ပြန်သွားပါ။
 choose_cover	မျက်နှာဖုံး ရွေးရန်
@@ -473,7 +414,6 @@ lyrics_file_saved	စာသားကို ဖိုင်ထဲတွင်လ�
 lyrics_file_failed	စာသားကို Stone တွင် သိမ်းပြီးသော်လည်း ဖိုင်ထဲ မသိမ်းရပါ: %1$s
 lyrics_file_unsupported	စာသားကို Stone တွင် သိမ်းပြီးပါပြီ။ .mmpt2 ဖိုင်များသာ စာသားကို အတွင်း၌ သိမ်းနိုင်သည်။
 settings_section_audio	အသံ
-settings_section_video	ဗီဒီယို
 settings_section_notifications	အသိပေးချက်များ
 personalization_title	အပြင်အဆင်နှင့် စိတ်ကြိုက်ပြင်ဆင်ခြင်း
 notify_songs	သီချင်းအသစ်များ

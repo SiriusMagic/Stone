@@ -90,7 +90,6 @@ selected_count#one	%1$d geselecteerd
 selected_count#other	%1$d geselecteerd
 delete_selected_message#one	%1$d geselecteerd nummer verwijderen?
 delete_selected_message#other	%1$d geselecteerde nummers verwijderen?
-video_scale	Schaal
 default_value	Standaard
 off	Uitzetten
 minutes_later#one	Over %1$d minuut
@@ -170,18 +169,8 @@ immersive_screen	Volledig scherm
 immersive_screen_hint	Verbergt de systeembalken in de hele app: start, bibliotheek, speler, video's, afspeellijsten en instellingen. Android kan ze tijdelijk tonen met een gebaar.
 settings_language	Taal
 settings_playback	Afspeelinstellingen
-video_settings	Video
-video_settings_hint	Liggende video's openen op volledig scherm en vullen het zonder vervorming. Je kunt de uitsnede wijzigen in de bediening van de speler.
-video_controls	Videobediening
-video_controls_hint	Kies en orden de pictogrammen onder het voorbeeld en in de videospeler.
 video_preview_empty	Videovoorbeeld
 video_preview_empty_hint	Kies een video om te beginnen. Stone bewaart hier de laatst bekeken video.
-move_up	Omhoog
-move_down	Omlaag
-video_scale_auto	Auto (ZOOM liggend, FIT staand)
-video_scale_fit	Passend (FIT, zonder bijsnijden)
-video_scale_zoom	Vullen (ZOOM, behoudt verhouding)
-video_scale_fill	Uitrekken (FILL, kan vervormen)
 video_scale_toggle	Uitsnede wijzigen
 settings_search_hint	Instellingen zoeken…
 settings_no_results	Geen instellingen voor deze zoekopdracht.
@@ -192,54 +181,7 @@ settings_section_about	Hulp en over Stone
 playback_section_mode	Modus en kwaliteit
 playback_section_behavior	Gedrag
 audio_mode	Afspeelmodus
-system_diagnostics	Geavanceerde systeemdiagnose
-system_diagnostics_hint	Status van Stone, geheugen, CPU, audio, batterij en temperatuur op aanvraag.
-diagnostics_system_status	Systeemstatus
-diagnostics_device	Apparaat
-diagnostics_device_model	Model
-diagnostics_api_level	API-niveau
-audio_diagnostics_intro	Deze gegevens worden alleen gelezen als je dit scherm opent. Stone houdt niets op de achtergrond bij.
-refresh_metrics	Gegevens vernieuwen
-device_ram_used	Gebruikt RAM van apparaat
-ram_available	Beschikbaar RAM
-process_heap	Geheugen van Stone
-battery_level	Batterij
-diagnostics_running	Bezig met analyseren…
-start_diagnostics	Diagnose starten
-diagnostics_summary	Samenvatting
-device_memory	Apparaatgeheugen
-diagnostics_audio	Audio
-audio_ab_title	A/B-audiotest (alleen diagnose)
-audio_ab_hint	A behoudt het huidige gedrag. B slaat LoudnessEnhancer over zonder het volume van Android of Stone te wijzigen.
-audio_ab_mode_a	Modus A: huidig gedrag
-audio_ab_mode_b	Modus B: zonder LoudnessEnhancer
-audio_ab_mark_loud	Versterking markeren
-audio_ab_mark_normal	Normalisatie markeren
-diagnostics_energy	Energie
-diagnostics_advanced	Geavanceerde diagnose
-diagnostic_status	Status
-cpu_stone	CPU van Stone
-cpu_threads	Actieve threads
-pss_total	PSS totaal
-pss_native	PSS native
-pss_dalvik	PSS beheerd
-native_heap	Native heap
-audio_route	Audioroute
-audio_errors	Afspeelfouten
-audio_latency	Latentie
-battery_temperature	Batterijtemperatuur
-charging_state	Opladen
-charging	Wordt opgeladen
-not_charging	Wordt niet opgeladen
-thermal_status	Thermische status
-low_memory	Weinig geheugen
-low_memory_threshold	Drempel voor weinig geheugen
-session_samples	Metingen in sessie
 not_available	Niet beschikbaar
-stone_consumption	Verbruik van Stone
-stone_consumption_hint	Gegevens van alleen het Stone-proces; dit is niet het totale verbruik van de telefoon.
-diagnostics_limitations	Echte latentie, exact verbruik in mAh en sommige apparaatkenmerken zijn niet beschikbaar via de gewone Android-API's. Ze worden niet als echte metingen getoond.
-export_diagnostics	JSON-rapport delen
 audio_mode_intro	Kies hoe je naar je muziek wilt luisteren.
 audio_mode_battery	Batterijbesparing
 audio_mode_balanced	Gebalanceerd
@@ -300,7 +242,6 @@ notify_new_files	Melden bij nieuwe bestanden
 audio_output_intro	Bekijk welke uitvoer Android nu gebruikt. Geavanceerde keuze hangt af van het systeem en de verbonden apparaten.
 audio_output_current	Huidige uitvoer
 audio_output_open_settings	Geluidsinstellingen van systeem openen
-restore_defaults	Standaard herstellen
 playlist_cover_title	Hoes van afspeellijst
 playlist_cover_message	Kies een eigen hoes of ga terug naar het automatische mozaïek van hoezen.
 choose_cover	Hoes kiezen
@@ -483,7 +424,6 @@ lyrics_file_saved	Songtekst ook in het bestand opgeslagen: hij gaat mee als je h
 lyrics_file_failed	Songtekst in Stone opgeslagen, maar niet in het bestand: %1$s
 lyrics_file_unsupported	Songtekst in Stone opgeslagen. Alleen .mmpt2-bestanden kunnen de songtekst in het bestand bewaren.
 settings_section_audio	Audio
-settings_section_video	Video
 settings_section_notifications	Meldingen
 personalization_title	Thema en personalisatie
 notify_songs	Nieuwe nummers

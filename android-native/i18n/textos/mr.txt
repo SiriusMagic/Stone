@@ -90,7 +90,6 @@ selected_count#one	%1$d निवडले
 selected_count#other	%1$d निवडले
 delete_selected_message#one	निवडलेले %1$d गाणे हटवायचे?
 delete_selected_message#other	निवडलेली %1$d गाणी हटवायची?
-video_scale	स्केल
 default_value	डीफॉल्ट
 off	बंद
 minutes_later#one	%1$d मिनिटानंतर
@@ -170,18 +169,8 @@ immersive_screen	पूर्ण स्क्रीन
 immersive_screen_hint	संपूर्ण ॲपमध्ये सिस्टम बार लपवते: मुख्यपृष्ठ, लायब्ररी, प्लेअर, व्हिडिओ, प्लेलिस्ट आणि सेटिंग्ज. Android जेश्चरने ते तात्पुरते दाखवू शकते.
 settings_language	भाषा
 settings_playback	प्लेबॅक सेटिंग्ज
-video_settings	व्हिडिओ
-video_settings_hint	आडवे व्हिडिओ पूर्ण स्क्रीनवर उघडतात आणि विकृत न होता ती भरतात. क्रॉपिंग प्लेअरच्या नियंत्रणांमध्ये बदलता येते.
-video_controls	व्हिडिओ नियंत्रणे
-video_controls_hint	पूर्वावलोकन आणि व्हिडिओ प्लेअरखालील आयकॉन निवडा आणि व्यवस्थित करा.
 video_preview_empty	व्हिडिओ पूर्वावलोकन
 video_preview_empty_hint	आधी व्हिडिओ निवडा. Stone येथे शेवटचा वाजवलेला जतन करेल.
-move_up	वर हलवा
-move_down	खाली हलवा
-video_scale_auto	स्वयंचलित (आडवे असल्यास ZOOM, उभे असल्यास FIT)
-video_scale_fit	बसवा (FIT, क्रॉप न करता)
-video_scale_zoom	भरा (ZOOM, प्रमाण राखते)
-video_scale_fill	ताणा (FILL, विकृत होऊ शकते)
 video_scale_toggle	क्रॉपिंग बदला
 settings_search_hint	सेटिंग्ज शोधा…
 settings_no_results	या शोधासाठी कोणतीही सेटिंग्ज नाहीत.
@@ -192,54 +181,7 @@ settings_section_about	मदत आणि Stone बद्दल
 playback_section_mode	मोड आणि गुणवत्ता
 playback_section_behavior	वर्तन
 audio_mode	प्लेबॅक मोड
-system_diagnostics	प्रगत सिस्टम निदान
-system_diagnostics_hint	Stone ची स्थिती, मेमरी, CPU, ऑडिओ, बॅटरी आणि तापमान — गरज असेल तेव्हा.
-diagnostics_system_status	सिस्टम स्थिती
-diagnostics_device	डिव्हाइस
-diagnostics_device_model	मॉडेल
-diagnostics_api_level	API स्तर
-audio_diagnostics_intro	हा डेटा फक्त ही स्क्रीन उघडल्यावर वाचला जातो. Stone पार्श्वभूमीत काहीही निरीक्षण करत नाही.
-refresh_metrics	डेटा रीफ्रेश करा
-device_ram_used	डिव्हाइसची वापरलेली RAM
-ram_available	उपलब्ध RAM
-process_heap	Stone ची मेमरी
-battery_level	बॅटरी
-diagnostics_running	विश्लेषण सुरू आहे…
-start_diagnostics	निदान सुरू करा
-diagnostics_summary	सारांश
-device_memory	डिव्हाइस मेमरी
-diagnostics_audio	ऑडिओ
-audio_ab_title	ऑडिओ A/B चाचणी (फक्त निदान)
-audio_ab_hint	A सध्याचे वर्तन ठेवते. B Android किंवा Stone चा आवाज न बदलता LoudnessEnhancer वगळते.
-audio_ab_mode_a	मोड A: सध्याचे वर्तन
-audio_ab_mode_b	मोड B: LoudnessEnhancer शिवाय
-audio_ab_mark_loud	वाढ चिन्हांकित करा
-audio_ab_mark_normal	समानता चिन्हांकित करा
-diagnostics_energy	ऊर्जा
-diagnostics_advanced	प्रगत निदान
-diagnostic_status	स्थिती
-cpu_stone	Stone CPU
-cpu_threads	सक्रिय थ्रेड
-pss_total	एकूण PSS
-pss_native	नेटिव्ह PSS
-pss_dalvik	व्यवस्थापित PSS
-native_heap	नेटिव्ह heap
-audio_route	ऑडिओ मार्ग
-audio_errors	प्लेबॅक त्रुटी
-audio_latency	विलंब
-battery_temperature	बॅटरी तापमान
-charging_state	चार्जिंग
-charging	चार्ज होत आहे
-not_charging	चार्ज होत नाही
-thermal_status	औष्णिक स्थिती
-low_memory	मेमरी कमी आहे
-low_memory_threshold	कमी मेमरी मर्यादा
-session_samples	सत्रातील नमुने
 not_available	उपलब्ध नाही
-stone_consumption	Stone चा वापर
-stone_consumption_hint	फक्त Stone प्रक्रियेचा डेटा; फोनचा एकूण वापर नाही.
-diagnostics_limitations	प्रत्यक्ष विलंब, mAh मध्ये नेमका वापर आणि डिव्हाइसची काही वैशिष्ट्ये सार्वजनिक Android API द्वारे उपलब्ध नाहीत. ती प्रत्यक्ष मोजमाप म्हणून दाखवली जात नाहीत.
-export_diagnostics	JSON अहवाल शेअर करा
 audio_mode_intro	तुम्हाला संगीत कसे ऐकायचे आहे ते निवडा.
 audio_mode_battery	बॅटरी बचत
 audio_mode_balanced	संतुलित
@@ -300,7 +242,6 @@ notify_new_files	नवीन फाइल्सबद्दल सूचना
 audio_output_intro	Android सध्या कोणता आउटपुट वापरत आहे ते पाहा. प्रगत निवड सिस्टम आणि कनेक्ट केलेल्या डिव्हाइसवर अवलंबून असते.
 audio_output_current	सध्याचा आउटपुट
 audio_output_open_settings	सिस्टम ऑडिओ सेटिंग्ज उघडा
-restore_defaults	डीफॉल्ट पुनर्संचयित करा
 playlist_cover_title	प्लेलिस्ट कव्हर
 playlist_cover_message	तुमचे स्वतःचे कव्हर निवडा किंवा स्वयंचलित कव्हरच्या मोझॅककडे परत जा.
 choose_cover	कव्हर निवडा
@@ -483,7 +424,6 @@ lyrics_file_saved	बोल फाइलमध्येही जतन झा�
 lyrics_file_failed	बोल Stone मध्ये जतन झाले पण फाइलमध्ये नाही: %1$s
 lyrics_file_unsupported	बोल Stone मध्ये जतन झाले. फक्त .mmpt2 फाइल्स बोल स्वतःमध्ये ठेवू शकतात.
 settings_section_audio	ऑडिओ
-settings_section_video	व्हिडिओ
 settings_section_notifications	सूचना
 personalization_title	थीम आणि वैयक्तिकरण
 notify_songs	नवीन गाणी

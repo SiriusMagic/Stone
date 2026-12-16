@@ -90,7 +90,6 @@ selected_count#one	%1$d ተመርጧል
 selected_count#other	%1$d ተመርጠዋል
 delete_selected_message#one	የተመረጠው %1$d ዘፈን ይሰረዝ?
 delete_selected_message#other	የተመረጡት %1$d ዘፈኖች ይሰረዙ?
-video_scale	ልኬት
 default_value	ነባሪ
 off	ጠፍቷል
 minutes_later#one	ከ%1$d ደቂቃ በኋላ
@@ -170,18 +169,8 @@ immersive_screen	ሙሉ ማያ ገጽ
 immersive_screen_hint	በመላው መተግበሪያ የስርዓት አሞሌዎችን ይደብቃል፦ መነሻ፣ ቤተ-መዘክር፣ ማጫወቻ፣ ቪዲዮዎች፣ ዝርዝሮች እና ቅንብሮች። Android በምልክት ለጊዜው ሊያሳያቸው ይችላል።
 settings_language	ቋንቋ
 settings_playback	የማጫወት ቅንብሮች
-video_settings	ቪዲዮ
-video_settings_hint	አግድም ቪዲዮዎች በሙሉ ማያ ገጽ ይከፈታሉ እና ሳይዛቡ ይሞሉታል። መቁረጡን በማጫወቻው መቆጣጠሪያዎች መቀየር ይችላሉ።
-video_controls	የቪዲዮ መቆጣጠሪያዎች
-video_controls_hint	በቅድመ-እይታው እና በቪዲዮ ማጫወቻው ስር ያሉትን አዶዎች ይምረጡ እና ያደራጁ።
 video_preview_empty	የቪዲዮ ቅድመ-እይታ
 video_preview_empty_hint	መጀመሪያ ቪዲዮ ይምረጡ። Stone የመጨረሻውን የተጫወተውን እዚህ ያስቀምጣል።
-move_up	ወደ ላይ አንቀሳቅስ
-move_down	ወደ ታች አንቀሳቅስ
-video_scale_auto	ራስ-ሰር (አግድም ሲሆን ZOOM፣ ቁመታዊ ሲሆን FIT)
-video_scale_fit	አስማማ (FIT፣ ሳይቆረጥ)
-video_scale_zoom	ሙላ (ZOOM፣ ምጣኔውን ይጠብቃል)
-video_scale_fill	ዘርጋ (FILL፣ ሊያዛባ ይችላል)
 video_scale_toggle	መቁረጡን ቀይር
 settings_search_hint	ቅንብሮችን ፈልግ…
 settings_no_results	ለዚህ ፍለጋ ምንም ቅንብር የለም።
@@ -192,54 +181,7 @@ settings_section_about	እገዛ እና ስለ Stone
 playback_section_mode	ሁነታ እና ጥራት
 playback_section_behavior	ባህሪ
 audio_mode	የማጫወት ሁነታ
-system_diagnostics	የላቀ የስርዓት ምርመራ
-system_diagnostics_hint	የStone ሁኔታ፣ ማህደረ ትውስታ፣ CPU፣ ድምፅ፣ ባትሪ እና ሙቀት — ሲያስፈልግ።
-diagnostics_system_status	የስርዓት ሁኔታ
-diagnostics_device	መሣሪያ
-diagnostics_device_model	ሞዴል
-diagnostics_api_level	የAPI ደረጃ
-audio_diagnostics_intro	ይህ መረጃ የሚነበበው ይህን ማያ ገጽ ሲከፍቱ ብቻ ነው። Stone በጀርባ ምንም አይከታተልም።
-refresh_metrics	መረጃውን አድስ
-device_ram_used	በመሣሪያው ጥቅም ላይ የዋለ RAM
-ram_available	የሚገኝ RAM
-process_heap	የStone ማህደረ ትውስታ
-battery_level	ባትሪ
-diagnostics_running	እየተተነተነ ነው…
-start_diagnostics	ምርመራ ጀምር
-diagnostics_summary	ማጠቃለያ
-device_memory	የመሣሪያ ማህደረ ትውስታ
-diagnostics_audio	ድምፅ
-audio_ab_title	የድምፅ A/B ሙከራ (ለምርመራ ብቻ)
-audio_ab_hint	A የአሁኑን ባህሪ ይጠብቃል። B የAndroidን ወይም የStoneን የድምፅ መጠን ሳይቀይር LoudnessEnhancerን ያልፋል።
-audio_ab_mode_a	ሁነታ A፦ የአሁኑ ባህሪ
-audio_ab_mode_b	ሁነታ B፦ ያለ LoudnessEnhancer
-audio_ab_mark_loud	ጭማሪን ምልክት አድርግ
-audio_ab_mark_normal	እኩልነትን ምልክት አድርግ
-diagnostics_energy	ኃይል
-diagnostics_advanced	የላቀ ምርመራ
-diagnostic_status	ሁኔታ
-cpu_stone	የStone CPU
-cpu_threads	ንቁ ክሮች
-pss_total	ጠቅላላ PSS
-pss_native	ቤተኛ PSS
-pss_dalvik	የሚተዳደር PSS
-native_heap	ቤተኛ heap
-audio_route	የድምፅ መንገድ
-audio_errors	የማጫወት ስህተቶች
-audio_latency	መዘግየት
-battery_temperature	የባትሪ ሙቀት
-charging_state	ኃይል መሙላት
-charging	ኃይል እየሞላ ነው
-not_charging	ኃይል እየሞላ አይደለም
-thermal_status	የሙቀት ሁኔታ
-low_memory	ማህደረ ትውስታ ዝቅተኛ ነው
-low_memory_threshold	የዝቅተኛ ማህደረ ትውስታ ገደብ
-session_samples	በክፍለ-ጊዜው ውስጥ ያሉ ናሙናዎች
 not_available	አይገኝም
-stone_consumption	የStone ፍጆታ
-stone_consumption_hint	የStone ሂደት መረጃ ብቻ፤ የስልኩ አጠቃላይ ፍጆታ አይደለም።
-diagnostics_limitations	ትክክለኛ መዘግየት፣ በmAh ትክክለኛ ፍጆታ እና አንዳንድ የመሣሪያ ባህሪያት በህዝባዊ የAndroid API-ዎች አይገኙም። እንደ ትክክለኛ ልኬቶች አይታዩም።
-export_diagnostics	የJSON ሪፖርት አጋራ
 audio_mode_intro	ሙዚቃን እንዴት ማዳመጥ እንደሚፈልጉ ይምረጡ።
 audio_mode_battery	ባትሪ ቆጣቢ
 audio_mode_balanced	ሚዛናዊ
@@ -300,7 +242,6 @@ notify_new_files	ስለ አዲስ ፋይሎች ማሳወቂያዎች
 audio_output_intro	Android አሁን የትኛውን ውፅዓት እንደሚጠቀም ይመልከቱ። የላቀ ምርጫ በስርዓቱ እና በተገናኙ መሣሪያዎች ይወሰናል።
 audio_output_current	የአሁኑ ውፅዓት
 audio_output_open_settings	የስርዓት የድምፅ ቅንብሮችን ክፈት
-restore_defaults	ነባሪዎችን መልስ
 playlist_cover_title	የዝርዝሩ ሽፋን
 playlist_cover_message	የራስዎን ሽፋን ይምረጡ ወይም ወደ ራስ-ሰር የሽፋኖች ሞዛይክ ይመለሱ።
 choose_cover	ሽፋን ምረጥ
@@ -483,7 +424,6 @@ lyrics_file_saved	ግጥሙ በፋይሉ ውስጥም ተቀምጧል፦ ዘፈ�
 lyrics_file_failed	ግጥሙ በStone ውስጥ ተቀምጧል ግን በፋይሉ ውስጥ አይደለም፦ %1$s
 lyrics_file_unsupported	ግጥሙ በStone ውስጥ ተቀምጧል። ግጥምን በውስጣቸው ማስቀመጥ የሚችሉት .mmpt2 ፋይሎች ብቻ ናቸው።
 settings_section_audio	ድምፅ
-settings_section_video	ቪዲዮ
 settings_section_notifications	ማሳወቂያዎች
 personalization_title	ገጽታ እና ግላዊ ማድረግ
 notify_songs	አዲስ ዘፈኖች

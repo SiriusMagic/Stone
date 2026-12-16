@@ -94,7 +94,6 @@ selected_count#other	%1$d selectate
 delete_selected_message#one	Ștergeți %1$d melodie selectată?
 delete_selected_message#few	Ștergeți %1$d melodii selectate?
 delete_selected_message#other	Ștergeți %1$d de melodii selectate?
-video_scale	Scalare
 default_value	Implicit
 off	Dezactivat
 minutes_later#one	Peste %1$d minut
@@ -177,18 +176,8 @@ immersive_screen	Ecran complet
 immersive_screen_hint	Ascunde barele sistemului în toată aplicația: acasă, bibliotecă, player, videoclipuri, playlisturi și setări. Android le poate afișa temporar cu un gest.
 settings_language	Limbă
 settings_playback	Setări de redare
-video_settings	Video
-video_settings_hint	Videoclipurile orizontale se deschid pe tot ecranul și îl umplu fără deformare. Puteți schimba decuparea din comenzile playerului.
-video_controls	Comenzi video
-video_controls_hint	Alegeți și ordonați pictogramele de sub previzualizare și din playerul video.
 video_preview_empty	Previzualizare video
 video_preview_empty_hint	Începeți prin a alege un videoclip. Stone va păstra aici ultimul redat.
-move_up	Mutați în sus
-move_down	Mutați în jos
-video_scale_auto	Auto (ZOOM orizontal, FIT vertical)
-video_scale_fit	Încadrare (FIT, fără decupare)
-video_scale_zoom	Umplere (ZOOM, păstrează proporția)
-video_scale_fill	Întindere (FILL, poate deforma)
 video_scale_toggle	Schimbați decuparea
 settings_search_hint	Căutați în setări…
 settings_no_results	Nu există setări pentru această căutare.
@@ -199,54 +188,7 @@ settings_section_about	Ajutor și despre Stone
 playback_section_mode	Mod și calitate
 playback_section_behavior	Comportament
 audio_mode	Mod de redare
-system_diagnostics	Diagnosticare avansată a sistemului
-system_diagnostics_hint	Starea Stone, memorie, CPU, audio, baterie și temperatură la cerere.
-diagnostics_system_status	Starea sistemului
-diagnostics_device	Dispozitiv
-diagnostics_device_model	Model
-diagnostics_api_level	Nivel API
-audio_diagnostics_intro	Aceste date se citesc doar când deschideți acest ecran. Stone nu monitorizează nimic în fundal.
-refresh_metrics	Actualizați datele
-device_ram_used	RAM folosită pe dispozitiv
-ram_available	RAM disponibilă
-process_heap	Memoria Stone
-battery_level	Baterie
-diagnostics_running	Se analizează…
-start_diagnostics	Porniți diagnosticarea
-diagnostics_summary	Rezumat
-device_memory	Memoria dispozitivului
-diagnostics_audio	Audio
-audio_ab_title	Test audio A/B (doar diagnosticare)
-audio_ab_hint	A păstrează comportamentul actual. B omite LoudnessEnhancer fără a schimba volumul Android sau Stone.
-audio_ab_mode_a	Modul A: comportamentul actual
-audio_ab_mode_b	Modul B: fără LoudnessEnhancer
-audio_ab_mark_loud	Marcați amplificarea
-audio_ab_mark_normal	Marcați normalizarea
-diagnostics_energy	Energie
-diagnostics_advanced	Diagnosticare avansată
-diagnostic_status	Stare
-cpu_stone	CPU Stone
-cpu_threads	Fire active
-pss_total	PSS total
-pss_native	PSS nativ
-pss_dalvik	PSS gestionat
-native_heap	Heap nativ
-audio_route	Traseu audio
-audio_errors	Erori de redare
-audio_latency	Latență
-battery_temperature	Temperatura bateriei
-charging_state	Încărcare
-charging	Se încarcă
-not_charging	Nu se încarcă
-thermal_status	Stare termică
-low_memory	Memorie redusă
-low_memory_threshold	Prag de memorie redusă
-session_samples	Măsurători din sesiune
 not_available	Indisponibil
-stone_consumption	Consumul Stone
-stone_consumption_hint	Date doar ale procesului Stone; nu este consumul total al telefonului.
-diagnostics_limitations	Latența reală, consumul exact în mAh și unele proprietăți ale dispozitivului nu sunt disponibile prin API-urile Android obișnuite. Nu sunt afișate ca măsurători reale.
-export_diagnostics	Distribuiți raportul JSON
 audio_mode_intro	Alegeți cum vreți să ascultați muzica.
 audio_mode_battery	Economisire baterie
 audio_mode_balanced	Echilibrat
@@ -307,7 +249,6 @@ notify_new_files	Notificați fișierele noi
 audio_output_intro	Vedeți ce ieșire folosește Android acum. Selecția avansată depinde de sistem și de dispozitivele conectate.
 audio_output_current	Ieșirea curentă
 audio_output_open_settings	Deschideți setările audio ale sistemului
-restore_defaults	Restabiliți valorile implicite
 playlist_cover_title	Coperta playlistului
 playlist_cover_message	Alegeți o copertă proprie sau reveniți la mozaicul automat de coperte.
 choose_cover	Alegeți coperta
@@ -493,7 +434,6 @@ lyrics_file_saved	Versuri salvate și în fișier: călătoresc cu melodia când
 lyrics_file_failed	Versuri salvate în Stone, dar nu în fișier: %1$s
 lyrics_file_unsupported	Versuri salvate în Stone. Doar fișierele .mmpt2 pot păstra versurile în interiorul fișierului.
 settings_section_audio	Audio
-settings_section_video	Video
 settings_section_notifications	Notificări
 personalization_title	Temă și personalizare
 notify_songs	Melodii noi

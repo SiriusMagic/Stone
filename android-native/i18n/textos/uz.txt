@@ -90,7 +90,6 @@ selected_count#one	%1$d ta tanlandi
 selected_count#other	%1$d ta tanlandi
 delete_selected_message#one	Tanlangan %1$d ta qo'shiq o'chirilsinmi?
 delete_selected_message#other	Tanlangan %1$d ta qo'shiq o'chirilsinmi?
-video_scale	Masshtab
 default_value	Standart
 off	O'chiq
 minutes_later#one	%1$d daqiqadan keyin
@@ -170,18 +169,8 @@ immersive_screen	To'liq ekran
 immersive_screen_hint	Butun ilovada tizim panellarini yashiradi: bosh sahifa, kutubxona, pleyer, videolar, pleylistlar va sozlamalar. Android ularni imo bilan vaqtincha ko'rsatishi mumkin.
 settings_language	Til
 settings_playback	Ijro sozlamalari
-video_settings	Video
-video_settings_hint	Gorizontal videolar to'liq ekranda ochiladi va uni buzilmasdan to'ldiradi. Kesishni pleyer boshqaruvlarida o'zgartirishingiz mumkin.
-video_controls	Video boshqaruvlari
-video_controls_hint	Oldindan ko'rish va video pleyer ostidagi belgilarni tanlang va tartiblang.
 video_preview_empty	Video oldindan ko'rish
 video_preview_empty_hint	Avval video tanlang. Stone bu yerda oxirgi ijro etilganini saqlaydi.
-move_up	Yuqoriga
-move_down	Pastga
-video_scale_auto	Avtomatik (gorizontalda ZOOM, vertikalda FIT)
-video_scale_fit	Moslash (FIT, kesmasdan)
-video_scale_zoom	To'ldirish (ZOOM, nisbatni saqlaydi)
-video_scale_fill	Cho'zish (FILL, buzishi mumkin)
 video_scale_toggle	Kesishni almashtirish
 settings_search_hint	Sozlamalarni qidirish…
 settings_no_results	Bu qidiruv bo'yicha sozlamalar yo'q.
@@ -192,54 +181,7 @@ settings_section_about	Yordam va Stone haqida
 playback_section_mode	Rejim va sifat
 playback_section_behavior	Xatti-harakat
 audio_mode	Ijro rejimi
-system_diagnostics	Kengaytirilgan tizim diagnostikasi
-system_diagnostics_hint	Stone holati, xotira, CPU, audio, batareya va harorat — kerak bo'lganda.
-diagnostics_system_status	Tizim holati
-diagnostics_device	Qurilma
-diagnostics_device_model	Model
-diagnostics_api_level	API darajasi
-audio_diagnostics_intro	Bu ma'lumotlar faqat shu ekranni ochganingizda o'qiladi. Stone fonda hech narsani kuzatmaydi.
-refresh_metrics	Ma'lumotlarni yangilash
-device_ram_used	Qurilmada band RAM
-ram_available	Bo'sh RAM
-process_heap	Stone xotirasi
-battery_level	Batareya
-diagnostics_running	Tahlil qilinmoqda…
-start_diagnostics	Diagnostikani boshlash
-diagnostics_summary	Xulosa
-device_memory	Qurilma xotirasi
-diagnostics_audio	Audio
-audio_ab_title	Audio A/B sinovi (faqat diagnostika)
-audio_ab_hint	A joriy xatti-harakatni saqlaydi. B Android yoki Stone ovozini o'zgartirmasdan LoudnessEnhancer'ni chetlab o'tadi.
-audio_ab_mode_a	A rejimi: joriy xatti-harakat
-audio_ab_mode_b	B rejimi: LoudnessEnhancer'siz
-audio_ab_mark_loud	Kuchayishni belgilash
-audio_ab_mark_normal	Tenglikni belgilash
-diagnostics_energy	Energiya
-diagnostics_advanced	Kengaytirilgan diagnostika
-diagnostic_status	Holat
-cpu_stone	Stone CPU
-cpu_threads	Faol oqimlar
-pss_total	Umumiy PSS
-pss_native	Mahalliy PSS
-pss_dalvik	Boshqariladigan PSS
-native_heap	Mahalliy heap
-audio_route	Audio yo'li
-audio_errors	Ijro xatolari
-audio_latency	Kechikish
-battery_temperature	Batareya harorati
-charging_state	Zaryadlash
-charging	Zaryadlanmoqda
-not_charging	Zaryadlanmayapti
-thermal_status	Issiqlik holati
-low_memory	Xotira kam
-low_memory_threshold	Kam xotira chegarasi
-session_samples	Seansdagi namunalar
 not_available	Mavjud emas
-stone_consumption	Stone sarfi
-stone_consumption_hint	Faqat Stone jarayoni ma'lumotlari; telefonning umumiy sarfi emas.
-diagnostics_limitations	Haqiqiy kechikish, mAh'dagi aniq sarf va qurilmaning ba'zi xususiyatlari umumiy Android API'lari orqali mavjud emas. Ular haqiqiy o'lchov sifatida ko'rsatilmaydi.
-export_diagnostics	JSON hisobotni ulashish
 audio_mode_intro	Musiqani qanday tinglashni tanlang.
 audio_mode_battery	Batareya tejash
 audio_mode_balanced	Muvozanatli
@@ -300,7 +242,6 @@ notify_new_files	Yangi fayllar haqida bildirishnomalar
 audio_output_intro	Android hozir qaysi chiqishdan foydalanayotganini ko'ring. Kengaytirilgan tanlov tizim va ulangan qurilmalarga bog'liq.
 audio_output_current	Joriy chiqish
 audio_output_open_settings	Tizim audio sozlamalarini ochish
-restore_defaults	Standartlarni tiklash
 playlist_cover_title	Pleylist muqovasi
 playlist_cover_message	O'z muqovangizni tanlang yoki avtomatik muqovalar mozaikasiga qayting.
 choose_cover	Muqova tanlash
@@ -483,7 +424,6 @@ lyrics_file_saved	Matn faylga ham saqlandi: qo'shiqni yuborganingizda u bilan bi
 lyrics_file_failed	Matn Stone'da saqlandi, lekin faylda emas: %1$s
 lyrics_file_unsupported	Matn Stone'da saqlandi. Faqat .mmpt2 fayllari matnni o'z ichida saqlay oladi.
 settings_section_audio	Audio
-settings_section_video	Video
 settings_section_notifications	Bildirishnomalar
 personalization_title	Mavzu va shaxsiylashtirish
 notify_songs	Yangi qo'shiqlar

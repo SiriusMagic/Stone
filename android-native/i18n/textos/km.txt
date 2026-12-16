@@ -86,7 +86,6 @@ delete_album	លុបអាល់ប៊ុម
 select_all	ជ្រើសទាំងអស់
 selected_count#other	បានជ្រើស %1$d
 delete_selected_message#other	លុបបទចម្រៀង %1$d ដែលបានជ្រើសឬ?
-video_scale	មាត្រដ្ឋាន
 default_value	លំនាំដើម
 off	បិទ
 minutes_later#other	ក្នុងរយៈពេល %1$d នាទី
@@ -163,18 +162,8 @@ immersive_screen	ពេញអេក្រង់
 immersive_screen_hint	លាក់របារប្រព័ន្ធនៅទូទាំងកម្មវិធី: ទំព័រដើម បណ្ណាល័យ កម្មវិធីចាក់ វីដេអូ បញ្ជីចាក់ និងការកំណត់។ Android អាចបង្ហាញវាមួយភ្លែតដោយកាយវិការ។
 settings_language	ភាសា
 settings_playback	ការកំណត់ការចាក់
-video_settings	វីដេអូ
-video_settings_hint	បើកវីដេអូផ្តេកពេញអេក្រង់ ហើយបំពេញវាដោយមិនបង្ខូចរូប។ ការកាត់អាចប្តូរនៅក្នុងការគ្រប់គ្រងកម្មវិធីចាក់។
-video_controls	ការគ្រប់គ្រងវីដេអូ
-video_controls_hint	ជ្រើស និងតម្រៀបរូបតំណាងដែលនៅក្រោមការមើលជាមុន និងកម្មវិធីចាក់វីដេអូ។
 video_preview_empty	មើលវីដេអូជាមុន
 video_preview_empty_hint	សូមជ្រើសវីដេអូជាមុនសិន។ Stone នឹងរក្សាវីដេអូដែលបានចាក់ចុងក្រោយនៅទីនេះ។
-move_up	ផ្លាស់ទីឡើង
-move_down	ផ្លាស់ទីចុះ
-video_scale_auto	ស្វ័យប្រវត្តិ (ZOOM ពេលផ្តេក FIT ពេលបញ្ឈរ)
-video_scale_fit	សម (FIT គ្មានការកាត់)
-video_scale_zoom	បំពេញ (ZOOM រក្សាសមាមាត្រ)
-video_scale_fill	ពង្រីក (FILL អាចបង្ខូចរូប)
 video_scale_toggle	ប្តូរការកាត់
 settings_search_hint	ស្វែងរកការកំណត់…
 settings_no_results	គ្មានការកំណត់សម្រាប់ការស្វែងរកនេះទេ។
@@ -185,54 +174,7 @@ settings_section_about	ជំនួយ និងអំពី Stone
 playback_section_mode	របៀប និងគុណភាព
 playback_section_behavior	ឥរិយាបថ
 audio_mode	របៀបចាក់
-system_diagnostics	ការវិនិច្ឆ័យប្រព័ន្ធកម្រិតខ្ពស់
-system_diagnostics_hint	ស្ថានភាព Stone អង្គចងចាំ CPU សំឡេង ថ្ម និងសីតុណ្ហភាព — ពេលអ្នកត្រូវការ។
-diagnostics_system_status	ស្ថានភាពប្រព័ន្ធ
-diagnostics_device	ឧបករណ៍
-diagnostics_device_model	ម៉ូដែល
-diagnostics_api_level	កម្រិត API
-audio_diagnostics_intro	ទិន្នន័យនេះត្រូវបានអានតែពេលបើកអេក្រង់នេះប៉ុណ្ណោះ។ Stone មិនតាមដានអ្វីនៅផ្ទៃខាងក្រោយទេ។
-refresh_metrics	ធ្វើឱ្យទិន្នន័យថ្មី
-device_ram_used	RAM ដែលបានប្រើក្នុងឧបករណ៍
-ram_available	RAM ដែលនៅសល់
-process_heap	អង្គចងចាំ Stone
-battery_level	ថ្ម
-diagnostics_running	កំពុងវិភាគ…
-start_diagnostics	ចាប់ផ្តើមការវិនិច្ឆ័យ
-diagnostics_summary	សេចក្តីសង្ខេប
-device_memory	អង្គចងចាំឧបករណ៍
-diagnostics_audio	សំឡេង
-audio_ab_title	ការសាកល្បងសំឡេង A/B (សម្រាប់វិនិច្ឆ័យតែប៉ុណ្ណោះ)
-audio_ab_hint	A រក្សាឥរិយាបថបច្ចុប្បន្ន។ B រំលង LoudnessEnhancer ដោយមិនប្តូរកម្រិតសំឡេង Android ឬ Stone។
-audio_ab_mode_a	របៀប A: ឥរិយាបថបច្ចុប្បន្ន
-audio_ab_mode_b	របៀប B: គ្មាន LoudnessEnhancer
-audio_ab_mark_loud	សម្គាល់ថាខ្លាំងជាង
-audio_ab_mark_normal	សម្គាល់ថាស្មើគ្នា
-diagnostics_energy	ថាមពល
-diagnostics_advanced	ការវិនិច្ឆ័យកម្រិតខ្ពស់
-diagnostic_status	ស្ថានភាព
-cpu_stone	CPU របស់ Stone
-cpu_threads	thread កំពុងដំណើរការ
-pss_total	PSS សរុប
-pss_native	PSS ដើម
-pss_dalvik	PSS ដែលបានគ្រប់គ្រង
-native_heap	heap ដើម
-audio_route	ផ្លូវសំឡេង
-audio_errors	កំហុសចាក់
-audio_latency	ភាពយឺត
-battery_temperature	សីតុណ្ហភាពថ្ម
-charging_state	ការសាក
-charging	កំពុងសាក
-not_charging	មិនកំពុងសាក
-thermal_status	ស្ថានភាពកម្ដៅ
-low_memory	អង្គចងចាំទាប
-low_memory_threshold	កម្រិតអង្គចងចាំទាប
-session_samples	គំរូក្នុងវគ្គ
 not_available	មិនមាន
-stone_consumption	ការប្រើប្រាស់របស់ Stone
-stone_consumption_hint	ទិន្នន័យរបស់ដំណើរការ Stone តែប៉ុណ្ណោះ មិនមែនការប្រើប្រាស់សរុបរបស់ទូរសព្ទទេ។
-diagnostics_limitations	ភាពយឺតពិតប្រាកដ ការប្រើប្រាស់ជាក់លាក់ជា mAh និងព័ត៌មានលម្អិតមួយចំនួនរបស់ឧបករណ៍ មិនមានតាម API សាធារណៈរបស់ Android ទេ។ វាមិនត្រូវបានបង្ហាញជាការវាស់វែងពិតទេ។
-export_diagnostics	ចែករំលែករបាយការណ៍ JSON
 audio_mode_intro	ជ្រើសរបៀបដែលអ្នកចង់ស្តាប់តន្ត្រី។
 audio_mode_battery	សន្សំថ្ម
 audio_mode_balanced	តុល្យភាព
@@ -293,7 +235,6 @@ notify_new_files	ការជូនដំណឹងឯកសារថ្មី
 audio_output_intro	មើលថា Android កំពុងប្រើច្រកចេញសំឡេងណា។ ការជ្រើសកម្រិតខ្ពស់អាស្រ័យលើប្រព័ន្ធ និងឧបករណ៍ដែលបានភ្ជាប់។
 audio_output_current	ច្រកចេញបច្ចុប្បន្ន
 audio_output_open_settings	បើកការកំណត់សំឡេងប្រព័ន្ធ
-restore_defaults	ស្តារលំនាំដើម
 playlist_cover_title	គម្របបញ្ជីចាក់
 playlist_cover_message	ជ្រើសគម្របរបស់អ្នក ឬត្រឡប់ទៅម៉ូសាអ៊ិកគម្របស្វ័យប្រវត្តិ។
 choose_cover	ជ្រើសគម្រប
@@ -473,7 +414,6 @@ lyrics_file_saved	ទំនុកច្រៀងក៏ត្រូវបាន�
 lyrics_file_failed	ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone ប៉ុន្តែមិនមែនក្នុងឯកសារទេ: %1$s
 lyrics_file_unsupported	ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone។ មានតែឯកសារ .mmpt2 ទេដែលអាចផ្ទុកទំនុកច្រៀងនៅខាងក្នុង។
 settings_section_audio	សំឡេង
-settings_section_video	វីដេអូ
 settings_section_notifications	ការជូនដំណឹង
 personalization_title	រចនាបថ និងការប្តូរតាមបំណង
 notify_songs	បទចម្រៀងថ្មី

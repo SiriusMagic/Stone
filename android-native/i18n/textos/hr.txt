@@ -94,7 +94,6 @@ selected_count#other	%1$d odabranih
 delete_selected_message#one	Izbrisati %1$d odabranu pjesmu?
 delete_selected_message#few	Izbrisati %1$d odabrane pjesme?
 delete_selected_message#other	Izbrisati %1$d odabranih pjesama?
-video_scale	Mjerilo
 default_value	Zadano
 off	Isključi
 minutes_later#one	Za %1$d minutu
@@ -177,18 +176,8 @@ immersive_screen	Cijeli zaslon
 immersive_screen_hint	Skriva trake sustava u cijeloj aplikaciji: početna, knjižnica, reproduktor, videozapisi, popisi i postavke. Android ih može privremeno prikazati pokretom.
 settings_language	Jezik
 settings_playback	Postavke reprodukcije
-video_settings	Video
-video_settings_hint	Vodoravni videozapisi otvaraju se preko cijelog zaslona i ispunjavaju ga bez izobličenja. Obrezivanje možete promijeniti u kontrolama reproduktora.
-video_controls	Kontrole videozapisa
-video_controls_hint	Odaberite i poredajte ikone ispod pregleda i u videoreproduktoru.
 video_preview_empty	Pregled videozapisa
 video_preview_empty_hint	Počnite odabirom videozapisa. Stone će ovdje čuvati posljednji reproducirani.
-move_up	Pomakni gore
-move_down	Pomakni dolje
-video_scale_auto	Auto (ZOOM vodoravno, FIT okomito)
-video_scale_fit	Prilagodi (FIT, bez obrezivanja)
-video_scale_zoom	Ispuni (ZOOM, zadržava omjer)
-video_scale_fill	Rastegni (FILL, može izobličiti)
 video_scale_toggle	Promijeni obrezivanje
 settings_search_hint	Traži u postavkama…
 settings_no_results	Nema postavki za ovo pretraživanje.
@@ -199,54 +188,7 @@ settings_section_about	Pomoć i o aplikaciji Stone
 playback_section_mode	Način i kvaliteta
 playback_section_behavior	Ponašanje
 audio_mode	Način reprodukcije
-system_diagnostics	Napredna dijagnostika sustava
-system_diagnostics_hint	Stanje aplikacije Stone, memorija, CPU, zvuk, baterija i temperatura na zahtjev.
-diagnostics_system_status	Stanje sustava
-diagnostics_device	Uređaj
-diagnostics_device_model	Model
-diagnostics_api_level	Razina API-ja
-audio_diagnostics_intro	Ti se podaci čitaju samo kada otvorite ovaj zaslon. Stone ništa ne prati u pozadini.
-refresh_metrics	Osvježi podatke
-device_ram_used	Iskorišteni RAM uređaja
-ram_available	Dostupni RAM
-process_heap	Memorija aplikacije Stone
-battery_level	Baterija
-diagnostics_running	Analiziranje…
-start_diagnostics	Pokreni dijagnostiku
-diagnostics_summary	Sažetak
-device_memory	Memorija uređaja
-diagnostics_audio	Zvuk
-audio_ab_title	A/B test zvuka (samo dijagnostika)
-audio_ab_hint	A zadržava trenutačno ponašanje. B izostavlja LoudnessEnhancer bez promjene glasnoće Androida ili aplikacije Stone.
-audio_ab_mode_a	Način A: trenutačno ponašanje
-audio_ab_mode_b	Način B: bez LoudnessEnhancera
-audio_ab_mark_loud	Označi pojačanje
-audio_ab_mark_normal	Označi normalizaciju
-diagnostics_energy	Energija
-diagnostics_advanced	Napredna dijagnostika
-diagnostic_status	Stanje
-cpu_stone	CPU aplikacije Stone
-cpu_threads	Aktivne niti
-pss_total	Ukupni PSS
-pss_native	Izvorni PSS
-pss_dalvik	Upravljani PSS
-native_heap	Izvorna hrpa
-audio_route	Audioputanja
-audio_errors	Pogreške reprodukcije
-audio_latency	Latencija
-battery_temperature	Temperatura baterije
-charging_state	Punjenje
-charging	Puni se
-not_charging	Ne puni se
-thermal_status	Toplinsko stanje
-low_memory	Malo memorije
-low_memory_threshold	Prag niske memorije
-session_samples	Mjerenja u sesiji
 not_available	Nije dostupno
-stone_consumption	Potrošnja aplikacije Stone
-stone_consumption_hint	Podaci samo za proces aplikacije Stone; nije ukupna potrošnja telefona.
-diagnostics_limitations	Stvarna latencija, točna potrošnja u mAh i neka svojstva uređaja nisu dostupni putem uobičajenih API-ja Androida. Ne prikazuju se kao stvarna mjerenja.
-export_diagnostics	Dijeli JSON izvješće
 audio_mode_intro	Odaberite kako želite slušati glazbu.
 audio_mode_battery	Ušteda baterije
 audio_mode_balanced	Uravnoteženo
@@ -307,7 +249,6 @@ notify_new_files	Obavijesti o novim datotekama
 audio_output_intro	Pogledajte koji izlaz Android sada koristi. Napredni odabir ovisi o sustavu i povezanim uređajima.
 audio_output_current	Trenutačni izlaz
 audio_output_open_settings	Otvori postavke zvuka sustava
-restore_defaults	Vrati zadano
 playlist_cover_title	Omot popisa
 playlist_cover_message	Odaberite vlastiti omot ili se vratite na automatski mozaik omota.
 choose_cover	Odaberi omot
@@ -493,7 +434,6 @@ lyrics_file_saved	Tekst spremljen i u datoteku: putuje s pjesmom kada je pošalj
 lyrics_file_failed	Tekst spremljen u Stone, ali ne i u datoteku: %1$s
 lyrics_file_unsupported	Tekst spremljen u Stone. Samo datoteke .mmpt2 mogu čuvati tekst unutar datoteke.
 settings_section_audio	Zvuk
-settings_section_video	Video
 settings_section_notifications	Obavijesti
 personalization_title	Tema i prilagodba
 notify_songs	Nove pjesme

@@ -90,7 +90,6 @@ selected_count#one	%1$d انتخاب شد
 selected_count#other	%1$d انتخاب شد
 delete_selected_message#one	%1$d آهنگ انتخاب‌شده حذف شود؟
 delete_selected_message#other	%1$d آهنگ انتخاب‌شده حذف شوند؟
-video_scale	مقیاس
 default_value	پیش‌فرض
 off	خاموش کردن
 minutes_later#one	%1$d دقیقهٔ دیگر
@@ -170,18 +169,8 @@ immersive_screen	تمام‌صفحه
 immersive_screen_hint	نوارهای سیستم را در کل برنامه پنهان می‌کند: خانه، کتابخانه، پخش‌کننده، ویدیوها، فهرست‌های پخش و تنظیمات. Android ممکن است با یک اشاره آن‌ها را موقتاً نشان دهد.
 settings_language	زبان
 settings_playback	تنظیمات پخش
-video_settings	ویدیو
-video_settings_hint	ویدیوهای افقی تمام‌صفحه باز می‌شوند و بدون اعوجاج صفحه را پر می‌کنند. برش را می‌توانید از کنترل‌های پخش‌کننده تغییر دهید.
-video_controls	کنترل‌های ویدیو
-video_controls_hint	نمادهای زیر پیش‌نمایش و پخش‌کنندهٔ ویدیو را انتخاب و مرتب کنید.
 video_preview_empty	پیش‌نمایش ویدیو
 video_preview_empty_hint	برای شروع یک ویدیو انتخاب کنید. Stone آخرین ویدیوی دیده‌شده را اینجا نگه می‌دارد.
-move_up	انتقال به بالا
-move_down	انتقال به پایین
-video_scale_auto	خودکار (ZOOM افقی، FIT عمودی)
-video_scale_fit	جا دادن (FIT، بدون برش)
-video_scale_zoom	پر کردن (ZOOM، حفظ نسبت)
-video_scale_fill	کشیدن (FILL، ممکن است اعوجاج ایجاد کند)
 video_scale_toggle	تغییر برش
 settings_search_hint	جستجوی تنظیمات…
 settings_no_results	تنظیمی برای این جستجو نیست.
@@ -192,54 +181,7 @@ settings_section_about	راهنما و دربارهٔ Stone
 playback_section_mode	حالت و کیفیت
 playback_section_behavior	رفتار
 audio_mode	حالت پخش
-system_diagnostics	عیب‌یابی پیشرفتهٔ سیستم
-system_diagnostics_hint	وضعیت Stone، حافظه، CPU، صدا، باتری و دما در صورت درخواست.
-diagnostics_system_status	وضعیت سیستم
-diagnostics_device	دستگاه
-diagnostics_device_model	مدل
-diagnostics_api_level	سطح API
-audio_diagnostics_intro	این داده‌ها فقط هنگام باز کردن این صفحه خوانده می‌شوند. Stone چیزی را در پس‌زمینه پایش نمی‌کند.
-refresh_metrics	به‌روزرسانی داده‌ها
-device_ram_used	RAM استفاده‌شدهٔ دستگاه
-ram_available	RAM در دسترس
-process_heap	حافظهٔ Stone
-battery_level	باتری
-diagnostics_running	در حال تحلیل…
-start_diagnostics	شروع عیب‌یابی
-diagnostics_summary	خلاصه
-device_memory	حافظهٔ دستگاه
-diagnostics_audio	صدا
-audio_ab_title	آزمون صدای A/B (فقط عیب‌یابی)
-audio_ab_hint	A رفتار فعلی را حفظ می‌کند. B بدون تغییر صدای Android یا Stone از LoudnessEnhancer صرف‌نظر می‌کند.
-audio_ab_mode_a	حالت A: رفتار فعلی
-audio_ab_mode_b	حالت B: بدون LoudnessEnhancer
-audio_ab_mark_loud	علامت‌گذاری تقویت
-audio_ab_mark_normal	علامت‌گذاری یکنواخت‌سازی
-diagnostics_energy	انرژی
-diagnostics_advanced	عیب‌یابی پیشرفته
-diagnostic_status	وضعیت
-cpu_stone	CPU برای Stone
-cpu_threads	رشته‌های فعال
-pss_total	کل PSS
-pss_native	PSS بومی
-pss_dalvik	PSS مدیریت‌شده
-native_heap	هیپ بومی
-audio_route	مسیر صدا
-audio_errors	خطاهای پخش
-audio_latency	تأخیر
-battery_temperature	دمای باتری
-charging_state	شارژ
-charging	در حال شارژ
-not_charging	در حال شارژ نیست
-thermal_status	وضعیت دمایی
-low_memory	حافظهٔ کم
-low_memory_threshold	آستانهٔ حافظهٔ کم
-session_samples	اندازه‌گیری‌های جلسه
 not_available	در دسترس نیست
-stone_consumption	مصرف Stone
-stone_consumption_hint	داده‌ها فقط مربوط به فرایند Stone است؛ مصرف کل گوشی نیست.
-diagnostics_limitations	تأخیر واقعی، مصرف دقیق برحسب mAh و برخی ویژگی‌های دستگاه از راه APIهای معمول Android در دسترس نیستند. به‌عنوان اندازه‌گیری واقعی نمایش داده نمی‌شوند.
-export_diagnostics	هم‌رسانی گزارش JSON
 audio_mode_intro	انتخاب کنید چگونه می‌خواهید موسیقی گوش دهید.
 audio_mode_battery	صرفه‌جویی باتری
 audio_mode_balanced	متعادل
@@ -300,7 +242,6 @@ notify_new_files	اطلاع از فایل‌های جدید
 audio_output_intro	ببینید Android اکنون از کدام خروجی استفاده می‌کند. انتخاب پیشرفته به سیستم و دستگاه‌های متصل بستگی دارد.
 audio_output_current	خروجی فعلی
 audio_output_open_settings	باز کردن تنظیمات صدای سیستم
-restore_defaults	بازگرداندن پیش‌فرض‌ها
 playlist_cover_title	جلد فهرست پخش
 playlist_cover_message	جلد دلخواه خود را انتخاب کنید یا به موزاییک خودکار جلدها برگردید.
 choose_cover	انتخاب جلد
@@ -483,7 +424,6 @@ lyrics_file_saved	متن ترانه داخل فایل هم ذخیره شد: هن
 lyrics_file_failed	متن ترانه در Stone ذخیره شد، اما نه در فایل: %1$s
 lyrics_file_unsupported	متن ترانه در Stone ذخیره شد. فقط فایل‌های .mmpt2 می‌توانند متن را داخل فایل نگه دارند.
 settings_section_audio	صدا
-settings_section_video	ویدیو
 settings_section_notifications	اعلان‌ها
 personalization_title	پوسته و شخصی‌سازی
 notify_songs	آهنگ‌های جدید

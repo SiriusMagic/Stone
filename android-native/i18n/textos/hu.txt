@@ -90,7 +90,6 @@ selected_count#one	%1$d kijelölve
 selected_count#other	%1$d kijelölve
 delete_selected_message#one	Törli a kijelölt %1$d dalt?
 delete_selected_message#other	Törli a kijelölt %1$d dalt?
-video_scale	Méretezés
 default_value	Alapértelmezett
 off	Kikapcsolás
 minutes_later#one	%1$d perc múlva
@@ -170,18 +169,8 @@ immersive_screen	Teljes képernyő
 immersive_screen_hint	Elrejti a rendszersávokat az egész alkalmazásban: kezdőlap, könyvtár, lejátszó, videók, lejátszási listák és beállítások. Az Android egy kézmozdulattal ideiglenesen megjelenítheti őket.
 settings_language	Nyelv
 settings_playback	Lejátszási beállítások
-video_settings	Videó
-video_settings_hint	A fekvő videók teljes képernyőn nyílnak meg, és torzítás nélkül kitöltik. A vágást a lejátszó vezérlőiben módosíthatja.
-video_controls	Videóvezérlők
-video_controls_hint	Válassza ki és rendezze az előnézet alatti és a videólejátszóban lévő ikonokat.
 video_preview_empty	Videó-előnézet
 video_preview_empty_hint	Kezdje egy videó kiválasztásával. A Stone itt tartja az utoljára lejátszottat.
-move_up	Mozgatás fel
-move_down	Mozgatás le
-video_scale_auto	Auto (ZOOM fekvő, FIT álló)
-video_scale_fit	Illesztés (FIT, vágás nélkül)
-video_scale_zoom	Kitöltés (ZOOM, arány megtartva)
-video_scale_fill	Nyújtás (FILL, torzíthat)
 video_scale_toggle	Vágás módosítása
 settings_search_hint	Keresés a beállításokban…
 settings_no_results	Nincs beállítás ehhez a kereséshez.
@@ -192,54 +181,7 @@ settings_section_about	Súgó és a Stone névjegye
 playback_section_mode	Mód és minőség
 playback_section_behavior	Működés
 audio_mode	Lejátszási mód
-system_diagnostics	Speciális rendszerdiagnosztika
-system_diagnostics_hint	A Stone állapota, memória, CPU, hang, akkumulátor és hőmérséklet igény szerint.
-diagnostics_system_status	Rendszerállapot
-diagnostics_device	Eszköz
-diagnostics_device_model	Modell
-diagnostics_api_level	API-szint
-audio_diagnostics_intro	Ezeket az adatokat csak a képernyő megnyitásakor olvassa be. A Stone semmit nem figyel a háttérben.
-refresh_metrics	Adatok frissítése
-device_ram_used	Az eszköz felhasznált RAM-ja
-ram_available	Szabad RAM
-process_heap	A Stone memóriája
-battery_level	Akkumulátor
-diagnostics_running	Elemzés…
-start_diagnostics	Diagnosztika indítása
-diagnostics_summary	Összegzés
-device_memory	Az eszköz memóriája
-diagnostics_audio	Hang
-audio_ab_title	A/B hangteszt (csak diagnosztika)
-audio_ab_hint	Az A megtartja a jelenlegi működést. A B kihagyja a LoudnessEnhancert az Android vagy a Stone hangerejének módosítása nélkül.
-audio_ab_mode_a	A mód: jelenlegi működés
-audio_ab_mode_b	B mód: LoudnessEnhancer nélkül
-audio_ab_mark_loud	Erősítés megjelölése
-audio_ab_mark_normal	Normalizálás megjelölése
-diagnostics_energy	Energia
-diagnostics_advanced	Speciális diagnosztika
-diagnostic_status	Állapot
-cpu_stone	Stone CPU
-cpu_threads	Aktív szálak
-pss_total	Összes PSS
-pss_native	Natív PSS
-pss_dalvik	Kezelt PSS
-native_heap	Natív kupac
-audio_route	Hangútvonal
-audio_errors	Lejátszási hibák
-audio_latency	Késleltetés
-battery_temperature	Akkumulátor-hőmérséklet
-charging_state	Töltés
-charging	Töltődik
-not_charging	Nem töltődik
-thermal_status	Hőállapot
-low_memory	Kevés memória
-low_memory_threshold	Kevés memória küszöbe
-session_samples	Mérések a munkamenetben
 not_available	Nem érhető el
-stone_consumption	A Stone fogyasztása
-stone_consumption_hint	Csak a Stone folyamat adatai; nem a telefon teljes fogyasztása.
-diagnostics_limitations	A valós késleltetés, a pontos mAh-fogyasztás és egyes eszköztulajdonságok nem érhetők el a szokásos Android API-kon keresztül. Ezek nem jelennek meg valós mérésként.
-export_diagnostics	JSON-jelentés megosztása
 audio_mode_intro	Válassza ki, hogyan szeretne zenét hallgatni.
 audio_mode_battery	Akkumulátorkímélés
 audio_mode_balanced	Kiegyensúlyozott
@@ -300,7 +242,6 @@ notify_new_files	Értesítés új fájlokról
 audio_output_intro	Nézze meg, melyik kimenetet használja most az Android. A speciális választás a rendszertől és a csatlakoztatott eszközöktől függ.
 audio_output_current	Aktuális kimenet
 audio_output_open_settings	Rendszer hangbeállításainak megnyitása
-restore_defaults	Alapértékek visszaállítása
 playlist_cover_title	Lejátszási lista borítója
 playlist_cover_message	Válasszon saját borítót, vagy térjen vissza az automatikus borítómozaikhoz.
 choose_cover	Borító kiválasztása
@@ -483,7 +424,6 @@ lyrics_file_saved	A dalszöveg a fájlba is mentve: a dallal együtt utazik, ha 
 lyrics_file_failed	A dalszöveg a Stone-ban mentve, de a fájlba nem: %1$s
 lyrics_file_unsupported	A dalszöveg a Stone-ban mentve. Csak a .mmpt2 fájlok tárolhatják a dalszöveget a fájlon belül.
 settings_section_audio	Hang
-settings_section_video	Videó
 settings_section_notifications	Értesítések
 personalization_title	Téma és testreszabás
 notify_songs	Új dalok

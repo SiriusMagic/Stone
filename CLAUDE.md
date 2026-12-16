@@ -5,4 +5,4 @@
   (debe pasar todo). Nunca desactives ni saltes una prueba. Lint sin avisos nuevos.
 - Cada versión: usa la habilidad `stone-apk-release`.
 - No traer de vuelta la versión web antigua (ver `README.md`).
-- Cada función nueva llega con **su herramienta MCP y su intención en Arka** (o el motivo de no tenerla), y se anota en el mapa de Inicio (repo aparte): `laucher-mcp/MCP-MAPA.md` (`FAMILIA.md` §13; `python3 tools/mcp_map.py`).
+- Cada función nueva llega con **su herramienta MCP y su intención en Arka** (o el motivo de no tenerla). Documenta solo lo que está implementado y probado: nunca anotes como hecho algo pendiente.

@@ -90,7 +90,6 @@ selected_count#one	%1$d imechaguliwa
 selected_count#other	%1$d zimechaguliwa
 delete_selected_message#one	Ungependa kufuta wimbo %1$d uliochaguliwa?
 delete_selected_message#other	Ungependa kufuta nyimbo %1$d zilizochaguliwa?
-video_scale	Kipimo
 default_value	Chaguomsingi
 off	Zima
 minutes_later#one	Baada ya dakika %1$d
@@ -170,18 +169,8 @@ immersive_screen	Skrini nzima
 immersive_screen_hint	Huficha upau wa mfumo katika programu nzima: mwanzo, maktaba, kicheza, video, orodha na mipangilio. Android inaweza kuzionyesha kwa muda kwa ishara.
 settings_language	Lugha
 settings_playback	Mipangilio ya uchezaji
-video_settings	Video
-video_settings_hint	Video za mlalo hufunguka kwenye skrini nzima na kuijaza bila kupotoshwa. Unaweza kubadilisha ukataji kwenye vidhibiti vya kicheza.
-video_controls	Vidhibiti vya video
-video_controls_hint	Chagua na upange aikoni zilizo chini ya onyesho la kukagua na kwenye kicheza video.
 video_preview_empty	Onyesho la kukagua video
 video_preview_empty_hint	Anza kwa kuchagua video. Stone itaweka hapa ile iliyochezwa mwisho.
-move_up	Sogeza juu
-move_down	Sogeza chini
-video_scale_auto	Otomatiki (ZOOM kwa mlalo, FIT kwa wima)
-video_scale_fit	Toshea (FIT, bila kukata)
-video_scale_zoom	Jaza (ZOOM, huhifadhi uwiano)
-video_scale_fill	Nyoosha (FILL, inaweza kupotosha)
 video_scale_toggle	Badilisha ukataji
 settings_search_hint	Tafuta kwenye mipangilio…
 settings_no_results	Hakuna mipangilio kwa utafutaji huu.
@@ -192,54 +181,7 @@ settings_section_about	Usaidizi na kuhusu Stone
 playback_section_mode	Hali na ubora
 playback_section_behavior	Tabia
 audio_mode	Hali ya uchezaji
-system_diagnostics	Uchunguzi wa kina wa mfumo
-system_diagnostics_hint	Hali ya Stone, kumbukumbu, CPU, sauti, betri na joto unapohitaji.
-diagnostics_system_status	Hali ya mfumo
-diagnostics_device	Kifaa
-diagnostics_device_model	Muundo
-diagnostics_api_level	Kiwango cha API
-audio_diagnostics_intro	Data hii husomwa tu unapofungua skrini hii. Stone haifuatilii chochote chinichini.
-refresh_metrics	Onyesha upya data
-device_ram_used	RAM ya kifaa iliyotumika
-ram_available	RAM inayopatikana
-process_heap	Kumbukumbu ya Stone
-battery_level	Betri
-diagnostics_running	Inachambua…
-start_diagnostics	Anza uchunguzi
-diagnostics_summary	Muhtasari
-device_memory	Kumbukumbu ya kifaa
-diagnostics_audio	Sauti
-audio_ab_title	Jaribio la sauti A/B (uchunguzi pekee)
-audio_ab_hint	A huhifadhi tabia ya sasa. B huruka LoudnessEnhancer bila kubadilisha sauti ya Android wala ya Stone.
-audio_ab_mode_a	Hali A: tabia ya sasa
-audio_ab_mode_b	Hali B: bila LoudnessEnhancer
-audio_ab_mark_loud	Weka alama ya kuongeza
-audio_ab_mark_normal	Weka alama ya kusawazisha
-diagnostics_energy	Nishati
-diagnostics_advanced	Uchunguzi wa kina
-diagnostic_status	Hali
-cpu_stone	CPU ya Stone
-cpu_threads	Nyuzi zinazotumika
-pss_total	Jumla ya PSS
-pss_native	PSS asili
-pss_dalvik	PSS inayodhibitiwa
-native_heap	Hifadhi asili
-audio_route	Njia ya sauti
-audio_errors	Hitilafu za uchezaji
-audio_latency	Ucheleweshaji
-battery_temperature	Joto la betri
-charging_state	Kuchaji
-charging	Inachaji
-not_charging	Haichaji
-thermal_status	Hali ya joto
-low_memory	Kumbukumbu chache
-low_memory_threshold	Kiwango cha kumbukumbu chache
-session_samples	Vipimo katika kipindi
 not_available	Haipatikani
-stone_consumption	Matumizi ya Stone
-stone_consumption_hint	Data ya mchakato wa Stone pekee; si matumizi yote ya simu.
-diagnostics_limitations	Ucheleweshaji halisi, matumizi kamili kwa mAh na baadhi ya sifa za kifaa hazipatikani kupitia API za kawaida za Android. Hazionyeshwi kama vipimo halisi.
-export_diagnostics	Shiriki ripoti ya JSON
 audio_mode_intro	Chagua jinsi unavyotaka kusikiliza muziki.
 audio_mode_battery	Kuokoa betri
 audio_mode_balanced	Uwiano
@@ -300,7 +242,6 @@ notify_new_files	Arifa za faili mpya
 audio_output_intro	Angalia ni utoaji upi Android inatumia sasa. Uchaguzi wa kina unategemea mfumo na vifaa vilivyounganishwa.
 audio_output_current	Utoaji wa sasa
 audio_output_open_settings	Fungua mipangilio ya sauti ya mfumo
-restore_defaults	Rejesha chaguomsingi
 playlist_cover_title	Jalada la orodha
 playlist_cover_message	Chagua jalada lako au rudi kwenye mchanganyiko wa majalada wa kiotomatiki.
 choose_cover	Chagua jalada
@@ -483,7 +424,6 @@ lyrics_file_saved	Maneno yamehifadhiwa pia kwenye faili: husafiri na wimbo unapo
 lyrics_file_failed	Maneno yamehifadhiwa kwenye Stone lakini si kwenye faili: %1$s
 lyrics_file_unsupported	Maneno yamehifadhiwa kwenye Stone. Faili za .mmpt2 pekee zinaweza kuhifadhi maneno ndani yake.
 settings_section_audio	Sauti
-settings_section_video	Video
 settings_section_notifications	Arifa
 personalization_title	Mandhari na ubinafsishaji
 notify_songs	Nyimbo mpya

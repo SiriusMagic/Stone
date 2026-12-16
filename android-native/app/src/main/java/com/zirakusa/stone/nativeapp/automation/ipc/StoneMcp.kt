@@ -15,7 +15,7 @@ import org.json.JSONException
 import org.json.JSONObject
 
 /**
- * Stone's tools for Arka (Gateway Hub): JSON-RPC answered inside the app, over Android IPC only (FAMILIA.md §3). No
+ * Stone's tools for Arka (Gateway Hub): JSON-RPC answered inside the app, over Android IPC only. No
  * server, port, relay or token. Arka is the only caller and decides what may run; here every call still goes through
  * [StoneAutomation] (parameter checks, and CRITICAL actions such as deleting a playlist still ask on the phone).
  */

@@ -90,7 +90,6 @@ selected_count#one	%1$d valgt
 selected_count#other	%1$d valgt
 delete_selected_message#one	Slet %1$d valgt sang?
 delete_selected_message#other	Slet %1$d valgte sange?
-video_scale	Skalering
 default_value	Standard
 off	Slå fra
 minutes_later#one	Om %1$d minut
@@ -170,18 +169,8 @@ immersive_screen	Fuld skærm
 immersive_screen_hint	Skjuler systembjælkerne i hele appen: hjem, bibliotek, afspiller, videoer, playlister og indstillinger. Android kan vise dem midlertidigt med en bevægelse.
 settings_language	Sprog
 settings_playback	Afspilningsindstillinger
-video_settings	Video
-video_settings_hint	Videoer i liggende format åbnes i fuld skærm og fylder den uden forvrængning. Du kan ændre beskæringen i afspillerens knapper.
-video_controls	Videoknapper
-video_controls_hint	Vælg og ordn ikonerne under forhåndsvisningen og i videoafspilleren.
 video_preview_empty	Videoforhåndsvisning
 video_preview_empty_hint	Start med at vælge en video. Stone gemmer den senest afspillede her.
-move_up	Flyt op
-move_down	Flyt ned
-video_scale_auto	Auto (ZOOM liggende, FIT stående)
-video_scale_fit	Tilpas (FIT, uden beskæring)
-video_scale_zoom	Udfyld (ZOOM, bevarer forholdet)
-video_scale_fill	Stræk (FILL, kan forvrænge)
 video_scale_toggle	Skift beskæring
 settings_search_hint	Søg i indstillinger…
 settings_no_results	Ingen indstillinger for denne søgning.
@@ -192,54 +181,7 @@ settings_section_about	Hjælp og om Stone
 playback_section_mode	Tilstand og kvalitet
 playback_section_behavior	Adfærd
 audio_mode	Afspilningstilstand
-system_diagnostics	Avanceret systemdiagnostik
-system_diagnostics_hint	Stones status, hukommelse, CPU, lyd, batteri og temperatur efter behov.
-diagnostics_system_status	Systemstatus
-diagnostics_device	Enhed
-diagnostics_device_model	Model
-diagnostics_api_level	API-niveau
-audio_diagnostics_intro	Disse data læses kun, når du åbner denne skærm. Stone overvåger intet i baggrunden.
-refresh_metrics	Opdatér data
-device_ram_used	Brugt RAM på enheden
-ram_available	Tilgængelig RAM
-process_heap	Stones hukommelse
-battery_level	Batteri
-diagnostics_running	Analyserer…
-start_diagnostics	Start diagnostik
-diagnostics_summary	Oversigt
-device_memory	Enhedens hukommelse
-diagnostics_audio	Lyd
-audio_ab_title	A/B-lydtest (kun diagnostik)
-audio_ab_hint	A bevarer den nuværende adfærd. B springer LoudnessEnhancer over uden at ændre Androids eller Stones lydstyrke.
-audio_ab_mode_a	Tilstand A: nuværende adfærd
-audio_ab_mode_b	Tilstand B: uden LoudnessEnhancer
-audio_ab_mark_loud	Markér forstærkning
-audio_ab_mark_normal	Markér normalisering
-diagnostics_energy	Energi
-diagnostics_advanced	Avanceret diagnostik
-diagnostic_status	Status
-cpu_stone	Stone CPU
-cpu_threads	Aktive tråde
-pss_total	Samlet PSS
-pss_native	Native PSS
-pss_dalvik	Administreret PSS
-native_heap	Native heap
-audio_route	Lydvej
-audio_errors	Afspilningsfejl
-audio_latency	Latens
-battery_temperature	Batteritemperatur
-charging_state	Opladning
-charging	Oplader
-not_charging	Oplader ikke
-thermal_status	Termisk status
-low_memory	Lav hukommelse
-low_memory_threshold	Grænse for lav hukommelse
-session_samples	Målinger i sessionen
 not_available	Ikke tilgængelig
-stone_consumption	Stones forbrug
-stone_consumption_hint	Data kun for Stone-processen; ikke telefonens samlede forbrug.
-diagnostics_limitations	Reel latens, præcist forbrug i mAh og visse enhedsegenskaber er ikke tilgængelige via almindelige Android-API'er. De vises ikke som reelle målinger.
-export_diagnostics	Del JSON-rapport
 audio_mode_intro	Vælg, hvordan du vil lytte til musik.
 audio_mode_battery	Batteribesparelse
 audio_mode_balanced	Balanceret
@@ -300,7 +242,6 @@ notify_new_files	Giv besked om nye filer
 audio_output_intro	Se, hvilken udgang Android bruger nu. Avanceret valg afhænger af systemet og de tilsluttede enheder.
 audio_output_current	Aktuel udgang
 audio_output_open_settings	Åbn systemets lydindstillinger
-restore_defaults	Gendan standard
 playlist_cover_title	Playlistens cover
 playlist_cover_message	Vælg dit eget cover eller vend tilbage til den automatiske covermosaik.
 choose_cover	Vælg cover
@@ -483,7 +424,6 @@ lyrics_file_saved	Sangtekst også gemt i filen: den følger med sangen, når du 
 lyrics_file_failed	Sangtekst gemt i Stone, men ikke i filen: %1$s
 lyrics_file_unsupported	Sangtekst gemt i Stone. Kun .mmpt2-filer kan beholde sangteksten inde i filen.
 settings_section_audio	Lyd
-settings_section_video	Video
 settings_section_notifications	Notifikationer
 personalization_title	Tema og tilpasning
 notify_songs	Nye sange

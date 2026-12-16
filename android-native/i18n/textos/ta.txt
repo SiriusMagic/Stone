@@ -90,7 +90,6 @@ selected_count#one	%1$d தேர்ந்தெடுக்கப்பட்�
 selected_count#other	%1$d தேர்ந்தெடுக்கப்பட்டன
 delete_selected_message#one	தேர்ந்தெடுத்த %1$d பாடலை நீக்கவா?
 delete_selected_message#other	தேர்ந்தெடுத்த %1$d பாடல்களை நீக்கவா?
-video_scale	அளவுமுறை
 default_value	இயல்புநிலை
 off	முடக்கம்
 minutes_later#one	%1$d நிமிடத்தில்
@@ -170,18 +169,8 @@ immersive_screen	முழுத்திரை
 immersive_screen_hint	முழு ஆப்பிலும் சிஸ்டம் பட்டைகளை மறைக்கிறது: முகப்பு, நூலகம், பிளேயர், வீடியோ, பிளேலிஸ்ட்கள், அமைப்புகள். Android சைகை மூலம் அவற்றைச் சிறிது நேரம் காட்டலாம்.
 settings_language	மொழி
 settings_playback	இயக்க அமைப்புகள்
-video_settings	வீடியோ
-video_settings_hint	கிடைமட்ட வீடியோக்கள் முழுத்திரையில் திறந்து, சிதைவின்றி அதை நிரப்பும். வெட்டுதலை பிளேயர் கட்டுப்பாடுகளில் மாற்றலாம்.
-video_controls	வீடியோ கட்டுப்பாடுகள்
-video_controls_hint	முன்னோட்டத்துக்கும் வீடியோ பிளேயருக்கும் கீழுள்ள ஐகான்களைத் தேர்ந்தெடுத்து வரிசைப்படுத்தவும்.
 video_preview_empty	வீடியோ முன்னோட்டம்
 video_preview_empty_hint	முதலில் ஒரு வீடியோவைத் தேர்ந்தெடுக்கவும். கடைசியாக இயக்கியதை Stone இங்கே சேமிக்கும்.
-move_up	மேலே நகர்த்து
-move_down	கீழே நகர்த்து
-video_scale_auto	தானியங்கு (கிடைமட்டமெனில் ZOOM, செங்குத்தெனில் FIT)
-video_scale_fit	பொருத்து (FIT, வெட்டாமல்)
-video_scale_zoom	நிரப்பு (ZOOM, விகிதம் மாறாது)
-video_scale_fill	நீட்டு (FILL, சிதையலாம்)
 video_scale_toggle	வெட்டுதலை மாற்று
 settings_search_hint	அமைப்புகளைத் தேடு…
 settings_no_results	இந்தத் தேடலுக்கு அமைப்புகள் இல்லை.
@@ -192,54 +181,7 @@ settings_section_about	உதவியும் Stone பற்றியும�
 playback_section_mode	பயன்முறையும் தரமும்
 playback_section_behavior	நடத்தை
 audio_mode	இயக்கப் பயன்முறை
-system_diagnostics	மேம்பட்ட சிஸ்டம் கண்டறிதல்
-system_diagnostics_hint	Stone நிலை, நினைவகம், CPU, ஆடியோ, பேட்டரி, வெப்பநிலை — தேவைப்படும்போது.
-diagnostics_system_status	சிஸ்டம் நிலை
-diagnostics_device	சாதனம்
-diagnostics_device_model	மாடல்
-diagnostics_api_level	API நிலை
-audio_diagnostics_intro	இந்தத் திரையைத் திறக்கும்போது மட்டுமே இந்தத் தரவு படிக்கப்படும். Stone பின்னணியில் எதையும் கண்காணிப்பதில்லை.
-refresh_metrics	தரவைப் புதுப்பி
-device_ram_used	சாதனத்தில் பயன்படுத்திய RAM
-ram_available	கிடைக்கும் RAM
-process_heap	Stone நினைவகம்
-battery_level	பேட்டரி
-diagnostics_running	பகுப்பாய்வு நடக்கிறது…
-start_diagnostics	கண்டறிதலைத் தொடங்கு
-diagnostics_summary	சுருக்கம்
-device_memory	சாதன நினைவகம்
-diagnostics_audio	ஆடியோ
-audio_ab_title	ஆடியோ A/B சோதனை (கண்டறிதலுக்கு மட்டும்)
-audio_ab_hint	A தற்போதைய நடத்தையை வைத்திருக்கும். B Android அல்லது Stone ஒலியளவை மாற்றாமல் LoudnessEnhancer ஐத் தவிர்க்கும்.
-audio_ab_mode_a	பயன்முறை A: தற்போதைய நடத்தை
-audio_ab_mode_b	பயன்முறை B: LoudnessEnhancer இல்லாமல்
-audio_ab_mark_loud	அதிகரிப்பைக் குறி
-audio_ab_mark_normal	சமநிலையைக் குறி
-diagnostics_energy	ஆற்றல்
-diagnostics_advanced	மேம்பட்ட கண்டறிதல்
-diagnostic_status	நிலை
-cpu_stone	Stone CPU
-cpu_threads	செயலில் உள்ள த்ரெட்கள்
-pss_total	மொத்த PSS
-pss_native	நேட்டிவ் PSS
-pss_dalvik	நிர்வகிக்கப்பட்ட PSS
-native_heap	நேட்டிவ் heap
-audio_route	ஆடியோ வழி
-audio_errors	இயக்கப் பிழைகள்
-audio_latency	தாமதம்
-battery_temperature	பேட்டரி வெப்பநிலை
-charging_state	சார்ஜிங்
-charging	சார்ஜ் ஆகிறது
-not_charging	சார்ஜ் ஆகவில்லை
-thermal_status	வெப்ப நிலை
-low_memory	நினைவகம் குறைவு
-low_memory_threshold	குறைந்த நினைவக வரம்பு
-session_samples	அமர்வில் மாதிரிகள்
 not_available	கிடைக்கவில்லை
-stone_consumption	Stone பயன்பாடு
-stone_consumption_hint	Stone செயல்முறையின் தரவு மட்டும்; போனின் மொத்தப் பயன்பாடு அல்ல.
-diagnostics_limitations	உண்மையான தாமதம், mAh இல் துல்லியமான பயன்பாடு, சாதனத்தின் சில அம்சங்கள் பொது Android API மூலம் கிடைக்காது. அவை உண்மையான அளவீடுகளாகக் காட்டப்படுவதில்லை.
-export_diagnostics	JSON அறிக்கையைப் பகிர்
 audio_mode_intro	இசையை எப்படிக் கேட்க விரும்புகிறீர்கள் என்பதைத் தேர்ந்தெடுக்கவும்.
 audio_mode_battery	பேட்டரி சேமிப்பு
 audio_mode_balanced	சமநிலை
@@ -300,7 +242,6 @@ notify_new_files	புதிய கோப்புகள் பற்றிய 
 audio_output_intro	Android இப்போது எந்த வெளியீட்டைப் பயன்படுத்துகிறது என்று பாருங்கள். மேம்பட்ட தேர்வு சிஸ்டத்தையும் இணைத்த சாதனங்களையும் பொறுத்தது.
 audio_output_current	தற்போதைய வெளியீடு
 audio_output_open_settings	சிஸ்டம் ஆடியோ அமைப்புகளைத் திற
-restore_defaults	இயல்புநிலைகளை மீட்டமை
 playlist_cover_title	பிளேலிஸ்ட் அட்டைப்படம்
 playlist_cover_message	உங்கள் அட்டைப்படத்தைத் தேர்ந்தெடுக்கவும் அல்லது தானியங்கு அட்டைப்படத் தொகுப்புக்குத் திரும்பவும்.
 choose_cover	அட்டைப்படத்தைத் தேர்ந்தெடு
@@ -483,7 +424,6 @@ lyrics_file_saved	வரிகள் கோப்பிலும் சேமி
 lyrics_file_failed	வரிகள் Stone இல் சேமிக்கப்பட்டன, ஆனால் கோப்பில் இல்லை: %1$s
 lyrics_file_unsupported	வரிகள் Stone இல் சேமிக்கப்பட்டன. .mmpt2 கோப்புகள் மட்டுமே வரிகளைத் தம்முள் வைத்திருக்கும்.
 settings_section_audio	ஆடியோ
-settings_section_video	வீடியோ
 settings_section_notifications	அறிவிப்புகள்
 personalization_title	தீமும் தனிப்பயனாக்கமும்
 notify_songs	புதிய பாடல்கள்

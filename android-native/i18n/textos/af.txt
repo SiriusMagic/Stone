@@ -90,7 +90,6 @@ selected_count#one	%1$d gekies
 selected_count#other	%1$d gekies
 delete_selected_message#one	Vee %1$d gekose liedjie uit?
 delete_selected_message#other	Vee %1$d gekose liedjies uit?
-video_scale	Skaal
 default_value	Verstek
 off	Skakel af
 minutes_later#one	Oor %1$d minuut
@@ -170,18 +169,8 @@ immersive_screen	Volskerm
 immersive_screen_hint	Versteek die stelselbalke in die hele program: tuis, biblioteek, speler, video's, speellyste en instellings. Android kan hulle tydelik met 'n gebaar wys.
 settings_language	Taal
 settings_playback	Terugspeelinstellings
-video_settings	Video
-video_settings_hint	Horisontale video's maak volskerm oop en vul dit sonder vervorming. Jy kan die snoei in die speler se kontroles verander.
-video_controls	Videokontroles
-video_controls_hint	Kies en orden die ikone onder die voorskou en in die videospeler.
 video_preview_empty	Videovoorskou
 video_preview_empty_hint	Begin deur 'n video te kies. Stone sal die laaste een wat gespeel is hier hou.
-move_up	Skuif op
-move_down	Skuif af
-video_scale_auto	Outo (ZOOM horisontaal, FIT vertikaal)
-video_scale_fit	Pas (FIT, sonder snoei)
-video_scale_zoom	Vul (ZOOM, behou verhouding)
-video_scale_fill	Rek (FILL, kan vervorm)
 video_scale_toggle	Verander snoei
 settings_search_hint	Soek in instellings…
 settings_no_results	Geen instellings vir hierdie soektog nie.
@@ -192,54 +181,7 @@ settings_section_about	Hulp en oor Stone
 playback_section_mode	Modus en gehalte
 playback_section_behavior	Gedrag
 audio_mode	Terugspeelmodus
-system_diagnostics	Gevorderde stelseldiagnose
-system_diagnostics_hint	Stone se status, geheue, CPU, klank, battery en temperatuur op aanvraag.
-diagnostics_system_status	Stelselstatus
-diagnostics_device	Toestel
-diagnostics_device_model	Model
-diagnostics_api_level	API-vlak
-audio_diagnostics_intro	Hierdie data word net gelees wanneer jy hierdie skerm oopmaak. Stone monitor niks in die agtergrond nie.
-refresh_metrics	Verfris data
-device_ram_used	Toestel-RAM gebruik
-ram_available	Beskikbare RAM
-process_heap	Stone se geheue
-battery_level	Battery
-diagnostics_running	Ontleed tans…
-start_diagnostics	Begin diagnose
-diagnostics_summary	Opsomming
-device_memory	Toestelgeheue
-diagnostics_audio	Klank
-audio_ab_title	A/B-klanktoets (net diagnose)
-audio_ab_hint	A behou die huidige gedrag. B slaan LoudnessEnhancer oor sonder om Android of Stone se volume te verander.
-audio_ab_mode_a	Modus A: huidige gedrag
-audio_ab_mode_b	Modus B: sonder LoudnessEnhancer
-audio_ab_mark_loud	Merk versterking
-audio_ab_mark_normal	Merk normalisering
-diagnostics_energy	Energie
-diagnostics_advanced	Gevorderde diagnose
-diagnostic_status	Status
-cpu_stone	Stone se CPU
-cpu_threads	Aktiewe drade
-pss_total	Totale PSS
-pss_native	Inheemse PSS
-pss_dalvik	Bestuurde PSS
-native_heap	Inheemse hoop
-audio_route	Klankroete
-audio_errors	Terugspeelfoute
-audio_latency	Vertraging
-battery_temperature	Batterytemperatuur
-charging_state	Laai
-charging	Laai tans
-not_charging	Laai nie
-thermal_status	Termiese status
-low_memory	Min geheue
-low_memory_threshold	Drempel vir min geheue
-session_samples	Metings in sessie
 not_available	Nie beskikbaar nie
-stone_consumption	Stone se verbruik
-stone_consumption_hint	Data net vir Stone se proses; nie die foon se totale verbruik nie.
-diagnostics_limitations	Werklike vertraging, presiese verbruik in mAh en sommige toesteleienskappe is nie deur Android se gewone API's beskikbaar nie. Hulle word nie as werklike metings gewys nie.
-export_diagnostics	Deel JSON-verslag
 audio_mode_intro	Kies hoe jy na musiek wil luister.
 audio_mode_battery	Batterybesparing
 audio_mode_balanced	Gebalanseer
@@ -300,7 +242,6 @@ notify_new_files	Kennisgewings oor nuwe lêers
 audio_output_intro	Sien watter uitset Android nou gebruik. Gevorderde keuse hang af van die stelsel en gekoppelde toestelle.
 audio_output_current	Huidige uitset
 audio_output_open_settings	Maak stelselklankinstellings oop
-restore_defaults	Herstel verstek
 playlist_cover_title	Speellysomslag
 playlist_cover_message	Kies jou eie omslag of keer terug na die outomatiese mosaïek van omslae.
 choose_cover	Kies omslag
@@ -483,7 +424,6 @@ lyrics_file_saved	Lirieke ook in die lêer gestoor: hulle reis saam met die lied
 lyrics_file_failed	Lirieke in Stone gestoor, maar nie in die lêer nie: %1$s
 lyrics_file_unsupported	Lirieke in Stone gestoor. Net .mmpt2-lêers kan lirieke binne die lêer hou.
 settings_section_audio	Klank
-settings_section_video	Video
 settings_section_notifications	Kennisgewings
 personalization_title	Tema en personalisering
 notify_songs	Nuwe liedjies

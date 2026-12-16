@@ -90,7 +90,6 @@ selected_count#one	%1$d ਚੁਣਿਆ
 selected_count#other	%1$d ਚੁਣੇ
 delete_selected_message#one	ਕੀ ਚੁਣਿਆ %1$d ਗੀਤ ਮਿਟਾਉਣਾ ਹੈ?
 delete_selected_message#other	ਕੀ ਚੁਣੇ %1$d ਗੀਤ ਮਿਟਾਉਣੇ ਹਨ?
-video_scale	ਪੈਮਾਨਾ
 default_value	ਪੂਰਵ-ਨਿਰਧਾਰਤ
 off	ਬੰਦ
 minutes_later#one	%1$d ਮਿੰਟ ਬਾਅਦ
@@ -170,18 +169,8 @@ immersive_screen	ਪੂਰੀ ਸਕ੍ਰੀਨ
 immersive_screen_hint	ਪੂਰੀ ਐਪ ਵਿੱਚ ਸਿਸਟਮ ਬਾਰਾਂ ਲੁਕਾਉਂਦਾ ਹੈ: ਮੁੱਖ ਪੰਨਾ, ਲਾਇਬ੍ਰੇਰੀ, ਪਲੇਅਰ, ਵੀਡੀਓ, ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਸੈਟਿੰਗਾਂ। Android ਇਸ਼ਾਰੇ ਨਾਲ ਇਹਨਾਂ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਦਿਖਾ ਸਕਦਾ ਹੈ।
 settings_language	ਭਾਸ਼ਾ
 settings_playback	ਪਲੇਬੈਕ ਸੈਟਿੰਗਾਂ
-video_settings	ਵੀਡੀਓ
-video_settings_hint	ਲੇਟਵੇਂ ਵੀਡੀਓ ਪੂਰੀ ਸਕ੍ਰੀਨ ਵਿੱਚ ਖੁੱਲ੍ਹਦੇ ਹਨ ਅਤੇ ਬਿਨਾਂ ਵਿਗਾੜ ਦੇ ਇਸਨੂੰ ਭਰਦੇ ਹਨ। ਕਟਾਈ ਪਲੇਅਰ ਦੇ ਕੰਟਰੋਲਾਂ ਵਿੱਚ ਬਦਲੀ ਜਾ ਸਕਦੀ ਹੈ।
-video_controls	ਵੀਡੀਓ ਕੰਟਰੋਲ
-video_controls_hint	ਝਲਕ ਅਤੇ ਵੀਡੀਓ ਪਲੇਅਰ ਹੇਠਾਂ ਦੇ ਆਈਕਨ ਚੁਣੋ ਅਤੇ ਵਿਵਸਥਿਤ ਕਰੋ।
 video_preview_empty	ਵੀਡੀਓ ਝਲਕ
 video_preview_empty_hint	ਪਹਿਲਾਂ ਵੀਡੀਓ ਚੁਣੋ। Stone ਇੱਥੇ ਆਖਰੀ ਚਲਾਇਆ ਗਿਆ ਸੰਭਾਲੇਗਾ।
-move_up	ਉੱਪਰ ਲਿਜਾਓ
-move_down	ਹੇਠਾਂ ਲਿਜਾਓ
-video_scale_auto	ਸਵੈਚਲਿਤ (ਲੇਟਵੇਂ ਹੋਣ 'ਤੇ ZOOM, ਖੜ੍ਹਵੇਂ ਹੋਣ 'ਤੇ FIT)
-video_scale_fit	ਫਿੱਟ ਕਰੋ (FIT, ਬਿਨਾਂ ਕਟਾਈ)
-video_scale_zoom	ਭਰੋ (ZOOM, ਅਨੁਪਾਤ ਕਾਇਮ ਰੱਖਦਾ ਹੈ)
-video_scale_fill	ਖਿੱਚੋ (FILL, ਵਿਗਾੜ ਸਕਦਾ ਹੈ)
 video_scale_toggle	ਕਟਾਈ ਬਦਲੋ
 settings_search_hint	ਸੈਟਿੰਗਾਂ ਲੱਭੋ…
 settings_no_results	ਇਸ ਖੋਜ ਲਈ ਕੋਈ ਸੈਟਿੰਗ ਨਹੀਂ।
@@ -192,54 +181,7 @@ settings_section_about	ਮਦਦ ਅਤੇ Stone ਬਾਰੇ
 playback_section_mode	ਮੋਡ ਅਤੇ ਗੁਣਵੱਤਾ
 playback_section_behavior	ਵਿਵਹਾਰ
 audio_mode	ਪਲੇਬੈਕ ਮੋਡ
-system_diagnostics	ਉੱਨਤ ਸਿਸਟਮ ਨਿਦਾਨ
-system_diagnostics_hint	Stone ਦੀ ਸਥਿਤੀ, ਮੈਮੋਰੀ, CPU, ਆਡੀਓ, ਬੈਟਰੀ ਅਤੇ ਤਾਪਮਾਨ — ਲੋੜ ਪੈਣ 'ਤੇ।
-diagnostics_system_status	ਸਿਸਟਮ ਸਥਿਤੀ
-diagnostics_device	ਡਿਵਾਈਸ
-diagnostics_device_model	ਮਾਡਲ
-diagnostics_api_level	API ਪੱਧਰ
-audio_diagnostics_intro	ਇਹ ਡਾਟਾ ਸਿਰਫ਼ ਇਹ ਸਕ੍ਰੀਨ ਖੋਲ੍ਹਣ 'ਤੇ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। Stone ਪਿਛੋਕੜ ਵਿੱਚ ਕੁਝ ਵੀ ਨਿਗਰਾਨੀ ਨਹੀਂ ਕਰਦਾ।
-refresh_metrics	ਡਾਟਾ ਤਾਜ਼ਾ ਕਰੋ
-device_ram_used	ਡਿਵਾਈਸ ਦੀ ਵਰਤੀ RAM
-ram_available	ਉਪਲਬਧ RAM
-process_heap	Stone ਦੀ ਮੈਮੋਰੀ
-battery_level	ਬੈਟਰੀ
-diagnostics_running	ਵਿਸ਼ਲੇਸ਼ਣ ਹੋ ਰਿਹਾ ਹੈ…
-start_diagnostics	ਨਿਦਾਨ ਸ਼ੁਰੂ ਕਰੋ
-diagnostics_summary	ਸਾਰ
-device_memory	ਡਿਵਾਈਸ ਮੈਮੋਰੀ
-diagnostics_audio	ਆਡੀਓ
-audio_ab_title	ਆਡੀਓ A/B ਜਾਂਚ (ਸਿਰਫ਼ ਨਿਦਾਨ)
-audio_ab_hint	A ਮੌਜੂਦਾ ਵਿਵਹਾਰ ਰੱਖਦਾ ਹੈ। B Android ਜਾਂ Stone ਦੀ ਆਵਾਜ਼ ਬਦਲੇ ਬਿਨਾਂ LoudnessEnhancer ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ।
-audio_ab_mode_a	ਮੋਡ A: ਮੌਜੂਦਾ ਵਿਵਹਾਰ
-audio_ab_mode_b	ਮੋਡ B: LoudnessEnhancer ਤੋਂ ਬਿਨਾਂ
-audio_ab_mark_loud	ਵਾਧਾ ਨਿਸ਼ਾਨਬੱਧ ਕਰੋ
-audio_ab_mark_normal	ਬਰਾਬਰੀ ਨਿਸ਼ਾਨਬੱਧ ਕਰੋ
-diagnostics_energy	ਊਰਜਾ
-diagnostics_advanced	ਉੱਨਤ ਨਿਦਾਨ
-diagnostic_status	ਸਥਿਤੀ
-cpu_stone	Stone CPU
-cpu_threads	ਸਰਗਰਮ ਥ੍ਰੈੱਡ
-pss_total	ਕੁੱਲ PSS
-pss_native	ਨੇਟਿਵ PSS
-pss_dalvik	ਪ੍ਰਬੰਧਿਤ PSS
-native_heap	ਨੇਟਿਵ heap
-audio_route	ਆਡੀਓ ਰਸਤਾ
-audio_errors	ਪਲੇਬੈਕ ਗਲਤੀਆਂ
-audio_latency	ਦੇਰੀ
-battery_temperature	ਬੈਟਰੀ ਤਾਪਮਾਨ
-charging_state	ਚਾਰਜਿੰਗ
-charging	ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ
-not_charging	ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ
-thermal_status	ਤਾਪ ਸਥਿਤੀ
-low_memory	ਮੈਮੋਰੀ ਘੱਟ ਹੈ
-low_memory_threshold	ਘੱਟ ਮੈਮੋਰੀ ਦੀ ਸੀਮਾ
-session_samples	ਸੈਸ਼ਨ ਵਿੱਚ ਨਮੂਨੇ
 not_available	ਉਪਲਬਧ ਨਹੀਂ
-stone_consumption	Stone ਦੀ ਖਪਤ
-stone_consumption_hint	ਸਿਰਫ਼ Stone ਪ੍ਰਕਿਰਿਆ ਦਾ ਡਾਟਾ; ਫ਼ੋਨ ਦੀ ਕੁੱਲ ਖਪਤ ਨਹੀਂ।
-diagnostics_limitations	ਅਸਲ ਦੇਰੀ, mAh ਵਿੱਚ ਸਹੀ ਖਪਤ ਅਤੇ ਡਿਵਾਈਸ ਦੀਆਂ ਕੁਝ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਜਨਤਕ Android API ਰਾਹੀਂ ਉਪਲਬਧ ਨਹੀਂ ਹਨ। ਇਹਨਾਂ ਨੂੰ ਅਸਲ ਮਾਪ ਵਜੋਂ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ।
-export_diagnostics	JSON ਰਿਪੋਰਟ ਸਾਂਝੀ ਕਰੋ
 audio_mode_intro	ਚੁਣੋ ਕਿ ਤੁਸੀਂ ਸੰਗੀਤ ਕਿਵੇਂ ਸੁਣਨਾ ਚਾਹੁੰਦੇ ਹੋ।
 audio_mode_battery	ਬੈਟਰੀ ਬੱਚਤ
 audio_mode_balanced	ਸੰਤੁਲਿਤ
@@ -300,7 +242,6 @@ notify_new_files	ਨਵੀਆਂ ਫ਼ਾਈਲਾਂ ਬਾਰੇ ਸੂਚਨ
 audio_output_intro	ਦੇਖੋ ਕਿ Android ਹੁਣ ਕਿਹੜਾ ਆਊਟਪੁੱਟ ਵਰਤ ਰਿਹਾ ਹੈ। ਉੱਨਤ ਚੋਣ ਸਿਸਟਮ ਅਤੇ ਜੁੜੀਆਂ ਡਿਵਾਈਸਾਂ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
 audio_output_current	ਮੌਜੂਦਾ ਆਊਟਪੁੱਟ
 audio_output_open_settings	ਸਿਸਟਮ ਆਡੀਓ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ
-restore_defaults	ਪੂਰਵ-ਨਿਰਧਾਰਤ ਮੁੜ-ਬਹਾਲ ਕਰੋ
 playlist_cover_title	ਪਲੇਲਿਸਟ ਕਵਰ
 playlist_cover_message	ਆਪਣਾ ਕਵਰ ਚੁਣੋ ਜਾਂ ਸਵੈਚਲਿਤ ਕਵਰਾਂ ਦੇ ਮੋਜ਼ੇਕ 'ਤੇ ਵਾਪਸ ਜਾਓ।
 choose_cover	ਕਵਰ ਚੁਣੋ
@@ -483,7 +424,6 @@ lyrics_file_saved	ਬੋਲ ਫ਼ਾਈਲ ਵਿੱਚ ਵੀ ਸੰਭਾਲ�
 lyrics_file_failed	ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ ਪਰ ਫ਼ਾਈਲ ਵਿੱਚ ਨਹੀਂ: %1$s
 lyrics_file_unsupported	ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ। ਸਿਰਫ਼ .mmpt2 ਫ਼ਾਈਲਾਂ ਬੋਲਾਂ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਰੱਖ ਸਕਦੀਆਂ ਹਨ।
 settings_section_audio	ਆਡੀਓ
-settings_section_video	ਵੀਡੀਓ
 settings_section_notifications	ਸੂਚਨਾਵਾਂ
 personalization_title	ਥੀਮ ਅਤੇ ਨਿੱਜੀਕਰਨ
 notify_songs	ਨਵੇਂ ਗੀਤ

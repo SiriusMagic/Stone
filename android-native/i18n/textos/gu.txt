@@ -90,7 +90,6 @@ selected_count#one	%1$d પસંદ કર્યું
 selected_count#other	%1$d પસંદ કર્યા
 delete_selected_message#one	પસંદ કરેલું %1$d ગીત કાઢી નાખવું છે?
 delete_selected_message#other	પસંદ કરેલાં %1$d ગીતો કાઢી નાખવાં છે?
-video_scale	માપ
 default_value	ડિફૉલ્ટ
 off	બંધ
 minutes_later#one	%1$d મિનિટ પછી
@@ -170,18 +169,8 @@ immersive_screen	પૂર્ણ સ્ક્રીન
 immersive_screen_hint	આખી ઍપમાં સિસ્ટમ બાર છુપાવે છે: મુખ્ય પૃષ્ઠ, લાઇબ્રેરી, પ્લેયર, વીડિયો, પ્લેલિસ્ટ અને સેટિંગ્સ. Android ઇશારાથી તેમને થોડા સમય માટે બતાવી શકે છે.
 settings_language	ભાષા
 settings_playback	પ્લેબેક સેટિંગ્સ
-video_settings	વીડિયો
-video_settings_hint	આડા વીડિયો પૂર્ણ સ્ક્રીનમાં ખૂલે છે અને વિકૃતિ વિના તેને ભરે છે. કાપણી પ્લેયરના નિયંત્રણોમાં બદલી શકાય છે.
-video_controls	વીડિયો નિયંત્રણો
-video_controls_hint	પૂર્વાવલોકન અને વીડિયો પ્લેયર નીચેના આઇકન પસંદ કરો અને ગોઠવો.
 video_preview_empty	વીડિયો પૂર્વાવલોકન
 video_preview_empty_hint	પહેલાં વીડિયો પસંદ કરો. Stone અહીં છેલ્લે વગાડેલો સાચવશે.
-move_up	ઉપર ખસેડો
-move_down	નીચે ખસેડો
-video_scale_auto	આપમેળે (આડું હોય તો ZOOM, ઊભું હોય તો FIT)
-video_scale_fit	ફિટ કરો (FIT, કાપણી વિના)
-video_scale_zoom	ભરો (ZOOM, પ્રમાણ જાળવે છે)
-video_scale_fill	ખેંચો (FILL, વિકૃત કરી શકે)
 video_scale_toggle	કાપણી બદલો
 settings_search_hint	સેટિંગ્સ શોધો…
 settings_no_results	આ શોધ માટે કોઈ સેટિંગ નથી.
@@ -192,54 +181,7 @@ settings_section_about	મદદ અને Stone વિશે
 playback_section_mode	મોડ અને ગુણવત્તા
 playback_section_behavior	વર્તન
 audio_mode	પ્લેબેક મોડ
-system_diagnostics	ઉન્નત સિસ્ટમ નિદાન
-system_diagnostics_hint	Stone ની સ્થિતિ, મેમરી, CPU, ઑડિયો, બૅટરી અને તાપમાન — જરૂર પડે ત્યારે.
-diagnostics_system_status	સિસ્ટમ સ્થિતિ
-diagnostics_device	ડિવાઇસ
-diagnostics_device_model	મૉડલ
-diagnostics_api_level	API સ્તર
-audio_diagnostics_intro	આ ડેટા ફક્ત આ સ્ક્રીન ખોલવાથી વંચાય છે. Stone પૃષ્ઠભૂમિમાં કંઈ પણ નિરીક્ષણ કરતું નથી.
-refresh_metrics	ડેટા તાજો કરો
-device_ram_used	ડિવાઇસની વપરાયેલી RAM
-ram_available	ઉપલબ્ધ RAM
-process_heap	Stone ની મેમરી
-battery_level	બૅટરી
-diagnostics_running	વિશ્લેષણ ચાલુ છે…
-start_diagnostics	નિદાન શરૂ કરો
-diagnostics_summary	સારાંશ
-device_memory	ડિવાઇસ મેમરી
-diagnostics_audio	ઑડિયો
-audio_ab_title	ઑડિયો A/B પરીક્ષણ (ફક્ત નિદાન)
-audio_ab_hint	A હાલનું વર્તન રાખે છે. B Android કે Stone નો અવાજ બદલ્યા વિના LoudnessEnhancer ને અવગણે છે.
-audio_ab_mode_a	મોડ A: હાલનું વર્તન
-audio_ab_mode_b	મોડ B: LoudnessEnhancer વિના
-audio_ab_mark_loud	વધારો ચિહ્નિત કરો
-audio_ab_mark_normal	સમાનતા ચિહ્નિત કરો
-diagnostics_energy	ઊર્જા
-diagnostics_advanced	ઉન્નત નિદાન
-diagnostic_status	સ્થિતિ
-cpu_stone	Stone CPU
-cpu_threads	સક્રિય થ્રેડ
-pss_total	કુલ PSS
-pss_native	નેટિવ PSS
-pss_dalvik	સંચાલિત PSS
-native_heap	નેટિવ heap
-audio_route	ઑડિયો માર્ગ
-audio_errors	પ્લેબેક ભૂલો
-audio_latency	વિલંબ
-battery_temperature	બૅટરીનું તાપમાન
-charging_state	ચાર્જિંગ
-charging	ચાર્જ થઈ રહી છે
-not_charging	ચાર્જ થતી નથી
-thermal_status	ઉષ્મા સ્થિતિ
-low_memory	મેમરી ઓછી છે
-low_memory_threshold	ઓછી મેમરીની મર્યાદા
-session_samples	સત્રમાં નમૂના
 not_available	ઉપલબ્ધ નથી
-stone_consumption	Stone નો વપરાશ
-stone_consumption_hint	ફક્ત Stone પ્રક્રિયાનો ડેટા; ફોનનો કુલ વપરાશ નહીં.
-diagnostics_limitations	વાસ્તવિક વિલંબ, mAh માં ચોક્કસ વપરાશ અને ડિવાઇસની કેટલીક સુવિધાઓ જાહેર Android API દ્વારા ઉપલબ્ધ નથી. તેમને વાસ્તવિક માપ તરીકે બતાવાતી નથી.
-export_diagnostics	JSON રિપોર્ટ શેર કરો
 audio_mode_intro	તમે સંગીત કેવી રીતે સાંભળવા માંગો છો તે પસંદ કરો.
 audio_mode_battery	બૅટરી બચત
 audio_mode_balanced	સંતુલિત
@@ -300,7 +242,6 @@ notify_new_files	નવી ફાઇલોની સૂચનાઓ
 audio_output_intro	Android હાલમાં કયું આઉટપુટ વાપરે છે તે જુઓ. ઉન્નત પસંદગી સિસ્ટમ અને જોડાયેલાં ડિવાઇસ પર આધાર રાખે છે.
 audio_output_current	હાલનું આઉટપુટ
 audio_output_open_settings	સિસ્ટમ ઑડિયો સેટિંગ્સ ખોલો
-restore_defaults	ડિફૉલ્ટ પુનઃસ્થાપિત કરો
 playlist_cover_title	પ્લેલિસ્ટ કવર
 playlist_cover_message	તમારું કવર પસંદ કરો અથવા આપમેળે બનેલાં કવરના મોઝેક પર પાછા જાઓ.
 choose_cover	કવર પસંદ કરો
@@ -483,7 +424,6 @@ lyrics_file_saved	બોલ ફાઇલમાં પણ સચવાયા: ગ
 lyrics_file_failed	બોલ Stone માં સચવાયા પણ ફાઇલમાં નહીં: %1$s
 lyrics_file_unsupported	બોલ Stone માં સચવાયા. ફક્ત .mmpt2 ફાઇલો બોલ પોતાની અંદર રાખી શકે છે.
 settings_section_audio	ઑડિયો
-settings_section_video	વીડિયો
 settings_section_notifications	સૂચનાઓ
 personalization_title	થીમ અને વ્યક્તિગતકરણ
 notify_songs	નવાં ગીતો

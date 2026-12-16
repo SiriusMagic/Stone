@@ -11,8 +11,8 @@
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- Arka's IPC channel (FAMILIA.md §3): only apps signed with the same key get this permission. -->
-    <!-- The family's orders between apps (FAMILIA.md §10): only apps signed with the same key. -->
+    <!-- Arka's IPC channel: only apps signed with the same key get this permission. -->
+    <!-- The family's orders between apps: only apps signed with the same key. -->
     <permission android:name="com.zirakusa.family.permission.ACT" android:protectionLevel="signature"
         android:label="@string/act_permission" />
     <permission android:name="com.zirakusa.gatewayhub.permission.LINK" android:protectionLevel="signature"
@@ -37,7 +37,7 @@
                 <action android:name="com.zirakusa.gatewayhub.action.APP" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
-            <!-- «Reproduce música (de X)»: Android's standard order, from any assistant (FAMILIA.md §10). -->
+            <!-- «Reproduce música (de X)»: Android's standard order, from any assistant. -->
             <intent-filter>
                 <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -84,7 +84,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity-alias>
-        <!-- The family's orders (FAMILIA.md §10): «recomendaciones del día». Only apps signed by the same developer. -->
+        <!-- The family's orders: «recomendaciones del día». Only apps signed by the same developer. -->
         <activity-alias android:name=".FamilyActions" android:targetActivity=".MainActivity" android:exported="true"
             android:permission="com.zirakusa.family.permission.ACT">
             <intent-filter>
@@ -97,7 +97,7 @@
         <!-- Convertidor: mantiene viva la pasada con la pantalla apagada (Android 15+: procesamiento de medios). -->
         <service android:name=".data.library.convert.ConvertService" android:exported="false"
             android:foregroundServiceType="dataSync|mediaProcessing" />
-        <!-- Arka's channel, IPC only (FAMILIA.md §3): see automation/ipc (signature permission, Arka's package, the switch, HMAC). -->
+        <!-- Arka's channel, IPC only: see automation/ipc (signature permission, Arka's package, the switch, HMAC). -->
         <provider android:name=".automation.ipc.HubLinkProvider" android:authorities="${applicationId}.hublink"
             android:exported="true" android:permission="com.zirakusa.gatewayhub.permission.LINK" />
         <provider android:name="androidx.core.content.FileProvider"

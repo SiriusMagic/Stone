@@ -90,7 +90,6 @@
     <string name="delete_album">Eliminar álbum</string>
     <string name="select_all">Seleccionar todos</string>
     <plurals name="selected_count"><item quantity="one">%1$d seleccionada</item><item quantity="many">%1$d seleccionadas</item><item quantity="other">%1$d seleccionadas</item></plurals>
-    <string name="video_scale">Ajustar escala</string>
     <string name="default_value">Por defecto</string>
     <string name="off">Apagar</string>
     <plurals name="minutes_later"><item quantity="one">%1$d minuto más tarde</item><item quantity="many">%1$d minutos más tarde</item><item quantity="other">%1$d minutos más tarde</item></plurals>
@@ -166,18 +165,8 @@
     <string name="immersive_screen_hint">Oculta las barras del sistema en toda la aplicación: inicio, biblioteca, reproductores, vídeos, playlists y ajustes. Android puede mostrarlas temporalmente mediante un gesto.</string>
     <string name="settings_language">Idioma</string>
     <string name="settings_playback">Ajustes de reproducción</string>
-    <string name="video_settings">Vídeo</string>
-    <string name="video_settings_hint">Los vídeos horizontales se abren en modo inmersivo y llenan la pantalla sin deformarse. Puedes cambiar el encuadre desde los controles del reproductor.</string>
-    <string name="video_controls">Controles de vídeo</string>
-    <string name="video_controls_hint">Elige y ordena los iconos que aparecen debajo de la vista previa y en el reproductor de vídeo.</string>
         <string name="video_preview_empty">Vista previa de vídeo</string>
     <string name="video_preview_empty_hint">Elige un vídeo para comenzar. Stone conservará aquí el último que reproduzcas.</string>
-    <string name="move_up">Subir</string>
-    <string name="move_down">Bajar</string>
-    <string name="video_scale_auto">Automático (ZOOM horizontal, FIT vertical)</string>
-    <string name="video_scale_fit">Ajustar (FIT, sin recortar)</string>
-    <string name="video_scale_zoom">Llenar (ZOOM, conserva proporción)</string>
-    <string name="video_scale_fill">Estirar (FILL, puede deformar)</string>
     <string name="video_scale_toggle">Cambiar encuadre</string>
     <string name="settings_search_hint">Buscar un ajuste…</string>
     <string name="settings_no_results">No se encontraron ajustes con esa búsqueda.</string>
@@ -188,25 +177,7 @@
     <string name="playback_section_mode">Modo y calidad</string>
     <string name="playback_section_behavior">Comportamiento</string>
     <string name="audio_mode">Modo de reproducción</string>
-    <string name="system_diagnostics">Diagnóstico avanzado del sistema</string>
-    <string name="system_diagnostics_hint">Estado de Stone, memoria, CPU, audio, batería y temperatura bajo demanda.</string>
-    <string name="diagnostics_system_status">Estado del sistema</string>
-    <string name="diagnostics_device">Dispositivo</string>
-    <string name="diagnostics_device_model">Modelo</string>
-    <string name="diagnostics_android">Android</string>
-    <string name="diagnostics_api_level">Nivel de API</string>
-    <string name="audio_diagnostics_intro">Estas métricas solo se leen cuando abres esta pantalla. Stone no mantiene un monitor en segundo plano.</string>
-    <string name="refresh_metrics">Actualizar métricas</string>
-    <string name="device_ram_used">RAM utilizada del dispositivo</string>
-    <string name="ram_available">RAM disponible</string>
-    <string name="process_heap">Memoria de Stone</string>
-    <string name="battery_level">Batería</string>
-    <string name="diagnostics_running">Analizando…</string><string name="start_diagnostics">Iniciar diagnóstico</string><string name="diagnostics_summary">Resumen</string><string name="device_memory">Memoria del dispositivo</string><string name="diagnostics_audio">Audio</string><string name="audio_ab_title">Prueba A/B de audio (solo diagnóstico)</string><string name="audio_ab_hint">A conserva el comportamiento actual. B libera LoudnessEnhancer sin cambiar el volumen de Android ni el de Stone.</string><string name="audio_ab_mode_a">Modo A: comportamiento actual</string><string name="audio_ab_mode_b">Modo B: LoudnessEnhancer liberado</string><string name="audio_ab_mark_loud">Marcar aumento</string><string name="audio_ab_mark_normal">Marcar normalización</string><string name="diagnostics_energy">Energía</string><string name="diagnostics_advanced">Diagnóstico avanzado</string>
-    <string name="diagnostic_status">Estado</string><string name="cpu_stone">CPU de Stone</string><string name="cpu_threads">Hilos activos</string><string name="pss_total">PSS total</string><string name="pss_native">PSS nativa</string><string name="pss_dalvik">PSS administrada</string><string name="native_heap">Heap nativo</string><string name="audio_route">Ruta de audio</string><string name="audio_errors">Errores de reproducción</string><string name="audio_latency">Latencia</string><string name="battery_temperature">Temperatura de batería</string><string name="charging_state">Carga</string><string name="charging">Cargando</string><string name="not_charging">No cargando</string><string name="thermal_status">Estado térmico</string><string name="low_memory">Memoria baja</string><string name="low_memory_threshold">Umbral de memoria baja</string><string name="session_samples">Muestras de sesión</string><string name="not_available">No disponible</string>
-    <string name="stone_consumption">Consumo de Stone</string>
-    <string name="stone_consumption_hint">Solo métricas del proceso de Stone; no representan el consumo total del teléfono.</string>
-    <string name="diagnostics_limitations">La latencia física, el consumo exacto en mAh y algunas propiedades del dispositivo no están disponibles mediante APIs universales de Android. No se interpretan como mediciones reales.</string>
-    <string name="export_diagnostics">Compartir informe JSON</string>
+<string name="not_available">No disponible</string>
     <string name="audio_mode_intro">Elige cómo quieres escuchar tu música.</string>
     <string name="audio_mode_battery">Ahorro de batería</string>
     <string name="audio_mode_balanced">Balanceado</string>
@@ -264,7 +235,6 @@
     <string name="audio_output_intro">Consulta la salida que Android está usando actualmente. La selección avanzada depende del sistema y del dispositivo conectado.</string>
     <string name="audio_output_current">Salida actual</string>
     <string name="audio_output_open_settings">Abrir ajustes de sonido del sistema</string>
-    <string name="restore_defaults">Restaurar configuración predeterminada</string>
     <string name="playlist_cover_title">Portada de la playlist</string>
     <string name="playlist_cover_message">Elige una portada personalizada o vuelve al mosaico automático de carátulas.</string>
     <string name="choose_cover">Elegir portada</string>
@@ -448,7 +418,6 @@
     <string name="lyrics_file_failed">Letras guardadas en Stone, pero no en el archivo: %1$s</string>
     <string name="lyrics_file_unsupported">Letras guardadas en Stone. Solo los .mmpt2 guardan la letra dentro del archivo.</string>
     <string name="settings_section_audio">Audio</string>
-    <string name="settings_section_video">Vídeo</string>
     <string name="settings_section_notifications">Notificaciones</string>
     <string name="personalization_title">Temas y personalización</string>
     <string name="notify_songs">Canciones nuevas</string>
@@ -507,7 +476,7 @@
     <string name="genre_sort_name_reverse">Nombre (Z–A)</string>
     <string name="genre_sort_most">Más canciones primero</string>
     <string name="genre_sort_least">Menos canciones primero</string>
-    <!-- Conexión IPC con Gateway Hub (FAMILIA.md §3), the same words as the familia module -->
+    <!-- Conexión IPC con Gateway Hub, the same words as the familia module -->
     <string name="hub_ipc_title">Conexión IPC con Gateway Hub</string>
     <string name="hub_ipc_intro">Stone no abre puertos ni tiene enlace público: sus herramientas solo llegan a Arka (Gateway Hub) por IPC nativo de Android. Arka decide qué se usa por voz, por chat o por su puente externo.</string>
     <string name="hub_ipc_on">Arka puede usar las herramientas de Stone</string>

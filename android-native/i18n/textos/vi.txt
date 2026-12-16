@@ -86,7 +86,6 @@ delete_album	Xóa album
 select_all	Chọn tất cả
 selected_count#other	Đã chọn %1$d
 delete_selected_message#other	Xóa %1$d bài hát đã chọn?
-video_scale	Điều chỉnh tỷ lệ
 default_value	Mặc định
 off	Tắt
 minutes_later#other	Sau %1$d phút
@@ -163,18 +162,8 @@ immersive_screen	Màn hình toàn cảnh
 immersive_screen_hint	Ẩn các thanh hệ thống trong toàn bộ ứng dụng: trang chủ, thư viện, trình phát, video, danh sách phát và cài đặt. Android có thể hiện tạm chúng bằng cử chỉ.
 settings_language	Ngôn ngữ
 settings_playback	Cài đặt phát
-video_settings	Video
-video_settings_hint	Video ngang mở ở chế độ toàn cảnh và lấp đầy màn hình mà không bị méo. Bạn có thể đổi khung hình từ các nút điều khiển của trình phát.
-video_controls	Điều khiển video
-video_controls_hint	Chọn và sắp xếp các biểu tượng hiện dưới bản xem trước và trong trình phát video.
 video_preview_empty	Xem trước video
 video_preview_empty_hint	Chọn một video để bắt đầu. Stone sẽ giữ video bạn phát gần nhất ở đây.
-move_up	Chuyển lên
-move_down	Chuyển xuống
-video_scale_auto	Tự động (ZOOM khi xoay ngang, FIT khi dọc)
-video_scale_fit	Vừa khít (FIT, không cắt)
-video_scale_zoom	Lấp đầy (ZOOM, giữ tỷ lệ)
-video_scale_fill	Kéo giãn (FILL, có thể méo)
 video_scale_toggle	Đổi khung hình
 settings_search_hint	Tìm một cài đặt…
 settings_no_results	Không có cài đặt nào khớp với tìm kiếm này.
@@ -185,54 +174,7 @@ settings_section_about	Trợ giúp và giới thiệu Stone
 playback_section_mode	Chế độ và chất lượng
 playback_section_behavior	Hành vi
 audio_mode	Chế độ phát
-system_diagnostics	Chẩn đoán hệ thống nâng cao
-system_diagnostics_hint	Trạng thái Stone, bộ nhớ, CPU, âm thanh, pin và nhiệt độ khi cần.
-diagnostics_system_status	Trạng thái hệ thống
-diagnostics_device	Thiết bị
-diagnostics_device_model	Kiểu máy
-diagnostics_api_level	Cấp API
-audio_diagnostics_intro	Các chỉ số này chỉ được đọc khi bạn mở màn hình này. Stone không chạy giám sát trong nền.
-refresh_metrics	Làm mới chỉ số
-device_ram_used	RAM thiết bị đã dùng
-ram_available	RAM khả dụng
-process_heap	Bộ nhớ của Stone
-battery_level	Pin
-diagnostics_running	Đang phân tích…
-start_diagnostics	Bắt đầu chẩn đoán
-diagnostics_summary	Tóm tắt
-device_memory	Bộ nhớ thiết bị
-diagnostics_audio	Âm thanh
-audio_ab_title	Thử nghiệm A/B âm thanh (chỉ để chẩn đoán)
-audio_ab_hint	A giữ hành vi hiện tại. B bỏ qua LoudnessEnhancer mà không đổi âm lượng của Android hay Stone.
-audio_ab_mode_a	Chế độ A: hành vi hiện tại
-audio_ab_mode_b	Chế độ B: bỏ qua LoudnessEnhancer
-audio_ab_mark_loud	Đánh dấu tăng âm
-audio_ab_mark_normal	Đánh dấu chuẩn hóa
-diagnostics_energy	Năng lượng
-diagnostics_advanced	Chẩn đoán nâng cao
-diagnostic_status	Trạng thái
-cpu_stone	CPU của Stone
-cpu_threads	Luồng đang chạy
-pss_total	Tổng PSS
-pss_native	PSS gốc
-pss_dalvik	PSS được quản lý
-native_heap	Heap gốc
-audio_route	Đường âm thanh
-audio_errors	Lỗi phát
-audio_latency	Độ trễ
-battery_temperature	Nhiệt độ pin
-charging_state	Sạc
-charging	Đang sạc
-not_charging	Không sạc
-thermal_status	Trạng thái nhiệt
-low_memory	Bộ nhớ thấp
-low_memory_threshold	Ngưỡng bộ nhớ thấp
-session_samples	Mẫu trong phiên
 not_available	Không khả dụng
-stone_consumption	Mức tiêu thụ của Stone
-stone_consumption_hint	Chỉ số riêng của tiến trình Stone; không phải mức tiêu thụ tổng của điện thoại.
-diagnostics_limitations	Độ trễ thực, mức tiêu thụ chính xác theo mAh và một số đặc tính thiết bị không có qua API thông thường của Android. Chúng không được hiển thị như số đo thực.
-export_diagnostics	Chia sẻ báo cáo JSON
 audio_mode_intro	Chọn cách bạn muốn nghe nhạc.
 audio_mode_battery	Tiết kiệm pin
 audio_mode_balanced	Cân bằng
@@ -293,7 +235,6 @@ notify_new_files	Thông báo tệp mới
 audio_output_intro	Xem Android đang dùng đầu ra nào. Lựa chọn nâng cao tùy thuộc vào hệ thống và thiết bị đã kết nối.
 audio_output_current	Đầu ra hiện tại
 audio_output_open_settings	Mở cài đặt âm thanh hệ thống
-restore_defaults	Khôi phục cài đặt mặc định
 playlist_cover_title	Ảnh bìa danh sách phát
 playlist_cover_message	Chọn ảnh bìa tùy chỉnh hoặc quay lại ảnh ghép tự động.
 choose_cover	Chọn ảnh bìa
@@ -473,7 +414,6 @@ lyrics_file_saved	Lời cũng được lưu trong tệp: khi chia sẻ, lời đ
 lyrics_file_failed	Lời đã lưu trong Stone nhưng chưa lưu vào tệp: %1$s
 lyrics_file_unsupported	Lời đã lưu trong Stone. Chỉ tệp .mmpt2 mới lưu lời bên trong tệp.
 settings_section_audio	Âm thanh
-settings_section_video	Video
 settings_section_notifications	Thông báo
 personalization_title	Giao diện và cá nhân hóa
 notify_songs	Bài hát mới

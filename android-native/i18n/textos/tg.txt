@@ -90,7 +90,6 @@ selected_count#one	%1$d интихоб шуд
 selected_count#other	%1$d интихоб шуд
 delete_selected_message#one	%1$d суруди интихобшуда нест карда шавад?
 delete_selected_message#other	%1$d суруди интихобшуда нест карда шаванд?
-video_scale	Миқёс
 default_value	Пешфарз
 off	Хомӯш
 minutes_later#one	Пас аз %1$d дақиқа
@@ -170,18 +169,8 @@ immersive_screen	Экрани пурра
 immersive_screen_hint	Дар тамоми барнома панелҳои системаро пинҳон мекунад: саҳифаи асосӣ, китобхона, плеер, видеоҳо, плейлистҳо ва танзимот. Android метавонад онҳоро бо ишора муваққатан нишон диҳад.
 settings_language	Забон
 settings_playback	Танзимоти пахш
-video_settings	Видео
-video_settings_hint	Видеоҳои уфуқӣ дар экрани пурра кушода мешаванд ва онро бе вайроншавӣ пур мекунанд. Буриданро дар идоракунии плеер иваз карда метавонед.
-video_controls	Идоракунии видео
-video_controls_hint	Нишонаҳои зери пешнамоиш ва плеери видеоро интихоб ва мураттаб кунед.
 video_preview_empty	Пешнамоиши видео
 video_preview_empty_hint	Аввал видео интихоб кунед. Stone дар ин ҷо охирин пахшшударо нигоҳ медорад.
-move_up	Ба боло
-move_down	Ба поён
-video_scale_auto	Худкор (уфуқӣ ZOOM, амудӣ FIT)
-video_scale_fit	Мувофиқ кардан (FIT, бе буридан)
-video_scale_zoom	Пур кардан (ZOOM, таносубро нигоҳ медорад)
-video_scale_fill	Кашидан (FILL, метавонад вайрон кунад)
 video_scale_toggle	Иваз кардани буриш
 settings_search_hint	Ҷустуҷӯи танзимот…
 settings_no_results	Барои ин ҷустуҷӯ танзимот нест.
@@ -192,54 +181,7 @@ settings_section_about	Кумак ва дар бораи Stone
 playback_section_mode	Реҷа ва сифат
 playback_section_behavior	Рафтор
 audio_mode	Реҷаи пахш
-system_diagnostics	Ташхиси васеи система
-system_diagnostics_hint	Ҳолати Stone, хотира, CPU, аудио, батарея ва ҳарорат — ҳангоми зарурат.
-diagnostics_system_status	Ҳолати система
-diagnostics_device	Дастгоҳ
-diagnostics_device_model	Модел
-diagnostics_api_level	Сатҳи API
-audio_diagnostics_intro	Ин маълумот танҳо ҳангоми кушодани ин экран хонда мешавад. Stone дар замина ҳеҷ чизро назорат намекунад.
-refresh_metrics	Навсозии маълумот
-device_ram_used	RAM-и истифодашудаи дастгоҳ
-ram_available	RAM-и дастрас
-process_heap	Хотираи Stone
-battery_level	Батарея
-diagnostics_running	Таҳлил шуда истодааст…
-start_diagnostics	Оғози ташхис
-diagnostics_summary	Хулоса
-device_memory	Хотираи дастгоҳ
-diagnostics_audio	Аудио
-audio_ab_title	Санҷиши аудиои A/B (танҳо ташхис)
-audio_ab_hint	A рафтори ҷориро нигоҳ медорад. B бе тағйир додани баландии садои Android ё Stone аз LoudnessEnhancer мегузарад.
-audio_ab_mode_a	Реҷаи A: рафтори ҷорӣ
-audio_ab_mode_b	Реҷаи B: бе LoudnessEnhancer
-audio_ab_mark_loud	Қайди тақвият
-audio_ab_mark_normal	Қайди баробарӣ
-diagnostics_energy	Энергия
-diagnostics_advanced	Ташхиси васеъ
-diagnostic_status	Ҳолат
-cpu_stone	CPU-и Stone
-cpu_threads	Ҷараёнҳои фаъол
-pss_total	PSS-и умумӣ
-pss_native	PSS-и маҳаллӣ
-pss_dalvik	PSS-и идорашаванда
-native_heap	Heap-и маҳаллӣ
-audio_route	Роҳи аудио
-audio_errors	Хатоҳои пахш
-audio_latency	Таъхир
-battery_temperature	Ҳарорати батарея
-charging_state	Пуркунӣ
-charging	Пур шуда истодааст
-not_charging	Пур намешавад
-thermal_status	Ҳолати гармӣ
-low_memory	Хотира кам аст
-low_memory_threshold	Ҳадди хотираи кам
-session_samples	Намунаҳо дар сеанс
 not_available	Дастрас нест
-stone_consumption	Масрафи Stone
-stone_consumption_hint	Танҳо маълумоти раванди Stone; масрафи умумии телефон нест.
-diagnostics_limitations	Таъхири воқеӣ, масрафи дақиқ бо mAh ва баъзе хусусиятҳои дастгоҳ тавассути API-ҳои умумии Android дастрас нестанд. Онҳо ҳамчун ченаки воқеӣ нишон дода намешаванд.
-export_diagnostics	Мубодилаи ҳисоботи JSON
 audio_mode_intro	Интихоб кунед, ки мусиқиро чӣ тавр шунидан мехоҳед.
 audio_mode_battery	Сарфаи батарея
 audio_mode_balanced	Мутавозин
@@ -300,7 +242,6 @@ notify_new_files	Огоҳиҳо дар бораи файлҳои нав
 audio_output_intro	Бинед, ки Android ҳоло кадом баромадро истифода мебарад. Интихоби васеъ аз система ва дастгоҳҳои пайвастшуда вобаста аст.
 audio_output_current	Баромади ҷорӣ
 audio_output_open_settings	Кушодани танзимоти аудиои система
-restore_defaults	Барқарор кардани пешфарзҳо
 playlist_cover_title	Муқоваи плейлист
 playlist_cover_message	Муқоваи худро интихоб кунед ё ба мозаикаи муқоваҳои худкор баргардед.
 choose_cover	Интихоби муқова
@@ -483,7 +424,6 @@ lyrics_file_saved	Матн инчунин дар файл нигоҳ дошта 
 lyrics_file_failed	Матн дар Stone нигоҳ дошта шуд, вале на дар файл: %1$s
 lyrics_file_unsupported	Матн дар Stone нигоҳ дошта шуд. Танҳо файлҳои .mmpt2 метавонанд матнро дар дохили худ нигоҳ доранд.
 settings_section_audio	Аудио
-settings_section_video	Видео
 settings_section_notifications	Огоҳиҳо
 personalization_title	Мавзӯъ ва фардикунонӣ
 notify_songs	Сурудҳои нав

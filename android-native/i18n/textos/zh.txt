@@ -86,7 +86,6 @@ delete_album	删除专辑
 select_all	全选
 selected_count#other	已选择 %1$d 项
 delete_selected_message#other	要删除所选的 %1$d 首歌曲吗？
-video_scale	调整缩放
 default_value	默认
 off	关闭
 minutes_later#other	%1$d 分钟后
@@ -163,18 +162,8 @@ immersive_screen	沉浸式屏幕
 immersive_screen_hint	在整个应用中隐藏系统栏：首页、音乐库、播放器、视频、播放列表和设置。Android 可通过手势临时显示。
 settings_language	语言
 settings_playback	播放设置
-video_settings	视频
-video_settings_hint	横向视频以沉浸模式打开，并无变形地铺满屏幕。可在播放器控件中更改画面裁切。
-video_controls	视频控件
-video_controls_hint	选择并排列预览下方和视频播放器中显示的图标。
 video_preview_empty	视频预览
 video_preview_empty_hint	选择一个视频开始。Stone 会在这里保留你最后播放的视频。
-move_up	上移
-move_down	下移
-video_scale_auto	自动（横向 ZOOM，竖向 FIT）
-video_scale_fit	适应（FIT，不裁切）
-video_scale_zoom	填充（ZOOM，保持比例）
-video_scale_fill	拉伸（FILL，可能变形）
 video_scale_toggle	更改画面裁切
 settings_search_hint	搜索设置…
 settings_no_results	没有符合该搜索的设置。
@@ -185,54 +174,7 @@ settings_section_about	帮助与关于 Stone
 playback_section_mode	模式与音质
 playback_section_behavior	行为
 audio_mode	播放模式
-system_diagnostics	高级系统诊断
-system_diagnostics_hint	按需查看 Stone 的状态、内存、CPU、音频、电池和温度。
-diagnostics_system_status	系统状态
-diagnostics_device	设备
-diagnostics_device_model	型号
-diagnostics_api_level	API 级别
-audio_diagnostics_intro	这些指标仅在打开此页面时读取。Stone 不会在后台持续监控。
-refresh_metrics	刷新指标
-device_ram_used	设备已用内存
-ram_available	可用内存
-process_heap	Stone 内存
-battery_level	电池
-diagnostics_running	正在分析…
-start_diagnostics	开始诊断
-diagnostics_summary	摘要
-device_memory	设备内存
-diagnostics_audio	音频
-audio_ab_title	音频 A/B 测试（仅诊断）
-audio_ab_hint	A 保持当前行为。B 跳过 LoudnessEnhancer，不改变 Android 或 Stone 的音量。
-audio_ab_mode_a	模式 A：当前行为
-audio_ab_mode_b	模式 B：跳过 LoudnessEnhancer
-audio_ab_mark_loud	标记增益
-audio_ab_mark_normal	标记标准化
-diagnostics_energy	能耗
-diagnostics_advanced	高级诊断
-diagnostic_status	状态
-cpu_stone	Stone 的 CPU
-cpu_threads	活动线程
-pss_total	PSS 总计
-pss_native	原生 PSS
-pss_dalvik	托管 PSS
-native_heap	原生堆
-audio_route	音频路由
-audio_errors	播放错误
-audio_latency	延迟
-battery_temperature	电池温度
-charging_state	充电
-charging	正在充电
-not_charging	未充电
-thermal_status	温控状态
-low_memory	内存不足
-low_memory_threshold	低内存阈值
-session_samples	本次会话样本
 not_available	不可用
-stone_consumption	Stone 的消耗
-stone_consumption_hint	仅为 Stone 进程的指标；不代表手机的总消耗。
-diagnostics_limitations	实际延迟、精确的 mAh 消耗和部分设备特性无法通过 Android 常规 API 获取，因此不会当作实际测量值展示。
-export_diagnostics	分享 JSON 报告
 audio_mode_intro	选择你想要的聆听方式。
 audio_mode_battery	省电
 audio_mode_balanced	均衡
@@ -293,7 +235,6 @@ notify_new_files	通知新文件
 audio_output_intro	查看 Android 当前使用的输出。高级选择取决于系统和已连接的设备。
 audio_output_current	当前输出
 audio_output_open_settings	打开系统声音设置
-restore_defaults	恢复默认设置
 playlist_cover_title	播放列表封面
 playlist_cover_message	选择自定义封面，或恢复为自动的封面拼贴。
 choose_cover	选择封面
@@ -473,7 +414,6 @@ lyrics_file_saved	歌词也已保存到文件中：分享时会随歌曲一起�
 lyrics_file_failed	歌词已保存在 Stone 中，但未写入文件：%1$s
 lyrics_file_unsupported	歌词已保存在 Stone 中。只有 .mmpt2 文件能把歌词保存在文件内。
 settings_section_audio	音频
-settings_section_video	视频
 settings_section_notifications	通知
 personalization_title	主题与个性化
 notify_songs	新歌曲

@@ -86,7 +86,6 @@ delete_album	앨범 삭제
 select_all	모두 선택
 selected_count#other	%1$d개 선택됨
 delete_selected_message#other	선택한 노래 %1$d곡을 삭제할까요?
-video_scale	화면 크기 조정
 default_value	기본값
 off	끄기
 minutes_later#other	%1$d분 후
@@ -163,18 +162,8 @@ immersive_screen	몰입형 화면
 immersive_screen_hint	앱 전체에서 시스템 바를 숨깁니다: 홈, 라이브러리, 플레이어, 동영상, 재생목록, 설정. Android에서는 제스처로 잠시 표시할 수 있습니다.
 settings_language	언어
 settings_playback	재생 설정
-video_settings	동영상
-video_settings_hint	가로 동영상은 몰입 모드로 열리고 왜곡 없이 화면을 채웁니다. 플레이어 컨트롤에서 화면 비율을 바꿀 수 있습니다.
-video_controls	동영상 컨트롤
-video_controls_hint	미리보기 아래와 동영상 플레이어에 표시할 아이콘을 선택하고 순서를 정하세요.
 video_preview_empty	동영상 미리보기
 video_preview_empty_hint	동영상을 선택해 시작하세요. Stone이 마지막으로 재생한 동영상을 여기에 남겨 둡니다.
-move_up	위로 이동
-move_down	아래로 이동
-video_scale_auto	자동(가로는 ZOOM, 세로는 FIT)
-video_scale_fit	맞춤(FIT, 자르지 않음)
-video_scale_zoom	채우기(ZOOM, 비율 유지)
-video_scale_fill	늘이기(FILL, 왜곡될 수 있음)
 video_scale_toggle	화면 비율 변경
 settings_search_hint	설정 검색…
 settings_no_results	이 검색어에 맞는 설정이 없습니다.
@@ -185,54 +174,7 @@ settings_section_about	도움말 및 Stone 정보
 playback_section_mode	모드 및 음질
 playback_section_behavior	동작
 audio_mode	재생 모드
-system_diagnostics	고급 시스템 진단
-system_diagnostics_hint	필요할 때 Stone의 상태, 메모리, CPU, 오디오, 배터리, 온도를 확인합니다.
-diagnostics_system_status	시스템 상태
-diagnostics_device	기기
-diagnostics_device_model	모델
-diagnostics_api_level	API 수준
-audio_diagnostics_intro	이 지표는 이 화면을 열 때만 읽습니다. Stone은 백그라운드에서 모니터링하지 않습니다.
-refresh_metrics	지표 새로고침
-device_ram_used	기기 사용 중 RAM
-ram_available	사용 가능한 RAM
-process_heap	Stone 메모리
-battery_level	배터리
-diagnostics_running	분석 중…
-start_diagnostics	진단 시작
-diagnostics_summary	요약
-device_memory	기기 메모리
-diagnostics_audio	오디오
-audio_ab_title	오디오 A/B 테스트(진단 전용)
-audio_ab_hint	A는 현재 동작을 유지합니다. B는 Android나 Stone의 볼륨을 바꾸지 않고 LoudnessEnhancer를 생략합니다.
-audio_ab_mode_a	모드 A: 현재 동작
-audio_ab_mode_b	모드 B: LoudnessEnhancer 생략
-audio_ab_mark_loud	증폭 표시
-audio_ab_mark_normal	정규화 표시
-diagnostics_energy	에너지
-diagnostics_advanced	고급 진단
-diagnostic_status	상태
-cpu_stone	Stone CPU
-cpu_threads	활성 스레드
-pss_total	전체 PSS
-pss_native	네이티브 PSS
-pss_dalvik	관리형 PSS
-native_heap	네이티브 힙
-audio_route	오디오 경로
-audio_errors	재생 오류
-audio_latency	지연 시간
-battery_temperature	배터리 온도
-charging_state	충전
-charging	충전 중
-not_charging	충전 중 아님
-thermal_status	발열 상태
-low_memory	메모리 부족
-low_memory_threshold	메모리 부족 기준
-session_samples	세션 샘플
 not_available	사용할 수 없음
-stone_consumption	Stone 사용량
-stone_consumption_hint	Stone 프로세스만의 지표이며, 휴대전화 전체 사용량을 나타내지 않습니다.
-diagnostics_limitations	실제 지연 시간, mAh 단위의 정확한 사용량, 일부 기기 특성은 Android 일반 API로 확인할 수 없습니다. 실제 측정값으로 표시하지 않습니다.
-export_diagnostics	JSON 보고서 공유
 audio_mode_intro	음악을 어떻게 들을지 선택하세요.
 audio_mode_battery	배터리 절약
 audio_mode_balanced	균형
@@ -293,7 +235,6 @@ notify_new_files	새 파일 알림
 audio_output_intro	Android가 현재 사용하는 출력을 확인하세요. 고급 선택은 시스템과 연결된 기기에 따라 다릅니다.
 audio_output_current	현재 출력
 audio_output_open_settings	시스템 소리 설정 열기
-restore_defaults	기본 설정 복원
 playlist_cover_title	재생목록 커버
 playlist_cover_message	사용자 지정 커버를 선택하거나 자동 커버 모자이크로 돌아갑니다.
 choose_cover	커버 선택
@@ -473,7 +414,6 @@ lyrics_file_saved	가사가 파일 안에도 저장되었습니다. 공유하면
 lyrics_file_failed	가사는 Stone에 저장되었지만 파일에는 저장되지 않았습니다: %1$s
 lyrics_file_unsupported	가사가 Stone에 저장되었습니다. 파일 안에 가사를 담을 수 있는 것은 .mmpt2 파일뿐입니다.
 settings_section_audio	오디오
-settings_section_video	동영상
 settings_section_notifications	알림
 personalization_title	테마 및 개인 설정
 notify_songs	새 노래

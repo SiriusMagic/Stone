@@ -80,18 +80,8 @@
     <string name="immersive_screen">Immersive screen</string>
     <string name="immersive_screen_hint">Hides system bars across the entire app: home, library, players, videos, playlists and settings. Android can show them temporarily with a gesture.</string>
     <string name="settings_playback">Playback settings</string>
-    <string name="video_settings">Video</string>
-    <string name="video_settings_hint">Landscape videos open in immersive mode and fill the screen without distortion. You can change the framing from the player controls.</string>
-    <string name="video_controls">Video controls</string>
-    <string name="video_controls_hint">Choose and reorder the icons shown below the preview and in the video player.</string>
         <string name="video_preview_empty">Video preview</string>
     <string name="video_preview_empty_hint">Choose a video to begin. Stone will keep the last one you played here.</string>
-    <string name="move_up">Move up</string>
-    <string name="move_down">Move down</string>
-    <string name="video_scale_auto">Automatic (ZOOM horizontal, FIT vertical)</string>
-    <string name="video_scale_fit">Fit (no crop)</string>
-    <string name="video_scale_zoom">Fill (ZOOM, preserves aspect ratio)</string>
-    <string name="video_scale_fill">Stretch (FILL, may distort)</string>
     <string name="video_scale_toggle">Change framing</string>
     <string name="settings_section_system">System</string>
     <string name="theme_dark">Charcoal</string>
@@ -143,55 +133,17 @@
     <string name="eq_electronic">Electronic</string><string name="eq_heavy_metal">Heavy metal</string>
     <string name="eq_rnb">R&amp;B</string><string name="eq_folk">Folk</string><string name="eq_dance">Dance</string>
     <string name="eq_jazz">Jazz</string><string name="eq_classical">Classical</string><string name="eq_latin">Latin</string>
-    <string name="system_diagnostics">Advanced system diagnostics</string><string name="system_diagnostics_hint">Stone, memory, CPU, audio, battery and temperature status on demand.</string><string name="diagnostics_system_status">System status</string><string name="diagnostics_device">Device</string><string name="diagnostics_device_model">Model</string><string name="diagnostics_android">Android</string><string name="diagnostics_api_level">API level</string>
-    <string name="audio_diagnostics_intro">These metrics are read only when this screen is open. Stone does not keep a background monitor.</string>
-    <string name="refresh_metrics">Refresh metrics</string>
-    <string name="ram_available">RAM available</string><string name="process_heap">Stone memory</string><string name="battery_level">Battery</string>
-    
-    <string name="audio_output_intro">See the output Android is currently using. Advanced selection depends on the system and connected device.</string>
+<string name="audio_output_intro">See the output Android is currently using. Advanced selection depends on the system and connected device.</string>
     <string name="audio_output_current">Current output</string>
     <string name="audio_output_open_settings">Open system sound settings</string>
-    <string name="audio_errors">Audio errors</string>
-    <string name="audio_latency">Audio latency</string>
     <string name="audio_only">Audio only</string>
-    <string name="audio_route">Audio route</string>
-    <string name="battery_temperature">Battery temperature</string>
-    <string name="charging">Charging</string>
-    <string name="charging_state">Charging state</string>
     <string name="clear_queue">Clear queue</string>
     <string name="clear_queue_message">Do you want to clear the current playback queue?</string>
     <string name="clear_queue_title">Clear playback queue</string>
     <string name="cover">Cover</string>
-    <string name="cpu_stone">Stone CPU</string>
-    <string name="cpu_threads">CPU threads</string>
-    <string name="device_memory">Device memory</string>
-    <string name="device_ram_used">Device RAM used</string>
-    <string name="diagnostic_status">Diagnostic status</string>
-    <string name="diagnostics_advanced">Advanced diagnostics</string>
-    <string name="diagnostics_audio">Audio</string>
-    <string name="audio_ab_title">Audio A/B test (diagnostic only)</string>
-    <string name="audio_ab_hint">A keeps the current behavior. B releases LoudnessEnhancer without changing Android or Stone volume.</string>
-    <string name="audio_ab_mode_a">Mode A: current behavior</string>
-    <string name="audio_ab_mode_b">Mode B: LoudnessEnhancer released</string>
-    <string name="audio_ab_mark_loud">Mark louder</string>
-    <string name="audio_ab_mark_normal">Mark normalized</string>
-    <string name="diagnostics_energy">Energy</string>
-    <string name="diagnostics_limitations">Diagnostic limitations</string>
-    <string name="diagnostics_running">Diagnostics running</string>
-    <string name="diagnostics_summary">Diagnostic summary</string>
-    <string name="export_diagnostics">Export diagnostics</string>
-    <string name="low_memory">Low memory</string>
-    <string name="low_memory_threshold">Low-memory threshold</string>
-    <string name="native_heap">Native heap</string>
     <string name="not_available">Not available</string>
-    <string name="not_charging">Not charging</string>
     <string name="playback_section_behavior">Playback behavior</string>
     <string name="playback_section_mode">Playback mode</string>
-    <string name="pss_dalvik">Managed PSS</string>
-    <string name="pss_native">Native PSS</string>
-    <string name="pss_total">Total PSS</string>
-    <string name="restore_defaults">Restore defaults</string>
-    <string name="session_samples">Session samples</string>
     <string name="settings_no_results">No settings matched your search.</string>
     <string name="settings_search_hint">Search a setting…</string>
     <string name="settings_section_about">About</string>
@@ -199,10 +151,6 @@
     <string name="settings_section_library">Library</string>
     <string name="sleep_timer_active">Sleep timer active</string>
     <string name="sort_lyrics">Lyrics</string>
-    <string name="start_diagnostics">Start diagnostics</string>
-    <string name="stone_consumption">Stone consumption</string>
-    <string name="stone_consumption_hint">Only Stone process metrics; they do not represent total phone usage.</string>
-    <string name="thermal_status">Thermal status</string>
     <string name="playlist_cover_title">Playlist cover</string>
     <string name="playlist_cover_message">Choose a custom cover or restore the automatic artwork mosaic.</string>
     <string name="choose_cover">Choose cover</string>
@@ -386,7 +334,6 @@
     <string name="lyrics_file_failed">Lyrics saved in Stone, but not in the file: %1$s</string>
     <string name="lyrics_file_unsupported">Lyrics saved in Stone. Only .mmpt2 files keep lyrics inside the file.</string>
     <string name="settings_section_audio">Audio</string>
-    <string name="settings_section_video">Video</string>
     <string name="settings_section_notifications">Notifications</string>
     <string name="personalization_title">Themes and customization</string>
     <string name="notify_songs">New songs</string>
@@ -445,7 +392,7 @@
     <string name="genre_sort_name_reverse">Name (Z–A)</string>
     <string name="genre_sort_most">Most songs first</string>
     <string name="genre_sort_least">Fewest songs first</string>
-    <!-- Conexión IPC con Gateway Hub (FAMILIA.md §3), the same words as the familia module -->
+    <!-- Conexión IPC con Gateway Hub, the same words as the familia module -->
     <string name="hub_ipc_title">IPC connection with Gateway Hub</string>
     <string name="hub_ipc_intro">Stone opens no ports and has no public link: its tools only reach Arka (Gateway Hub) through Android\'s native IPC. Arka decides what is used by voice, chat or its external bridge.</string>
     <string name="hub_ipc_on">Arka can use Stone\'s tools</string>
@@ -516,4 +463,5 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <plurals name="minutes_later"><item quantity="one">%1$d minute later</item><item quantity="other">%1$d minutes later</item></plurals>
 </resources>

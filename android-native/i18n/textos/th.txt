@@ -86,7 +86,6 @@ delete_album	ลบอัลบั้ม
 select_all	เลือกทั้งหมด
 selected_count#other	เลือกแล้ว %1$d รายการ
 delete_selected_message#other	ลบเพลงที่เลือก %1$d เพลงไหม
-video_scale	ขนาดภาพ
 default_value	ค่าเริ่มต้น
 off	ปิด
 minutes_later#other	อีก %1$d นาที
@@ -163,18 +162,8 @@ immersive_screen	เต็มหน้าจอ
 immersive_screen_hint	ซ่อนแถบระบบทั้งแอป: หน้าแรก คลัง เครื่องเล่น วิดีโอ เพลย์ลิสต์ และการตั้งค่า Android อาจแสดงชั่วคราวเมื่อใช้ท่าทาง
 settings_language	ภาษา
 settings_playback	การตั้งค่าการเล่น
-video_settings	วิดีโอ
-video_settings_hint	วิดีโอแนวนอนจะเปิดแบบเต็มหน้าจอและเต็มพื้นที่โดยไม่บิดเบี้ยว เปลี่ยนการครอปได้จากปุ่มควบคุมของเครื่องเล่น
-video_controls	ปุ่มควบคุมวิดีโอ
-video_controls_hint	เลือกและจัดลำดับไอคอนใต้ตัวอย่างและในเครื่องเล่นวิดีโอ
 video_preview_empty	ตัวอย่างวิดีโอ
 video_preview_empty_hint	เลือกวิดีโอเพื่อเริ่ม Stone จะเก็บวิดีโอล่าสุดที่ดูไว้ที่นี่
-move_up	เลื่อนขึ้น
-move_down	เลื่อนลง
-video_scale_auto	อัตโนมัติ (ZOOM แนวนอน, FIT แนวตั้ง)
-video_scale_fit	พอดี (FIT, ไม่ตัดขอบ)
-video_scale_zoom	เติมเต็ม (ZOOM, คงสัดส่วน)
-video_scale_fill	ยืด (FILL, อาจบิดเบี้ยว)
 video_scale_toggle	เปลี่ยนการครอป
 settings_search_hint	ค้นหาการตั้งค่า…
 settings_no_results	ไม่มีการตั้งค่าสำหรับคำค้นหานี้
@@ -185,54 +174,7 @@ settings_section_about	ความช่วยเหลือและเกี
 playback_section_mode	โหมดและคุณภาพ
 playback_section_behavior	การทำงาน
 audio_mode	โหมดการเล่น
-system_diagnostics	การวินิจฉัยระบบขั้นสูง
-system_diagnostics_hint	สถานะ Stone หน่วยความจำ CPU เสียง แบตเตอรี่ และอุณหภูมิเมื่อต้องการ
-diagnostics_system_status	สถานะระบบ
-diagnostics_device	อุปกรณ์
-diagnostics_device_model	รุ่น
-diagnostics_api_level	ระดับ API
-audio_diagnostics_intro	ข้อมูลเหล่านี้อ่านเฉพาะตอนเปิดหน้าจอนี้ Stone ไม่ติดตามอะไรในเบื้องหลัง
-refresh_metrics	รีเฟรชข้อมูล
-device_ram_used	RAM อุปกรณ์ที่ใช้
-ram_available	RAM ที่ว่าง
-process_heap	หน่วยความจำของ Stone
-battery_level	แบตเตอรี่
-diagnostics_running	กำลังวิเคราะห์…
-start_diagnostics	เริ่มการวินิจฉัย
-diagnostics_summary	สรุป
-device_memory	หน่วยความจำอุปกรณ์
-diagnostics_audio	เสียง
-audio_ab_title	ทดสอบเสียง A/B (สำหรับวินิจฉัยเท่านั้น)
-audio_ab_hint	A คงการทำงานปัจจุบัน B ข้าม LoudnessEnhancer โดยไม่เปลี่ยนระดับเสียงของ Android หรือ Stone
-audio_ab_mode_a	โหมด A: การทำงานปัจจุบัน
-audio_ab_mode_b	โหมด B: ไม่ใช้ LoudnessEnhancer
-audio_ab_mark_loud	ทำเครื่องหมายการขยาย
-audio_ab_mark_normal	ทำเครื่องหมายการปรับมาตรฐาน
-diagnostics_energy	พลังงาน
-diagnostics_advanced	การวินิจฉัยขั้นสูง
-diagnostic_status	สถานะ
-cpu_stone	CPU ของ Stone
-cpu_threads	เธรดที่ทำงาน
-pss_total	PSS รวม
-pss_native	PSS เนทีฟ
-pss_dalvik	PSS ที่จัดการ
-native_heap	ฮีปเนทีฟ
-audio_route	เส้นทางเสียง
-audio_errors	ข้อผิดพลาดในการเล่น
-audio_latency	ความหน่วง
-battery_temperature	อุณหภูมิแบตเตอรี่
-charging_state	การชาร์จ
-charging	กำลังชาร์จ
-not_charging	ไม่ได้ชาร์จ
-thermal_status	สถานะความร้อน
-low_memory	หน่วยความจำต่ำ
-low_memory_threshold	เกณฑ์หน่วยความจำต่ำ
-session_samples	ค่าที่วัดในเซสชัน
 not_available	ไม่มีข้อมูล
-stone_consumption	การใช้งานของ Stone
-stone_consumption_hint	ข้อมูลเฉพาะโปรเซสของ Stone ไม่ใช่การใช้งานทั้งหมดของโทรศัพท์
-diagnostics_limitations	ความหน่วงจริง การใช้พลังงานที่แน่นอนเป็น mAh และคุณสมบัติบางอย่างของอุปกรณ์ไม่มีให้ผ่าน API ปกติของ Android จึงไม่แสดงเป็นค่าที่วัดจริง
-export_diagnostics	แชร์รายงาน JSON
 audio_mode_intro	เลือกวิธีที่คุณอยากฟังเพลง
 audio_mode_battery	ประหยัดแบตเตอรี่
 audio_mode_balanced	สมดุล
@@ -293,7 +235,6 @@ notify_new_files	แจ้งเตือนไฟล์ใหม่
 audio_output_intro	ดูว่าตอนนี้ Android ใช้เอาต์พุตใด การเลือกขั้นสูงขึ้นอยู่กับระบบและอุปกรณ์ที่เชื่อมต่อ
 audio_output_current	เอาต์พุตปัจจุบัน
 audio_output_open_settings	เปิดการตั้งค่าเสียงของระบบ
-restore_defaults	คืนค่าเริ่มต้น
 playlist_cover_title	ปกเพลย์ลิสต์
 playlist_cover_message	เลือกปกของคุณเองหรือกลับไปใช้ภาพโมเสกปกอัตโนมัติ
 choose_cover	เลือกปก
@@ -473,7 +414,6 @@ lyrics_file_saved	บันทึกเนื้อเพลงในไฟล�
 lyrics_file_failed	บันทึกเนื้อเพลงใน Stone แล้ว แต่ไม่ได้บันทึกในไฟล์: %1$s
 lyrics_file_unsupported	บันทึกเนื้อเพลงใน Stone แล้ว เฉพาะไฟล์ .mmpt2 ที่เก็บเนื้อเพลงในไฟล์ได้
 settings_section_audio	เสียง
-settings_section_video	วิดีโอ
 settings_section_notifications	การแจ้งเตือน
 personalization_title	ธีมและการปรับแต่ง
 notify_songs	เพลงใหม่

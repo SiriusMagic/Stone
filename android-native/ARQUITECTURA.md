@@ -31,7 +31,7 @@ app/…/nativeapp/
 │   └── library/
 │       ├── NotificationAlarmReceiver.kt                    ⚠ componente de Android
 │       ├── scan/ · user/ · tags/ · lyrics/ · artwork/ · web/ · notifications/
-└── automation/          Herramientas MCP, solo para Arka por IPC firmado (FAMILIA.md §3)
+└── automation/          Herramientas MCP, solo para Arka por IPC firmado
     ├── ipc/             HubIpc (interruptor, firma, historial), StoneMcp (JSON-RPC), HubLinkProvider
     ├── auth/            Permisos (lectura / escritura / total) y AuthContext por llamada
     ├── actions/         Herramientas que ven los agentes

@@ -94,7 +94,6 @@ selected_count#other	נבחרו %1$d
 delete_selected_message#one	למחוק את השיר שנבחר?
 delete_selected_message#two	למחוק %1$d שירים שנבחרו?
 delete_selected_message#other	למחוק %1$d שירים שנבחרו?
-video_scale	קנה מידה
 default_value	ברירת מחדל
 off	כיבוי
 minutes_later#one	בעוד דקה
@@ -177,18 +176,8 @@ immersive_screen	מסך מלא
 immersive_screen_hint	מסתיר את סרגלי המערכת בכל האפליקציה: בית, ספרייה, נגן, סרטונים, פלייליסטים והגדרות. Android עשויה להציג אותם זמנית בתנועה.
 settings_language	שפה
 settings_playback	הגדרות השמעה
-video_settings	וידאו
-video_settings_hint	סרטונים לרוחב נפתחים במסך מלא וממלאים אותו בלי עיוות. אפשר לשנות את החיתוך בפקדי הנגן.
-video_controls	פקדי וידאו
-video_controls_hint	בחרו וסדרו את הסמלים מתחת לתצוגה המקדימה ובנגן הווידאו.
 video_preview_empty	תצוגה מקדימה של סרטון
 video_preview_empty_hint	בחרו סרטון כדי להתחיל. Stone ישמור כאן את האחרון שצפיתם בו.
-move_up	הזזה למעלה
-move_down	הזזה למטה
-video_scale_auto	אוטומטי (ZOOM לרוחב, FIT לאורך)
-video_scale_fit	התאמה (FIT, בלי חיתוך)
-video_scale_zoom	מילוי (ZOOM, שומר יחס)
-video_scale_fill	מתיחה (FILL, עלול לעוות)
 video_scale_toggle	שינוי החיתוך
 settings_search_hint	חיפוש הגדרות…
 settings_no_results	אין הגדרות לחיפוש הזה.
@@ -199,54 +188,7 @@ settings_section_about	עזרה ומידע על Stone
 playback_section_mode	מצב ואיכות
 playback_section_behavior	התנהגות
 audio_mode	מצב השמעה
-system_diagnostics	אבחון מערכת מתקדם
-system_diagnostics_hint	מצב Stone, זיכרון, מעבד, שמע, סוללה וטמפרטורה לפי בקשה.
-diagnostics_system_status	מצב המערכת
-diagnostics_device	מכשיר
-diagnostics_device_model	דגם
-diagnostics_api_level	רמת API
-audio_diagnostics_intro	הנתונים האלה נקראים רק כשפותחים את המסך הזה. Stone לא מנטר שום דבר ברקע.
-refresh_metrics	רענון הנתונים
-device_ram_used	RAM בשימוש במכשיר
-ram_available	RAM זמין
-process_heap	הזיכרון של Stone
-battery_level	סוללה
-diagnostics_running	מנתח…
-start_diagnostics	התחלת האבחון
-diagnostics_summary	סיכום
-device_memory	זיכרון המכשיר
-diagnostics_audio	שמע
-audio_ab_title	בדיקת שמע A/B (לאבחון בלבד)
-audio_ab_hint	A שומר על ההתנהגות הנוכחית. B מדלג על LoudnessEnhancer בלי לשנות את עוצמת הקול של Android או של Stone.
-audio_ab_mode_a	מצב A: ההתנהגות הנוכחית
-audio_ab_mode_b	מצב B: בלי LoudnessEnhancer
-audio_ab_mark_loud	סימון הגברה
-audio_ab_mark_normal	סימון נרמול
-diagnostics_energy	אנרגיה
-diagnostics_advanced	אבחון מתקדם
-diagnostic_status	מצב
-cpu_stone	מעבד של Stone
-cpu_threads	תהליכונים פעילים
-pss_total	PSS כולל
-pss_native	PSS מקורי
-pss_dalvik	PSS מנוהל
-native_heap	ערימה מקורית
-audio_route	נתיב השמע
-audio_errors	שגיאות השמעה
-audio_latency	השהיה
-battery_temperature	טמפרטורת הסוללה
-charging_state	טעינה
-charging	בטעינה
-not_charging	לא בטעינה
-thermal_status	מצב תרמי
-low_memory	זיכרון נמוך
-low_memory_threshold	סף זיכרון נמוך
-session_samples	מדידות בהפעלה
 not_available	לא זמין
-stone_consumption	הצריכה של Stone
-stone_consumption_hint	נתונים של תהליך Stone בלבד; זו לא הצריכה הכוללת של הטלפון.
-diagnostics_limitations	השהיה אמיתית, צריכה מדויקת ב-mAh וחלק ממאפייני המכשיר אינם זמינים דרך ממשקי ה-API הרגילים של Android. הם לא מוצגים כמדידות אמיתיות.
-export_diagnostics	שיתוף דוח JSON
 audio_mode_intro	בחרו איך אתם רוצים להאזין למוזיקה.
 audio_mode_battery	חיסכון בסוללה
 audio_mode_balanced	מאוזן
@@ -307,7 +249,6 @@ notify_new_files	התראה על קבצים חדשים
 audio_output_intro	בדקו באיזו יציאה Android משתמשת עכשיו. בחירה מתקדמת תלויה במערכת ובמכשירים המחוברים.
 audio_output_current	היציאה הנוכחית
 audio_output_open_settings	פתיחת הגדרות השמע של המערכת
-restore_defaults	שחזור ברירות המחדל
 playlist_cover_title	עטיפת הפלייליסט
 playlist_cover_message	בחרו עטיפה משלכם או חזרו לפסיפס העטיפות האוטומטי.
 choose_cover	בחירת עטיפה
@@ -493,7 +434,6 @@ lyrics_file_saved	המילים נשמרו גם בתוך הקובץ: הן עוב�
 lyrics_file_failed	המילים נשמרו ב-Stone, אבל לא בקובץ: %1$s
 lyrics_file_unsupported	המילים נשמרו ב-Stone. רק קובצי .mmpt2 יכולים לשמור מילים בתוך הקובץ.
 settings_section_audio	שמע
-settings_section_video	וידאו
 settings_section_notifications	התראות
 personalization_title	ערכת נושא והתאמה אישית
 notify_songs	שירים חדשים

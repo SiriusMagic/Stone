@@ -90,7 +90,6 @@ selected_count#one	%1$d valittu
 selected_count#other	%1$d valittu
 delete_selected_message#one	Poistetaanko %1$d valittu kappale?
 delete_selected_message#other	Poistetaanko %1$d valittua kappaletta?
-video_scale	Skaalaus
 default_value	Oletus
 off	Pois
 minutes_later#one	%1$d minuutin päästä
@@ -170,18 +169,8 @@ immersive_screen	Koko näyttö
 immersive_screen_hint	Piilottaa järjestelmäpalkit koko sovelluksessa: koti, kirjasto, soitin, videot, soittolistat ja asetukset. Android voi näyttää ne hetkeksi eleellä.
 settings_language	Kieli
 settings_playback	Toistoasetukset
-video_settings	Video
-video_settings_hint	Vaakavideot avautuvat koko näytölle ja täyttävät sen vääristämättä. Voit muuttaa rajausta soittimen säätimistä.
-video_controls	Videon säätimet
-video_controls_hint	Valitse ja järjestä esikatselun alla ja videosoittimessa olevat kuvakkeet.
 video_preview_empty	Videon esikatselu
 video_preview_empty_hint	Aloita valitsemalla video. Stone pitää viimeksi toistetun tässä.
-move_up	Siirrä ylös
-move_down	Siirrä alas
-video_scale_auto	Auto (ZOOM vaaka, FIT pysty)
-video_scale_fit	Sovita (FIT, ilman rajausta)
-video_scale_zoom	Täytä (ZOOM, säilyttää mittasuhteen)
-video_scale_fill	Venytä (FILL, voi vääristää)
 video_scale_toggle	Vaihda rajausta
 settings_search_hint	Hae asetuksista…
 settings_no_results	Tälle haulle ei ole asetuksia.
@@ -192,54 +181,7 @@ settings_section_about	Ohje ja tietoja Stonesta
 playback_section_mode	Tila ja laatu
 playback_section_behavior	Toiminta
 audio_mode	Toistotila
-system_diagnostics	Järjestelmän lisädiagnostiikka
-system_diagnostics_hint	Stonen tila, muisti, suoritin, ääni, akku ja lämpötila pyydettäessä.
-diagnostics_system_status	Järjestelmän tila
-diagnostics_device	Laite
-diagnostics_device_model	Malli
-diagnostics_api_level	API-taso
-audio_diagnostics_intro	Nämä tiedot luetaan vain, kun avaat tämän näytön. Stone ei seuraa mitään taustalla.
-refresh_metrics	Päivitä tiedot
-device_ram_used	Laitteen käytetty RAM
-ram_available	Vapaa RAM
-process_heap	Stonen muisti
-battery_level	Akku
-diagnostics_running	Analysoidaan…
-start_diagnostics	Aloita diagnostiikka
-diagnostics_summary	Yhteenveto
-device_memory	Laitteen muisti
-diagnostics_audio	Ääni
-audio_ab_title	A/B-äänitesti (vain diagnostiikka)
-audio_ab_hint	A säilyttää nykyisen toiminnan. B ohittaa LoudnessEnhancerin muuttamatta Androidin tai Stonen äänenvoimakkuutta.
-audio_ab_mode_a	Tila A: nykyinen toiminta
-audio_ab_mode_b	Tila B: ilman LoudnessEnhanceria
-audio_ab_mark_loud	Merkitse vahvistus
-audio_ab_mark_normal	Merkitse normalisointi
-diagnostics_energy	Energia
-diagnostics_advanced	Lisädiagnostiikka
-diagnostic_status	Tila
-cpu_stone	Stonen suoritin
-cpu_threads	Aktiiviset säikeet
-pss_total	PSS yhteensä
-pss_native	Natiivi PSS
-pss_dalvik	Hallittu PSS
-native_heap	Natiivi keko
-audio_route	Äänireitti
-audio_errors	Toistovirheet
-audio_latency	Viive
-battery_temperature	Akun lämpötila
-charging_state	Lataus
-charging	Latautuu
-not_charging	Ei lataudu
-thermal_status	Lämpötila
-low_memory	Vähän muistia
-low_memory_threshold	Vähäisen muistin raja
-session_samples	Mittaukset istunnossa
 not_available	Ei saatavilla
-stone_consumption	Stonen kulutus
-stone_consumption_hint	Vain Stonen prosessin tiedot; ei puhelimen kokonaiskulutus.
-diagnostics_limitations	Todellinen viive, tarkka kulutus mAh:na ja jotkin laitteen ominaisuudet eivät ole saatavilla tavallisten Android-rajapintojen kautta. Niitä ei näytetä todellisina mittauksina.
-export_diagnostics	Jaa JSON-raportti
 audio_mode_intro	Valitse, miten haluat kuunnella musiikkia.
 audio_mode_battery	Virransäästö
 audio_mode_balanced	Tasapainoinen
@@ -300,7 +242,6 @@ notify_new_files	Ilmoita uusista tiedostoista
 audio_output_intro	Katso, mitä lähtöä Android käyttää nyt. Edistynyt valinta riippuu järjestelmästä ja yhdistetyistä laitteista.
 audio_output_current	Nykyinen lähtö
 audio_output_open_settings	Avaa järjestelmän ääniasetukset
-restore_defaults	Palauta oletukset
 playlist_cover_title	Soittolistan kansikuva
 playlist_cover_message	Valitse oma kansikuva tai palaa automaattiseen kansikuvamosaiikkiin.
 choose_cover	Valitse kansikuva
@@ -483,7 +424,6 @@ lyrics_file_saved	Sanoitus tallennettu myös tiedostoon: se kulkee kappaleen muk
 lyrics_file_failed	Sanoitus tallennettu Stoneen mutta ei tiedostoon: %1$s
 lyrics_file_unsupported	Sanoitus tallennettu Stoneen. Vain .mmpt2-tiedostot voivat säilyttää sanoituksen tiedoston sisällä.
 settings_section_audio	Ääni
-settings_section_video	Video
 settings_section_notifications	Ilmoitukset
 personalization_title	Teema ja mukautus
 notify_songs	Uudet kappaleet

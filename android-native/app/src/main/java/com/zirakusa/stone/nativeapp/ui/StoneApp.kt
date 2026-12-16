@@ -130,7 +130,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             com.zirakusa.stone.nativeapp.playback.ExternalOpen.consume()
         }
     }
-    // An assistant's order (FAMILIA.md §10): play once the library is there, also when Stone was closed.
+    // An assistant's order: play once the library is there, also when Stone was closed.
     val asked = com.zirakusa.stone.nativeapp.playback.ExternalOpen.request
     LaunchedEffect(asked, state.songs.size) {
         val request = asked ?: return@LaunchedEffect

@@ -90,7 +90,6 @@ selected_count#one	%1$d منتخب
 selected_count#other	%1$d منتخب
 delete_selected_message#one	%1$d منتخب گانا حذف کریں؟
 delete_selected_message#other	%1$d منتخب گانے حذف کریں؟
-video_scale	پیمانہ
 default_value	ڈیفالٹ
 off	بند کریں
 minutes_later#one	%1$d منٹ میں
@@ -170,18 +169,8 @@ immersive_screen	فل اسکرین
 immersive_screen_hint	پوری ایپ میں سسٹم بارز چھپاتا ہے: ہوم، لائبریری، پلیئر، ویڈیوز، پلے لسٹس اور ترتیبات۔ Android اشارے سے انہیں عارضی طور پر دکھا سکتا ہے۔
 settings_language	زبان
 settings_playback	پلے بیک کی ترتیبات
-video_settings	ویڈیو
-video_settings_hint	افقی ویڈیوز فل اسکرین میں کھلتی ہیں اور بغیر بگاڑ کے اسکرین بھرتی ہیں۔ کراپ پلیئر کے کنٹرولز سے بدلا جا سکتا ہے۔
-video_controls	ویڈیو کنٹرولز
-video_controls_hint	پیش منظر کے نیچے اور ویڈیو پلیئر میں آئیکنز منتخب کریں اور ترتیب دیں۔
 video_preview_empty	ویڈیو پیش منظر
 video_preview_empty_hint	شروع کرنے کے لیے ایک ویڈیو منتخب کریں۔ Stone آخری دیکھی گئی ویڈیو یہاں رکھے گا۔
-move_up	اوپر لے جائیں
-move_down	نیچے لے جائیں
-video_scale_auto	خودکار (افقی میں ZOOM، عمودی میں FIT)
-video_scale_fit	فٹ (FIT، بغیر کاٹے)
-video_scale_zoom	بھریں (ZOOM، تناسب برقرار)
-video_scale_fill	پھیلائیں (FILL، بگاڑ سکتا ہے)
 video_scale_toggle	کراپ بدلیں
 settings_search_hint	ترتیبات تلاش کریں…
 settings_no_results	اس تلاش کے لیے کوئی ترتیب نہیں۔
@@ -192,54 +181,7 @@ settings_section_about	مدد اور Stone کے بارے میں
 playback_section_mode	موڈ اور معیار
 playback_section_behavior	رویہ
 audio_mode	پلے بیک موڈ
-system_diagnostics	سسٹم کی جدید تشخیص
-system_diagnostics_hint	Stone کی حالت، میموری، CPU، آڈیو، بیٹری اور درجۂ حرارت مانگنے پر۔
-diagnostics_system_status	سسٹم کی حالت
-diagnostics_device	ڈیوائس
-diagnostics_device_model	ماڈل
-diagnostics_api_level	API لیول
-audio_diagnostics_intro	یہ ڈیٹا صرف اس اسکرین کو کھولنے پر پڑھا جاتا ہے۔ Stone پس منظر میں کچھ نہیں دیکھتا۔
-refresh_metrics	ڈیٹا تازہ کریں
-device_ram_used	ڈیوائس کی استعمال شدہ RAM
-ram_available	دستیاب RAM
-process_heap	Stone کی میموری
-battery_level	بیٹری
-diagnostics_running	تجزیہ ہو رہا ہے…
-start_diagnostics	تشخیص شروع کریں
-diagnostics_summary	خلاصہ
-device_memory	ڈیوائس کی میموری
-diagnostics_audio	آڈیو
-audio_ab_title	A/B آڈیو ٹیسٹ (صرف تشخیص)
-audio_ab_hint	A موجودہ رویہ برقرار رکھتا ہے۔ B، Android یا Stone کی آواز بدلے بغیر LoudnessEnhancer چھوڑ دیتا ہے۔
-audio_ab_mode_a	موڈ A: موجودہ رویہ
-audio_ab_mode_b	موڈ B: LoudnessEnhancer کے بغیر
-audio_ab_mark_loud	بوسٹ نشان زد کریں
-audio_ab_mark_normal	نارملائزیشن نشان زد کریں
-diagnostics_energy	توانائی
-diagnostics_advanced	جدید تشخیص
-diagnostic_status	حالت
-cpu_stone	Stone کا CPU
-cpu_threads	فعال تھریڈز
-pss_total	کل PSS
-pss_native	مقامی PSS
-pss_dalvik	منظم PSS
-native_heap	مقامی ہیپ
-audio_route	آڈیو راستہ
-audio_errors	پلے بیک کی خرابیاں
-audio_latency	تاخیر
-battery_temperature	بیٹری کا درجۂ حرارت
-charging_state	چارجنگ
-charging	چارج ہو رہی ہے
-not_charging	چارج نہیں ہو رہی
-thermal_status	حرارتی حالت
-low_memory	کم میموری
-low_memory_threshold	کم میموری کی حد
-session_samples	سیشن کی پیمائشیں
 not_available	دستیاب نہیں
-stone_consumption	Stone کا استعمال
-stone_consumption_hint	صرف Stone کے پروسیس کا ڈیٹا؛ یہ فون کا کل استعمال نہیں۔
-diagnostics_limitations	حقیقی تاخیر، mAh میں درست استعمال اور ڈیوائس کی کچھ خصوصیات عام Android APIs سے دستیاب نہیں۔ انہیں حقیقی پیمائش کے طور پر نہیں دکھایا جاتا۔
-export_diagnostics	JSON رپورٹ شیئر کریں
 audio_mode_intro	منتخب کریں کہ آپ موسیقی کیسے سننا چاہتے ہیں۔
 audio_mode_battery	بیٹری کی بچت
 audio_mode_balanced	متوازن
@@ -300,7 +242,6 @@ notify_new_files	نئی فائلوں کی اطلاع دیں
 audio_output_intro	دیکھیں Android ابھی کون سا آؤٹ پٹ استعمال کر رہا ہے۔ جدید انتخاب سسٹم اور منسلک ڈیوائسز پر منحصر ہے۔
 audio_output_current	موجودہ آؤٹ پٹ
 audio_output_open_settings	سسٹم کی آواز کی ترتیبات کھولیں
-restore_defaults	ڈیفالٹ بحال کریں
 playlist_cover_title	پلے لسٹ کا کور
 playlist_cover_message	اپنا کور منتخب کریں یا کورز کے خودکار موزیک پر واپس جائیں۔
 choose_cover	کور منتخب کریں
@@ -483,7 +424,6 @@ lyrics_file_saved	بول فائل کے اندر بھی محفوظ ہوئے: گا
 lyrics_file_failed	بول Stone میں محفوظ ہوئے، فائل میں نہیں: %1$s
 lyrics_file_unsupported	بول Stone میں محفوظ ہوئے۔ صرف .mmpt2 فائلیں بول اپنے اندر رکھ سکتی ہیں۔
 settings_section_audio	آڈیو
-settings_section_video	ویڈیو
 settings_section_notifications	اطلاعات
 personalization_title	تھیم اور ذاتی ترتیب
 notify_songs	نئے گانے

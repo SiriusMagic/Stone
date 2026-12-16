@@ -98,7 +98,6 @@ delete_selected_message#one	Usunąć %1$d zaznaczony utwór?
 delete_selected_message#few	Usunąć %1$d zaznaczone utwory?
 delete_selected_message#many	Usunąć %1$d zaznaczonych utworów?
 delete_selected_message#other	Usunąć %1$d zaznaczonego utworu?
-video_scale	Skala
 default_value	Domyślnie
 off	Wyłącz
 minutes_later#one	Za %1$d minutę
@@ -184,18 +183,8 @@ immersive_screen	Pełny ekran
 immersive_screen_hint	Ukrywa paski systemu w całej aplikacji: start, biblioteka, odtwarzacz, wideo, playlisty i ustawienia. Android może je chwilowo pokazać gestem.
 settings_language	Język
 settings_playback	Ustawienia odtwarzania
-video_settings	Wideo
-video_settings_hint	Filmy poziome otwierają się na pełnym ekranie i wypełniają go bez zniekształceń. Kadrowanie można zmienić w elementach sterujących odtwarzacza.
-video_controls	Sterowanie wideo
-video_controls_hint	Wybierz i uporządkuj ikony pod podglądem i w odtwarzaczu wideo.
 video_preview_empty	Podgląd wideo
 video_preview_empty_hint	Wybierz film, aby zacząć. Stone zachowa tu ostatnio oglądany.
-move_up	Przesuń w górę
-move_down	Przesuń w dół
-video_scale_auto	Auto (ZOOM poziomo, FIT pionowo)
-video_scale_fit	Dopasuj (FIT, bez przycinania)
-video_scale_zoom	Wypełnij (ZOOM, zachowuje proporcje)
-video_scale_fill	Rozciągnij (FILL, może zniekształcić)
 video_scale_toggle	Zmień kadrowanie
 settings_search_hint	Szukaj ustawień…
 settings_no_results	Brak ustawień dla tego wyszukiwania.
@@ -206,54 +195,7 @@ settings_section_about	Pomoc i informacje o Stone
 playback_section_mode	Tryb i jakość
 playback_section_behavior	Zachowanie
 audio_mode	Tryb odtwarzania
-system_diagnostics	Zaawansowana diagnostyka systemu
-system_diagnostics_hint	Stan Stone, pamięć, procesor, dźwięk, bateria i temperatura na żądanie.
-diagnostics_system_status	Stan systemu
-diagnostics_device	Urządzenie
-diagnostics_device_model	Model
-diagnostics_api_level	Poziom API
-audio_diagnostics_intro	Te dane są odczytywane tylko po otwarciu tego ekranu. Stone nie monitoruje niczego w tle.
-refresh_metrics	Odśwież dane
-device_ram_used	Użyta pamięć RAM urządzenia
-ram_available	Dostępna pamięć RAM
-process_heap	Pamięć Stone
-battery_level	Bateria
-diagnostics_running	Trwa analiza…
-start_diagnostics	Rozpocznij diagnostykę
-diagnostics_summary	Podsumowanie
-device_memory	Pamięć urządzenia
-diagnostics_audio	Dźwięk
-audio_ab_title	Test dźwięku A/B (tylko diagnostyka)
-audio_ab_hint	A zachowuje obecne działanie. B pomija LoudnessEnhancer bez zmiany głośności Androida ani Stone.
-audio_ab_mode_a	Tryb A: obecne działanie
-audio_ab_mode_b	Tryb B: bez LoudnessEnhancer
-audio_ab_mark_loud	Oznacz wzmocnienie
-audio_ab_mark_normal	Oznacz normalizację
-diagnostics_energy	Energia
-diagnostics_advanced	Zaawansowana diagnostyka
-diagnostic_status	Stan
-cpu_stone	Procesor Stone
-cpu_threads	Aktywne wątki
-pss_total	PSS łącznie
-pss_native	PSS natywny
-pss_dalvik	PSS zarządzany
-native_heap	Sterta natywna
-audio_route	Trasa audio
-audio_errors	Błędy odtwarzania
-audio_latency	Opóźnienie
-battery_temperature	Temperatura baterii
-charging_state	Ładowanie
-charging	Ładuje się
-not_charging	Nie ładuje się
-thermal_status	Stan termiczny
-low_memory	Mało pamięci
-low_memory_threshold	Próg niskiej pamięci
-session_samples	Pomiary w sesji
 not_available	Niedostępne
-stone_consumption	Zużycie Stone
-stone_consumption_hint	Dane tylko procesu Stone; to nie jest całkowite zużycie telefonu.
-diagnostics_limitations	Rzeczywiste opóźnienie, dokładne zużycie w mAh i niektóre cechy urządzenia nie są dostępne przez zwykłe API Androida. Nie są przedstawiane jako rzeczywiste pomiary.
-export_diagnostics	Udostępnij raport JSON
 audio_mode_intro	Wybierz, jak chcesz słuchać muzyki.
 audio_mode_battery	Oszczędzanie baterii
 audio_mode_balanced	Zrównoważony
@@ -314,7 +256,6 @@ notify_new_files	Powiadamiaj o nowych plikach
 audio_output_intro	Sprawdź, którego wyjścia Android używa teraz. Zaawansowany wybór zależy od systemu i podłączonych urządzeń.
 audio_output_current	Bieżące wyjście
 audio_output_open_settings	Otwórz ustawienia dźwięku systemu
-restore_defaults	Przywróć domyślne
 playlist_cover_title	Okładka playlisty
 playlist_cover_message	Wybierz własną okładkę albo wróć do automatycznej mozaiki okładek.
 choose_cover	Wybierz okładkę
@@ -503,7 +444,6 @@ lyrics_file_saved	Tekst zapisano także w pliku: wędruje razem z utworem, gdy g
 lyrics_file_failed	Tekst zapisano w Stone, ale nie w pliku: %1$s
 lyrics_file_unsupported	Tekst zapisano w Stone. Tylko pliki .mmpt2 mogą przechowywać tekst w pliku.
 settings_section_audio	Dźwięk
-settings_section_video	Wideo
 settings_section_notifications	Powiadomienia
 personalization_title	Motyw i personalizacja
 notify_songs	Nowe utwory

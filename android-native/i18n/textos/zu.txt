@@ -90,7 +90,6 @@ selected_count#one	Okukhethiwe okungu-%1$d
 selected_count#other	Okukhethiwe okungu-%1$d
 delete_selected_message#one	Susa ingoma ekhethiwe engu-%1$d?
 delete_selected_message#other	Susa izingoma ezikhethiwe ezingu-%1$d?
-video_scale	Isikali
 default_value	Okuzenzakalelayo
 off	Vala
 minutes_later#one	Ngemuva kweminithi elingu-%1$d
@@ -170,18 +169,8 @@ immersive_screen	Isikrini esigcwele
 immersive_screen_hint	Ifihla amabha esistimu kulo lonke uhlelo: ikhaya, umtapo, isidlali, amavidiyo, uhlu nezilungiselelo. I-Android ingawabonisa okwesikhashana ngokunyakaza.
 settings_language	Ulimi
 settings_playback	Izilungiselelo zokudlala
-video_settings	Ividiyo
-video_settings_hint	Amavidiyo avundlile avuleka esikrinini esigcwele futhi asigcwalise ngaphandle kokuhlanekezela. Ungashintsha ukusika ezilawulini zesidlali.
-video_controls	Izilawuli zevidiyo
-video_controls_hint	Khetha futhi uhlele izithonjana ezingaphansi kokubuka kuqala nasesidlalini sevidiyo.
 video_preview_empty	Ukubuka kuqala kwevidiyo
 video_preview_empty_hint	Qala ngokukhetha ividiyo. I-Stone izogcina lapha ebidlalwe ekugcineni.
-move_up	Hambisa phezulu
-move_down	Hambisa phansi
-video_scale_auto	Okuzenzakalelayo (ZOOM uma ivundlile, FIT uma imile)
-video_scale_fit	Lingana (FIT, ngaphandle kokusika)
-video_scale_zoom	Gcwalisa (ZOOM, igcina isilinganiso)
-video_scale_fill	Nweba (FILL, ingahlanekezela)
 video_scale_toggle	Shintsha ukusika
 settings_search_hint	Sesha izilungiselelo…
 settings_no_results	Azikho izilungiselelo zalolu sesho.
@@ -192,54 +181,7 @@ settings_section_about	Usizo nange-Stone
 playback_section_mode	Imodi nekhwalithi
 playback_section_behavior	Ukuziphatha
 audio_mode	Imodi yokudlala
-system_diagnostics	Ukuhlola kwesistimu okuthuthukisiwe
-system_diagnostics_hint	Isimo se-Stone, inkumbulo, i-CPU, umsindo, ibhethri nezinga lokushisa uma udinga.
-diagnostics_system_status	Isimo sesistimu
-diagnostics_device	Idivayisi
-diagnostics_device_model	Imodeli
-diagnostics_api_level	Izinga le-API
-audio_diagnostics_intro	Le datha ifundwa kuphela uma uvula lesi sikrini. I-Stone ayiqaphi lutho ngemuva.
-refresh_metrics	Vuselela idatha
-device_ram_used	I-RAM yedivayisi esetshenzisiwe
-ram_available	I-RAM etholakalayo
-process_heap	Inkumbulo ye-Stone
-battery_level	Ibhethri
-diagnostics_running	Iyahlaziya…
-start_diagnostics	Qala ukuhlola
-diagnostics_summary	Isifinyezo
-device_memory	Inkumbulo yedivayisi
-diagnostics_audio	Umsindo
-audio_ab_title	Ukuhlolwa komsindo kwe-A/B (ukuhlola kuphela)
-audio_ab_hint	A igcina ukuziphatha kwamanje. B yeqa i-LoudnessEnhancer ngaphandle kokushintsha ivolumu ye-Android noma ye-Stone.
-audio_ab_mode_a	Imodi A: ukuziphatha kwamanje
-audio_ab_mode_b	Imodi B: ngaphandle kwe-LoudnessEnhancer
-audio_ab_mark_loud	Maka ukukhulisa
-audio_ab_mark_normal	Maka ukulinganisa
-diagnostics_energy	Amandla
-diagnostics_advanced	Ukuhlola okuthuthukisiwe
-diagnostic_status	Isimo
-cpu_stone	I-CPU ye-Stone
-cpu_threads	Imicu esebenzayo
-pss_total	Inani le-PSS
-pss_native	I-PSS yendabuko
-pss_dalvik	I-PSS ephethwe
-native_heap	Inqwaba yendabuko
-audio_route	Indlela yomsindo
-audio_errors	Amaphutha okudlala
-audio_latency	Ukubambezeleka
-battery_temperature	Izinga lokushisa lebhethri
-charging_state	Ukushaja
-charging	Iyashaja
-not_charging	Ayishaji
-thermal_status	Isimo sokushisa
-low_memory	Inkumbulo iphansi
-low_memory_threshold	Umkhawulo wenkumbulo ephansi
-session_samples	Izilinganiso esikhathini
 not_available	Akutholakali
-stone_consumption	Ukusetshenziswa kwe-Stone
-stone_consumption_hint	Idatha yenqubo ye-Stone kuphela; akukona ukusetshenziswa okuphelele kwefoni.
-diagnostics_limitations	Ukubambezeleka kwangempela, ukusetshenziswa okuqondile ku-mAh nezinye izici zedivayisi azitholakali ngama-API avamile e-Android. Azibonisiwe njengezilinganiso zangempela.
-export_diagnostics	Yabelana ngombiko we-JSON
 audio_mode_intro	Khetha ukuthi ufuna ukulalela kanjani umculo.
 audio_mode_battery	Ukonga ibhethri
 audio_mode_balanced	Kulinganisiwe
@@ -300,7 +242,6 @@ notify_new_files	Izaziso zamafayela amasha
 audio_output_intro	Bona ukuthi iyiphi indlela yokuphuma i-Android eyisebenzisayo manje. Ukukhetha okuthuthukisiwe kuncike kusistimu nakumadivayisi axhunyiwe.
 audio_output_current	Ukuphuma kwamanje
 audio_output_open_settings	Vula izilungiselelo zomsindo zesistimu
-restore_defaults	Buyisela okuzenzakalelayo
 playlist_cover_title	Ikhava yohlu
 playlist_cover_message	Khetha ikhava yakho noma ubuyele ku-mosaic yamakhava ezenzakalelayo.
 choose_cover	Khetha ikhava
@@ -483,7 +424,6 @@ lyrics_file_saved	Amagama aphinde agcinwa efayeleni: ahamba nengoma uma uyithume
 lyrics_file_failed	Amagama agcinwe ku-Stone kodwa hhayi efayeleni: %1$s
 lyrics_file_unsupported	Amagama agcinwe ku-Stone. Amafayela e-.mmpt2 kuphela angagcina amagama ngaphakathi kwawo.
 settings_section_audio	Umsindo
-settings_section_video	Ividiyo
 settings_section_notifications	Izaziso
 personalization_title	Itimu nokwenza okwakho
 notify_songs	Izingoma ezintsha

@@ -98,7 +98,6 @@ delete_selected_message#one	Odstrániť %1$d vybranú skladbu?
 delete_selected_message#few	Odstrániť %1$d vybrané skladby?
 delete_selected_message#many	Odstrániť %1$d vybranej skladby?
 delete_selected_message#other	Odstrániť %1$d vybraných skladieb?
-video_scale	Mierka
 default_value	Predvolené
 off	Vypnúť
 minutes_later#one	O %1$d minútu
@@ -184,18 +183,8 @@ immersive_screen	Celá obrazovka
 immersive_screen_hint	Skryje systémové lišty v celej aplikácii: domov, knižnica, prehrávač, videá, playlisty a nastavenia. Android ich môže gestom dočasne zobraziť.
 settings_language	Jazyk
 settings_playback	Nastavenia prehrávania
-video_settings	Video
-video_settings_hint	Videá na šírku sa otvárajú na celú obrazovku a vyplnia ju bez skreslenia. Orezanie môžete zmeniť v ovládaní prehrávača.
-video_controls	Ovládanie videa
-video_controls_hint	Vyberte a zoraďte ikony pod náhľadom a vo video prehrávači.
 video_preview_empty	Náhľad videa
 video_preview_empty_hint	Začnite výberom videa. Stone si sem uloží to naposledy prehrané.
-move_up	Posunúť nahor
-move_down	Posunúť nadol
-video_scale_auto	Auto (ZOOM na šírku, FIT na výšku)
-video_scale_fit	Prispôsobiť (FIT, bez orezania)
-video_scale_zoom	Vyplniť (ZOOM, zachová pomer)
-video_scale_fill	Roztiahnuť (FILL, môže skresliť)
 video_scale_toggle	Zmeniť orezanie
 settings_search_hint	Hľadať nastavenia…
 settings_no_results	Pre toto hľadanie nie sú žiadne nastavenia.
@@ -206,54 +195,7 @@ settings_section_about	Pomoc a o aplikácii Stone
 playback_section_mode	Režim a kvalita
 playback_section_behavior	Správanie
 audio_mode	Režim prehrávania
-system_diagnostics	Pokročilá diagnostika systému
-system_diagnostics_hint	Stav Stone, pamäť, CPU, zvuk, batéria a teplota na požiadanie.
-diagnostics_system_status	Stav systému
-diagnostics_device	Zariadenie
-diagnostics_device_model	Model
-diagnostics_api_level	Úroveň API
-audio_diagnostics_intro	Tieto údaje sa čítajú len pri otvorení tejto obrazovky. Stone na pozadí nič nesleduje.
-refresh_metrics	Obnoviť údaje
-device_ram_used	Využitá RAM zariadenia
-ram_available	Dostupná RAM
-process_heap	Pamäť Stone
-battery_level	Batéria
-diagnostics_running	Prebieha analýza…
-start_diagnostics	Spustiť diagnostiku
-diagnostics_summary	Súhrn
-device_memory	Pamäť zariadenia
-diagnostics_audio	Zvuk
-audio_ab_title	A/B test zvuku (len na diagnostiku)
-audio_ab_hint	A zachová súčasné správanie. B vynechá LoudnessEnhancer bez zmeny hlasitosti Androidu alebo Stone.
-audio_ab_mode_a	Režim A: súčasné správanie
-audio_ab_mode_b	Režim B: bez LoudnessEnhancer
-audio_ab_mark_loud	Označiť zosilnenie
-audio_ab_mark_normal	Označiť normalizáciu
-diagnostics_energy	Energia
-diagnostics_advanced	Pokročilá diagnostika
-diagnostic_status	Stav
-cpu_stone	CPU Stone
-cpu_threads	Aktívne vlákna
-pss_total	PSS celkom
-pss_native	PSS natívne
-pss_dalvik	PSS spravované
-native_heap	Natívna halda
-audio_route	Zvuková trasa
-audio_errors	Chyby prehrávania
-audio_latency	Latencia
-battery_temperature	Teplota batérie
-charging_state	Nabíjanie
-charging	Nabíja sa
-not_charging	Nenabíja sa
-thermal_status	Tepelný stav
-low_memory	Málo pamäte
-low_memory_threshold	Prah nedostatku pamäte
-session_samples	Merania v relácii
 not_available	Nedostupné
-stone_consumption	Spotreba Stone
-stone_consumption_hint	Údaje iba procesu Stone; nejde o celkovú spotrebu telefónu.
-diagnostics_limitations	Skutočná latencia, presná spotreba v mAh a niektoré vlastnosti zariadenia nie sú cez bežné API Androidu dostupné. Nezobrazujú sa ako skutočné merania.
-export_diagnostics	Zdieľať správu JSON
 audio_mode_intro	Vyberte, ako chcete počúvať hudbu.
 audio_mode_battery	Úspora batérie
 audio_mode_balanced	Vyvážený
@@ -314,7 +256,6 @@ notify_new_files	Upozorniť na nové súbory
 audio_output_intro	Pozrite sa, ktorý výstup Android práve používa. Pokročilý výber závisí od systému a pripojených zariadení.
 audio_output_current	Aktuálny výstup
 audio_output_open_settings	Otvoriť nastavenia zvuku systému
-restore_defaults	Obnoviť predvolené
 playlist_cover_title	Obal playlistu
 playlist_cover_message	Vyberte vlastný obal alebo sa vráťte k automatickej mozaike obalov.
 choose_cover	Vybrať obal
@@ -503,7 +444,6 @@ lyrics_file_saved	Text uložený aj v súbore: putuje so skladbou, keď ju pošl
 lyrics_file_failed	Text uložený v Stone, ale nie v súbore: %1$s
 lyrics_file_unsupported	Text uložený v Stone. Text vo vnútri súboru môžu uchovávať len súbory .mmpt2.
 settings_section_audio	Zvuk
-settings_section_video	Video
 settings_section_notifications	Oznámenia
 personalization_title	Motív a prispôsobenie
 notify_songs	Nové skladby

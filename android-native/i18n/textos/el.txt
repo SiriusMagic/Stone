@@ -90,7 +90,6 @@ selected_count#one	%1$d επιλεγμένο
 selected_count#other	%1$d επιλεγμένα
 delete_selected_message#one	Διαγραφή %1$d επιλεγμένου τραγουδιού;
 delete_selected_message#other	Διαγραφή %1$d επιλεγμένων τραγουδιών;
-video_scale	Κλίμακα
 default_value	Προεπιλογή
 off	Απενεργοποίηση
 minutes_later#one	Σε %1$d λεπτό
@@ -170,18 +169,8 @@ immersive_screen	Πλήρης οθόνη
 immersive_screen_hint	Αποκρύπτει τις γραμμές συστήματος σε όλη την εφαρμογή: αρχική, βιβλιοθήκη, πρόγραμμα αναπαραγωγής, βίντεο, λίστες και ρυθμίσεις. Το Android μπορεί να τις εμφανίσει προσωρινά με μια χειρονομία.
 settings_language	Γλώσσα
 settings_playback	Ρυθμίσεις αναπαραγωγής
-video_settings	Βίντεο
-video_settings_hint	Τα οριζόντια βίντεο ανοίγουν σε πλήρη οθόνη και τη γεμίζουν χωρίς παραμόρφωση. Μπορείτε να αλλάξετε την περικοπή από τα χειριστήρια.
-video_controls	Χειριστήρια βίντεο
-video_controls_hint	Επιλέξτε και ταξινομήστε τα εικονίδια κάτω από την προεπισκόπηση και στο πρόγραμμα αναπαραγωγής βίντεο.
 video_preview_empty	Προεπισκόπηση βίντεο
 video_preview_empty_hint	Ξεκινήστε επιλέγοντας ένα βίντεο. Το Stone θα κρατήσει εδώ το τελευταίο που παίξατε.
-move_up	Μετακίνηση πάνω
-move_down	Μετακίνηση κάτω
-video_scale_auto	Αυτόματο (ZOOM οριζόντια, FIT κατακόρυφα)
-video_scale_fit	Προσαρμογή (FIT, χωρίς περικοπή)
-video_scale_zoom	Γέμισμα (ZOOM, διατηρεί την αναλογία)
-video_scale_fill	Τέντωμα (FILL, μπορεί να παραμορφώσει)
 video_scale_toggle	Αλλαγή περικοπής
 settings_search_hint	Αναζήτηση στις ρυθμίσεις…
 settings_no_results	Δεν υπάρχουν ρυθμίσεις για αυτή την αναζήτηση.
@@ -192,54 +181,7 @@ settings_section_about	Βοήθεια και πληροφορίες για το 
 playback_section_mode	Λειτουργία και ποιότητα
 playback_section_behavior	Συμπεριφορά
 audio_mode	Λειτουργία αναπαραγωγής
-system_diagnostics	Προηγμένα διαγνωστικά συστήματος
-system_diagnostics_hint	Κατάσταση του Stone, μνήμη, CPU, ήχος, μπαταρία και θερμοκρασία κατ' απαίτηση.
-diagnostics_system_status	Κατάσταση συστήματος
-diagnostics_device	Συσκευή
-diagnostics_device_model	Μοντέλο
-diagnostics_api_level	Επίπεδο API
-audio_diagnostics_intro	Αυτά τα δεδομένα διαβάζονται μόνο όταν ανοίγετε αυτή την οθόνη. Το Stone δεν παρακολουθεί τίποτα στο παρασκήνιο.
-refresh_metrics	Ανανέωση δεδομένων
-device_ram_used	Χρησιμοποιούμενη RAM συσκευής
-ram_available	Διαθέσιμη RAM
-process_heap	Μνήμη του Stone
-battery_level	Μπαταρία
-diagnostics_running	Ανάλυση…
-start_diagnostics	Έναρξη διαγνωστικών
-diagnostics_summary	Σύνοψη
-device_memory	Μνήμη συσκευής
-diagnostics_audio	Ήχος
-audio_ab_title	Δοκιμή ήχου A/B (μόνο διαγνωστικά)
-audio_ab_hint	Το A διατηρεί την τρέχουσα συμπεριφορά. Το B παραλείπει το LoudnessEnhancer χωρίς να αλλάζει την ένταση του Android ή του Stone.
-audio_ab_mode_a	Λειτουργία A: τρέχουσα συμπεριφορά
-audio_ab_mode_b	Λειτουργία B: χωρίς LoudnessEnhancer
-audio_ab_mark_loud	Σήμανση ενίσχυσης
-audio_ab_mark_normal	Σήμανση κανονικοποίησης
-diagnostics_energy	Ενέργεια
-diagnostics_advanced	Προηγμένα διαγνωστικά
-diagnostic_status	Κατάσταση
-cpu_stone	CPU του Stone
-cpu_threads	Ενεργά νήματα
-pss_total	Συνολικό PSS
-pss_native	Εγγενές PSS
-pss_dalvik	Διαχειριζόμενο PSS
-native_heap	Εγγενής σωρός
-audio_route	Διαδρομή ήχου
-audio_errors	Σφάλματα αναπαραγωγής
-audio_latency	Καθυστέρηση
-battery_temperature	Θερμοκρασία μπαταρίας
-charging_state	Φόρτιση
-charging	Φορτίζει
-not_charging	Δεν φορτίζει
-thermal_status	Θερμική κατάσταση
-low_memory	Χαμηλή μνήμη
-low_memory_threshold	Όριο χαμηλής μνήμης
-session_samples	Μετρήσεις στη συνεδρία
 not_available	Μη διαθέσιμο
-stone_consumption	Κατανάλωση του Stone
-stone_consumption_hint	Δεδομένα μόνο της διεργασίας Stone· όχι η συνολική κατανάλωση του τηλεφώνου.
-diagnostics_limitations	Η πραγματική καθυστέρηση, η ακριβής κατανάλωση σε mAh και ορισμένες ιδιότητες της συσκευής δεν είναι διαθέσιμες μέσω των συνήθων API του Android. Δεν εμφανίζονται ως πραγματικές μετρήσεις.
-export_diagnostics	Κοινοποίηση αναφοράς JSON
 audio_mode_intro	Επιλέξτε πώς θέλετε να ακούτε μουσική.
 audio_mode_battery	Εξοικονόμηση μπαταρίας
 audio_mode_balanced	Ισορροπημένη
@@ -300,7 +242,6 @@ notify_new_files	Ειδοποίηση για νέα αρχεία
 audio_output_intro	Δείτε ποια έξοδο χρησιμοποιεί τώρα το Android. Η προηγμένη επιλογή εξαρτάται από το σύστημα και τις συνδεδεμένες συσκευές.
 audio_output_current	Τρέχουσα έξοδος
 audio_output_open_settings	Άνοιγμα ρυθμίσεων ήχου συστήματος
-restore_defaults	Επαναφορά προεπιλογών
 playlist_cover_title	Εξώφυλλο λίστας
 playlist_cover_message	Επιλέξτε δικό σας εξώφυλλο ή επιστρέψτε στο αυτόματο μωσαϊκό εξωφύλλων.
 choose_cover	Επιλογή εξωφύλλου
@@ -483,7 +424,6 @@ lyrics_file_saved	Οι στίχοι αποθηκεύτηκαν και στο α�
 lyrics_file_failed	Οι στίχοι αποθηκεύτηκαν στο Stone αλλά όχι στο αρχείο: %1$s
 lyrics_file_unsupported	Οι στίχοι αποθηκεύτηκαν στο Stone. Μόνο τα αρχεία .mmpt2 μπορούν να κρατούν τους στίχους μέσα στο αρχείο.
 settings_section_audio	Ήχος
-settings_section_video	Βίντεο
 settings_section_notifications	Ειδοποιήσεις
 personalization_title	Θέμα και εξατομίκευση
 notify_songs	Νέα τραγούδια

@@ -41,7 +41,7 @@ import java.util.Date
 private const val ARKA_PACKAGE = "com.zirakusa.gatewayhub"
 
 /**
- * Ajustes › «Conexión IPC con Gateway Hub» (FAMILIA.md §3): the one switch, the channel's locks, «Ir al Hub» and the
+ * Ajustes › «Conexión IPC con Gateway Hub»: the one switch, the channel's locks, «Ir al Hub» and the
  * last calls. The same page as the `familia` module's, drawn with Stone's own settings parts.
  */
 @Composable internal fun HubIpcSettings() {

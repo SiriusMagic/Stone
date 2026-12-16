@@ -17,9 +17,9 @@ import org.json.JSONObject
 import com.zirakusa.stone.core.HubSession
 
 /**
- * Copy of `familia` › hub (Inicio repo), the same in every app of the family; Stone does not use the `familia` module.
+ * Copy of Arka's `familia` › hub module, the same in every app of the family; Stone does not use the `familia` module.
  *
- * «Conexión IPC con Gateway Hub» (FAMILIA.md §3): the app's tools reach the outside only through Arka, over Android IPC.
+ * «Conexión IPC con Gateway Hub»: the app's tools reach the outside only through Arka, over Android IPC.
  * No server, no port, no relay. Locks, all required: Android's signature permission on the provider, the caller being
  * Arka's own package with the same signature ([isArka]), the single switch in the app ([enabled], off until the person
  * or Arka turns it on), and, once Arka opened a [HubSession], an HMAC on every request and answer.

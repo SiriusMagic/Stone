@@ -90,7 +90,6 @@ selected_count#one	%1$d valitud
 selected_count#other	%1$d valitud
 delete_selected_message#one	Kas kustutada %1$d valitud lugu?
 delete_selected_message#other	Kas kustutada %1$d valitud lugu?
-video_scale	Skaala
 default_value	Vaikimisi
 off	Lülita välja
 minutes_later#one	%1$d minuti pärast
@@ -170,18 +169,8 @@ immersive_screen	Täisekraan
 immersive_screen_hint	Peidab süsteemiribad kogu rakenduses: avaleht, kogu, pleier, videod, loendid ja seaded. Android võib neid žestiga ajutiselt kuvada.
 settings_language	Keel
 settings_playback	Esituse seaded
-video_settings	Video
-video_settings_hint	Horisontaalsed videod avanevad täisekraanil ja täidavad selle moonutusteta. Kärpimist saab muuta pleieri juhtnuppudest.
-video_controls	Video juhtnupud
-video_controls_hint	Valige ja järjestage ikoonid eelvaate all ja videopleieris.
 video_preview_empty	Video eelvaade
 video_preview_empty_hint	Alustage video valimisega. Stone hoiab siin viimati esitatut.
-move_up	Liiguta üles
-move_down	Liiguta alla
-video_scale_auto	Automaatne (ZOOM horisontaalselt, FIT vertikaalselt)
-video_scale_fit	Sobita (FIT, kärpimata)
-video_scale_zoom	Täida (ZOOM, säilitab proportsioonid)
-video_scale_fill	Venita (FILL, võib moonutada)
 video_scale_toggle	Muuda kärpimist
 settings_search_hint	Otsi seadetest…
 settings_no_results	Selle otsingu jaoks seadeid pole.
@@ -192,54 +181,7 @@ settings_section_about	Abi ja teave Stone'i kohta
 playback_section_mode	Režiim ja kvaliteet
 playback_section_behavior	Käitumine
 audio_mode	Esitusrežiim
-system_diagnostics	Täpsem süsteemidiagnostika
-system_diagnostics_hint	Stone'i olek, mälu, CPU, heli, aku ja temperatuur nõudmisel.
-diagnostics_system_status	Süsteemi olek
-diagnostics_device	Seade
-diagnostics_device_model	Mudel
-diagnostics_api_level	API tase
-audio_diagnostics_intro	Neid andmeid loetakse ainult siis, kui avate selle ekraani. Stone ei jälgi taustal midagi.
-refresh_metrics	Värskenda andmeid
-device_ram_used	Seadme kasutatud RAM
-ram_available	Vaba RAM
-process_heap	Stone'i mälu
-battery_level	Aku
-diagnostics_running	Analüüsimine…
-start_diagnostics	Käivita diagnostika
-diagnostics_summary	Kokkuvõte
-device_memory	Seadme mälu
-diagnostics_audio	Heli
-audio_ab_title	Heli A/B-test (ainult diagnostika)
-audio_ab_hint	A säilitab praeguse käitumise. B jätab LoudnessEnhanceri vahele, muutmata Androidi ega Stone'i helitugevust.
-audio_ab_mode_a	Režiim A: praegune käitumine
-audio_ab_mode_b	Režiim B: ilma LoudnessEnhancerita
-audio_ab_mark_loud	Märgi võimendus
-audio_ab_mark_normal	Märgi normaliseerimine
-diagnostics_energy	Energia
-diagnostics_advanced	Täpsem diagnostika
-diagnostic_status	Olek
-cpu_stone	Stone'i CPU
-cpu_threads	Aktiivsed lõimed
-pss_total	PSS kokku
-pss_native	Natiivne PSS
-pss_dalvik	Hallatud PSS
-native_heap	Natiivne kuhi
-audio_route	Heli tee
-audio_errors	Esitusvead
-audio_latency	Latentsus
-battery_temperature	Aku temperatuur
-charging_state	Laadimine
-charging	Laadib
-not_charging	Ei laadi
-thermal_status	Soojusolek
-low_memory	Vähe mälu
-low_memory_threshold	Vähese mälu lävi
-session_samples	Mõõtmised seansis
 not_available	Pole saadaval
-stone_consumption	Stone'i kulu
-stone_consumption_hint	Andmed ainult Stone'i protsessi kohta; see pole telefoni koguarvestus.
-diagnostics_limitations	Tegelik latentsus, täpne kulu mAh-des ja mõned seadme omadused pole tavaliste Androidi API-de kaudu saadaval. Neid ei kuvata tegelike mõõtmistena.
-export_diagnostics	Jaga JSON-aruannet
 audio_mode_intro	Valige, kuidas soovite muusikat kuulata.
 audio_mode_battery	Akusääst
 audio_mode_balanced	Tasakaalustatud
@@ -300,7 +242,6 @@ notify_new_files	Teavitused uutest failidest
 audio_output_intro	Vaadake, millist väljundit Android praegu kasutab. Täpsem valik sõltub süsteemist ja ühendatud seadmetest.
 audio_output_current	Praegune väljund
 audio_output_open_settings	Ava süsteemi heliseaded
-restore_defaults	Taasta vaikeseaded
 playlist_cover_title	Loendi kaanepilt
 playlist_cover_message	Valige oma kaanepilt või naaske kaanepiltide automaatse mosaiigi juurde.
 choose_cover	Vali kaanepilt
@@ -483,7 +424,6 @@ lyrics_file_saved	Sõnad salvestati ka faili: need liiguvad looga kaasa, kui sel
 lyrics_file_failed	Sõnad salvestati Stone'i, kuid mitte faili: %1$s
 lyrics_file_unsupported	Sõnad salvestati Stone'i. Ainult .mmpt2-failid saavad sõnu enda sees hoida.
 settings_section_audio	Heli
-settings_section_video	Video
 settings_section_notifications	Teavitused
 personalization_title	Teema ja kohandamine
 notify_songs	Uued lood

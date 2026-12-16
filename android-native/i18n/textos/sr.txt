@@ -94,7 +94,6 @@ selected_count#other	%1$d изабраних
 delete_selected_message#one	Избрисати %1$d изабрану песму?
 delete_selected_message#few	Избрисати %1$d изабране песме?
 delete_selected_message#other	Избрисати %1$d изабраних песама?
-video_scale	Размера
 default_value	Подразумевано
 off	Искључи
 minutes_later#one	За %1$d минут
@@ -177,18 +176,8 @@ immersive_screen	Цео екран
 immersive_screen_hint	Скрива системске траке у целој апликацији: почетна, библиотека, плејер, видео снимци, плејлисте и подешавања. Андроид може привремено да их прикаже покретом.
 settings_language	Језик
 settings_playback	Подешавања репродукције
-video_settings	Видео
-video_settings_hint	Хоризонтални видео снимци се отварају преко целог екрана и попуњавају га без изобличења. Исецање можете да промените у контролама плејера.
-video_controls	Контроле видеа
-video_controls_hint	Изаберите и распоредите иконе испод прегледа и у видео плејеру.
 video_preview_empty	Преглед видеа
 video_preview_empty_hint	Почните избором видео снимка. Stone ће овде чувати последњи пуштени.
-move_up	Помери нагоре
-move_down	Помери надоле
-video_scale_auto	Ауто (ZOOM хоризонтално, FIT вертикално)
-video_scale_fit	Уклопи (FIT, без исецања)
-video_scale_zoom	Попуни (ZOOM, чува размеру)
-video_scale_fill	Развуци (FILL, може да изобличи)
 video_scale_toggle	Промени исецање
 settings_search_hint	Претражи подешавања…
 settings_no_results	Нема подешавања за ову претрагу.
@@ -199,54 +188,7 @@ settings_section_about	Помоћ и о апликацији Stone
 playback_section_mode	Режим и квалитет
 playback_section_behavior	Понашање
 audio_mode	Режим репродукције
-system_diagnostics	Напредна дијагностика система
-system_diagnostics_hint	Стање апликације Stone, меморија, CPU, звук, батерија и температура на захтев.
-diagnostics_system_status	Стање система
-diagnostics_device	Уређај
-diagnostics_device_model	Модел
-diagnostics_api_level	Ниво API-ја
-audio_diagnostics_intro	Ови подаци се читају само када отворите овај екран. Stone ништа не прати у позадини.
-refresh_metrics	Освежи податке
-device_ram_used	Искоришћен RAM уређаја
-ram_available	Доступан RAM
-process_heap	Меморија апликације Stone
-battery_level	Батерија
-diagnostics_running	Анализирање…
-start_diagnostics	Покрени дијагностику
-diagnostics_summary	Резиме
-device_memory	Меморија уређаја
-diagnostics_audio	Звук
-audio_ab_title	A/B тест звука (само дијагностика)
-audio_ab_hint	A задржава тренутно понашање. B изоставља LoudnessEnhancer без промене јачине звука Андроида или апликације Stone.
-audio_ab_mode_a	Режим A: тренутно понашање
-audio_ab_mode_b	Режим B: без LoudnessEnhancer-а
-audio_ab_mark_loud	Означи појачање
-audio_ab_mark_normal	Означи нормализацију
-diagnostics_energy	Енергија
-diagnostics_advanced	Напредна дијагностика
-diagnostic_status	Стање
-cpu_stone	CPU апликације Stone
-cpu_threads	Активне нити
-pss_total	Укупни PSS
-pss_native	Нативни PSS
-pss_dalvik	Управљани PSS
-native_heap	Нативни хип
-audio_route	Аудио путања
-audio_errors	Грешке репродукције
-audio_latency	Кашњење
-battery_temperature	Температура батерије
-charging_state	Пуњење
-charging	Пуни се
-not_charging	Не пуни се
-thermal_status	Термичко стање
-low_memory	Мало меморије
-low_memory_threshold	Праг ниске меморије
-session_samples	Мерења у сесији
 not_available	Није доступно
-stone_consumption	Потрошња апликације Stone
-stone_consumption_hint	Подаци само за процес апликације Stone; није укупна потрошња телефона.
-diagnostics_limitations	Стварно кашњење, тачна потрошња у mAh и нека својства уређаја нису доступни кроз уобичајене API-је Андроида. Не приказују се као стварна мерења.
-export_diagnostics	Подели JSON извештај
 audio_mode_intro	Изаберите како желите да слушате музику.
 audio_mode_battery	Уштеда батерије
 audio_mode_balanced	Уравнотежено
@@ -307,7 +249,6 @@ notify_new_files	Обавештења о новим датотекама
 audio_output_intro	Погледајте који излаз Андроид сада користи. Напредни избор зависи од система и повезаних уређаја.
 audio_output_current	Тренутни излаз
 audio_output_open_settings	Отвори системска подешавања звука
-restore_defaults	Врати подразумевано
 playlist_cover_title	Омот плејлисте
 playlist_cover_message	Изаберите сопствени омот или се вратите на аутоматски мозаик омота.
 choose_cover	Изабери омот
@@ -493,7 +434,6 @@ lyrics_file_saved	Текст је сачуван и у датотеци: пут�
 lyrics_file_failed	Текст је сачуван у апликацији Stone, али не и у датотеци: %1$s
 lyrics_file_unsupported	Текст је сачуван у апликацији Stone. Само датотеке .mmpt2 могу да чувају текст у себи.
 settings_section_audio	Звук
-settings_section_video	Видео
 settings_section_notifications	Обавештења
 personalization_title	Тема и прилагођавање
 notify_songs	Нове песме

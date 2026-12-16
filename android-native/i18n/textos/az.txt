@@ -90,7 +90,6 @@ selected_count#one	%1$d seçilib
 selected_count#other	%1$d seçilib
 delete_selected_message#one	%1$d seçilmiş mahnı silinsin?
 delete_selected_message#other	%1$d seçilmiş mahnı silinsin?
-video_scale	Miqyas
 default_value	Defolt
 off	Söndür
 minutes_later#one	%1$d dəqiqə sonra
@@ -170,18 +169,8 @@ immersive_screen	Tam ekran
 immersive_screen_hint	Sistem panellərini bütün tətbiqdə gizlədir: ana səhifə, kitabxana, pleyer, videolar, pleylistlər və ayarlar. Android onları jestlə müvəqqəti göstərə bilər.
 settings_language	Dil
 settings_playback	Oxutma ayarları
-video_settings	Video
-video_settings_hint	Üfüqi videolar tam ekranda açılır və onu təhrifsiz doldurur. Kəsməni pleyerin idarəetmə elementlərində dəyişə bilərsiniz.
-video_controls	Video idarəetməsi
-video_controls_hint	Önizləmənin altındakı və video pleyerdəki ikonları seçin və sıralayın.
 video_preview_empty	Video önizləməsi
 video_preview_empty_hint	Video seçərək başlayın. Stone sonuncu oxudulanı burada saxlayacaq.
-move_up	Yuxarı köçür
-move_down	Aşağı köçür
-video_scale_auto	Avto (ZOOM üfüqi, FIT şaquli)
-video_scale_fit	Sığdır (FIT, kəsmədən)
-video_scale_zoom	Doldur (ZOOM, nisbəti saxlayır)
-video_scale_fill	Uzat (FILL, təhrif edə bilər)
 video_scale_toggle	Kəsməni dəyiş
 settings_search_hint	Ayarlarda axtar…
 settings_no_results	Bu axtarış üçün ayar yoxdur.
@@ -192,54 +181,7 @@ settings_section_about	Kömək və Stone haqqında
 playback_section_mode	Rejim və keyfiyyət
 playback_section_behavior	Davranış
 audio_mode	Oxutma rejimi
-system_diagnostics	Genişləndirilmiş sistem diaqnostikası
-system_diagnostics_hint	Stone-un vəziyyəti, yaddaş, CPU, səs, batareya və temperatur tələb üzrə.
-diagnostics_system_status	Sistemin vəziyyəti
-diagnostics_device	Cihaz
-diagnostics_device_model	Model
-diagnostics_api_level	API səviyyəsi
-audio_diagnostics_intro	Bu məlumatlar yalnız bu ekranı açanda oxunur. Stone arxa planda heç nəyi izləmir.
-refresh_metrics	Məlumatları yenilə
-device_ram_used	Cihazın istifadə olunan RAM-ı
-ram_available	Mövcud RAM
-process_heap	Stone yaddaşı
-battery_level	Batareya
-diagnostics_running	Təhlil edilir…
-start_diagnostics	Diaqnostikanı başlat
-diagnostics_summary	Xülasə
-device_memory	Cihaz yaddaşı
-diagnostics_audio	Səs
-audio_ab_title	Səs A/B testi (yalnız diaqnostika)
-audio_ab_hint	A cari davranışı saxlayır. B Android və ya Stone səsini dəyişmədən LoudnessEnhancer-i ötürür.
-audio_ab_mode_a	Rejim A: cari davranış
-audio_ab_mode_b	Rejim B: LoudnessEnhancer olmadan
-audio_ab_mark_loud	Gücləndirməni qeyd et
-audio_ab_mark_normal	Normallaşdırmanı qeyd et
-diagnostics_energy	Enerji
-diagnostics_advanced	Genişləndirilmiş diaqnostika
-diagnostic_status	Vəziyyət
-cpu_stone	Stone CPU
-cpu_threads	Aktiv axınlar
-pss_total	Ümumi PSS
-pss_native	Yerli PSS
-pss_dalvik	İdarə olunan PSS
-native_heap	Yerli yığın
-audio_route	Səs yolu
-audio_errors	Oxutma xətaları
-audio_latency	Gecikmə
-battery_temperature	Batareya temperaturu
-charging_state	Doldurma
-charging	Doldurulur
-not_charging	Doldurulmur
-thermal_status	İstilik vəziyyəti
-low_memory	Az yaddaş
-low_memory_threshold	Az yaddaş həddi
-session_samples	Seansdakı ölçmələr
 not_available	Mövcud deyil
-stone_consumption	Stone sərfiyyatı
-stone_consumption_hint	Yalnız Stone prosesinin məlumatları; telefonun ümumi sərfiyyatı deyil.
-diagnostics_limitations	Real gecikmə, mAh ilə dəqiq sərfiyyat və cihazın bəzi xüsusiyyətləri Android-in adi API-ləri ilə əlçatan deyil. Onlar real ölçmə kimi göstərilmir.
-export_diagnostics	JSON hesabatını paylaş
 audio_mode_intro	Musiqini necə dinləmək istədiyinizi seçin.
 audio_mode_battery	Batareya qənaəti
 audio_mode_balanced	Balanslı
@@ -300,7 +242,6 @@ notify_new_files	Yeni fayllar barədə bildirişlər
 audio_output_intro	Android-in hazırda hansı çıxışdan istifadə etdiyinə baxın. Genişləndirilmiş seçim sistemdən və qoşulmuş cihazlardan asılıdır.
 audio_output_current	Cari çıxış
 audio_output_open_settings	Sistem səs ayarlarını aç
-restore_defaults	Defoltu bərpa et
 playlist_cover_title	Pleylistin üz qabığı
 playlist_cover_message	Öz üz qabığınızı seçin və ya avtomatik üz qabığı mozaikasına qayıdın.
 choose_cover	Üz qabığı seç
@@ -483,7 +424,6 @@ lyrics_file_saved	Sözlər fayla da yazıldı: mahnını göndərəndə onunla b
 lyrics_file_failed	Sözlər Stone-da saxlanıldı, amma fayla yox: %1$s
 lyrics_file_unsupported	Sözlər Stone-da saxlanıldı. Yalnız .mmpt2 faylları sözləri öz içində saxlaya bilər.
 settings_section_audio	Səs
-settings_section_video	Video
 settings_section_notifications	Bildirişlər
 personalization_title	Mövzu və fərdiləşdirmə
 notify_songs	Yeni mahnılar

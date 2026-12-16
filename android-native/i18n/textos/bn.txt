@@ -90,7 +90,6 @@ selected_count#one	%1$dটি নির্বাচিত
 selected_count#other	%1$dটি নির্বাচিত
 delete_selected_message#one	নির্বাচিত %1$dটি গান মুছবেন?
 delete_selected_message#other	নির্বাচিত %1$dটি গান মুছবেন?
-video_scale	স্কেল
 default_value	ডিফল্ট
 off	বন্ধ করুন
 minutes_later#one	%1$d মিনিট পরে
@@ -170,18 +169,8 @@ immersive_screen	পূর্ণ স্ক্রিন
 immersive_screen_hint	পুরো অ্যাপে সিস্টেম বার লুকায়: হোম, লাইব্রেরি, প্লেয়ার, ভিডিও, প্লেলিস্ট ও সেটিংস। Android অঙ্গভঙ্গিতে এগুলো সাময়িকভাবে দেখাতে পারে।
 settings_language	ভাষা
 settings_playback	প্লেব্যাক সেটিংস
-video_settings	ভিডিও
-video_settings_hint	আড়াআড়ি ভিডিও পূর্ণ স্ক্রিনে খোলে এবং বিকৃতি ছাড়াই স্ক্রিন ভরায়। প্লেয়ারের নিয়ন্ত্রণ থেকে ক্রপ বদলাতে পারেন।
-video_controls	ভিডিও নিয়ন্ত্রণ
-video_controls_hint	প্রিভিউয়ের নিচে ও ভিডিও প্লেয়ারে আইকন বেছে নিন ও সাজান।
 video_preview_empty	ভিডিও প্রিভিউ
 video_preview_empty_hint	শুরু করতে একটি ভিডিও বেছে নিন। Stone শেষ দেখা ভিডিওটি এখানে রাখবে।
-move_up	উপরে সরান
-move_down	নিচে সরান
-video_scale_auto	স্বয়ংক্রিয় (আড়াআড়িতে ZOOM, খাড়ায় FIT)
-video_scale_fit	মানানসই (FIT, কাটা ছাড়া)
-video_scale_zoom	ভরাট (ZOOM, অনুপাত বজায় রাখে)
-video_scale_fill	প্রসারিত (FILL, বিকৃত হতে পারে)
 video_scale_toggle	ক্রপ বদলান
 settings_search_hint	সেটিংস খুঁজুন…
 settings_no_results	এই খোঁজার জন্য কোনো সেটিং নেই।
@@ -192,54 +181,7 @@ settings_section_about	সহায়তা ও Stone সম্পর্কে
 playback_section_mode	মোড ও মান
 playback_section_behavior	আচরণ
 audio_mode	প্লেব্যাক মোড
-system_diagnostics	উন্নত সিস্টেম ডায়াগনস্টিকস
-system_diagnostics_hint	চাইলে Stone-এর অবস্থা, মেমরি, CPU, অডিও, ব্যাটারি ও তাপমাত্রা।
-diagnostics_system_status	সিস্টেমের অবস্থা
-diagnostics_device	ডিভাইস
-diagnostics_device_model	মডেল
-diagnostics_api_level	API স্তর
-audio_diagnostics_intro	এই তথ্য শুধু এই স্ক্রিন খুললে পড়া হয়। Stone পটভূমিতে কিছু নজরদারি করে না।
-refresh_metrics	তথ্য রিফ্রেশ করুন
-device_ram_used	ডিভাইসের ব্যবহৃত RAM
-ram_available	উপলব্ধ RAM
-process_heap	Stone-এর মেমরি
-battery_level	ব্যাটারি
-diagnostics_running	বিশ্লেষণ চলছে…
-start_diagnostics	ডায়াগনস্টিকস শুরু করুন
-diagnostics_summary	সারাংশ
-device_memory	ডিভাইসের মেমরি
-diagnostics_audio	অডিও
-audio_ab_title	A/B অডিও পরীক্ষা (শুধু ডায়াগনস্টিকস)
-audio_ab_hint	A বর্তমান আচরণ রাখে। B, Android বা Stone-এর ভলিউম না বদলে LoudnessEnhancer এড়িয়ে যায়।
-audio_ab_mode_a	মোড A: বর্তমান আচরণ
-audio_ab_mode_b	মোড B: LoudnessEnhancer ছাড়া
-audio_ab_mark_loud	বুস্ট চিহ্নিত করুন
-audio_ab_mark_normal	নর্মালাইজেশন চিহ্নিত করুন
-diagnostics_energy	শক্তি
-diagnostics_advanced	উন্নত ডায়াগনস্টিকস
-diagnostic_status	অবস্থা
-cpu_stone	Stone-এর CPU
-cpu_threads	সক্রিয় থ্রেড
-pss_total	মোট PSS
-pss_native	নেটিভ PSS
-pss_dalvik	ম্যানেজড PSS
-native_heap	নেটিভ হিপ
-audio_route	অডিও রুট
-audio_errors	প্লেব্যাক ত্রুটি
-audio_latency	লেটেন্সি
-battery_temperature	ব্যাটারির তাপমাত্রা
-charging_state	চার্জিং
-charging	চার্জ হচ্ছে
-not_charging	চার্জ হচ্ছে না
-thermal_status	তাপীয় অবস্থা
-low_memory	কম মেমরি
-low_memory_threshold	কম মেমরির সীমা
-session_samples	সেশনের পরিমাপ
 not_available	উপলব্ধ নয়
-stone_consumption	Stone-এর ব্যবহার
-stone_consumption_hint	শুধু Stone প্রক্রিয়ার তথ্য; এটি ফোনের মোট ব্যবহার নয়।
-diagnostics_limitations	প্রকৃত লেটেন্সি, mAh-এ সঠিক ব্যবহার এবং ডিভাইসের কিছু বৈশিষ্ট্য সাধারণ Android API দিয়ে পাওয়া যায় না। এগুলো প্রকৃত পরিমাপ হিসেবে দেখানো হয় না।
-export_diagnostics	JSON রিপোর্ট শেয়ার করুন
 audio_mode_intro	আপনি কীভাবে গান শুনতে চান তা বেছে নিন।
 audio_mode_battery	ব্যাটারি সাশ্রয়
 audio_mode_balanced	ভারসাম্যপূর্ণ
@@ -300,7 +242,6 @@ notify_new_files	নতুন ফাইলের বিজ্ঞপ্তি দ
 audio_output_intro	Android এখন কোন আউটপুট ব্যবহার করছে দেখুন। উন্নত নির্বাচন সিস্টেম ও সংযুক্ত ডিভাইসের উপর নির্ভর করে।
 audio_output_current	বর্তমান আউটপুট
 audio_output_open_settings	সিস্টেমের সাউন্ড সেটিংস খুলুন
-restore_defaults	ডিফল্টে ফিরিয়ে আনুন
 playlist_cover_title	প্লেলিস্টের কভার
 playlist_cover_message	নিজের কভার বেছে নিন বা কভারের স্বয়ংক্রিয় মোজাইকে ফিরে যান।
 choose_cover	কভার বেছে নিন
@@ -483,7 +424,6 @@ lyrics_file_saved	গানের কথা ফাইলের ভেতরে�
 lyrics_file_failed	গানের কথা Stone-এ সংরক্ষিত হয়েছে, কিন্তু ফাইলে নয়: %1$s
 lyrics_file_unsupported	গানের কথা Stone-এ সংরক্ষিত হয়েছে। শুধু .mmpt2 ফাইল কথা নিজের ভেতরে রাখতে পারে।
 settings_section_audio	অডিও
-settings_section_video	ভিডিও
 settings_section_notifications	বিজ্ঞপ্তি
 personalization_title	থিম ও ব্যক্তিগতকরণ
 notify_songs	নতুন গান

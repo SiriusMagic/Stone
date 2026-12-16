@@ -98,7 +98,6 @@ delete_selected_message#one	Želite izbrisati %1$d izbrano skladbo?
 delete_selected_message#two	Želite izbrisati %1$d izbrani skladbi?
 delete_selected_message#few	Želite izbrisati %1$d izbrane skladbe?
 delete_selected_message#other	Želite izbrisati %1$d izbranih skladb?
-video_scale	Merilo
 default_value	Privzeto
 off	Izklopi
 minutes_later#one	Čez %1$d minuto
@@ -184,18 +183,8 @@ immersive_screen	Celozaslonski način
 immersive_screen_hint	Skrije sistemske vrstice v celotni aplikaciji: domov, knjižnica, predvajalnik, videoposnetki, seznami in nastavitve. Android jih lahko začasno prikaže s potezo.
 settings_language	Jezik
 settings_playback	Nastavitve predvajanja
-video_settings	Video
-video_settings_hint	Vodoravni videoposnetki se odprejo čez cel zaslon in ga zapolnijo brez popačenja. Obrezovanje lahko spremenite v kontrolnikih predvajalnika.
-video_controls	Kontrolniki videa
-video_controls_hint	Izberite in razvrstite ikone pod predogledom in v videopredvajalniku.
 video_preview_empty	Predogled videa
 video_preview_empty_hint	Začnite z izbiro videoposnetka. Stone bo tukaj hranil zadnjega predvajanega.
-move_up	Premakni gor
-move_down	Premakni dol
-video_scale_auto	Samodejno (ZOOM vodoravno, FIT navpično)
-video_scale_fit	Prilagodi (FIT, brez obrezovanja)
-video_scale_zoom	Zapolni (ZOOM, ohrani razmerje)
-video_scale_fill	Raztegni (FILL, lahko popači)
 video_scale_toggle	Spremeni obrezovanje
 settings_search_hint	Iskanje v nastavitvah …
 settings_no_results	Za to iskanje ni nastavitev.
@@ -206,54 +195,7 @@ settings_section_about	Pomoč in o aplikaciji Stone
 playback_section_mode	Način in kakovost
 playback_section_behavior	Vedenje
 audio_mode	Način predvajanja
-system_diagnostics	Napredna diagnostika sistema
-system_diagnostics_hint	Stanje aplikacije Stone, pomnilnik, CPU, zvok, baterija in temperatura na zahtevo.
-diagnostics_system_status	Stanje sistema
-diagnostics_device	Naprava
-diagnostics_device_model	Model
-diagnostics_api_level	Raven API
-audio_diagnostics_intro	Ti podatki se preberejo le, ko odprete ta zaslon. Stone v ozadju ničesar ne spremlja.
-refresh_metrics	Osveži podatke
-device_ram_used	Uporabljen RAM naprave
-ram_available	Razpoložljiv RAM
-process_heap	Pomnilnik aplikacije Stone
-battery_level	Baterija
-diagnostics_running	Analiziranje …
-start_diagnostics	Zaženi diagnostiko
-diagnostics_summary	Povzetek
-device_memory	Pomnilnik naprave
-diagnostics_audio	Zvok
-audio_ab_title	Preizkus zvoka A/B (samo diagnostika)
-audio_ab_hint	A ohrani trenutno vedenje. B izpusti LoudnessEnhancer brez spremembe glasnosti Androida ali aplikacije Stone.
-audio_ab_mode_a	Način A: trenutno vedenje
-audio_ab_mode_b	Način B: brez LoudnessEnhancer
-audio_ab_mark_loud	Označi ojačitev
-audio_ab_mark_normal	Označi normalizacijo
-diagnostics_energy	Energija
-diagnostics_advanced	Napredna diagnostika
-diagnostic_status	Stanje
-cpu_stone	CPU aplikacije Stone
-cpu_threads	Aktivne niti
-pss_total	Skupni PSS
-pss_native	Izvorni PSS
-pss_dalvik	Upravljani PSS
-native_heap	Izvorna kopica
-audio_route	Zvočna pot
-audio_errors	Napake predvajanja
-audio_latency	Zakasnitev
-battery_temperature	Temperatura baterije
-charging_state	Polnjenje
-charging	Polni se
-not_charging	Ne polni se
-thermal_status	Toplotno stanje
-low_memory	Malo pomnilnika
-low_memory_threshold	Prag nizkega pomnilnika
-session_samples	Meritve v seji
 not_available	Ni na voljo
-stone_consumption	Poraba aplikacije Stone
-stone_consumption_hint	Podatki samo za proces aplikacije Stone; ni skupna poraba telefona.
-diagnostics_limitations	Dejanska zakasnitev, natančna poraba v mAh in nekatere lastnosti naprave niso na voljo prek običajnih API-jev Androida. Ne prikazujejo se kot dejanske meritve.
-export_diagnostics	Deli poročilo JSON
 audio_mode_intro	Izberite, kako želite poslušati glasbo.
 audio_mode_battery	Varčevanje z baterijo
 audio_mode_balanced	Uravnoteženo
@@ -314,7 +256,6 @@ notify_new_files	Obvestila o novih datotekah
 audio_output_intro	Oglejte si, kateri izhod Android trenutno uporablja. Napredna izbira je odvisna od sistema in povezanih naprav.
 audio_output_current	Trenutni izhod
 audio_output_open_settings	Odpri sistemske nastavitve zvoka
-restore_defaults	Obnovi privzeto
 playlist_cover_title	Naslovnica seznama
 playlist_cover_message	Izberite lastno naslovnico ali se vrnite na samodejni mozaik naslovnic.
 choose_cover	Izberi naslovnico
@@ -503,7 +444,6 @@ lyrics_file_saved	Besedilo je shranjeno tudi v datoteko: potuje s skladbo, ko jo
 lyrics_file_failed	Besedilo je shranjeno v Stone, ne pa tudi v datoteko: %1$s
 lyrics_file_unsupported	Besedilo je shranjeno v Stone. Samo datoteke .mmpt2 lahko hranijo besedilo v sebi.
 settings_section_audio	Zvok
-settings_section_video	Video
 settings_section_notifications	Obvestila
 personalization_title	Tema in prilagajanje
 notify_songs	Nove skladbe

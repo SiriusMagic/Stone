@@ -98,7 +98,6 @@ delete_selected_message#one	Видалити %1$d вибрану пісню?
 delete_selected_message#few	Видалити %1$d вибрані пісні?
 delete_selected_message#many	Видалити %1$d вибраних пісень?
 delete_selected_message#other	Видалити %1$d вибраної пісні?
-video_scale	Масштаб
 default_value	За замовчуванням
 off	Вимкнути
 minutes_later#one	Через %1$d хвилину
@@ -184,18 +183,8 @@ immersive_screen	Повноекранний режим
 immersive_screen_hint	Приховує системні панелі в усьому застосунку: головна, медіатека, плеєр, відео, плейлисти й налаштування. Android може тимчасово показати їх жестом.
 settings_language	Мова
 settings_playback	Налаштування відтворення
-video_settings	Відео
-video_settings_hint	Горизонтальні відео відкриваються в повноекранному режимі й заповнюють екран без спотворень. Кадрування можна змінити в елементах керування плеєра.
-video_controls	Керування відео
-video_controls_hint	Виберіть і впорядкуйте значки під попереднім переглядом і у відеоплеєрі.
 video_preview_empty	Попередній перегляд відео
 video_preview_empty_hint	Виберіть відео, щоб почати. Stone збереже тут останнє переглянуте.
-move_up	Перемістити вгору
-move_down	Перемістити вниз
-video_scale_auto	Авто (ZOOM горизонтально, FIT вертикально)
-video_scale_fit	Вписати (FIT, без обрізання)
-video_scale_zoom	Заповнити (ZOOM, зберігає пропорції)
-video_scale_fill	Розтягнути (FILL, може спотворити)
 video_scale_toggle	Змінити кадрування
 settings_search_hint	Знайти налаштування…
 settings_no_results	За цим запитом налаштувань немає.
@@ -206,54 +195,7 @@ settings_section_about	Довідка та про Stone
 playback_section_mode	Режим і якість
 playback_section_behavior	Поведінка
 audio_mode	Режим відтворення
-system_diagnostics	Розширена діагностика системи
-system_diagnostics_hint	Стан Stone, пам’ять, процесор, звук, батарея і температура на запит.
-diagnostics_system_status	Стан системи
-diagnostics_device	Пристрій
-diagnostics_device_model	Модель
-diagnostics_api_level	Рівень API
-audio_diagnostics_intro	Ці показники зчитуються лише під час відкриття цього екрана. Stone не веде моніторинг у фоні.
-refresh_metrics	Оновити показники
-device_ram_used	Використано ОЗП пристрою
-ram_available	Доступно ОЗП
-process_heap	Пам’ять Stone
-battery_level	Батарея
-diagnostics_running	Триває аналіз…
-start_diagnostics	Почати діагностику
-diagnostics_summary	Підсумок
-device_memory	Пам’ять пристрою
-diagnostics_audio	Звук
-audio_ab_title	A/B-тест звуку (лише діагностика)
-audio_ab_hint	A зберігає поточну поведінку. B пропускає LoudnessEnhancer, не змінюючи гучності Android чи Stone.
-audio_ab_mode_a	Режим A: поточна поведінка
-audio_ab_mode_b	Режим B: без LoudnessEnhancer
-audio_ab_mark_loud	Позначити підсилення
-audio_ab_mark_normal	Позначити нормалізацію
-diagnostics_energy	Енергія
-diagnostics_advanced	Розширена діагностика
-diagnostic_status	Стан
-cpu_stone	Процесор Stone
-cpu_threads	Активні потоки
-pss_total	PSS загалом
-pss_native	PSS нативний
-pss_dalvik	PSS керований
-native_heap	Нативна купа
-audio_route	Аудіомаршрут
-audio_errors	Помилки відтворення
-audio_latency	Затримка
-battery_temperature	Температура батареї
-charging_state	Заряджання
-charging	Заряджається
-not_charging	Не заряджається
-thermal_status	Тепловий стан
-low_memory	Мало пам’яті
-low_memory_threshold	Поріг нестачі пам’яті
-session_samples	Заміри за сеанс
 not_available	Недоступно
-stone_consumption	Споживання Stone
-stone_consumption_hint	Показники лише процесу Stone; це не загальне споживання телефона.
-diagnostics_limitations	Реальна затримка, точне споживання в мА·год і деякі характеристики пристрою недоступні через звичайні API Android. Вони не подаються як реальні вимірювання.
-export_diagnostics	Поділитися звітом JSON
 audio_mode_intro	Виберіть, як ви хочете слухати музику.
 audio_mode_battery	Економія заряду
 audio_mode_balanced	Збалансований
@@ -314,7 +256,6 @@ notify_new_files	Сповіщати про нові файли
 audio_output_intro	Перегляньте, який вихід зараз використовує Android. Розширений вибір залежить від системи та під’єднаних пристроїв.
 audio_output_current	Поточний вихід
 audio_output_open_settings	Відкрити налаштування звуку системи
-restore_defaults	Відновити стандартні налаштування
 playlist_cover_title	Обкладинка плейлиста
 playlist_cover_message	Виберіть власну обкладинку або поверніться до автоматичної мозаїки обкладинок.
 choose_cover	Вибрати обкладинку
@@ -503,7 +444,6 @@ lyrics_file_saved	Текст збережено й усередині файлу
 lyrics_file_failed	Текст збережено в Stone, але не у файлі: %1$s
 lyrics_file_unsupported	Текст збережено в Stone. Зберігати текст усередині файлу можуть лише файли .mmpt2.
 settings_section_audio	Звук
-settings_section_video	Відео
 settings_section_notifications	Сповіщення
 personalization_title	Тема та персоналізація
 notify_songs	Нові пісні

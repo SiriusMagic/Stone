@@ -7,11 +7,11 @@ import javax.crypto.spec.SecretKeySpec
 import kotlin.math.abs
 
 /**
- * The signed IPC session with Arka (FAMILIA.md §3). Arka opens it with a fresh random key («handshake», over the
+ * The signed IPC session with Arka. Arka opens it with a fresh random key («handshake», over the
  * signature-protected Binder call); every «tool» request then carries a nonce, its time and an HMAC-SHA256 of both and the
  * request, and every answer comes back signed over the same nonce. A request with a wrong MAC, an old time (more than
  * [WINDOW] ms away) or a nonce already seen is refused. The key lives only in memory: a restarted app answers NO_SESSION
- * and Arka opens a new one. Pure (no Android), so the same code is tested here and copied into Arka. Copy of `familia` › hub (Inicio); keep both equal.
+ * and Arka opens a new one. Pure (no Android), so the same code is tested here and copied into Arka. Copy of Arka's `familia` › hub module; keep both equal.
  */
 class HubSession(private val now: () -> Long = System::currentTimeMillis) {
     private var key: ByteArray? = null

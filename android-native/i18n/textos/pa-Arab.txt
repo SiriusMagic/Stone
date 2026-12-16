@@ -90,7 +90,6 @@ selected_count#one	%1$d چنیا
 selected_count#other	%1$d چنے
 delete_selected_message#one	کیہ چنیا ہویا %1$d گانا مٹاؤنا اے؟
 delete_selected_message#other	کیہ چنے ہوئے %1$d گانے مٹاؤنے نیں؟
-video_scale	پیمانہ
 default_value	پہلوں مقرر
 off	بند
 minutes_later#one	%1$d منٹ بعد
@@ -170,18 +169,8 @@ immersive_screen	پوری سکرین
 immersive_screen_hint	پوری ایپ وچ سسٹم بار لکاؤندا اے: مکھ صفحہ، لائبریری، پلیئر، ویڈیو، پلے لسٹاں تے سیٹنگاں۔ Android اشارے نال ایہناں نوں کجھ چر لئی وکھا سکدا اے۔
 settings_language	زبان
 settings_playback	پلے بیک سیٹنگاں
-video_settings	ویڈیو
-video_settings_hint	لیٹویں ویڈیو پوری سکرین وچ کھلدے نیں تے بغیر بگاڑ دے اوہنوں بھردے نیں۔ کٹائی پلیئر دے کنٹرولاں وچ بدلی جا سکدی اے۔
-video_controls	ویڈیو کنٹرول
-video_controls_hint	جھلک تے ویڈیو پلیئر تھلے دے آئیکن چنو تے ترتیب دیو۔
 video_preview_empty	ویڈیو جھلک
 video_preview_empty_hint	پہلاں ویڈیو چنو۔ Stone ایتھے آخری چلایا ہویا سانبھے گا۔
-move_up	اتے لے جاؤ
-move_down	تھلے لے جاؤ
-video_scale_auto	آپے (لیٹویں ہون تے ZOOM، کھڑویں ہون تے FIT)
-video_scale_fit	پورا لاؤ (FIT، بغیر کٹائی)
-video_scale_zoom	بھرو (ZOOM، تناسب رکھدا اے)
-video_scale_fill	کھچو (FILL، بگاڑ سکدا اے)
 video_scale_toggle	کٹائی بدلو
 settings_search_hint	سیٹنگاں لبھو…
 settings_no_results	ایس کھوج لئی کوئی سیٹنگ نہیں۔
@@ -192,54 +181,7 @@ settings_section_about	مدد تے Stone بارے
 playback_section_mode	موڈ تے معیار
 playback_section_behavior	ورتارا
 audio_mode	پلے بیک موڈ
-system_diagnostics	ودھیا سسٹم جانچ
-system_diagnostics_hint	Stone دی حالت، میموری، CPU، آڈیو، بیٹری تے درجہ حرارت — لوڑ ویلے۔
-diagnostics_system_status	سسٹم دی حالت
-diagnostics_device	ڈیوائس
-diagnostics_device_model	ماڈل
-diagnostics_api_level	API لیول
-audio_diagnostics_intro	ایہ ڈیٹا صرف ایہ سکرین کھولن تے پڑھیا جاندا اے۔ Stone پچھوکڑ وچ کجھ وی نہیں ویکھدا۔
-refresh_metrics	ڈیٹا تازہ کرو
-device_ram_used	ڈیوائس دی ورتی RAM
-ram_available	ملدی RAM
-process_heap	Stone دی میموری
-battery_level	بیٹری
-diagnostics_running	جانچ ہو رہی اے…
-start_diagnostics	جانچ شروع کرو
-diagnostics_summary	خلاصہ
-device_memory	ڈیوائس میموری
-diagnostics_audio	آڈیو
-audio_ab_title	آڈیو A/B جانچ (صرف جانچ لئی)
-audio_ab_hint	A ہن والا ورتارا رکھدا اے۔ B Android یا Stone دی آواز بدلے بغیر LoudnessEnhancer نوں چھڈ دیندا اے۔
-audio_ab_mode_a	موڈ A: ہن والا ورتارا
-audio_ab_mode_b	موڈ B: LoudnessEnhancer توں بغیر
-audio_ab_mark_loud	وادھا نشان لاؤ
-audio_ab_mark_normal	برابری نشان لاؤ
-diagnostics_energy	توانائی
-diagnostics_advanced	ودھیا جانچ
-diagnostic_status	حالت
-cpu_stone	Stone CPU
-cpu_threads	چالو تھریڈ
-pss_total	کل PSS
-pss_native	نیٹو PSS
-pss_dalvik	سنبھالی PSS
-native_heap	نیٹو heap
-audio_route	آڈیو رستہ
-audio_errors	پلے بیک غلطیاں
-audio_latency	دیر
-battery_temperature	بیٹری دا درجہ حرارت
-charging_state	چارجنگ
-charging	چارج ہو رہی اے
-not_charging	چارج نہیں ہو رہی
-thermal_status	گرمی دی حالت
-low_memory	میموری گھٹ اے
-low_memory_threshold	گھٹ میموری دی حد
-session_samples	سیشن وچ نمونے
 not_available	نہیں ملدا
-stone_consumption	Stone دا خرچ
-stone_consumption_hint	صرف Stone پروسیس دا ڈیٹا؛ فون دا کل خرچ نہیں۔
-diagnostics_limitations	اصل دیر، mAh وچ ٹھیک خرچ تے ڈیوائس دیاں کجھ خوبیاں عام Android API راہیں نہیں ملدیاں۔ ایہناں نوں اصل ناپ وانگ نہیں وکھایا جاندا۔
-export_diagnostics	JSON رپورٹ سانجھی کرو
 audio_mode_intro	چنو تسیں موسیقی کویں سننا چاہندے او۔
 audio_mode_battery	بیٹری بچت
 audio_mode_balanced	متوازن
@@ -300,7 +242,6 @@ notify_new_files	نویاں فائلاں بارے اطلاعاں
 audio_output_intro	ویکھو Android ہن کیہڑا آؤٹ پٹ ورت رہیا اے۔ ودھیا چون سسٹم تے جڑیاں ڈیوائساں اتے منحصر اے۔
 audio_output_current	ہن والا آؤٹ پٹ
 audio_output_open_settings	سسٹم آڈیو سیٹنگاں کھولو
-restore_defaults	پہلوں مقرر واپس لیاؤ
 playlist_cover_title	پلے لسٹ کور
 playlist_cover_message	اپنا کور چنو یا آپے بنے کوراں دے موزیک تے واپس جاؤ۔
 choose_cover	کور چنو
@@ -483,7 +424,6 @@ lyrics_file_saved	بول فائل وچ وی سانبھے گئے: گانا گھل
 lyrics_file_failed	بول Stone وچ سانبھے گئے پر فائل وچ نہیں: %1$s
 lyrics_file_unsupported	بول Stone وچ سانبھے گئے۔ صرف .mmpt2 فائلاں بولاں نوں اپنے اندر رکھ سکدیاں نیں۔
 settings_section_audio	آڈیو
-settings_section_video	ویڈیو
 settings_section_notifications	اطلاعاں
 personalization_title	تھیم تے اپنا بناؤ
 notify_songs	نویں گانے

@@ -1,7 +1,7 @@
 # Arquitectura de Stone
 
 Stone es una app de música y video para Android (Kotlin). Sus herramientas MCP solo llegan a **Arka (Gateway
-Hub)** por **IPC nativo de Android firmado** (`FAMILIA.md` §3 del repo de Inicio): sin servidor, puerto, relay, enlace
+Hub)** por **IPC nativo de Android firmado**: sin servidor, puerto, relay, enlace
 público ni tokens. Está organizada como un **monorepo modular**: cada parte vive en
 su carpeta, no se mezclan entre sí y comparten la lógica común.
 

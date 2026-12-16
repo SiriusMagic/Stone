@@ -90,7 +90,6 @@ selected_count#one	%1$d markerad
 selected_count#other	%1$d markerade
 delete_selected_message#one	Radera %1$d markerad låt?
 delete_selected_message#other	Radera %1$d markerade låtar?
-video_scale	Skala
 default_value	Standard
 off	Stäng av
 minutes_later#one	Om %1$d minut
@@ -170,18 +169,8 @@ immersive_screen	Helskärm
 immersive_screen_hint	Döljer systemfälten i hela appen: hem, bibliotek, spelare, videor, spellistor och inställningar. Android kan visa dem tillfälligt med en gest.
 settings_language	Språk
 settings_playback	Uppspelningsinställningar
-video_settings	Video
-video_settings_hint	Liggande videor öppnas i helskärm och fyller den utan förvrängning. Du kan ändra beskärningen i spelarens kontroller.
-video_controls	Videokontroller
-video_controls_hint	Välj och ordna ikonerna under förhandsvisningen och i videospelaren.
 video_preview_empty	Videoförhandsvisning
 video_preview_empty_hint	Börja med att välja en video. Stone behåller den senast spelade här.
-move_up	Flytta upp
-move_down	Flytta ned
-video_scale_auto	Auto (ZOOM liggande, FIT stående)
-video_scale_fit	Anpassa (FIT, utan beskärning)
-video_scale_zoom	Fyll (ZOOM, behåller proportionen)
-video_scale_fill	Sträck ut (FILL, kan förvränga)
 video_scale_toggle	Ändra beskärning
 settings_search_hint	Sök i inställningar…
 settings_no_results	Inga inställningar för den här sökningen.
@@ -192,54 +181,7 @@ settings_section_about	Hjälp och om Stone
 playback_section_mode	Läge och kvalitet
 playback_section_behavior	Beteende
 audio_mode	Uppspelningsläge
-system_diagnostics	Avancerad systemdiagnostik
-system_diagnostics_hint	Stones status, minne, CPU, ljud, batteri och temperatur vid behov.
-diagnostics_system_status	Systemstatus
-diagnostics_device	Enhet
-diagnostics_device_model	Modell
-diagnostics_api_level	API-nivå
-audio_diagnostics_intro	Dessa data läses bara när du öppnar den här skärmen. Stone övervakar inget i bakgrunden.
-refresh_metrics	Uppdatera data
-device_ram_used	Använt RAM på enheten
-ram_available	Tillgängligt RAM
-process_heap	Stones minne
-battery_level	Batteri
-diagnostics_running	Analyserar…
-start_diagnostics	Starta diagnostik
-diagnostics_summary	Sammanfattning
-device_memory	Enhetens minne
-diagnostics_audio	Ljud
-audio_ab_title	A/B-ljudtest (endast diagnostik)
-audio_ab_hint	A behåller nuvarande beteende. B hoppar över LoudnessEnhancer utan att ändra Androids eller Stones volym.
-audio_ab_mode_a	Läge A: nuvarande beteende
-audio_ab_mode_b	Läge B: utan LoudnessEnhancer
-audio_ab_mark_loud	Markera förstärkning
-audio_ab_mark_normal	Markera normalisering
-diagnostics_energy	Energi
-diagnostics_advanced	Avancerad diagnostik
-diagnostic_status	Status
-cpu_stone	Stone CPU
-cpu_threads	Aktiva trådar
-pss_total	Total PSS
-pss_native	Inbyggd PSS
-pss_dalvik	Hanterad PSS
-native_heap	Inbyggd heap
-audio_route	Ljudväg
-audio_errors	Uppspelningsfel
-audio_latency	Latens
-battery_temperature	Batteritemperatur
-charging_state	Laddning
-charging	Laddar
-not_charging	Laddar inte
-thermal_status	Termisk status
-low_memory	Lite minne
-low_memory_threshold	Tröskel för lite minne
-session_samples	Mätningar i sessionen
 not_available	Inte tillgänglig
-stone_consumption	Stones förbrukning
-stone_consumption_hint	Data endast för Stone-processen; inte telefonens totala förbrukning.
-diagnostics_limitations	Verklig latens, exakt förbrukning i mAh och vissa enhetsegenskaper är inte tillgängliga via vanliga Android-API:er. De visas inte som verkliga mätningar.
-export_diagnostics	Dela JSON-rapport
 audio_mode_intro	Välj hur du vill lyssna på musik.
 audio_mode_battery	Batterisparläge
 audio_mode_balanced	Balanserat
@@ -300,7 +242,6 @@ notify_new_files	Avisera om nya filer
 audio_output_intro	Se vilken utgång Android använder nu. Avancerat val beror på systemet och anslutna enheter.
 audio_output_current	Aktuell utgång
 audio_output_open_settings	Öppna systemets ljudinställningar
-restore_defaults	Återställ standard
 playlist_cover_title	Spellistans omslag
 playlist_cover_message	Välj ett eget omslag eller gå tillbaka till den automatiska omslagsmosaiken.
 choose_cover	Välj omslag
@@ -483,7 +424,6 @@ lyrics_file_saved	Låttext sparad även i filen: den följer med låten när du 
 lyrics_file_failed	Låttext sparad i Stone men inte i filen: %1$s
 lyrics_file_unsupported	Låttext sparad i Stone. Endast .mmpt2-filer kan behålla låttexten inuti filen.
 settings_section_audio	Ljud
-settings_section_video	Video
 settings_section_notifications	Aviseringar
 personalization_title	Tema och anpassning
 notify_songs	Nya låtar

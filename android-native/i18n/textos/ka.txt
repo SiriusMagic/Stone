@@ -90,7 +90,6 @@ selected_count#one	არჩეულია %1$d
 selected_count#other	არჩეულია %1$d
 delete_selected_message#one	წაიშალოს %1$d არჩეული სიმღერა?
 delete_selected_message#other	წაიშალოს %1$d არჩეული სიმღერა?
-video_scale	მასშტაბი
 default_value	ნაგულისხმევი
 off	გამორთული
 minutes_later#one	%1$d წუთში
@@ -170,18 +169,8 @@ immersive_screen	სრული ეკრანი
 immersive_screen_hint	მალავს სისტემის ზოლებს მთელ აპში: მთავარი, ბიბლიოთეკა, პლეერი, ვიდეოები, სიები და პარამეტრები. Android-მა შეიძლება დროებით აჩვენოს ისინი ჟესტით.
 settings_language	ენა
 settings_playback	დაკვრის პარამეტრები
-video_settings	ვიდეო
-video_settings_hint	ჰორიზონტალური ვიდეოები იხსნება სრულ ეკრანზე და ავსებს მას დამახინჯების გარეშე. ჭრის შეცვლა შეგიძლიათ პლეერის მართვის ელემენტებში.
-video_controls	ვიდეოს მართვა
-video_controls_hint	აირჩიეთ და დაალაგეთ ხატულები წინასწარი ხედის და ვიდეო პლეერის ქვეშ.
 video_preview_empty	ვიდეოს წინასწარი ხედი
 video_preview_empty_hint	ჯერ აირჩიეთ ვიდეო. Stone აქ შეინახავს ბოლოს დაკრულს.
-move_up	ზემოთ გადატანა
-move_down	ქვემოთ გადატანა
-video_scale_auto	ავტომატური (ჰორიზონტალურად ZOOM, ვერტიკალურად FIT)
-video_scale_fit	მორგება (FIT, ჭრის გარეშე)
-video_scale_zoom	შევსება (ZOOM, ინარჩუნებს პროპორციას)
-video_scale_fill	გაჭიმვა (FILL, შეიძლება დაამახინჯოს)
 video_scale_toggle	ჭრის შეცვლა
 settings_search_hint	პარამეტრების ძიება…
 settings_no_results	ამ ძიებისთვის პარამეტრები არ არის.
@@ -192,54 +181,7 @@ settings_section_about	დახმარება და Stone-ის შეს
 playback_section_mode	რეჟიმი და ხარისხი
 playback_section_behavior	ქცევა
 audio_mode	დაკვრის რეჟიმი
-system_diagnostics	სისტემის გაფართოებული დიაგნოსტიკა
-system_diagnostics_hint	Stone-ის მდგომარეობა, მეხსიერება, CPU, აუდიო, ბატარეა და ტემპერატურა — საჭიროებისას.
-diagnostics_system_status	სისტემის მდგომარეობა
-diagnostics_device	მოწყობილობა
-diagnostics_device_model	მოდელი
-diagnostics_api_level	API დონე
-audio_diagnostics_intro	ეს მონაცემები იკითხება მხოლოდ ამ ეკრანის გახსნისას. Stone ფონზე არაფერს აკვირდება.
-refresh_metrics	მონაცემების განახლება
-device_ram_used	მოწყობილობის გამოყენებული RAM
-ram_available	ხელმისაწვდომი RAM
-process_heap	Stone-ის მეხსიერება
-battery_level	ბატარეა
-diagnostics_running	მიმდინარეობს ანალიზი…
-start_diagnostics	დიაგნოსტიკის დაწყება
-diagnostics_summary	შეჯამება
-device_memory	მოწყობილობის მეხსიერება
-diagnostics_audio	აუდიო
-audio_ab_title	აუდიოს A/B ტესტი (მხოლოდ დიაგნოსტიკა)
-audio_ab_hint	A ინარჩუნებს მიმდინარე ქცევას. B გვერდს უვლის LoudnessEnhancer-ს Android-ის ან Stone-ის ხმის შეცვლის გარეშე.
-audio_ab_mode_a	რეჟიმი A: მიმდინარე ქცევა
-audio_ab_mode_b	რეჟიმი B: LoudnessEnhancer-ის გარეშე
-audio_ab_mark_loud	გაძლიერების მონიშვნა
-audio_ab_mark_normal	თანაბრობის მონიშვნა
-diagnostics_energy	ენერგია
-diagnostics_advanced	გაფართოებული დიაგნოსტიკა
-diagnostic_status	მდგომარეობა
-cpu_stone	Stone-ის CPU
-cpu_threads	აქტიური ნაკადები
-pss_total	სულ PSS
-pss_native	ნატიური PSS
-pss_dalvik	მართვადი PSS
-native_heap	ნატიური heap
-audio_route	აუდიოს მარშრუტი
-audio_errors	დაკვრის შეცდომები
-audio_latency	დაყოვნება
-battery_temperature	ბატარეის ტემპერატურა
-charging_state	დამუხტვა
-charging	იმუხტება
-not_charging	არ იმუხტება
-thermal_status	თერმული მდგომარეობა
-low_memory	მეხსიერება ცოტაა
-low_memory_threshold	დაბალი მეხსიერების ზღვარი
-session_samples	ნიმუშები სესიაში
 not_available	მიუწვდომელია
-stone_consumption	Stone-ის მოხმარება
-stone_consumption_hint	მხოლოდ Stone-ის პროცესის მონაცემები; არა ტელეფონის მთლიანი მოხმარება.
-diagnostics_limitations	რეალური დაყოვნება, ზუსტი მოხმარება mAh-ში და მოწყობილობის ზოგიერთი მახასიათებელი Android-ის საჯარო API-ებით მიუწვდომელია. ისინი არ ნაჩვენებია როგორც რეალური გაზომვები.
-export_diagnostics	JSON ანგარიშის გაზიარება
 audio_mode_intro	აირჩიეთ, როგორ გსურთ მუსიკის მოსმენა.
 audio_mode_battery	ბატარეის დაზოგვა
 audio_mode_balanced	დაბალანსებული
@@ -300,7 +242,6 @@ notify_new_files	შეტყობინებები ახალ ფაი�
 audio_output_intro	ნახეთ, რომელ გამოსავალს იყენებს Android ახლა. გაფართოებული არჩევანი დამოკიდებულია სისტემაზე და დაკავშირებულ მოწყობილობებზე.
 audio_output_current	მიმდინარე გამოსავალი
 audio_output_open_settings	სისტემის აუდიო პარამეტრების გახსნა
-restore_defaults	ნაგულისხმევის აღდგენა
 playlist_cover_title	სიის გარეკანი
 playlist_cover_message	აირჩიეთ საკუთარი გარეკანი ან დაუბრუნდით ავტომატური გარეკანების მოზაიკას.
 choose_cover	გარეკანის არჩევა
@@ -483,7 +424,6 @@ lyrics_file_saved	ტექსტი ფაილშიც შეინახა
 lyrics_file_failed	ტექსტი შეინახა Stone-ში, მაგრამ არა ფაილში: %1$s
 lyrics_file_unsupported	ტექსტი შეინახა Stone-ში. მხოლოდ .mmpt2 ფაილებს შეუძლიათ ტექსტის შიგნით შენახვა.
 settings_section_audio	აუდიო
-settings_section_video	ვიდეო
 settings_section_notifications	შეტყობინებები
 personalization_title	თემა და პერსონალიზაცია
 notify_songs	ახალი სიმღერები

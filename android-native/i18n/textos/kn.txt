@@ -90,7 +90,6 @@ selected_count#one	%1$d ಆಯ್ಕೆಯಾಗಿದೆ
 selected_count#other	%1$d ಆಯ್ಕೆಯಾಗಿವೆ
 delete_selected_message#one	ಆಯ್ಕೆಮಾಡಿದ %1$d ಹಾಡನ್ನು ಅಳಿಸಬೇಕೆ?
 delete_selected_message#other	ಆಯ್ಕೆಮಾಡಿದ %1$d ಹಾಡುಗಳನ್ನು ಅಳಿಸಬೇಕೆ?
-video_scale	ಮಾಪನ
 default_value	ಡೀಫಾಲ್ಟ್
 off	ಆಫ್
 minutes_later#one	%1$d ನಿಮಿಷದಲ್ಲಿ
@@ -170,18 +169,8 @@ immersive_screen	ಪೂರ್ಣ ಪರದೆ
 immersive_screen_hint	ಇಡೀ ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಿಸ್ಟಮ್ ಬಾರ್‌ಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ: ಮುಖಪುಟ, ಲೈಬ್ರರಿ, ಪ್ಲೇಯರ್, ವೀಡಿಯೊ, ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು. Android ಸನ್ನೆಯಿಂದ ಅವನ್ನು ಸ್ವಲ್ಪ ಹೊತ್ತು ತೋರಿಸಬಹುದು.
 settings_language	ಭಾಷೆ
 settings_playback	ಪ್ಲೇಬ್ಯಾಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು
-video_settings	ವೀಡಿಯೊ
-video_settings_hint	ಅಡ್ಡ ವೀಡಿಯೊಗಳು ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ತೆರೆದು ವಿರೂಪವಿಲ್ಲದೆ ಅದನ್ನು ತುಂಬುತ್ತವೆ. ಕತ್ತರಿಸುವಿಕೆಯನ್ನು ಪ್ಲೇಯರ್ ನಿಯಂತ್ರಣಗಳಲ್ಲಿ ಬದಲಿಸಬಹುದು.
-video_controls	ವೀಡಿಯೊ ನಿಯಂತ್ರಣಗಳು
-video_controls_hint	ಮುನ್ನೋಟ ಮತ್ತು ವೀಡಿಯೊ ಪ್ಲೇಯರ್ ಕೆಳಗಿನ ಐಕಾನ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಕ್ರಮಗೊಳಿಸಿ.
 video_preview_empty	ವೀಡಿಯೊ ಮುನ್ನೋಟ
 video_preview_empty_hint	ಮೊದಲು ವೀಡಿಯೊ ಆಯ್ಕೆಮಾಡಿ. ಕೊನೆಯದಾಗಿ ಪ್ಲೇ ಮಾಡಿದ್ದನ್ನು Stone ಇಲ್ಲಿ ಉಳಿಸುತ್ತದೆ.
-move_up	ಮೇಲಕ್ಕೆ ಸರಿಸಿ
-move_down	ಕೆಳಕ್ಕೆ ಸರಿಸಿ
-video_scale_auto	ಸ್ವಯಂಚಾಲಿತ (ಅಡ್ಡವಾಗಿದ್ದರೆ ZOOM, ಲಂಬವಾಗಿದ್ದರೆ FIT)
-video_scale_fit	ಹೊಂದಿಸಿ (FIT, ಕತ್ತರಿಸದೆ)
-video_scale_zoom	ತುಂಬಿಸಿ (ZOOM, ಅನುಪಾತ ಉಳಿಸುತ್ತದೆ)
-video_scale_fill	ಹಿಗ್ಗಿಸಿ (FILL, ವಿರೂಪಗೊಳಿಸಬಹುದು)
 video_scale_toggle	ಕತ್ತರಿಸುವಿಕೆ ಬದಲಿಸಿ
 settings_search_hint	ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹುಡುಕಿ…
 settings_no_results	ಈ ಹುಡುಕಾಟಕ್ಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಲ್ಲ.
@@ -192,54 +181,7 @@ settings_section_about	ಸಹಾಯ ಮತ್ತು Stone ಬಗ್ಗೆ
 playback_section_mode	ಮೋಡ್ ಮತ್ತು ಗುಣಮಟ್ಟ
 playback_section_behavior	ವರ್ತನೆ
 audio_mode	ಪ್ಲೇಬ್ಯಾಕ್ ಮೋಡ್
-system_diagnostics	ಸುಧಾರಿತ ಸಿಸ್ಟಮ್ ರೋಗನಿರ್ಣಯ
-system_diagnostics_hint	Stone ಸ್ಥಿತಿ, ಮೆಮೊರಿ, CPU, ಆಡಿಯೊ, ಬ್ಯಾಟರಿ ಮತ್ತು ತಾಪಮಾನ — ಬೇಕಾದಾಗ.
-diagnostics_system_status	ಸಿಸ್ಟಮ್ ಸ್ಥಿತಿ
-diagnostics_device	ಸಾಧನ
-diagnostics_device_model	ಮಾದರಿ
-diagnostics_api_level	API ಮಟ್ಟ
-audio_diagnostics_intro	ಈ ಪರದೆಯನ್ನು ತೆರೆದಾಗ ಮಾತ್ರ ಈ ಡೇಟಾ ಓದಲಾಗುತ್ತದೆ. Stone ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಯಾವುದನ್ನೂ ಗಮನಿಸುವುದಿಲ್ಲ.
-refresh_metrics	ಡೇಟಾ ರಿಫ್ರೆಶ್ ಮಾಡಿ
-device_ram_used	ಸಾಧನದಲ್ಲಿ ಬಳಸಿದ RAM
-ram_available	ಲಭ್ಯವಿರುವ RAM
-process_heap	Stone ಮೆಮೊರಿ
-battery_level	ಬ್ಯಾಟರಿ
-diagnostics_running	ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ…
-start_diagnostics	ರೋಗನಿರ್ಣಯ ಪ್ರಾರಂಭಿಸಿ
-diagnostics_summary	ಸಾರಾಂಶ
-device_memory	ಸಾಧನದ ಮೆಮೊರಿ
-diagnostics_audio	ಆಡಿಯೊ
-audio_ab_title	ಆಡಿಯೊ A/B ಪರೀಕ್ಷೆ (ರೋಗನಿರ್ಣಯಕ್ಕೆ ಮಾತ್ರ)
-audio_ab_hint	A ಪ್ರಸ್ತುತ ವರ್ತನೆ ಉಳಿಸುತ್ತದೆ. B Android ಅಥವಾ Stone ವಾಲ್ಯೂಮ್ ಬದಲಿಸದೆ LoudnessEnhancer ಅನ್ನು ಬಿಟ್ಟುಬಿಡುತ್ತದೆ.
-audio_ab_mode_a	ಮೋಡ್ A: ಪ್ರಸ್ತುತ ವರ್ತನೆ
-audio_ab_mode_b	ಮೋಡ್ B: LoudnessEnhancer ಇಲ್ಲದೆ
-audio_ab_mark_loud	ಹೆಚ್ಚಳ ಗುರುತಿಸಿ
-audio_ab_mark_normal	ಸಮಾನತೆ ಗುರುತಿಸಿ
-diagnostics_energy	ಶಕ್ತಿ
-diagnostics_advanced	ಸುಧಾರಿತ ರೋಗನಿರ್ಣಯ
-diagnostic_status	ಸ್ಥಿತಿ
-cpu_stone	Stone CPU
-cpu_threads	ಸಕ್ರಿಯ ಥ್ರೆಡ್‌ಗಳು
-pss_total	ಒಟ್ಟು PSS
-pss_native	ನೇಟಿವ್ PSS
-pss_dalvik	ನಿರ್ವಹಿತ PSS
-native_heap	ನೇಟಿವ್ heap
-audio_route	ಆಡಿಯೊ ಮಾರ್ಗ
-audio_errors	ಪ್ಲೇಬ್ಯಾಕ್ ದೋಷಗಳು
-audio_latency	ವಿಳಂಬ
-battery_temperature	ಬ್ಯಾಟರಿ ತಾಪಮಾನ
-charging_state	ಚಾರ್ಜಿಂಗ್
-charging	ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ
-not_charging	ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ
-thermal_status	ಉಷ್ಣ ಸ್ಥಿತಿ
-low_memory	ಮೆಮೊರಿ ಕಡಿಮೆ
-low_memory_threshold	ಕಡಿಮೆ ಮೆಮೊರಿ ಮಿತಿ
-session_samples	ಸೆಷನ್‌ನಲ್ಲಿ ಮಾದರಿಗಳು
 not_available	ಲಭ್ಯವಿಲ್ಲ
-stone_consumption	Stone ಬಳಕೆ
-stone_consumption_hint	Stone ಪ್ರಕ್ರಿಯೆಯ ಡೇಟಾ ಮಾತ್ರ; ಫೋನ್‌ನ ಒಟ್ಟು ಬಳಕೆ ಅಲ್ಲ.
-diagnostics_limitations	ನಿಜವಾದ ವಿಳಂಬ, mAh ನಲ್ಲಿ ನಿಖರ ಬಳಕೆ ಮತ್ತು ಸಾಧನದ ಕೆಲವು ಗುಣಲಕ್ಷಣಗಳು ಸಾರ್ವಜನಿಕ Android API ಮೂಲಕ ಲಭ್ಯವಿಲ್ಲ. ಅವನ್ನು ನಿಜವಾದ ಅಳತೆಗಳಾಗಿ ತೋರಿಸುವುದಿಲ್ಲ.
-export_diagnostics	JSON ವರದಿ ಹಂಚಿಕೊಳ್ಳಿ
 audio_mode_intro	ನೀವು ಸಂಗೀತವನ್ನು ಹೇಗೆ ಕೇಳಲು ಬಯಸುತ್ತೀರಿ ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
 audio_mode_battery	ಬ್ಯಾಟರಿ ಉಳಿತಾಯ
 audio_mode_balanced	ಸಮತೋಲಿತ
@@ -300,7 +242,6 @@ notify_new_files	ಹೊಸ ಫೈಲ್‌ಗಳ ಅಧಿಸೂಚನೆಗಳ�
 audio_output_intro	Android ಈಗ ಯಾವ ಔಟ್‌ಪುಟ್ ಬಳಸುತ್ತಿದೆ ಎಂದು ನೋಡಿ. ಸುಧಾರಿತ ಆಯ್ಕೆ ಸಿಸ್ಟಮ್ ಮತ್ತು ಸಂಪರ್ಕಿತ ಸಾಧನಗಳನ್ನು ಅವಲಂಬಿಸಿದೆ.
 audio_output_current	ಪ್ರಸ್ತುತ ಔಟ್‌ಪುಟ್
 audio_output_open_settings	ಸಿಸ್ಟಮ್ ಆಡಿಯೊ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ
-restore_defaults	ಡೀಫಾಲ್ಟ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ
 playlist_cover_title	ಪ್ಲೇಲಿಸ್ಟ್ ಕವರ್
 playlist_cover_message	ನಿಮ್ಮ ಕವರ್ ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಸ್ವಯಂಚಾಲಿತ ಕವರ್‌ಗಳ ಮೊಸಾಯಿಕ್‌ಗೆ ಮರಳಿ.
 choose_cover	ಕವರ್ ಆಯ್ಕೆಮಾಡಿ
@@ -483,7 +424,6 @@ lyrics_file_saved	ಸಾಹಿತ್ಯ ಫೈಲ್‌ನಲ್ಲೂ ಉಳಿ
 lyrics_file_failed	ಸಾಹಿತ್ಯ Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ ಆದರೆ ಫೈಲ್‌ನಲ್ಲಿ ಅಲ್ಲ: %1$s
 lyrics_file_unsupported	ಸಾಹಿತ್ಯ Stone ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ. .mmpt2 ಫೈಲ್‌ಗಳು ಮಾತ್ರ ಸಾಹಿತ್ಯವನ್ನು ಒಳಗೆ ಇಟ್ಟುಕೊಳ್ಳಬಲ್ಲವು.
 settings_section_audio	ಆಡಿಯೊ
-settings_section_video	ವೀಡಿಯೊ
 settings_section_notifications	ಅಧಿಸೂಚನೆಗಳು
 personalization_title	ಥೀಮ್ ಮತ್ತು ವೈಯಕ್ತೀಕರಣ
 notify_songs	ಹೊಸ ಹಾಡುಗಳು

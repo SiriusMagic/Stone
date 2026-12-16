@@ -90,7 +90,6 @@ selected_count#one	%1$d seçildi
 selected_count#other	%1$d seçildi
 delete_selected_message#one	Seçili %1$d şarkı silinsin mi?
 delete_selected_message#other	Seçili %1$d şarkı silinsin mi?
-video_scale	Ölçeği ayarla
 default_value	Varsayılan
 off	Kapat
 minutes_later#one	%1$d dakika sonra
@@ -170,18 +169,8 @@ immersive_screen	Sürükleyici ekran
 immersive_screen_hint	Sistem çubuklarını uygulamanın tamamında gizler: ana sayfa, kitaplık, oynatıcı, videolar, çalma listeleri ve ayarlar. Android bir hareketle bunları geçici olarak gösterebilir.
 settings_language	Dil
 settings_playback	Oynatma ayarları
-video_settings	Video
-video_settings_hint	Yatay videolar sürükleyici modda açılır ve ekranı bozulmadan doldurur. Çerçevelemeyi oynatıcı kontrollerinden değiştirebilirsiniz.
-video_controls	Video kontrolleri
-video_controls_hint	Önizlemenin altında ve video oynatıcıda görünen simgeleri seçin ve sıralayın.
 video_preview_empty	Video önizlemesi
 video_preview_empty_hint	Başlamak için bir video seçin. Stone en son oynattığınız videoyu burada tutar.
-move_up	Yukarı taşı
-move_down	Aşağı taşı
-video_scale_auto	Otomatik (yatayda ZOOM, dikeyde FIT)
-video_scale_fit	Sığdır (FIT, kırpmadan)
-video_scale_zoom	Doldur (ZOOM, oranı korur)
-video_scale_fill	Uzat (FILL, bozulabilir)
 video_scale_toggle	Çerçevelemeyi değiştir
 settings_search_hint	Bir ayar arayın…
 settings_no_results	Bu aramayla eşleşen ayar yok.
@@ -192,54 +181,7 @@ settings_section_about	Yardım ve Stone hakkında
 playback_section_mode	Mod ve kalite
 playback_section_behavior	Davranış
 audio_mode	Oynatma modu
-system_diagnostics	Gelişmiş sistem tanılama
-system_diagnostics_hint	İstendiğinde Stone durumu, bellek, CPU, ses, pil ve sıcaklık.
-diagnostics_system_status	Sistem durumu
-diagnostics_device	Cihaz
-diagnostics_device_model	Model
-diagnostics_api_level	API düzeyi
-audio_diagnostics_intro	Bu ölçümler yalnızca bu ekran açıldığında okunur. Stone arka planda izleme yapmaz.
-refresh_metrics	Ölçümleri yenile
-device_ram_used	Cihazda kullanılan RAM
-ram_available	Kullanılabilir RAM
-process_heap	Stone belleği
-battery_level	Pil
-diagnostics_running	Analiz ediliyor…
-start_diagnostics	Tanılamayı başlat
-diagnostics_summary	Özet
-device_memory	Cihaz belleği
-diagnostics_audio	Ses
-audio_ab_title	Ses A/B testi (yalnızca tanılama)
-audio_ab_hint	A mevcut davranışı korur. B, Android veya Stone ses düzeyini değiştirmeden LoudnessEnhancer'ı atlar.
-audio_ab_mode_a	Mod A: mevcut davranış
-audio_ab_mode_b	Mod B: LoudnessEnhancer atlandı
-audio_ab_mark_loud	Güçlendirmeyi işaretle
-audio_ab_mark_normal	Normalleştirmeyi işaretle
-diagnostics_energy	Enerji
-diagnostics_advanced	Gelişmiş tanılama
-diagnostic_status	Durum
-cpu_stone	Stone CPU
-cpu_threads	Etkin iş parçacıkları
-pss_total	Toplam PSS
-pss_native	Yerel PSS
-pss_dalvik	Yönetilen PSS
-native_heap	Yerel yığın
-audio_route	Ses yolu
-audio_errors	Oynatma hataları
-audio_latency	Gecikme
-battery_temperature	Pil sıcaklığı
-charging_state	Şarj
-charging	Şarj oluyor
-not_charging	Şarj olmuyor
-thermal_status	Termal durum
-low_memory	Düşük bellek
-low_memory_threshold	Düşük bellek eşiği
-session_samples	Oturum örnekleri
 not_available	Kullanılamıyor
-stone_consumption	Stone tüketimi
-stone_consumption_hint	Yalnızca Stone işleminin ölçümleri; telefonun toplam tüketimini göstermez.
-diagnostics_limitations	Gerçek gecikme, mAh cinsinden kesin tüketim ve bazı cihaz özellikleri Android'in normal API'leriyle alınamaz. Bunlar gerçek ölçüm olarak gösterilmez.
-export_diagnostics	JSON raporunu paylaş
 audio_mode_intro	Müziğinizi nasıl dinlemek istediğinizi seçin.
 audio_mode_battery	Pil tasarrufu
 audio_mode_balanced	Dengeli
@@ -300,7 +242,6 @@ notify_new_files	Yeni dosyaları bildir
 audio_output_intro	Android'in şu an hangi çıkışı kullandığını görün. Gelişmiş seçim sisteme ve bağlı cihazlara bağlıdır.
 audio_output_current	Mevcut çıkış
 audio_output_open_settings	Sistem ses ayarlarını aç
-restore_defaults	Varsayılan ayarları geri yükle
 playlist_cover_title	Çalma listesi kapağı
 playlist_cover_message	Özel bir kapak seçin veya otomatik kapak mozaiğine dönün.
 choose_cover	Kapak seç
@@ -483,7 +424,6 @@ lyrics_file_saved	Sözler dosyanın içine de kaydedildi: paylaşıldığında �
 lyrics_file_failed	Sözler Stone'a kaydedildi ama dosyaya kaydedilmedi: %1$s
 lyrics_file_unsupported	Sözler Stone'a kaydedildi. Sözleri dosyanın içinde yalnızca .mmpt2 dosyaları tutar.
 settings_section_audio	Ses
-settings_section_video	Video
 settings_section_notifications	Bildirimler
 personalization_title	Tema ve kişiselleştirme
 notify_songs	Yeni şarkılar

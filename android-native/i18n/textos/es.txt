@@ -97,7 +97,6 @@ selected_count#other	%1$d seleccionadas
 delete_selected_message#one	¿Borrar %1$d canción seleccionada?
 delete_selected_message#many	¿Borrar %1$d canciones seleccionadas?
 delete_selected_message#other	¿Borrar %1$d canciones seleccionadas?
-video_scale	Ajustar escala
 default_value	Por defecto
 off	Apagar
 minutes_later#one	%1$d minuto más tarde
@@ -181,18 +180,8 @@ immersive_screen	Pantalla inmersiva
 immersive_screen_hint	Oculta las barras del sistema en toda la aplicación: inicio, biblioteca, reproductores, vídeos, playlists y ajustes. Android puede mostrarlas temporalmente mediante un gesto.
 settings_language	Idioma
 settings_playback	Ajustes de reproducción
-video_settings	Vídeo
-video_settings_hint	Los vídeos horizontales se abren en modo inmersivo y llenan la pantalla sin deformarse. Puedes cambiar el encuadre desde los controles del reproductor.
-video_controls	Controles de vídeo
-video_controls_hint	Elige y ordena los iconos que aparecen debajo de la vista previa y en el reproductor de vídeo.
 video_preview_empty	Vista previa de vídeo
 video_preview_empty_hint	Elige un vídeo para comenzar. Stone conservará aquí el último que reproduzcas.
-move_up	Subir
-move_down	Bajar
-video_scale_auto	Automático (ZOOM horizontal, FIT vertical)
-video_scale_fit	Ajustar (FIT, sin recortar)
-video_scale_zoom	Llenar (ZOOM, conserva proporción)
-video_scale_fill	Estirar (FILL, puede deformar)
 video_scale_toggle	Cambiar encuadre
 settings_search_hint	Buscar un ajuste…
 settings_no_results	No se encontraron ajustes con esa búsqueda.
@@ -203,55 +192,7 @@ settings_section_about	Ayuda y acerca de Stone
 playback_section_mode	Modo y calidad
 playback_section_behavior	Comportamiento
 audio_mode	Modo de reproducción
-system_diagnostics	Diagnóstico avanzado del sistema
-system_diagnostics_hint	Estado de Stone, memoria, CPU, audio, batería y temperatura bajo demanda.
-diagnostics_system_status	Estado del sistema
-diagnostics_device	Dispositivo
-diagnostics_device_model	Modelo
-diagnostics_android	Android
-diagnostics_api_level	Nivel de API
-audio_diagnostics_intro	Estas métricas solo se leen cuando abres esta pantalla. Stone no mantiene un monitor en segundo plano.
-refresh_metrics	Actualizar métricas
-device_ram_used	RAM utilizada del dispositivo
-ram_available	RAM disponible
-process_heap	Memoria de Stone
-battery_level	Batería
-diagnostics_running	Analizando…
-start_diagnostics	Iniciar diagnóstico
-diagnostics_summary	Resumen
-device_memory	Memoria del dispositivo
-diagnostics_audio	Audio
-audio_ab_title	Prueba A/B de audio (solo diagnóstico)
-audio_ab_hint	A conserva el comportamiento actual. B libera LoudnessEnhancer sin cambiar el volumen de Android ni el de Stone.
-audio_ab_mode_a	Modo A: comportamiento actual
-audio_ab_mode_b	Modo B: LoudnessEnhancer liberado
-audio_ab_mark_loud	Marcar aumento
-audio_ab_mark_normal	Marcar normalización
-diagnostics_energy	Energía
-diagnostics_advanced	Diagnóstico avanzado
-diagnostic_status	Estado
-cpu_stone	CPU de Stone
-cpu_threads	Hilos activos
-pss_total	PSS total
-pss_native	PSS nativa
-pss_dalvik	PSS administrada
-native_heap	Heap nativo
-audio_route	Ruta de audio
-audio_errors	Errores de reproducción
-audio_latency	Latencia
-battery_temperature	Temperatura de batería
-charging_state	Carga
-charging	Cargando
-not_charging	No cargando
-thermal_status	Estado térmico
-low_memory	Memoria baja
-low_memory_threshold	Umbral de memoria baja
-session_samples	Muestras de sesión
 not_available	No disponible
-stone_consumption	Consumo de Stone
-stone_consumption_hint	Solo métricas del proceso de Stone; no representan el consumo total del teléfono.
-diagnostics_limitations	La latencia física, el consumo exacto en mAh y algunas propiedades del dispositivo no están disponibles mediante APIs universales de Android. No se interpretan como mediciones reales.
-export_diagnostics	Compartir informe JSON
 audio_mode_intro	Elige cómo quieres escuchar tu música.
 audio_mode_battery	Ahorro de batería
 audio_mode_balanced	Balanceado
@@ -313,7 +254,6 @@ notify_new_files	Notificación de nuevos archivos
 audio_output_intro	Consulta la salida que Android está usando actualmente. La selección avanzada depende del sistema y del dispositivo conectado.
 audio_output_current	Salida actual
 audio_output_open_settings	Abrir ajustes de sonido del sistema
-restore_defaults	Restaurar configuración predeterminada
 playlist_cover_title	Portada de la playlist
 playlist_cover_message	Elige una portada personalizada o vuelve al mosaico automático de carátulas.
 choose_cover	Elegir portada
@@ -500,7 +440,6 @@ lyrics_file_saved	Letras guardadas también dentro del archivo: viajan con la ca
 lyrics_file_failed	Letras guardadas en Stone, pero no en el archivo: %1$s
 lyrics_file_unsupported	Letras guardadas en Stone. Solo los .mmpt2 guardan la letra dentro del archivo.
 settings_section_audio	Audio
-settings_section_video	Vídeo
 settings_section_notifications	Notificaciones
 personalization_title	Temas y personalización
 notify_songs	Canciones nuevas

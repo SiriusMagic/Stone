@@ -94,7 +94,6 @@ selected_count#other	%1$d seleccionades
 delete_selected_message#one	Vols suprimir %1$d cançó seleccionada?
 delete_selected_message#many	Vols suprimir %1$d de cançons seleccionades?
 delete_selected_message#other	Vols suprimir %1$d cançons seleccionades?
-video_scale	Escala
 default_value	Per defecte
 off	Desactiva
 minutes_later#one	D'aquí a %1$d minut
@@ -177,18 +176,8 @@ immersive_screen	Pantalla completa
 immersive_screen_hint	Amaga les barres del sistema a tota l'aplicació: inici, biblioteca, reproductor, vídeos, llistes i configuració. Android les pot mostrar temporalment amb un gest.
 settings_language	Idioma
 settings_playback	Configuració de reproducció
-video_settings	Vídeo
-video_settings_hint	Els vídeos horitzontals s'obren a pantalla completa i l'omplen sense deformar-se. Pots canviar el retall des dels controls del reproductor.
-video_controls	Controls de vídeo
-video_controls_hint	Tria i ordena les icones de sota la vista prèvia i del reproductor de vídeo.
 video_preview_empty	Vista prèvia del vídeo
 video_preview_empty_hint	Comença triant un vídeo. Stone hi guardarà l'últim reproduït.
-move_up	Mou amunt
-move_down	Mou avall
-video_scale_auto	Auto (ZOOM horitzontal, FIT vertical)
-video_scale_fit	Ajusta (FIT, sense retallar)
-video_scale_zoom	Omple (ZOOM, conserva la proporció)
-video_scale_fill	Estira (FILL, pot deformar)
 video_scale_toggle	Canvia el retall
 settings_search_hint	Cerca a la configuració…
 settings_no_results	No hi ha opcions per a aquesta cerca.
@@ -199,54 +188,7 @@ settings_section_about	Ajuda i quant a Stone
 playback_section_mode	Mode i qualitat
 playback_section_behavior	Comportament
 audio_mode	Mode de reproducció
-system_diagnostics	Diagnòstic avançat del sistema
-system_diagnostics_hint	Estat de Stone, memòria, CPU, àudio, bateria i temperatura sota demanda.
-diagnostics_system_status	Estat del sistema
-diagnostics_device	Dispositiu
-diagnostics_device_model	Model
-diagnostics_api_level	Nivell d'API
-audio_diagnostics_intro	Aquestes dades només es llegeixen quan obres aquesta pantalla. Stone no supervisa res en segon pla.
-refresh_metrics	Actualitza les dades
-device_ram_used	RAM utilitzada del dispositiu
-ram_available	RAM disponible
-process_heap	Memòria de Stone
-battery_level	Bateria
-diagnostics_running	S'està analitzant…
-start_diagnostics	Inicia el diagnòstic
-diagnostics_summary	Resum
-device_memory	Memòria del dispositiu
-diagnostics_audio	Àudio
-audio_ab_title	Prova d'àudio A/B (només diagnòstic)
-audio_ab_hint	A conserva el comportament actual. B omet LoudnessEnhancer sense canviar el volum d'Android ni de Stone.
-audio_ab_mode_a	Mode A: comportament actual
-audio_ab_mode_b	Mode B: sense LoudnessEnhancer
-audio_ab_mark_loud	Marca amplificació
-audio_ab_mark_normal	Marca normalització
-diagnostics_energy	Energia
-diagnostics_advanced	Diagnòstic avançat
-diagnostic_status	Estat
-cpu_stone	CPU de Stone
-cpu_threads	Fils actius
-pss_total	PSS total
-pss_native	PSS natiu
-pss_dalvik	PSS gestionat
-native_heap	Heap natiu
-audio_route	Ruta d'àudio
-audio_errors	Errors de reproducció
-audio_latency	Latència
-battery_temperature	Temperatura de la bateria
-charging_state	Càrrega
-charging	S'està carregant
-not_charging	No s'està carregant
-thermal_status	Estat tèrmic
-low_memory	Memòria baixa
-low_memory_threshold	Llindar de memòria baixa
-session_samples	Mesures de la sessió
 not_available	No disponible
-stone_consumption	Consum de Stone
-stone_consumption_hint	Dades només del procés de Stone; no és el consum total del telèfon.
-diagnostics_limitations	La latència real, el consum exacte en mAh i algunes propietats del dispositiu no estan disponibles a través de les API habituals d'Android. No es mostren com a mesures reals.
-export_diagnostics	Comparteix l'informe JSON
 audio_mode_intro	Tria com vols escoltar música.
 audio_mode_battery	Estalvi de bateria
 audio_mode_balanced	Equilibrat
@@ -307,7 +249,6 @@ notify_new_files	Avisa de fitxers nous
 audio_output_intro	Mira quina sortida fa servir ara Android. La selecció avançada depèn del sistema i dels dispositius connectats.
 audio_output_current	Sortida actual
 audio_output_open_settings	Obre la configuració d'àudio del sistema
-restore_defaults	Restaura els valors per defecte
 playlist_cover_title	Portada de la llista
 playlist_cover_message	Tria una portada pròpia o torna al mosaic automàtic de portades.
 choose_cover	Tria la portada
@@ -493,7 +434,6 @@ lyrics_file_saved	Lletra desada també al fitxer: viatja amb la cançó quan l'e
 lyrics_file_failed	Lletra desada a Stone, però no al fitxer: %1$s
 lyrics_file_unsupported	Lletra desada a Stone. Només els fitxers .mmpt2 poden guardar la lletra dins del fitxer.
 settings_section_audio	Àudio
-settings_section_video	Vídeo
 settings_section_notifications	Notificacions
 personalization_title	Tema i personalització
 notify_songs	Cançons noves

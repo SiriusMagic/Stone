@@ -31,7 +31,7 @@ import org.robolectric.annotation.Config
 import java.util.concurrent.CompletableFuture
 
 /**
- * Stone's tools through Arka's IPC channel (FAMILIA.md §3): the list, a correct call, bad arguments and «not found», the
+ * Stone's tools through Arka's IPC channel: the list, a correct call, bad arguments and «not found», the
  * channel's locks, and the tools agents use most.
  */
 @RunWith(RobolectricTestRunner::class)

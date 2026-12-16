@@ -90,7 +90,6 @@ selected_count#one	%1$d ang napili
 selected_count#other	%1$d ang napili
 delete_selected_message#one	Burahin ang %1$d napiling kanta?
 delete_selected_message#other	Burahin ang %1$d napiling kanta?
-video_scale	Sukat
 default_value	Default
 off	I-off
 minutes_later#one	Sa loob ng %1$d minuto
@@ -170,18 +169,8 @@ immersive_screen	Full screen
 immersive_screen_hint	Itinatago ang mga system bar sa buong app: home, library, player, mga video, mga playlist at mga setting. Maaaring pansamantalang ipakita ng Android ang mga ito gamit ang galaw.
 settings_language	Wika
 settings_playback	Mga setting ng pag-playback
-video_settings	Video
-video_settings_hint	Bumubukas nang full screen ang mga pahigang video at pinupuno ito nang walang distortion. Mababago mo ang crop sa mga kontrol ng player.
-video_controls	Mga kontrol ng video
-video_controls_hint	Piliin at ayusin ang mga icon sa ilalim ng preview at sa video player.
 video_preview_empty	Preview ng video
 video_preview_empty_hint	Pumili ng video para magsimula. Itatabi rito ng Stone ang huli mong pinanood.
-move_up	Itaas
-move_down	Ibaba
-video_scale_auto	Auto (ZOOM kapag pahiga, FIT kapag patayo)
-video_scale_fit	Ikasya (FIT, walang crop)
-video_scale_zoom	Punuin (ZOOM, pinapanatili ang proporsyon)
-video_scale_fill	Banatin (FILL, maaaring ma-distort)
 video_scale_toggle	Baguhin ang crop
 settings_search_hint	Maghanap ng setting…
 settings_no_results	Walang setting para sa paghahanap na ito.
@@ -192,54 +181,7 @@ settings_section_about	Tulong at tungkol sa Stone
 playback_section_mode	Mode at kalidad
 playback_section_behavior	Gawi
 audio_mode	Mode ng pag-playback
-system_diagnostics	Advanced na diagnostics ng system
-system_diagnostics_hint	Status ng Stone, memory, CPU, audio, baterya at temperatura kapag hiniling.
-diagnostics_system_status	Status ng system
-diagnostics_device	Device
-diagnostics_device_model	Modelo
-diagnostics_api_level	Antas ng API
-audio_diagnostics_intro	Binabasa lang ang datos na ito kapag binuksan ang screen na ito. Walang binabantayan ang Stone sa background.
-refresh_metrics	I-refresh ang datos
-device_ram_used	Nagamit na RAM ng device
-ram_available	Available na RAM
-process_heap	Memory ng Stone
-battery_level	Baterya
-diagnostics_running	Sinusuri…
-start_diagnostics	Simulan ang diagnostics
-diagnostics_summary	Buod
-device_memory	Memory ng device
-diagnostics_audio	Audio
-audio_ab_title	A/B na pagsubok ng audio (para sa diagnostics lang)
-audio_ab_hint	Pinapanatili ng A ang kasalukuyang gawi. Nilalaktawan ng B ang LoudnessEnhancer nang hindi binabago ang volume ng Android o ng Stone.
-audio_ab_mode_a	Mode A: kasalukuyang gawi
-audio_ab_mode_b	Mode B: walang LoudnessEnhancer
-audio_ab_mark_loud	Markahan ang pagpapalakas
-audio_ab_mark_normal	Markahan ang normalization
-diagnostics_energy	Enerhiya
-diagnostics_advanced	Advanced na diagnostics
-diagnostic_status	Status
-cpu_stone	CPU ng Stone
-cpu_threads	Mga aktibong thread
-pss_total	Kabuuang PSS
-pss_native	Native na PSS
-pss_dalvik	Managed na PSS
-native_heap	Native heap
-audio_route	Ruta ng audio
-audio_errors	Mga error sa pag-playback
-audio_latency	Latency
-battery_temperature	Temperatura ng baterya
-charging_state	Pag-charge
-charging	Nagcha-charge
-not_charging	Hindi nagcha-charge
-thermal_status	Thermal na status
-low_memory	Mababang memory
-low_memory_threshold	Hangganan ng mababang memory
-session_samples	Mga sukat sa session
 not_available	Hindi available
-stone_consumption	Konsumo ng Stone
-stone_consumption_hint	Datos lang ng proseso ng Stone; hindi ito ang kabuuang konsumo ng telepono.
-diagnostics_limitations	Hindi available sa karaniwang mga API ng Android ang totoong latency, eksaktong konsumo sa mAh at ilang katangian ng device. Hindi ipinapakita ang mga ito bilang totoong sukat.
-export_diagnostics	Ibahagi ang JSON report
 audio_mode_intro	Piliin kung paano mo gustong makinig ng musika.
 audio_mode_battery	Pagtitipid ng baterya
 audio_mode_balanced	Balanse
@@ -300,7 +242,6 @@ notify_new_files	Abisuhan sa mga bagong file
 audio_output_intro	Tingnan kung aling output ang ginagamit ngayon ng Android. Nakadepende sa system at sa mga nakakonektang device ang advanced na pagpili.
 audio_output_current	Kasalukuyang output
 audio_output_open_settings	Buksan ang mga setting ng tunog ng system
-restore_defaults	Ibalik ang mga default
 playlist_cover_title	Cover ng playlist
 playlist_cover_message	Pumili ng sariling cover o bumalik sa awtomatikong mosaic ng mga cover.
 choose_cover	Pumili ng cover
@@ -483,7 +424,6 @@ lyrics_file_saved	Na-save rin ang liriko sa loob ng file: kasama ito ng kanta ka
 lyrics_file_failed	Na-save ang liriko sa Stone, pero hindi sa file: %1$s
 lyrics_file_unsupported	Na-save ang liriko sa Stone. Ang mga file na .mmpt2 lang ang makapag-iimbak ng liriko sa loob ng file.
 settings_section_audio	Audio
-settings_section_video	Video
 settings_section_notifications	Mga abiso
 personalization_title	Tema at pag-personalize
 notify_songs	Mga bagong kanta

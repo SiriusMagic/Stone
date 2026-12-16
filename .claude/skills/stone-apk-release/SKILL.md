@@ -42,7 +42,7 @@ From `android-native/`:
   `$(ls /opt/android-sdk/build-tools/*/apksigner | tail -1) verify --print-certs <apk>` must print
   the same SHA-256 as the previous `android-native/Stone-*-optimized.apk`.
 - No relay is inside: `unzip -p <apk> 'classes*.dex' | strings | grep -c stone-relay` must be 0. Stone talks only
-  to Arka, by signed IPC (`FAMILIA.md` §3); it has no relay, port or public link.
+  to Arka, by signed IPC; it has no relay, port or public link.
 
 ## 4. Record the release
 

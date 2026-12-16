@@ -106,7 +106,6 @@ delete_selected_message#two	هل تريد حذف الأغنيتين المحدد
 delete_selected_message#few	هل تريد حذف %1$d أغانٍ محددة؟
 delete_selected_message#many	هل تريد حذف %1$d أغنية محددة؟
 delete_selected_message#other	هل تريد حذف %1$d أغنية محددة؟
-video_scale	ضبط الحجم
 default_value	افتراضي
 off	إيقاف
 minutes_later#zero	بعد %1$d دقيقة
@@ -198,18 +197,8 @@ immersive_screen	شاشة غامرة
 immersive_screen_hint	يخفي أشرطة النظام في التطبيق كله: الرئيسية والمكتبة والمشغّلات والفيديوهات وقوائم التشغيل والإعدادات. يمكن لـ Android إظهارها مؤقتًا بإيماءة.
 settings_language	اللغة
 settings_playback	إعدادات التشغيل
-video_settings	الفيديو
-video_settings_hint	تُفتح الفيديوهات الأفقية في الوضع الغامر وتملأ الشاشة دون تشويه. يمكنك تغيير الإطار من عناصر تحكم المشغّل.
-video_controls	عناصر تحكم الفيديو
-video_controls_hint	اختر الأيقونات التي تظهر أسفل المعاينة وفي مشغّل الفيديو ورتّبها.
 video_preview_empty	معاينة الفيديو
 video_preview_empty_hint	اختر فيديو للبدء. سيحتفظ Stone هنا بآخر فيديو شغّلته.
-move_up	نقل لأعلى
-move_down	نقل لأسفل
-video_scale_auto	تلقائي (ZOOM أفقي، FIT عمودي)
-video_scale_fit	ملاءمة (FIT، دون قص)
-video_scale_zoom	ملء (ZOOM، مع الحفاظ على النسبة)
-video_scale_fill	تمديد (FILL، قد يشوّه)
 video_scale_toggle	تغيير الإطار
 settings_search_hint	ابحث عن إعداد…
 settings_no_results	لم يتم العثور على إعدادات بهذا البحث.
@@ -220,54 +209,7 @@ settings_section_about	المساعدة وحول Stone
 playback_section_mode	الوضع والجودة
 playback_section_behavior	السلوك
 audio_mode	وضع التشغيل
-system_diagnostics	تشخيص متقدم للنظام
-system_diagnostics_hint	حالة Stone والذاكرة والمعالج والصوت والبطارية ودرجة الحرارة عند الطلب.
-diagnostics_system_status	حالة النظام
-diagnostics_device	الجهاز
-diagnostics_device_model	الطراز
-diagnostics_api_level	مستوى API
-audio_diagnostics_intro	تُقرأ هذه المقاييس فقط عند فتح هذه الشاشة. لا يُبقي Stone أي مراقبة في الخلفية.
-refresh_metrics	تحديث المقاييس
-device_ram_used	ذاكرة الجهاز المستخدمة
-ram_available	الذاكرة المتاحة
-process_heap	ذاكرة Stone
-battery_level	البطارية
-diagnostics_running	جارٍ التحليل…
-start_diagnostics	بدء التشخيص
-diagnostics_summary	الملخص
-device_memory	ذاكرة الجهاز
-diagnostics_audio	الصوت
-audio_ab_title	اختبار A/B للصوت (للتشخيص فقط)
-audio_ab_hint	A يحافظ على السلوك الحالي. B يحرّر LoudnessEnhancer دون تغيير مستوى صوت Android أو Stone.
-audio_ab_mode_a	الوضع A: السلوك الحالي
-audio_ab_mode_b	الوضع B: تحرير LoudnessEnhancer
-audio_ab_mark_loud	تعليم كزيادة
-audio_ab_mark_normal	تعليم كتسوية
-diagnostics_energy	الطاقة
-diagnostics_advanced	تشخيص متقدم
-diagnostic_status	الحالة
-cpu_stone	معالج Stone
-cpu_threads	الخيوط النشطة
-pss_total	PSS الإجمالي
-pss_native	PSS الأصلي
-pss_dalvik	PSS المُدار
-native_heap	الكومة الأصلية
-audio_route	مسار الصوت
-audio_errors	أخطاء التشغيل
-audio_latency	زمن الاستجابة
-battery_temperature	حرارة البطارية
-charging_state	الشحن
-charging	جارٍ الشحن
-not_charging	لا يشحن
-thermal_status	الحالة الحرارية
-low_memory	ذاكرة منخفضة
-low_memory_threshold	حدّ الذاكرة المنخفضة
-session_samples	عينات الجلسة
 not_available	غير متاح
-stone_consumption	استهلاك Stone
-stone_consumption_hint	مقاييس عملية Stone فقط؛ لا تمثّل الاستهلاك الكلي للهاتف.
-diagnostics_limitations	زمن الاستجابة الفعلي والاستهلاك الدقيق بالـ mAh وبعض خصائص الجهاز غير متاحة عبر واجهات Android العامة. لا تُعامل كقياسات حقيقية.
-export_diagnostics	مشاركة تقرير JSON
 audio_mode_intro	اختر كيف تريد الاستماع إلى موسيقاك.
 audio_mode_battery	توفير البطارية
 audio_mode_balanced	متوازن
@@ -328,7 +270,6 @@ notify_new_files	إشعار بالملفات الجديدة
 audio_output_intro	اطّلع على المخرج الذي يستخدمه Android حاليًا. يعتمد الاختيار المتقدم على النظام والجهاز المتصل.
 audio_output_current	المخرج الحالي
 audio_output_open_settings	فتح إعدادات صوت النظام
-restore_defaults	استعادة الإعدادات الافتراضية
 playlist_cover_title	غلاف قائمة التشغيل
 playlist_cover_message	اختر غلافًا مخصصًا أو عُد إلى فسيفساء الأغلفة التلقائية.
 choose_cover	اختيار غلاف
@@ -523,7 +464,6 @@ lyrics_file_saved	حُفظت الكلمات أيضًا داخل الملف: تر
 lyrics_file_failed	حُفظت الكلمات في Stone وليس في الملف: %1$s
 lyrics_file_unsupported	حُفظت الكلمات في Stone. ملفات ‎.mmpt2 فقط تحفظ الكلمات داخل الملف.
 settings_section_audio	الصوت
-settings_section_video	الفيديو
 settings_section_notifications	الإشعارات
 personalization_title	السمات والتخصيص
 notify_songs	أغانٍ جديدة
