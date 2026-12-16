@@ -37,12 +37,18 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
  * Tapping Paleta opens the touch palette and the hex editor; tapping its name again hides them.
  */
 @Composable internal fun ColorChoice(defaultColor: Color, isDefault: Boolean, current: Color, isPalette: Boolean,
-    onDefault: () -> Unit, onPick: (Color) -> Unit) {
+    onDefault: () -> Unit, vanilla: Color? = null, vanillaSelected: Boolean = false, onVanilla: () -> Unit = {},
+    onPick: (Color) -> Unit) {
     var open by rememberSaveable { mutableStateOf(false) }
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         ChoiceCircle(stringResource(R.string.default_value), isDefault, { onDefault(); open = false }) {
             Box(Modifier.fillMaxSize().background(defaultColor), contentAlignment = Alignment.Center) {
                 if (isDefault) Icon(Icons.Outlined.Check, null, tint = if (defaultColor.luminanceIsLight()) Color.Black else Color.White)
+            }
+        }
+        if (vanilla != null) ChoiceCircle(stringResource(R.string.color_vanilla), vanillaSelected, { onVanilla(); open = false }) {
+            Box(Modifier.fillMaxSize().background(vanilla), contentAlignment = Alignment.Center) {
+                if (vanillaSelected) Icon(Icons.Outlined.Check, null, tint = Color.Black)
             }
         }
         ChoiceCircle(stringResource(R.string.color_palette), isPalette, { open = !open }) {

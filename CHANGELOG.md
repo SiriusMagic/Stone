@@ -1,3 +1,9 @@
+# Stone Kotlin 1.8.37
+
+- **Color vainilla:** nuevo color de acento en Personalización (el crema de la paleta de Stone), junto a dorado y
+  personalizado.
+- Misma firma de la familia que 1.8.36: si ya tienes 1.8.36 instalada, actualiza sin desinstalar.
+
 # Stone Kotlin 1.8.36
 
 - **Escanear solo una vez:** nuevo interruptor en Ajustes › Escanear. Con «Escanear automáticamente», la biblioteca se

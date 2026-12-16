@@ -17,6 +17,8 @@ enum class StoneAccent(val key: String, val color: Color, val label: Int) {
     TEAL("teal", Color(0xFF3FD0D4), R.string.color_teal),
     WHITE("white", Color(0xFFF2F2F5), R.string.color_white),
     COFFEE("coffee", Color(0xFFC89B6D), R.string.color_coffee),
+    /** Crema de la paleta de Stone; también es el color que comparten todas las apps de la familia. */
+    VANILLA("vanilla", Color(0xFFE7CDB2), R.string.color_vanilla),
     GREEN("green", Color(0xFF4CD27A), R.string.color_green),
     RED("red", Color(0xFFFF5C6C), R.string.color_red),
     PURPLE("purple", Color(0xFFB388FF), R.string.color_purple),

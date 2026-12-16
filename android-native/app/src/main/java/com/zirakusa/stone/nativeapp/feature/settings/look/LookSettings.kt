@@ -93,7 +93,9 @@ private val lookTab = mutableIntStateOf(0)
 
     LookSection(R.string.custom_accent)
     ColorChoice(StoneAccent.GOLD.color, StoneLook.accent == StoneAccent.GOLD, StoneLook.customAccent,
-        StoneLook.accent == StoneAccent.CUSTOM, { StoneLook.accent = StoneAccent.GOLD; persist() }) {
+        StoneLook.accent == StoneAccent.CUSTOM, { StoneLook.accent = StoneAccent.GOLD; persist() },
+        vanilla = StoneAccent.VANILLA.color, vanillaSelected = StoneLook.accent == StoneAccent.VANILLA,
+        onVanilla = { StoneLook.accent = StoneAccent.VANILLA; persist() }) {
         StoneLook.customAccent = it; StoneLook.accent = StoneAccent.CUSTOM; persist()
     }
     LookSection(R.string.custom_text_color)
