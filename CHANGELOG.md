@@ -1,3 +1,12 @@
+# Stone Kotlin 1.8.36
+
+- **Escanear solo una vez:** nuevo interruptor en Ajustes › Escanear. Con «Escanear automáticamente», la biblioteca se
+  busca solo la primera vez que abres Stone en cada inicio de la app.
+- **Tipos de letra:** la letra elegida se aplica a todos los textos de la app.
+- **Vídeos:** la conversión a `.mmpt5` sigue fallando en algunos vídeos; pendiente de diagnóstico.
+- **Aviso de instalación:** la firma cambió. Hay que desinstalar Stone 1.8.35 e instalar esta versión; los datos locales
+  de la app se pierden salvo copia previa.
+
 # Stone Kotlin 1.8.35
 
 - **Borrar sin bloquear la lista:** la animación ya no tapa la pantalla. Las letras salen del título de la canción que
