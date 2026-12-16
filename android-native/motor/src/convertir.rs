@@ -8,6 +8,9 @@
 //! Aquí vive la parte pura (pasar los planos de la imagen a I420, cuadros por segundo); la de Android, en `android`.
 
 use convertidor::importa::mp4::VideoTrack;
+use mmpt_core::meta::lyrc::{Line, Lyrics};
+
+use crate::mp4meta::{self, Metadatos};
 
 /// Un plano de una imagen YUV 4:2:0 tal como lo entrega Android: datos, bytes por línea y bytes entre píxeles.
 pub struct Plano<'a> {
@@ -56,7 +59,6 @@ pub mod android {
     use std::time::{Duration, Instant};
 
     use convertidor::importa::mp4::{self, Mp4Error};
-    use convertidor::mmpt::Ficha;
     use convertidor::video::{self, EscritorMmpt5, Fuente};
     use ndk::media::image_reader::{AcquireResult, ImageFormat, ImageReader};
     use ndk::media::media_codec::{DequeuedInputBufferResult, DequeuedOutputBufferInfoResult, MediaCodec, MediaCodecDirection};
@@ -128,7 +130,8 @@ pub mod android {
             track.height,
             if sin_sonido { "sin sonido" } else { "sonido decodificado a PCM de 24 bits" }
         );
-        let ficha = Ficha { titulo: titulo.to_owned(), origen, ..Default::default() };
+        let meta = crate::mp4meta::leer(&mut entrada);
+        let ficha = super::ficha_de(titulo, origen, meta);
         let mut escritor = EscritorMmpt5::empieza(BufWriter::with_capacity(1 << 20, salida), &pcm, &ficha, fuente, video::ajustes_para(&fuente))?;
         drop(pcm);
 
@@ -248,6 +251,39 @@ pub mod android {
 
 /// Tono de llamada: `largo_ms` de la canción desde `inicio_ms`, en WAV PCM de 16 bits. Android no lee `.mmpt2`, así
 /// que el tono sale del convertidor en un formato que el sistema sabe sonar; Stone nunca lo reproduce.
+/// La ficha del `.mmpt5`: lo que trae el MP4 (título, artista, álbum, fecha, género, portada, idioma y subtítulos).
+/// Lo que el MP4 no trae queda vacío; el título de reserva es el nombre del archivo.
+fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> convertidor::mmpt::Ficha {
+    let idioma = meta.idioma.clone().unwrap_or_else(|| mp4meta::IDIOMA_NINGUNO.to_owned());
+    let mut etiquetas = vec![("LANGUAGE".to_owned(), idioma.clone())];
+    if let Some(fecha) = &meta.fecha {
+        etiquetas.push(("DATE".to_owned(), fecha.clone()));
+    }
+    if let Some(genero) = &meta.genero {
+        etiquetas.push(("GENRE".to_owned(), genero.clone()));
+    }
+    let letras = (!meta.subtitulos.is_empty()).then(|| Lyrics {
+        lang: idioma_bytes(meta.idioma_subtitulos.as_deref().unwrap_or(mp4meta::IDIOMA_NINGUNO)),
+        lines: meta.subtitulos.iter().map(|l| Line { start_ms: l.start_ms, text: l.text.clone(), words: Vec::new() }).collect(),
+    });
+    convertidor::mmpt::Ficha {
+        titulo: meta.titulo.unwrap_or_else(|| titulo.to_owned()),
+        artista: meta.artista.unwrap_or_default(),
+        album: meta.album.unwrap_or_default(),
+        anio: meta.fecha.as_deref().map(convertidor::etiquetas::anio_de).unwrap_or(0),
+        etiquetas,
+        origen,
+        portada: meta.portada,
+        letras,
+    }
+}
+
+/// Código de idioma de tres letras para el bloque de letras; si no es válido, «und».
+fn idioma_bytes(codigo: &str) -> [u8; 3] {
+    let arr: Option<[u8; 3]> = codigo.as_bytes().try_into().ok();
+    arr.filter(|b| b.iter().all(u8::is_ascii_lowercase)).unwrap_or(*b"und")
+}
+
 pub fn tono_wav<R: std::io::Read + std::io::Seek>(mut lector: crate::mmpt2::Mmpt2Reader<R>, inicio_ms: u64, largo_ms: u64) -> Result<Vec<u8>, String> {
     let (canales, frecuencia) = lector.format();
     let canales = canales.max(1) as usize;
@@ -287,6 +323,56 @@ pub fn tono_wav<R: std::io::Read + std::io::Seek>(mut lector: crate::mmpt2::Mmpt
 
 #[cfg(test)]
 mod tests {
+    use mmpt_core::meta::pict::{Picture, ROL_PORTADA};
+
+    fn linea(ms: u32, texto: &str) -> Line {
+        Line { start_ms: ms, text: texto.to_owned(), words: Vec::new() }
+    }
+
+    #[test]
+    fn ficha_lleva_lo_que_trae_el_mp4() {
+        let meta = Metadatos {
+            titulo: Some("Otro amor".into()),
+            artista: Some("Tom Odell".into()),
+            fecha: Some("2014-05-12".into()),
+            genero: Some("Pop".into()),
+            idioma: Some("eng".into()),
+            idioma_subtitulos: Some("spa".into()),
+            subtitulos: vec![linea(0, "Hola"), linea(2000, "Mundo")],
+            portada: Some(Picture { role: ROL_PORTADA, mime: "image/jpeg".into(), data: vec![1, 2] }),
+            ..Default::default()
+        };
+        let f = super::ficha_de("archivo", "origen".into(), meta);
+        assert_eq!(f.titulo, "Otro amor");
+        assert_eq!(f.artista, "Tom Odell");
+        assert_eq!(f.anio, 2014);
+        assert_eq!(f.origen, "origen");
+        assert!(f.etiquetas.contains(&("LANGUAGE".to_owned(), "eng".to_owned())));
+        assert!(f.etiquetas.contains(&("DATE".to_owned(), "2014-05-12".to_owned())));
+        assert!(f.etiquetas.contains(&("GENRE".to_owned(), "Pop".to_owned())));
+        let letras = f.letras.expect("subtítulos como letras");
+        assert_eq!(letras.lang, *b"spa");
+        assert_eq!(letras.lines.len(), 2);
+        assert_eq!(letras.lines[1].start_ms, 2000);
+        assert_eq!(f.portada.expect("portada").data, vec![1, 2]);
+    }
+
+    #[test]
+    fn ficha_sin_datos_usa_el_nombre_del_archivo() {
+        let f = super::ficha_de("Vacaciones", "origen".into(), Metadatos::default());
+        assert_eq!(f.titulo, "Vacaciones");
+        assert_eq!(f.anio, 0);
+        assert!(f.letras.is_none());
+        assert!(f.portada.is_none());
+        assert_eq!(f.etiquetas, vec![("LANGUAGE".to_owned(), "und".to_owned())]);
+    }
+
+    #[test]
+    fn el_codigo_de_idioma_invalido_pasa_a_und() {
+        assert_eq!(super::idioma_bytes("spa"), *b"spa");
+        assert_eq!(super::idioma_bytes("e5"), *b"und");
+        assert_eq!(super::idioma_bytes("ESP"), *b"und");
+    }
     #[test]
     fn el_tono_es_un_wav_del_trozo_pedido() {
         let samples: Vec<i32> = (0..8000 * 2 * 3).map(|i| ((i * 37) % 20_000) - 10_000).collect();

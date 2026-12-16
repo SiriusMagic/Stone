@@ -6,6 +6,7 @@
 //! - [`mmpt2`]: sonido de `.mmpt2` y `.mmpt5` por partes desde disco (GSBI), con su ficha, portada y letra.
 //! - [`mmpt5`]: vídeo de `.mmpt5` por partes (códec propio GSBV) y paso a RGBA.
 //! - [`convertir`]: vídeo ajeno → `.mmpt5` (el decodificador del teléfono solo se usa aquí, para leer la fuente).
+//! - [`mp4meta`]: título, fecha, portada, idioma y subtítulos del MP4 original, para la ficha del `.mmpt5`.
 //! - [`player`]: reproductor (colchón, sin cortes entre canciones, fundidos) que alimenta la salida de sonido.
 //! - [`dsp`]: ecualizador de 10 bandas, refuerzo de volumen y limitador.
 //! - `output` (solo Android): la salida de sonido AAudio que pide sonido al reproductor.
@@ -18,6 +19,7 @@ pub mod dsp;
 pub mod ficha;
 pub mod mmpt2;
 pub mod mmpt5;
+pub mod mp4meta;
 pub mod player;
 pub mod stretch;
 

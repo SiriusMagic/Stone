@@ -22,8 +22,8 @@ class LauncherIconTest {
         Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setPackage(context.packageName), 0)
         .map { it.activityInfo.name.substringAfterLast('.') }
 
-    @Test fun freshInstallShowsOnlyThePenguin() {
-        assertEquals(listOf("Home"), launcherEntries())
+    @Test fun freshInstallShowsOnlyTheOtter() {
+        assertEquals(listOf("HomeFox"), launcherEntries())
     }
 
     @Test fun choosingAMascotKeepsOneEntry() {
@@ -39,6 +39,6 @@ class LauncherIconTest {
                 PackageManager.COMPONENT_ENABLED_STATE_DISABLED, PackageManager.DONT_KILL_APP)
         }
         LauncherIcon.load(context)
-        assertEquals(listOf("Home"), launcherEntries())
+        assertEquals(listOf("HomeFox"), launcherEntries())
     }
 }
