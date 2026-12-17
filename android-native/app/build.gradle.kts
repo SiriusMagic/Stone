@@ -16,7 +16,7 @@ android {
     signingConfigs {
         create("debugKeystore") {
             if (keystoreProperties.isNotEmpty()) {
-                keystore = rootProject.file("app/../${keystoreProperties["KEYSTORE_FILE"]}")
+                storeFile = rootProject.file("app/../${keystoreProperties["KEYSTORE_FILE"]}")
                 keyAlias = keystoreProperties["KEY_ALIAS"].toString()
                 keyPassword = keystoreProperties["KEY_PASSWORD"].toString()
                 storePassword = keystoreProperties["KEYSTORE_PASSWORD"].toString()
@@ -53,8 +53,8 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_21
-        targetCompatibility = JavaVersion.VERSION_21
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
     }
     buildTypes {
         debug {
