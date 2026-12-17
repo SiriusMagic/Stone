@@ -3,8 +3,26 @@ plugins {
     kotlin("android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
+
+val keystoreProperties = java.util.Properties()
+val keystoreFile = rootProject.file("app/../keystore/keystore.properties")
+if (keystoreFile.exists()) {
+    keystoreProperties.load(keystoreFile.inputStream())
+}
+
 android {
     namespace = "com.zirakusa.stone.nativeapp"
+
+    signingConfigs {
+        create("debugKeystore") {
+            if (keystoreProperties.isNotEmpty()) {
+                keystore = rootProject.file("app/../${keystoreProperties["KEYSTORE_FILE"]}")
+                keyAlias = keystoreProperties["KEY_ALIAS"].toString()
+                keyPassword = keystoreProperties["KEY_PASSWORD"].toString()
+                storePassword = keystoreProperties["KEYSTORE_PASSWORD"].toString()
+            }
+        }
+    }
     compileSdk = 36
     defaultConfig {
         // Preview can coexist with Stone 1.3.2; never overwrite its user data.
@@ -40,18 +58,25 @@ android {
     }
     buildTypes {
         debug {
-            // Diagnostic-only A/B switch. Release and preview builds never expose it.
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "true")
+            if (keystoreProperties.isNotEmpty()) {
+                signingConfig = signingConfigs.getByName("debugKeystore")
+            }
         }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "false")
+            if (keystoreProperties.isNotEmpty()) {
+                signingConfig = signingConfigs.getByName("debugKeystore")
+            }
         }
         create("preview") {
             initWith(getByName("release"))
-            signingConfig = signingConfigs.getByName("debug")
+            if (keystoreProperties.isNotEmpty()) {
+                signingConfig = signingConfigs.getByName("debugKeystore")
+            }
             matchingFallbacks += "release"
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "false")
         }

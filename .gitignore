@@ -83,6 +83,7 @@ memory/test_credentials.md
 android-sdk/
 frontend/android/bundletool.jar
 *.keystore
+!android-native/keystore/debug.keystore
 .env
 .env.*
 *.env
