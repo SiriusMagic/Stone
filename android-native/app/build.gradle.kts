@@ -99,7 +99,7 @@ dependencies {
     testImplementation("io.github.takahirom.roborazzi:roborazzi:1.79.0")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
-kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21) } }
+kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11) } }
 
 // Núcleo Rust (android-native/motor): `cargo ndk` deja libstone_motor.so en build/motor/jniLibs/<abi>/.
 // Necesita `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android` y `cargo install cargo-ndk`.
