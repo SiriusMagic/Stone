@@ -585,3 +585,9 @@ state_playlist_name_required	Wpisz nazwę playlisty.
 state_video_date_invalid	Użyj RRRR, RRRR-MM lub RRRR-MM-DD z istniejącą datą.
 state_hex_invalid	Użyj formatu #RRGGBB, na przykład #C5A65C.
 state_cover_download_failed	Nie udało się pobrać okładki. Sprawdź internet lub wybierz jedną z galerii.
+hide	Ukryj
+hidden_done	Ukryto. Możesz to ponownie pokazać w Ustawienia › Ukryte pliki.
+hidden_files	Ukryte pliki
+hidden_files_hint	Nagrania głosowe i rozmów oraz to, co ukryłeś. Pozostają na urządzeniu.
+hidden_files_empty	Brak ukrytych plików.
+show_hidden	Pokaż

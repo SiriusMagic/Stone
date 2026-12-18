@@ -559,3 +559,9 @@ state_playlist_name_required	Írj nevet a lejátszási listának.
 state_video_date_invalid	Használd az ÉÉÉÉ, ÉÉÉÉ-HH vagy ÉÉÉÉ-HH-NN formát létező dátummal.
 state_hex_invalid	Használd a #RRGGBB formátumot, például #C5A65C.
 state_cover_download_failed	Nem sikerült letölteni a borítót. Ellenőrizd az internetet, vagy válassz egyet a galériádból.
+hide	Elrejtés
+hidden_done	Elrejtve. A Beállítások › Rejtett fájlok alatt újra megjelenítheted.
+hidden_files	Rejtett fájlok
+hidden_files_hint	Hang- és hívásfelvételek, valamint amit elrejtettél. Az eszközön maradnak.
+hidden_files_empty	Nincsenek rejtett fájlok.
+show_hidden	Megjelenítés

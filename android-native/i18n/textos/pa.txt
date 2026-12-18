@@ -559,3 +559,9 @@ state_playlist_name_required	ਪਲੇਲਿਸਟ ਦਾ ਨਾਮ ਲਿਖੋ
 state_video_date_invalid	ਕਿਸੇ ਅਸਲ ਮਿਤੀ ਨਾਲ 2024, 2024-05 ਜਾਂ 2024-05-31 ਵਰਤੋ।
 state_hex_invalid	#RRGGBB ਫਾਰਮੈਟ ਵਰਤੋ, ਜਿਵੇਂ #C5A65C।
 state_cover_download_failed	ਕਵਰ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਦੇਖੋ ਜਾਂ ਆਪਣੀ ਗੈਲਰੀ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ।
+hide	ਲੁਕਾਓ
+hidden_done	ਲੁਕਾਇਆ ਗਿਆ। ਸੈਟਿੰਗਾਂ › ਲੁਕੀਆਂ ਫ਼ਾਈਲਾਂ ਵਿੱਚ ਦੁਬਾਰਾ ਦਿਖਾ ਸਕਦੇ ਹੋ।
+hidden_files	ਲੁਕੀਆਂ ਫ਼ਾਈਲਾਂ
+hidden_files_hint	ਆਵਾਜ਼ ਅਤੇ ਕਾਲ ਰਿਕਾਰਡਿੰਗਾਂ, ਅਤੇ ਜੋ ਤੁਸੀਂ ਲੁਕਾਇਆ। ਇਹ ਡੀਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ।
+hidden_files_empty	ਕੋਈ ਲੁਕੀ ਫ਼ਾਈਲ ਨਹੀਂ।
+show_hidden	ਦਿਖਾਓ

@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Yashirish</string>
+    <string name="hidden_done">Yashirildi. Uni Sozlamalar › Yashirin fayllar bo‘limida qayta ko‘rsatishingiz mumkin.</string>
+    <string name="hidden_files">Yashirin fayllar</string>
+    <string name="hidden_files_hint">Ovoz va qo‘ng‘iroq yozuvlari hamda siz yashirganlar. Ular qurilmada qoladi.</string>
+    <string name="hidden_files_empty">Yashirin fayllar yo‘q.</string>
+    <string name="show_hidden">Ko‘rsatish</string>
 </resources>

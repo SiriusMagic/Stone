@@ -572,3 +572,9 @@ state_playlist_name_required	Scrie un nume pentru playlist.
 state_video_date_invalid	Folosește AAAA, AAAA-LL sau AAAA-LL-ZZ cu o dată care există.
 state_hex_invalid	Folosește formatul #RRGGBB, de exemplu #C5A65C.
 state_cover_download_failed	Coperta nu s-a putut descărca. Verifică internetul sau alege una din galerie.
+hide	Ascunde
+hidden_done	Ascuns. Îl poți afișa din nou în Setări › Fișiere ascunse.
+hidden_files	Fișiere ascunse
+hidden_files_hint	Înregistrări vocale și ale apelurilor, plus ce ai ascuns. Rămân pe dispozitiv.
+hidden_files_empty	Nu există fișiere ascunse.
+show_hidden	Afișează

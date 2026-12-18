@@ -117,6 +117,9 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
                 HardwareAcceleration.entries.firstOrNull { it.key == key }?.let(playback::setHardwareAcceleration)
             }
             override fun setPlayWithOthers(enabled: Boolean) = playback.setPlayWithOthers(enabled)
+            override val hiddenSongs get() = currentLibrary.hiddenSongs
+            override fun hide(song: Song) { playback.remove(song.id); library.hide(song) }
+            override fun showHidden(song: Song) = library.show(song)
             override fun setOrientation(key: String): Boolean {
                 val target = activity ?: return false
                 target.requestedOrientation = when (key) {

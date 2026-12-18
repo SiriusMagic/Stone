@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Ficha</string>
+    <string name="hidden_done">Imefichwa. Unaweza kuionyesha tena katika Mipangilio › Faili zilizofichwa.</string>
+    <string name="hidden_files">Faili zilizofichwa</string>
+    <string name="hidden_files_hint">Rekodi za sauti na simu, na ulichoficha. Zinabaki kwenye kifaa.</string>
+    <string name="hidden_files_empty">Hakuna faili zilizofichwa.</string>
+    <string name="show_hidden">Onyesha</string>
 </resources>

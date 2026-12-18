@@ -31,6 +31,8 @@ data class LibraryState(val songs: List<Song> = emptyList(), val scanning: Boole
     val playlists: List<StonePlaylist> = emptyList(), val favoriteIds: Set<String> = emptySet(),
     val recentIds: List<String> = emptyList(), val playCounts: Map<String, Int> = emptyMap(),
     val deletedSongs: List<Song> = emptyList(),
+    /** Ajustes › Archivos ocultos: «Ocultar» and the recordings Stone hides on its own. */
+    val hiddenSongs: List<Song> = emptyList(),
     val playlistCovers: Map<String, String> = emptyMap(),
     val unreadableFolders: List<String> = emptyList())
 
@@ -56,7 +58,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         mutable.update { it.copy(songs = songs, playlists = user.playlists,
             favoriteIds = user.favorites, recentIds = user.recent,
             playCounts = user.counts,
-            deletedSongs = cached.deletedSongs, playlistCovers = user.playlistCovers, loading = false) }
+            deletedSongs = cached.deletedSongs, hiddenSongs = cached.hiddenSongs, playlistCovers = user.playlistCovers, loading = false) }
     }
     private var loadJob: Job = loadCached()
     private var released = false
@@ -83,7 +85,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     /** Vuelve a pintar lo guardado (rápido: no recorre carpetas). */
     private suspend fun showSaved() {
         val saved = repository.cached()
-        mutable.update { it.copy(songs = saved.songs, deletedSongs = saved.deletedSongs) }
+        mutable.update { it.copy(songs = saved.songs, deletedSongs = saved.deletedSongs, hiddenSongs = saved.hiddenSongs) }
     }
 
     /** Refreshes which songs have lyrics (background, cached per file). */
@@ -158,6 +160,19 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         repository.delete(song)
         mutable.update { it.copy(songs = it.songs.filterNot { item -> item.id == song.id },
             deletedSongs = listOf(song) + it.deletedSongs) }
+    }
+
+    /** «Ocultar»: out of the library (the file stays); it can be shown again from Ajustes › Archivos ocultos. */
+    fun hide(song: Song) {
+        repository.hide(song)
+        mutable.update { it.copy(songs = it.songs.filterNot { item -> item.id == song.id },
+            hiddenSongs = (listOf(song) + it.hiddenSongs).distinctBy { item -> item.id }) }
+    }
+
+    fun show(song: Song) {
+        repository.show(song)
+        mutable.update { it.copy(songs = (it.songs + song).distinctBy { item -> item.id }.sortedBy { item -> item.title.lowercase() },
+            hiddenSongs = it.hiddenSongs.filterNot { item -> item.id == song.id }) }
     }
 
     fun restoreDeleted(song: Song) { repository.restoreDeleted(song); mutable.update {
@@ -236,7 +251,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                 val (favorites, counts) = withContext(Dispatchers.IO) {
                     userStore.favoriteIds() to userStore.playCounts(songs)
                 }
-                mutable.update { it.copy(songs = songs, deletedSongs = refreshed.deletedSongs,
+                mutable.update { it.copy(songs = songs, deletedSongs = refreshed.deletedSongs, hiddenSongs = refreshed.hiddenSongs,
                     favoriteIds = favorites, playCounts = counts, unreadableFolders = refreshed.unreadable) }
                 indexLyrics()
                 // «Música nueva»: originales sin convertir en la carpeta de origen del convertidor.

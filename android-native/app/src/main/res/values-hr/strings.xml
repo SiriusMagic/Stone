@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Sakrij</string>
+    <string name="hidden_done">Skriveno. Ponovno ga možete prikazati u Postavke › Skrivene datoteke.</string>
+    <string name="hidden_files">Skrivene datoteke</string>
+    <string name="hidden_files_hint">Glasovne snimke i snimke poziva te ono što ste sakrili. Ostaju na uređaju.</string>
+    <string name="hidden_files_empty">Nema skrivenih datoteka.</string>
+    <string name="show_hidden">Prikaži</string>
 </resources>

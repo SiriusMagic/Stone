@@ -559,3 +559,9 @@ state_playlist_name_required	یک نام برای فهرست پخش بنویسی
 state_video_date_invalid	از YYYY، YYYY-MM یا YYYY-MM-DD با تاریخی که وجود دارد استفاده کنید.
 state_hex_invalid	از قالب ‎#RRGGBB استفاده کنید، مثلاً ‎#C5A65C.
 state_cover_download_failed	بارگیری جلد ممکن نشد. اینترنت را بررسی کنید یا یکی از گالری خود انتخاب کنید.
+hide	پنهان کردن
+hidden_done	پنهان شد. می‌توانید از تنظیمات › فایل‌های پنهان دوباره نمایشش دهید.
+hidden_files	فایل‌های پنهان
+hidden_files_hint	ضبط‌های صدا و تماس، و هرچه پنهان کرده‌اید. روی دستگاه می‌مانند.
+hidden_files_empty	فایل پنهانی وجود ندارد.
+show_hidden	نمایش

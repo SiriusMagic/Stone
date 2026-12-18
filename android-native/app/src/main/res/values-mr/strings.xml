@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">लपवा</string>
+    <string name="hidden_done">लपवले. सेटिंग्ज › लपवलेल्या फाइल्स मध्ये पुन्हा दाखवू शकता.</string>
+    <string name="hidden_files">लपवलेल्या फाइल्स</string>
+    <string name="hidden_files_hint">व्हॉइस आणि कॉल रेकॉर्डिंग, आणि तुम्ही लपवलेले. त्या डिव्हाइसवरच राहतात.</string>
+    <string name="hidden_files_empty">लपवलेल्या फाइल्स नाहीत.</string>
+    <string name="show_hidden">दाखवा</string>
 </resources>

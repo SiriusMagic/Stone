@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">הסתרה</string>
+    <string name="hidden_done">הוסתר. אפשר להציג שוב בהגדרות › קבצים מוסתרים.</string>
+    <string name="hidden_files">קבצים מוסתרים</string>
+    <string name="hidden_files_hint">הקלטות קול ושיחות, ומה שהסתרת. הם נשארים במכשיר.</string>
+    <string name="hidden_files_empty">אין קבצים מוסתרים.</string>
+    <string name="show_hidden">הצגה</string>
 </resources>

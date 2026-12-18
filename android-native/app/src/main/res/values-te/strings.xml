@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">దాచు</string>
+    <string name="hidden_done">దాచబడింది. సెట్టింగ్‌లు › దాచిన ఫైల్‌లలో మళ్లీ చూపవచ్చు.</string>
+    <string name="hidden_files">దాచిన ఫైల్‌లు</string>
+    <string name="hidden_files_hint">వాయిస్, కాల్ రికార్డింగ్‌లు, మీరు దాచినవి. అవి పరికరంలోనే ఉంటాయి.</string>
+    <string name="hidden_files_empty">దాచిన ఫైల్‌లు లేవు.</string>
+    <string name="show_hidden">చూపు</string>
 </resources>

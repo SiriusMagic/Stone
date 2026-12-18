@@ -67,4 +67,10 @@ interface AutomationHost {
     fun deletePlaylist(playlistId: String) {}
     fun setHardwareAcceleration(key: String) {}
     fun setPlayWithOthers(enabled: Boolean) {}
+
+    // Added in 1.8.38: Ajustes › Archivos ocultos.
+    /** Voice/call recordings Stone hid on its own and items hidden with «Ocultar». */
+    val hiddenSongs: List<Song> get() = emptyList()
+    fun hide(song: Song) {}
+    fun showHidden(song: Song) {}
 }

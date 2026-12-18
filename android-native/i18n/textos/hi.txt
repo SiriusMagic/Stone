@@ -559,3 +559,9 @@ state_playlist_name_required	प्लेलिस्ट का नाम लि
 state_video_date_invalid	किसी असली तारीख के साथ YYYY, YYYY-MM या YYYY-MM-DD का उपयोग करें।
 state_hex_invalid	#RRGGBB फ़ॉर्मेट का उपयोग करें, जैसे #C5A65C।
 state_cover_download_failed	कवर डाउनलोड नहीं हो सका। इंटरनेट जाँचें या अपनी गैलरी से कोई चुनें।
+hide	छिपाएं
+hidden_done	छिपा दिया गया। सेटिंग › छिपी फ़ाइलें में फिर से दिखा सकते हैं।
+hidden_files	छिपी फ़ाइलें
+hidden_files_hint	वॉइस और कॉल रिकॉर्डिंग, और जो आपने छिपाया। ये डिवाइस पर ही रहती हैं।
+hidden_files_empty	कोई छिपी फ़ाइल नहीं।
+show_hidden	दिखाएं

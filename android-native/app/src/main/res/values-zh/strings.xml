@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">隐藏</string>
+    <string name="hidden_done">已隐藏。可在 设置 › 隐藏的文件 中重新显示。</string>
+    <string name="hidden_files">隐藏的文件</string>
+    <string name="hidden_files_hint">语音录音、通话录音以及你隐藏的内容。文件仍保留在设备上。</string>
+    <string name="hidden_files_empty">没有隐藏的文件。</string>
+    <string name="show_hidden">显示</string>
 </resources>

@@ -1,3 +1,15 @@
+# Stone Kotlin 1.8.38
+
+- **Grabaciones ocultas:** las grabaciones de voz y de llamadas (carpetas como Recordings, Call, Grabaciones o notas de
+  voz de WhatsApp, nombres como «Grabación 001» o «PTT-…-WA…», y lo que Android 12+ marca como grabación) ya no aparecen
+  en la biblioteca. El archivo sigue en el teléfono.
+- **Ocultar:** el menú de la canción tiene «Ocultar», encima de «Borrar», para lo que el filtro no detecte.
+- **Ajustes › Archivos ocultos:** lista lo oculto (con su número) y «Mostrar» lo devuelve a la biblioteca; una grabación
+  que muestras no se vuelve a ocultar sola.
+- **Arka:** herramientas `library_hidden_list`, `library_hide` y `library_show_hidden` («oculta esta canción», «qué
+  archivos ocultos tengo», «vuelve a mostrar la grabación 001»).
+- Misma firma de la familia que 1.8.37: actualiza sin desinstalar.
+
 # Stone Kotlin 1.8.37
 
 - **Color vainilla:** nuevo color de acento en Personalización (el crema de la paleta de Stone), junto a dorado y

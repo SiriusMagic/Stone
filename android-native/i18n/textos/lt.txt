@@ -585,3 +585,9 @@ state_playlist_name_required	Įrašykite grojaraščio pavadinimą.
 state_video_date_invalid	Naudokite 2024, 2024-05 arba 2024-05-31 su egzistuojančia data.
 state_hex_invalid	Naudokite formatą #RRGGBB, pavyzdžiui, #C5A65C.
 state_cover_download_failed	Nepavyko atsisiųsti viršelio. Patikrinkite internetą arba pasirinkite vieną iš galerijos.
+hide	Slėpti
+hidden_done	Paslėpta. Vėl parodyti galite Nustatymai › Paslėpti failai.
+hidden_files	Paslėpti failai
+hidden_files_hint	Balso ir skambučių įrašai bei tai, ką paslėpėte. Jie lieka įrenginyje.
+hidden_files_empty	Paslėptų failų nėra.
+show_hidden	Rodyti

@@ -467,4 +467,10 @@
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
     <plurals name="minutes_later"><item quantity="one">%1$d minute later</item><item quantity="other">%1$d minutes later</item></plurals>
+    <string name="hide">Hide</string>
+    <string name="hidden_done">Hidden. You can show it again in Settings › Hidden files.</string>
+    <string name="hidden_files">Hidden files</string>
+    <string name="hidden_files_hint">Voice and call recordings, and anything you hid. They stay on the device.</string>
+    <string name="hidden_files_empty">No hidden files.</string>
+    <string name="show_hidden">Show</string>
 </resources>

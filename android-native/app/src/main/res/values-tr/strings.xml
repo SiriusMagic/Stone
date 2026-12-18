@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Gizle</string>
+    <string name="hidden_done">Gizlendi. Ayarlar › Gizli dosyalar bölümünden yeniden gösterebilirsiniz.</string>
+    <string name="hidden_files">Gizli dosyalar</string>
+    <string name="hidden_files_hint">Ses ve arama kayıtları ile gizledikleriniz. Cihazda kalırlar.</string>
+    <string name="hidden_files_empty">Gizli dosya yok.</string>
+    <string name="show_hidden">Göster</string>
 </resources>

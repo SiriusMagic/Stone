@@ -585,3 +585,9 @@ state_playlist_name_required	Vpišite ime seznama predvajanja.
 state_video_date_invalid	Uporabite LLLL, LLLL-MM ali LLLL-MM-DD z datumom, ki obstaja.
 state_hex_invalid	Uporabite obliko #RRGGBB, na primer #C5A65C.
 state_cover_download_failed	Naslovnice ni bilo mogoče prenesti. Preverite internet ali izberite eno iz galerije.
+hide	Skrij
+hidden_done	Skrito. Znova ga lahko prikažete v Nastavitve › Skrite datoteke.
+hidden_files	Skrite datoteke
+hidden_files_hint	Glasovni posnetki in posnetki klicev ter tisto, kar ste skrili. Ostanejo v napravi.
+hidden_files_empty	Ni skritih datotek.
+show_hidden	Prikaži

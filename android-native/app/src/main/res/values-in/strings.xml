@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Sembunyikan</string>
+    <string name="hidden_done">Disembunyikan. Anda bisa menampilkannya lagi di Setelan › File tersembunyi.</string>
+    <string name="hidden_files">File tersembunyi</string>
+    <string name="hidden_files_hint">Rekaman suara dan panggilan, serta yang Anda sembunyikan. Tetap ada di perangkat.</string>
+    <string name="hidden_files_empty">Tidak ada file tersembunyi.</string>
+    <string name="show_hidden">Tampilkan</string>
 </resources>

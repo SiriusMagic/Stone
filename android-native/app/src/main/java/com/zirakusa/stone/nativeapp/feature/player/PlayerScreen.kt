@@ -57,7 +57,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
     onMetadataChanged: () -> Unit, playlists: List<StonePlaylist>,
     onCreatePlaylist: (String) -> Unit, onAddToPlaylist: (String, Song) -> Unit,
     modifier: Modifier = Modifier, onArtist: () -> Unit = {}, onRecommendations: () -> Unit = {},
-    onAudioOnly: (Song) -> Unit = {},
+    onAudioOnly: (Song) -> Unit = {}, onHide: (Song) -> Unit = {},
     sheets: PlayerSheetsState = rememberPlayerSheetsState(),
     videoScale: VideoScale = VideoScale.AUTO,
     onVideoScaleChange: (VideoScale) -> Unit = {},
@@ -182,7 +182,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.rememberPlaybackControl
         }
     ) else emptyList()
     PlayerSheetsHost(sheets, state, song, playback, progress, playlists, onCreatePlaylist,
-        onAddToPlaylist, onDelete, onMetadataChanged, onEditComplete = back,
+        onAddToPlaylist, onDelete, onMetadataChanged, onEditComplete = back, onHide = onHide,
         extraActions = playerOptionExtras, videoScale = videoScale, onVideoScaleChange = onVideoScaleChange)
 }
 

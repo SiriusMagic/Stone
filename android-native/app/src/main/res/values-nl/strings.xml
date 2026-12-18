@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Verbergen</string>
+    <string name="hidden_done">Verborgen. Je kunt het weer tonen via Instellingen › Verborgen bestanden.</string>
+    <string name="hidden_files">Verborgen bestanden</string>
+    <string name="hidden_files_hint">Spraak- en gespreksopnamen, en wat je hebt verborgen. Ze blijven op het apparaat.</string>
+    <string name="hidden_files_empty">Geen verborgen bestanden.</string>
+    <string name="show_hidden">Tonen</string>
 </resources>

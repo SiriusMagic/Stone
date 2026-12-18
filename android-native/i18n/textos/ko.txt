@@ -546,3 +546,9 @@ state_playlist_name_required	재생목록 이름을 입력하세요.
 state_video_date_invalid	실제 날짜로 YYYY, YYYY-MM 또는 YYYY-MM-DD 형식을 사용하세요.
 state_hex_invalid	#RRGGBB 형식을 사용하세요(예: #C5A65C).
 state_cover_download_failed	커버를 다운로드할 수 없습니다. 인터넷을 확인하거나 갤러리에서 선택하세요.
+hide	숨기기
+hidden_done	숨겼습니다. 설정 › 숨긴 파일에서 다시 표시할 수 있습니다.
+hidden_files	숨긴 파일
+hidden_files_hint	음성 녹음, 통화 녹음, 직접 숨긴 항목입니다. 파일은 기기에 그대로 있습니다.
+hidden_files_empty	숨긴 파일이 없습니다.
+show_hidden	표시

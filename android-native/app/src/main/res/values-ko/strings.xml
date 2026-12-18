@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">숨기기</string>
+    <string name="hidden_done">숨겼습니다. 설정 › 숨긴 파일에서 다시 표시할 수 있습니다.</string>
+    <string name="hidden_files">숨긴 파일</string>
+    <string name="hidden_files_hint">음성 녹음, 통화 녹음, 직접 숨긴 항목입니다. 파일은 기기에 그대로 있습니다.</string>
+    <string name="hidden_files_empty">숨긴 파일이 없습니다.</string>
+    <string name="show_hidden">표시</string>
 </resources>

@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">മറയ്ക്കുക</string>
+    <string name="hidden_done">മറച്ചു. ക്രമീകരണം › മറച്ച ഫയലുകളിൽ വീണ്ടും കാണിക്കാം.</string>
+    <string name="hidden_files">മറച്ച ഫയലുകൾ</string>
+    <string name="hidden_files_hint">ശബ്ദ, കോൾ റെക്കോർഡിംഗുകളും നിങ്ങൾ മറച്ചവയും. അവ ഉപകരണത്തിൽ തന്നെ തുടരും.</string>
+    <string name="hidden_files_empty">മറച്ച ഫയലുകളില്ല.</string>
+    <string name="show_hidden">കാണിക്കുക</string>
 </resources>

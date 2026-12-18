@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">ဖျောက်ရန်</string>
+    <string name="hidden_done">ဖျောက်ထားပြီး။ ဆက်တင်များ › ဖျောက်ထားသောဖိုင်များ တွင် ပြန်ပြနိုင်သည်။</string>
+    <string name="hidden_files">ဖျောက်ထားသောဖိုင်များ</string>
+    <string name="hidden_files_hint">အသံနှင့် ဖုန်းခေါ်ဆိုမှု အသံသွင်းချက်များ၊ သင်ဖျောက်ထားသည်များ။ စက်ပေါ်တွင် ဆက်ရှိနေသည်။</string>
+    <string name="hidden_files_empty">ဖျောက်ထားသောဖိုင် မရှိပါ။</string>
+    <string name="show_hidden">ပြရန်</string>
 </resources>

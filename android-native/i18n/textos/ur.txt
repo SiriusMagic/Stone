@@ -559,3 +559,9 @@ state_playlist_name_required	پلے لسٹ کا نام لکھیں۔
 state_video_date_invalid	کسی موجود تاریخ کے ساتھ YYYY، YYYY-MM یا YYYY-MM-DD استعمال کریں۔
 state_hex_invalid	‎#RRGGBB فارمیٹ استعمال کریں، مثلاً ‎#C5A65C۔
 state_cover_download_failed	سرورق ڈاؤن لوڈ نہیں ہو سکا۔ انٹرنیٹ چیک کریں یا اپنی گیلری سے ایک منتخب کریں۔
+hide	چھپائیں
+hidden_done	چھپا دیا گیا۔ آپ اسے ترتیبات › چھپی فائلیں میں دوبارہ دکھا سکتے ہیں۔
+hidden_files	چھپی فائلیں
+hidden_files_hint	آواز اور کال کی ریکارڈنگز، اور جو آپ نے چھپایا۔ یہ آلے پر ہی رہتی ہیں۔
+hidden_files_empty	کوئی چھپی فائل نہیں۔
+show_hidden	دکھائیں

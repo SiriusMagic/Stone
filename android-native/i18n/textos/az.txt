@@ -559,3 +559,9 @@ state_playlist_name_required	Pleylist üçün ad yazın.
 state_video_date_invalid	Mövcud tarixlə İİİİ, İİİİ-AA və ya İİİİ-AA-GG istifadə edin.
 state_hex_invalid	#RRGGBB formatından istifadə edin, məsələn #C5A65C.
 state_cover_download_failed	Üz qabığını yükləmək mümkün olmadı. İnterneti yoxlayın və ya qalereyanızdan birini seçin.
+hide	Gizlət
+hidden_done	Gizlədildi. Ayarlar › Gizli fayllar bölməsində yenidən göstərə bilərsiniz.
+hidden_files	Gizli fayllar
+hidden_files_hint	Səs və zəng yazıları, həmçinin gizlətdikləriniz. Cihazda qalırlar.
+hidden_files_empty	Gizli fayl yoxdur.
+show_hidden	Göstər

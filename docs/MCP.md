@@ -55,6 +55,10 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
 - **settings**: `get`, `set_language`, `set_audio_mode`, `set_transitions`, `set_hardware_acceleration`,
   `set_play_with_others`, `set_option`.
 - **library / playlist (extra)**: `library_set_favorite`, `playlist_rename`, `playlist_delete`.
+- **archivos ocultos** (Ajustes › Archivos ocultos): `library_hidden_list` (lo oculto, con `recording` para las grabaciones
+  de voz y llamadas que Stone oculta solo), `library_hide` (`songIds`; el archivo sigue en el teléfono) y
+  `library_show_hidden` (`songIds`; una grabación mostrada así no vuelve a ocultarse sola). Arka: «oculta esta canción»,
+  «qué archivos ocultos tengo», «vuelve a mostrar la grabación 001».
 - **motor (Rust)**: `library_motor_status` (carpeta, calidad y progreso; `phase` puede ser `compressing`; `status` dice working, stalled, paused, failed, problems o empty, con `seen`, `unsupported` y `unreadable` para explicar una pasada vacía),
   `library_motor_convert` (convertir lo que falta en Cine y luego comprimir a la calidad elegida, en segundo plano), `library_motor_load` (cargar en la biblioteca lo ya convertido de la carpeta de destino; devuelve `songs`, `alreadyInLibrary` y `missingFiles`) y `library_motor_pause`. Elegir la carpeta de destino no tiene herramienta: lo hace la
   persona en Ajustes › Carpeta de destino.

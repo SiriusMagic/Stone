@@ -546,3 +546,9 @@ state_playlist_name_required	请为播放列表输入名称。
 state_video_date_invalid	请使用 YYYY、YYYY-MM 或 YYYY-MM-DD，且日期必须存在。
 state_hex_invalid	请使用 #RRGGBB 格式，例如 #C5A65C。
 state_cover_download_failed	无法下载封面。请检查网络，或从图库中选择一张。
+hide	隐藏
+hidden_done	已隐藏。可在 设置 › 隐藏的文件 中重新显示。
+hidden_files	隐藏的文件
+hidden_files_hint	语音录音、通话录音以及你隐藏的内容。文件仍保留在设备上。
+hidden_files_empty	没有隐藏的文件。
+show_hidden	显示

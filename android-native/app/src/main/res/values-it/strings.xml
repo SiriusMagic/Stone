@@ -555,4 +555,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Nascondi</string>
+    <string name="hidden_done">Nascosto. Puoi mostrarlo di nuovo in Impostazioni › File nascosti.</string>
+    <string name="hidden_files">File nascosti</string>
+    <string name="hidden_files_hint">Registrazioni vocali e delle chiamate, e ciò che hai nascosto. Restano sul dispositivo.</string>
+    <string name="hidden_files_empty">Nessun file nascosto.</string>
+    <string name="show_hidden">Mostra</string>
 </resources>

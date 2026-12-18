@@ -546,3 +546,9 @@ state_playlist_name_required	プレイリストの名前を入力してくださ
 state_video_date_invalid	実在する日付で YYYY、YYYY-MM、または YYYY-MM-DD を使用してください。
 state_hex_invalid	#RRGGBB の形式で入力してください（例: #C5A65C）。
 state_cover_download_failed	カバーをダウンロードできませんでした。インターネットを確認するか、ギャラリーから選んでください。
+hide	非表示
+hidden_done	非表示にしました。設定 › 非表示のファイル から再表示できます。
+hidden_files	非表示のファイル
+hidden_files_hint	音声録音と通話録音、および非表示にしたもの。ファイルは端末に残ります。
+hidden_files_empty	非表示のファイルはありません。
+show_hidden	表示

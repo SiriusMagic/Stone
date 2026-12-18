@@ -546,3 +546,9 @@ state_playlist_name_required	សរសេរឈ្មោះសម្រាប់
 state_video_date_invalid	ប្រើ 2024, 2024-05 ឬ 2024-05-31 ជាមួយកាលបរិច្ឆេទដែលមានពិត។
 state_hex_invalid	ប្រើទម្រង់ #RRGGBB ឧទាហរណ៍ #C5A65C។
 state_cover_download_failed	មិនអាចទាញយករូបគម្របបានទេ។ ពិនិត្យអ៊ីនធឺណិត ឬជ្រើសមួយពីវិចិត្រសាលរបស់អ្នក។
+hide	លាក់
+hidden_done	បានលាក់។ អ្នកអាចបង្ហាញវាវិញនៅ ការកំណត់ › ឯកសារដែលបានលាក់។
+hidden_files	ឯកសារដែលបានលាក់
+hidden_files_hint	ការថតសំឡេង និងការហៅ ព្រមទាំងអ្វីដែលអ្នកបានលាក់។ ពួកវានៅតែលើឧបករណ៍។
+hidden_files_empty	គ្មានឯកសារដែលបានលាក់ទេ។
+show_hidden	បង្ហាញ

@@ -546,3 +546,9 @@ state_playlist_name_required	พิมพ์ชื่อเพลย์ลิส
 state_video_date_invalid	ใช้ YYYY, YYYY-MM หรือ YYYY-MM-DD กับวันที่ที่มีอยู่จริง
 state_hex_invalid	ใช้รูปแบบ #RRGGBB เช่น #C5A65C
 state_cover_download_failed	ดาวน์โหลดปกไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตหรือเลือกรูปจากแกลเลอรีของคุณ
+hide	ซ่อน
+hidden_done	ซ่อนแล้ว แสดงอีกครั้งได้ที่ การตั้งค่า › ไฟล์ที่ซ่อน
+hidden_files	ไฟล์ที่ซ่อน
+hidden_files_hint	ไฟล์บันทึกเสียงและการโทร และสิ่งที่คุณซ่อน ไฟล์ยังอยู่ในอุปกรณ์
+hidden_files_empty	ไม่มีไฟล์ที่ซ่อน
+show_hidden	แสดง

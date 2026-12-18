@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">ເຊື່ອງ</string>
+    <string name="hidden_done">ເຊື່ອງແລ້ວ. ທ່ານສາມາດສະແດງຄືນໄດ້ໃນ ການຕັ້ງຄ່າ › ໄຟລ໌ທີ່ເຊື່ອງໄວ້.</string>
+    <string name="hidden_files">ໄຟລ໌ທີ່ເຊື່ອງໄວ້</string>
+    <string name="hidden_files_hint">ການບັນທຶກສຽງ ແລະ ການໂທ, ແລະ ສິ່ງທີ່ທ່ານເຊື່ອງ. ພວກມັນຍັງຢູ່ໃນອຸປະກອນ.</string>
+    <string name="hidden_files_empty">ບໍ່ມີໄຟລ໌ທີ່ເຊື່ອງໄວ້.</string>
+    <string name="show_hidden">ສະແດງ</string>
 </resources>

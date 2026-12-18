@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Sembunyikan</string>
+    <string name="hidden_done">Disembunyikan. Anda boleh tunjukkan semula dalam Tetapan › Fail tersembunyi.</string>
+    <string name="hidden_files">Fail tersembunyi</string>
+    <string name="hidden_files_hint">Rakaman suara dan panggilan, serta apa yang anda sembunyikan. Ia kekal pada peranti.</string>
+    <string name="hidden_files_empty">Tiada fail tersembunyi.</string>
+    <string name="show_hidden">Tunjukkan</string>
 </resources>

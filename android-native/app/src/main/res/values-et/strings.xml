@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Peida</string>
+    <string name="hidden_done">Peidetud. Saad selle uuesti näidata jaotises Seaded › Peidetud failid.</string>
+    <string name="hidden_files">Peidetud failid</string>
+    <string name="hidden_files_hint">Hääle- ja kõnesalvestised ning see, mille peitsid. Need jäävad seadmesse.</string>
+    <string name="hidden_files_empty">Peidetud faile pole.</string>
+    <string name="show_hidden">Näita</string>
 </resources>

@@ -555,4 +555,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Ausblenden</string>
+    <string name="hidden_done">Ausgeblendet. Unter Einstellungen › Ausgeblendete Dateien wieder einblenden.</string>
+    <string name="hidden_files">Ausgeblendete Dateien</string>
+    <string name="hidden_files_hint">Sprach- und Anrufaufnahmen sowie alles, was du ausgeblendet hast. Sie bleiben auf dem Gerät.</string>
+    <string name="hidden_files_empty">Keine ausgeblendeten Dateien.</string>
+    <string name="show_hidden">Einblenden</string>
 </resources>

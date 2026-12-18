@@ -572,3 +572,9 @@ state_playlist_name_required	Escriu un nom per a la llista.
 state_video_date_invalid	Fes servir AAAA, AAAA-MM o AAAA-MM-DD amb una data que existeixi.
 state_hex_invalid	Fes servir el format #RRGGBB, per exemple #C5A65C.
 state_cover_download_failed	No s'ha pogut baixar la portada. Revisa internet o tria'n una de la galeria.
+hide	Amaga
+hidden_done	Amagat. El pots tornar a mostrar a Configuració › Fitxers amagats.
+hidden_files	Fitxers amagats
+hidden_files_hint	Enregistraments de veu i de trucades, i el que has amagat. Es queden al dispositiu.
+hidden_files_empty	No hi ha fitxers amagats.
+show_hidden	Mostra

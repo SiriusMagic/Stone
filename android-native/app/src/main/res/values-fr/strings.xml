@@ -555,4 +555,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Masquer</string>
+    <string name="hidden_done">Masqué. Vous pouvez l’afficher à nouveau dans Paramètres › Fichiers masqués.</string>
+    <string name="hidden_files">Fichiers masqués</string>
+    <string name="hidden_files_hint">Enregistrements vocaux et d’appels, et ce que vous avez masqué. Ils restent sur l’appareil.</string>
+    <string name="hidden_files_empty">Aucun fichier masqué.</string>
+    <string name="show_hidden">Afficher</string>
 </resources>

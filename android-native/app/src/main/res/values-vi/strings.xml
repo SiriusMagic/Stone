@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Ẩn</string>
+    <string name="hidden_done">Đã ẩn. Bạn có thể hiện lại trong Cài đặt › Tệp đã ẩn.</string>
+    <string name="hidden_files">Tệp đã ẩn</string>
+    <string name="hidden_files_hint">Bản ghi âm giọng nói và cuộc gọi, cùng những gì bạn đã ẩn. Chúng vẫn nằm trên thiết bị.</string>
+    <string name="hidden_files_empty">Không có tệp nào bị ẩn.</string>
+    <string name="show_hidden">Hiện</string>
 </resources>

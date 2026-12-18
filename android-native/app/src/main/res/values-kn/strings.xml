@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">ಮರೆಮಾಡಿ</string>
+    <string name="hidden_done">ಮರೆಮಾಡಲಾಗಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಮರೆಮಾಡಿದ ಫೈಲ್‌ಗಳಲ್ಲಿ ಮತ್ತೆ ತೋರಿಸಬಹುದು.</string>
+    <string name="hidden_files">ಮರೆಮಾಡಿದ ಫೈಲ್‌ಗಳು</string>
+    <string name="hidden_files_hint">ಧ್ವನಿ ಮತ್ತು ಕರೆ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು, ಮತ್ತು ನೀವು ಮರೆಮಾಡಿದವು. ಅವು ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ.</string>
+    <string name="hidden_files_empty">ಮರೆಮಾಡಿದ ಫೈಲ್‌ಗಳಿಲ್ಲ.</string>
+    <string name="show_hidden">ತೋರಿಸಿ</string>
 </resources>

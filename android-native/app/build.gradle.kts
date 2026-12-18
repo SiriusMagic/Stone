@@ -4,33 +4,16 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-val keystoreProperties = java.util.Properties()
-val keystoreFile = rootProject.file("app/../keystore/keystore.properties")
-if (keystoreFile.exists()) {
-    keystoreProperties.load(keystoreFile.inputStream())
-}
-
 android {
     namespace = "com.zirakusa.stone.nativeapp"
-
-    signingConfigs {
-        create("debugKeystore") {
-            if (keystoreProperties.isNotEmpty()) {
-                storeFile = rootProject.file("app/../${keystoreProperties["KEYSTORE_FILE"]}")
-                keyAlias = keystoreProperties["KEY_ALIAS"].toString()
-                keyPassword = keystoreProperties["KEY_PASSWORD"].toString()
-                storePassword = keystoreProperties["KEYSTORE_PASSWORD"].toString()
-            }
-        }
-    }
     compileSdk = 36
     defaultConfig {
         // Preview can coexist with Stone 1.3.2; never overwrite its user data.
         applicationId = "com.zirakusa.stone.kotlin.preview"
         minSdk = 26
         targetSdk = 35
-        versionCode = 110
-        versionName = "1.8.37"
+        versionCode = 111
+        versionName = "1.8.38"
         // Solo las arquitecturas para las que se compila el núcleo Rust (motor/).
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
@@ -58,25 +41,19 @@ android {
     }
     buildTypes {
         debug {
+            // Diagnostic-only A/B switch. Release and preview builds never expose it.
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "true")
-            if (keystoreProperties.isNotEmpty()) {
-                signingConfig = signingConfigs.getByName("debugKeystore")
-            }
         }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "false")
-            if (keystoreProperties.isNotEmpty()) {
-                signingConfig = signingConfigs.getByName("debugKeystore")
-            }
         }
         create("preview") {
             initWith(getByName("release"))
-            if (keystoreProperties.isNotEmpty()) {
-                signingConfig = signingConfigs.getByName("debugKeystore")
-            }
+            // Family key (privadeo/firma) in ~/.android/debug.keystore, like every app of the family.
+            signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += "release"
             buildConfigField("boolean", "AUDIO_DIAGNOSTICS_ENABLED", "false")
         }

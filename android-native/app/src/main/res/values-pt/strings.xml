@@ -555,4 +555,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Ocultar</string>
+    <string name="hidden_done">Oculto. Você pode mostrá-lo de novo em Configurações › Arquivos ocultos.</string>
+    <string name="hidden_files">Arquivos ocultos</string>
+    <string name="hidden_files_hint">Gravações de voz e de chamadas, e o que você ocultou. Continuam no dispositivo.</string>
+    <string name="hidden_files_empty">Nenhum arquivo oculto.</string>
+    <string name="show_hidden">Mostrar</string>
 </resources>

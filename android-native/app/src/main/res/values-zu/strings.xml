@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Fihla</string>
+    <string name="hidden_done">Kufihliwe. Ungakubonisa futhi ku-Izilungiselelo › Amafayela afihliwe.</string>
+    <string name="hidden_files">Amafayela afihliwe</string>
+    <string name="hidden_files_hint">Okuqoshiwe kwezwi nokwezingcingo, nalokho okufihlile. Kuhlala kudivayisi.</string>
+    <string name="hidden_files_empty">Awekho amafayela afihliwe.</string>
+    <string name="show_hidden">Bonisa</string>
 </resources>

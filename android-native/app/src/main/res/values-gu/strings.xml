@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">છુપાવો</string>
+    <string name="hidden_done">છુપાવ્યું. સેટિંગ્સ › છુપાયેલી ફાઇલોમાં ફરી બતાવી શકો છો.</string>
+    <string name="hidden_files">છુપાયેલી ફાઇલો</string>
+    <string name="hidden_files_hint">વૉઇસ અને કૉલ રેકોર્ડિંગ, અને તમે છુપાવેલું. તે ઉપકરણ પર જ રહે છે.</string>
+    <string name="hidden_files_empty">કોઈ છુપાયેલી ફાઇલ નથી.</string>
+    <string name="show_hidden">બતાવો</string>
 </resources>

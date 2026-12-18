@@ -559,3 +559,9 @@ state_playlist_name_required	Kirjoita soittolistalle nimi.
 state_video_date_invalid	Käytä muotoa VVVV, VVVV-KK tai VVVV-KK-PP ja olemassa olevaa päivämäärää.
 state_hex_invalid	Käytä muotoa #RRGGBB, esimerkiksi #C5A65C.
 state_cover_download_failed	Kansikuvaa ei voitu ladata. Tarkista internet tai valitse kuva galleriastasi.
+hide	Piilota
+hidden_done	Piilotettu. Voit näyttää sen uudelleen kohdassa Asetukset › Piilotetut tiedostot.
+hidden_files	Piilotetut tiedostot
+hidden_files_hint	Ääni- ja puhelutallenteet sekä piilottamasi kohteet. Ne pysyvät laitteessa.
+hidden_files_empty	Ei piilotettuja tiedostoja.
+show_hidden	Näytä

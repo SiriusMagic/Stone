@@ -17,6 +17,8 @@ internal object StoneSettingsActions {
         ?: throw ActionException("Playback service not running; open Stone."))
     private fun playlist(id: String) = host().playlists.firstOrNull { it.id == id }
         ?: throw ActionException("No playlist with that id. Use playlist_list.")
+    private fun ids(args: JSONObject) = args.getString("songIds").split(',').map { it.trim() }.filter { it.isNotEmpty() }
+        .ifEmpty { throw ActionException("songIds is empty.") }
     private val adjustableKeys = AudioLevels.adjustable.map { it.key }
     private val accelerationKeys = HardwareAcceleration.entries.map { it.key }
     /** Simple on/off settings that are read from storage when used (some apply after reopening Stone). */
@@ -32,6 +34,33 @@ internal object StoneSettingsActions {
             ids.forEach { if (it !in known) throw ActionException("No song with id '$it'. Use library_search.") }
             ids.forEach { host().setFavorite(it, args.getBoolean("favorite")) }
             ok("${ids.size} item(s) ${if (args.getBoolean("favorite")) "added to" else "removed from"} favourites")
+        },
+        StoneAction("library.hidden_list", "Hidden files (Ajustes › Archivos ocultos): voice and call recordings Stone " +
+            "keeps out of the library on its own, and items hidden with «Ocultar». recording=true marks a recording.",
+            ActionRisk.READ) {
+            val hidden = host().hiddenSongs
+            JSONObject().put("count", hidden.size).put("items", JSONArray(hidden.map { song ->
+                JSONObject().put("id", song.id).put("title", song.title).put("artist", song.artist)
+                    .put("folder", song.folder).put("recording", song.recording)
+            }))
+        },
+        StoneAction("library.hide", "Hide songs or videos from the library («Ocultar»); the files stay on the phone and " +
+            "library_show_hidden brings them back.", ActionRisk.REVERSIBLE, listOf(
+                ActionParam("songIds", "string", "Comma separated ids from library_search.", true))) { args ->
+            val known = host().songs.associateBy { it.id }
+            val ids = ids(args)
+            ids.forEach { if (it !in known) throw ActionException("No song with id '$it' in the library. Use library_search.") }
+            ids.forEach { host().hide(known.getValue(it)) }
+            ok("${ids.size} item(s) hidden; see library_hidden_list")
+        },
+        StoneAction("library.show_hidden", "Show hidden items again («Mostrar» in Ajustes › Archivos ocultos). A recording " +
+            "shown this way is not hidden again by Stone.", ActionRisk.REVERSIBLE, listOf(
+                ActionParam("songIds", "string", "Comma separated ids from library_hidden_list.", true))) { args ->
+            val hidden = host().hiddenSongs.associateBy { it.id }
+            val ids = ids(args)
+            ids.forEach { if (it !in hidden) throw ActionException("'$it' is not hidden. Use library_hidden_list.") }
+            ids.forEach { host().showHidden(hidden.getValue(it)) }
+            ok("${ids.size} item(s) back in the library")
         },
         StoneAction("playlist.rename", "Rename a playlist.", ActionRisk.REVERSIBLE, listOf(
             ActionParam("playlistId", "string", "Id from playlist_list.", true),

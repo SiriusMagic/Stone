@@ -559,3 +559,9 @@ state_playlist_name_required	Pleylist uchun nom yozing.
 state_video_date_invalid	Mavjud sana bilan 2024, 2024-05 yoki 2024-05-31 shaklidan foydalaning.
 state_hex_invalid	#RRGGBB formatidan foydalaning, masalan #C5A65C.
 state_cover_download_failed	Muqovani yuklab bo‘lmadi. Internetni tekshiring yoki galereyangizdan birini tanlang.
+hide	Yashirish
+hidden_done	Yashirildi. Uni Sozlamalar › Yashirin fayllar bo‘limida qayta ko‘rsatishingiz mumkin.
+hidden_files	Yashirin fayllar
+hidden_files_hint	Ovoz va qo‘ng‘iroq yozuvlari hamda siz yashirganlar. Ular qurilmada qoladi.
+hidden_files_empty	Yashirin fayllar yo‘q.
+show_hidden	Ko‘rsatish
