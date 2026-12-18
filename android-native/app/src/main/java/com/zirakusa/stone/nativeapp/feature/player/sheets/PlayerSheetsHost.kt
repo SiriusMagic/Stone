@@ -3,7 +3,10 @@ package com.zirakusa.stone.nativeapp.feature.player.sheets
 import android.widget.Toast
 import android.content.Context
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import com.zirakusa.stone.nativeapp.R
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.user.SongActions
 import com.zirakusa.stone.nativeapp.data.library.user.StonePlaylist
@@ -21,8 +24,10 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
     onAddToPlaylist: (String, Song) -> Unit, onDelete: (Song) -> Unit,
     onMetadataChanged: () -> Unit, onEditComplete: () -> Unit = {},
     extraActions: List<PlayerOptionExtra> = emptyList(),
-    videoScale: VideoScale? = null, onVideoScaleChange: (VideoScale) -> Unit = {}) {
+    videoScale: VideoScale? = null, onVideoScaleChange: (VideoScale) -> Unit = {},
+    onHide: (Song) -> Unit = {}) {
     val context = LocalContext.current
+    val hiddenDone = stringResource(R.string.hidden_done)
     val targetSong = sheets.actionSong ?: sheets.optionsSong ?: song
     val tint = rememberSongTint(song)
     if (sheets.queueVisible) QueueSheet(state, playback, tint) { sheets.queueVisible = false }
@@ -64,6 +69,13 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
         PlayerTool.Tags -> targetSong?.let { TagEditorSheet(it, close = close, saved = edited) }
         PlayerTool.Ringtone -> targetSong?.let { RingtoneSheet(it, close) }
         PlayerTool.Playlist -> targetSong?.let { PlaylistPickerSheet(it, playlists, onCreatePlaylist, onAddToPlaylist, close) }
+        PlayerTool.Hide -> LaunchedEffect(targetSong?.id) {
+            targetSong?.let {
+                playback.remove(it.id); onHide(it)
+                Toast.makeText(context, hiddenDone, Toast.LENGTH_SHORT).show()
+            }
+            close(); onEditComplete()
+        }
         PlayerTool.Delete -> ConfirmSongAction({
             targetSong?.let { playback.remove(it.id); onDelete(it) }; close(); onEditComplete()
         }, close)

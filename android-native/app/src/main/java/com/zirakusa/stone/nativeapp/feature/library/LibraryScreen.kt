@@ -54,7 +54,7 @@ import kotlinx.coroutines.delay
     onPlay: (Song, List<Song>) -> Unit, modifier: Modifier = Modifier,
     currentId: String = "", playlistActions: PlaylistActions = PlaylistActions(),
     onRemoveFromPlaylist: (String, Song) -> Unit = { _, _ -> },
-    onRestoreDeleted: (Song) -> Unit = {},
+    onRestoreDeleted: (Song) -> Unit = {}, onShowHidden: (Song) -> Unit = {},
     onDeletePermanently: (List<Song>, (List<Song>) -> Unit) -> Unit = { _, _ -> },
     onMarkPurged: (List<Song>) -> Unit = {},
     selectionActions: com.zirakusa.stone.nativeapp.feature.library.components.LibrarySelectionActions =
@@ -223,7 +223,8 @@ import kotlinx.coroutines.delay
     }
     LibrarySheets(sheet,
         sort, descending, { sort = it; sheet = null }, { descending = !descending },
-        { sheet = null }, state.deletedSongs, onRestoreDeleted, onDeletePermanently, onMarkPurged)
+        { sheet = null }, state.deletedSongs, onRestoreDeleted, onDeletePermanently, onMarkPurged,
+        hidden = state.hiddenSongs, showHidden = onShowHidden)
     if (settingsSheetVisible) SettingsPanel(theme, onThemeChange, language, onLanguageChange,
         settingsStore, settingsPage, onSettingsPage, { onSettingsSheetVisible(false) },
         { sheet = it }, playbackViewModel, landscapeLayoutMode = landscapeLayoutMode,

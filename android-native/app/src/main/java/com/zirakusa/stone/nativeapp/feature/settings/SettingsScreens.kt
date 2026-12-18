@@ -108,7 +108,9 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                             store?.convertDestination()?.takeIf { it.isNotEmpty() }?.let { com.zirakusa.stone.nativeapp.feature.motor.folderLabel(it) }.orEmpty(),
                             "convertidor convertir conversión mmpt2 mp3 mp4 flac ogg wav carpeta origen destino audio formato", { onPage("motor") }),
                         SettingsMenuItem(Icons.Default.Delete, stringResource(R.string.recently_deleted), "",
-                            "biblioteca papelera eliminados restaurar", { onClose(); onLibrarySheet("deleted") })
+                            "biblioteca papelera eliminados restaurar", { onClose(); onLibrarySheet("deleted") }),
+                        SettingsMenuItem(Icons.Default.VisibilityOff, stringResource(R.string.hidden_files), "",
+                            "biblioteca ocultos ocultar grabaciones notas de voz llamadas mostrar", { onClose(); onLibrarySheet("hidden") })
                     )),
                     SettingsMenuSection(R.string.settings_section_audio, listOf(
                         SettingsMenuItem(Icons.Default.Headphones, stringResource(R.string.settings_playback), "",

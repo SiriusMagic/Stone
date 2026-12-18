@@ -559,3 +559,9 @@ state_playlist_name_required	Andika jina la orodha ya kucheza.
 state_video_date_invalid	Tumia 2024, 2024-05 au 2024-05-31 na tarehe iliyopo.
 state_hex_invalid	Tumia muundo #RRGGBB, kwa mfano #C5A65C.
 state_cover_download_failed	Jalada halikuweza kupakuliwa. Kagua intaneti au chagua moja kutoka kwenye matunzio yako.
+hide	Ficha
+hidden_done	Imefichwa. Unaweza kuionyesha tena katika Mipangilio › Faili zilizofichwa.
+hidden_files	Faili zilizofichwa
+hidden_files_hint	Rekodi za sauti na simu, na ulichoficha. Zinabaki kwenye kifaa.
+hidden_files_empty	Hakuna faili zilizofichwa.
+show_hidden	Onyesha

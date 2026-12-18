@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Скриване</string>
+    <string name="hidden_done">Скрито. Можете да го покажете отново в Настройки › Скрити файлове.</string>
+    <string name="hidden_files">Скрити файлове</string>
+    <string name="hidden_files_hint">Гласови записи и записи на разговори, и това, което сте скрили. Остават на устройството.</string>
+    <string name="hidden_files_empty">Няма скрити файлове.</string>
+    <string name="show_hidden">Показване</string>
 </resources>

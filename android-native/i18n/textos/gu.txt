@@ -559,3 +559,9 @@ state_playlist_name_required	પ્લેલિસ્ટ માટે નામ 
 state_video_date_invalid	અસ્તિત્વમાં હોય તેવી તારીખ સાથે 2024, 2024-05 અથવા 2024-05-31 વાપરો.
 state_hex_invalid	#RRGGBB ફોર્મેટ વાપરો, દા.ત. #C5A65C.
 state_cover_download_failed	કવર ડાઉનલોડ થઈ શક્યું નહીં. ઇન્ટરનેટ તપાસો અથવા તમારી ગૅલેરીમાંથી એક પસંદ કરો.
+hide	છુપાવો
+hidden_done	છુપાવ્યું. સેટિંગ્સ › છુપાયેલી ફાઇલોમાં ફરી બતાવી શકો છો.
+hidden_files	છુપાયેલી ફાઇલો
+hidden_files_hint	વૉઇસ અને કૉલ રેકોર્ડિંગ, અને તમે છુપાવેલું. તે ઉપકરણ પર જ રહે છે.
+hidden_files_empty	કોઈ છુપાયેલી ફાઇલ નથી.
+show_hidden	બતાવો

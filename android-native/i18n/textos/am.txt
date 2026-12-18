@@ -559,3 +559,9 @@ state_playlist_name_required	ለአጫዋች ዝርዝሩ ስም ይጻፉ።
 state_video_date_invalid	ያለ ቀን በመጠቀም 2024፣ 2024-05 ወይም 2024-05-31 ይጠቀሙ።
 state_hex_invalid	#RRGGBB ቅርጸትን ይጠቀሙ፣ ለምሳሌ #C5A65C።
 state_cover_download_failed	ሽፋኑን ማውረድ አልተቻለም። ኢንተርኔትን ያረጋግጡ ወይም ከማዕከለ-ስዕላትዎ አንዱን ይምረጡ።
+hide	ደብቅ
+hidden_done	ተደብቋል። በቅንብሮች › የተደበቁ ፋይሎች ውስጥ እንደገና ማሳየት ይችላሉ።
+hidden_files	የተደበቁ ፋይሎች
+hidden_files_hint	የድምፅ እና የጥሪ ቀረጻዎች፣ እና የደበቋቸው። በመሣሪያው ላይ ይቆያሉ።
+hidden_files_empty	ምንም የተደበቁ ፋይሎች የሉም።
+show_hidden	አሳይ

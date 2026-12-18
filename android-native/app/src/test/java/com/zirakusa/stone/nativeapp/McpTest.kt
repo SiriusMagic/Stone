@@ -45,6 +45,7 @@ class McpTest {
     private var sleepMinutes = 0
     private var launcherIcon = "penguin"
     private var liked = setOf<String>()
+    private var hidden = listOf<Song>()
     private var played: String? = null
     private var volume = -1
 
@@ -76,6 +77,9 @@ class McpTest {
             override fun extendSleepTimer(minutes: Int) { sleepMinutes += minutes }
             override fun setLauncherIcon(key: String) { launcherIcon = key }
             override fun setFavorite(songId: String, favorite: Boolean) { liked = if (favorite) liked + songId else liked - songId }
+            override val hiddenSongs get() = hidden
+            override fun hide(song: Song) { hidden = hidden + song }
+            override fun showHidden(song: Song) { hidden = hidden - song }
         }
     }
 
@@ -216,6 +220,18 @@ class McpTest {
     @Test fun likesAnySong() {
         assertFalse(tool("library_set_favorite", JSONObject().put("songIds", songs[1].id).put("favorite", true)).getBoolean("isError"))
         assertEquals(setOf(songs[1].id), liked)
+    }
+
+    @Test fun hidesListsAndShowsFiles() {
+        assertFalse(tool("library_hide", JSONObject().put("songIds", songs[1].id)).getBoolean("isError"))
+        assertEquals(listOf(songs[1]), hidden)
+        val list = tool("library_hidden_list").getJSONObject("structuredContent")
+        assertEquals(1, list.getInt("count"))
+        assertEquals(songs[1].id, list.getJSONArray("items").getJSONObject(0).getString("id"))
+        assertTrue(tool("library_show_hidden", JSONObject().put("songIds", songs[0].id)).getBoolean("isError"))
+        assertTrue(tool("library_hide", JSONObject().put("songIds", "local:missing")).getBoolean("isError"))
+        assertFalse(tool("library_show_hidden", JSONObject().put("songIds", songs[1].id)).getBoolean("isError"))
+        assertEquals(emptyList<Song>(), hidden)
     }
 
     @Test fun customisationAndSleepTimerTools() {

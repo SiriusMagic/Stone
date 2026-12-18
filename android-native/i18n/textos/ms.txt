@@ -546,3 +546,9 @@ state_playlist_name_required	Tulis nama untuk senarai main.
 state_video_date_invalid	Gunakan YYYY, YYYY-MM atau YYYY-MM-DD dengan tarikh yang wujud.
 state_hex_invalid	Gunakan format #RRGGBB, contohnya #C5A65C.
 state_cover_download_failed	Kulit tidak dapat dimuat turun. Semak internet atau pilih satu daripada galeri anda.
+hide	Sembunyikan
+hidden_done	Disembunyikan. Anda boleh tunjukkan semula dalam Tetapan › Fail tersembunyi.
+hidden_files	Fail tersembunyi
+hidden_files_hint	Rakaman suara dan panggilan, serta apa yang anda sembunyikan. Ia kekal pada peranti.
+hidden_files_empty	Tiada fail tersembunyi.
+show_hidden	Tunjukkan

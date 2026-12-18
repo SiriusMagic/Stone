@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">លាក់</string>
+    <string name="hidden_done">បានលាក់។ អ្នកអាចបង្ហាញវាវិញនៅ ការកំណត់ › ឯកសារដែលបានលាក់។</string>
+    <string name="hidden_files">ឯកសារដែលបានលាក់</string>
+    <string name="hidden_files_hint">ការថតសំឡេង និងការហៅ ព្រមទាំងអ្វីដែលអ្នកបានលាក់។ ពួកវានៅតែលើឧបករណ៍។</string>
+    <string name="hidden_files_empty">គ្មានឯកសារដែលបានលាក់ទេ។</string>
+    <string name="show_hidden">បង្ហាញ</string>
 </resources>

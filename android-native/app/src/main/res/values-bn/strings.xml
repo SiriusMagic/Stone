@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">লুকান</string>
+    <string name="hidden_done">লুকানো হয়েছে। সেটিংস › লুকানো ফাইল থেকে আবার দেখাতে পারবেন।</string>
+    <string name="hidden_files">লুকানো ফাইল</string>
+    <string name="hidden_files_hint">ভয়েস ও কল রেকর্ডিং, আর আপনি যা লুকিয়েছেন। এগুলো ডিভাইসেই থাকে।</string>
+    <string name="hidden_files_empty">কোনো লুকানো ফাইল নেই।</string>
+    <string name="show_hidden">দেখান</string>
 </resources>

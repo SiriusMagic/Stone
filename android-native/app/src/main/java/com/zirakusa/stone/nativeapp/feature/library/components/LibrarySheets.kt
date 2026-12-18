@@ -25,8 +25,13 @@ enum class LibrarySort(val label: Int) { Title(R.string.sort_title), Artist(R.st
     onSort: (LibrarySort) -> Unit, onReverse: () -> Unit, dismiss: () -> Unit,
     deleted: List<Song>, restoreDeleted: (Song) -> Unit,
     deletePermanently: (List<Song>, (List<Song>) -> Unit) -> Unit = { _, _ -> },
-    markPurged: (List<Song>) -> Unit = {}) {
+    markPurged: (List<Song>) -> Unit = {},
+    hidden: List<Song> = emptyList(), showHidden: (Song) -> Unit = {}) {
     if (sheet == null) return
+    if (sheet == "hidden") {
+        HiddenFilesSheet(hidden, showHidden, dismiss)
+        return
+    }
     if (sheet == "deleted") {
         RecentlyDeletedSheet(deleted, restoreDeleted, deletePermanently, dismiss, markPurged)
         return

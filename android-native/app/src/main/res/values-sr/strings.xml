@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Сакриј</string>
+    <string name="hidden_done">Сакривено. Поново можете да прикажете у Подешавања › Скривене датотеке.</string>
+    <string name="hidden_files">Скривене датотеке</string>
+    <string name="hidden_files_hint">Гласовни снимци и снимци позива, и оно што сте сакрили. Остају на уређају.</string>
+    <string name="hidden_files_empty">Нема скривених датотека.</string>
+    <string name="show_hidden">Прикажи</string>
 </resources>

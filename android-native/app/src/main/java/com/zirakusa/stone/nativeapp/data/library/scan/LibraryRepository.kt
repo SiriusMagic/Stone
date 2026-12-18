@@ -5,6 +5,7 @@ import android.net.Uri
 import android.os.SystemClock
 import androidx.core.content.edit
 import androidx.core.net.toUri
+import com.zirakusa.stone.core.Hidden
 import com.zirakusa.stone.core.RefreshPolicy
 import com.zirakusa.stone.core.Song
 import kotlinx.coroutines.CancellationException
@@ -18,7 +19,9 @@ import com.zirakusa.stone.nativeapp.data.library.user.SongFileDeleter
 import com.zirakusa.stone.nativeapp.automation.gosbi.GosbiWriter
 
 /** [unreadable]: carpetas elegidas que esta vez no se pudieron leer (permiso perdido, carpeta borrada…). */
-data class CachedLibrary(val songs: List<Song>, val deletedSongs: List<Song>, val unreadable: List<String> = emptyList())
+data class CachedLibrary(val songs: List<Song>, val deletedSongs: List<Song>, val unreadable: List<String> = emptyList(),
+    /** Ajustes › Archivos ocultos: chosen with «Ocultar» or recordings ([com.zirakusa.stone.core.Hidden]). */
+    val hiddenSongs: List<Song> = emptyList())
 
 class LibraryRepository(context: Context) {
     private val appContext = context.applicationContext
@@ -125,6 +128,8 @@ class LibraryRepository(context: Context) {
 
     fun delete(song: Song) = disposition.delete(song.id)
     fun restoreDeleted(song: Song) = disposition.restoreDeleted(song.id)
+    fun hide(song: Song) = disposition.hide(song.id)
+    fun show(song: Song) = disposition.show(song.id, song.recording)
 
     /** Deletes the file from the device. Blocking I/O: call from a background dispatcher. */
     fun deletePermanently(song: Song): Boolean {
@@ -139,10 +144,10 @@ class LibraryRepository(context: Context) {
     }
 
     private fun entries(songs: List<Song>): CachedLibrary {
-        val deleted = disposition.deletedIds()
         val purged = disposition.purgedIds()
-        val visible = songs.filterNot { it.id in purged }.map(videoMetadata::applyToSong)
-        return CachedLibrary(visible.filterNot { it.id in deleted }, visible.filter { it.id in deleted })
+        val present = songs.filterNot { it.id in purged }.map(videoMetadata::applyToSong)
+        val split = Hidden.split(present, disposition.deletedIds(), disposition.hiddenIds(), disposition.shownIds())
+        return CachedLibrary(split.visible, split.deleted, hiddenSongs = split.hidden)
     }
 
     private companion object { const val DEVICE_KEY = "device://mediastore"; const val MOTOR_KEY = "motor://mmpt2" }

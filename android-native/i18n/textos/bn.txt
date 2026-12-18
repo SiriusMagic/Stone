@@ -559,3 +559,9 @@ state_playlist_name_required	প্লেলিস্টের একটি ন�
 state_video_date_invalid	বাস্তব তারিখসহ YYYY, YYYY-MM বা YYYY-MM-DD ব্যবহার করুন।
 state_hex_invalid	#RRGGBB ফরম্যাট ব্যবহার করুন, যেমন #C5A65C।
 state_cover_download_failed	কভার ডাউনলোড করা যায়নি। ইন্টারনেট দেখুন বা আপনার গ্যালারি থেকে একটি বেছে নিন।
+hide	লুকান
+hidden_done	লুকানো হয়েছে। সেটিংস › লুকানো ফাইল থেকে আবার দেখাতে পারবেন।
+hidden_files	লুকানো ফাইল
+hidden_files_hint	ভয়েস ও কল রেকর্ডিং, আর আপনি যা লুকিয়েছেন। এগুলো ডিভাইসেই থাকে।
+hidden_files_empty	কোনো লুকানো ফাইল নেই।
+show_hidden	দেখান

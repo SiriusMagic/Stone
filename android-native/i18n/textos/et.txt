@@ -559,3 +559,9 @@ state_playlist_name_required	Kirjuta esitusloendile nimi.
 state_video_date_invalid	Kasuta AAAA, AAAA-KK või AAAA-KK-PP koos olemasoleva kuupäevaga.
 state_hex_invalid	Kasuta vormingut #RRGGBB, näiteks #C5A65C.
 state_cover_download_failed	Kaanepilti ei õnnestunud alla laadida. Kontrolli internetti või vali üks oma galeriist.
+hide	Peida
+hidden_done	Peidetud. Saad selle uuesti näidata jaotises Seaded › Peidetud failid.
+hidden_files	Peidetud failid
+hidden_files_hint	Hääle- ja kõnesalvestised ning see, mille peitsid. Need jäävad seadmesse.
+hidden_files_empty	Peidetud faile pole.
+show_hidden	Näita

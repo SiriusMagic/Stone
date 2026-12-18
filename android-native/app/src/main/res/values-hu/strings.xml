@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Elrejtés</string>
+    <string name="hidden_done">Elrejtve. A Beállítások › Rejtett fájlok alatt újra megjelenítheted.</string>
+    <string name="hidden_files">Rejtett fájlok</string>
+    <string name="hidden_files_hint">Hang- és hívásfelvételek, valamint amit elrejtettél. Az eszközön maradnak.</string>
+    <string name="hidden_files_empty">Nincsenek rejtett fájlok.</string>
+    <string name="show_hidden">Megjelenítés</string>
 </resources>

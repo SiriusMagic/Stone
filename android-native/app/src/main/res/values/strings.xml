@@ -550,4 +550,10 @@
     <string name="tech_location">Ubicación</string>
     <string name="tech_language">Idioma</string>
     <string name="tech_date">Fecha</string>
+    <string name="hide">Ocultar</string>
+    <string name="hidden_done">Oculta. Puedes mostrarla en Ajustes › Archivos ocultos.</string>
+    <string name="hidden_files">Archivos ocultos</string>
+    <string name="hidden_files_hint">Grabaciones de voz y llamadas, y lo que ocultaste. Siguen en el dispositivo.</string>
+    <string name="hidden_files_empty">No hay archivos ocultos.</string>
+    <string name="show_hidden">Mostrar</string>
 </resources>

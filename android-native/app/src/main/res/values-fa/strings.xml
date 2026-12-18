@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">پنهان کردن</string>
+    <string name="hidden_done">پنهان شد. می‌توانید از تنظیمات › فایل‌های پنهان دوباره نمایشش دهید.</string>
+    <string name="hidden_files">فایل‌های پنهان</string>
+    <string name="hidden_files_hint">ضبط‌های صدا و تماس، و هرچه پنهان کرده‌اید. روی دستگاه می‌مانند.</string>
+    <string name="hidden_files_empty">فایل پنهانی وجود ندارد.</string>
+    <string name="show_hidden">نمایش</string>
 </resources>

@@ -12,6 +12,11 @@ class SongDispositionStore(context: Context) {
     /** Ids whose file was removed from the device; hidden until a rescan drops them. */
     fun purgedIds(): Set<String> = ids("purged")
     fun purge(id: String) { remove("deleted", id); add("purged", id) }
+    /** «Ocultar»: out of the library, never deleted. [shownIds]: recordings the person chose to see again. */
+    fun hiddenIds(): Set<String> = ids("hidden")
+    fun shownIds(): Set<String> = ids("shown")
+    fun hide(id: String) { remove("shown", id); add("hidden", id) }
+    fun show(id: String, recording: Boolean) { remove("hidden", id); if (recording) add("shown", id) }
 
     private fun values(key: String): MutableList<String> = runCatching {
         JSONArray(database.getString("disposition.$key") ?: "[]").let { array ->

@@ -559,3 +559,9 @@ state_playlist_name_required	Skriv ett namn på spellistan.
 state_video_date_invalid	Använd ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med ett datum som finns.
 state_hex_invalid	Använd formatet #RRGGBB, till exempel #C5A65C.
 state_cover_download_failed	Omslaget kunde inte laddas ned. Kontrollera internet eller välj ett från ditt galleri.
+hide	Dölj
+hidden_done	Dold. Du kan visa den igen under Inställningar › Dolda filer.
+hidden_files	Dolda filer
+hidden_files_hint	Röst- och samtalsinspelningar, och det du har dolt. De finns kvar på enheten.
+hidden_files_empty	Inga dolda filer.
+show_hidden	Visa

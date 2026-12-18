@@ -8,6 +8,7 @@ import android.net.Uri
 import android.os.Build
 import android.provider.MediaStore
 import androidx.core.content.ContextCompat
+import com.zirakusa.stone.core.Recordings
 import com.zirakusa.stone.core.Song
 import kotlinx.coroutines.flow.MutableSharedFlow
 
@@ -55,11 +56,13 @@ class DeviceMediaScanner(private val context: Context) {
     private fun query(collection: Uri, selection: String, video: Boolean, extra: Array<String>): List<Song> {
         val projection = arrayOf(MediaStore.MediaColumns._ID, MediaStore.MediaColumns.TITLE,
             MediaStore.MediaColumns.DISPLAY_NAME, MediaStore.MediaColumns.DURATION, MediaStore.MediaColumns.SIZE,
-            MediaStore.MediaColumns.DATE_MODIFIED, folderColumn()) + extra
+            MediaStore.MediaColumns.DATE_MODIFIED, folderColumn()) + extra + pathColumns(video)
         val songs = mutableListOf<Song>()
         runCatching {
             context.contentResolver.query(collection, projection, selection, null, null)?.use { cursor ->
                 fun text(index: Int) = cursor.getString(index)?.takeUnless { it == "<unknown>" }.orEmpty()
+                fun column(name: String) = cursor.getColumnIndex(name)
+                val genre = column("genre"); val path = column(pathColumn()); val marked = column("is_recording")
                 while (cursor.moveToNext()) {
                     // Solo `.mmpt2`/`.mmpt5`: MP3, M4A, MP4… no entran en la biblioteca (son del convertidor).
                     if (LibraryFormats.kindOf(text(2)) == null) continue
@@ -68,12 +71,22 @@ class DeviceMediaScanner(private val context: Context) {
                     val folder = text(6).let { if (folderColumn() == FOLDER_LEGACY) it.substringBeforeLast('/').substringAfterLast('/') else it }
                     songs += Song(uri.toString(), text(1).ifBlank { name }, text(7), text(8),
                         folder, cursor.getLong(3), cursor.getLong(4), cursor.getLong(5) * 1000L, isVideo = video,
-                        genre = if (cursor.columnCount > 9) text(9) else "")
+                        genre = if (genre >= 0) text(genre) else "",
+                        // Android 12+ marks the recorder's files; older phones: the folder and the name tell.
+                        recording = !video && ((marked >= 0 && cursor.getInt(marked) == 1) ||
+                            Recordings.matches(if (path >= 0) text(path) else folder, text(2))))
                 }
             }
         }
         return songs
     }
+
+    /** Where the file is («Recordings/», «WhatsApp/Media/WhatsApp Voice Notes/202349/») and, for audio on Android 12+, Android's own «is a recording». */
+    private fun pathColumns(video: Boolean): Array<String> = listOfNotNull(pathColumn().takeIf { it != FOLDER_LEGACY || folderColumn() != FOLDER_LEGACY },
+        "is_recording".takeIf { !video && Build.VERSION.SDK_INT >= 31 }).toTypedArray()
+
+    @Suppress("DEPRECATION")
+    private fun pathColumn() = if (Build.VERSION.SDK_INT >= 29) MediaStore.MediaColumns.RELATIVE_PATH else FOLDER_LEGACY
 
     @Suppress("DEPRECATION")
     private fun folderColumn() = if (Build.VERSION.SDK_INT >= 29) MediaStore.MediaColumns.BUCKET_DISPLAY_NAME

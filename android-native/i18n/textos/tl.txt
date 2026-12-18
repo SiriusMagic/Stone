@@ -559,3 +559,9 @@ state_playlist_name_required	Magsulat ng pangalan para sa playlist.
 state_video_date_invalid	Gamitin ang YYYY, YYYY-MM o YYYY-MM-DD na may totoong petsa.
 state_hex_invalid	Gamitin ang format na #RRGGBB, halimbawa #C5A65C.
 state_cover_download_failed	Hindi ma-download ang cover. Tingnan ang internet o pumili ng isa mula sa gallery mo.
+hide	Itago
+hidden_done	Itinago. Maipapakita mo itong muli sa Mga Setting › Mga nakatagong file.
+hidden_files	Mga nakatagong file
+hidden_files_hint	Mga recording ng boses at tawag, at ang mga itinago mo. Nananatili sila sa device.
+hidden_files_empty	Walang nakatagong file.
+show_hidden	Ipakita

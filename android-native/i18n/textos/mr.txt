@@ -559,3 +559,9 @@ state_playlist_name_required	प्लेलिस्टसाठी नाव �
 state_video_date_invalid	अस्तित्वात असलेल्या तारखेसह 2024, 2024-05 किंवा 2024-05-31 वापरा.
 state_hex_invalid	#RRGGBB स्वरूप वापरा, उदा. #C5A65C.
 state_cover_download_failed	मुखपृष्ठ डाउनलोड झाले नाही. इंटरनेट तपासा किंवा तुमच्या गॅलरीतून एक निवडा.
+hide	लपवा
+hidden_done	लपवले. सेटिंग्ज › लपवलेल्या फाइल्स मध्ये पुन्हा दाखवू शकता.
+hidden_files	लपवलेल्या फाइल्स
+hidden_files_hint	व्हॉइस आणि कॉल रेकॉर्डिंग, आणि तुम्ही लपवलेले. त्या डिव्हाइसवरच राहतात.
+hidden_files_empty	लपवलेल्या फाइल्स नाहीत.
+show_hidden	दाखवा

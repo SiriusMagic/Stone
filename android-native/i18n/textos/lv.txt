@@ -572,3 +572,9 @@ state_playlist_name_required	Ieraksti atskaņošanas saraksta nosaukumu.
 state_video_date_invalid	Izmanto GGGG, GGGG-MM vai GGGG-MM-DD ar datumu, kas pastāv.
 state_hex_invalid	Izmanto formātu #RRGGBB, piemēram, #C5A65C.
 state_cover_download_failed	Vāciņu neizdevās lejupielādēt. Pārbaudi internetu vai izvēlies kādu no galerijas.
+hide	Paslēpt
+hidden_done	Paslēpts. Varat to atkal parādīt sadaļā Iestatījumi › Paslēptie faili.
+hidden_files	Paslēptie faili
+hidden_files_hint	Balss un zvanu ieraksti, kā arī tas, ko paslēpāt. Tie paliek ierīcē.
+hidden_files_empty	Nav paslēptu failu.
+show_hidden	Rādīt

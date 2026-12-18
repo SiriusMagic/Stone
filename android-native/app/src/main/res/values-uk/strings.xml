@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Приховати</string>
+    <string name="hidden_done">Приховано. Показати знову можна в Налаштування › Приховані файли.</string>
+    <string name="hidden_files">Приховані файли</string>
+    <string name="hidden_files_hint">Записи голосу та дзвінків, а також те, що ви приховали. Вони залишаються на пристрої.</string>
+    <string name="hidden_files_empty">Немає прихованих файлів.</string>
+    <string name="show_hidden">Показати</string>
 </resources>

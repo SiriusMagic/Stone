@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Paslēpt</string>
+    <string name="hidden_done">Paslēpts. Varat to atkal parādīt sadaļā Iestatījumi › Paslēptie faili.</string>
+    <string name="hidden_files">Paslēptie faili</string>
+    <string name="hidden_files_hint">Balss un zvanu ieraksti, kā arī tas, ko paslēpāt. Tie paliek ierīcē.</string>
+    <string name="hidden_files_empty">Nav paslēptu failu.</string>
+    <string name="show_hidden">Rādīt</string>
 </resources>

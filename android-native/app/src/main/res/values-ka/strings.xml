@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">დამალვა</string>
+    <string name="hidden_done">დაიმალა. ხელახლა ჩვენება შეგიძლიათ პარამეტრები › დამალული ფაილები.</string>
+    <string name="hidden_files">დამალული ფაილები</string>
+    <string name="hidden_files_hint">ხმოვანი და ზარის ჩანაწერები და ის, რაც დამალეთ. ისინი მოწყობილობაზე რჩება.</string>
+    <string name="hidden_files_empty">დამალული ფაილები არ არის.</string>
+    <string name="show_hidden">ჩვენება</string>
 </resources>

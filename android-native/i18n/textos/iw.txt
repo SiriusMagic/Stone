@@ -572,3 +572,9 @@ state_playlist_name_required	כתבו שם לרשימת ההשמעה.
 state_video_date_invalid	השתמשו ב־YYYY, ‏YYYY-MM או YYYY-MM-DD עם תאריך שקיים.
 state_hex_invalid	השתמשו בפורמט ‎#RRGGBB, לדוגמה ‎#C5A65C.
 state_cover_download_failed	לא ניתן היה להוריד את העטיפה. בדקו את האינטרנט או בחרו אחת מהגלריה.
+hide	הסתרה
+hidden_done	הוסתר. אפשר להציג שוב בהגדרות › קבצים מוסתרים.
+hidden_files	קבצים מוסתרים
+hidden_files_hint	הקלטות קול ושיחות, ומה שהסתרת. הם נשארים במכשיר.
+hidden_files_empty	אין קבצים מוסתרים.
+show_hidden	הצגה

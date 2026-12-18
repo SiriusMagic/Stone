@@ -559,3 +559,9 @@ state_playlist_name_required	Pleýlist üçin at ýazyň.
 state_video_date_invalid	Bar bolan sene bilen 2024, 2024-05 ýa-da 2024-05-31 görnüşini ulanyň.
 state_hex_invalid	#RRGGBB formatyny ulanyň, mysal üçin #C5A65C.
 state_cover_download_failed	Örtügi ýükläp bolmady. Interneti barlaň ýa-da galereýaňyzdan birini saýlaň.
+hide	Gizle
+hidden_done	Gizlenildi. Ony Sazlamalar › Gizlin faýllar bölüminde täzeden görkezip bilersiňiz.
+hidden_files	Gizlin faýllar
+hidden_files_hint	Ses we jaň ýazgylary hem-de siziň gizlänleriňiz. Olar enjamda galýar.
+hidden_files_empty	Gizlin faýl ýok.
+show_hidden	Görkez

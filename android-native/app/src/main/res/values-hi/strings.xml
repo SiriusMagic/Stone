@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">छिपाएं</string>
+    <string name="hidden_done">छिपा दिया गया। सेटिंग › छिपी फ़ाइलें में फिर से दिखा सकते हैं।</string>
+    <string name="hidden_files">छिपी फ़ाइलें</string>
+    <string name="hidden_files_hint">वॉइस और कॉल रिकॉर्डिंग, और जो आपने छिपाया। ये डिवाइस पर ही रहती हैं।</string>
+    <string name="hidden_files_empty">कोई छिपी फ़ाइल नहीं।</string>
+    <string name="show_hidden">दिखाएं</string>
 </resources>

@@ -6,6 +6,7 @@ import android.provider.DocumentsContract
 import android.provider.DocumentsContract.Document
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.core.LyricsParser
+import com.zirakusa.stone.core.Recordings
 import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
@@ -63,7 +64,9 @@ class FolderScanner(private val context: Context) {
                         else -> mmpt2.readFile(uri, entry.name, folder, size, modified) ?: Song(uri.toString(), entry.name.substringBeforeLast('.'), "", "", folder,
                             durationMs = 0, size = size, modifiedMs = modified)
                     } ?: return@forEach
-                    var song = read.copy(isVideo = kind == LibraryFormats.Kind.VIDEO)
+                    // The document id usually holds the path («primary:Recordings/…»): recorders' folders are hidden.
+                    var song = read.copy(isVideo = kind == LibraryFormats.Kind.VIDEO,
+                        recording = kind == LibraryFormats.Kind.AUDIO && Recordings.matches("$folder/${entry.id}", entry.name))
                     sidecars[entry.name.substringBeforeLast('.').lowercase()]?.takeIf { !song.isVideo }?.let { lyric ->
                         val lyricUri = DocumentsContract.buildDocumentUriUsingTree(tree, lyric.id)
                         // Una letra ilegible no debe dejar fuera la carpeta entera.

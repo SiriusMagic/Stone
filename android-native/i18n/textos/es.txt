@@ -558,3 +558,9 @@ delete_playlist_message	Se elimina la lista; las canciones se quedan en tu bibli
 sort_added	Orden de agregado
 rename	Cambiar nombre
 playlist_remove_selected	Quitar (%1$d)
+hide	Ocultar
+hidden_done	Oculta. Puedes mostrarla en Ajustes › Archivos ocultos.
+hidden_files	Archivos ocultos
+hidden_files_hint	Grabaciones de voz y llamadas, y lo que ocultaste. Siguen en el dispositivo.
+hidden_files_empty	No hay archivos ocultos.
+show_hidden	Mostrar

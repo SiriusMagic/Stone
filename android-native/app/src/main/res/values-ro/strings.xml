@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Ascunde</string>
+    <string name="hidden_done">Ascuns. Îl poți afișa din nou în Setări › Fișiere ascunse.</string>
+    <string name="hidden_files">Fișiere ascunse</string>
+    <string name="hidden_files_hint">Înregistrări vocale și ale apelurilor, plus ce ai ascuns. Rămân pe dispozitiv.</string>
+    <string name="hidden_files_empty">Nu există fișiere ascunse.</string>
+    <string name="show_hidden">Afișează</string>
 </resources>

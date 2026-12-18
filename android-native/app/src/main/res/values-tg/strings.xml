@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Пинҳон кардан</string>
+    <string name="hidden_done">Пинҳон шуд. Онро дар Танзимот › Файлҳои пинҳон дубора нишон дода метавонед.</string>
+    <string name="hidden_files">Файлҳои пинҳон</string>
+    <string name="hidden_files_hint">Сабтҳои овоз ва зангҳо ва он чи пинҳон кардед. Онҳо дар дастгоҳ мемонанд.</string>
+    <string name="hidden_files_empty">Файли пинҳон нест.</string>
+    <string name="show_hidden">Нишон додан</string>
 </resources>

@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">非表示</string>
+    <string name="hidden_done">非表示にしました。設定 › 非表示のファイル から再表示できます。</string>
+    <string name="hidden_files">非表示のファイル</string>
+    <string name="hidden_files_hint">音声録音と通話録音、および非表示にしたもの。ファイルは端末に残ります。</string>
+    <string name="hidden_files_empty">非表示のファイルはありません。</string>
+    <string name="show_hidden">表示</string>
 </resources>

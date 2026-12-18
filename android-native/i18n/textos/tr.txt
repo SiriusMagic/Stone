@@ -559,3 +559,9 @@ state_playlist_name_required	Çalma listesi için bir ad yazın.
 state_video_date_invalid	Var olan bir tarihle YYYY, YYYY-AA veya YYYY-AA-GG kullanın.
 state_hex_invalid	#RRGGBB biçimini kullanın, örneğin #C5A65C.
 state_cover_download_failed	Kapak indirilemedi. İnterneti kontrol edin veya galerinizden birini seçin.
+hide	Gizle
+hidden_done	Gizlendi. Ayarlar › Gizli dosyalar bölümünden yeniden gösterebilirsiniz.
+hidden_files	Gizli dosyalar
+hidden_files_hint	Ses ve arama kayıtları ile gizledikleriniz. Cihazda kalırlar.
+hidden_files_empty	Gizli dosya yok.
+show_hidden	Göster

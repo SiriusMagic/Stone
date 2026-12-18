@@ -18,6 +18,8 @@ data class Song(
     val genre: String = "",
     /** Language tag as the file has it («eng», «Español»…); empty when there is none. See [Language]. */
     val language: String = "",
+    /** A voice or call recording ([Recordings]): kept out of the library unless the person shows it again. */
+    val recording: Boolean = false,
 ) {
     val id: String get() = "local:$uri"
     val artworkSource: String get() = artworkUri.ifBlank { uri }

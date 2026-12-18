@@ -559,3 +559,9 @@ state_playlist_name_required	Bhala igama lohlu lokudlala.
 state_video_date_invalid	Sebenzisa 2024, 2024-05 noma 2024-05-31 ngosuku olukhona.
 state_hex_invalid	Sebenzisa ifomethi ethi #RRGGBB, isibonelo #C5A65C.
 state_cover_download_failed	Ikhava ayikwazanga ukulandwa. Hlola i-inthanethi noma ukhethe eyodwa kugalari yakho.
+hide	Fihla
+hidden_done	Kufihliwe. Ungakubonisa futhi ku-Izilungiselelo › Amafayela afihliwe.
+hidden_files	Amafayela afihliwe
+hidden_files_hint	Okuqoshiwe kwezwi nokwezingcingo, nalokho okufihlile. Kuhlala kudivayisi.
+hidden_files_empty	Awekho amafayela afihliwe.
+show_hidden	Bonisa

@@ -559,3 +559,9 @@ state_playlist_name_required	ప్లేలిస్ట్‌కు ఒక ప�
 state_video_date_invalid	ఉన్న తేదీతో 2024, 2024-05 లేదా 2024-05-31 ఉపయోగించండి.
 state_hex_invalid	#RRGGBB ఫార్మాట్ ఉపయోగించండి, ఉదా. #C5A65C.
 state_cover_download_failed	కవర్‌ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. ఇంటర్నెట్ చూడండి లేదా మీ గ్యాలరీ నుండి ఒకటి ఎంచుకోండి.
+hide	దాచు
+hidden_done	దాచబడింది. సెట్టింగ్‌లు › దాచిన ఫైల్‌లలో మళ్లీ చూపవచ్చు.
+hidden_files	దాచిన ఫైల్‌లు
+hidden_files_hint	వాయిస్, కాల్ రికార్డింగ్‌లు, మీరు దాచినవి. అవి పరికరంలోనే ఉంటాయి.
+hidden_files_empty	దాచిన ఫైల్‌లు లేవు.
+show_hidden	చూపు

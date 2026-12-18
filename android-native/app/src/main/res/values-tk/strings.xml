@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Gizle</string>
+    <string name="hidden_done">Gizlenildi. Ony Sazlamalar › Gizlin faýllar bölüminde täzeden görkezip bilersiňiz.</string>
+    <string name="hidden_files">Gizlin faýllar</string>
+    <string name="hidden_files_hint">Ses we jaň ýazgylary hem-de siziň gizlänleriňiz. Olar enjamda galýar.</string>
+    <string name="hidden_files_empty">Gizlin faýl ýok.</string>
+    <string name="show_hidden">Görkez</string>
 </resources>

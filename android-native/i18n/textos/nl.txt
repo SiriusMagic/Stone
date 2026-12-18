@@ -559,3 +559,9 @@ state_playlist_name_required	Typ een naam voor de afspeellijst.
 state_video_date_invalid	Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met een datum die bestaat.
 state_hex_invalid	Gebruik het formaat #RRGGBB, bijvoorbeeld #C5A65C.
 state_cover_download_failed	De hoes kon niet worden gedownload. Controleer het internet of kies er een uit je galerij.
+hide	Verbergen
+hidden_done	Verborgen. Je kunt het weer tonen via Instellingen › Verborgen bestanden.
+hidden_files	Verborgen bestanden
+hidden_files_hint	Spraak- en gespreksopnamen, en wat je hebt verborgen. Ze blijven op het apparaat.
+hidden_files_empty	Geen verborgen bestanden.
+show_hidden	Tonen

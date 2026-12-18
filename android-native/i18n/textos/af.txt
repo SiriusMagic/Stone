@@ -559,3 +559,9 @@ state_playlist_name_required	Tik 'n naam vir die snitlys.
 state_video_date_invalid	Gebruik JJJJ, JJJJ-MM of JJJJ-MM-DD met 'n datum wat bestaan.
 state_hex_invalid	Gebruik die formaat #RRGGBB, byvoorbeeld #C5A65C.
 state_cover_download_failed	Kon nie die omslag aflaai nie. Kontroleer die internet of kies een uit jou galery.
+hide	Versteek
+hidden_done	Versteek. Jy kan dit weer wys in Instellings › Versteekte lêers.
+hidden_files	Versteekte lêers
+hidden_files_hint	Stem- en oproepopnames, en wat jy versteek het. Hulle bly op die toestel.
+hidden_files_empty	Geen versteekte lêers nie.
+show_hidden	Wys

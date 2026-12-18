@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">Skrýt</string>
+    <string name="hidden_done">Skryto. Znovu zobrazit to můžete v Nastavení › Skryté soubory.</string>
+    <string name="hidden_files">Skryté soubory</string>
+    <string name="hidden_files_hint">Hlasové nahrávky a záznamy hovorů a vše, co jste skryli. Zůstávají v zařízení.</string>
+    <string name="hidden_files_empty">Žádné skryté soubory.</string>
+    <string name="show_hidden">Zobrazit</string>
 </resources>

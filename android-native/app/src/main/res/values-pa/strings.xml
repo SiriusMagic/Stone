@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">ਲੁਕਾਓ</string>
+    <string name="hidden_done">ਲੁਕਾਇਆ ਗਿਆ। ਸੈਟਿੰਗਾਂ › ਲੁਕੀਆਂ ਫ਼ਾਈਲਾਂ ਵਿੱਚ ਦੁਬਾਰਾ ਦਿਖਾ ਸਕਦੇ ਹੋ।</string>
+    <string name="hidden_files">ਲੁਕੀਆਂ ਫ਼ਾਈਲਾਂ</string>
+    <string name="hidden_files_hint">ਆਵਾਜ਼ ਅਤੇ ਕਾਲ ਰਿਕਾਰਡਿੰਗਾਂ, ਅਤੇ ਜੋ ਤੁਸੀਂ ਲੁਕਾਇਆ। ਇਹ ਡੀਵਾਈਸ \'ਤੇ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ।</string>
+    <string name="hidden_files_empty">ਕੋਈ ਲੁਕੀ ਫ਼ਾਈਲ ਨਹੀਂ।</string>
+    <string name="show_hidden">ਦਿਖਾਓ</string>
 </resources>

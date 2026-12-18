@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">إخفاء</string>
+    <string name="hidden_done">تم الإخفاء. يمكنك إظهاره من الإعدادات › الملفات المخفية.</string>
+    <string name="hidden_files">الملفات المخفية</string>
+    <string name="hidden_files_hint">تسجيلات الصوت والمكالمات وما أخفيته. تبقى على الجهاز.</string>
+    <string name="hidden_files_empty">لا توجد ملفات مخفية.</string>
+    <string name="show_hidden">إظهار</string>
 </resources>

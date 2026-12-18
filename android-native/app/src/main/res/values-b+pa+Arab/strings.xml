@@ -552,4 +552,10 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
+    <string name="hide">لُکاؤ</string>
+    <string name="hidden_done">لُکا دتا۔ تُسیں سیٹنگاں › لُکیاں فائلاں وچ فیر وکھا سکدے او۔</string>
+    <string name="hidden_files">لُکیاں فائلاں</string>
+    <string name="hidden_files_hint">آواز تے کال دیاں ریکارڈنگاں، تے جو تُسیں لُکایا۔ ایہہ ڈیوائس تے رہندیاں نیں۔</string>
+    <string name="hidden_files_empty">کوئی لُکی فائل نہیں۔</string>
+    <string name="show_hidden">وکھاؤ</string>
 </resources>

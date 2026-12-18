@@ -559,3 +559,9 @@ state_playlist_name_required	Skriv et navn til playlisten.
 state_video_date_invalid	Brug ÅÅÅÅ, ÅÅÅÅ-MM eller ÅÅÅÅ-MM-DD med en dato, der findes.
 state_hex_invalid	Brug formatet #RRGGBB, for eksempel #C5A65C.
 state_cover_download_failed	Omslaget kunne ikke hentes. Tjek internettet, eller vælg et fra dit galleri.
+hide	Skjul
+hidden_done	Skjult. Du kan vise den igen under Indstillinger › Skjulte filer.
+hidden_files	Skjulte filer
+hidden_files_hint	Tale- og opkaldsoptagelser og det, du har skjult. De bliver på enheden.
+hidden_files_empty	Ingen skjulte filer.
+show_hidden	Vis
