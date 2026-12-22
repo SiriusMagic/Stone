@@ -59,6 +59,14 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
   de voz y llamadas que Stone oculta solo), `library_hide` (`songIds`; el archivo sigue en el teléfono) y
   `library_show_hidden` (`songIds`; una grabación mostrada así no vuelve a ocultarse sola). Arka: «oculta esta canción»,
   «qué archivos ocultos tengo», «vuelve a mostrar la grabación 001».
+- **1.9.0**: `library_set_scan_filter` (`minSeconds`, `minKb`; 0 apaga; lo oculto sale en `library_hidden_list`),
+  `playlist_reorder` (`playlistId`, `songIds` en el orden nuevo; los que falten quedan detrás, nada se quita),
+  `playlist_from_queue` (`name`: la cola actual, en su orden, como lista nueva), `player_shuffle_all` (toda la
+  música en aleatorio, como el acceso «Mezclar todo» del icono), y la copia local: `backup_summary` (qué llevaría una
+  copia ahora), `backup_export` (abre en el teléfono el diálogo «Guardar como»; nada se sube) y `backup_restore`
+  (crítica: en «Lectura y escritura» se aprueba en el teléfono; luego la persona elige el archivo y Stone pregunta otra
+  vez antes de reemplazar nada). Arka: «oculta los audios de menos de 30 segundos», «pon esta canción primero en
+  Rock», «guarda la cola como lista Viaje», «mezcla todo», «haz una copia de seguridad», «restaura mi copia».
 - **motor (Rust)**: `library_motor_status` (carpeta, calidad y progreso; `phase` puede ser `compressing`; `status` dice working, stalled, paused, failed, problems o empty, con `seen`, `unsupported` y `unreadable` para explicar una pasada vacía),
   `library_motor_convert` (convertir lo que falta en Cine y luego comprimir a la calidad elegida, en segundo plano), `library_motor_load` (cargar en la biblioteca lo ya convertido de la carpeta de destino; devuelve `songs`, `alreadyInLibrary` y `missingFiles`) y `library_motor_pause`. Elegir la carpeta de destino no tiene herramienta: lo hace la
   persona en Ajustes › Carpeta de destino.

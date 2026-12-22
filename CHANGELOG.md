@@ -1,3 +1,31 @@
+# Stone Kotlin 1.9.0
+
+- **Copia de seguridad local:** Ajustes › Copia de seguridad guarda en un archivo que eliges (Android te pregunta dónde)
+  tus listas, favoritas, conteos de reproducción, recientes, letras escritas en Stone, archivos ocultos, ecualizador y
+  ajustes. La música no va dentro y nada se sube a internet. «Restaurar copia» te enseña cuántas listas, favoritas,
+  conteos, letras y ajustes trae y solo reemplaza si dices «Restaurar»; después la pantalla se recarga. Las carpetas
+  elegidas y las imágenes propias no viajan en la copia (son de esta instalación). Arka: «haz una copia de seguridad»,
+  «qué llevaría la copia», «restaura mi copia» (`backup_export`, `backup_summary`, `backup_restore`; restaurar pide
+  aprobación en el teléfono).
+- **Ocultar audios cortos o pequeños:** Ajustes › Escanear tiene «Duración mínima» (15, 30, 60 o 120 s) y «Tamaño
+  mínimo» (100, 300 o 1000 KB). Tonos, sonidos y clips quedan fuera de la biblioteca, en Archivos ocultos, donde
+  «Mostrar» devuelve uno. Los videos no se filtran y el archivo no se toca. Arka: «oculta los audios de menos de 30
+  segundos» (`library_set_scan_filter`).
+- **Ordenar una lista a mano:** en una lista propia, con el orden «Agregado», cada canción tiene un asa para
+  arrastrarla arriba o abajo; el orden se guarda. Arka: «pon esta canción primero en Rock» (`playlist_reorder`).
+- **Guardar la cola como lista:** botón nuevo en la cola; pide un nombre y crea la lista con la cola en su orden.
+  Arka: «guarda la cola como lista Viaje» (`playlist_from_queue`).
+- **Mezclar todo:** mantén pulsado el icono de Stone y elige «Mezclar todo» para oír toda tu música en aleatorio.
+  Arka: «mezcla todo» (`player_shuffle_all`).
+- **Widget 4×1:** una barra de música de una fila (portada, título, anterior, reproducir, siguiente y favorito),
+  además del widget 4×2.
+- **Video, vista previa al buscar:** al arrastrar la barra de tiempo de un video aparece el fotograma de ese punto con
+  su minuto. Sin herramienta MCP: es una ayuda visual del dedo sobre la barra. (El bloqueo de toques ya existía.)
+- **Ecualizador con preajustes propios:** los 15 preajustes (Graves, Voz, Agudos, Pop, Rock, Jazz…) tienen valores
+  nuevos diseñados para el motor de Stone: curvas suaves, sin saltos y sin forzar 31 Hz. Explicados uno por uno en
+  `docs/ECUALIZADOR.md`. Si ya tenías uno elegido, tus barras guardadas no cambian hasta que toques otro preajuste.
+- Misma firma de la familia que 1.8.38: actualiza sin desinstalar.
+
 # Stone Kotlin 1.8.38
 
 - **Grabaciones ocultas:** las grabaciones de voz y de llamadas (carpetas como Recordings, Call, Grabaciones o notas de
