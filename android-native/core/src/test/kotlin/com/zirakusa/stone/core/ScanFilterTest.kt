@@ -14,7 +14,10 @@ class ScanFilterTest {
         assertTrue(filter.tooSmall(song("tone", 5_000, 900_000)))
         assertTrue(filter.tooSmall(song("tiny", 200_000, 50_000)))
         assertFalse(filter.tooSmall(song("song", 200_000, 4_000_000)))
-        assertFalse("exactly the limit stays", filter.tooSmall(song("edge", 30_000, 100_000)))
+        // Duration hides at or below the limit; size only below it.
+        assertTrue("exactly the duration limit hides", filter.tooSmall(song("edge", 30_000, 900_000)))
+        assertFalse("one millisecond longer stays", filter.tooSmall(song("longer", 30_001, 900_000)))
+        assertFalse("exactly the size limit stays", filter.tooSmall(song("size", 200_000, 100_000)))
         assertFalse("unknown duration or size never hides", filter.tooSmall(song("unknown", 0, 0)))
         assertFalse("videos are never filtered", filter.tooSmall(song("clip", 5_000, 10, video = true)))
         assertFalse(ScanFilter.OFF.tooSmall(song("tone", 5_000, 10)))

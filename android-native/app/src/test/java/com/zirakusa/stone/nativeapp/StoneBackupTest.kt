@@ -6,6 +6,7 @@ import com.zirakusa.stone.nativeapp.data.library.user.LibraryUserStore
 import com.zirakusa.stone.nativeapp.data.persistence.StoneBackup
 import com.zirakusa.stone.nativeapp.data.persistence.StoneDatabase
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
+import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -77,5 +78,30 @@ class StoneBackupTest {
         assertEquals(listOf("local:2", "local:3", "local:1"), users.playlists().first { it.id == list.id }.songIds)
         users.reorder(list.id, listOf("local:1"))
         assertEquals(listOf("local:1", "local:2", "local:3"), users.playlists().first { it.id == list.id }.songIds)
+    }
+
+    /**
+     * Song ids are the phone's `content://` addresses: on the same phone they match again; a copy from another phone
+     * restores without errors and the songs this phone does not have are simply not shown or counted.
+     */
+    @Test fun aCopyFromAnotherPhoneSkipsSongsThisPhoneDoesNotHave() {
+        db.clearAll()
+        val users = LibraryUserStore(context)
+        val here = com.zirakusa.stone.core.Song("content://media/external/audio/media/1", "Aquí", "A", "B", "Rock", 200_000, 1, 1)
+        val elsewhere = "local:content://media/external/audio/media/999999"
+        users.createPlaylist("Viaje", listOf(elsewhere, here.id))
+        users.recordPlay(elsewhere); users.recordPlay(here.id)
+        db.putString("favorites", JSONArray(listOf(elsewhere)).toString())
+        val backup = StoneBackup(context)
+        val text = backup.export("1.9.0")
+        db.clearAll()
+
+        backup.restore(backup.parse(text))
+        val playlist = users.playlists().single()
+        assertEquals(listOf(elsewhere, here.id), playlist.songIds)
+        val library = listOf(here).associateBy { it.id }
+        assertEquals("what the screen shows", listOf(here), playlist.songIds.mapNotNull(library::get))
+        assertEquals(mapOf(here.id to 1), users.playCounts(listOf(here)))
+        assertTrue(users.favoriteIds().none { it in library })
     }
 }

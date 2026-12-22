@@ -13,7 +13,7 @@ internal object StoneCollectionActions {
 
     fun all(): List<StoneAction> = listOf(
         StoneAction("library.set_scan_filter", "Hide short or small audio (ringtones, notification sounds, clips) from the " +
-            "library: songs shorter than minSeconds or smaller than minKb. 0 turns a limit off. Hidden songs appear in " +
+            "library: songs lasting minSeconds or less, or smaller than minKb. 0 turns a limit off. Hidden songs appear in " +
             "library_hidden_list and library_show_hidden brings one back. Videos are never filtered. Omitted values stay.",
             ActionRisk.REVERSIBLE, listOf(
                 ActionParam("minSeconds", "integer", "Minimum duration in seconds, 0-${ScanFilter.MAX_SECONDS} (screen offers ${ScanFilter.durationChoicesSeconds})."),
@@ -24,7 +24,7 @@ internal object StoneCollectionActions {
             if (seconds !in 0..ScanFilter.MAX_SECONDS) throw ActionException("minSeconds must be between 0 and ${ScanFilter.MAX_SECONDS}", "INVALID_PARAM")
             if (kb !in 0..ScanFilter.MAX_KB) throw ActionException("minKb must be between 0 and ${ScanFilter.MAX_KB}", "INVALID_PARAM")
             host().setScanFilter(seconds, kb)
-            ok("Hiding songs under $seconds s or $kb KB (0 = off)").put("minSeconds", seconds).put("minKb", kb)
+            ok("Hiding songs of $seconds s or less, or under $kb KB (0 = off)").put("minSeconds", seconds).put("minKb", kb)
         },
         StoneAction("playlist.reorder", "Put a playlist's songs in a manual order (like dragging them in the list). Songs " +
             "left out of songIds keep their order after the ones given; nothing is removed.", ActionRisk.REVERSIBLE, listOf(
