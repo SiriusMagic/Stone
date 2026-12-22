@@ -127,6 +127,14 @@ una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de ped
   HTTP 429 respeta `Retry-After`; si sigue, devuelve `RATE_LIMITED` con `retryAfterSeconds`. Un lote
   directo se detiene ahí y devuelve `remainingSongIds`; un trabajo espera (cada vez más) y sigue solo.
 
+## Guardados seguros (1.9.1)
+
+Toda escritura dentro de un archivo de la persona (etiquetas, letra, portada, deshacer) pasa por una copia de
+seguridad comprobada y una escritura verificada. Si se rechaza o se devuelve el archivo, la herramienta falla con
+`NOT_ENOUGH_SPACE` (no hay sitio para la copia; nada cambió), `SAVE_PENDING` (un guardado anterior de ese archivo se
+cortó y aún no se pudo terminar; abrir Stone lo termina) o `FILE_RESTORED` (falló a mitad y el archivo volvió a como
+estaba). `metadata_history` y `metadata_undo` solo ven cambios que se escribieron bien.
+
 ## Códigos de error
 
 `structuredContent.error.code` (y `[CODE]` al inicio del texto): `UNKNOWN_TOOL`, `INVALID_PARAM`,

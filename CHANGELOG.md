@@ -1,3 +1,34 @@
+# Stone Kotlin 1.9.1
+
+Solo arreglos.
+
+- **Guardar etiquetas ya no puede dejar una canción rota:** antes, cambiar título, artista, portada o letra de un
+  `.mmpt2` reescribía el archivo encima; si se cortaba a medias (sin espacio, Stone cerrado por Android, permiso
+  retirado) la canción quedaba dañada y sin copia. Ahora cada guardado (editor de etiquetas, letra dentro del archivo,
+  portada, ediciones de Arka sueltas o por lotes y sus «deshacer») hace primero una copia de seguridad del archivo en
+  el almacenamiento privado de Stone, comprobada, anota que el guardado está pendiente, escribe, vuelve a leer el
+  archivo para comprobarlo y solo entonces borra la copia. Si algo falla, el archivo vuelve a como estaba al momento.
+  Si no hay espacio para la copia, no se toca nada y Stone lo dice.
+- **Si Stone se cierra en mitad de un guardado,** lo primero que arranca después (la pantalla, el reproductor o la
+  conexión con Arka) devuelve el archivo a como estaba, sin preguntar. Si Android quitó el permiso de escritura, el
+  archivo se queda como está hasta abrir Stone, que pide el permiso de nuevo («Más tarde» lo vuelve a preguntar la
+  próxima vez); mientras tanto ese archivo no se puede editar. Las copias temporales que quedaran en la caché se
+  borran una vez al arrancar.
+- **Arka:** si un guardado se rechaza (`NOT_ENOUGH_SPACE`, `SAVE_PENDING`) o se tuvo que devolver el archivo
+  (`FILE_RESTORED`), `metadata_update`, `metadata_set_lyrics`, sus versiones por lotes y `metadata_undo` responden
+  con ese error y nunca como hecho; el historial para deshacer solo anota un cambio después de escribirlo bien. Sin
+  herramienta MCP nueva: es la misma escritura de siempre hecha de forma segura, y lo que hay que saber llega en los
+  errores de las herramientas que ya existen.
+- **Copia de seguridad:** «Guardar copia» arma la copia entera en memoria y comprueba que se lee completa antes de
+  escribir nada en el archivo elegido.
+- **`playlist_list`** cuenta solo las canciones que están en este teléfono (una copia restaurada de otro teléfono puede
+  nombrar canciones que aquí no existen).
+- La política de privacidad (es/en) menciona la copia temporal de seguridad y la copia que guardas tú.
+- Misma firma de la familia que 1.9.0: actualiza sin desinstalar.
+- **No probado en un teléfono real:** un guardado cortado de verdad (Stone cerrado a la fuerza o teléfono sin espacio
+  a mitad de escritura), la recuperación al volver a abrir y el diálogo que pide de nuevo el permiso. Solo hay pruebas
+  unitarias y Robolectric (con fallos simulados en cada paso de la escritura) y lint.
+
 # Stone Kotlin 1.9.0
 
 - **Copia de seguridad local:** Ajustes › Copia de seguridad guarda en un archivo que eliges (Android te pregunta dónde)
