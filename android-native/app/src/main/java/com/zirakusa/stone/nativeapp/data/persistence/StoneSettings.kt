@@ -4,6 +4,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StoneThemeSpec
 import android.content.Context
 import org.json.JSONArray
 import com.zirakusa.stone.core.LandscapeLayoutMode
+import com.zirakusa.stone.core.ScanFilter
 
 data class StoneSettings(
     val theme: String = "dark",
@@ -32,7 +33,12 @@ data class StoneSettings(
     /** One global policy for every Stone screen and player window. */
     val immersiveEnabled: Boolean = true,
     val shakeToReport: Boolean = true,
-)
+    /** Ajustes › Escanear: songs shorter than this (seconds) or smaller than [scanMinKb] are hidden; 0 = off. */
+    val scanMinSeconds: Int = 0,
+    val scanMinKb: Int = 0,
+) {
+    val scanFilter: ScanFilter get() = ScanFilter(scanMinSeconds * 1000L, scanMinKb * 1000L)
+}
 
 class StoneSettingsStore(context: Context) {
     private val appContext = context.applicationContext ?: context
@@ -64,7 +70,13 @@ class StoneSettingsStore(context: Context) {
             .takeIf { it in setOf("grid", "list", "compact") } ?: "grid",
         immersiveEnabled = db.setting("immersiveMode", legacyImmersiveDefault(db)).toBoolean(),
         shakeToReport = db.setting("shakeToReport", "true").toBoolean(),
+        scanMinSeconds = db.setting("scanMinSeconds", "0").toIntOrNull()?.coerceIn(0, ScanFilter.MAX_SECONDS) ?: 0,
+        scanMinKb = db.setting("scanMinKb", "0").toIntOrNull()?.coerceIn(0, ScanFilter.MAX_KB) ?: 0,
     )
+    fun setScanFilter(seconds: Int, kb: Int) {
+        db.setSetting("scanMinSeconds", seconds.coerceIn(0, ScanFilter.MAX_SECONDS).toString())
+        db.setSetting("scanMinKb", kb.coerceIn(0, ScanFilter.MAX_KB).toString())
+    }
     fun setTheme(value: String) = db.setSetting("theme", value.takeIf { it in StoneThemeSpec.keys } ?: "dark")
     fun setLandscapeLayoutMode(value: LandscapeLayoutMode) = db.setSetting("landscapeLayoutMode", value.key)
     /** Saved, and on Android 13+ also told to the system so its «Idioma de la app» screen shows the same. */

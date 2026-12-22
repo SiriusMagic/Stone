@@ -14,6 +14,7 @@ import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.PlaylistAdd
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -49,7 +50,8 @@ private val QueueBrown = Color(0xFF5A3436)
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable fun QueueSheet(state: PlaybackState, playback: PlaybackViewModel, tint: Color = QueueBrown,
-    onClose: () -> Unit) {
+    onSaveAsPlaylist: ((String, List<String>) -> Unit)? = null, onClose: () -> Unit) {
+    var saveDialog by remember { mutableStateOf(false) }
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
     var clearDialog by remember { mutableStateOf(false) }
@@ -73,6 +75,9 @@ private val QueueBrown = Color(0xFF5A3436)
                     fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
                 IconButton(onClick = { if (state.index >= 0) scope.launch { listState.animateScrollToItem(state.index) } }) {
                     Icon(Icons.Default.MyLocation, stringResource(R.string.go_to_current_song))
+                }
+                if (onSaveAsPlaylist != null && state.queue.isNotEmpty()) IconButton(onClick = { saveDialog = true }) {
+                    Icon(Icons.AutoMirrored.Filled.PlaylistAdd, stringResource(R.string.queue_save_playlist))
                 }
                 IconButton(onClick = { clearDialog = true }) {
                     Icon(Icons.Default.Delete, stringResource(R.string.clear_queue))
@@ -187,6 +192,9 @@ private val QueueBrown = Color(0xFF5A3436)
                     playback.setRepeat(StonePlayer.REPEAT_MODE_ALL); playback.setShuffle(true)
                 }) { Icon(Icons.Default.Shuffle, stringResource(R.string.play_mode_shuffle)) }
             }
+            if (saveDialog && onSaveAsPlaylist != null) SaveQueueDialog({ saveDialog = false }) { name ->
+                onSaveAsPlaylist(name, state.queue.map { it.id }); saveDialog = false
+            }
             if (clearDialog) AlertDialog(
                 onDismissRequest = { clearDialog = false },
                 title = { ImmersiveWindowEffect(); Text(stringResource(R.string.clear_queue_title)) },
@@ -204,6 +212,19 @@ private val QueueBrown = Color(0xFF5A3436)
         }
         }
     }
+}
+
+/** «Guardar la cola como lista»: the name, then a new playlist with the queue in its current order. */
+@Composable private fun SaveQueueDialog(close: () -> Unit, save: (String) -> Unit) {
+    var name by remember { mutableStateOf("") }
+    AlertDialog(onDismissRequest = close,
+        title = { ImmersiveWindowEffect(); Text(stringResource(R.string.queue_save_playlist)) },
+        text = {
+            OutlinedTextField(name, { name = it.take(200) }, singleLine = true,
+                label = { Text(stringResource(R.string.playlist_name)) })
+        },
+        confirmButton = { TextButton(enabled = name.isNotBlank(), onClick = { save(name.trim()) }) { Text(stringResource(R.string.save)) } },
+        dismissButton = { TextButton(onClick = close) { Text(stringResource(R.string.cancel)) } })
 }
 
 /** The library's small "LETRAS" badge, in front of the subtitle of songs that have lyrics. */

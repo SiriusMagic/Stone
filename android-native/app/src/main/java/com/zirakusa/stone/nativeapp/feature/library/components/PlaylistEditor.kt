@@ -54,6 +54,8 @@ class PlaylistActions(
     val add: (String, List<Song>) -> Unit = { _, _ -> },
     val rename: (String, String) -> Unit = { _, _ -> },
     val delete: (String) -> Unit = {},
+    /** Manual order: the playlist's song ids in their new order. */
+    val reorder: (String, List<String>) -> Unit = { _, _ -> },
 )
 
 /** A full-screen page over the library (back closes it). */

@@ -93,6 +93,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
     val playerSheets = rememberPlayerSheetsState()
     val state by library.state.collectAsStateWithLifecycle()
     val player by playback.state.collectAsStateWithLifecycle()
+    com.zirakusa.stone.nativeapp.feature.settings.BackupHost(playback)
     AutomationBridge(playback, library, state, player, theme, language,
         onTheme = { theme = it; settingsStore.setTheme(it) },
         onLanguage = { language = it; settingsStore.setLanguage(it); (context as? Activity)?.recreate() },
@@ -266,7 +267,8 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                     audioOnlyId = song.id
                     playback.play(song.copy(isVideo = false), state.songs)
                     playerOpen = true
-                }, onHide = library::hide, sheets = playerSheets, videoScale = videoScale,
+                }, onHide = library::hide, onSaveQueue = { name, ids -> library.newPlaylistWith(name, ids) },
+                sheets = playerSheets, videoScale = videoScale,
                 videoControls = videoControls,
                 onVideoScaleChange = {
                     videoScale = it
@@ -276,7 +278,8 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             LibraryScreen(state, player.ready, { picker.launch(null) },
                 playSong, Modifier.weight(1f), player.currentId,
                 remember(library) { com.zirakusa.stone.nativeapp.feature.library.components.PlaylistActions(
-                    library::newPlaylist, library::addSongsToPlaylist, library::renamePlaylist, library::deletePlaylist) },
+                    library::newPlaylist, library::addSongsToPlaylist, library::renamePlaylist, library::deletePlaylist,
+                    library::reorderPlaylist) },
                 library::removeFromPlaylist, library::restoreDeleted,
                 onDeletePermanently = library::deletePermanently,
                 onMarkPurged = library::markPurged,
@@ -345,6 +348,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                             ({ playerOpen = true }) else null,
                         state.playlists, library::createPlaylist, library::addToPlaylist, library::delete,
                         onHide = library::hide,
+                        onSaveQueue = { name, ids -> library.newPlaylistWith(name, ids) },
                         onMetadataChanged = { library.refresh() },
                         optionsAsSidePanel = landscape && !layout.fullPlayer,
                         videoTab = videoTab,

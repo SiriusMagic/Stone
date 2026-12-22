@@ -34,6 +34,9 @@ import com.zirakusa.stone.nativeapp.playback.control.HardwareAcceleration
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackState
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
+import com.zirakusa.stone.nativeapp.data.persistence.StoneBackup
+import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
+import com.zirakusa.stone.nativeapp.feature.settings.BackupRequests
 
 /**
  * Registers the running UI as the automation host (so agents use the same view models as
@@ -120,6 +123,16 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
             override val hiddenSongs get() = currentLibrary.hiddenSongs
             override fun hide(song: Song) { playback.remove(song.id); library.hide(song) }
             override fun showHidden(song: Song) = library.show(song)
+            override val scanFilter get() = StoneSettingsStore(context).read().let { it.scanMinSeconds to it.scanMinKb }
+            override fun setScanFilter(seconds: Int, kb: Int) {
+                StoneSettingsStore(context).setScanFilter(seconds, kb)
+                com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.reloadRequests.tryEmit(Unit)
+            }
+            override fun createPlaylistWith(name: String, songIds: List<String>) = library.newPlaylistWith(name, songIds)
+            override fun reorderPlaylist(playlistId: String, songIds: List<String>) = library.reorderPlaylist(playlistId, songIds)
+            override fun openBackupDialog(restore: Boolean) = BackupRequests.ask(
+                if (restore) BackupRequests.Kind.Restore else BackupRequests.Kind.Export)
+            override fun backupSummary() = StoneBackup(context).current().summary.json()
             override fun setOrientation(key: String): Boolean {
                 val target = activity ?: return false
                 target.requestedOrientation = when (key) {

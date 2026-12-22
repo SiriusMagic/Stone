@@ -73,4 +73,17 @@ interface AutomationHost {
     val hiddenSongs: List<Song> get() = emptyList()
     fun hide(song: Song) {}
     fun showHidden(song: Song) {}
+
+    // Added in 1.9.0.
+    /** Ajustes › Escanear › «Ocultar audios cortos o pequeños»: minimum seconds and KB (0 = off). */
+    val scanFilter: Pair<Int, Int> get() = 0 to 0
+    fun setScanFilter(seconds: Int, kb: Int) {}
+    /** A new playlist with [songIds] in that order; returns its id. */
+    fun createPlaylistWith(name: String, songIds: List<String>): String? = null
+    /** Manual order of a playlist; ids it leaves out keep their place after the ones given. */
+    fun reorderPlaylist(playlistId: String, songIds: List<String>) {}
+    /** Opens Android's «save as» (export) or «open» (restore) dialog for a local copy. False with no screen. */
+    fun openBackupDialog(restore: Boolean): Boolean = false
+    /** What a copy made now would hold (counts), or null when unknown. */
+    fun backupSummary(): org.json.JSONObject? = null
 }

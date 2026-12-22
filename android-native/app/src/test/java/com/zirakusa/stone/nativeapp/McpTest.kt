@@ -48,14 +48,20 @@ class McpTest {
     private var hidden = listOf<Song>()
     private var played: String? = null
     private var volume = -1
+    private var scan = 0 to 0
+    private var created: Pair<String, List<String>>? = null
+    private var reordered: List<String>? = null
+    private var backupDialog: Boolean? = null
+    private var queue = listOf<com.zirakusa.stone.nativeapp.playback.control.QueueEntry>()
+    private var myPlaylists = listOf(StonePlaylist("custom-1", "Mix", listOf("content://fixture/1.mp3", "content://fixture/2.mp3").map { "local:$it" }))
 
     @Before fun start() {
         HubIpc.load(RuntimeEnvironment.getApplication()); HubIpc.enable(false)
         StoneAutomation.host = object : AutomationHost {
-            override val playback = PlaybackState(ready = true, title = "After Dark", artist = "Mr.Kitty", playing = false,
-                currentId = songs[0].id)
+            override val playback get() = PlaybackState(ready = true, title = "After Dark", artist = "Mr.Kitty", playing = false,
+                currentId = songs[0].id, queue = queue)
             override val songs get() = this@McpTest.songs
-            override val playlists = emptyList<StonePlaylist>()
+            override val playlists get() = myPlaylists
             override val theme = "dark"
             override val language = "es"
             override fun progress() = 1000L to 258_000L
@@ -80,6 +86,12 @@ class McpTest {
             override val hiddenSongs get() = hidden
             override fun hide(song: Song) { hidden = hidden + song }
             override fun showHidden(song: Song) { hidden = hidden - song }
+            override val scanFilter get() = scan
+            override fun setScanFilter(seconds: Int, kb: Int) { scan = seconds to kb }
+            override fun createPlaylistWith(name: String, songIds: List<String>): String { created = name to songIds; return "custom-9" }
+            override fun reorderPlaylist(playlistId: String, songIds: List<String>) { reordered = songIds }
+            override fun openBackupDialog(restore: Boolean): Boolean { backupDialog = restore; return true }
+            override fun backupSummary() = JSONObject().put("playlists", 1)
         }
     }
 
@@ -251,5 +263,40 @@ class McpTest {
         assertTrue(tool("appearance_set_look", JSONObject().put("accentHex", "azul")).getBoolean("isError"))
         tool("appearance_reset_look")
         assertEquals("gold", StoneLook.accent.key)
+    }
+
+    /** 1.9.0: short/small filter, manual order, queue as playlist, «mezclar todo» and the local copy. */
+    @Test fun scanFilterPlaylistOrderQueueShuffleAndBackup() {
+        assertFalse(tool("library_set_scan_filter", JSONObject().put("minSeconds", 30)).getBoolean("isError"))
+        assertEquals(30 to 0, scan)
+        tool("library_set_scan_filter", JSONObject().put("minKb", 100))
+        assertEquals("omitted values stay", 30 to 100, scan)
+        assertEquals("INVALID_PARAM", code(tool("library_set_scan_filter", JSONObject().put("minSeconds", 9999))))
+
+        val ids = songs.map { it.id }
+        assertFalse(tool("playlist_reorder", JSONObject().put("playlistId", "custom-1").put("songIds", ids[1])).getBoolean("isError"))
+        assertEquals(listOf(ids[1]), reordered)
+        assertEquals("NOT_FOUND", code(tool("playlist_reorder", JSONObject().put("playlistId", "custom-1").put("songIds", "local:other"))))
+        assertEquals("NOT_FOUND", code(tool("playlist_reorder", JSONObject().put("playlistId", "nope").put("songIds", ids[0]))))
+
+        assertEquals("EMPTY_QUEUE", code(tool("playlist_from_queue", JSONObject().put("name", "Cola"))))
+        queue = ids.map { com.zirakusa.stone.nativeapp.playback.control.QueueEntry(it, "t", "a") }
+        val saved = tool("playlist_from_queue", JSONObject().put("name", "Cola")).getJSONObject("structuredContent")
+        assertEquals("custom-9", saved.getString("playlistId"))
+        assertEquals("Cola" to ids, created)
+
+        played = null
+        assertFalse(tool("player_shuffle_all").getBoolean("isError"))
+        assertTrue(played in songs.map { it.title })
+
+        assertEquals(1, tool("backup_summary").getJSONObject("structuredContent").getInt("playlists"))
+        assertFalse(tool("backup_export").getBoolean("isError"))
+        assertEquals(false, backupDialog)
+        // Restoring is critical: in Arka's mode the phone asks first (then Stone asks again before replacing anything).
+        assertEquals(ActionRisk.CRITICAL, StoneAutomation.find("backup_restore")!!.risk)
+        assertTrue(AccessMode.WRITE.needsApproval(StoneAutomation.find("backup_restore")!!.risk))
+        val full = AuthContext("f", "Total", AccessMode.FULL, emptySet())
+        assertFalse(tool("backup_restore", caller = full).getBoolean("isError"))
+        assertEquals(true, backupDialog)
     }
 }

@@ -82,7 +82,8 @@ import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
                 onAddSongs = { pickerFor = collection }, onRename = { actions.rename(collection, it) },
                 onDelete = { actions.delete(collection); select(null) }, onRemove = { onRemove(collection, it) },
                 order = order, onOrder = { order = it }, managing = managing, picked = picked,
-                onManaging = { managing = it }, onPicked = { picked = it })
+                onManaging = { managing = it }, onPicked = { picked = it },
+                onReorder = { actions.reorder(collection, it) })
         } else {
             item {
                 Row(verticalAlignment = Alignment.CenterVertically) {

@@ -25,8 +25,9 @@ import kotlinx.coroutines.withContext
  * Home-screen player (4×2): cover, title, artist and previous / play-pause / next / favourite, on a
  * dark glass card tinted by the cover, with the chosen mascot in the corner. Buttons act on the
  * running playback service; with nothing loaded only play shows, and it opens Stone.
+ * [StoneWidgetStripProvider] is the same player as a 4×1 strip; both are drawn here.
  */
-class StoneWidgetProvider : AppWidgetProvider() {
+open class StoneWidgetProvider : AppWidgetProvider() {
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) = refresh(context)
 
     override fun onReceive(context: Context, intent: Intent) {
@@ -57,8 +58,11 @@ class StoneWidgetProvider : AppWidgetProvider() {
         fun refresh(context: Context) {
             val app = context.applicationContext
             val manager = AppWidgetManager.getInstance(app)
-            val ids = runCatching { manager.getAppWidgetIds(component(app)) }.getOrNull()
-            if (ids == null || ids.isEmpty()) return
+            val placed = listOf(component(app) to R.layout.widget_player,
+                ComponentName(app, StoneWidgetStripProvider::class.java) to R.layout.widget_strip)
+                .mapNotNull { (who, layout) -> runCatching { manager.getAppWidgetIds(who) }.getOrNull()
+                    ?.takeIf { it.isNotEmpty() }?.let { it to layout } }
+            if (placed.isEmpty()) return
             val player = StonePlaybackService.currentPlayer()
             val item = player?.currentMediaItem
             scope.launch {
@@ -77,7 +81,7 @@ class StoneWidgetProvider : AppWidgetProvider() {
                 val accent = WidgetLook.accent(store?.look("accent", "gold") ?: "gold", store?.look("customAccent", "").orEmpty())
                 val mascot = runCatching { LauncherIcon.enabled(app) }.getOrDefault(LauncherIcon.PENGUIN)
                 val favorite = current?.mediaId?.let { PlaybackDataStore(app).isFavorite(it) } == true
-                val views = RemoteViews(app.packageName, R.layout.widget_player).apply {
+                placed.forEach { (ids, layout) -> val views = RemoteViews(app.packageName, layout).apply {
                     // Dark glass card, tinted by the cover; 1 dp border from the layout.
                     setInt(R.id.widget_bg, "setColorFilter", WidgetLook.card(tone))
                     setInt(R.id.widget_bg, "setImageAlpha", WidgetLook.CARD_ALPHA)
@@ -106,7 +110,7 @@ class StoneWidgetProvider : AppWidgetProvider() {
                     setOnClickPendingIntent(R.id.widget_cover, openIntent(app))
                     setOnClickPendingIntent(R.id.widget_title, openIntent(app))
                 }
-                runCatching { manager.updateAppWidget(ids, views) }
+                runCatching { manager.updateAppWidget(ids, views) } }
             }
         }
 

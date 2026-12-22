@@ -17,7 +17,13 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.zIndex
+import com.zirakusa.stone.core.PlaylistMoves
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -60,7 +66,7 @@ internal fun LazyListScope.playlistDetail(id: String, name: String, tracks: List
     canPlay: Boolean, compact: Boolean, onBack: () -> Unit, onPlay: (Song, List<Song>) -> Unit, onPickCover: () -> Unit,
     onAddSongs: () -> Unit, onRename: (String) -> Unit, onDelete: () -> Unit, onRemove: (Song) -> Unit,
     order: PlaylistOrder, onOrder: (PlaylistOrder) -> Unit, managing: Boolean, picked: Set<String>,
-    onManaging: (Boolean) -> Unit, onPicked: (Set<String>) -> Unit) {
+    onManaging: (Boolean) -> Unit, onPicked: (Set<String>) -> Unit, onReorder: (List<String>) -> Unit = {}) {
     val shown = order.apply(tracks)
     item(key = "top") { DetailBar(onBack, order, onOrder, onAddSongs, { onManaging(true); onPicked(emptySet()) }, onDelete) }
     item(key = "cover") {
@@ -99,11 +105,37 @@ internal fun LazyListScope.playlistDetail(id: String, name: String, tracks: List
             }) { Text(stringResource(R.string.playlist_remove_selected, picked.size)) }
         }
     }
+    // «Orden de agregado» is the playlist's own order: there each row has a handle to drag it up or down.
+    val draggable = order == PlaylistOrder.Added && !managing && shown.size > 1
     items(shown, key = { it.id }) { song ->
-        Box(Modifier.fillMaxWidth()) {
-            LibrarySongRow(song, song.id == currentId, canPlay, compact = compact, checked = if (managing) song.id in picked else null) {
-                if (managing) onPicked(if (song.id in picked) picked - song.id else picked + song.id) else onPlay(song, shown)
+        val latest by rememberUpdatedState(shown)
+        var dragging by remember { mutableStateOf(false) }
+        var offset by remember { mutableFloatStateOf(0f) }
+        var rowHeight by remember { mutableIntStateOf(0) }
+        Row(Modifier.fillMaxWidth().onSizeChanged { rowHeight = it.height }.zIndex(if (dragging) 1f else 0f)
+            .graphicsLayer { if (dragging) { translationY = offset; shadowElevation = 8.dp.toPx() } },
+            verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.weight(1f)) {
+                LibrarySongRow(song, song.id == currentId, canPlay, compact = compact, checked = if (managing) song.id in picked else null) {
+                    if (managing) onPicked(if (song.id in picked) picked - song.id else picked + song.id) else onPlay(song, shown)
+                }
             }
+            if (draggable) Icon(Icons.Default.DragHandle, stringResource(R.string.hold_to_reorder),
+                Modifier.size(40.dp).pointerInput(song.id) {
+                    fun step(by: Int) {
+                        val ids = latest.map { it.id }
+                        val from = ids.indexOf(song.id)
+                        if (from + by in ids.indices) onReorder(PlaylistMoves.move(ids, from, from + by))
+                    }
+                    detectDragGestures(onDragStart = { dragging = true; offset = 0f },
+                        onDragEnd = { dragging = false; offset = 0f }, onDragCancel = { dragging = false; offset = 0f }) { change, amount ->
+                        change.consume()
+                        offset += amount.y
+                        val stepPx = rowHeight.coerceAtLeast(1).toFloat()
+                        while (offset >= stepPx && latest.lastOrNull()?.id != song.id) { step(1); offset -= stepPx }
+                        while (offset <= -stepPx && latest.firstOrNull()?.id != song.id) { step(-1); offset += stepPx }
+                    }
+                }, tint = StonePalette.Muted)
         }
     }
     if (!managing) item(key = "add") {

@@ -25,12 +25,15 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
     onMetadataChanged: () -> Unit, onEditComplete: () -> Unit = {},
     extraActions: List<PlayerOptionExtra> = emptyList(),
     videoScale: VideoScale? = null, onVideoScaleChange: (VideoScale) -> Unit = {},
-    onHide: (Song) -> Unit = {}) {
+    onHide: (Song) -> Unit = {}, onSaveQueue: ((String, List<String>) -> Unit)? = null) {
     val context = LocalContext.current
     val hiddenDone = stringResource(R.string.hidden_done)
     val targetSong = sheets.actionSong ?: sheets.optionsSong ?: song
     val tint = rememberSongTint(song)
-    if (sheets.queueVisible) QueueSheet(state, playback, tint) { sheets.queueVisible = false }
+    val queueSaved = stringResource(R.string.queue_saved)
+    if (sheets.queueVisible) QueueSheet(state, playback, tint, onSaveQueue?.let { save -> { name: String, ids: List<String> ->
+        save(name, ids); Toast.makeText(context, queueSaved, Toast.LENGTH_SHORT).show()
+    } }) { sheets.queueVisible = false }
     if (sheets.lyricsVisible && song != null) LyricsSheet(song, state, playback, progress) { sheets.lyricsVisible = false }
     val window = androidx.compose.ui.platform.LocalWindowInfo.current.containerSize
     val videoMenu = targetSong?.isVideo == true && targetSong.id != AudioOnlySelection.id

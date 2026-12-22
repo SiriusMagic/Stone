@@ -26,6 +26,9 @@ object DeviceMediaAccess {
 
     /** Emitted after the permission or the setting changes, so the library rescans at once. */
     val rescanRequests = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+
+    /** Emitted when what the library hides changed (the short/small filter, a restored copy): redraw from the index. */
+    val reloadRequests = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
 }
 
 /**

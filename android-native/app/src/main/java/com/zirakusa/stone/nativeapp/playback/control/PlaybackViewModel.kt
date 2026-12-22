@@ -429,6 +429,15 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
         }
     }
 
+    /** After a local copy was restored: speed and equalizer come back from storage. */
+    fun reloadSaved() {
+        speed = data.float("speed", 1f)
+        com.zirakusa.stone.nativeapp.playback.motor.MotorEffects.speed(speed)
+        equalizerEnabled = data.boolean("equalizer-enabled", false)
+        equalizerByGenre = data.boolean("equalizer-by-genre", false)
+        restoreOwnEqualizer(); configureEqualizer(equalizerEnabled); publish()
+    }
+
     private fun restoreOwnEqualizer() {
         equalizerValues = IntArray(10) { data.int("equalizer-$it", 0) }
         equalizerPreset = data.string("equalizer-preset", "Personalizado")

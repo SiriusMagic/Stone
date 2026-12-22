@@ -82,6 +82,16 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    /** Lo guardado y los datos de la persona (listas, favoritas, conteos) otra vez: tras el filtro o una copia restaurada. */
+    private suspend fun reloadAll() {
+        if (released) return
+        val cached = repository.cached()
+        val user = readUserSnapshot(cached.songs)
+        mutable.update { it.copy(songs = cached.songs, deletedSongs = cached.deletedSongs, hiddenSongs = cached.hiddenSongs,
+            playlists = user.playlists, favoriteIds = user.favorites, recentIds = user.recent, playCounts = user.counts,
+            playlistCovers = user.playlistCovers) }
+    }
+
     /** Vuelve a pintar lo guardado (rápido: no recorre carpetas). */
     private suspend fun showSaved() {
         val saved = repository.cached()
@@ -101,6 +111,9 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         runCatching { com.zirakusa.stone.nativeapp.data.library.notifications.NotificationScheduler.schedule(getApplication()) }
         viewModelScope.launch { loadJob.join(); indexLyrics() }
         refreshMotor()
+        viewModelScope.launch {
+            com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.reloadRequests.collect { reloadAll() }
+        }
         viewModelScope.launch {
             com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess.rescanRequests.collect {
                 mutable.update { it.copy(hasFolder = repository.hasSource) }
@@ -205,6 +218,14 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
     /** Creates a playlist and returns its id (null when the name is blank). */
     fun newPlaylist(name: String): String? = name.takeIf { it.isNotBlank() }?.let { userStore.createPlaylist(it).id }
         ?.also { mutable.update { state -> state.copy(playlists = userStore.playlists()) } }
+    /** «Guardar la cola como lista»: a new playlist with [songIds] in order; returns its id. */
+    fun newPlaylistWith(name: String, songIds: List<String>): String? = name.takeIf { it.isNotBlank() }
+        ?.let { userStore.createPlaylist(it, songIds).id }
+        ?.also { mutable.update { state -> state.copy(playlists = userStore.playlists()) } }
+    fun movePlaylistSong(playlistId: String, from: Int, to: Int) { userStore.move(playlistId, from, to)
+        mutable.update { it.copy(playlists = userStore.playlists()) } }
+    fun reorderPlaylist(playlistId: String, songIds: List<String>) { userStore.reorder(playlistId, songIds)
+        mutable.update { it.copy(playlists = userStore.playlists()) } }
     fun addSongsToPlaylist(playlistId: String, songs: List<Song>) { songs.forEach { userStore.add(playlistId, it.id) }
         mutable.update { it.copy(playlists = userStore.playlists()) } }
     fun addToPlaylist(playlistId: String, song: Song) { userStore.add(playlistId, song.id)

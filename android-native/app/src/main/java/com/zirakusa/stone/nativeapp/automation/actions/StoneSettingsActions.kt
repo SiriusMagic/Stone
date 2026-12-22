@@ -112,6 +112,7 @@ internal object StoneSettingsActions {
                 .put("sleepFinishTrack", s.sleepFinishTrack).put("sleepFadeOut", s.sleepFadeOut)
                 .put("videoScale", s.videoScale).put("videoLibraryLayout", s.videoLibraryLayout)
                 .put("immersive", s.immersiveEnabled).put("landscapeLayout", s.landscapeLayoutMode.key)
+                .put("scanMinSeconds", s.scanMinSeconds).put("scanMinKb", s.scanMinKb)
         },
         StoneAction("settings.set_transitions", "Gapless playback and crossfade between songs. Omitted values stay.",
             ActionRisk.REVERSIBLE, listOf(

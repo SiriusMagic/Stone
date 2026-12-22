@@ -23,6 +23,7 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
     videoTab: Boolean = false, videoPreviewSong: Song? = null,
     videoControls: VideoControlSettings = VideoControlSettings.defaults(),
     onSelectVideo: (Song) -> Unit = {}, onAudioOnly: (Song) -> Unit = {}, onHide: (Song) -> Unit = {},
+    onSaveQueue: ((String, List<String>) -> Unit)? = null,
     videoScale: VideoScale = VideoScale.AUTO,
     onVideoScaleChange: (VideoScale) -> Unit = {}) {
     val progress = if ((showPanel && state.queue.isNotEmpty()) || sheets.visible)
@@ -74,5 +75,5 @@ import com.zirakusa.stone.nativeapp.feature.player.video.VideoScale
             { sheets.queueVisible = true }, onOpen
         ))
     PlayerSheetsHost(sheets, state, song, playback, progress, playlists, onCreatePlaylist,
-        onAddToPlaylist, onDelete, onMetadataChanged, extraActions = optionExtras, onHide = onHide)
+        onAddToPlaylist, onDelete, onMetadataChanged, extraActions = optionExtras, onHide = onHide, onSaveQueue = onSaveQueue)
 }

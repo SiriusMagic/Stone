@@ -129,7 +129,7 @@ class LibraryRepository(context: Context) {
     fun delete(song: Song) = disposition.delete(song.id)
     fun restoreDeleted(song: Song) = disposition.restoreDeleted(song.id)
     fun hide(song: Song) = disposition.hide(song.id)
-    fun show(song: Song) = disposition.show(song.id, song.recording)
+    fun show(song: Song) = disposition.show(song.id, Hidden.automatic(song, settings.read().scanFilter))
 
     /** Deletes the file from the device. Blocking I/O: call from a background dispatcher. */
     fun deletePermanently(song: Song): Boolean {
@@ -146,7 +146,8 @@ class LibraryRepository(context: Context) {
     private fun entries(songs: List<Song>): CachedLibrary {
         val purged = disposition.purgedIds()
         val present = songs.filterNot { it.id in purged }.map(videoMetadata::applyToSong)
-        val split = Hidden.split(present, disposition.deletedIds(), disposition.hiddenIds(), disposition.shownIds())
+        val split = Hidden.split(present, disposition.deletedIds(), disposition.hiddenIds(), disposition.shownIds(),
+            settings.read().scanFilter)
         return CachedLibrary(split.visible, split.deleted, hiddenSongs = split.hidden)
     }
 

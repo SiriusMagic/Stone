@@ -48,6 +48,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
             store?.setBoolean("scanOnceOnLaunch", enabled)
         }
     }
+    ScanFilterSettings(store)
     if (deviceScan) {
         Text(stringResource(if (granted) R.string.device_scan_granted else R.string.device_scan_missing),
             color = if (granted) Color(0xFF4CD27A) else StonePalette.Yellow, modifier = Modifier.padding(top = 12.dp))

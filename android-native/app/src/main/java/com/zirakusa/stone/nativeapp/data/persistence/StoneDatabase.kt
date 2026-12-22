@@ -52,6 +52,14 @@ class StoneDatabase private constructor(context: Context) :
         null, null, "data_key").use { cursor ->
         buildList { while (cursor.moveToNext()) add(cursor.getString(0)) }
     }
+    /** One transaction: [remove] goes, then [put] is written (a restored copy is all or nothing). */
+    @Synchronized fun replace(remove: Collection<String>, put: Map<String, String>) {
+        val db = writableDatabase
+        db.transaction {
+            remove.forEach { delete("data_key_value", "data_key=?", arrayOf(it)) }
+            put.forEach { (key, value) -> putDirect(this, key, value) }
+        }
+    }
     @Synchronized fun clearAll() { writableDatabase.delete("data_key_value", null, null) }
     @Synchronized fun setting(key: String, fallback: String): String = getString("setting.$key") ?: fallback
     @Synchronized fun setSetting(key: String, value: String) = putString("setting.$key", value)

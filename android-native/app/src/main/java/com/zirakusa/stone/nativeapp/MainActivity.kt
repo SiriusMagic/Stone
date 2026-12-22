@@ -67,6 +67,8 @@ class MainActivity : ComponentActivity() {
             includeSystemEffects = true)
         if (!com.zirakusa.stone.nativeapp.data.library.notifications.NewMusicOffer.handle(this, intent))
             com.zirakusa.stone.nativeapp.playback.ExternalOpen.handle(this, intent)
+        com.zirakusa.stone.nativeapp.playback.ShuffleShortcut.publish(this)
+        com.zirakusa.stone.nativeapp.playback.ShuffleShortcut.reportIfUsed(this, intent)
         setContent {
             val cascade = remember { com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeState() }
             CompositionLocalProvider(
@@ -82,6 +84,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onNewIntent(intent: android.content.Intent) {
         super.onNewIntent(intent)
+        com.zirakusa.stone.nativeapp.playback.ShuffleShortcut.reportIfUsed(this, intent)
         if (!com.zirakusa.stone.nativeapp.data.library.notifications.NewMusicOffer.handle(this, intent))
             com.zirakusa.stone.nativeapp.playback.ExternalOpen.handle(this, intent)
     }

@@ -1,0 +1,85 @@
+package com.zirakusa.stone.nativeapp.data.persistence
+
+import android.content.Context
+import com.zirakusa.stone.core.BackupRules
+import com.zirakusa.stone.core.BackupRules.Part
+import org.json.JSONArray
+import org.json.JSONObject
+
+/**
+ * Local copy of the person's data (Ajustes › Copia de seguridad): settings, playlists, favourites, play counts, lyrics
+ * typed in Stone, hidden files and the equalizer, as one JSON file the person saves where they want (SAF). Restoring
+ * replaces only the parts the copy carries and only after the person said yes. What goes in: [BackupRules].
+ */
+class StoneBackup(context: Context) {
+    private val db = StoneDatabase.get(context)
+
+    /** How many of each thing a copy holds, for the question before restoring. */
+    data class Summary(val playlists: Int, val favorites: Int, val plays: Int, val settings: Int, val lyrics: Int,
+        val hidden: Int) {
+        fun json(): JSONObject = JSONObject().put("playlists", playlists).put("favorites", favorites).put("playCounts", plays)
+            .put("settings", settings).put("lyrics", lyrics).put("hidden", hidden)
+    }
+
+    class Copy(val entries: Map<String, String>, val createdAt: Long) {
+        val parts: Set<Part> get() = entries.keys.mapNotNullTo(mutableSetOf(), BackupRules::part)
+        val summary: Summary get() = summarize(entries)
+    }
+
+    class InvalidBackup(message: String) : Exception(message)
+
+    /** What a copy made now would hold. */
+    fun current(): Copy = Copy(buildMap {
+        db.forEachValueStartingWith("") { key, value -> if (BackupRules.include(key, value)) put(key, value) }
+    }, System.currentTimeMillis())
+
+    fun export(appVersion: String): String {
+        val copy = current()
+        return JSONObject().put("format", BackupRules.FORMAT).put("version", BackupRules.VERSION).put("app", appVersion)
+            .put("createdAt", copy.createdAt)
+            .put("entries", JSONObject().apply { copy.entries.toSortedMap().forEach { (k, v) -> put(k, v) } })
+            .toString(1)
+    }
+
+    /** Reads a copy; any key outside [BackupRules] is ignored, so a crafted file cannot write elsewhere. */
+    fun parse(text: String): Copy {
+        if (text.length > MAX_CHARS) throw InvalidBackup("too large")
+        val root = runCatching { JSONObject(text) }.getOrElse { throw InvalidBackup("not JSON") }
+        if (root.optString("format") != BackupRules.FORMAT) throw InvalidBackup("not a Stone copy")
+        if (root.optInt("version", 0) !in 1..BackupRules.VERSION) throw InvalidBackup("made by a newer Stone")
+        val raw = root.optJSONObject("entries") ?: throw InvalidBackup("empty")
+        val entries = buildMap {
+            raw.keys().forEach { key ->
+                val value = raw.opt(key) as? String ?: return@forEach
+                if (BackupRules.include(key, value)) put(key, value)
+            }
+        }
+        if (entries.isEmpty()) throw InvalidBackup("empty")
+        return Copy(entries, root.optLong("createdAt", 0L))
+    }
+
+    /** Replaces the parts [copy] carries (and only those), in one transaction. */
+    fun restore(copy: Copy) {
+        val parts = copy.parts
+        val remove = mutableListOf<String>()
+        db.forEachValueStartingWith("") { key, value ->
+            if (BackupRules.part(key) in parts && BackupRules.include(key, value)) remove += key
+        }
+        db.replace(remove, copy.entries)
+    }
+
+    companion object {
+        const val MAX_CHARS = 20_000_000
+
+        fun summarize(entries: Map<String, String>): Summary {
+            fun arrayLength(key: String) = entries[key]?.let { runCatching { JSONArray(it).length() }.getOrNull() } ?: 0
+            return Summary(
+                playlists = arrayLength("library.playlists"),
+                favorites = arrayLength("favorites"),
+                plays = entries.keys.count { it.startsWith("library.count:") },
+                settings = entries.keys.count { BackupRules.part(it) == Part.SETTINGS },
+                lyrics = entries["lyrics"]?.let { runCatching { JSONObject(it).length() }.getOrNull() } ?: 0,
+                hidden = arrayLength("disposition.hidden"))
+        }
+    }
+}
