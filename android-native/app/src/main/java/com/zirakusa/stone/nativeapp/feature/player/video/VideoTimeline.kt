@@ -29,18 +29,56 @@ import com.zirakusa.stone.nativeapp.feature.player.PlayerProgress
 
 @Composable internal fun VideoTimeline(song: Song, progress: Pair<Long, Long>, playback: PlaybackViewModel) {
     var framesVisible by remember(song.id, progress.second) { mutableStateOf(false) }
-    Column(Modifier.fillMaxWidth()) {
-        if (framesVisible) {
-            VideoFrameStrip(song, progress, playback, Modifier.fillMaxWidth().padding(bottom = 4.dp))
-        }
-        PlayerProgress(progress, playback, onVerticalDrag = { dragAmount ->
-            when {
-                dragAmount < -8f -> framesVisible = true
-                dragAmount > 8f -> framesVisible = false
+    var scrubMs by remember(song.id) { mutableStateOf<Long?>(null) }
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val width = maxWidth
+        Column(Modifier.fillMaxWidth()) {
+            if (framesVisible) {
+                VideoFrameStrip(song, progress, playback, Modifier.fillMaxWidth().padding(bottom = 4.dp))
             }
-        })
+            PlayerProgress(progress, playback, onVerticalDrag = { dragAmount ->
+                when {
+                    dragAmount < -8f -> framesVisible = true
+                    dragAmount > 8f -> framesVisible = false
+                }
+            }, onScrub = { scrubMs = it })
+        }
+        val at = scrubMs
+        if (at != null && progress.second > 0) {
+            val fraction = (at.toFloat() / progress.second).coerceIn(0f, 1f)
+            val x = ((width - SeekPreviewWidth) * fraction).coerceAtLeast(0.dp)
+            SeekPreview(song, at, Modifier.offset(x = x, y = -SeekPreviewHeight - 28.dp))
+        }
     }
 }
+
+private val SeekPreviewWidth = 144.dp
+private val SeekPreviewHeight = 81.dp
+
+/**
+ * The frame under the thumb while the seek bar is dragged. Frames are taken every [SEEK_PREVIEW_STEP_MS], so a slow
+ * drag decodes a handful of small pictures (the same bounded loader as the strip), never one per pixel.
+ */
+@Composable private fun SeekPreview(song: Song, positionMs: Long, modifier: Modifier) {
+    val context = LocalContext.current
+    val bucket = positionMs / SEEK_PREVIEW_STEP_MS * SEEK_PREVIEW_STEP_MS
+    var frame by remember(song.id) { mutableStateOf<android.graphics.Bitmap?>(null) }
+    LaunchedEffect(song.id, bucket) {
+        kotlinx.coroutines.delay(60)
+        ArtworkLoader.loadVideoFrameAt(context.applicationContext, song.uri, song.modifiedMs, bucket, maxDimension = 240)
+            .bitmap?.let { frame = it }
+    }
+    Column(modifier.width(SeekPreviewWidth), horizontalAlignment = Alignment.CenterHorizontally) {
+        Box(Modifier.size(SeekPreviewWidth, SeekPreviewHeight).clip(RoundedCornerShape(8.dp))
+            .background(Color(0xCC17171B)).border(1.dp, StonePalette.Yellow.copy(alpha = .8f), RoundedCornerShape(8.dp))) {
+            frame?.let { Image(it.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+        }
+        Text(com.zirakusa.stone.nativeapp.feature.player.duration(positionMs), color = Color.White,
+            modifier = Modifier.padding(top = 2.dp).background(Color(0x99000000), RoundedCornerShape(6.dp)).padding(horizontal = 6.dp))
+    }
+}
+
+private const val SEEK_PREVIEW_STEP_MS = 2_000L
 
 internal fun coverBackgroundColor(bitmap: android.graphics.Bitmap): Color {
     var red = 0L; var green = 0L; var blue = 0L; var count = 0L

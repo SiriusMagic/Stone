@@ -61,7 +61,9 @@ import kotlinx.coroutines.isActive
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable fun PlayerProgress(progress: Pair<Long, Long>, playback: PlaybackViewModel,
-    onVerticalDrag: ((Float) -> Unit)? = null) {
+    onVerticalDrag: ((Float) -> Unit)? = null,
+    /** Where the thumb is while it is dragged (ms), then null: the video timeline shows a frame there. */
+    onScrub: ((Long?) -> Unit)? = null) {
     var dragging by remember { mutableStateOf<Float?>(null) }
     val label = stringResource(R.string.seek)
     val verticalGesture = if (onVerticalDrag == null) Modifier else Modifier.pointerInput(onVerticalDrag) {
@@ -78,11 +80,12 @@ import kotlinx.coroutines.isActive
     val colors = SliderDefaults.colors(thumbColor = StonePalette.Yellow, activeTrackColor = StonePalette.Yellow,
         inactiveTrackColor = Color.White.copy(alpha = .18f), disabledInactiveTrackColor = Color.White.copy(alpha = .1f))
     Slider(value = dragging ?: progress.first.toFloat().coerceAtMost(progress.second.toFloat()),
-        onValueChange = { dragging = it }, valueRange = 0f..progress.second.toFloat().coerceAtLeast(1f),
+        onValueChange = { dragging = it; onScrub?.invoke(it.toLong()) }, valueRange = 0f..progress.second.toFloat().coerceAtLeast(1f),
         enabled = progress.second > 0,
         onValueChangeFinished = {
             dragging?.let { playback.seek(it.toLong()) }
             dragging = null
+            onScrub?.invoke(null)
         }, modifier = verticalGesture.heightIn(min = 48.dp).semantics { contentDescription = label },
         colors = colors, interactionSource = interaction,
         thumb = {
