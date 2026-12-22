@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.automation.actions
 
+import com.zirakusa.stone.core.EqualizerPresets
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.playback.StonePlaybackService
 import org.json.JSONArray
@@ -15,23 +16,8 @@ internal object StoneMediaActions {
         ?: throw ActionException("No song with id '$id'. Use library_search to get valid ids.")
 
     val bandLabels = listOf("31Hz", "63Hz", "125Hz", "250Hz", "500Hz", "1kHz", "2kHz", "4kHz", "8kHz", "16kHz")
-    /** Preset key -> name shown in Stone's equalizer and its ten band values (-10..10). */
-    val presets = linkedMapOf(
-        "normal" to ("Normal" to List(10) { 0 }),
-        "bass" to ("Aumento de graves" to listOf(5, 5, 3, 1, 0, 0, 0, 0, 0, 0)),
-        "voice" to ("Aumento de voz" to listOf(0, 0, 0, 0, 1, 4, 3, 4, 0, 0)),
-        "treble" to ("Aumento de agudos" to listOf(0, 0, 0, 0, 0, 1, 2, 2, 3, 5)),
-        "pop" to ("Pop" to listOf(-1, -1, 0, 1, 1, 2, 2, 1, 0, -1)),
-        "hiphop" to ("HipHop" to listOf(5, 5, 3, 0, -2, -2, 2, 3, 4, 4)),
-        "rock" to ("Rock" to listOf(5, 3, 2, 0, 0, 1, 0, 2, 2, 4)),
-        "electronic" to ("Electrónica" to listOf(4, 7, 6, -1, -2, 0, 5, 8, 3, 5)),
-        "metal" to ("Heavy metal" to listOf(2, 4, 3, 1, 2, 3, 3, 2, 2, 0)),
-        "rnb" to ("R&B" to listOf(5, 5, 4, 0, -2, -1, 2, 2, 2, 3)),
-        "folk" to ("Folk" to listOf(0, 2, 3, 0, 0, 0, 6, 3, 2, -1)),
-        "dance" to ("Baile" to listOf(5, 5, 4, 2, 1, 3, 4, 3, 2, 0)),
-        "jazz" to ("Jazz" to listOf(3, 3, 2, 0, -1, -1, 0, 2, 3, 4)),
-        "classical" to ("Clásico" to listOf(0, 1, -2, 0, -1, 0, 2, -2, -2, 3)),
-        "latin" to ("Latín" to listOf(1, 3, 2, 0, 0, -1, 0, -1, 0, 3)))
+    /** Preset key -> name shown in Stone's equalizer and its ten band values (-10..10): [EqualizerPresets]. */
+    val presets = linkedMapOf(*EqualizerPresets.all.map { it.key to (it.name to it.values) }.toTypedArray())
     private val sortKeys = listOf("title", "artist", "album", "duration", "size", "mostplayed", "lyrics", "language")
     private val repeatModes = listOf("off", "one", "all")
 

@@ -1,5 +1,7 @@
 package com.zirakusa.stone.nativeapp.playback.audio
 
+import com.zirakusa.stone.core.EqualizerPresets
+
 /**
  * Equalizer by genre: maps the genre tag of a file ("Electronic", "Hard Rock", "Reggaetón"…)
  * to one of Stone's presets. Pure so it can be tested; names match the equalizer's preset cards.
@@ -7,17 +9,18 @@ package com.zirakusa.stone.nativeapp.playback.audio
 object GenreEqualizer {
     data class Preset(val name: String, val values: List<Int>)
 
-    private val electronic = Preset("Electrónica", listOf(4, 7, 6, -1, -2, 0, 5, 8, 3, 5))
-    private val metal = Preset("Heavy metal", listOf(2, 4, 3, 1, 2, 3, 3, 2, 2, 0))
-    private val rock = Preset("Rock", listOf(5, 3, 2, 0, 0, 1, 0, 2, 2, 4))
-    private val hiphop = Preset("HipHop", listOf(5, 5, 3, 0, -2, -2, 2, 3, 4, 4))
-    private val rnb = Preset("R&B", listOf(5, 5, 4, 0, -2, -1, 2, 2, 2, 3))
-    private val jazz = Preset("Jazz", listOf(3, 3, 2, 0, -1, -1, 0, 2, 3, 4))
-    private val classical = Preset("Clásico", listOf(0, 1, -2, 0, -1, 0, 2, -2, -2, 3))
-    private val folk = Preset("Folk", listOf(0, 2, 3, 0, 0, 0, 6, 3, 2, -1))
-    private val latin = Preset("Latín", listOf(1, 3, 2, 0, 0, -1, 0, -1, 0, 3))
-    private val pop = Preset("Pop", listOf(-1, -1, 0, 1, 1, 2, 2, 1, 0, -1))
-    private val dance = Preset("Baile", listOf(5, 5, 4, 2, 1, 3, 4, 3, 2, 0))
+    private fun preset(key: String) = EqualizerPresets.byKey(key)!!.let { Preset(it.name, it.values) }
+    private val electronic = preset("electronic")
+    private val metal = preset("metal")
+    private val rock = preset("rock")
+    private val hiphop = preset("hiphop")
+    private val rnb = preset("rnb")
+    private val jazz = preset("jazz")
+    private val classical = preset("classical")
+    private val folk = preset("folk")
+    private val latin = preset("latin")
+    private val pop = preset("pop")
+    private val dance = preset("dance")
 
     /** First matching rule wins, so "Dance Pop" is dance and "Pop Rock" is rock. */
     private val rules = listOf(
