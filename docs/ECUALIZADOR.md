@@ -1,8 +1,8 @@
 # Preajustes del ecualizador de Stone (desde 1.9.0)
 
-Valores propios de Stone, diseñados para su ecualizador de 10 bandas del motor (`motor/src/dsp.rs`): bandas en 31, 62,
+Valores propios de Stone, diseñados para su ecualizador de 10 bandas del motor (`android-native/motor/src/dsp.rs`): bandas en 31, 62,
 125, 250 y 500 Hz y 1, 2, 4, 8 y 16 kHz; cada paso de la pantalla vale 1,2 dB (±10 = ±12 dB); filtros de pico de
-aproximadamente una octava. Los valores viven en un solo sitio, `core/.../EqualizerPresets.kt`, y los usan la pantalla,
+aproximadamente una octava. Los valores viven en un solo sitio, `android-native/core/src/main/kotlin/com/zirakusa/stone/core/EqualizerPresets.kt`, y los usan la pantalla,
 «Según el género» y la herramienta `equalizer_set_preset`. Sustituyen por completo a los de versiones anteriores.
 
 Reglas (las comprueba `EqualizerPresetsTest`):

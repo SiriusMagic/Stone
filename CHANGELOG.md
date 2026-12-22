@@ -1,16 +1,18 @@
 # Stone Kotlin 1.9.0
 
 - **Copia de seguridad local:** Ajustes › Copia de seguridad guarda en un archivo que eliges (Android te pregunta dónde)
-  tus listas, favoritas, conteos de reproducción, recientes, letras escritas en Stone, archivos ocultos, ecualizador y
-  ajustes. La música no va dentro y nada se sube a internet. «Restaurar copia» te enseña cuántas listas, favoritas,
-  conteos, letras y ajustes trae y solo reemplaza si dices «Restaurar»; después la pantalla se recarga. Las carpetas
-  elegidas y las imágenes propias no viajan en la copia (son de esta instalación). Arka: «haz una copia de seguridad»,
-  «qué llevaría la copia», «restaura mi copia» (`backup_export`, `backup_summary`, `backup_restore`; restaurar pide
-  aprobación en el teléfono).
+  tus listas, favoritas, conteos de reproducción, recientes, letras escritas en Stone, archivos ocultos, el
+  ecualizador y preferencias de reproducción, y los ajustes. La música no va dentro y nada se sube a internet.
+  «Restaurar copia» te enseña cuántas listas, favoritas, conteos, letras y ajustes trae y solo reemplaza si dices
+  «Restaurar»; después la pantalla se recarga. Las carpetas elegidas y las imágenes propias no viajan en la copia (son
+  de esta instalación). Las canciones se guardan con su dirección en el teléfono (`content://`): en el mismo teléfono
+  vuelven a encontrarse; en otro teléfono, las que no estén se saltan (no se muestran ni cuentan) sin dar error. Arka:
+  «haz una copia de seguridad», «qué llevaría la copia», «restaura mi copia» (`backup_export`, `backup_summary`,
+  `backup_restore`; restaurar pide aprobación en el teléfono).
 - **Ocultar audios cortos o pequeños:** Ajustes › Escanear tiene «Duración mínima» (15, 30, 60 o 120 s) y «Tamaño
-  mínimo» (100, 300 o 1000 KB). Tonos, sonidos y clips quedan fuera de la biblioteca, en Archivos ocultos, donde
-  «Mostrar» devuelve uno. Los videos no se filtran y el archivo no se toca. Arka: «oculta los audios de menos de 30
-  segundos» (`library_set_scan_filter`).
+  mínimo» (100, 300 o 1000 KB). Se ocultan los audios que duran eso o menos, o que pesan menos de ese tamaño: tonos,
+  sonidos y clips quedan fuera de la biblioteca, en Archivos ocultos, donde «Mostrar» devuelve uno. Los videos no se
+  filtran y el archivo no se toca. Arka: «oculta los audios de 30 segundos o menos» (`library_set_scan_filter`).
 - **Ordenar una lista a mano:** en una lista propia, con el orden «Agregado», cada canción tiene un asa para
   arrastrarla arriba o abajo; el orden se guarda. Arka: «pon esta canción primero en Rock» (`playlist_reorder`).
 - **Guardar la cola como lista:** botón nuevo en la cola; pide un nombre y crea la lista con la cola en su orden.
@@ -18,13 +20,25 @@
 - **Mezclar todo:** mantén pulsado el icono de Stone y elige «Mezclar todo» para oír toda tu música en aleatorio.
   Arka: «mezcla todo» (`player_shuffle_all`).
 - **Widget 4×1:** una barra de música de una fila (portada, título, anterior, reproducir, siguiente y favorito),
-  además del widget 4×2.
+  además del widget 4×2. Sin herramienta MCP: es una vista del escritorio que pone la persona, y sus botones ya tienen
+  herramientas (`player_play`, `player_pause`, `player_next`, `player_previous`, `player_set_favorite`).
+- **Video, escala 16:9 y 4:3:** «Cambiar encuadre» suma 16:9 y 4:3 a Automático, Original, Llenar y Estirar: la imagen
+  entera con la forma elegida, para videos guardados con la forma equivocada. Arka: «pon el video en 4:3»
+  (`video_set_scale` con `16:9` o `4:3`).
 - **Video, vista previa al buscar:** al arrastrar la barra de tiempo de un video aparece el fotograma de ese punto con
   su minuto. Sin herramienta MCP: es una ayuda visual del dedo sobre la barra. (El bloqueo de toques ya existía.)
+- **Letras desde un archivo:** en el editor de letras, «Importar archivo .lrc o .txt» abre el selector de Android; la
+  letra (sincronizada o no; UTF-8, UTF-16 o Latin-1) se abre en el editor para revisarla y guardarla en la canción como
+  cualquier otra. Sin herramienta MCP nueva: elegir un archivo del teléfono lo hace la persona en el selector, y Arka
+  ya puede poner una letra LRC con `metadata_set_lyrics`.
 - **Ecualizador con preajustes propios:** los 15 preajustes (Graves, Voz, Agudos, Pop, Rock, Jazz…) tienen valores
   nuevos diseñados para el motor de Stone: curvas suaves, sin saltos y sin forzar 31 Hz. Explicados uno por uno en
-  `docs/ECUALIZADOR.md`. Si ya tenías uno elegido, tus barras guardadas no cambian hasta que toques otro preajuste.
+  `docs/ECUALIZADOR.md`. Si ya tenías uno elegido, tus barras guardadas no cambian hasta que toques otro preajuste;
+  con «Según el género» encendido, cada canción sigue recibiendo el preajuste de su género (ya con los valores nuevos).
 - Misma firma de la familia que 1.8.38: actualiza sin desinstalar.
+- **No probado en un teléfono real:** el widget 4×1, la vista previa al buscar en video, la escala 16:9/4:3, arrastrar
+  canciones en una lista, los diálogos de guardar y abrir (copia y letras), el filtro de audios cortos en una
+  biblioteca real y cómo suenan los preajustes nuevos. Solo hay pruebas unitarias, Robolectric y lint.
 
 # Stone Kotlin 1.8.38
 

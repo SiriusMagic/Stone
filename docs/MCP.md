@@ -44,7 +44,7 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
   `queue_clear`, `set_shuffle`, `set_repeat`, `set_favorite`, `sleep_timer`, `sleep_timer_extend`.
 - **equalizer**: `get`, `set_enabled`, `set_band` (una barra: banda 0-9, valor -10..10),
   `set_bands` (las diez), `set_preset`.
-- **video**: `get`, `set_scale`, `set_brightness`, `set_orientation`.
+- **video**: `get`, `set_scale` (auto, fit, zoom, fill, 16:9, 4:3), `set_brightness`, `set_orientation`.
 - **library**: `search`, `stats`, `rescan`, `get_sort`, `sort` (también por `language`), `browse`, `favorites`, `lyrics`.
 - **playlist**: `list`, `create`, `add_songs`, `songs`, `remove_songs`, `play` (con `shuffle=true` es el botón «Aleatorio»).
 - **metadata**: `get` (canciones y vídeos, con letra), `update` (título, artista, álbum, género, idioma de la canción, portada desde
@@ -65,7 +65,11 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
   música en aleatorio, como el acceso «Mezclar todo» del icono), y la copia local: `backup_summary` (qué llevaría una
   copia ahora), `backup_export` (abre en el teléfono el diálogo «Guardar como»; nada se sube) y `backup_restore`
   (crítica: en «Lectura y escritura» se aprueba en el teléfono; luego la persona elige el archivo y Stone pregunta otra
-  vez antes de reemplazar nada). Arka: «oculta los audios de menos de 30 segundos», «pon esta canción primero en
+  vez antes de reemplazar nada; las canciones de otro teléfono que no estén se saltan). Sin herramienta: el widget
+  4×1 (vista del escritorio que pone la persona; sus botones ya son `player_*` y `player_set_favorite`), la vista
+  previa al arrastrar la barra de un video (ayuda visual del dedo) e importar un `.lrc`/`.txt` (lo elige la persona
+  en el selector de Android; Arka pone letras con `metadata_set_lyrics`). `video_set_scale` acepta también `16:9` y
+  `4:3`. Arka: «oculta los audios de menos de 30 segundos», «pon esta canción primero en
   Rock», «guarda la cola como lista Viaje», «mezcla todo», «haz una copia de seguridad», «restaura mi copia».
 - **motor (Rust)**: `library_motor_status` (carpeta, calidad y progreso; `phase` puede ser `compressing`; `status` dice working, stalled, paused, failed, problems o empty, con `seen`, `unsupported` y `unreadable` para explicar una pasada vacía),
   `library_motor_convert` (convertir lo que falta en Cine y luego comprimir a la calidad elegida, en segundo plano), `library_motor_load` (cargar en la biblioteca lo ya convertido de la carpeta de destino; devuelve `songs`, `alreadyInLibrary` y `missingFiles`) y `library_motor_pause`. Elegir la carpeta de destino no tiene herramienta: lo hace la

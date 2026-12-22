@@ -4,7 +4,7 @@ Generado por `tools/update_map.py`. Lee este mapa, abre solo el archivo que nece
 si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/
-- `MainActivity.kt` (136) Volume keys drive Stone's own overlay;
+- `MainActivity.kt` (138) Volume keys drive Stone's own overlay;
 
 ## app/automation/actions
 - `AutomationHost.kt` (90) What the running app offers to automation.
@@ -104,7 +104,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CrashLog.kt` (43) Keeps the last crash on the phone ("Stone se detuvo"), so it can be read and sent from Ajustes › Diagnóstico.
 - `LookImages.kt` (42) Private copies of images chosen in Personalizado (background, avatar, shortcut icon).
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
-- `StoneBackup.kt` (86) Local copy of the person's data (Ajustes › Copia de seguridad):
+- `StoneBackup.kt` (90) Local copy of the person's data (Ajustes › Copia de seguridad):
 - `StoneDatabase.kt` (99) Versioned source of truth for user-created Stone data.
 - `StoneLanguages.kt` (83) Languages with a complete translation in res/values-xx (Spanish, res/values, is the default), named in their own language and in the order of Android'
 - `StoneSettings.kt` (151) Last custom duration chosen in the sleep timer (minutes).
@@ -182,7 +182,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricsClock.kt` (90) The song's lyrics:
 - `LyricsFileSync.kt` (45) Copies saved lyrics into the song file itself (MP3 USLT, FLAC LYRICS, M4A ©lyr), so they travel with the file when it is shared or opened in another p
 - `LyricsSearchBrowser.kt` (128) Search engines offered as chips;
-- `LyricsSheet.kt` (228)
+- `LyricsSheet.kt` (248)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
 - `PlayerLyricChip.kt` (86) Compact lyric window under the player controls:
 
@@ -203,15 +203,15 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/player/video
 - `LandscapeVideoChrome.kt` (162) Which right-hand panel is open over the landscape video.
-- `LandscapeVideoPreviewPanel.kt` (297) Video-specific preview used by the horizontal library layout.
+- `LandscapeVideoPreviewPanel.kt` (299) Video-specific preview used by the horizontal library layout.
 - `PortraitVideoChrome.kt` (119) Portrait video controls:
-- `StoneVideoView.kt` (102) Donde el motor pinta el video:
+- `StoneVideoView.kt` (109) Donde el motor pinta el video:
 - `VideoControlPreferences.kt` (77) Secondary actions that can be shown below a video preview or player.
 - `VideoControlRow.kt` (98) Renders the user-configurable secondary video actions in their saved order.
 - `VideoGestures.kt` (221) Handles vertical brightness/volume adjustments and horizontal track changes.
-- `VideoOptionsSheet.kt` (172) Video ⋮ menu.
+- `VideoOptionsSheet.kt` (174) Video ⋮ menu.
 - `VideoPlayers.kt` (82) Controls stay visible;
-- `VideoPreferences.kt` (64) How the video is fitted inside its available bounds.
+- `VideoPreferences.kt` (79) How the video is fitted inside its available bounds.
 - `VideoSidePanels.kt` (146) ⋮ menu of the landscape video:
 - `VideoTimeline.kt` (178) The frame under the thumb while the seek bar is dragged.
 
@@ -252,7 +252,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
-- `ShuffleShortcut.kt` (36) «Mezclar todo» in the launcher's long-press menu on Stone's icon:
+- `ShuffleShortcut.kt` (43) «Mezclar todo» in the launcher's long-press menu on Stone's icon:
 - `StonePlaybackService.kt` (443) Sole owner of playback:
 - `StoneWidgetProvider.kt` (135) Home-screen player (4×2):
 - `StoneWidgetStripProvider.kt` (5) Home-screen player as a 4×1 strip (cover, title, previous / play / next / favourite);
@@ -324,6 +324,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `Language.kt` (25) The language of a song, from its tag:
 - `LyricTimeline.kt` (33) Where playback is inside the lyrics:
 - `Lyrics.kt` (106) One word of an enhanced LRC line (`<mm:ss.xx>word`);
+- `LyricsFile.kt` (31) A loose lyrics file (`.lrc` or `.txt`) the person picks with Android's file picker, read as text for the lyrics editor.
 - `PlaylistMoves.kt` (21) Manual order of a playlist (drag in the list, or `playlist_reorder`).
 - `Recordings.kt` (31) Voice recordings, call recordings and voice notes that Android indexes as audio:
 - `RefreshPolicy.kt` (21) Event-triggered only.

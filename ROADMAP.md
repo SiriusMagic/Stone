@@ -13,4 +13,6 @@ Una línea por idea. Nada de esto está hecho.
 - Tiempo total escuchado (horas, música y video) en estadísticas.
 - Copia automática al reinstalar (hoy la copia es manual, a un archivo que elige la persona).
 - Pasar música por Wi‑Fi desde otro equipo: exige abrir un puerto local, algo que la arquitectura evita; decidirlo antes.
-- Widget 2×2 y widget redimensionable con portada grande (hoy: 4×2 y 4×1).
+- Widget 3×2 y widget redimensionable con portada grande (hoy: 4×2 y 4×1).
+- «No repetir» como «parar al terminar la canción» (en la especificación, sin confirmar).
+- Borrar una canción con su video musical asociado avisando antes (regla del video musical; en la especificación, sin confirmar).
