@@ -170,11 +170,13 @@ import com.zirakusa.stone.nativeapp.feature.player.duration
                 )
             } else {
                 frame.bitmap?.let {
+                    val ratio = videoScale.forcedRatio
                     Image(
                         it.asImageBitmap(),
                         null,
-                        Modifier.fillMaxSize(),
-                        contentScale = when (videoScale.resolve(frame.width, frame.height, true)) {
+                        if (ratio == null) Modifier.fillMaxSize()
+                        else Modifier.fillMaxHeight().aspectRatio(ratio, matchHeightConstraintsFirst = true),
+                        contentScale = if (ratio != null) ContentScale.FillBounds else when (videoScale.resolve(frame.width, frame.height, true)) {
                             VideoScale.FILL -> ContentScale.FillBounds
                             VideoScale.ZOOM -> ContentScale.Crop
                             else -> ContentScale.Fit

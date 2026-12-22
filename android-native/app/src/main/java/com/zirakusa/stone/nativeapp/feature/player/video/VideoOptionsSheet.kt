@@ -163,9 +163,11 @@ private val ADVANCED_KEYS = listOf(
     }
 }
 
-@Composable private fun scaleLabel(scale: VideoScale) = stringResource(when (scale) {
-    VideoScale.AUTO -> R.string.video_scale_short_auto
-    VideoScale.FIT -> R.string.video_scale_short_fit
-    VideoScale.ZOOM -> R.string.video_scale_short_zoom
-    VideoScale.FILL -> R.string.video_scale_short_fill
-})
+@Composable private fun scaleLabel(scale: VideoScale): String = when (scale) {
+    VideoScale.AUTO -> stringResource(R.string.video_scale_short_auto)
+    VideoScale.FIT -> stringResource(R.string.video_scale_short_fit)
+    VideoScale.ZOOM -> stringResource(R.string.video_scale_short_zoom)
+    VideoScale.FILL -> stringResource(R.string.video_scale_short_fill)
+    // Ratios read the same in every language.
+    VideoScale.WIDE, VideoScale.CLASSIC -> scale.key
+}

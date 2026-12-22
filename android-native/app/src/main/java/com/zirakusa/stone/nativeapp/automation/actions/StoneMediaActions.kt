@@ -122,12 +122,12 @@ internal object StoneMediaActions {
         },
         // ---- video / screen ----
         StoneAction("video.get", "Video settings: how the picture is fitted (scale) and the options available.", ActionRisk.READ) {
-            JSONObject().put("scale", host().videoScale).put("scales", JSONArray(listOf("auto", "fit", "zoom", "fill")))
+            JSONObject().put("scale", host().videoScale).put("scales", JSONArray(listOf("auto", "fit", "zoom", "fill", "16:9", "4:3")))
                 .put("orientations", JSONArray(listOf("portrait", "landscape", "auto")))
                 .put("playingVideo", host().songs.firstOrNull { it.id == host().playback.currentId }?.isVideo == true)
         },
-        StoneAction("video.set_scale", "How the video fills the screen: auto, fit (whole picture), zoom (crop to fill) or fill (stretch).",
-            ActionRisk.REVERSIBLE, listOf(ActionParam("scale", "string", "Scale key.", true, listOf("auto", "fit", "zoom", "fill")))) { args ->
+        StoneAction("video.set_scale", "How the video fills the screen: auto, fit (whole picture), zoom (crop to fill), fill (stretch), or 16:9 / 4:3 (the picture forced to that shape, whole, with bands).",
+            ActionRisk.REVERSIBLE, listOf(ActionParam("scale", "string", "Scale key.", true, listOf("auto", "fit", "zoom", "fill", "16:9", "4:3")))) { args ->
             host().setVideoScale(args.getString("scale")); ok("Video scale ${args.getString("scale")}")
         },
         StoneAction("video.set_brightness", "Screen brightness while Stone is in front (the same control as swiping the left side of a video). " +

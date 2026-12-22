@@ -85,16 +85,23 @@ class StoneVideoView(context: Context) : FrameLayout(context) {
         const val RESIZE_MODE_FILL = 3
         /** Llena el espacio y recorta lo que sobra, sin deformar. */
         const val RESIZE_MODE_ZOOM = 4
+        /** Entero, con bandas, como si el video fuera 16:9 (o 4:3) aunque venga con otra forma. */
+        const val RESIZE_MODE_16_9 = 5
+        const val RESIZE_MODE_4_3 = 6
 
         private var owner: WeakReference<StoneVideoView>? = null
 
         /** Tamaño de la imagen dentro de [width]×[height] (puro, para las pruebas). */
         fun fitted(width: Int, height: Int, videoWidth: Int, videoHeight: Int, mode: Int): Pair<Int, Int> {
             if (mode == RESIZE_MODE_FILL || videoWidth <= 0 || videoHeight <= 0) return width to height
-            val video = videoWidth.toFloat() / videoHeight
+            val video = when (mode) {
+                RESIZE_MODE_16_9 -> 16f / 9f
+                RESIZE_MODE_4_3 -> 4f / 3f
+                else -> videoWidth.toFloat() / videoHeight
+            }
             val view = width.toFloat() / height
             val wider = video > view
-            val byWidth = (mode == RESIZE_MODE_FIT) == wider
+            val byWidth = (mode != RESIZE_MODE_ZOOM) == wider
             return if (byWidth) width to (width / video).toInt() else (height * video).toInt() to height
         }
     }
