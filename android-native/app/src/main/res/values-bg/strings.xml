@@ -578,4 +578,6 @@
     <string name="queue_saved">Плейлистът е запазен</string>
     <string name="widget_strip_description">Музикална лента (4×1)</string>
     <string name="shortcut_shuffle_all">Разбъркай всичко</string>
+    <string name="lyrics_import_file">Импортиране на файл .lrc или .txt</string>
+    <string name="lyrics_import_failed">Във файла няма четим текст на песен</string>
 </resources>

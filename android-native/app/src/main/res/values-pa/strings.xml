@@ -578,4 +578,6 @@
     <string name="queue_saved">ਪਲੇਲਿਸਟ ਸੰਭਾਲੀ ਗਈ</string>
     <string name="widget_strip_description">ਸੰਗੀਤ ਪੱਟੀ (4×1)</string>
     <string name="shortcut_shuffle_all">ਸਭ ਸ਼ਫ਼ਲ ਕਰੋ</string>
+    <string name="lyrics_import_file">.lrc ਜਾਂ .txt ਫ਼ਾਈਲ ਆਯਾਤ ਕਰੋ</string>
+    <string name="lyrics_import_failed">ਉਸ ਫ਼ਾਈਲ ਵਿੱਚ ਪੜ੍ਹਨਯੋਗ ਬੋਲ ਨਹੀਂ ਹਨ</string>
 </resources>

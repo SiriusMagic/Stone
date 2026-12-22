@@ -578,4 +578,6 @@
     <string name="queue_saved">播放列表已保存</string>
     <string name="widget_strip_description">音乐栏 (4×1)</string>
     <string name="shortcut_shuffle_all">全部随机播放</string>
+    <string name="lyrics_import_file">导入 .lrc 或 .txt 文件</string>
+    <string name="lyrics_import_failed">该文件没有可读的歌词</string>
 </resources>

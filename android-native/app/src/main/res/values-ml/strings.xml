@@ -578,4 +578,6 @@
     <string name="queue_saved">പ്ലേലിസ്റ്റ് സംരക്ഷിച്ചു</string>
     <string name="widget_strip_description">സംഗീത ബാർ (4×1)</string>
     <string name="shortcut_shuffle_all">എല്ലാം ഷഫിൾ ചെയ്യുക</string>
+    <string name="lyrics_import_file">.lrc അല്ലെങ്കിൽ .txt ഫയൽ ഇമ്പോർട്ട് ചെയ്യുക</string>
+    <string name="lyrics_import_failed">ആ ഫയലിൽ വായിക്കാവുന്ന വരികളില്ല</string>
 </resources>

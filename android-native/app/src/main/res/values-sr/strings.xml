@@ -578,4 +578,6 @@
     <string name="queue_saved">Плејлиста је сачувана</string>
     <string name="widget_strip_description">Музичка трака (4×1)</string>
     <string name="shortcut_shuffle_all">Измешај све</string>
+    <string name="lyrics_import_file">Увези датотеку .lrc или .txt</string>
+    <string name="lyrics_import_failed">Та датотека нема читљив текст песме</string>
 </resources>

@@ -578,4 +578,6 @@
     <string name="queue_saved">Lista mentve</string>
     <string name="widget_strip_description">Zenesáv (4×1)</string>
     <string name="shortcut_shuffle_all">Összes keverése</string>
+    <string name="lyrics_import_file">.lrc vagy .txt fájl importálása</string>
+    <string name="lyrics_import_failed">Ebben a fájlban nincs olvasható dalszöveg</string>
 </resources>

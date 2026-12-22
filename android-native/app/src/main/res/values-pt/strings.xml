@@ -581,4 +581,6 @@
     <string name="queue_saved">Playlist salva</string>
     <string name="widget_strip_description">Barra de música (4×1)</string>
     <string name="shortcut_shuffle_all">Misturar tudo</string>
+    <string name="lyrics_import_file">Importar arquivo .lrc ou .txt</string>
+    <string name="lyrics_import_failed">Esse arquivo não tem uma letra legível</string>
 </resources>

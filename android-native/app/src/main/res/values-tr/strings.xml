@@ -578,4 +578,6 @@
     <string name="queue_saved">Çalma listesi kaydedildi</string>
     <string name="widget_strip_description">Müzik çubuğu (4×1)</string>
     <string name="shortcut_shuffle_all">Tümünü karıştır</string>
+    <string name="lyrics_import_file">.lrc veya .txt dosyası içe aktar</string>
+    <string name="lyrics_import_failed">Bu dosyada okunabilir şarkı sözü yok</string>
 </resources>

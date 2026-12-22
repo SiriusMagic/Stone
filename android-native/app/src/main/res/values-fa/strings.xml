@@ -578,4 +578,6 @@
     <string name="queue_saved">فهرست پخش ذخیره شد</string>
     <string name="widget_strip_description">نوار موسیقی (4×1)</string>
     <string name="shortcut_shuffle_all">پخش تصادفی همه</string>
+    <string name="lyrics_import_file">وارد کردن فایل ‎.lrc‎ یا ‎.txt</string>
+    <string name="lyrics_import_failed">این فایل متن ترانه خوانایی ندارد</string>
 </resources>

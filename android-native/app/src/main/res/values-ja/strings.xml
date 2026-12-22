@@ -578,4 +578,6 @@
     <string name="queue_saved">プレイリストを保存しました</string>
     <string name="widget_strip_description">ミュージックバー (4×1)</string>
     <string name="shortcut_shuffle_all">すべてシャッフル</string>
+    <string name="lyrics_import_file">.lrc または .txt ファイルを読み込む</string>
+    <string name="lyrics_import_failed">このファイルには読み取れる歌詞がありません</string>
 </resources>

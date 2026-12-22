@@ -578,4 +578,6 @@
     <string name="queue_saved">სია შენახულია</string>
     <string name="widget_strip_description">მუსიკის ზოლი (4×1)</string>
     <string name="shortcut_shuffle_all">ყველას არევა</string>
+    <string name="lyrics_import_file">.lrc ან .txt ფაილის იმპორტი</string>
+    <string name="lyrics_import_failed">ამ ფაილში წასაკითხი ტექსტი არ არის</string>
 </resources>

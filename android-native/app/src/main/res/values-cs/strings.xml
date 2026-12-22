@@ -578,4 +578,6 @@
     <string name="queue_saved">Playlist uložen</string>
     <string name="widget_strip_description">Hudební lišta (4×1)</string>
     <string name="shortcut_shuffle_all">Zamíchat vše</string>
+    <string name="lyrics_import_file">Importovat soubor .lrc nebo .txt</string>
+    <string name="lyrics_import_failed">Tento soubor neobsahuje čitelný text</string>
 </resources>

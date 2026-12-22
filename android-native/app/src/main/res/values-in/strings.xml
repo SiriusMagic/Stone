@@ -578,4 +578,6 @@
     <string name="queue_saved">Playlist disimpan</string>
     <string name="widget_strip_description">Bilah musik (4×1)</string>
     <string name="shortcut_shuffle_all">Acak semua</string>
+    <string name="lyrics_import_file">Impor file .lrc atau .txt</string>
+    <string name="lyrics_import_failed">File itu tidak berisi lirik yang terbaca</string>
 </resources>

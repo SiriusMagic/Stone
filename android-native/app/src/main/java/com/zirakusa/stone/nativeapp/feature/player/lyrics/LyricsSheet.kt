@@ -94,6 +94,23 @@ private fun LyricsDocument.editableText(): String = if (synced.isNotEmpty()) {
         draft = TextFieldValue(text, TextRange(text.length))
         browserVisible = false; autoSearch = false; editor = true
     }
+    // A loose .lrc/.txt picked with Android's file picker opens in the editor, to review and save like any other.
+    val importFile = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        val text = runCatching {
+            context.contentResolver.openInputStream(uri)?.use { input ->
+                // One byte past the limit is enough to know the file is too big.
+                val out = java.io.ByteArrayOutputStream(); val chunk = ByteArray(16 * 1024)
+                while (out.size() <= com.zirakusa.stone.core.LyricsFile.MAX_BYTES) {
+                    val read = input.read(chunk); if (read < 0) break; out.write(chunk, 0, read)
+                }
+                out.toByteArray()
+            }
+        }.getOrNull()?.let(com.zirakusa.stone.core.LyricsFile::decode)
+        if (text == null) android.widget.Toast.makeText(context, R.string.lyrics_import_failed, android.widget.Toast.LENGTH_SHORT).show()
+        else openInEditor(text)
+    }
     // Full-screen window of its own: a WebView inside the sliding sheet can stay blank.
     if (browserVisible) Dialog(onDismissRequest = { browserVisible = false },
         properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
@@ -123,6 +140,9 @@ private fun LyricsDocument.editableText(): String = if (synced.isNotEmpty()) {
                     ), Modifier.weight(1f), fontSize = 22.sp, fontWeight = FontWeight.Bold)
                     IconButton(onClick = { autoSearch = true }) { Icon(Icons.Default.AutoAwesome, stringResource(R.string.lyrics_auto_title)) }
                     IconButton(onClick = { browserVisible = true }) { Icon(Icons.Default.TravelExplore, stringResource(R.string.search_lyrics)) }
+                    IconButton(onClick = { importFile.launch(arrayOf("text/*", "application/octet-stream")) }) {
+                        Icon(Icons.Default.FileOpen, stringResource(R.string.lyrics_import_file))
+                    }
                     TextButton(onClick = {
                         clipboard.getText()?.text?.takeIf { it.isNotBlank() }?.let { pasted ->
                             val start = draft.selection.min.coerceIn(0, draft.text.length)

@@ -578,4 +578,6 @@
     <string name="queue_saved">Playliste gemt</string>
     <string name="widget_strip_description">Musikbjælke (4×1)</string>
     <string name="shortcut_shuffle_all">Bland alt</string>
+    <string name="lyrics_import_file">Importér .lrc- eller .txt-fil</string>
+    <string name="lyrics_import_failed">Filen har ingen læsbar sangtekst</string>
 </resources>

@@ -578,4 +578,6 @@
     <string name="queue_saved">प्लेलिस्ट जतन झाली</string>
     <string name="widget_strip_description">संगीत पट्टी (4×1)</string>
     <string name="shortcut_shuffle_all">सर्व शफल करा</string>
+    <string name="lyrics_import_file">.lrc किंवा .txt फाइल आयात करा</string>
+    <string name="lyrics_import_failed">त्या फाइलमध्ये वाचता येतील असे बोल नाहीत</string>
 </resources>

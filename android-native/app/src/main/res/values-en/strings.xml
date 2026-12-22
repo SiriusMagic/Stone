@@ -493,4 +493,6 @@
     <string name="queue_saved">Playlist saved</string>
     <string name="widget_strip_description">Music bar (4×1)</string>
     <string name="shortcut_shuffle_all">Shuffle all</string>
+    <string name="lyrics_import_file">Import .lrc or .txt file</string>
+    <string name="lyrics_import_failed">That file has no readable lyrics</string>
 </resources>

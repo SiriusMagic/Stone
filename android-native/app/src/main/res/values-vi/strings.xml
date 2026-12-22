@@ -578,4 +578,6 @@
     <string name="queue_saved">Đã lưu danh sách phát</string>
     <string name="widget_strip_description">Thanh nhạc (4×1)</string>
     <string name="shortcut_shuffle_all">Phát ngẫu nhiên tất cả</string>
+    <string name="lyrics_import_file">Nhập tệp .lrc hoặc .txt</string>
+    <string name="lyrics_import_failed">Tệp đó không có lời bài hát đọc được</string>
 </resources>

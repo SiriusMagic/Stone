@@ -578,4 +578,6 @@
     <string name="queue_saved">Soittolista tallennettu</string>
     <string name="widget_strip_description">Musiikkipalkki (4×1)</string>
     <string name="shortcut_shuffle_all">Sekoita kaikki</string>
+    <string name="lyrics_import_file">Tuo .lrc- tai .txt-tiedosto</string>
+    <string name="lyrics_import_failed">Tiedostossa ei ole luettavia sanoja</string>
 </resources>

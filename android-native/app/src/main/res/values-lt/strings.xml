@@ -578,4 +578,6 @@
     <string name="queue_saved">Grojaraštis išsaugotas</string>
     <string name="widget_strip_description">Muzikos juosta (4×1)</string>
     <string name="shortcut_shuffle_all">Maišyti viską</string>
+    <string name="lyrics_import_file">Importuoti .lrc arba .txt failą</string>
+    <string name="lyrics_import_failed">Šiame faile nėra skaitomų dainos žodžių</string>
 </resources>

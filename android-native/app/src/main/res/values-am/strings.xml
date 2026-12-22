@@ -578,4 +578,6 @@
     <string name="queue_saved">አጫዋች ዝርዝር ተቀምጧል</string>
     <string name="widget_strip_description">የሙዚቃ አሞሌ (4×1)</string>
     <string name="shortcut_shuffle_all">ሁሉንም በውዝ</string>
+    <string name="lyrics_import_file">.lrc ወይም .txt ፋይል አስመጣ</string>
+    <string name="lyrics_import_failed">ያ ፋይል የሚነበብ ግጥም የለውም</string>
 </resources>

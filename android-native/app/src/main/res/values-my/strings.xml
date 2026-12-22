@@ -578,4 +578,6 @@
     <string name="queue_saved">ဖွင့်စာရင်း သိမ်းပြီး</string>
     <string name="widget_strip_description">ဂီတဘား (4×1)</string>
     <string name="shortcut_shuffle_all">အားလုံး ရောဖွင့်ရန်</string>
+    <string name="lyrics_import_file">.lrc သို့မဟုတ် .txt ဖိုင် တင်သွင်းရန်</string>
+    <string name="lyrics_import_failed">ထိုဖိုင်တွင် ဖတ်၍ရသော သီချင်းစာသား မရှိပါ</string>
 </resources>

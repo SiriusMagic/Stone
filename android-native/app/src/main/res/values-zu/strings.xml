@@ -578,4 +578,6 @@
     <string name="queue_saved">Uhlu lokudlala lulondoloziwe</string>
     <string name="widget_strip_description">Ibha yomculo (4×1)</string>
     <string name="shortcut_shuffle_all">Shova konke</string>
+    <string name="lyrics_import_file">Ngenisa ifayela le-.lrc noma le-.txt</string>
+    <string name="lyrics_import_failed">Lelo fayela alinawo amagama afundekayo</string>
 </resources>

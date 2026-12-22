@@ -578,4 +578,6 @@
     <string name="queue_saved">Siyahı saxlanıldı</string>
     <string name="widget_strip_description">Musiqi zolağı (4×1)</string>
     <string name="shortcut_shuffle_all">Hamısını qarışdır</string>
+    <string name="lyrics_import_file">.lrc və ya .txt faylı idxal et</string>
+    <string name="lyrics_import_failed">Bu faylda oxunaqlı söz yoxdur</string>
 </resources>

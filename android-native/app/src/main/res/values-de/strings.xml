@@ -581,4 +581,6 @@
     <string name="queue_saved">Playlist gespeichert</string>
     <string name="widget_strip_description">Musikleiste (4×1)</string>
     <string name="shortcut_shuffle_all">Alles zufällig</string>
+    <string name="lyrics_import_file">.lrc- oder .txt-Datei importieren</string>
+    <string name="lyrics_import_failed">Diese Datei enthält keinen lesbaren Songtext</string>
 </resources>

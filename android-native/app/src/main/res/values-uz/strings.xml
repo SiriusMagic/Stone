@@ -578,4 +578,6 @@
     <string name="queue_saved">Pleylist saqlandi</string>
     <string name="widget_strip_description">Musiqa paneli (4×1)</string>
     <string name="shortcut_shuffle_all">Hammasini aralashtirish</string>
+    <string name="lyrics_import_file">.lrc yoki .txt faylni import qilish</string>
+    <string name="lyrics_import_failed">Bu faylda o‘qiladigan qo‘shiq matni yo‘q</string>
 </resources>

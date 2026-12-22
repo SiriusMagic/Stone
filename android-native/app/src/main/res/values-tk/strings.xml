@@ -578,4 +578,6 @@
     <string name="queue_saved">Sanaw saklandy</string>
     <string name="widget_strip_description">Saz zolagy (4×1)</string>
     <string name="shortcut_shuffle_all">Hemmesini garyşdyr</string>
+    <string name="lyrics_import_file">.lrc ýa-da .txt faýlyny import et</string>
+    <string name="lyrics_import_failed">Bu faýlda okalýan söz ýok</string>
 </resources>

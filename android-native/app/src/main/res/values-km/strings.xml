@@ -578,4 +578,6 @@
     <string name="queue_saved">បានរក្សាទុកបញ្ជីចាក់</string>
     <string name="widget_strip_description">របារតន្ត្រី (4×1)</string>
     <string name="shortcut_shuffle_all">ចាក់ចៃដន្យទាំងអស់</string>
+    <string name="lyrics_import_file">នាំចូលឯកសារ .lrc ឬ .txt</string>
+    <string name="lyrics_import_failed">ឯកសារនោះគ្មានទំនុកច្រៀងដែលអាចអានបាន</string>
 </resources>

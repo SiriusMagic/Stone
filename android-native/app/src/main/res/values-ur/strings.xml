@@ -578,4 +578,6 @@
     <string name="queue_saved">پلے لسٹ محفوظ ہو گئی</string>
     <string name="widget_strip_description">موسیقی بار (4×1)</string>
     <string name="shortcut_shuffle_all">سب شفل کریں</string>
+    <string name="lyrics_import_file">.lrc یا .txt فائل درآمد کریں</string>
+    <string name="lyrics_import_failed">اس فائل میں پڑھنے کے قابل بول نہیں ہیں</string>
 </resources>

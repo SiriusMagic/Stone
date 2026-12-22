@@ -578,4 +578,6 @@
     <string name="queue_saved">ບັນທຶກລາຍການຫຼິ້ນແລ້ວ</string>
     <string name="widget_strip_description">ແຖບເພງ (4×1)</string>
     <string name="shortcut_shuffle_all">ສຸ່ມທັງໝົດ</string>
+    <string name="lyrics_import_file">ນຳເຂົ້າໄຟລ໌ .lrc ຫຼື .txt</string>
+    <string name="lyrics_import_failed">ໄຟລ໌ນັ້ນບໍ່ມີເນື້ອເພງທີ່ອ່ານໄດ້</string>
 </resources>

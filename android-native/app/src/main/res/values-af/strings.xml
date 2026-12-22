@@ -578,4 +578,6 @@
     <string name="queue_saved">Snitlys gestoor</string>
     <string name="widget_strip_description">Musiekbalk (4×1)</string>
     <string name="shortcut_shuffle_all">Skommel alles</string>
+    <string name="lyrics_import_file">Voer .lrc- of .txt-lêer in</string>
+    <string name="lyrics_import_failed">Daardie lêer het geen leesbare lirieke nie</string>
 </resources>

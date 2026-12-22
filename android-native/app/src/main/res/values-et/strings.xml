@@ -578,4 +578,6 @@
     <string name="queue_saved">Esitusloend salvestatud</string>
     <string name="widget_strip_description">Muusikariba (4×1)</string>
     <string name="shortcut_shuffle_all">Sega kõik</string>
+    <string name="lyrics_import_file">Impordi .lrc- või .txt-fail</string>
+    <string name="lyrics_import_failed">Selles failis pole loetavat laulusõnu</string>
 </resources>

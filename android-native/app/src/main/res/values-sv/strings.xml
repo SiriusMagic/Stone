@@ -578,4 +578,6 @@
     <string name="queue_saved">Spellista sparad</string>
     <string name="widget_strip_description">Musikfält (4×1)</string>
     <string name="shortcut_shuffle_all">Blanda allt</string>
+    <string name="lyrics_import_file">Importera .lrc- eller .txt-fil</string>
+    <string name="lyrics_import_failed">Filen har ingen läsbar låttext</string>
 </resources>

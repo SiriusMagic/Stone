@@ -578,4 +578,6 @@
     <string name="queue_saved">پلے لسٹ سانبھی گئی</string>
     <string name="widget_strip_description">موسیقی پٹی (4×1)</string>
     <string name="shortcut_shuffle_all">سب رلا کے چلاؤ</string>
+    <string name="lyrics_import_file">.lrc یا .txt فائل درآمد کرو</string>
+    <string name="lyrics_import_failed">ایس فائل وچ پڑھن یوگ بول نہیں</string>
 </resources>

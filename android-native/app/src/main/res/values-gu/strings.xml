@@ -578,4 +578,6 @@
     <string name="queue_saved">પ્લેલિસ્ટ સાચવી</string>
     <string name="widget_strip_description">સંગીત પટ્ટી (4×1)</string>
     <string name="shortcut_shuffle_all">બધું શફલ કરો</string>
+    <string name="lyrics_import_file">.lrc અથવા .txt ફાઇલ આયાત કરો</string>
+    <string name="lyrics_import_failed">આ ફાઇલમાં વાંચી શકાય તેવા ગીતના શબ્દો નથી</string>
 </resources>

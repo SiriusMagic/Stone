@@ -578,4 +578,6 @@
     <string name="queue_saved">ప్లేలిస్ట్ సేవ్ అయింది</string>
     <string name="widget_strip_description">సంగీత బార్ (4×1)</string>
     <string name="shortcut_shuffle_all">అన్నీ షఫుల్ చేయి</string>
+    <string name="lyrics_import_file">.lrc లేదా .txt ఫైల్‌ను దిగుమతి చేయి</string>
+    <string name="lyrics_import_failed">ఆ ఫైల్‌లో చదవగలిగే సాహిత్యం లేదు</string>
 </resources>

@@ -578,4 +578,6 @@
     <string name="queue_saved">تم حفظ القائمة</string>
     <string name="widget_strip_description">شريط الموسيقى (4×1)</string>
     <string name="shortcut_shuffle_all">تشغيل الكل عشوائيًا</string>
+    <string name="lyrics_import_file">استيراد ملف ‎.lrc‎ أو ‎.txt</string>
+    <string name="lyrics_import_failed">لا يحتوي هذا الملف على كلمات مقروءة</string>
 </resources>

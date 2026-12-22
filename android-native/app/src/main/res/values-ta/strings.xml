@@ -578,4 +578,6 @@
     <string name="queue_saved">பிளேலிஸ்ட் சேமிக்கப்பட்டது</string>
     <string name="widget_strip_description">இசைப் பட்டி (4×1)</string>
     <string name="shortcut_shuffle_all">அனைத்தையும் கலக்கு</string>
+    <string name="lyrics_import_file">.lrc அல்லது .txt கோப்பை இறக்கு</string>
+    <string name="lyrics_import_failed">அந்தக் கோப்பில் படிக்கக்கூடிய பாடல் வரிகள் இல்லை</string>
 </resources>

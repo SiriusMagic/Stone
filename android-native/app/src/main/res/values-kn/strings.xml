@@ -578,4 +578,6 @@
     <string name="queue_saved">ಪ್ಲೇಪಟ್ಟಿ ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="widget_strip_description">ಸಂಗೀತ ಪಟ್ಟಿ (4×1)</string>
     <string name="shortcut_shuffle_all">ಎಲ್ಲವನ್ನೂ ಷಫಲ್ ಮಾಡಿ</string>
+    <string name="lyrics_import_file">.lrc ಅಥವಾ .txt ಫೈಲ್ ಆಮದು ಮಾಡಿ</string>
+    <string name="lyrics_import_failed">ಆ ಫೈಲ್‌ನಲ್ಲಿ ಓದಬಹುದಾದ ಸಾಹಿತ್ಯವಿಲ್ಲ</string>
 </resources>

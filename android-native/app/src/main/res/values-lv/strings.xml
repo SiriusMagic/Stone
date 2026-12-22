@@ -578,4 +578,6 @@
     <string name="queue_saved">Saraksts saglabāts</string>
     <string name="widget_strip_description">Mūzikas josla (4×1)</string>
     <string name="shortcut_shuffle_all">Jaukt visu</string>
+    <string name="lyrics_import_file">Importēt .lrc vai .txt failu</string>
+    <string name="lyrics_import_failed">Šajā failā nav lasāmu dziesmas vārdu</string>
 </resources>

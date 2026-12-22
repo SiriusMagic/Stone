@@ -578,4 +578,6 @@
     <string name="queue_saved">प्लेलिस्ट सहेजी गई</string>
     <string name="widget_strip_description">म्यूज़िक बार (4×1)</string>
     <string name="shortcut_shuffle_all">सब शफ़ल करें</string>
+    <string name="lyrics_import_file">.lrc या .txt फ़ाइल आयात करें</string>
+    <string name="lyrics_import_failed">इस फ़ाइल में पढ़ने योग्य बोल नहीं हैं</string>
 </resources>

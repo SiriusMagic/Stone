@@ -578,4 +578,6 @@
     <string name="queue_saved">บันทึกเพลย์ลิสต์แล้ว</string>
     <string name="widget_strip_description">แถบเพลง (4×1)</string>
     <string name="shortcut_shuffle_all">สุ่มทั้งหมด</string>
+    <string name="lyrics_import_file">นำเข้าไฟล์ .lrc หรือ .txt</string>
+    <string name="lyrics_import_failed">ไฟล์นั้นไม่มีเนื้อเพลงที่อ่านได้</string>
 </resources>

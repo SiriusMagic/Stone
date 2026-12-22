@@ -578,4 +578,6 @@
     <string name="queue_saved">Llista desada</string>
     <string name="widget_strip_description">Barra de música (4×1)</string>
     <string name="shortcut_shuffle_all">Barreja-ho tot</string>
+    <string name="lyrics_import_file">Importa un fitxer .lrc o .txt</string>
+    <string name="lyrics_import_failed">Aquest fitxer no té una lletra llegible</string>
 </resources>

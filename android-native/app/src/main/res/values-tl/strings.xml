@@ -578,4 +578,6 @@
     <string name="queue_saved">Na-save ang playlist</string>
     <string name="widget_strip_description">Music bar (4×1)</string>
     <string name="shortcut_shuffle_all">I-shuffle lahat</string>
+    <string name="lyrics_import_file">Mag-import ng .lrc o .txt na file</string>
+    <string name="lyrics_import_failed">Walang mababasang lyrics ang file na iyon</string>
 </resources>

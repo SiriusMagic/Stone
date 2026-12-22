@@ -578,4 +578,6 @@
     <string name="queue_saved">Orodha imehifadhiwa</string>
     <string name="widget_strip_description">Upau wa muziki (4×1)</string>
     <string name="shortcut_shuffle_all">Changanya zote</string>
+    <string name="lyrics_import_file">Ingiza faili la .lrc au .txt</string>
+    <string name="lyrics_import_failed">Faili hilo halina maneno yanayosomeka</string>
 </resources>

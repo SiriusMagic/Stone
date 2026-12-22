@@ -578,4 +578,6 @@
     <string name="queue_saved">הפלייליסט נשמר</string>
     <string name="widget_strip_description">סרגל מוזיקה (4×1)</string>
     <string name="shortcut_shuffle_all">ערבוב של הכול</string>
+    <string name="lyrics_import_file">ייבוא קובץ ‎.lrc‎ או ‎.txt</string>
+    <string name="lyrics_import_failed">בקובץ הזה אין מילים קריאות</string>
 </resources>

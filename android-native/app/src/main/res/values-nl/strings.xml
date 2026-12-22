@@ -578,4 +578,6 @@
     <string name="queue_saved">Playlist opgeslagen</string>
     <string name="widget_strip_description">Muziekbalk (4×1)</string>
     <string name="shortcut_shuffle_all">Alles shuffelen</string>
+    <string name="lyrics_import_file">.lrc- of .txt-bestand importeren</string>
+    <string name="lyrics_import_failed">Dit bestand bevat geen leesbare songtekst</string>
 </resources>
