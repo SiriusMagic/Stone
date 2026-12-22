@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Losuj wszystko</string>
     <string name="lyrics_import_file">Importuj plik .lrc lub .txt</string>
     <string name="lyrics_import_failed">Ten plik nie zawiera czytelnego tekstu</string>
+    <string name="tags_recovered">Plik przywrócono do poprzedniego stanu po przerwanej edycji tagów.</string>
+    <string name="tags_recover_title">Edycja tagów przerwana</string>
+    <string name="tags_recover_message">Stone potrzebuje uprawnienia, aby przywrócić plik. Jeśli utwór pochodzi z wybranego folderu, wybierz go ponownie w Ustawieniach.</string>
+    <string name="tags_recover_allow">Zezwól</string>
+    <string name="tags_recover_later">Później</string>
+    <string name="tags_safe_no_space">Brak miejsca na kopię bezpieczeństwa pliku podczas zmiany; nic nie zmieniono.</string>
+    <string name="tags_safe_restored">Nie udało się zapisać, plik przywrócono dokładnie do poprzedniego stanu.</string>
 </resources>

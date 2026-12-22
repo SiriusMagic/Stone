@@ -9,9 +9,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/automation/actions
 - `AutomationHost.kt` (90) What the running app offers to automation.
 - `MetadataBatch.kt` (127) One item of a batch:
-- `MetadataEdits.kt` (177) Tag, lyrics and cover edits made by agents.
+- `MetadataEdits.kt` (224) Tag, lyrics and cover edits made by agents.
 - `StoneAction.kt` (85) How dangerous an action is;
-- `StoneActions.kt` (179) Catalogue of Stone actions, grouped by domain:
+- `StoneActions.kt` (181) Catalogue of Stone actions, grouped by domain:
 - `StoneAgentActions.kt` (41) Tools that help agents help themselves:
 - `StoneAutomation.kt` (156) A CRITICAL action waiting for the user's answer on screen.
 - `StoneBulkActions.kt` (81) Many songs at once:
@@ -21,9 +21,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneLibraryEditActions.kt` (161) Bulk tools:
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (206) Queue, equalizer, video and library-view actions (added in 1.6.7).
-- `StoneMetadataActions.kt` (144) Tags, lyrics and covers of songs and videos:
+- `StoneMetadataActions.kt` (150) Tags, lyrics and covers of songs and videos:
 - `StoneSettingsActions.kt` (148) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
-- `StoneSolutions.kt` (104) Dictionary of solutions for agents, like a skill they can look up:
+- `StoneSolutions.kt` (113) Dictionary of solutions for agents, like a skill they can look up:
 
 ## app/automation/activity
 - `ActivityLog.kt` (74) Keeps the tool calls on the phone, so the last calls and their errors are still there after Stone is closed and an agent can read them with stone_acti
@@ -39,7 +39,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/automation/ipc
 - `HubIpc.kt` (174) Copy of Arka's `familia` › hub module, the same in every app of the family;
-- `StoneMcp.kt` (101) Stone's tools for Arka (Gateway Hub):
+- `StoneMcp.kt` (108) Stone's tools for Arka (Gateway Hub):
 
 ## app/data/library
 - `FieldRules.kt` (44) Pure rules (no Android) of the fields people type in Stone, so the error can show right under the field and the Guardar / Crear button stays off while
@@ -82,9 +82,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SongJson.kt` (59) Stable representation shared by the library cache and legacy app-private media index.
 
 ## app/data/library/tags
-- `AudioTagEditor.kt` (62) Idioma de la canción (etiqueta LANGUAGE:
+- `AudioTagEditor.kt` (77) Idioma de la canción (etiqueta LANGUAGE:
 - `EditJournal.kt` (73) What a tag, lyrics or cover edit replaced, so it can be undone.
-- `MediaFileIo.kt` (138) Acceso a archivos para el editor de etiquetas (`.mmpt2`):
+- `MediaFileIo.kt` (175) Acceso a archivos para el editor de etiquetas (`.mmpt2`):
+- `SafeFileReplace.kt` (180) Replaces the bytes of a person's music file without ever leaving it broken (a tag edit or its undo):
 - `TagSuggestions.kt` (34) A possible set of tags for a song, with how sure Stone is that it is the same song (0-1).
 - `TitleCleaner.kt` (43) Leaves only the real song title in names copied from YouTube and similar sites:
 - `VideoMetadata.kt` (230) Contenedor de un video de la biblioteca:
@@ -104,7 +105,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `CrashLog.kt` (43) Keeps the last crash on the phone ("Stone se detuvo"), so it can be read and sent from Ajustes › Diagnóstico.
 - `LookImages.kt` (42) Private copies of images chosen in Personalizado (background, avatar, shortcut icon).
 - `PlaybackDataStore.kt` (52) Optional extracted cover used to rebuild system media artwork after restart.
-- `StoneBackup.kt` (90) Local copy of the person's data (Ajustes › Copia de seguridad):
+- `StoneBackup.kt` (105) Local copy of the person's data (Ajustes › Copia de seguridad):
 - `StoneDatabase.kt` (99) Versioned source of truth for user-created Stone data.
 - `StoneLanguages.kt` (83) Languages with a complete translation in res/values-xx (Spanish, res/values, is the default), named in their own language and in the order of Android'
 - `StoneSettings.kt` (151) Last custom duration chosen in the sleep timer (minutes).
@@ -180,7 +181,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricPhrase.kt` (45) One phrase on a single line, left aligned (or centred, in the player's glass pill).
 - `LyricsAutoSearch.kt` (77) "Buscar automáticamente":
 - `LyricsClock.kt` (90) The song's lyrics:
-- `LyricsFileSync.kt` (45) Copies saved lyrics into the song file itself (MP3 USLT, FLAC LYRICS, M4A ©lyr), so they travel with the file when it is shared or opened in another p
+- `LyricsFileSync.kt` (46) Copies saved lyrics into the song file itself (MP3 USLT, FLAC LYRICS, M4A ©lyr), so they travel with the file when it is shared or opened in another p
 - `LyricsSearchBrowser.kt` (128) Search engines offered as chips;
 - `LyricsSheet.kt` (248)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
@@ -195,9 +196,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SleepTimerSheet.kt` (134) Preset durations offered in the sheet (0 = off).
 
 ## app/feature/player/tags
-- `AudioTagEditorSheet.kt` (168) "Editar etiquetas":
+- `AudioTagEditorSheet.kt` (169) "Editar etiquetas":
 - `MediaWriteGate.kt` (35) Runs a write action on a media file, first asking Android for write consent when the file comes from the device-wide MediaStore index (Android 11+).
 - `TagEditorParts.kt` (101) Full-screen editor frame:
+- `TagSafetyHost.kt` (76) The same, without a screen:
 - `TagSuggestDialog.kt` (91) Results of "Completar etiquetas":
 - `VideoTagEditorSheet.kt` (163) "Editar información de video":
 
@@ -217,7 +219,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/settings
 - `AudioLevelSettings.kt` (115) The «in range» green of the loudness readings.
-- `BackupHost.kt` (114) Who asked for a copy:
+- `BackupHost.kt` (117) Who asked for a copy:
 - `HubIpcSettings.kt` (99) Ajustes › «Conexión IPC con Gateway Hub»:
 - `LegalScreens.kt` (59) Where "Calificarnos" sends people until Stone is on Google Play.
 - `LibraryScanSettings.kt` (68) Whole-device scanning (MediaStore + permission) and automatic rescans on open.
@@ -290,7 +292,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/ui
 - `AutomationBridge.kt` (182) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (521) Mini player button:
+- `StoneApp.kt` (522) Mini player button:
 
 ## app/ui/components
 - `BurstHeart.kt` (133) Un corazoncito del estallido:

@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Changanya zote</string>
     <string name="lyrics_import_file">Ingiza faili la .lrc au .txt</string>
     <string name="lyrics_import_failed">Faili hilo halina maneno yanayosomeka</string>
+    <string name="tags_recovered">Faili imerejeshwa kama ilivyokuwa baada ya uhariri wa lebo uliokatizwa.</string>
+    <string name="tags_recover_title">Uhariri wa lebo umekatizwa</string>
+    <string name="tags_recover_message">Stone inahitaji ruhusa ili kurejesha faili kama ilivyokuwa. Ikiwa wimbo ni kutoka folda iliyochaguliwa, ichague tena kwenye Mipangilio.</string>
+    <string name="tags_recover_allow">Ruhusu</string>
+    <string name="tags_recover_later">Baadaye</string>
+    <string name="tags_safe_no_space">Hakuna nafasi ya kuweka nakala ya usalama ya faili wakati inabadilishwa; hakuna kilichobadilishwa.</string>
+    <string name="tags_safe_restored">Imeshindwa kuhifadhi na faili limerudishwa jinsi lilivyokuwa.</string>
 </resources>

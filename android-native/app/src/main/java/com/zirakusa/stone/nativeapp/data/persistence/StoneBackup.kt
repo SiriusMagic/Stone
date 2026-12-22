@@ -37,8 +37,23 @@ class StoneBackup(context: Context) {
         db.forEachValueStartingWith("") { key, value -> if (BackupRules.include(key, value)) put(key, value) }
     }, System.currentTimeMillis())
 
-    fun export(appVersion: String): String {
+    fun export(appVersion: String): String = exportOf(current(), appVersion)
+
+    /**
+     * The finished copy, built and checked in memory before anything is written to the chosen document: it must read
+     * back as a Stone copy with every entry, or this throws and nothing is written.
+     */
+    fun exportChecked(appVersion: String): ByteArray {
         val copy = current()
+        val bytes = exportOf(copy, appVersion).toByteArray()
+        val back = JSONObject(bytes.decodeToString())
+        check(back.optString("format") == BackupRules.FORMAT && back.optInt("version") == BackupRules.VERSION) { "bad copy" }
+        val entries = back.optJSONObject("entries") ?: error("bad copy")
+        check(entries.length() == copy.entries.size && copy.entries.all { (k, v) -> entries.optString(k, null) == v }) { "incomplete copy" }
+        return bytes
+    }
+
+    private fun exportOf(copy: Copy, appVersion: String): String {
         return JSONObject().put("format", BackupRules.FORMAT).put("version", BackupRules.VERSION).put("app", appVersion)
             .put("createdAt", copy.createdAt)
             .put("entries", JSONObject().apply { copy.entries.toSortedMap().forEach { (k, v) -> put(k, v) } })

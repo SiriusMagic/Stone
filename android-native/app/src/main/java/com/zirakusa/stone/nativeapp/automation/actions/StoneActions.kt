@@ -153,9 +153,11 @@ internal object StoneActions {
             host().refreshLibrary(); ok("Scan started")
         },
         // ---- playlists ----
-        StoneAction("playlist.list", "List playlists with their ids and song counts.", ActionRisk.READ) {
-            JSONObject().put("playlists", JSONArray(host().playlists.map {
-                JSONObject().put("id", it.id).put("name", it.name).put("songs", it.songIds.size)
+        StoneAction("playlist.list", "List playlists with their ids and song counts (only songs on this phone; a copy " +
+            "restored from another phone can name songs this one does not have).", ActionRisk.READ) {
+            val here = host().songs.mapTo(HashSet()) { it.id }
+            JSONObject().put("playlists", JSONArray(host().playlists.map { playlist ->
+                JSONObject().put("id", playlist.id).put("name", playlist.name).put("songs", playlist.songIds.count { it in here })
             }))
         },
         StoneAction("playlist.create", "Create an empty playlist.", ActionRisk.REVERSIBLE,

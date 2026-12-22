@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">ਸਭ ਸ਼ਫ਼ਲ ਕਰੋ</string>
     <string name="lyrics_import_file">.lrc ਜਾਂ .txt ਫ਼ਾਈਲ ਆਯਾਤ ਕਰੋ</string>
     <string name="lyrics_import_failed">ਉਸ ਫ਼ਾਈਲ ਵਿੱਚ ਪੜ੍ਹਨਯੋਗ ਬੋਲ ਨਹੀਂ ਹਨ</string>
+    <string name="tags_recovered">ਰੁਕੀ ਹੋਈ ਟੈਗ ਸੋਧ ਤੋਂ ਬਾਅਦ ਫ਼ਾਈਲ ਪਹਿਲਾਂ ਵਰਗੀ ਕਰ ਦਿੱਤੀ ਗਈ।</string>
+    <string name="tags_recover_title">ਟੈਗ ਸੋਧ ਰੁਕ ਗਈ</string>
+    <string name="tags_recover_message">ਫ਼ਾਈਲ ਪਹਿਲਾਂ ਵਰਗੀ ਕਰਨ ਲਈ Stone ਨੂੰ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਜੇ ਗੀਤ ਚੁਣੇ ਫ਼ੋਲਡਰ ਦਾ ਹੈ ਤਾਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਉਸਨੂੰ ਮੁੜ ਚੁਣੋ।</string>
+    <string name="tags_recover_allow">ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="tags_recover_later">ਬਾਅਦ ਵਿੱਚ</string>
+    <string name="tags_safe_no_space">ਫ਼ਾਈਲ ਬਦਲਦੇ ਸਮੇਂ ਸੁਰੱਖਿਆ ਕਾਪੀ ਰੱਖਣ ਲਈ ਥਾਂ ਨਹੀਂ; ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।</string>
+    <string name="tags_safe_restored">ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ਅਤੇ ਫ਼ਾਈਲ ਬਿਲਕੁਲ ਪਹਿਲਾਂ ਵਰਗੀ ਵਾਪਸ ਰੱਖੀ ਗਈ।</string>
 </resources>

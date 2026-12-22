@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">အားလုံး ရောဖွင့်ရန်</string>
     <string name="lyrics_import_file">.lrc သို့မဟုတ် .txt ဖိုင် တင်သွင်းရန်</string>
     <string name="lyrics_import_failed">ထိုဖိုင်တွင် ဖတ်၍ရသော သီချင်းစာသား မရှိပါ</string>
+    <string name="tags_recovered">တဂ်တည်းဖြတ်မှု ရပ်တန့်သွားပြီးနောက် ဖိုင်ကို မူလအတိုင်း ပြန်ထားပြီး။</string>
+    <string name="tags_recover_title">တဂ်တည်းဖြတ်မှု ရပ်တန့်သွားသည်</string>
+    <string name="tags_recover_message">ဖိုင်ကို မူလအတိုင်း ပြန်ထားရန် Stone တွင် ခွင့်ပြုချက် လိုသည်။ သီချင်းသည် ရွေးထားသော ဖိုင်တွဲမှ ဖြစ်ပါက ဆက်တင်များတွင် ပြန်ရွေးပါ။</string>
+    <string name="tags_recover_allow">ခွင့်ပြုရန်</string>
+    <string name="tags_recover_later">နောက်မှ</string>
+    <string name="tags_safe_no_space">ဖိုင်ပြောင်းနေစဉ် လုံခြုံရေးမိတ္တူ ထားရန် နေရာမရှိပါ၊ ဘာမှ မပြောင်းလဲပါ။</string>
+    <string name="tags_safe_restored">သိမ်း၍မရသဖြင့် ဖိုင်ကို မူလအတိုင်း ပြန်ထားပြီးပါပြီ။</string>
 </resources>

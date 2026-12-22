@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Bland alt</string>
     <string name="lyrics_import_file">Importér .lrc- eller .txt-fil</string>
     <string name="lyrics_import_failed">Filen har ingen læsbar sangtekst</string>
+    <string name="tags_recovered">En fil blev sat tilbage, som den var, efter en afbrudt redigering af tags.</string>
+    <string name="tags_recover_title">Redigering af tags afbrudt</string>
+    <string name="tags_recover_message">Stone skal have tilladelse til at sætte filen tilbage, som den var. Hvis sangen er fra en valgt mappe, så vælg den igen i Indstillinger.</string>
+    <string name="tags_recover_allow">Giv tilladelse</string>
+    <string name="tags_recover_later">Senere</string>
+    <string name="tags_safe_no_space">Der er ikke plads til en sikkerhedskopi af filen, mens den ændres; intet blev ændret.</string>
+    <string name="tags_safe_restored">Den kunne ikke gemmes, og filen blev sat tilbage præcis som før.</string>
 </resources>

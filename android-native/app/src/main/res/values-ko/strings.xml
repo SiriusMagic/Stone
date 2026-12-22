@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">모두 셔플</string>
     <string name="lyrics_import_file">.lrc 또는 .txt 파일 가져오기</string>
     <string name="lyrics_import_failed">이 파일에는 읽을 수 있는 가사가 없습니다</string>
+    <string name="tags_recovered">중단된 태그 편집 후 파일을 원래대로 되돌렸습니다.</string>
+    <string name="tags_recover_title">태그 편집이 중단됨</string>
+    <string name="tags_recover_message">파일을 원래대로 되돌리려면 Stone에 권한이 필요합니다. 선택한 폴더의 노래라면 설정에서 다시 선택하세요.</string>
+    <string name="tags_recover_allow">허용</string>
+    <string name="tags_recover_later">나중에</string>
+    <string name="tags_safe_no_space">변경하는 동안 파일의 안전 사본을 둘 공간이 없습니다. 아무것도 바뀌지 않았습니다.</string>
+    <string name="tags_safe_restored">저장하지 못해 파일을 원래 상태 그대로 되돌렸습니다.</string>
 </resources>

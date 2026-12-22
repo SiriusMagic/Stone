@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Zamíchat vše</string>
     <string name="lyrics_import_file">Importovat soubor .lrc nebo .txt</string>
     <string name="lyrics_import_failed">Tento soubor neobsahuje čitelný text</string>
+    <string name="tags_recovered">Soubor byl po přerušené úpravě štítků vrácen do původního stavu.</string>
+    <string name="tags_recover_title">Úprava štítků přerušena</string>
+    <string name="tags_recover_message">Stone potřebuje oprávnění vrátit soubor do původního stavu. Pokud je skladba ze zvolené složky, vyberte ji znovu v Nastavení.</string>
+    <string name="tags_recover_allow">Povolit</string>
+    <string name="tags_recover_later">Později</string>
+    <string name="tags_safe_no_space">Není místo na bezpečnostní kopii souboru během změny; nic se nezměnilo.</string>
+    <string name="tags_safe_restored">Uložení se nezdařilo a soubor byl vrácen přesně do původního stavu.</string>
 </resources>

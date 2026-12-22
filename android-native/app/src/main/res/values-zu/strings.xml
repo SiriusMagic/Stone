@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Shova konke</string>
     <string name="lyrics_import_file">Ngenisa ifayela le-.lrc noma le-.txt</string>
     <string name="lyrics_import_failed">Lelo fayela alinawo amagama afundekayo</string>
+    <string name="tags_recovered">Ifayela libuyiselwe njengoba belinjalo ngemva kokuhlela omaka okuphazanyisiwe.</string>
+    <string name="tags_recover_title">Ukuhlela omaka kuphazanyisiwe</string>
+    <string name="tags_recover_message">I-Stone idinga imvume yokubuyisela ifayela njengoba belinjalo. Uma ingoma ivela kufolda ekhethiwe, yikhethe futhi Kuzilungiselelo.</string>
+    <string name="tags_recover_allow">Vumela</string>
+    <string name="tags_recover_later">Kamuva</string>
+    <string name="tags_safe_no_space">Ayikho indawo yokugcina ikhophi yokuphepha yefayela ngesikhathi lishintshwa; akukho okushintshiwe.</string>
+    <string name="tags_safe_restored">Akukwazanga ukulondoloza futhi ifayela libuyiselwe njengoba belinjalo.</string>
 </resources>

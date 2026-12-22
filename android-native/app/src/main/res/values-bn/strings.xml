@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">সব এলোমেলো চালান</string>
     <string name="lyrics_import_file">.lrc বা .txt ফাইল আমদানি করুন</string>
     <string name="lyrics_import_failed">ওই ফাইলে পড়ার মতো গানের কথা নেই</string>
+    <string name="tags_recovered">বাধাপ্রাপ্ত ট্যাগ সম্পাদনার পরে একটি ফাইল আগের মতো ফিরিয়ে আনা হয়েছে।</string>
+    <string name="tags_recover_title">ট্যাগ সম্পাদনা বাধাপ্রাপ্ত</string>
+    <string name="tags_recover_message">ফাইলটি আগের মতো ফেরাতে Stone-এর অনুমতি দরকার। গানটি বেছে নেওয়া ফোল্ডারের হলে সেটিংসে আবার বেছে নিন।</string>
+    <string name="tags_recover_allow">অনুমতি দিন</string>
+    <string name="tags_recover_later">পরে</string>
+    <string name="tags_safe_no_space">ফাইল বদলানোর সময় নিরাপত্তা কপি রাখার জায়গা নেই; কিছুই বদলানো হয়নি।</string>
+    <string name="tags_safe_restored">সংরক্ষণ করা যায়নি এবং ফাইলটি ঠিক আগের মতো ফিরিয়ে দেওয়া হয়েছে।</string>
 </resources>

@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">I-shuffle lahat</string>
     <string name="lyrics_import_file">Mag-import ng .lrc o .txt na file</string>
     <string name="lyrics_import_failed">Walang mababasang lyrics ang file na iyon</string>
+    <string name="tags_recovered">Ibinalik sa dati ang isang file matapos maputol ang pag-edit ng tag.</string>
+    <string name="tags_recover_title">Naputol ang pag-edit ng tag</string>
+    <string name="tags_recover_message">Kailangan ng Stone ng pahintulot para ibalik sa dati ang file. Kung galing ang kanta sa napiling folder, piliin ito ulit sa Mga Setting.</string>
+    <string name="tags_recover_allow">Payagan</string>
+    <string name="tags_recover_later">Mamaya</string>
+    <string name="tags_safe_no_space">Walang espasyo para sa safety copy ng file habang binabago ito; walang binago.</string>
+    <string name="tags_safe_restored">Hindi ito ma-save at ibinalik ang file nang eksakto gaya ng dati.</string>
 </resources>

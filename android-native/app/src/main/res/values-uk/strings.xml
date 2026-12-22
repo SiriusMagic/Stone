@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Перемішати все</string>
     <string name="lyrics_import_file">Імпортувати файл .lrc або .txt</string>
     <string name="lyrics_import_failed">У цьому файлі немає читабельного тексту</string>
+    <string name="tags_recovered">Після перерваного редагування тегів файл повернуто до попереднього стану.</string>
+    <string name="tags_recover_title">Редагування тегів перервано</string>
+    <string name="tags_recover_message">Stone потрібен дозвіл, щоб повернути файл до попереднього стану. Якщо пісня з вибраної папки, виберіть її знову в налаштуваннях.</string>
+    <string name="tags_recover_allow">Дозволити</string>
+    <string name="tags_recover_later">Пізніше</string>
+    <string name="tags_safe_no_space">Немає місця для страхової копії файлу під час зміни; нічого не змінено.</string>
+    <string name="tags_safe_restored">Не вдалося зберегти, файл повернуто точно до попереднього стану.</string>
 </resources>

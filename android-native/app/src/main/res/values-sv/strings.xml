@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Blanda allt</string>
     <string name="lyrics_import_file">Importera .lrc- eller .txt-fil</string>
     <string name="lyrics_import_failed">Filen har ingen läsbar låttext</string>
+    <string name="tags_recovered">En fil återställdes som den var efter en avbruten taggredigering.</string>
+    <string name="tags_recover_title">Taggredigeringen avbröts</string>
+    <string name="tags_recover_message">Stone behöver behörighet för att återställa filen. Om låten är från en vald mapp väljer du den igen i Inställningar.</string>
+    <string name="tags_recover_allow">Tillåt</string>
+    <string name="tags_recover_later">Senare</string>
+    <string name="tags_safe_no_space">Det finns inte plats för en säkerhetskopia av filen medan den ändras; inget ändrades.</string>
+    <string name="tags_safe_restored">Det gick inte att spara och filen återställdes exakt som den var.</string>
 </resources>

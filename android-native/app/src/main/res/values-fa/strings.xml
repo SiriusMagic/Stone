@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">پخش تصادفی همه</string>
     <string name="lyrics_import_file">وارد کردن فایل ‎.lrc‎ یا ‎.txt</string>
     <string name="lyrics_import_failed">این فایل متن ترانه خوانایی ندارد</string>
+    <string name="tags_recovered">پس از ویرایش نیمه‌تمام برچسب‌ها، یک فایل به حالت قبل برگردانده شد.</string>
+    <string name="tags_recover_title">ویرایش برچسب‌ها نیمه‌تمام ماند</string>
+    <string name="tags_recover_message">Stone برای برگرداندن فایل به حالت قبل به اجازه نیاز دارد. اگر آهنگ از پوشه‌ای انتخاب‌شده است، آن را دوباره در تنظیمات انتخاب کنید.</string>
+    <string name="tags_recover_allow">اجازه دادن</string>
+    <string name="tags_recover_later">بعداً</string>
+    <string name="tags_safe_no_space">برای نگه‌داشتن نسخهٔ ایمنی فایل هنگام تغییر جا نیست؛ چیزی تغییر نکرد.</string>
+    <string name="tags_safe_restored">ذخیره نشد و فایل دقیقاً به حالت قبل برگشت.</string>
 </resources>

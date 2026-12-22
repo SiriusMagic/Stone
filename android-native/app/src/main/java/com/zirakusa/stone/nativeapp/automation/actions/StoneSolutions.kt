@@ -49,6 +49,15 @@ internal object StoneSolutions {
             "Before a bulk edit, call metadata_prepare_write for all the songs: the user approves once on the phone.",
             "Stone must be open on the phone to show the dialog.",
             "If the user refused, ask them and run metadata_prepare_write again."),
+        e("NOT_ENOUGH_SPACE", "No room for the safety copy", "Stone copies a file before writing into it, so a cut-off " +
+            "save can be undone; the phone lacked space for that copy. Nothing was changed.", emptyList(),
+            "Ask the user to free some space on the phone, then retry the same edit."),
+        e("FILE_RESTORED", "The save failed and the file was put back", "Writing into the file failed midway; Stone " +
+            "restored its exact previous bytes. Nothing was changed.", listOf("metadata_get"),
+            "Retry once; if it fails again, ask the user to check the storage (an SD card that was removed, a folder no longer allowed)."),
+        e("SAVE_PENDING", "An earlier save of this file was cut off", "Stone closed during an earlier save and could " +
+            "not finish it yet (often Android took the write access away). The file is left alone until then.", emptyList(),
+            "Ask the user to open Stone: it puts the file back, asking for permission if needed. Then retry."),
         e("NETWORK", "No internet on the phone", "The phone could not reach lrclib.net or iTunes.", emptyList(),
             "Ask the user to check Wi-Fi or data and try again later."),
         e("STONE_CLOSED", "Stone is not open", "Tools that use the library or ask the user need the app on screen " +

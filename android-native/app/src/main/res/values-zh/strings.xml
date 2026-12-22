@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">全部随机播放</string>
     <string name="lyrics_import_file">导入 .lrc 或 .txt 文件</string>
     <string name="lyrics_import_failed">该文件没有可读的歌词</string>
+    <string name="tags_recovered">标签编辑中断后，已将一个文件恢复原样。</string>
+    <string name="tags_recover_title">标签编辑已中断</string>
+    <string name="tags_recover_message">Stone 需要权限才能将文件恢复原样。如果歌曲来自所选文件夹，请在设置中重新选择该文件夹。</string>
+    <string name="tags_recover_allow">允许</string>
+    <string name="tags_recover_later">稍后</string>
+    <string name="tags_safe_no_space">没有空间在修改时保留文件的安全副本；未做任何更改。</string>
+    <string name="tags_safe_restored">保存失败，文件已原样恢复。</string>
 </resources>

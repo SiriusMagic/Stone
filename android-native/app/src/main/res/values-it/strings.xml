@@ -583,4 +583,11 @@
     <string name="shortcut_shuffle_all">Riproduci tutto a caso</string>
     <string name="lyrics_import_file">Importa file .lrc o .txt</string>
     <string name="lyrics_import_failed">Il file non contiene un testo leggibile</string>
+    <string name="tags_recovered">Un file è stato riportato com\'era dopo una modifica dei tag interrotta.</string>
+    <string name="tags_recover_title">Modifica dei tag interrotta</string>
+    <string name="tags_recover_message">Stone ha bisogno dell\'autorizzazione per riportare il file com\'era. Se il brano è di una cartella scelta, sceglila di nuovo nelle Impostazioni.</string>
+    <string name="tags_recover_allow">Consenti</string>
+    <string name="tags_recover_later">Più tardi</string>
+    <string name="tags_safe_no_space">Non c’è spazio per una copia di sicurezza del file durante la modifica; non è cambiato nulla.</string>
+    <string name="tags_safe_restored">Impossibile salvare: il file è stato rimesso esattamente com’era.</string>
 </resources>

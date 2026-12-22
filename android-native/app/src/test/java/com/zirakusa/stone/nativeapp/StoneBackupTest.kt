@@ -36,6 +36,8 @@ class StoneBackupTest {
         db.putString("library.playlist.cover:${rock.id}", "/data/user/0/x/cover.jpg")
         val backup = StoneBackup(context)
         val text = backup.export("1.9.0")
+        // What «Guardar copia» writes is built and read back in memory first, whole.
+        assertEquals(1, backup.parse(backup.exportChecked("1.9.1").decodeToString()).summary.playlists)
         assertFalse("folder grants stay out", text.contains("content://tree/dest"))
         assertFalse("private files stay out", text.contains("cover.jpg"))
 

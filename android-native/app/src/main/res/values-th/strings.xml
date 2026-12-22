@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">สุ่มทั้งหมด</string>
     <string name="lyrics_import_file">นำเข้าไฟล์ .lrc หรือ .txt</string>
     <string name="lyrics_import_failed">ไฟล์นั้นไม่มีเนื้อเพลงที่อ่านได้</string>
+    <string name="tags_recovered">ไฟล์ถูกคืนกลับเหมือนเดิมหลังจากการแก้ไขแท็กถูกขัดจังหวะ</string>
+    <string name="tags_recover_title">การแก้ไขแท็กถูกขัดจังหวะ</string>
+    <string name="tags_recover_message">Stone ต้องได้รับอนุญาตเพื่อคืนไฟล์กลับเหมือนเดิม หากเพลงมาจากโฟลเดอร์ที่เลือก ให้เลือกอีกครั้งในการตั้งค่า</string>
+    <string name="tags_recover_allow">อนุญาต</string>
+    <string name="tags_recover_later">ภายหลัง</string>
+    <string name="tags_safe_no_space">ไม่มีพื้นที่เก็บสำเนาความปลอดภัยของไฟล์ระหว่างเปลี่ยน ไม่มีอะไรถูกเปลี่ยน</string>
+    <string name="tags_safe_restored">บันทึกไม่ได้ และไฟล์ถูกคืนกลับเหมือนเดิมทุกประการ</string>
 </resources>

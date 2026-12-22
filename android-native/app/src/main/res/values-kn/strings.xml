@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">ಎಲ್ಲವನ್ನೂ ಷಫಲ್ ಮಾಡಿ</string>
     <string name="lyrics_import_file">.lrc ಅಥವಾ .txt ಫೈಲ್ ಆಮದು ಮಾಡಿ</string>
     <string name="lyrics_import_failed">ಆ ಫೈಲ್‌ನಲ್ಲಿ ಓದಬಹುದಾದ ಸಾಹಿತ್ಯವಿಲ್ಲ</string>
+    <string name="tags_recovered">ಅಡಚಣೆಯಾದ ಟ್ಯಾಗ್ ಎಡಿಟ್ ನಂತರ ಫೈಲ್ ಅನ್ನು ಹಿಂದಿನಂತೆ ಮಾಡಲಾಗಿದೆ.</string>
+    <string name="tags_recover_title">ಟ್ಯಾಗ್ ಎಡಿಟ್ ಅಡಚಣೆಯಾಗಿದೆ</string>
+    <string name="tags_recover_message">ಫೈಲ್ ಅನ್ನು ಹಿಂದಿನಂತೆ ಮಾಡಲು Stone ಗೆ ಅನುಮತಿ ಬೇಕು. ಹಾಡು ಆಯ್ಕೆ ಮಾಡಿದ ಫೋಲ್ಡರ್‌ನದ್ದಾದರೆ, ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅದನ್ನು ಮತ್ತೆ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="tags_recover_allow">ಅನುಮತಿಸಿ</string>
+    <string name="tags_recover_later">ನಂತರ</string>
+    <string name="tags_safe_no_space">ಫೈಲ್ ಬದಲಾಗುವಾಗ ಸುರಕ್ಷತಾ ಪ್ರತಿಯನ್ನು ಇಡಲು ಸ್ಥಳವಿಲ್ಲ; ಏನೂ ಬದಲಾಗಿಲ್ಲ.</string>
+    <string name="tags_safe_restored">ಉಳಿಸಲು ಆಗಲಿಲ್ಲ ಮತ್ತು ಫೈಲ್ ಅನ್ನು ಮೊದಲಿನಂತೆಯೇ ಮರಳಿ ಇಡಲಾಗಿದೆ.</string>
 </resources>

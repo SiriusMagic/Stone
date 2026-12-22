@@ -99,7 +99,13 @@ internal object StoneMetadataActions {
                 ActionParam("songId", "string", "Id returned by library_search.", true),
                 ActionParam("lyrics", "string", "Lyrics text; empty string deletes them.", true), dryRunParam)) { args ->
             val item = BatchItem(args.getString("songId"), song(args.getString("songId")), JSONObject().put("lyrics", args.getString("lyrics")))
-            lyricsItems("metadata_set_lyrics", listOf(item), args)
+            val summary = lyricsItems("metadata_set_lyrics", listOf(item), args)
+            // One song: a refused or failed save is the tool's error, never a summary that reads like success.
+            val result = summary.getJSONArray("results").getJSONObject(0)
+            if (!result.getBoolean("ok")) result.getJSONObject("error").let {
+                throw ActionException(it.getString("message"), it.getString("code"), it.optString("hint").ifBlank { null })
+            }
+            summary
         },
         StoneAction("metadata.set_lyrics_many", "Save lyrics for many songs at once. 'changes' is a JSON array of " +
             "{songId, lyrics} (empty lyrics deletes). Backed up as one batch.", ActionRisk.PERSISTENT, listOf(

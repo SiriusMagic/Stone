@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Ҳамаро омехта кардан</string>
     <string name="lyrics_import_file">Ворид кардани файли .lrc ё .txt</string>
     <string name="lyrics_import_failed">Дар ин файл матни хондашаванда нест</string>
+    <string name="tags_recovered">Пас аз таҳрири қатъшудаи тегҳо файл ба ҳолати пешина баргардонда шуд.</string>
+    <string name="tags_recover_title">Таҳрири тегҳо қатъ шуд</string>
+    <string name="tags_recover_message">Stone барои ба ҳолати пешина баргардондани файл иҷозат лозим дорад. Агар суруд аз ҷузвдони интихобшуда бошад, онро дар Танзимот аз нав интихоб кунед.</string>
+    <string name="tags_recover_allow">Иҷозат додан</string>
+    <string name="tags_recover_later">Баъдтар</string>
+    <string name="tags_safe_no_space">Барои нусхаи бехатарии файл ҳангоми тағйир ҷой нест; ҳеҷ чиз тағйир наёфт.</string>
+    <string name="tags_safe_restored">Нигоҳ доштан нашуд ва файл айнан ба ҳолати пешина баргардонида шуд.</string>
 </resources>

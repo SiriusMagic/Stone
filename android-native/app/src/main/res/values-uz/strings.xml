@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Hammasini aralashtirish</string>
     <string name="lyrics_import_file">.lrc yoki .txt faylni import qilish</string>
     <string name="lyrics_import_failed">Bu faylda o‘qiladigan qo‘shiq matni yo‘q</string>
+    <string name="tags_recovered">Toʻxtab qolgan teg tahriridan keyin fayl avvalgi holatiga qaytarildi.</string>
+    <string name="tags_recover_title">Teg tahriri toʻxtab qoldi</string>
+    <string name="tags_recover_message">Faylni avvalgi holatiga qaytarish uchun Stone’ga ruxsat kerak. Qoʻshiq tanlangan jilddan boʻlsa, uni Sozlamalarda qayta tanlang.</string>
+    <string name="tags_recover_allow">Ruxsat berish</string>
+    <string name="tags_recover_later">Keyinroq</string>
+    <string name="tags_safe_no_space">Fayl o‘zgarayotganda xavfsizlik nusxasi uchun joy yo‘q; hech narsa o‘zgarmadi.</string>
+    <string name="tags_safe_restored">Saqlab bo‘lmadi va fayl aynan avvalgidek qaytarildi.</string>
 </resources>

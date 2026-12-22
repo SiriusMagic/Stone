@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Hemmesini garyşdyr</string>
     <string name="lyrics_import_file">.lrc ýa-da .txt faýlyny import et</string>
     <string name="lyrics_import_failed">Bu faýlda okalýan söz ýok</string>
+    <string name="tags_recovered">Bölünen bellik üýtgetmesinden soň faýl öňki ýagdaýyna gaýtaryldy.</string>
+    <string name="tags_recover_title">Bellik üýtgetmesi bölündi</string>
+    <string name="tags_recover_message">Stone faýly öňki ýagdaýyna gaýtarmak üçin rugsat isleýär. Aýdym saýlanan bukjadan bolsa, ony Sazlamalarda täzeden saýlaň.</string>
+    <string name="tags_recover_allow">Rugsat ber</string>
+    <string name="tags_recover_later">Soňra</string>
+    <string name="tags_safe_no_space">Faýl üýtgedilýärkä howpsuzlyk nusgasy üçin ýer ýok; hiç zat üýtgedilmedi.</string>
+    <string name="tags_safe_restored">Saklap bolmady we faýl edil öňki ýaly yzyna goýuldy.</string>
 </resources>

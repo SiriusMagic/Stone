@@ -93,6 +93,13 @@ object StoneMcp {
 
 /** Arka's door, `content://<applicationId>.hublink` (signature permission; [HubIpc] checks it is Arka and the switch is on). */
 class HubLinkProvider : HubIpcProvider() {
+    /** Providers start with Stone's process, before the screen or the player: tag saves cut off are finished here. */
+    override fun onCreate(): Boolean {
+        val started = super.onCreate()
+        context?.let { runCatching { com.zirakusa.stone.nativeapp.feature.player.tags.TagSafety.atProcessStart(it) } }
+        return started
+    }
+
     override fun run(context: Context, request: String): String? {
         ActivityLog.attachOnce(StoneSettingsStore(context.applicationContext))
         return StoneMcp.answer(request)

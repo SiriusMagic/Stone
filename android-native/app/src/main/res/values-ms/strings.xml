@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Kocok semua</string>
     <string name="lyrics_import_file">Import fail .lrc atau .txt</string>
     <string name="lyrics_import_failed">Fail itu tiada lirik yang boleh dibaca</string>
+    <string name="tags_recovered">Sebuah fail dikembalikan seperti asal selepas suntingan teg terganggu.</string>
+    <string name="tags_recover_title">Suntingan teg terganggu</string>
+    <string name="tags_recover_message">Stone memerlukan kebenaran untuk mengembalikan fail seperti asal. Jika lagu daripada folder yang dipilih, pilih semula dalam Tetapan.</string>
+    <string name="tags_recover_allow">Benarkan</string>
+    <string name="tags_recover_later">Kemudian</string>
+    <string name="tags_safe_no_space">Tiada ruang untuk menyimpan salinan keselamatan fail semasa ia diubah; tiada apa-apa diubah.</string>
+    <string name="tags_safe_restored">Tidak dapat disimpan dan fail dikembalikan sama seperti asal.</string>
 </resources>

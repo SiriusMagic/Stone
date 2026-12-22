@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">ចាក់ចៃដន្យទាំងអស់</string>
     <string name="lyrics_import_file">នាំចូលឯកសារ .lrc ឬ .txt</string>
     <string name="lyrics_import_failed">ឯកសារនោះគ្មានទំនុកច្រៀងដែលអាចអានបាន</string>
+    <string name="tags_recovered">ឯកសារមួយត្រូវបានដាក់មកដូចដើមវិញ បន្ទាប់ពីការកែស្លាកត្រូវបានរំខាន។</string>
+    <string name="tags_recover_title">ការកែស្លាកត្រូវបានរំខាន</string>
+    <string name="tags_recover_message">Stone ត្រូវការការអនុញ្ញាត ដើម្បីដាក់ឯកសារមកដូចដើមវិញ។ ប្រសិនបើបទចម្រៀងមកពីថតដែលបានជ្រើស សូមជ្រើសវាម្ដងទៀតក្នុងការកំណត់។</string>
+    <string name="tags_recover_allow">អនុញ្ញាត</string>
+    <string name="tags_recover_later">ពេលក្រោយ</string>
+    <string name="tags_safe_no_space">គ្មានទំហំសម្រាប់រក្សាច្បាប់ចម្លងសុវត្ថិភាពនៃឯកសារពេលកំពុងប្ដូរទេ; គ្មានអ្វីត្រូវបានប្ដូរ។</string>
+    <string name="tags_safe_restored">មិនអាចរក្សាទុកបាន ហើយឯកសារត្រូវបានដាក់ត្រឡប់ដូចដើមវិញ។</string>
 </resources>

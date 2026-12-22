@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Измешај све</string>
     <string name="lyrics_import_file">Увези датотеку .lrc или .txt</string>
     <string name="lyrics_import_failed">Та датотека нема читљив текст песме</string>
+    <string name="tags_recovered">Датотека је враћена каква је била после прекинутог мењања ознака.</string>
+    <string name="tags_recover_title">Мењање ознака је прекинуто</string>
+    <string name="tags_recover_message">Stone-у треба дозвола да врати датотеку какву је била. Ако је песма из изабране фасцикле, поново је изаберите у Подешавањима.</string>
+    <string name="tags_recover_allow">Дозволи</string>
+    <string name="tags_recover_later">Касније</string>
+    <string name="tags_safe_no_space">Нема места за сигурносну копију датотеке док се мења; ништа није промењено.</string>
+    <string name="tags_safe_restored">Чување није успело и датотека је враћена тачно каква је била.</string>
 </resources>

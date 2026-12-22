@@ -11,6 +11,7 @@ import com.zirakusa.stone.nativeapp.data.library.tags.EditBackup
 import com.zirakusa.stone.nativeapp.data.library.tags.EditJournal
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsOverrides
 import com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo
+import com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace
 import com.zirakusa.stone.nativeapp.data.library.tags.VideoMetadataEditor
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import org.json.JSONObject
@@ -23,6 +24,8 @@ import java.util.UUID
  */
 internal class MetadataEdits(private val context: Context) {
     val journal = EditJournal(context)
+    /** The person's `.mmpt2` files (a test puts a fake here to make saves fail). */
+    private val files: TagFiles = tagFiles(context)
     private val lyrics = LyricsOverrides(context)
 
     /** Current values of the editable fields. */
@@ -31,7 +34,7 @@ internal class MetadataEdits(private val context: Context) {
         JSONObject().put("title", draft.title).put("artist", draft.author).put("album", draft.album).put("genre", draft.genre)
             .put("description", draft.description).put("date", draft.date).put("keywords", draft.keywords)
     } else {
-        val tags = AudioTagEditor(context).read(song.uri)
+        val tags = files.read(song.uri)
         JSONObject().put("title", tags.title).put("artist", tags.artist).put("album", tags.album).put("genre", tags.genre)
             .put("language", tags.language)
     }
@@ -91,12 +94,12 @@ internal class MetadataEdits(private val context: Context) {
             }
             if (FIELDS.drop(5).any(change::has))
                 throw ActionException("description, date and keywords are only for videos.", "INVALID_PARAM")
-            val editor = AudioTagEditor(context)
-            val previousCover = if (coverChanged) embeddedCover(song.uri) else null
-            editor.write(song.uri, AudioTags(
+            val previousCover = if (coverChanged) files.cover(song.uri) else null
+            // The journal gets the entry only after the file was written and checked.
+            safely(song.title) { files.write(song.uri, AudioTags(
                 title = change.optString("title", before.optString("title")), artist = change.optString("artist", before.optString("artist")),
                 album = change.optString("album", before.optString("album")), genre = change.optString("genre", before.optString("genre")),
-                language = change.optString("language", before.optString("language")), cover = cover, removeCover = removeCover))
+                language = change.optString("language", before.optString("language")), cover = cover, removeCover = removeCover)) }
             journal.add(EditBackup(id, System.currentTimeMillis(), batch, song.id, song.uri, song.title, "audio", before,
                 coverChanged, previousCover?.let { journal.saveCover(id, it) }))
             JSONObject().put("id", song.id).put("backupId", id).put("writtenToFile", true)
@@ -108,21 +111,32 @@ internal class MetadataEdits(private val context: Context) {
 
     /**
      * Saves lyrics in Stone and, when the file allows it (a writable `.mmpt2`), also inside the file
-     * so they travel with it. Returns the backup id and whether the file got them.
+     * so they travel with it. Returns the backup id and whether the file got them. The file goes first: if its safe
+     * save was refused (no room for the safety copy, an earlier save still pending) or had to put the file back,
+     * nothing changes in Stone either, the journal gets nothing and the tool answers with the error.
      */
     fun setLyrics(song: Song, text: String, batch: String): Pair<String, Boolean> {
         val id = UUID.randomUUID().toString().take(12)
         val before = JSONObject().apply { lyrics.get(song.id)?.let { put("lyrics", it) } }
-        if (text.isBlank()) lyrics.clear(song.id) else lyrics.put(song.id, text.trim())
-        val canEmbed = !song.isVideo && AudioTagEditor(context).supports(song.uri) &&
+        val canEmbed = !song.isVideo && files.supports(song.uri) &&
             !MediaFileIo.needsWriteConsent(context, song.uri)
-        val embedded = canEmbed && runCatching {
-            before.put("fileLyrics", EmbeddedLyricsReader(context).read(song.uri.toUri()))
-            AudioTagEditor(context).writeLyrics(song.uri, text.trim())
-        }.isSuccess
-        if (!embedded) before.remove("fileLyrics")
+        val embedded = canEmbed && try {
+            val fileLyrics = files.lyrics(song.uri)
+            files.write(song.uri, AudioTags(lyrics = text.trim(), lyricsOnly = true))
+            before.put("fileLyrics", fileLyrics)
+            true
+        } catch (refused: Exception) {
+            if (isSafetyRefusal(refused)) throw safetyError(song.title, refused)
+            false   // the motor could not rewrite this file (it was not touched): the lyrics stay in Stone only
+        }
+        if (text.isBlank()) lyrics.clear(song.id) else lyrics.put(song.id, text.trim())
         journal.add(EditBackup(id, System.currentTimeMillis(), batch, song.id, song.uri, song.title, "lyrics", before))
         return id to embedded
+    }
+
+    /** Runs a file write; the safe-save refusals become clear MCP errors (the file is as it was). */
+    private fun <T> safely(title: String, write: () -> T): T = try { write() } catch (e: Exception) {
+        if (isSafetyRefusal(e)) throw safetyError(title, e) else throw e
     }
 
     /** Puts back what [backup] replaced. */
@@ -131,9 +145,9 @@ internal class MetadataEdits(private val context: Context) {
         val oldCover = backup.coverFile?.let { File(it) }?.takeIf { it.exists() }?.readBytes()
         when (backup.kind) {
             "lyrics" -> {
+                // The file first (it gets back the lyrics it had; none = removed), then Stone: a refused save changes nothing.
+                if (before.has("fileLyrics")) safely(backup.title) { files.write(backup.uri, AudioTags(lyrics = before.getString("fileLyrics"), lyricsOnly = true)) }
                 if (before.has("lyrics")) lyrics.put(backup.songId, before.getString("lyrics")) else lyrics.delete(backup.songId)
-                // The file gets back the lyrics it had (none = removed).
-                if (before.has("fileLyrics")) AudioTagEditor(context).writeLyrics(backup.uri, before.getString("fileLyrics"))
             }
             "video" -> {
                 val editor = VideoMetadataEditor(context)
@@ -148,9 +162,9 @@ internal class MetadataEdits(private val context: Context) {
             else -> {
                 if (MediaFileIo.needsWriteConsent(context, backup.uri)) throw ActionException(
                     "Android has not allowed Stone to write '${backup.title}'.", "ANDROID_CONSENT", ANDROID_HINT)
-                AudioTagEditor(context).write(backup.uri, AudioTags(before.optString("title"), before.optString("artist"),
+                safely(backup.title) { files.write(backup.uri, AudioTags(before.optString("title"), before.optString("artist"),
                     before.optString("album"), before.optString("genre"), before.optString("language"),
-                    cover = if (backup.coverChanged) oldCover else null, removeCover = backup.coverChanged && oldCover == null))
+                    cover = if (backup.coverChanged) oldCover else null, removeCover = backup.coverChanged && oldCover == null)) }
             }
         }
     }
@@ -158,18 +172,51 @@ internal class MetadataEdits(private val context: Context) {
     /** Code and message when an audio file cannot be written, else null. */
     private fun writeProblem(song: Song): Pair<String, String>? = when {
         song.isVideo -> null
-        !AudioTagEditor(context).supports(song.uri) -> "UNSUPPORTED_FORMAT" to "'${song.title}' cannot be tagged: Stone edits only .mmpt2 files."
+        !files.supports(song.uri) -> "UNSUPPORTED_FORMAT" to "'${song.title}' cannot be tagged: Stone edits only .mmpt2 files."
         MediaFileIo.needsWriteConsent(context, song.uri) -> "ANDROID_CONSENT" to "Android has not allowed Stone to write '${song.title}' yet."
         else -> null
     }
 
-    private fun embeddedCover(uri: String): ByteArray? = runCatching {
-        context.contentResolver.openFileDescriptor(uri.toUri(), "r")?.detachFd()?.let(MotorNative::mmpt2Cover)
-    }.getOrNull()
 
     private fun List<Song>.ids() = map { it.id }.toSet()
 
+    /** Reads and writes the tags inside a person's `.mmpt2`; writes go through [SafeFileReplace]. */
+    interface TagFiles {
+        fun supports(uri: String): Boolean
+        fun read(uri: String): AudioTags
+        fun write(uri: String, tags: AudioTags)
+        fun lyrics(uri: String): String
+        fun cover(uri: String): ByteArray?
+    }
+
+    private class RealTagFiles(private val context: Context) : TagFiles {
+        private val editor = AudioTagEditor(context)
+        override fun supports(uri: String) = editor.supports(uri)
+        override fun read(uri: String) = editor.read(uri)
+        override fun write(uri: String, tags: AudioTags) = editor.write(uri, tags)
+        override fun lyrics(uri: String) = EmbeddedLyricsReader(context).read(uri.toUri())
+        override fun cover(uri: String): ByteArray? = runCatching {
+            context.contentResolver.openFileDescriptor(uri.toUri(), "r")?.detachFd()?.let(MotorNative::mmpt2Cover)
+        }.getOrNull()
+    }
+
     companion object {
+        /** Where [MetadataEdits] reaches the files; only tests replace it. */
+        @Volatile var tagFiles: (Context) -> TagFiles = { RealTagFiles(it) }
+
+        /** A save [SafeFileReplace] refused or undid: the person's file is exactly as it was. */
+        fun isSafetyRefusal(e: Throwable) = e is SafeFileReplace.NotEnoughSpace || e is SafeFileReplace.Restored ||
+            e.message == SafeFileReplace.UNFINISHED
+
+        fun safetyError(title: String, e: Throwable): ActionException = when (e) {
+            is SafeFileReplace.NotEnoughSpace -> ActionException("Not enough free space to keep a safety copy of " +
+                "'$title' while saving; nothing was changed.", "NOT_ENOUGH_SPACE", "Free some space on the phone and try again.")
+            is SafeFileReplace.Restored -> ActionException("Saving '$title' failed midway and the file was put back " +
+                "exactly as it was; nothing was changed.", "FILE_RESTORED", "Try again; if it keeps failing, check the storage.")
+            else -> ActionException("An earlier save of '$title' was interrupted and is not finished yet; nothing was " +
+                "changed.", "SAVE_PENDING", "Open Stone so it can finish it (it may ask for permission), then try again.")
+        }
+
         val FIELDS = listOf("title", "artist", "album", "genre", "language", "description", "date", "keywords")
         const val ANDROID_HINT = "Turn on Stone > Ajustes > Modo MCP > Seguridad > 'Acceso a todos los archivos' so Android stops asking."
     }

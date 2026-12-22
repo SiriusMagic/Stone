@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Izmiješaj sve</string>
     <string name="lyrics_import_file">Uvezi datoteku .lrc ili .txt</string>
     <string name="lyrics_import_failed">Ta datoteka nema čitljiv tekst pjesme</string>
+    <string name="tags_recovered">Datoteka je vraćena kakva je bila nakon prekinutog uređivanja oznaka.</string>
+    <string name="tags_recover_title">Uređivanje oznaka prekinuto</string>
+    <string name="tags_recover_message">Stone treba dopuštenje da vrati datoteku kakva je bila. Ako je pjesma iz odabrane mape, ponovno je odaberite u Postavkama.</string>
+    <string name="tags_recover_allow">Dopusti</string>
+    <string name="tags_recover_later">Kasnije</string>
+    <string name="tags_safe_no_space">Nema mjesta za sigurnosnu kopiju datoteke dok se mijenja; ništa nije promijenjeno.</string>
+    <string name="tags_safe_restored">Spremanje nije uspjelo i datoteka je vraćena točno kakva je bila.</string>
 </resources>

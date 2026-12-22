@@ -48,6 +48,7 @@ class McpTest {
     private var hidden = listOf<Song>()
     private var played: String? = null
     private var volume = -1
+    private var extraSongs = listOf<Song>()
     private var scan = 0 to 0
     private var created: Pair<String, List<String>>? = null
     private var reordered: List<String>? = null
@@ -60,7 +61,7 @@ class McpTest {
         StoneAutomation.host = object : AutomationHost {
             override val playback get() = PlaybackState(ready = true, title = "After Dark", artist = "Mr.Kitty", playing = false,
                 currentId = songs[0].id, queue = queue)
-            override val songs get() = this@McpTest.songs
+            override val songs get() = this@McpTest.songs + extraSongs
             override val playlists get() = myPlaylists
             override val theme = "dark"
             override val language = "es"
@@ -95,7 +96,11 @@ class McpTest {
         }
     }
 
-    @After fun stop() { StoneAutomation.host = null; HubIpc.enable(false) }
+    @After fun stop() {
+        StoneAutomation.host = null; HubIpc.enable(false)
+        com.zirakusa.stone.nativeapp.automation.actions.MetadataEdits.tagFiles = defaultTagFiles
+    }
+    private val defaultTagFiles = com.zirakusa.stone.nativeapp.automation.actions.MetadataEdits.tagFiles
 
     /** Tools run on the main looper, which Robolectric only advances when asked: call from another thread and pump it. */
     private fun <T> pumped(block: () -> T): T {
@@ -298,5 +303,63 @@ class McpTest {
         val full = AuthContext("f", "Total", AccessMode.FULL, emptySet())
         assertFalse(tool("backup_restore", caller = full).getBoolean("isError"))
         assertEquals(true, backupDialog)
+    }
+
+    /** A restored copy can name songs this phone does not have: playlist_list counts only the ones here. */
+    @Test fun playlistListCountsOnlySongsOnThisPhone() {
+        myPlaylists = listOf(StonePlaylist("custom-1", "Mix", listOf(songs[0].id, "local:content://elsewhere/9", songs[1].id)))
+        val list = tool("playlist_list").getJSONObject("structuredContent").getJSONArray("playlists")
+        assertEquals(2, list.getJSONObject(0).getInt("songs"))
+    }
+
+    /** A `.mmpt2` whose safe save fails as asked; it stands for the person's file. */
+    private class FailingFiles(var fail: Throwable?) : com.zirakusa.stone.nativeapp.automation.actions.MetadataEdits.TagFiles {
+        var writes = 0
+        override fun supports(uri: String) = uri.endsWith(".mmpt2")
+        override fun read(uri: String) = com.zirakusa.stone.nativeapp.data.library.tags.AudioTags("Old", "Artist", "Album", "Pop")
+        override fun write(uri: String, tags: com.zirakusa.stone.nativeapp.data.library.tags.AudioTags) { fail?.let { throw it }; writes++ }
+        override fun lyrics(uri: String) = "old lyrics"
+        override fun cover(uri: String): ByteArray? = null
+    }
+
+    /**
+     * 1.9.1: a save that the safe path refused (no room for the safety copy, an earlier save pending) or undid (the
+     * file was put back) is the tool's error, never a success, and the undo journal gets nothing.
+     */
+    @Test fun refusedOrRestoredSavesAreErrorsAndLeaveNoUndoEntry() {
+        val context = RuntimeEnvironment.getApplication()
+        // The metadata tools run where the player runs (they need its service, not the screen).
+        val service = org.robolectric.Robolectric.buildService(com.zirakusa.stone.nativeapp.playback.StonePlaybackService::class.java).create()
+        val file = Song("file:///sdcard/Music/safe-${System.nanoTime()}.mmpt2", "Safe", "Artist", "Album", "Pop", 200_000, 1, 1)
+        extraSongs = listOf(file)
+        val journal = com.zirakusa.stone.nativeapp.data.library.tags.EditJournal(context)
+        val lyrics = com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsOverrides(context)
+        val entries = journal.list().size
+        val files = FailingFiles(com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.NotEnoughSpace())
+        com.zirakusa.stone.nativeapp.automation.actions.MetadataEdits.tagFiles = { files }
+
+        val update = tool("metadata_update", JSONObject().put("songId", file.id).put("title", "New"))
+        assertTrue(update.getBoolean("isError"))
+        assertEquals("NOT_ENOUGH_SPACE", code(update))
+        files.fail = com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.Restored(java.io.IOException("disk"))
+        val restored = tool("metadata_set_lyrics", JSONObject().put("songId", file.id).put("lyrics", "[00:01.00] hola"))
+        assertTrue(restored.getBoolean("isError"))
+        assertEquals("FILE_RESTORED", code(restored))
+        assertNull("Stone keeps no lyrics the file did not get", lyrics.get(file.id))
+        files.fail = java.io.IOException(com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.UNFINISHED)
+        assertEquals("SAVE_PENDING", code(tool("metadata_update", JSONObject().put("songId", file.id).put("album", "X"))))
+        assertEquals("nothing to undo", entries, journal.list().size)
+
+        // The same edit once the file can be written: one entry, after the write.
+        files.fail = null
+        assertFalse(tool("metadata_update", JSONObject().put("songId", file.id).put("title", "New")).getBoolean("isError"))
+        assertEquals(1, files.writes)
+        assertEquals(entries + 1, journal.list().size)
+        // Its undo is refused the same way and the entry stays for a later try.
+        files.fail = com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.NotEnoughSpace()
+        val undo = tool("metadata_undo").getJSONObject("structuredContent")
+        assertEquals(0, undo.getInt("reverted"))
+        assertEquals(entries + 1, journal.list().size)
+        service.destroy()
     }
 }

@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Разбъркай всичко</string>
     <string name="lyrics_import_file">Импортиране на файл .lrc или .txt</string>
     <string name="lyrics_import_failed">Във файла няма четим текст на песен</string>
+    <string name="tags_recovered">Файл беше върнат както беше след прекъсната редакция на етикети.</string>
+    <string name="tags_recover_title">Редакцията на етикети е прекъсната</string>
+    <string name="tags_recover_message">Stone има нужда от разрешение, за да върне файла както беше. Ако песента е от избрана папка, изберете я отново в Настройки.</string>
+    <string name="tags_recover_allow">Разрешаване</string>
+    <string name="tags_recover_later">По-късно</string>
+    <string name="tags_safe_no_space">Няма място за резервно копие на файла, докато се променя; нищо не е променено.</string>
+    <string name="tags_safe_restored">Не можа да се запази и файлът беше върнат точно какъвто беше.</string>
 </resources>

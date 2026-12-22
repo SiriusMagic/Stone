@@ -19,7 +19,7 @@ import java.io.FileInputStream
 import java.io.RandomAccessFile
 import java.nio.channels.FileChannel
 
-/** Acceso a archivos para el editor de etiquetas (`.mmpt2`): permisos de Android, nombre, ruta y reescritura. */
+/** Acceso a archivos para el editor de etiquetas (`.mmpt2`): permisos de Android, nombre, ruta y reescritura segura. */
 object MediaFileIo {
     /** MediaStore files (found by "scan whole device") need the user's consent on Android 11+. */
     fun needsWriteConsent(context: Context, value: String): Boolean {
@@ -62,28 +62,65 @@ object MediaFileIo {
         else ParcelFileDescriptor.AutoCloseOutputStream(context.contentResolver.openFileDescriptor(uri, "rw")
             ?: error("El proveedor no permite modificar este archivo")).channel
 
-    fun copy(source: FileChannel, offset: Long, length: Long, target: FileChannel) {
-        var done = 0L
-        while (done < length) {
-            val moved = source.transferTo(offset + done, length - done, target)
-            check(moved > 0) { "Copia interrumpida" }
-            done += moved
+    /**
+     * Sustituye el contenido de [uri] por el de [replacement] (ya escrito entero aparte), en el sitio y sin dejarlo
+     * nunca roto: copia de seguridad sincronizada, marca de pendiente, escritura verificada (ver [SafeFileReplace]).
+     */
+    fun replaceWith(context: Context, uri: Uri, replacement: File) = safety(context).replace(target(context, uri), replacement)
+
+    fun safety(context: Context): SafeFileReplace {
+        val folder = File(context.filesDir, "tag-safety")
+        val storage = context.getSystemService(android.os.storage.StorageManager::class.java)
+        // The app's private files live on internal storage (UUID_DEFAULT). Allocatable bytes also count cache Android
+        // would clear for the app, as the platform recommends; never less than the file system's own free space.
+        return SafeFileReplace(folder) {
+            maxOf(runCatching { storage.getAllocatableBytes(android.os.storage.StorageManager.UUID_DEFAULT) }.getOrDefault(0L),
+                android.os.StatFs(context.filesDir.path).availableBytes)
+        }
+    }
+
+    /** The person's file as a [SafeFileReplace.Target]. */
+    fun target(context: Context, uri: Uri) = object : SafeFileReplace.Target {
+        override val key = uri.toString()
+        override fun read(): java.io.InputStream = MediaFileIo.open(context, uri)
+        override fun open(): SafeFileReplace.Sink {
+            val channel = openWritable(context, uri).apply { position(0) }
+            return object : SafeFileReplace.Sink {
+                override fun write(bytes: ByteArray, length: Int) {
+                    val buffer = java.nio.ByteBuffer.wrap(bytes, 0, length)
+                    while (buffer.hasRemaining()) channel.write(buffer)
+                }
+                override fun truncate(size: Long) { channel.truncate(size) }
+                override fun sync() = channel.force(true)
+                override fun close() = channel.close()
+            }
         }
     }
 
     /**
-     * Sustituye el contenido de [uri] por el de [replacement] (ya escrito entero aparte), en el sitio: el archivo
-     * conserva su nombre, su carpeta y su dirección.
+     * Finishes saves the app could not finish (it died while writing), without asking anything. Runs from any part of
+     * Stone that starts first (the screen, the player or Arka's channel), under [SafeFileReplace]'s lock. A file whose
+     * access Android took away stays pending, untouched, until the screen asks the person for it ([pendingBlocked]);
+     * meanwhile a new save of that file is refused, because [SafeFileReplace.replace] first finishes the earlier one.
+     * Returns how many files were put back and the entries that could not be finished.
      */
-    fun replaceWith(context: Context, uri: Uri, replacement: File) {
-        val expected = replacement.length()
-        check(expected > 0) { "La copia temporal está vacía" }
-        openWritable(context, uri).use { output ->
-            output.position(0)
-            FileInputStream(replacement).use { copy(it.channel, 0, expected, output) }
-            output.truncate(expected)
-            output.force(true)
+    fun recoverPending(context: Context): Pair<Int, List<SafeFileReplace.Pending>> {
+        val safety = safety(context)
+        var restored = 0
+        val blocked = safety.pending().filter { entry ->
+            runCatching {
+                if (safety.recover(entry, target(context, entry.key.toUri())) == SafeFileReplace.Recovery.RESTORED) restored++
+                false
+            }.getOrElse { true }
         }
+        return restored to blocked
+    }
+
+    /** What to tell the person when a save failed: the safety refusals in their language, else the error itself. */
+    fun describe(resources: android.content.res.Resources, error: Throwable): String = when (error) {
+        is SafeFileReplace.NotEnoughSpace -> resources.getString(com.zirakusa.stone.nativeapp.R.string.tags_safe_no_space)
+        is SafeFileReplace.Restored -> resources.getString(com.zirakusa.stone.nativeapp.R.string.tags_safe_restored)
+        else -> error.message.orEmpty()
     }
 
     /** Human readable location (/storage/...) for the editor's "Ruta del archivo". */

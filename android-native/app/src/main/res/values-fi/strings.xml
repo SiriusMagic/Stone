@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Sekoita kaikki</string>
     <string name="lyrics_import_file">Tuo .lrc- tai .txt-tiedosto</string>
     <string name="lyrics_import_failed">Tiedostossa ei ole luettavia sanoja</string>
+    <string name="tags_recovered">Tiedosto palautettiin ennalleen keskeytyneen tunnistemuokkauksen jälkeen.</string>
+    <string name="tags_recover_title">Tunnistemuokkaus keskeytyi</string>
+    <string name="tags_recover_message">Stone tarvitsee luvan palauttaakseen tiedoston ennalleen. Jos kappale on valitusta kansiosta, valitse se uudelleen asetuksissa.</string>
+    <string name="tags_recover_allow">Salli</string>
+    <string name="tags_recover_later">Myöhemmin</string>
+    <string name="tags_safe_no_space">Tiedoston muuttamisen ajaksi ei ole tilaa varmuuskopiolle; mitään ei muutettu.</string>
+    <string name="tags_safe_restored">Tallennus epäonnistui, ja tiedosto palautettiin täsmälleen ennalleen.</string>
 </resources>

@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Barreja-ho tot</string>
     <string name="lyrics_import_file">Importa un fitxer .lrc o .txt</string>
     <string name="lyrics_import_failed">Aquest fitxer no té una lletra llegible</string>
+    <string name="tags_recovered">Un fitxer ha tornat a com era després d\'una edició d\'etiquetes interrompuda.</string>
+    <string name="tags_recover_title">Edició d\'etiquetes interrompuda</string>
+    <string name="tags_recover_message">Stone necessita permís per tornar el fitxer a com era. Si la cançó és d\'una carpeta triada, torna-la a triar a Configuració.</string>
+    <string name="tags_recover_allow">Dona permís</string>
+    <string name="tags_recover_later">Més tard</string>
+    <string name="tags_safe_no_space">No hi ha espai per desar una còpia de seguretat del fitxer mentre canvia; no s’ha canviat res.</string>
+    <string name="tags_safe_restored">No s’ha pogut desar i el fitxer ha tornat exactament com era.</string>
 </resources>

@@ -94,6 +94,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
     val state by library.state.collectAsStateWithLifecycle()
     val player by playback.state.collectAsStateWithLifecycle()
     com.zirakusa.stone.nativeapp.feature.settings.BackupHost(playback)
+    com.zirakusa.stone.nativeapp.feature.player.tags.TagSafetyHost()
     AutomationBridge(playback, library, state, player, theme, language,
         onTheme = { theme = it; settingsStore.setTheme(it) },
         onLanguage = { language = it; settingsStore.setLanguage(it); (context as? Activity)?.recreate() },

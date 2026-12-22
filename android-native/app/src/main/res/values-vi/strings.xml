@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Phát ngẫu nhiên tất cả</string>
     <string name="lyrics_import_file">Nhập tệp .lrc hoặc .txt</string>
     <string name="lyrics_import_failed">Tệp đó không có lời bài hát đọc được</string>
+    <string name="tags_recovered">Một tệp đã được trả về như cũ sau khi việc chỉnh sửa thẻ bị gián đoạn.</string>
+    <string name="tags_recover_title">Chỉnh sửa thẻ bị gián đoạn</string>
+    <string name="tags_recover_message">Stone cần quyền để trả tệp về như cũ. Nếu bài hát nằm trong thư mục đã chọn, hãy chọn lại thư mục đó trong Cài đặt.</string>
+    <string name="tags_recover_allow">Cho phép</string>
+    <string name="tags_recover_later">Để sau</string>
+    <string name="tags_safe_no_space">Không đủ chỗ để giữ bản sao an toàn của tệp trong khi thay đổi; không có gì bị thay đổi.</string>
+    <string name="tags_safe_restored">Không lưu được và tệp đã được trả lại y như cũ.</string>
 </resources>

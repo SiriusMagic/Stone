@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Jaukt visu</string>
     <string name="lyrics_import_file">Importēt .lrc vai .txt failu</string>
     <string name="lyrics_import_failed">Šajā failā nav lasāmu dziesmas vārdu</string>
+    <string name="tags_recovered">Pēc pārtrauktas tagu rediģēšanas fails tika atjaunots iepriekšējā stāvoklī.</string>
+    <string name="tags_recover_title">Tagu rediģēšana pārtraukta</string>
+    <string name="tags_recover_message">Stone vajag atļauju atjaunot failu iepriekšējā stāvoklī. Ja dziesma ir no izvēlētas mapes, izvēlieties to vēlreiz iestatījumos.</string>
+    <string name="tags_recover_allow">Atļaut</string>
+    <string name="tags_recover_later">Vēlāk</string>
+    <string name="tags_safe_no_space">Nav vietas faila drošības kopijai izmaiņu laikā; nekas netika mainīts.</string>
+    <string name="tags_safe_restored">Neizdevās saglabāt, un fails tika atjaunots tieši tāds, kāds bija.</string>
 </resources>

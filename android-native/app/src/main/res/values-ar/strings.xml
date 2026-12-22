@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">تشغيل الكل عشوائيًا</string>
     <string name="lyrics_import_file">استيراد ملف ‎.lrc‎ أو ‎.txt</string>
     <string name="lyrics_import_failed">لا يحتوي هذا الملف على كلمات مقروءة</string>
+    <string name="tags_recovered">أُعيد ملف إلى حالته بعد تعديل وسوم توقف.</string>
+    <string name="tags_recover_title">توقف تعديل الوسوم</string>
+    <string name="tags_recover_message">يحتاج Stone إلى إذن لإعادة الملف إلى حالته. إذا كانت الأغنية من مجلد مختار، فاختره مرة أخرى في الإعدادات.</string>
+    <string name="tags_recover_allow">السماح</string>
+    <string name="tags_recover_later">لاحقًا</string>
+    <string name="tags_safe_no_space">لا توجد مساحة للاحتفاظ بنسخة أمان من الملف أثناء تغييره؛ لم يتغير شيء.</string>
+    <string name="tags_safe_restored">تعذّر الحفظ وأُعيد الملف تمامًا كما كان.</string>
 </resources>

@@ -76,7 +76,8 @@ import java.io.ByteArrayOutputStream
     fun save() = writeGate(song.uri) {
         scope.launch {
             busy = true
-            error = withContext(Dispatchers.IO) { runCatching { editor.write(song.uri, tags) }.exceptionOrNull()?.message }
+            error = withContext(Dispatchers.IO) { runCatching { editor.write(song.uri, tags) }.exceptionOrNull()
+                ?.let { com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo.describe(stoneResources, it) } }
             busy = false
             if (error == null) {
                 android.widget.Toast.makeText(context, R.string.tags_saved_in_file, android.widget.Toast.LENGTH_SHORT).show()

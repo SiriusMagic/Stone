@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">ערבוב של הכול</string>
     <string name="lyrics_import_file">ייבוא קובץ ‎.lrc‎ או ‎.txt</string>
     <string name="lyrics_import_failed">בקובץ הזה אין מילים קריאות</string>
+    <string name="tags_recovered">קובץ הוחזר למצבו אחרי עריכת תגיות שנקטעה.</string>
+    <string name="tags_recover_title">עריכת התגיות נקטעה</string>
+    <string name="tags_recover_message">Stone צריך הרשאה כדי להחזיר את הקובץ למצבו. אם השיר מתיקייה שנבחרה, יש לבחור אותה שוב בהגדרות.</string>
+    <string name="tags_recover_allow">לאשר</string>
+    <string name="tags_recover_later">אחר כך</string>
+    <string name="tags_safe_no_space">אין מקום לעותק ביטחון של הקובץ בזמן השינוי; שום דבר לא השתנה.</string>
+    <string name="tags_safe_restored">השמירה נכשלה והקובץ הוחזר בדיוק כפי שהיה.</string>
 </resources>

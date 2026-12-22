@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Skommel alles</string>
     <string name="lyrics_import_file">Voer .lrc- of .txt-lêer in</string>
     <string name="lyrics_import_failed">Daardie lêer het geen leesbare lirieke nie</string>
+    <string name="tags_recovered">\'n Lêer is teruggestel soos dit was ná \'n onderbreekte etiketwysiging.</string>
+    <string name="tags_recover_title">Etiketwysiging onderbreek</string>
+    <string name="tags_recover_message">Stone het toestemming nodig om die lêer terug te stel soos dit was. As die liedjie uit \'n gekose gids kom, kies dit weer in Instellings.</string>
+    <string name="tags_recover_allow">Gee toestemming</string>
+    <string name="tags_recover_later">Later</string>
+    <string name="tags_safe_no_space">Daar is nie plek vir ’n veiligheidskopie van die lêer terwyl dit verander nie; niks is verander nie.</string>
+    <string name="tags_safe_restored">Dit kon nie gestoor word nie en die lêer is presies teruggesit soos dit was.</string>
 </resources>

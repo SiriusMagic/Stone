@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Acak semua</string>
     <string name="lyrics_import_file">Impor file .lrc atau .txt</string>
     <string name="lyrics_import_failed">File itu tidak berisi lirik yang terbaca</string>
+    <string name="tags_recovered">Sebuah file dikembalikan seperti semula setelah edit tag terputus.</string>
+    <string name="tags_recover_title">Edit tag terputus</string>
+    <string name="tags_recover_message">Stone memerlukan izin untuk mengembalikan file seperti semula. Jika lagu berasal dari folder yang dipilih, pilih lagi di Setelan.</string>
+    <string name="tags_recover_allow">Izinkan</string>
+    <string name="tags_recover_later">Nanti</string>
+    <string name="tags_safe_no_space">Tidak ada ruang untuk menyimpan salinan pengaman file selama diubah; tidak ada yang diubah.</string>
+    <string name="tags_safe_restored">Gagal disimpan dan file dikembalikan persis seperti semula.</string>
 </resources>

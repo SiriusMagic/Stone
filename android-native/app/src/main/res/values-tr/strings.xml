@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Tümünü karıştır</string>
     <string name="lyrics_import_file">.lrc veya .txt dosyası içe aktar</string>
     <string name="lyrics_import_failed">Bu dosyada okunabilir şarkı sözü yok</string>
+    <string name="tags_recovered">Yarıda kalan bir etiket düzenlemesinden sonra dosya eski hâline döndürüldü.</string>
+    <string name="tags_recover_title">Etiket düzenlemesi yarıda kaldı</string>
+    <string name="tags_recover_message">Stone\'ın dosyayı eski hâline döndürmek için izne ihtiyacı var. Şarkı seçilen bir klasördense Ayarlar\'da onu yeniden seçin.</string>
+    <string name="tags_recover_allow">İzin ver</string>
+    <string name="tags_recover_later">Daha sonra</string>
+    <string name="tags_safe_no_space">Dosya değişirken güvenlik kopyası tutacak yer yok; hiçbir şey değişmedi.</string>
+    <string name="tags_safe_restored">Kaydedilemedi ve dosya tam olarak eski hâline geri getirildi.</string>
 </resources>

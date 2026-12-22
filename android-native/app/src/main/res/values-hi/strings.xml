@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">सब शफ़ल करें</string>
     <string name="lyrics_import_file">.lrc या .txt फ़ाइल आयात करें</string>
     <string name="lyrics_import_failed">इस फ़ाइल में पढ़ने योग्य बोल नहीं हैं</string>
+    <string name="tags_recovered">रुके हुए टैग संपादन के बाद एक फ़ाइल पहले जैसी कर दी गई।</string>
+    <string name="tags_recover_title">टैग संपादन रुक गया</string>
+    <string name="tags_recover_message">फ़ाइल को पहले जैसा करने के लिए Stone को अनुमति चाहिए। अगर गाना चुने गए फ़ोल्डर का है, तो सेटिंग में उसे फिर से चुनें।</string>
+    <string name="tags_recover_allow">अनुमति दें</string>
+    <string name="tags_recover_later">बाद में</string>
+    <string name="tags_safe_no_space">फ़ाइल बदलते समय सुरक्षा प्रति रखने की जगह नहीं है; कुछ नहीं बदला गया।</string>
+    <string name="tags_safe_restored">सहेजा नहीं जा सका और फ़ाइल ठीक पहले जैसी वापस रख दी गई।</string>
 </resources>

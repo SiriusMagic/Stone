@@ -583,4 +583,11 @@
     <string name="shortcut_shuffle_all">Alles zufällig</string>
     <string name="lyrics_import_file">.lrc- oder .txt-Datei importieren</string>
     <string name="lyrics_import_failed">Diese Datei enthält keinen lesbaren Songtext</string>
+    <string name="tags_recovered">Eine Datei wurde nach einer unterbrochenen Tag-Bearbeitung wiederhergestellt.</string>
+    <string name="tags_recover_title">Tag-Bearbeitung unterbrochen</string>
+    <string name="tags_recover_message">Stone braucht eine Berechtigung, um die Datei wiederherzustellen. Stammt der Titel aus einem gewählten Ordner, wähle ihn in den Einstellungen erneut.</string>
+    <string name="tags_recover_allow">Erlauben</string>
+    <string name="tags_recover_later">Später</string>
+    <string name="tags_safe_no_space">Kein Platz für eine Sicherheitskopie der Datei während der Änderung; nichts wurde geändert.</string>
+    <string name="tags_safe_restored">Speichern fehlgeschlagen; die Datei wurde genau so wiederhergestellt, wie sie war.</string>
 </resources>

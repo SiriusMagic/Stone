@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Maišyti viską</string>
     <string name="lyrics_import_file">Importuoti .lrc arba .txt failą</string>
     <string name="lyrics_import_failed">Šiame faile nėra skaitomų dainos žodžių</string>
+    <string name="tags_recovered">Po nutraukto žymų redagavimo failas grąžintas į buvusią būseną.</string>
+    <string name="tags_recover_title">Žymų redagavimas nutrauktas</string>
+    <string name="tags_recover_message">„Stone“ reikia leidimo grąžinti failą į buvusią būseną. Jei daina iš pasirinkto aplanko, pasirinkite jį iš naujo nustatymuose.</string>
+    <string name="tags_recover_allow">Leisti</string>
+    <string name="tags_recover_later">Vėliau</string>
+    <string name="tags_safe_no_space">Nėra vietos atsarginei failo kopijai keitimo metu; niekas nepakeista.</string>
+    <string name="tags_safe_restored">Išsaugoti nepavyko, failas grąžintas lygiai toks, koks buvo.</string>
 </resources>

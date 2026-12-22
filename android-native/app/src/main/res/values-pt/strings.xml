@@ -583,4 +583,11 @@
     <string name="shortcut_shuffle_all">Misturar tudo</string>
     <string name="lyrics_import_file">Importar arquivo .lrc ou .txt</string>
     <string name="lyrics_import_failed">Esse arquivo não tem uma letra legível</string>
+    <string name="tags_recovered">Um arquivo voltou a ser como era após uma edição de tags interrompida.</string>
+    <string name="tags_recover_title">Edição de tags interrompida</string>
+    <string name="tags_recover_message">O Stone precisa de permissão para devolver o arquivo ao que era. Se a música é de uma pasta escolhida, escolha-a de novo em Configurações.</string>
+    <string name="tags_recover_allow">Permitir</string>
+    <string name="tags_recover_later">Mais tarde</string>
+    <string name="tags_safe_no_space">Não há espaço para manter uma cópia de segurança do arquivo durante a alteração; nada foi alterado.</string>
+    <string name="tags_safe_restored">Não foi possível salvar e o arquivo voltou exatamente como estava.</string>
 </resources>

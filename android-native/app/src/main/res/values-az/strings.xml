@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Hamısını qarışdır</string>
     <string name="lyrics_import_file">.lrc və ya .txt faylı idxal et</string>
     <string name="lyrics_import_failed">Bu faylda oxunaqlı söz yoxdur</string>
+    <string name="tags_recovered">Yarımçıq qalan teq redaktəsindən sonra fayl əvvəlki halına qaytarıldı.</string>
+    <string name="tags_recover_title">Teq redaktəsi yarımçıq qaldı</string>
+    <string name="tags_recover_message">Stone faylı əvvəlki halına qaytarmaq üçün icazə istəyir. Mahnı seçilmiş qovluqdandırsa, onu Ayarlarda yenidən seçin.</string>
+    <string name="tags_recover_allow">İcazə ver</string>
+    <string name="tags_recover_later">Sonra</string>
+    <string name="tags_safe_no_space">Fayl dəyişərkən təhlükəsizlik nüsxəsi üçün yer yoxdur; heç nə dəyişmədi.</string>
+    <string name="tags_safe_restored">Saxlamaq mümkün olmadı və fayl tam əvvəlki kimi qaytarıldı.</string>
 </resources>

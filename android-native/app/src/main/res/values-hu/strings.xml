@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">Összes keverése</string>
     <string name="lyrics_import_file">.lrc vagy .txt fájl importálása</string>
     <string name="lyrics_import_failed">Ebben a fájlban nincs olvasható dalszöveg</string>
+    <string name="tags_recovered">Egy fájl visszaállt az eredeti állapotába egy megszakadt címkeszerkesztés után.</string>
+    <string name="tags_recover_title">A címkeszerkesztés megszakadt</string>
+    <string name="tags_recover_message">A Stone-nak engedély kell a fájl visszaállításához. Ha a dal egy kiválasztott mappából való, válaszd ki újra a Beállításokban.</string>
+    <string name="tags_recover_allow">Engedélyezés</string>
+    <string name="tags_recover_later">Később</string>
+    <string name="tags_safe_no_space">Nincs hely a fájl biztonsági másolatához a módosítás idejére; semmi sem változott.</string>
+    <string name="tags_safe_restored">Nem sikerült menteni, a fájl pontosan az eredeti állapotába került vissza.</string>
 </resources>

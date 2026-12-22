@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">എല്ലാം ഷഫിൾ ചെയ്യുക</string>
     <string name="lyrics_import_file">.lrc അല്ലെങ്കിൽ .txt ഫയൽ ഇമ്പോർട്ട് ചെയ്യുക</string>
     <string name="lyrics_import_failed">ആ ഫയലിൽ വായിക്കാവുന്ന വരികളില്ല</string>
+    <string name="tags_recovered">തടസ്സപ്പെട്ട ടാഗ് എഡിറ്റിന് ശേഷം ഫയൽ പഴയതുപോലെ തിരികെ വച്ചു.</string>
+    <string name="tags_recover_title">ടാഗ് എഡിറ്റ് തടസ്സപ്പെട്ടു</string>
+    <string name="tags_recover_message">ഫയൽ പഴയതുപോലെ തിരികെ വയ്ക്കാൻ Stone-ന് അനുമതി വേണം. പാട്ട് തിരഞ്ഞെടുത്ത ഫോൾഡറിലേതാണെങ്കിൽ ക്രമീകരണത്തിൽ അത് വീണ്ടും തിരഞ്ഞെടുക്കുക.</string>
+    <string name="tags_recover_allow">അനുവദിക്കുക</string>
+    <string name="tags_recover_later">പിന്നീട്</string>
+    <string name="tags_safe_no_space">ഫയൽ മാറുമ്പോൾ സുരക്ഷാ പകർപ്പ് സൂക്ഷിക്കാൻ ഇടമില്ല; ഒന്നും മാറ്റിയിട്ടില്ല.</string>
+    <string name="tags_safe_restored">സേവ് ചെയ്യാനായില്ല, ഫയൽ പഴയതുപോലെ തിരികെ വെച്ചു.</string>
 </resources>

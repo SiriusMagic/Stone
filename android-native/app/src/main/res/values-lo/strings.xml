@@ -580,4 +580,11 @@
     <string name="shortcut_shuffle_all">ສຸ່ມທັງໝົດ</string>
     <string name="lyrics_import_file">ນຳເຂົ້າໄຟລ໌ .lrc ຫຼື .txt</string>
     <string name="lyrics_import_failed">ໄຟລ໌ນັ້ນບໍ່ມີເນື້ອເພງທີ່ອ່ານໄດ້</string>
+    <string name="tags_recovered">ໄຟລ໌ໜຶ່ງຖືກກັບຄືນເປັນຄືເກົ່າ ຫຼັງຈາກການແກ້ໄຂແທັກຖືກຂັດຈັງຫວະ.</string>
+    <string name="tags_recover_title">ການແກ້ໄຂແທັກຖືກຂັດຈັງຫວະ</string>
+    <string name="tags_recover_message">Stone ຕ້ອງການອະນຸຍາດເພື່ອກັບຄືນໄຟລ໌ເປັນຄືເກົ່າ. ຖ້າເພງມາຈາກໂຟນເດີທີ່ເລືອກ, ໃຫ້ເລືອກມັນອີກຄັ້ງໃນການຕັ້ງຄ່າ.</string>
+    <string name="tags_recover_allow">ອະນຸຍາດ</string>
+    <string name="tags_recover_later">ພາຍຫຼັງ</string>
+    <string name="tags_safe_no_space">ບໍ່ມີບ່ອນເກັບສຳເນົາຄວາມປອດໄພຂອງໄຟລ໌ໃນຂະນະປ່ຽນ; ບໍ່ມີຫຍັງຖືກປ່ຽນ.</string>
+    <string name="tags_safe_restored">ບັນທຶກບໍ່ໄດ້ ແລະ ໄຟລ໌ຖືກສົ່ງຄືນຄືເກົ່າທຸກຢ່າງ.</string>
 </resources>
