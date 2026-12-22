@@ -587,4 +587,12 @@
     <string name="tags_recover_later">後で</string>
     <string name="tags_safe_no_space">変更中にファイルの安全コピーを保存する空き容量がありません。何も変更していません。</string>
     <string name="tags_safe_restored">保存できなかったため、ファイルを元の状態にそのまま戻しました。</string>
+    <string name="tags_safe_not_restored">ファイルの保存も復元もまだできていません。Stone は安全コピーを保持し、次に開いたときに元に戻します。</string>
+    <string name="tags_safe_pending">このファイルの前回の編集が途中で止まり、まだ完了していません。完了するには Stone をもう一度開いてください。</string>
+    <string name="tags_lost_title">ファイルを復元できませんでした</string>
+    <string name="tags_lost_message">「%1$s」のタグ編集が中断され、安全コピーも残っていないため、Stone は元に戻せません。ファイルが壊れている可能性があります。了承すると再び編集できるようになります。</string>
+    <string name="tags_lost_ok">了解</string>
+    <string name="backup_save_failed_kept">バックアップを保存できませんでした。選んだファイルの内容はそのままです。</string>
+    <string name="backup_save_failed_lost">バックアップを保存できず、選んだファイルの元の内容も戻せませんでした。</string>
+    <string name="backup_target_too_large">このファイルは大きすぎて置き換えられません。別のファイルを選ぶか新しく作成してください。</string>
 </resources>

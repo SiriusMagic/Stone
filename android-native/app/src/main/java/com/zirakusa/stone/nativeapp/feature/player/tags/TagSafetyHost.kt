@@ -13,7 +13,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.core.net.toUri
 import com.zirakusa.stone.nativeapp.R
-import com.zirakusa.stone.nativeapp.data.library.tags.AudioTagEditor
 import com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo
 import com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
@@ -23,13 +22,13 @@ import kotlinx.coroutines.withContext
 
 /**
  * The same, without a screen: the first thing that starts in Stone's process (Arka's channel, created before the
- * player or the screen) clears the leftovers at once and finishes interrupted saves in the background. What needs
- * the person's permission waits, untouched, for [TagSafetyHost].
+ * player or the screen) clears the leftovers and finishes interrupted saves on a background thread (any edit that
+ * starts meanwhile waits for the leftovers to be cleared first). What needs the person waits, untouched, for
+ * [TagSafetyHost].
  */
 object TagSafety {
     fun atProcessStart(context: android.content.Context) {
         val app = context.applicationContext
-        AudioTagEditor.clearLeftovers(app)
         Thread({ runCatching { MediaFileIo.recoverPending(app) } }, "stone-tag-safety").start()
     }
 }
@@ -45,18 +44,35 @@ object TagSafety {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var needsAccess by remember { mutableStateOf<SafeFileReplace.Pending?>(null) }
+    var lost by remember { mutableStateOf<Pair<SafeFileReplace.Pending, String>?>(null) }
     val restored = stringResource(R.string.tags_recovered)
     suspend fun recoverAll() {
-        val (fixed, blocked) = withContext(Dispatchers.IO) { MediaFileIo.recoverPending(context) }
-        if (fixed > 0) Toast.makeText(context, restored, Toast.LENGTH_LONG).show()
-        needsAccess = blocked.firstOrNull()
+        val report = withContext(Dispatchers.IO) { MediaFileIo.recoverPending(context) }
+        if (report.restored > 0) Toast.makeText(context, restored, Toast.LENGTH_LONG).show()
+        needsAccess = report.blocked.firstOrNull()
+        lost = report.lost.firstOrNull()?.let { entry ->
+            entry to withContext(Dispatchers.IO) {
+                runCatching { MediaFileIo.displayPath(context, entry.key).substringAfterLast('/') }.getOrDefault(entry.key)
+            }
+        }
     }
     val grant = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) { result ->
         if (result.resultCode == Activity.RESULT_OK) scope.launch { recoverAll() }
     }
-    LaunchedEffect(Unit) {
-        withContext(Dispatchers.IO) { AudioTagEditor.clearLeftovers(context) }
-        recoverAll()
+    // Leftovers are cleared inside recoverPending, on the IO thread, before anything is recovered.
+    LaunchedEffect(Unit) { recoverAll() }
+    // A file whose backup is gone cannot be put back: say so once; after «Entendido» it can be edited again.
+    if (needsAccess == null) lost?.let { (entry, name) ->
+        AlertDialog(onDismissRequest = {},
+            title = { ImmersiveWindowEffect(); Text(stringResource(R.string.tags_lost_title)) },
+            text = { Text(stringResource(R.string.tags_lost_message, name)) },
+            confirmButton = { TextButton(onClick = {
+                lost = null
+                scope.launch {
+                    withContext(Dispatchers.IO) { MediaFileIo.safety(context).abandon(entry) }
+                    recoverAll()
+                }
+            }) { Text(stringResource(R.string.tags_lost_ok)) } })
     }
     needsAccess?.let { entry ->
         AlertDialog(onDismissRequest = { needsAccess = null },

@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Més tard</string>
     <string name="tags_safe_no_space">No hi ha espai per desar una còpia de seguretat del fitxer mentre canvia; no s’ha canviat res.</string>
     <string name="tags_safe_restored">No s’ha pogut desar i el fitxer ha tornat exactament com era.</string>
+    <string name="tags_safe_not_restored">Encara no s’ha pogut desar ni tornar el fitxer; Stone en guarda la còpia de seguretat i el tornarà quan s’obri de nou.</string>
+    <string name="tags_safe_pending">Una edició anterior d’aquest fitxer es va interrompre i encara no s’ha acabat; torna a obrir Stone per acabar-la.</string>
+    <string name="tags_lost_title">No s’ha pogut recuperar un fitxer</string>
+    <string name="tags_lost_message">Una edició d’etiquetes de «%1$s» es va interrompre i la còpia de seguretat ja no existeix, així que Stone no el pot tornar; pot haver quedat malmès. En acceptar el podràs tornar a editar.</string>
+    <string name="tags_lost_ok">Entesos</string>
+    <string name="backup_save_failed_kept">No s’ha pogut desar la còpia; el fitxer triat conserva el que tenia.</string>
+    <string name="backup_save_failed_lost">No s’ha pogut desar la còpia ni tornar el que tenia el fitxer triat.</string>
+    <string name="backup_target_too_large">Aquest fitxer és massa gran per substituir-lo; tria’n un altre o crea’n un de nou.</string>
 </resources>

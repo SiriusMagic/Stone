@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Để sau</string>
     <string name="tags_safe_no_space">Không đủ chỗ để giữ bản sao an toàn của tệp trong khi thay đổi; không có gì bị thay đổi.</string>
     <string name="tags_safe_restored">Không lưu được và tệp đã được trả lại y như cũ.</string>
+    <string name="tags_safe_not_restored">Chưa thể lưu hay trả lại tệp; Stone giữ bản sao an toàn và sẽ trả tệp về như cũ khi mở lại.</string>
+    <string name="tags_safe_pending">Lần chỉnh sửa trước của tệp này bị ngắt giữa chừng và chưa xong; hãy mở lại Stone để hoàn tất.</string>
+    <string name="tags_lost_title">Không thể khôi phục một tệp</string>
+    <string name="tags_lost_message">Lần chỉnh sửa thẻ của “%1$s” bị ngắt và bản sao an toàn không còn, nên Stone không thể trả nó về như cũ; tệp có thể đã hỏng. Sau khi chấp nhận, bạn có thể chỉnh sửa lại.</string>
+    <string name="tags_lost_ok">Đã hiểu</string>
+    <string name="backup_save_failed_kept">Không lưu được bản sao lưu; tệp đã chọn vẫn giữ nội dung cũ.</string>
+    <string name="backup_save_failed_lost">Không lưu được bản sao lưu và cũng không trả lại được nội dung cũ của tệp đã chọn.</string>
+    <string name="backup_target_too_large">Tệp đó quá lớn để thay thế; hãy chọn tệp khác hoặc tạo tệp mới.</string>
 </resources>

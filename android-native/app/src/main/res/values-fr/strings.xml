@@ -590,4 +590,12 @@
     <string name="tags_recover_later">Plus tard</string>
     <string name="tags_safe_no_space">Pas assez d’espace pour garder une copie de sécurité du fichier pendant la modification ; rien n’a été changé.</string>
     <string name="tags_safe_restored">L’enregistrement a échoué et le fichier a été remis exactement comme avant.</string>
+    <string name="tags_safe_not_restored">Le fichier n’a pas encore pu être enregistré ni remis en place ; Stone garde sa copie de sécurité et le remettra tel quel à la prochaine ouverture.</string>
+    <string name="tags_safe_pending">Une modification précédente de ce fichier a été interrompue et n’est pas terminée ; rouvrez Stone pour la terminer.</string>
+    <string name="tags_lost_title">Un fichier n’a pas pu être récupéré</string>
+    <string name="tags_lost_message">Une modification des tags de « %1$s » a été interrompue et sa copie de sécurité n’existe plus : Stone ne peut pas le remettre tel quel ; il est peut-être endommagé. Après avoir accepté, vous pourrez le modifier à nouveau.</string>
+    <string name="tags_lost_ok">Compris</string>
+    <string name="backup_save_failed_kept">La sauvegarde n’a pas pu être enregistrée ; le fichier choisi garde son contenu.</string>
+    <string name="backup_save_failed_lost">La sauvegarde n’a pas pu être enregistrée et l’ancien contenu du fichier choisi n’a pas pu être remis.</string>
+    <string name="backup_target_too_large">Ce fichier est trop volumineux pour être remplacé ; choisissez-en un autre ou créez-en un nouveau.</string>
 </resources>

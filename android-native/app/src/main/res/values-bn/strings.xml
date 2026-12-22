@@ -587,4 +587,12 @@
     <string name="tags_recover_later">পরে</string>
     <string name="tags_safe_no_space">ফাইল বদলানোর সময় নিরাপত্তা কপি রাখার জায়গা নেই; কিছুই বদলানো হয়নি।</string>
     <string name="tags_safe_restored">সংরক্ষণ করা যায়নি এবং ফাইলটি ঠিক আগের মতো ফিরিয়ে দেওয়া হয়েছে।</string>
+    <string name="tags_safe_not_restored">ফাইলটি এখনও সংরক্ষণ বা ফেরত দেওয়া যায়নি; Stone নিরাপত্তা কপি রাখছে এবং আবার খুললে ফেরত দেবে।</string>
+    <string name="tags_safe_pending">এই ফাইলের আগের সম্পাদনা মাঝপথে থেমে গেছে এবং এখনও শেষ হয়নি; শেষ করতে Stone আবার খুলুন।</string>
+    <string name="tags_lost_title">একটি ফাইল পুনরুদ্ধার করা যায়নি</string>
+    <string name="tags_lost_message">«%1$s»-এর ট্যাগ সম্পাদনা থেমে গেছে এবং এর নিরাপত্তা কপি আর নেই, তাই Stone এটি আগের মতো ফেরত দিতে পারছে না; এটি ক্ষতিগ্রস্ত হতে পারে। গ্রহণ করার পর আবার সম্পাদনা করতে পারবেন।</string>
+    <string name="tags_lost_ok">বুঝেছি</string>
+    <string name="backup_save_failed_kept">কপি সংরক্ষণ করা যায়নি; বেছে নেওয়া ফাইলে আগের সবকিছু আছে।</string>
+    <string name="backup_save_failed_lost">কপি সংরক্ষণ করা যায়নি এবং বেছে নেওয়া ফাইলের আগের বিষয়বস্তু ফেরত দেওয়া যায়নি।</string>
+    <string name="backup_target_too_large">ফাইলটি প্রতিস্থাপনের জন্য খুব বড়; অন্য একটি বেছে নিন বা নতুন তৈরি করুন।</string>
 </resources>

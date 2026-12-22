@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Daha sonra</string>
     <string name="tags_safe_no_space">Dosya değişirken güvenlik kopyası tutacak yer yok; hiçbir şey değişmedi.</string>
     <string name="tags_safe_restored">Kaydedilemedi ve dosya tam olarak eski hâline geri getirildi.</string>
+    <string name="tags_safe_not_restored">Dosya henüz kaydedilemedi ya da geri getirilemedi; Stone güvenlik kopyasını tutuyor ve yeniden açıldığında dosyayı eski hâline getirecek.</string>
+    <string name="tags_safe_pending">Bu dosyanın önceki düzenlemesi yarıda kesildi ve henüz bitmedi; bitirmek için Stone’u yeniden açın.</string>
+    <string name="tags_lost_title">Bir dosya kurtarılamadı</string>
+    <string name="tags_lost_message">“%1$s” dosyasının etiket düzenlemesi yarıda kesildi ve güvenlik kopyası artık yok, bu yüzden Stone onu eski hâline getiremiyor; hasar görmüş olabilir. Kabul ettikten sonra yeniden düzenleyebilirsiniz.</string>
+    <string name="tags_lost_ok">Anladım</string>
+    <string name="backup_save_failed_kept">Yedek kaydedilemedi; seçilen dosya içeriğini koruyor.</string>
+    <string name="backup_save_failed_lost">Yedek kaydedilemedi ve seçilen dosyanın önceki içeriği geri getirilemedi.</string>
+    <string name="backup_target_too_large">Bu dosya değiştirilemeyecek kadar büyük; başka birini seçin ya da yeni bir dosya oluşturun.</string>
 </resources>

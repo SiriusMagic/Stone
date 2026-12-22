@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Касније</string>
     <string name="tags_safe_no_space">Нема места за сигурносну копију датотеке док се мења; ништа није промењено.</string>
     <string name="tags_safe_restored">Чување није успело и датотека је враћена тачно каква је била.</string>
+    <string name="tags_safe_not_restored">Датотека још није могла да се сачува ни врати; Stone чува сигурносну копију и вратиће је при следећем отварању.</string>
+    <string name="tags_safe_pending">Претходно уређивање ове датотеке је прекинуто и још није завршено; поново отворите Stone да га заврши.</string>
+    <string name="tags_lost_title">Датотека није могла да се поврати</string>
+    <string name="tags_lost_message">Уређивање ознака датотеке „%1$s“ је прекинуто, а њена сигурносна копија више не постоји, па Stone не може да је врати; можда је оштећена. Када прихватите, моћи ћете поново да је уређујете.</string>
+    <string name="tags_lost_ok">Разумем</string>
+    <string name="backup_save_failed_kept">Резервна копија није сачувана; изабрана датотека задржава свој садржај.</string>
+    <string name="backup_save_failed_lost">Резервна копија није сачувана, а претходни садржај изабране датотеке није могао да се врати.</string>
+    <string name="backup_target_too_large">Та датотека је превелика за замену; изаберите другу или направите нову.</string>
 </resources>

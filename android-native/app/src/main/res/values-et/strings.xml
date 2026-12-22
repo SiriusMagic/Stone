@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Hiljem</string>
     <string name="tags_safe_no_space">Faili muutmise ajaks pole ruumi turvakoopia jaoks; midagi ei muudetud.</string>
     <string name="tags_safe_restored">Salvestamine ebaõnnestus ja fail pandi tagasi täpselt endiseks.</string>
+    <string name="tags_safe_not_restored">Faili ei saanud veel salvestada ega taastada; Stone hoiab turvakoopiat ja taastab faili, kui see uuesti avatakse.</string>
+    <string name="tags_safe_pending">Selle faili varasem muutmine katkes ega ole veel lõpetatud; lõpetamiseks ava Stone uuesti.</string>
+    <string name="tags_lost_title">Faili ei saanud taastada</string>
+    <string name="tags_lost_message">Faili „%1$s“ siltide muutmine katkes ja selle turvakoopiat enam pole, seega ei saa Stone seda taastada; fail võib olla kahjustatud. Pärast nõustumist saad seda jälle muuta.</string>
+    <string name="tags_lost_ok">Selge</string>
+    <string name="backup_save_failed_kept">Varukoopiat ei saanud salvestada; valitud fail jäi endiseks.</string>
+    <string name="backup_save_failed_lost">Varukoopiat ei saanud salvestada ja valitud faili endist sisu ei saanud tagasi panna.</string>
+    <string name="backup_target_too_large">See fail on asendamiseks liiga suur; vali teine või loo uus.</string>
 </resources>

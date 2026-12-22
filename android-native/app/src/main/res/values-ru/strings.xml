@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Позже</string>
     <string name="tags_safe_no_space">Нет места для страховочной копии файла на время изменения; ничего не изменено.</string>
     <string name="tags_safe_restored">Не удалось сохранить, и файл возвращён точно в прежнее состояние.</string>
+    <string name="tags_safe_not_restored">Файл пока не удалось ни сохранить, ни вернуть; Stone хранит страховочную копию и вернёт файл при следующем открытии.</string>
+    <string name="tags_safe_pending">Предыдущее изменение этого файла прервалось и ещё не завершено; откройте Stone снова, чтобы завершить его.</string>
+    <string name="tags_lost_title">Не удалось восстановить файл</string>
+    <string name="tags_lost_message">Изменение тегов «%1$s» прервалось, а его страховочной копии больше нет, поэтому Stone не может вернуть его; файл может быть повреждён. После подтверждения его снова можно будет редактировать.</string>
+    <string name="tags_lost_ok">Понятно</string>
+    <string name="backup_save_failed_kept">Не удалось сохранить копию; выбранный файл сохранил прежнее содержимое.</string>
+    <string name="backup_save_failed_lost">Не удалось сохранить копию и вернуть прежнее содержимое выбранного файла.</string>
+    <string name="backup_target_too_large">Этот файл слишком большой для замены; выберите другой или создайте новый.</string>
 </resources>

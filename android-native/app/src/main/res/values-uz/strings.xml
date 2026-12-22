@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Keyinroq</string>
     <string name="tags_safe_no_space">Fayl o‘zgarayotganda xavfsizlik nusxasi uchun joy yo‘q; hech narsa o‘zgarmadi.</string>
     <string name="tags_safe_restored">Saqlab bo‘lmadi va fayl aynan avvalgidek qaytarildi.</string>
+    <string name="tags_safe_not_restored">Faylni hali saqlab ham, qaytarib ham bo‘lmadi; Stone xavfsizlik nusxasini saqlaydi va qayta ochilganda faylni qaytaradi.</string>
+    <string name="tags_safe_pending">Bu faylning oldingi tahriri uzilib qoldi va hali tugamadi; tugatish uchun Stone’ni qayta oching.</string>
+    <string name="tags_lost_title">Faylni tiklab bo‘lmadi</string>
+    <string name="tags_lost_message">«%1$s» teglarini tahrirlash uzildi va uning xavfsizlik nusxasi endi yo‘q, shuning uchun Stone uni qaytara olmaydi; u buzilgan bo‘lishi mumkin. Qabul qilganingizdan so‘ng uni yana tahrirlay olasiz.</string>
+    <string name="tags_lost_ok">Tushunarli</string>
+    <string name="backup_save_failed_kept">Zaxira nusxa saqlanmadi; tanlangan fayl avvalgi tarkibini saqladi.</string>
+    <string name="backup_save_failed_lost">Zaxira nusxa saqlanmadi va tanlangan faylning avvalgi tarkibini qaytarib bo‘lmadi.</string>
+    <string name="backup_target_too_large">Bu fayl almashtirish uchun juda katta; boshqasini tanlang yoki yangisini yarating.</string>
 </resources>

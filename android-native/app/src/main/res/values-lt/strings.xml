@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Vėliau</string>
     <string name="tags_safe_no_space">Nėra vietos atsarginei failo kopijai keitimo metu; niekas nepakeista.</string>
     <string name="tags_safe_restored">Išsaugoti nepavyko, failas grąžintas lygiai toks, koks buvo.</string>
+    <string name="tags_safe_not_restored">Failo kol kas nepavyko nei išsaugoti, nei grąžinti; Stone laiko atsarginę kopiją ir grąžins failą, kai bus atidaryta vėl.</string>
+    <string name="tags_safe_pending">Ankstesnis šio failo redagavimas nutrūko ir dar nebaigtas; atidarykite Stone dar kartą, kad jis būtų baigtas.</string>
+    <string name="tags_lost_title">Failo nepavyko atkurti</string>
+    <string name="tags_lost_message">„%1$s“ žymių redagavimas nutrūko ir jo atsarginės kopijos nebėra, todėl Stone negali jo grąžinti; jis gali būti sugadintas. Patvirtinę vėl galėsite jį redaguoti.</string>
+    <string name="tags_lost_ok">Supratau</string>
+    <string name="backup_save_failed_kept">Atsarginės kopijos nepavyko išsaugoti; pasirinktas failas liko toks, koks buvo.</string>
+    <string name="backup_save_failed_lost">Atsarginės kopijos nepavyko išsaugoti ir ankstesnio pasirinkto failo turinio nepavyko grąžinti.</string>
+    <string name="backup_target_too_large">Šis failas per didelis pakeisti; pasirinkite kitą arba sukurkite naują.</string>
 </resources>

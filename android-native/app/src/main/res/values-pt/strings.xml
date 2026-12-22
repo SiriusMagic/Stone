@@ -590,4 +590,12 @@
     <string name="tags_recover_later">Mais tarde</string>
     <string name="tags_safe_no_space">Não há espaço para manter uma cópia de segurança do arquivo durante a alteração; nada foi alterado.</string>
     <string name="tags_safe_restored">Não foi possível salvar e o arquivo voltou exatamente como estava.</string>
+    <string name="tags_safe_not_restored">Ainda não foi possível salvar nem devolver o arquivo; o Stone guarda a cópia de segurança e o devolverá como estava ao abrir de novo.</string>
+    <string name="tags_safe_pending">Uma edição anterior deste arquivo foi interrompida e ainda não terminou; abra o Stone de novo para terminá-la.</string>
+    <string name="tags_lost_title">Não foi possível recuperar um arquivo</string>
+    <string name="tags_lost_message">Uma edição de tags de “%1$s” foi interrompida e a cópia de segurança não existe mais, então o Stone não pode devolvê-lo como estava; ele pode estar danificado. Ao aceitar, você poderá editá-lo de novo.</string>
+    <string name="tags_lost_ok">Entendi</string>
+    <string name="backup_save_failed_kept">Não foi possível salvar o backup; o arquivo escolhido mantém o que tinha.</string>
+    <string name="backup_save_failed_lost">Não foi possível salvar o backup nem devolver o conteúdo anterior do arquivo escolhido.</string>
+    <string name="backup_target_too_large">Esse arquivo é grande demais para substituir; escolha outro ou crie um novo.</string>
 </resources>

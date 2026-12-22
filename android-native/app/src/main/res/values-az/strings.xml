@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Sonra</string>
     <string name="tags_safe_no_space">Fayl dəyişərkən təhlükəsizlik nüsxəsi üçün yer yoxdur; heç nə dəyişmədi.</string>
     <string name="tags_safe_restored">Saxlamaq mümkün olmadı və fayl tam əvvəlki kimi qaytarıldı.</string>
+    <string name="tags_safe_not_restored">Fayl hələ saxlanıla və ya qaytarıla bilmədi; Stone təhlükəsizlik nüsxəsini saxlayır və yenidən açılanda faylı qaytaracaq.</string>
+    <string name="tags_safe_pending">Bu faylın əvvəlki redaktəsi yarımçıq qaldı və hələ bitməyib; bitirmək üçün Stone-u yenidən açın.</string>
+    <string name="tags_lost_title">Fayl bərpa edilə bilmədi</string>
+    <string name="tags_lost_message">«%1$s» faylının etiket redaktəsi yarımçıq qaldı və təhlükəsizlik nüsxəsi artıq yoxdur, ona görə Stone onu qaytara bilmir; zədələnmiş ola bilər. Qəbul etdikdən sonra yenidən redaktə edə bilərsiniz.</string>
+    <string name="tags_lost_ok">Aydındır</string>
+    <string name="backup_save_failed_kept">Nüsxə saxlanıla bilmədi; seçilmiş fayl əvvəlki məzmununu saxlayır.</string>
+    <string name="backup_save_failed_lost">Nüsxə saxlanıla bilmədi və seçilmiş faylın əvvəlki məzmunu qaytarıla bilmədi.</string>
+    <string name="backup_target_too_large">Bu fayl əvəz etmək üçün çox böyükdür; başqasını seçin və ya yenisini yaradın.</string>
 </resources>

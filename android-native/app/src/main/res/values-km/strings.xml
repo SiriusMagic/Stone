@@ -587,4 +587,12 @@
     <string name="tags_recover_later">ពេលក្រោយ</string>
     <string name="tags_safe_no_space">គ្មានទំហំសម្រាប់រក្សាច្បាប់ចម្លងសុវត្ថិភាពនៃឯកសារពេលកំពុងប្ដូរទេ; គ្មានអ្វីត្រូវបានប្ដូរ។</string>
     <string name="tags_safe_restored">មិនអាចរក្សាទុកបាន ហើយឯកសារត្រូវបានដាក់ត្រឡប់ដូចដើមវិញ។</string>
+    <string name="tags_safe_not_restored">មិនទាន់អាចរក្សាទុក ឬដាក់ឯកសារវិញបានទេ; Stone រក្សាច្បាប់ចម្លងសុវត្ថិភាព ហើយនឹងដាក់វាវិញពេលបើកម្ដងទៀត។</string>
+    <string name="tags_safe_pending">ការកែលើកមុនរបស់ឯកសារនេះត្រូវបានរំខាន ហើយមិនទាន់ចប់ទេ; សូមបើក Stone ម្ដងទៀតដើម្បីបញ្ចប់។</string>
+    <string name="tags_lost_title">មិនអាចស្ដារឯកសារមួយបានទេ</string>
+    <string name="tags_lost_message">ការកែស្លាករបស់ «%1$s» ត្រូវបានរំខាន ហើយច្បាប់ចម្លងសុវត្ថិភាពលែងមាន ដូច្នេះ Stone មិនអាចដាក់វាវិញបានទេ; វាអាចខូច។ បន្ទាប់ពីយល់ព្រម អ្នកអាចកែវាម្ដងទៀត។</string>
+    <string name="tags_lost_ok">យល់ហើយ</string>
+    <string name="backup_save_failed_kept">មិនអាចរក្សាទុកការបម្រុងទុកបានទេ; ឯកសារដែលបានជ្រើសនៅដដែល។</string>
+    <string name="backup_save_failed_lost">មិនអាចរក្សាទុកការបម្រុងទុក ហើយក៏មិនអាចដាក់ខ្លឹមសារចាស់របស់ឯកសារដែលបានជ្រើសវិញបានដែរ។</string>
+    <string name="backup_target_too_large">ឯកសារនោះធំពេកសម្រាប់ជំនួស; សូមជ្រើសមួយផ្សេង ឬបង្កើតថ្មី។</string>
 </resources>

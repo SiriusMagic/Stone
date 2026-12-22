@@ -132,8 +132,10 @@ una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de ped
 Toda escritura dentro de un archivo de la persona (etiquetas, letra, portada, deshacer) pasa por una copia de
 seguridad comprobada y una escritura verificada. Si se rechaza o se devuelve el archivo, la herramienta falla con
 `NOT_ENOUGH_SPACE` (no hay sitio para la copia; nada cambió), `SAVE_PENDING` (un guardado anterior de ese archivo se
-cortó y aún no se pudo terminar; abrir Stone lo termina) o `FILE_RESTORED` (falló a mitad y el archivo volvió a como
-estaba). `metadata_history` y `metadata_undo` solo ven cambios que se escribieron bien.
+cortó y aún no se pudo terminar; abrir Stone lo termina), `FILE_RESTORED` (falló a mitad y el archivo volvió a como
+estaba), `FILE_PENDING_RECOVERY` (falló y no se pudo devolver todavía; Stone guarda la copia y lo devuelve al
+arrancar) o `WRITE_FAILED` (otro fallo; el archivo no cambió). `metadata_history` y `metadata_undo` solo ven cambios
+que se escribieron bien, y `metadata_undo` sin nada deshecho y con fallos responde con error.
 
 ## Códigos de error
 

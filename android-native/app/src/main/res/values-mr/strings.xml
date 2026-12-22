@@ -587,4 +587,12 @@
     <string name="tags_recover_later">नंतर</string>
     <string name="tags_safe_no_space">फाइल बदलताना सुरक्षा प्रत ठेवायला जागा नाही; काहीही बदलले नाही.</string>
     <string name="tags_safe_restored">जतन करता आले नाही आणि फाइल अगदी पूर्वीसारखी परत ठेवली.</string>
+    <string name="tags_safe_not_restored">फाइल अजून जतन किंवा परत ठेवता आली नाही; Stone तिची सुरक्षा प्रत ठेवते आणि पुन्हा उघडल्यावर ती पूर्वीसारखी करेल.</string>
+    <string name="tags_safe_pending">या फाइलचे मागील संपादन अर्धवट थांबले आणि अजून पूर्ण झाले नाही; पूर्ण करण्यासाठी Stone पुन्हा उघडा.</string>
+    <string name="tags_lost_title">एक फाइल पुनर्प्राप्त करता आली नाही</string>
+    <string name="tags_lost_message">«%1$s» चे टॅग संपादन थांबले आणि तिची सुरक्षा प्रत आता नाही, त्यामुळे Stone ती पूर्वीसारखी करू शकत नाही; ती खराब झाली असू शकते. स्वीकारल्यानंतर तुम्ही ती पुन्हा संपादित करू शकाल.</string>
+    <string name="tags_lost_ok">समजले</string>
+    <string name="backup_save_failed_kept">बॅकअप जतन करता आला नाही; निवडलेल्या फाइलमध्ये आधीचेच आहे.</string>
+    <string name="backup_save_failed_lost">बॅकअप जतन करता आला नाही आणि निवडलेल्या फाइलमधील आधीचे परतही ठेवता आले नाही.</string>
+    <string name="backup_target_too_large">ती फाइल बदलण्यासाठी खूप मोठी आहे; दुसरी निवडा किंवा नवी तयार करा.</string>
 </resources>

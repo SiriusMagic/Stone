@@ -587,4 +587,12 @@
     <string name="tags_recover_later">తర్వాత</string>
     <string name="tags_safe_no_space">ఫైల్ మారుతున్నప్పుడు భద్రతా కాపీ ఉంచడానికి స్థలం లేదు; ఏదీ మారలేదు.</string>
     <string name="tags_safe_restored">సేవ్ చేయలేకపోయాం, ఫైల్‌ను ఉన్నట్లుగానే తిరిగి ఉంచాం.</string>
+    <string name="tags_safe_not_restored">ఫైల్‌ను ఇంకా సేవ్ చేయలేకపోయాం, తిరిగి ఉంచలేకపోయాం; Stone భద్రతా కాపీని ఉంచుకుని మళ్లీ తెరిచినప్పుడు తిరిగి ఉంచుతుంది.</string>
+    <string name="tags_safe_pending">ఈ ఫైల్ మునుపటి సవరణ మధ్యలో ఆగిపోయింది, ఇంకా పూర్తి కాలేదు; పూర్తి చేయడానికి Stoneను మళ్లీ తెరవండి.</string>
+    <string name="tags_lost_title">ఒక ఫైల్‌ను పునరుద్ధరించలేకపోయాం</string>
+    <string name="tags_lost_message">«%1$s» ట్యాగ్ సవరణ ఆగిపోయింది, దాని భద్రతా కాపీ ఇప్పుడు లేదు, కాబట్టి Stone దాన్ని తిరిగి ఉంచలేదు; అది పాడై ఉండవచ్చు. అంగీకరించిన తర్వాత మళ్లీ సవరించవచ్చు.</string>
+    <string name="tags_lost_ok">అర్థమైంది</string>
+    <string name="backup_save_failed_kept">బ్యాకప్ సేవ్ కాలేదు; ఎంచుకున్న ఫైల్‌లో ముందున్నదే ఉంది.</string>
+    <string name="backup_save_failed_lost">బ్యాకప్ సేవ్ కాలేదు, ఎంచుకున్న ఫైల్‌లో ముందున్నదాన్ని తిరిగి ఉంచడం కూడా కాలేదు.</string>
+    <string name="backup_target_too_large">ఆ ఫైల్ మార్చడానికి చాలా పెద్దది; వేరొకటి ఎంచుకోండి లేదా కొత్తది సృష్టించండి.</string>
 </resources>

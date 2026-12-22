@@ -587,4 +587,12 @@
     <string name="tags_recover_later">ภายหลัง</string>
     <string name="tags_safe_no_space">ไม่มีพื้นที่เก็บสำเนาความปลอดภัยของไฟล์ระหว่างเปลี่ยน ไม่มีอะไรถูกเปลี่ยน</string>
     <string name="tags_safe_restored">บันทึกไม่ได้ และไฟล์ถูกคืนกลับเหมือนเดิมทุกประการ</string>
+    <string name="tags_safe_not_restored">ยังบันทึกหรือคืนไฟล์ไม่ได้ Stone เก็บสำเนาความปลอดภัยไว้และจะคืนไฟล์เมื่อเปิดอีกครั้ง</string>
+    <string name="tags_safe_pending">การแก้ไขครั้งก่อนของไฟล์นี้ถูกตัดกลางคันและยังไม่เสร็จ เปิด Stone อีกครั้งเพื่อให้เสร็จ</string>
+    <string name="tags_lost_title">กู้คืนไฟล์หนึ่งไม่ได้</string>
+    <string name="tags_lost_message">การแก้ไขแท็กของ “%1$s” ถูกตัดกลางคันและสำเนาความปลอดภัยไม่มีแล้ว Stone จึงคืนไฟล์ไม่ได้ ไฟล์อาจเสียหาย เมื่อยอมรับแล้วคุณจะแก้ไขได้อีกครั้ง</string>
+    <string name="tags_lost_ok">เข้าใจแล้ว</string>
+    <string name="backup_save_failed_kept">บันทึกข้อมูลสำรองไม่ได้ ไฟล์ที่เลือกยังมีเนื้อหาเดิม</string>
+    <string name="backup_save_failed_lost">บันทึกข้อมูลสำรองไม่ได้ และคืนเนื้อหาเดิมของไฟล์ที่เลือกไม่ได้</string>
+    <string name="backup_target_too_large">ไฟล์นั้นใหญ่เกินกว่าจะแทนที่ เลือกไฟล์อื่นหรือสร้างใหม่</string>
 </resources>

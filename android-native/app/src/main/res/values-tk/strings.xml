@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Soňra</string>
     <string name="tags_safe_no_space">Faýl üýtgedilýärkä howpsuzlyk nusgasy üçin ýer ýok; hiç zat üýtgedilmedi.</string>
     <string name="tags_safe_restored">Saklap bolmady we faýl edil öňki ýaly yzyna goýuldy.</string>
+    <string name="tags_safe_not_restored">Faýly entek ne saklap, ne yzyna goýup bolmady; Stone howpsuzlyk nusgasyny saklaýar we täzeden açylanda yzyna goýar.</string>
+    <string name="tags_safe_pending">Bu faýlyň öňki redaktirlemesi kesildi we entek gutarmady; gutarmak üçin Stone-y täzeden açyň.</string>
+    <string name="tags_lost_title">Bir faýly dikeldip bolmady</string>
+    <string name="tags_lost_message">«%1$s» faýlynyň bellik redaktirlemesi kesildi we howpsuzlyk nusgasy indi ýok, şonuň üçin Stone ony yzyna goýup bilmeýär; zaýalanan bolmagy mümkin. Kabul edeniňizden soň ony ýene redaktirläp bilersiňiz.</string>
+    <string name="tags_lost_ok">Düşündim</string>
+    <string name="backup_save_failed_kept">Ätiýaçlyk nusga saklanmady; saýlanan faýl öňki mazmunyny saklaýar.</string>
+    <string name="backup_save_failed_lost">Ätiýaçlyk nusga saklanmady we saýlanan faýlyň öňki mazmunyny yzyna goýup bolmady.</string>
+    <string name="backup_target_too_large">Bu faýl çalyşmak üçin gaty uly; başgasyny saýlaň ýa-da täzesini dörediň.</string>
 </resources>

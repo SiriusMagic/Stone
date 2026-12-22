@@ -14,7 +14,8 @@ Stone es un reproductor de música y video que funciona en tu dispositivo. Esta 
 - Tus ajustes: tema, idioma, ecualizador, temporizador, accesos de inicio, colores, foto de fondo y similares.
 - Las letras que guardes o importes.
 - De la conexión con Arka (Gateway Hub): el registro de actividad de las últimas llamadas (hora, herramienta, resultado; nunca argumentos ni respuestas) y copias de seguridad de las etiquetas, letras y portadas que un asistente cambie, para poder deshacerlas.
-- Mientras Stone escribe las etiquetas, la letra o la portada dentro de uno de tus archivos, guarda una copia temporal de seguridad de ese archivo en su almacenamiento privado, para devolverlo a como estaba si la escritura se interrumpe. La copia se borra en cuanto el archivo queda bien guardado (o tras devolverlo).
+- Mientras Stone escribe las etiquetas, la letra o la portada dentro de uno de tus archivos, prepara la versión editada en una copia temporal en su caché y guarda una copia temporal de seguridad del archivo original en su almacenamiento privado, para devolverlo a como estaba si la escritura se interrumpe. Ambas se borran en cuanto el archivo queda bien guardado (o tras devolverlo); si Stone se cerró a mitad, se borran o se usan para devolver el archivo la próxima vez que arranca.
+- Al guardar una copia de seguridad encima de un archivo que ya tenía algo, Stone guarda un momento ese contenido anterior en su caché para devolverlo si la escritura falla, y lo borra al terminar.
 - La copia de seguridad que tú pidas en Ajustes › Copia de seguridad se guarda solo en el archivo que eliges; Stone no la envía a ninguna parte.
 Estos datos se guardan en el almacenamiento privado de la aplicación y se borran al desinstalarla o al borrar sus datos desde los ajustes de Android.
 

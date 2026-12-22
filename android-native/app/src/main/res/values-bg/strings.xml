@@ -587,4 +587,12 @@
     <string name="tags_recover_later">По-късно</string>
     <string name="tags_safe_no_space">Няма място за резервно копие на файла, докато се променя; нищо не е променено.</string>
     <string name="tags_safe_restored">Не можа да се запази и файлът беше върнат точно какъвто беше.</string>
+    <string name="tags_safe_not_restored">Файлът още не можа да се запази или върне; Stone пази резервното копие и ще го върне, когато се отвори отново.</string>
+    <string name="tags_safe_pending">Предишна редакция на този файл беше прекъсната и още не е довършена; отворете Stone отново, за да я довърши.</string>
+    <string name="tags_lost_title">Файл не можа да бъде възстановен</string>
+    <string name="tags_lost_message">Редакция на етикетите на „%1$s“ беше прекъсната и резервното копие вече го няма, така че Stone не може да го върне; може да е повреден. След като приемете, ще можете да го редактирате отново.</string>
+    <string name="tags_lost_ok">Разбрах</string>
+    <string name="backup_save_failed_kept">Копието не можа да се запази; избраният файл пази съдържанието си.</string>
+    <string name="backup_save_failed_lost">Копието не можа да се запази и съдържанието на избрания файл не можа да се върне.</string>
+    <string name="backup_target_too_large">Този файл е твърде голям за замяна; изберете друг или създайте нов.</string>
 </resources>

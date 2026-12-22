@@ -45,6 +45,7 @@ class AudioTagEditor(private val context: Context) {
         val cover = if (tags.lyricsOnly) null else tags.cover
         val uri = value.toUri()
         val resolver = context.contentResolver
+        clearLeftovers(context)
         val temp = File.createTempFile("stone-tags-", ".mmpt2", File(context.cacheDir, LEFTOVERS).apply { mkdirs() })
         try {
             val inFd = resolver.openFileDescriptor(uri, "r")?.detachFd() ?: error("No se pudo abrir el archivo")
@@ -63,14 +64,19 @@ class AudioTagEditor(private val context: Context) {
     companion object {
         /** Cache folder of the edited copies; what a save could not clean up stays here until [clearLeftovers]. */
         private const val LEFTOVERS = "tag-edit"
-        private val leftoversCleared = java.util.concurrent.atomic.AtomicBoolean(false)
+        private val leftoversLock = Any()
+        @Volatile private var leftoversCleared = false
 
         /**
          * Copies left in the cache by a save the app could not finish (the original is safe: see [SafeFileReplace]).
-         * Only once per process, at its start, so it never deletes the copy of a save that is running.
+         * Once per process, off the main thread, and always before the first edit or recovery of the process: every
+         * [write] calls it before making its copy and waits here while it runs, so it never deletes a live copy.
          */
         fun clearLeftovers(context: Context) {
-            if (leftoversCleared.compareAndSet(false, true)) File(context.cacheDir, LEFTOVERS).deleteRecursively()
+            if (leftoversCleared) return
+            synchronized(leftoversLock) {
+                if (!leftoversCleared) { File(context.cacheDir, LEFTOVERS).deleteRecursively(); leftoversCleared = true }
+            }
         }
     }
 }

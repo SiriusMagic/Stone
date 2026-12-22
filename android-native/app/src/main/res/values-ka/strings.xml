@@ -587,4 +587,12 @@
     <string name="tags_recover_later">მოგვიანებით</string>
     <string name="tags_safe_no_space">ცვლილებისას ფაილის უსაფრთხოების ასლისთვის ადგილი არ არის; არაფერი შეცვლილა.</string>
     <string name="tags_safe_restored">შენახვა ვერ მოხერხდა და ფაილი ზუსტად ისე დაბრუნდა, როგორც იყო.</string>
+    <string name="tags_safe_not_restored">ფაილი ჯერ ვერ შეინახა და ვერც დაბრუნდა; Stone ინახავს უსაფრთხოების ასლს და ხელახლა გახსნისას დააბრუნებს.</string>
+    <string name="tags_safe_pending">ამ ფაილის წინა რედაქტირება შეწყდა და ჯერ არ დასრულებულა; დასასრულებლად ხელახლა გახსენით Stone.</string>
+    <string name="tags_lost_title">ფაილის აღდგენა ვერ მოხერხდა</string>
+    <string name="tags_lost_message">„%1$s“-ის ჭდეების რედაქტირება შეწყდა და მისი უსაფრთხოების ასლი აღარ არსებობს, ამიტომ Stone ვერ დააბრუნებს; შესაძლოა დაზიანებულია. დათანხმების შემდეგ ისევ შეძლებთ რედაქტირებას.</string>
+    <string name="tags_lost_ok">გასაგებია</string>
+    <string name="backup_save_failed_kept">სარეზერვო ასლი ვერ შეინახა; არჩეულ ფაილში ძველი შიგთავსი დარჩა.</string>
+    <string name="backup_save_failed_lost">სარეზერვო ასლი ვერ შეინახა და არჩეული ფაილის ძველი შიგთავსიც ვერ დაბრუნდა.</string>
+    <string name="backup_target_too_large">ეს ფაილი ჩასანაცვლებლად ძალიან დიდია; აირჩიეთ სხვა ან შექმენით ახალი.</string>
 </resources>

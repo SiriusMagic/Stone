@@ -55,6 +55,12 @@ internal object StoneSolutions {
         e("FILE_RESTORED", "The save failed and the file was put back", "Writing into the file failed midway; Stone " +
             "restored its exact previous bytes. Nothing was changed.", listOf("metadata_get"),
             "Retry once; if it fails again, ask the user to check the storage (an SD card that was removed, a folder no longer allowed)."),
+        e("FILE_PENDING_RECOVERY", "The save failed and the file is waiting to be put back", "Writing into the file " +
+            "failed midway and putting it back failed too (often the storage or the access went away). Stone keeps the " +
+            "safety copy and puts the file back when it starts again.", emptyList(),
+            "Ask the user to open Stone so it puts the file back (it may ask for permission). Do not edit the file until then."),
+        e("WRITE_FAILED", "The file could not be written", "Stone could not rewrite the file; it was not changed.",
+            listOf("metadata_get"), "Retry once; if it keeps failing, the file may be damaged or on storage that went away."),
         e("SAVE_PENDING", "An earlier save of this file was cut off", "Stone closed during an earlier save and could " +
             "not finish it yet (often Android took the write access away). The file is left alone until then.", emptyList(),
             "Ask the user to open Stone: it puts the file back, asking for permission if needed. Then retry."),

@@ -587,4 +587,12 @@
     <string name="tags_recover_later">ພາຍຫຼັງ</string>
     <string name="tags_safe_no_space">ບໍ່ມີບ່ອນເກັບສຳເນົາຄວາມປອດໄພຂອງໄຟລ໌ໃນຂະນະປ່ຽນ; ບໍ່ມີຫຍັງຖືກປ່ຽນ.</string>
     <string name="tags_safe_restored">ບັນທຶກບໍ່ໄດ້ ແລະ ໄຟລ໌ຖືກສົ່ງຄືນຄືເກົ່າທຸກຢ່າງ.</string>
+    <string name="tags_safe_not_restored">ຍັງບໍ່ສາມາດບັນທຶກ ຫຼື ສົ່ງໄຟລ໌ຄືນໄດ້; Stone ເກັບສຳເນົາຄວາມປອດໄພໄວ້ ແລະ ຈະສົ່ງຄືນເມື່ອເປີດອີກ.</string>
+    <string name="tags_safe_pending">ການແກ້ໄຂກ່ອນໜ້າຂອງໄຟລ໌ນີ້ຖືກຂັດຈັງຫວະ ແລະ ຍັງບໍ່ແລ້ວ; ເປີດ Stone ອີກເພື່ອໃຫ້ແລ້ວ.</string>
+    <string name="tags_lost_title">ບໍ່ສາມາດກູ້ຄືນໄຟລ໌ໜຶ່ງໄດ້</string>
+    <string name="tags_lost_message">ການແກ້ໄຂແທັກຂອງ «%1$s» ຖືກຂັດຈັງຫວະ ແລະ ສຳເນົາຄວາມປອດໄພບໍ່ມີແລ້ວ, Stone ຈຶ່ງສົ່ງຄືນບໍ່ໄດ້; ມັນອາດເສຍຫາຍ. ຫຼັງຈາກຍອມຮັບ ທ່ານຈະແກ້ໄຂມັນໄດ້ອີກ.</string>
+    <string name="tags_lost_ok">ເຂົ້າໃຈແລ້ວ</string>
+    <string name="backup_save_failed_kept">ບັນທຶກສຳຮອງບໍ່ໄດ້; ໄຟລ໌ທີ່ເລືອກຍັງມີເນື້ອຫາເດີມ.</string>
+    <string name="backup_save_failed_lost">ບັນທຶກສຳຮອງບໍ່ໄດ້ ແລະ ສົ່ງເນື້ອຫາເດີມຂອງໄຟລ໌ທີ່ເລືອກຄືນກໍບໍ່ໄດ້.</string>
+    <string name="backup_target_too_large">ໄຟລ໌ນັ້ນໃຫຍ່ເກີນທີ່ຈະແທນ; ເລືອກອັນອື່ນ ຫຼື ສ້າງໃໝ່.</string>
 </resources>

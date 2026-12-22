@@ -587,4 +587,12 @@
     <string name="tags_recover_later">بعد وچ</string>
     <string name="tags_safe_no_space">فائل بدلدیاں اوہدی حفاظتی نقل رکھن لئی تھاں نہیں؛ کجھ نہیں بدلیا۔</string>
     <string name="tags_safe_restored">محفوظ نہیں ہو سکیا تے فائل بالکل پہلاں ورگی واپس رکھی گئی۔</string>
+    <string name="tags_safe_not_restored">فائل حالے محفوظ یا واپس نہیں ہو سکی؛ Stone اوہدی حفاظتی نقل رکھدا اے تے مڑ کھلن تے واپس رکھ دیوے گا۔</string>
+    <string name="tags_safe_pending">ایس فائل دی پچھلی تبدیلی ادھوری رہ گئی تے حالے پوری نہیں ہوئی؛ پوری کرن لئی Stone مڑ کھولو۔</string>
+    <string name="tags_lost_title">اک فائل بحال نہیں ہو سکی</string>
+    <string name="tags_lost_message">«%1$s» دی ٹیگ تبدیلی رک گئی تے اوہدی حفاظتی نقل ہُن نہیں، ایس لئی Stone اوہنوں واپس نہیں رکھ سکدا؛ ایہہ خراب ہو سکدی اے۔ منن مگروں تسی اوہنوں مڑ بدل سکدے او۔</string>
+    <string name="tags_lost_ok">سمجھ گیا</string>
+    <string name="backup_save_failed_kept">بیک اپ محفوظ نہیں ہو سکیا؛ چنی فائل وچ پہلاں والا ای اے۔</string>
+    <string name="backup_save_failed_lost">بیک اپ محفوظ نہیں ہو سکیا تے چنی فائل دا پہلاں والا مواد وی واپس نہیں ہو سکیا۔</string>
+    <string name="backup_target_too_large">ایہہ فائل بدلن لئی بہت وڈی اے؛ کوئی ہور چنو یا نویں بناؤ۔</string>
 </resources>

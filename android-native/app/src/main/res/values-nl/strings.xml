@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Later</string>
     <string name="tags_safe_no_space">Geen ruimte voor een veiligheidskopie van het bestand tijdens het wijzigen; er is niets gewijzigd.</string>
     <string name="tags_safe_restored">Opslaan mislukt; het bestand is precies teruggezet zoals het was.</string>
+    <string name="tags_safe_not_restored">Het bestand kon nog niet worden opgeslagen of teruggezet; Stone bewaart de veiligheidskopie en zet het terug zodra de app weer opent.</string>
+    <string name="tags_safe_pending">Een eerdere bewerking van dit bestand is onderbroken en nog niet klaar; open Stone opnieuw om haar af te maken.</string>
+    <string name="tags_lost_title">Een bestand kon niet worden hersteld</string>
+    <string name="tags_lost_message">Een tagbewerking van ‘%1$s’ is onderbroken en de veiligheidskopie bestaat niet meer, dus Stone kan het niet terugzetten; het kan beschadigd zijn. Na bevestigen kun je het weer bewerken.</string>
+    <string name="tags_lost_ok">Begrepen</string>
+    <string name="backup_save_failed_kept">De back-up kon niet worden opgeslagen; het gekozen bestand houdt zijn inhoud.</string>
+    <string name="backup_save_failed_lost">De back-up kon niet worden opgeslagen en de vorige inhoud van het gekozen bestand kon niet worden teruggezet.</string>
+    <string name="backup_target_too_large">Dat bestand is te groot om te vervangen; kies een ander of maak een nieuw.</string>
 </resources>

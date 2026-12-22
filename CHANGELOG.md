@@ -8,25 +8,36 @@ Solo arreglos.
   portada, ediciones de Arka sueltas o por lotes y sus «deshacer») hace primero una copia de seguridad del archivo en
   el almacenamiento privado de Stone, comprobada, anota que el guardado está pendiente, escribe, vuelve a leer el
   archivo para comprobarlo y solo entonces borra la copia. Si algo falla, el archivo vuelve a como estaba al momento.
-  Si no hay espacio para la copia, no se toca nada y Stone lo dice.
+  Si ni siquiera se puede devolver (por ejemplo, se retiró la tarjeta), Stone lo dice, conserva la copia y lo
+  devuelve al volver a arrancar. Si no hay espacio para la copia, no se toca nada y Stone lo dice.
 - **Si Stone se cierra en mitad de un guardado,** lo primero que arranca después (la pantalla, el reproductor o la
   conexión con Arka) devuelve el archivo a como estaba, sin preguntar. Si Android quitó el permiso de escritura, el
   archivo se queda como está hasta abrir Stone, que pide el permiso de nuevo («Más tarde» lo vuelve a preguntar la
-  próxima vez); mientras tanto ese archivo no se puede editar. Las copias temporales que quedaran en la caché se
-  borran una vez al arrancar.
-- **Arka:** si un guardado se rechaza (`NOT_ENOUGH_SPACE`, `SAVE_PENDING`) o se tuvo que devolver el archivo
-  (`FILE_RESTORED`), `metadata_update`, `metadata_set_lyrics`, sus versiones por lotes y `metadata_undo` responden
-  con ese error y nunca como hecho; el historial para deshacer solo anota un cambio después de escribirlo bien. Sin
+  próxima vez); mientras tanto ese archivo no se puede editar. Si la copia de seguridad de un guardado cortado ya
+  no existe, Stone avisa de que ese archivo no se pudo recuperar y, al aceptarlo, deja editarlo de nuevo. Las copias
+  temporales que quedaran en la caché y las copias de seguridad sin guardado pendiente se borran al arrancar, antes
+  de cualquier edición.
+- **Arka:** si un guardado se rechaza (`NOT_ENOUGH_SPACE`, `SAVE_PENDING`), se tuvo que devolver el archivo
+  (`FILE_RESTORED`), espera a devolverse (`FILE_PENDING_RECOVERY`) o falla de otro modo (`WRITE_FAILED`),
+  `metadata_update`, `metadata_set_lyrics`, sus versiones por lotes y `metadata_undo` responden con ese error y nunca
+  como hecho: la letra ya no se queda «solo en Stone» cuando el archivo podía llevarla y falló. `metadata_undo` sin
+  nada deshecho y con fallos es un error. El historial para deshacer solo anota un cambio después de escribirlo bien. Sin
   herramienta MCP nueva: es la misma escritura de siempre hecha de forma segura, y lo que hay que saber llega en los
   errores de las herramientas que ya existen.
 - **Copia de seguridad:** «Guardar copia» arma la copia entera en memoria y comprueba que se lee completa antes de
-  escribir nada en el archivo elegido.
-- **`playlist_list`** cuenta solo las canciones que están en este teléfono (una copia restaurada de otro teléfono puede
-  nombrar canciones que aquí no existen).
-- La política de privacidad (es/en) menciona la copia temporal de seguridad y la copia que guardas tú.
+  escribir en el archivo elegido. Si ese archivo ya tenía algo (una copia anterior), lo guarda aparte y, si la
+  escritura falla, lo devuelve; el aviso dice si el archivo conserva lo que tenía o si no se pudo devolver. Un archivo
+  de más de 20 MB no se reemplaza.
+- **Convertidor:** al completar las etiquetas de un `.mmpt2` ya convertido, el archivo viejo se aparta antes de que el
+  nuevo tome su nombre y se borra solo al final; antes, si el cambio de nombre fallaba, se perdían los dos.
+- **Corrección de conteo en `playlist_list`:** el número de canciones de cada lista cuenta solo las que están en este
+  teléfono (una copia restaurada de otro teléfono puede nombrar canciones que aquí no existen).
+- La política de privacidad (es/en) menciona la copia editada temporal en la caché, la copia temporal de seguridad
+  del archivo, el contenido anterior que se guarda un momento al reemplazar una copia y la copia que guardas tú.
 - Misma firma de la familia que 1.9.0: actualiza sin desinstalar.
 - **No probado en un teléfono real:** un guardado cortado de verdad (Stone cerrado a la fuerza o teléfono sin espacio
-  a mitad de escritura), la recuperación al volver a abrir y el diálogo que pide de nuevo el permiso. Solo hay pruebas
+  a mitad de escritura), la recuperación al volver a abrir, los diálogos de permiso y de archivo no recuperable,
+  guardar una copia encima de otra en un proveedor real y el cambio de nombre en una carpeta elegida. Solo hay pruebas
   unitarias y Robolectric (con fallos simulados en cada paso de la escritura) y lint.
 
 # Stone Kotlin 1.9.0

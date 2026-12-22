@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Mamaya</string>
     <string name="tags_safe_no_space">Walang espasyo para sa safety copy ng file habang binabago ito; walang binago.</string>
     <string name="tags_safe_restored">Hindi ito ma-save at ibinalik ang file nang eksakto gaya ng dati.</string>
+    <string name="tags_safe_not_restored">Hindi pa ma-save o maibalik ang file; itinatabi ng Stone ang safety copy at ibabalik ito pagbukas muli.</string>
+    <string name="tags_safe_pending">Naputol ang naunang pag-edit ng file na ito at hindi pa tapos; buksan muli ang Stone para tapusin ito.</string>
+    <string name="tags_lost_title">Hindi ma-recover ang isang file</string>
+    <string name="tags_lost_message">Naputol ang pag-edit ng tag ng “%1$s” at wala na ang safety copy nito, kaya hindi ito maibabalik ng Stone; maaaring sira na ito. Pagkatapos tanggapin, maaari mo itong i-edit muli.</string>
+    <string name="tags_lost_ok">Sige</string>
+    <string name="backup_save_failed_kept">Hindi ma-save ang backup; nananatili ang laman ng napiling file.</string>
+    <string name="backup_save_failed_lost">Hindi ma-save ang backup, at hindi maibalik ang dating laman ng napiling file.</string>
+    <string name="backup_target_too_large">Masyadong malaki ang file na iyon para palitan; pumili ng iba o gumawa ng bago.</string>
 </resources>

@@ -313,8 +313,12 @@ object Mmpt2Converter {
                 Mmpt2Naming.displayTitleOf(name))).optBoolean("ok")
         }.getOrDefault(false)
         if (!ok) { dst.delete(part); return Completion.FAILED }
-        // El nuevo ya está entero: se quita el viejo y el nuevo toma su nombre.
-        if (!dst.delete(output) || !dst.rename(part, output)) { dst.delete(part); return Completion.FAILED }
+        // El nuevo ya está entero: el viejo se aparta, el nuevo toma su nombre y el viejo se borra solo al final.
+        val folder = object : SafeSwap.Folder {
+            override fun delete(name: String) = dst.delete(name)
+            override fun rename(name: String, to: String) = dst.rename(name, to)
+        }
+        if (!SafeSwap.replace(folder, output, part)) return Completion.FAILED
         return Completion.DONE
     }
 

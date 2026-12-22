@@ -587,4 +587,12 @@
     <string name="tags_recover_later">אחר כך</string>
     <string name="tags_safe_no_space">אין מקום לעותק ביטחון של הקובץ בזמן השינוי; שום דבר לא השתנה.</string>
     <string name="tags_safe_restored">השמירה נכשלה והקובץ הוחזר בדיוק כפי שהיה.</string>
+    <string name="tags_safe_not_restored">עדיין לא ניתן היה לשמור או להחזיר את הקובץ; Stone שומר את עותק הביטחון ויחזיר אותו כשייפתח שוב.</string>
+    <string name="tags_safe_pending">עריכה קודמת של הקובץ נקטעה ועדיין לא הסתיימה; פתחו את Stone שוב כדי לסיים אותה.</string>
+    <string name="tags_lost_title">לא ניתן היה לשחזר קובץ</string>
+    <string name="tags_lost_message">עריכת התגים של „%1$s” נקטעה ועותק הביטחון שלו כבר לא קיים, לכן Stone לא יכול להחזיר אותו; ייתכן שהוא פגום. אחרי האישור תוכלו לערוך אותו שוב.</string>
+    <string name="tags_lost_ok">הבנתי</string>
+    <string name="backup_save_failed_kept">לא ניתן היה לשמור את הגיבוי; הקובץ שנבחר שומר על תוכנו.</string>
+    <string name="backup_save_failed_lost">לא ניתן היה לשמור את הגיבוי וגם לא להחזיר את התוכן הקודם של הקובץ שנבחר.</string>
+    <string name="backup_target_too_large">הקובץ גדול מדי להחלפה; בחרו קובץ אחר או צרו חדש.</string>
 </resources>

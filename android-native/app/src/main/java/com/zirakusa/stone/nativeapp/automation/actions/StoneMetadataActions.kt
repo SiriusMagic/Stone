@@ -137,13 +137,20 @@ internal object StoneMetadataActions {
             if (targets.isEmpty()) throw ActionException("Nothing to undo with those ids.", "NOT_FOUND", "See metadata_history.")
             val undone = withContext(Dispatchers.IO) {
                 targets.map { entry ->
-                    runCatching { edits.undo(entry) }.fold({ entry.id to null }, { entry.id to (it.message ?: "failed") })
+                    runCatching { edits.undo(entry) }.fold({ entry.id to null }, { entry.id to ActionException.of(it).json() })
                 }
             }
             edits.journal.remove(undone.filter { it.second == null }.map { it.first }.toSet())
+            // Nothing reverted and something failed: that is the tool's error, not a result.
+            if (undone.none { it.second == null }) {
+                val first = undone.first { it.second != null }.second!!
+                throw ActionException("Nothing was reverted: ${first.getString("message")}", first.getString("code"),
+                    first.optString("hint").ifBlank { null })
+            }
             MetadataBatch.host().refreshLibrary()
             JSONObject().put("reverted", undone.count { it.second == null }).put("failed", JSONArray(undone.filter { it.second != null }
-                .map { JSONObject().put("backupId", it.first).put("error", it.second) }))
+                .map { JSONObject().put("backupId", it.first).put("error", it.second!!.getString("message"))
+                    .put("code", it.second!!.getString("code")) }))
         },
     ) + StoneLibraryEditActions.all()
 }

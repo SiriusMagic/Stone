@@ -21,6 +21,7 @@ import com.zirakusa.stone.nativeapp.BuildConfig
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.feature.player.findActivity
 import com.zirakusa.stone.nativeapp.data.library.scan.DeviceMediaAccess
+import com.zirakusa.stone.nativeapp.data.persistence.SafeDocumentWrite
 import com.zirakusa.stone.nativeapp.data.persistence.StoneBackup
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
 import com.zirakusa.stone.nativeapp.ui.system.ImmersiveWindowEffect
@@ -48,20 +49,33 @@ object BackupRequests {
     var toRestore by remember { mutableStateOf<StoneBackup.Copy?>(null) }
     val saved = stringResource(R.string.backup_saved)
     val saveFailed = stringResource(R.string.backup_save_failed)
+    val failedKept = stringResource(R.string.backup_save_failed_kept)
+    val failedLost = stringResource(R.string.backup_save_failed_lost)
+    val tooLarge = stringResource(R.string.backup_target_too_large)
     val invalid = stringResource(R.string.backup_invalid)
     val restored = stringResource(R.string.backup_restored)
     DisposableEffect(Unit) { BackupRequests.hostReady = true; onDispose { BackupRequests.hostReady = false } }
     val create = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri: Uri? ->
         uri ?: return@rememberLauncherForActivityResult
         scope.launch {
-            // The whole copy is built and checked in memory first; only a finished copy is written to the chosen file,
-            // and the write counts only when it ends with flush and close. Any failure says so.
-            val ok = withContext(Dispatchers.IO) { runCatching {
-                val bytes = StoneBackup(context).exportChecked(BuildConfig.VERSION_NAME)
-                val out = context.contentResolver.openOutputStream(uri, "wt") ?: error("no output")
-                out.use { it.write(bytes); it.flush() }
-            }.isSuccess }
-            Toast.makeText(context, if (ok) saved else saveFailed, Toast.LENGTH_SHORT).show()
+            // The whole copy is built and checked in memory first; only a finished copy is written to the chosen file.
+            // What that file held (an older copy) is kept aside and written back if the new one fails.
+            val outcome = withContext(Dispatchers.IO) {
+                val bytes = runCatching { StoneBackup(context).exportChecked(BuildConfig.VERSION_NAME) }.getOrNull()
+                    ?: return@withContext null
+                SafeDocumentWrite.write(bytes, context.cacheDir,
+                    read = { context.contentResolver.openInputStream(uri) },
+                    write = { context.contentResolver.openOutputStream(uri, "wt") ?: error("no output") })
+            }
+            val message = when (outcome) {
+                SafeDocumentWrite.Outcome.WRITTEN -> saved
+                SafeDocumentWrite.Outcome.FAILED_OLD_KEPT -> failedKept
+                SafeDocumentWrite.Outcome.FAILED_OLD_LOST -> failedLost
+                SafeDocumentWrite.Outcome.TOO_LARGE -> tooLarge
+                // Nothing written (the copy could not be built) or the chosen file was empty: nothing was lost.
+                SafeDocumentWrite.Outcome.FAILED_WAS_EMPTY, null -> saveFailed
+            }
+            Toast.makeText(context, message, Toast.LENGTH_LONG).show()
         }
     }
     val open = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri: Uri? ->

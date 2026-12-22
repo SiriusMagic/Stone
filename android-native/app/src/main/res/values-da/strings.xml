@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Senere</string>
     <string name="tags_safe_no_space">Der er ikke plads til en sikkerhedskopi af filen, mens den ændres; intet blev ændret.</string>
     <string name="tags_safe_restored">Den kunne ikke gemmes, og filen blev sat tilbage præcis som før.</string>
+    <string name="tags_safe_not_restored">Filen kunne endnu ikke gemmes eller sættes tilbage; Stone beholder sikkerhedskopien og sætter den tilbage, når appen åbnes igen.</string>
+    <string name="tags_safe_pending">En tidligere redigering af filen blev afbrudt og er ikke færdig; åbn Stone igen for at gøre den færdig.</string>
+    <string name="tags_lost_title">En fil kunne ikke gendannes</string>
+    <string name="tags_lost_message">En tagredigering af “%1$s” blev afbrudt, og sikkerhedskopien findes ikke længere, så Stone kan ikke sætte den tilbage; den kan være beskadiget. Når du accepterer, kan du redigere den igen.</string>
+    <string name="tags_lost_ok">Forstået</string>
+    <string name="backup_save_failed_kept">Sikkerhedskopien kunne ikke gemmes; den valgte fil beholder sit indhold.</string>
+    <string name="backup_save_failed_lost">Sikkerhedskopien kunne ikke gemmes, og den valgte fils indhold kunne ikke sættes tilbage.</string>
+    <string name="backup_target_too_large">Filen er for stor til at blive erstattet; vælg en anden eller opret en ny.</string>
 </resources>

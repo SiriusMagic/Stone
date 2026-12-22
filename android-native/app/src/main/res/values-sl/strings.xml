@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Pozneje</string>
     <string name="tags_safe_no_space">Ni prostora za varnostno kopijo datoteke med spreminjanjem; nič ni bilo spremenjeno.</string>
     <string name="tags_safe_restored">Shranjevanje ni uspelo, datoteka je vrnjena natanko takšna, kot je bila.</string>
+    <string name="tags_safe_not_restored">Datoteke še ni bilo mogoče shraniti ali vrniti; Stone hrani varnostno kopijo in jo bo vrnil ob naslednjem odprtju.</string>
+    <string name="tags_safe_pending">Prejšnje urejanje te datoteke je bilo prekinjeno in še ni dokončano; znova odprite Stone, da ga dokonča.</string>
+    <string name="tags_lost_title">Datoteke ni bilo mogoče obnoviti</string>
+    <string name="tags_lost_message">Urejanje oznak datoteke »%1$s« je bilo prekinjeno in njene varnostne kopije ni več, zato je Stone ne more vrniti; morda je poškodovana. Po potrditvi jo boste lahko spet urejali.</string>
+    <string name="tags_lost_ok">Razumem</string>
+    <string name="backup_save_failed_kept">Varnostne kopije ni bilo mogoče shraniti; izbrana datoteka je ohranila vsebino.</string>
+    <string name="backup_save_failed_lost">Varnostne kopije ni bilo mogoče shraniti in prejšnje vsebine izbrane datoteke ni bilo mogoče vrniti.</string>
+    <string name="backup_target_too_large">Ta datoteka je prevelika za zamenjavo; izberite drugo ali ustvarite novo.</string>
 </resources>

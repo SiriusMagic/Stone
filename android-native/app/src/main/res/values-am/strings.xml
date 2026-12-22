@@ -587,4 +587,12 @@
     <string name="tags_recover_later">በኋላ</string>
     <string name="tags_safe_no_space">ፋይሉ ሲቀየር የደህንነት ቅጂ ለማስቀመጥ ቦታ የለም፤ ምንም አልተቀየረም።</string>
     <string name="tags_safe_restored">ማስቀመጥ አልተቻለም፤ ፋይሉ እንደነበረው ተመልሷል።</string>
+    <string name="tags_safe_not_restored">ፋይሉ ገና ሊቀመጥም ሊመለስም አልቻለም፤ Stone የደህንነት ቅጂውን ይይዛል እና እንደገና ሲከፈት ይመልሰዋል።</string>
+    <string name="tags_safe_pending">የዚህ ፋይል ቀደም ያለ ማስተካከያ ተቋርጧል እና ገና አላለቀም፤ ለማጠናቀቅ Stoneን እንደገና ይክፈቱ።</string>
+    <string name="tags_lost_title">አንድ ፋይል መመለስ አልተቻለም</string>
+    <string name="tags_lost_message">የ«%1$s» መለያ ማስተካከያ ተቋርጧል እና የደህንነት ቅጂው የለም፤ Stone ሊመልሰው አይችልም፤ ተበላሽቶ ሊሆን ይችላል። ከተቀበሉ በኋላ እንደገና ማስተካከል ይችላሉ።</string>
+    <string name="tags_lost_ok">ገባኝ</string>
+    <string name="backup_save_failed_kept">ምትኬው ሊቀመጥ አልቻለም፤ የተመረጠው ፋይል የነበረውን ይዞ ቀርቷል።</string>
+    <string name="backup_save_failed_lost">ምትኬው ሊቀመጥ አልቻለም፤ የተመረጠው ፋይል የነበረውም ሊመለስ አልቻለም።</string>
+    <string name="backup_target_too_large">ያ ፋይል ለመተካት በጣም ትልቅ ነው፤ ሌላ ይምረጡ ወይም አዲስ ይፍጠሩ።</string>
 </resources>

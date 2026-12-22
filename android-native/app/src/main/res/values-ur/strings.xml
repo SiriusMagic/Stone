@@ -587,4 +587,12 @@
     <string name="tags_recover_later">بعد میں</string>
     <string name="tags_safe_no_space">فائل بدلتے وقت حفاظتی نقل رکھنے کی جگہ نہیں؛ کچھ نہیں بدلا۔</string>
     <string name="tags_safe_restored">محفوظ نہیں ہو سکا اور فائل بالکل پہلے جیسی واپس رکھ دی گئی۔</string>
+    <string name="tags_safe_not_restored">فائل ابھی محفوظ یا واپس نہیں ہو سکی؛ Stone اس کی حفاظتی نقل رکھتا ہے اور دوبارہ کھلنے پر اسے پہلے جیسا کر دے گا۔</string>
+    <string name="tags_safe_pending">اس فائل کی پچھلی ترمیم ادھوری رہ گئی اور ابھی مکمل نہیں ہوئی؛ مکمل کرنے کے لیے Stone دوبارہ کھولیں۔</string>
+    <string name="tags_lost_title">ایک فائل بحال نہیں ہو سکی</string>
+    <string name="tags_lost_message">«%1$s» کی ٹیگ ترمیم رک گئی اور اس کی حفاظتی نقل اب موجود نہیں، اس لیے Stone اسے پہلے جیسا نہیں کر سکتا؛ یہ خراب ہو سکتی ہے۔ قبول کرنے کے بعد آپ اس میں دوبارہ ترمیم کر سکیں گے۔</string>
+    <string name="tags_lost_ok">سمجھ گیا</string>
+    <string name="backup_save_failed_kept">بیک اپ محفوظ نہیں ہو سکا؛ منتخب فائل میں پہلے والا ہی ہے۔</string>
+    <string name="backup_save_failed_lost">بیک اپ محفوظ نہیں ہو سکا اور منتخب فائل کا پہلے والا مواد بھی واپس نہیں ہو سکا۔</string>
+    <string name="backup_target_too_large">یہ فائل بدلنے کے لیے بہت بڑی ہے؛ کوئی اور منتخب کریں یا نئی بنائیں۔</string>
 </resources>

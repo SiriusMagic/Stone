@@ -587,4 +587,12 @@
     <string name="tags_recover_later">ਬਾਅਦ ਵਿੱਚ</string>
     <string name="tags_safe_no_space">ਫ਼ਾਈਲ ਬਦਲਦੇ ਸਮੇਂ ਸੁਰੱਖਿਆ ਕਾਪੀ ਰੱਖਣ ਲਈ ਥਾਂ ਨਹੀਂ; ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।</string>
     <string name="tags_safe_restored">ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ਅਤੇ ਫ਼ਾਈਲ ਬਿਲਕੁਲ ਪਹਿਲਾਂ ਵਰਗੀ ਵਾਪਸ ਰੱਖੀ ਗਈ।</string>
+    <string name="tags_safe_not_restored">ਫ਼ਾਈਲ ਅਜੇ ਸੰਭਾਲੀ ਜਾਂ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਜਾ ਸਕੀ; Stone ਉਸ ਦੀ ਸੁਰੱਖਿਆ ਕਾਪੀ ਰੱਖਦਾ ਹੈ ਅਤੇ ਮੁੜ ਖੁੱਲ੍ਹਣ ’ਤੇ ਵਾਪਸ ਰੱਖ ਦੇਵੇਗਾ।</string>
+    <string name="tags_safe_pending">ਇਸ ਫ਼ਾਈਲ ਦੀ ਪਿਛਲੀ ਸੋਧ ਅੱਧ ਵਿਚਾਲੇ ਰੁਕ ਗਈ ਅਤੇ ਅਜੇ ਪੂਰੀ ਨਹੀਂ ਹੋਈ; ਪੂਰੀ ਕਰਨ ਲਈ Stone ਮੁੜ ਖੋਲ੍ਹੋ।</string>
+    <string name="tags_lost_title">ਇੱਕ ਫ਼ਾਈਲ ਮੁੜ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋ ਸਕੀ</string>
+    <string name="tags_lost_message">«%1$s» ਦੀ ਟੈਗ ਸੋਧ ਰੁਕ ਗਈ ਅਤੇ ਉਸ ਦੀ ਸੁਰੱਖਿਆ ਕਾਪੀ ਹੁਣ ਨਹੀਂ, ਇਸ ਲਈ Stone ਉਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਰੱਖ ਸਕਦਾ; ਉਹ ਖ਼ਰਾਬ ਹੋ ਸਕਦੀ ਹੈ। ਮੰਨਣ ਤੋਂ ਬਾਅਦ ਤੁਸੀਂ ਉਸ ਨੂੰ ਮੁੜ ਸੋਧ ਸਕੋਗੇ।</string>
+    <string name="tags_lost_ok">ਸਮਝ ਗਿਆ</string>
+    <string name="backup_save_failed_kept">ਬੈਕਅੱਪ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ; ਚੁਣੀ ਫ਼ਾਈਲ ਵਿੱਚ ਪਹਿਲਾਂ ਵਾਲਾ ਹੀ ਹੈ।</string>
+    <string name="backup_save_failed_lost">ਬੈਕਅੱਪ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ਅਤੇ ਚੁਣੀ ਫ਼ਾਈਲ ਦਾ ਪਹਿਲਾਂ ਵਾਲਾ ਵੀ ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਜਾ ਸਕਿਆ।</string>
+    <string name="backup_target_too_large">ਇਹ ਫ਼ਾਈਲ ਬਦਲਣ ਲਈ ਬਹੁਤ ਵੱਡੀ ਹੈ; ਕੋਈ ਹੋਰ ਚੁਣੋ ਜਾਂ ਨਵੀਂ ਬਣਾਓ।</string>
 </resources>

@@ -587,4 +587,12 @@
     <string name="tags_recover_later">പിന്നീട്</string>
     <string name="tags_safe_no_space">ഫയൽ മാറുമ്പോൾ സുരക്ഷാ പകർപ്പ് സൂക്ഷിക്കാൻ ഇടമില്ല; ഒന്നും മാറ്റിയിട്ടില്ല.</string>
     <string name="tags_safe_restored">സേവ് ചെയ്യാനായില്ല, ഫയൽ പഴയതുപോലെ തിരികെ വെച്ചു.</string>
+    <string name="tags_safe_not_restored">ഫയൽ ഇതുവരെ സേവ് ചെയ്യാനോ തിരികെ വെക്കാനോ കഴിഞ്ഞില്ല; Stone സുരക്ഷാ പകർപ്പ് സൂക്ഷിക്കുന്നു, വീണ്ടും തുറക്കുമ്പോൾ തിരികെ വെക്കും.</string>
+    <string name="tags_safe_pending">ഈ ഫയലിന്റെ മുമ്പത്തെ എഡിറ്റ് പാതിയിൽ നിന്നു, ഇതുവരെ പൂർത്തിയായില്ല; പൂർത്തിയാക്കാൻ Stone വീണ്ടും തുറക്കുക.</string>
+    <string name="tags_lost_title">ഒരു ഫയൽ വീണ്ടെടുക്കാനായില്ല</string>
+    <string name="tags_lost_message">«%1$s» ന്റെ ടാഗ് എഡിറ്റ് മുടങ്ങി, അതിന്റെ സുരക്ഷാ പകർപ്പ് ഇപ്പോൾ ഇല്ല, അതിനാൽ Stone-ന് അത് തിരികെ വെക്കാനാവില്ല; അത് കേടായിരിക്കാം. സ്വീകരിച്ച ശേഷം നിങ്ങൾക്ക് വീണ്ടും എഡിറ്റ് ചെയ്യാം.</string>
+    <string name="tags_lost_ok">മനസ്സിലായി</string>
+    <string name="backup_save_failed_kept">ബാക്കപ്പ് സേവ് ചെയ്യാനായില്ല; തിരഞ്ഞെടുത്ത ഫയലിൽ പഴയത് തന്നെയുണ്ട്.</string>
+    <string name="backup_save_failed_lost">ബാക്കപ്പ് സേവ് ചെയ്യാനായില്ല, തിരഞ്ഞെടുത്ത ഫയലിന്റെ പഴയ ഉള്ളടക്കം തിരികെ വെക്കാനും കഴിഞ്ഞില്ല.</string>
+    <string name="backup_target_too_large">ആ ഫയൽ മാറ്റിസ്ഥാപിക്കാൻ വളരെ വലുതാണ്; മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ പുതിയത് സൃഷ്ടിക്കുക.</string>
 </resources>

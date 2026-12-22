@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Senare</string>
     <string name="tags_safe_no_space">Det finns inte plats för en säkerhetskopia av filen medan den ändras; inget ändrades.</string>
     <string name="tags_safe_restored">Det gick inte att spara och filen återställdes exakt som den var.</string>
+    <string name="tags_safe_not_restored">Filen kunde ännu inte sparas eller återställas; Stone behåller säkerhetskopian och återställer filen när appen öppnas igen.</string>
+    <string name="tags_safe_pending">En tidigare redigering av filen avbröts och är inte klar; öppna Stone igen för att slutföra den.</string>
+    <string name="tags_lost_title">En fil kunde inte återställas</string>
+    <string name="tags_lost_message">En taggredigering av ”%1$s” avbröts och säkerhetskopian finns inte längre, så Stone kan inte återställa den; den kan vara skadad. När du godkänner kan du redigera den igen.</string>
+    <string name="tags_lost_ok">Jag förstår</string>
+    <string name="backup_save_failed_kept">Säkerhetskopian kunde inte sparas; den valda filen behåller sitt innehåll.</string>
+    <string name="backup_save_failed_lost">Säkerhetskopian kunde inte sparas, och den valda filens tidigare innehåll kunde inte återställas.</string>
+    <string name="backup_target_too_large">Filen är för stor för att ersättas; välj en annan eller skapa en ny.</string>
 </resources>

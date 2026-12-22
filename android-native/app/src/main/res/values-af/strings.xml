@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Later</string>
     <string name="tags_safe_no_space">Daar is nie plek vir ’n veiligheidskopie van die lêer terwyl dit verander nie; niks is verander nie.</string>
     <string name="tags_safe_restored">Dit kon nie gestoor word nie en die lêer is presies teruggesit soos dit was.</string>
+    <string name="tags_safe_not_restored">Die lêer kon nog nie gestoor of teruggesit word nie; Stone hou sy veiligheidskopie en sit dit terug wanneer dit weer oopmaak.</string>
+    <string name="tags_safe_pending">’n Vorige wysiging van hierdie lêer is onderbreek en nog nie klaar nie; maak Stone weer oop om dit klaar te maak.</string>
+    <string name="tags_lost_title">’n Lêer kon nie herstel word nie</string>
+    <string name="tags_lost_message">’n Etiketwysiging van “%1$s” is onderbreek en sy veiligheidskopie bestaan nie meer nie, so Stone kan dit nie terugsit nie; dit kan beskadig wees. Ná aanvaarding kan jy dit weer wysig.</string>
+    <string name="tags_lost_ok">Verstaan</string>
+    <string name="backup_save_failed_kept">Die rugsteun kon nie gestoor word nie; die gekose lêer behou wat dit gehad het.</string>
+    <string name="backup_save_failed_lost">Die rugsteun kon nie gestoor word nie, en die gekose lêer se inhoud kon nie teruggesit word nie.</string>
+    <string name="backup_target_too_large">Daardie lêer is te groot om te vervang; kies ’n ander of skep ’n nuwe.</string>
 </resources>

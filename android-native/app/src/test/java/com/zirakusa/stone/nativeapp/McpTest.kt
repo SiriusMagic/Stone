@@ -346,7 +346,7 @@ class McpTest {
         assertTrue(restored.getBoolean("isError"))
         assertEquals("FILE_RESTORED", code(restored))
         assertNull("Stone keeps no lyrics the file did not get", lyrics.get(file.id))
-        files.fail = java.io.IOException(com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.UNFINISHED)
+        files.fail = com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.Unfinished()
         assertEquals("SAVE_PENDING", code(tool("metadata_update", JSONObject().put("songId", file.id).put("album", "X"))))
         assertEquals("nothing to undo", entries, journal.list().size)
 
@@ -357,8 +357,18 @@ class McpTest {
         assertEquals(entries + 1, journal.list().size)
         // Its undo is refused the same way and the entry stays for a later try.
         files.fail = com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.NotEnoughSpace()
-        val undo = tool("metadata_undo").getJSONObject("structuredContent")
-        assertEquals(0, undo.getInt("reverted"))
+        val undo = tool("metadata_undo")
+        assertTrue("nothing reverted is an error", undo.getBoolean("isError"))
+        assertEquals("NOT_ENOUGH_SPACE", code(undo))
+        assertEquals(entries + 1, journal.list().size)
+
+        // Any other failure to write a file that can hold lyrics is an error too, never «saved in Stone only».
+        files.fail = java.io.IOException("motor could not rewrite")
+        assertEquals("WRITE_FAILED", code(tool("metadata_set_lyrics", JSONObject().put("songId", file.id).put("lyrics", "la"))))
+        assertNull(lyrics.get(file.id))
+        // The save failed and the file could not be put back yet: it waits for recovery, and the tool says so.
+        files.fail = com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace.NotRestored(java.io.IOException("gone"))
+        assertEquals("FILE_PENDING_RECOVERY", code(tool("metadata_update", JSONObject().put("songId", file.id).put("title", "X"))))
         assertEquals(entries + 1, journal.list().size)
         service.destroy()
     }

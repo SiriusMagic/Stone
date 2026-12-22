@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Kemudian</string>
     <string name="tags_safe_no_space">Tiada ruang untuk menyimpan salinan keselamatan fail semasa ia diubah; tiada apa-apa diubah.</string>
     <string name="tags_safe_restored">Tidak dapat disimpan dan fail dikembalikan sama seperti asal.</string>
+    <string name="tags_safe_not_restored">Fail belum dapat disimpan atau dikembalikan; Stone menyimpan salinan keselamatannya dan akan mengembalikannya apabila dibuka semula.</string>
+    <string name="tags_safe_pending">Suntingan terdahulu fail ini terputus dan belum selesai; buka Stone semula untuk menyelesaikannya.</string>
+    <string name="tags_lost_title">Sebuah fail tidak dapat dipulihkan</string>
+    <string name="tags_lost_message">Suntingan tag “%1$s” terputus dan salinan keselamatannya sudah tiada, jadi Stone tidak dapat mengembalikannya; ia mungkin rosak. Selepas anda menerima, anda boleh menyuntingnya semula.</string>
+    <string name="tags_lost_ok">Faham</string>
+    <string name="backup_save_failed_kept">Sandaran tidak dapat disimpan; fail yang dipilih kekal seperti asal.</string>
+    <string name="backup_save_failed_lost">Sandaran tidak dapat disimpan, dan kandungan lama fail yang dipilih tidak dapat dikembalikan.</string>
+    <string name="backup_target_too_large">Fail itu terlalu besar untuk diganti; pilih yang lain atau cipta yang baharu.</string>
 </resources>

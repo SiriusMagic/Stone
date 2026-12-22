@@ -587,4 +587,12 @@
     <string name="tags_recover_later">稍后</string>
     <string name="tags_safe_no_space">没有空间在修改时保留文件的安全副本；未做任何更改。</string>
     <string name="tags_safe_restored">保存失败，文件已原样恢复。</string>
+    <string name="tags_safe_not_restored">暂时无法保存或还原该文件；Stone 保留了安全副本，下次打开时会将其恢复原样。</string>
+    <string name="tags_safe_pending">此文件上一次的编辑中途中断，尚未完成；请再次打开 Stone 以完成。</string>
+    <string name="tags_lost_title">有一个文件无法恢复</string>
+    <string name="tags_lost_message">“%1$s”的标签编辑中断，且其安全副本已不存在，Stone 无法将其恢复原样；该文件可能已损坏。确认后即可再次编辑。</string>
+    <string name="tags_lost_ok">知道了</string>
+    <string name="backup_save_failed_kept">无法保存备份；所选文件保持原有内容。</string>
+    <string name="backup_save_failed_lost">无法保存备份，也无法恢复所选文件的原有内容。</string>
+    <string name="backup_target_too_large">该文件太大，无法替换；请选择其他文件或新建一个。</string>
 </resources>

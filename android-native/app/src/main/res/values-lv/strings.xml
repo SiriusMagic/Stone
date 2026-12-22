@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Vēlāk</string>
     <string name="tags_safe_no_space">Nav vietas faila drošības kopijai izmaiņu laikā; nekas netika mainīts.</string>
     <string name="tags_safe_restored">Neizdevās saglabāt, un fails tika atjaunots tieši tāds, kāds bija.</string>
+    <string name="tags_safe_not_restored">Failu vēl neizdevās ne saglabāt, ne atjaunot; Stone glabā drošības kopiju un atjaunos failu, kad tiks atvērta vēlreiz.</string>
+    <string name="tags_safe_pending">Iepriekšējā šī faila rediģēšana tika pārtraukta un vēl nav pabeigta; atveriet Stone vēlreiz, lai to pabeigtu.</string>
+    <string name="tags_lost_title">Failu neizdevās atgūt</string>
+    <string name="tags_lost_message">Faila “%1$s” tagu rediģēšana tika pārtraukta, un tā drošības kopijas vairs nav, tāpēc Stone to nevar atjaunot; tas var būt bojāts. Pēc apstiprināšanas varēsiet to rediģēt atkal.</string>
+    <string name="tags_lost_ok">Skaidrs</string>
+    <string name="backup_save_failed_kept">Rezerves kopiju neizdevās saglabāt; izvēlētais fails saglabāja savu saturu.</string>
+    <string name="backup_save_failed_lost">Rezerves kopiju neizdevās saglabāt, un izvēlētā faila iepriekšējo saturu neizdevās atjaunot.</string>
+    <string name="backup_target_too_large">Šis fails ir par lielu, lai to aizstātu; izvēlieties citu vai izveidojiet jaunu.</string>
 </resources>

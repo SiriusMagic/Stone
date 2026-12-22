@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Баъдтар</string>
     <string name="tags_safe_no_space">Барои нусхаи бехатарии файл ҳангоми тағйир ҷой нест; ҳеҷ чиз тағйир наёфт.</string>
     <string name="tags_safe_restored">Нигоҳ доштан нашуд ва файл айнан ба ҳолати пешина баргардонида шуд.</string>
+    <string name="tags_safe_not_restored">Файлро ҳоло на нигоҳ доштан ва на баргардондан шуд; Stone нусхаи бехатариро нигоҳ медорад ва ҳангоми боз кушода шудан онро бармегардонад.</string>
+    <string name="tags_safe_pending">Таҳрири қаблии ин файл қатъ шуд ва ҳанӯз тамом нашудааст; барои тамом кардан Stone-ро боз кушоед.</string>
+    <string name="tags_lost_title">Файлро барқарор кардан нашуд</string>
+    <string name="tags_lost_message">Таҳрири тамғаҳои «%1$s» қатъ шуд ва нусхаи бехатарии он дигар нест, бинобар ин Stone онро баргардонда наметавонад; шояд вайрон шуда бошад. Пас аз қабул онро боз таҳрир карда метавонед.</string>
+    <string name="tags_lost_ok">Фаҳмидам</string>
+    <string name="backup_save_failed_kept">Нусхаи эҳтиётӣ нигоҳ дошта нашуд; файли интихобшуда мӯҳтавои пештараашро дорад.</string>
+    <string name="backup_save_failed_lost">Нусхаи эҳтиётӣ нигоҳ дошта нашуд ва мӯҳтавои пештараи файли интихобшуда ҳам барнагашт.</string>
+    <string name="backup_target_too_large">Ин файл барои иваз кардан хеле калон аст; дигарашро интихоб кунед ё нав созед.</string>
 </resources>

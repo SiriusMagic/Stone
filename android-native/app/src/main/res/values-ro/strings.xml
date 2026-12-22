@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Mai târziu</string>
     <string name="tags_safe_no_space">Nu e loc pentru o copie de siguranță a fișierului cât se modifică; nu s-a schimbat nimic.</string>
     <string name="tags_safe_restored">Nu s-a putut salva și fișierul a fost readus exact cum era.</string>
+    <string name="tags_safe_not_restored">Fișierul nu a putut fi încă salvat sau readus; Stone păstrează copia de siguranță și îl va readuce la următoarea deschidere.</string>
+    <string name="tags_safe_pending">O editare anterioară a acestui fișier s-a întrerupt și nu e terminată; deschide Stone din nou ca să o termine.</string>
+    <string name="tags_lost_title">Un fișier nu a putut fi recuperat</string>
+    <string name="tags_lost_message">O editare a etichetelor lui „%1$s” s-a întrerupt și copia de siguranță nu mai există, deci Stone nu îl poate readuce; poate fi deteriorat. După ce accepți, îl vei putea edita din nou.</string>
+    <string name="tags_lost_ok">Am înțeles</string>
+    <string name="backup_save_failed_kept">Copia nu a putut fi salvată; fișierul ales își păstrează conținutul.</string>
+    <string name="backup_save_failed_lost">Copia nu a putut fi salvată, iar conținutul anterior al fișierului ales nu a putut fi readus.</string>
+    <string name="backup_target_too_large">Fișierul e prea mare pentru a fi înlocuit; alege altul sau creează unul nou.</string>
 </resources>

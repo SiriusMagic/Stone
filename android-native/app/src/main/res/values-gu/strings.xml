@@ -587,4 +587,12 @@
     <string name="tags_recover_later">પછી</string>
     <string name="tags_safe_no_space">ફાઇલ બદલાતી વખતે સલામતી નકલ રાખવા જગ્યા નથી; કશું બદલાયું નથી.</string>
     <string name="tags_safe_restored">સાચવી શકાયું નહીં અને ફાઇલ બરાબર પહેલાં જેવી પાછી મૂકાઈ.</string>
+    <string name="tags_safe_not_restored">ફાઇલ હજી સાચવી કે પાછી મૂકી શકાઈ નથી; Stone તેની સલામતી નકલ રાખે છે અને ફરી ખૂલે ત્યારે પાછી મૂકશે.</string>
+    <string name="tags_safe_pending">આ ફાઇલનું અગાઉનું સંપાદન અધૂરું રહ્યું અને હજી પૂરું થયું નથી; પૂરું કરવા Stone ફરી ખોલો.</string>
+    <string name="tags_lost_title">એક ફાઇલ પુનઃપ્રાપ્ત થઈ શકી નહીં</string>
+    <string name="tags_lost_message">«%1$s» નું ટેગ સંપાદન અટક્યું અને તેની સલામતી નકલ હવે નથી, તેથી Stone તેને પાછી મૂકી શકતું નથી; તે ખરાબ થઈ હોઈ શકે. સ્વીકાર્યા પછી તમે તેને ફરી સંપાદિત કરી શકશો.</string>
+    <string name="tags_lost_ok">સમજાયું</string>
+    <string name="backup_save_failed_kept">બેકઅપ સાચવી શકાયો નહીં; પસંદ કરેલી ફાઇલમાં પહેલાનું જ છે.</string>
+    <string name="backup_save_failed_lost">બેકઅપ સાચવી શકાયો નહીં અને પસંદ કરેલી ફાઇલનું પહેલાનું પાછું મૂકી શકાયું નહીં.</string>
+    <string name="backup_target_too_large">આ ફાઇલ બદલવા માટે બહુ મોટી છે; બીજી પસંદ કરો અથવા નવી બનાવો.</string>
 </resources>

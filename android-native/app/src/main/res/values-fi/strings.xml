@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Myöhemmin</string>
     <string name="tags_safe_no_space">Tiedoston muuttamisen ajaksi ei ole tilaa varmuuskopiolle; mitään ei muutettu.</string>
     <string name="tags_safe_restored">Tallennus epäonnistui, ja tiedosto palautettiin täsmälleen ennalleen.</string>
+    <string name="tags_safe_not_restored">Tiedostoa ei vielä voitu tallentaa eikä palauttaa; Stone säilyttää varmuuskopion ja palauttaa tiedoston, kun se avataan uudelleen.</string>
+    <string name="tags_safe_pending">Tämän tiedoston aiempi muokkaus keskeytyi eikä ole vielä valmis; avaa Stone uudelleen, niin se viimeistellään.</string>
+    <string name="tags_lost_title">Tiedostoa ei voitu palauttaa</string>
+    <string name="tags_lost_message">Tiedoston ”%1$s” tunnisteiden muokkaus keskeytyi, eikä sen varmuuskopiota enää ole, joten Stone ei voi palauttaa sitä; se voi olla vioittunut. Hyväksymisen jälkeen voit muokata sitä taas.</string>
+    <string name="tags_lost_ok">Selvä</string>
+    <string name="backup_save_failed_kept">Varmuuskopiota ei voitu tallentaa; valittu tiedosto säilyttää sisältönsä.</string>
+    <string name="backup_save_failed_lost">Varmuuskopiota ei voitu tallentaa, eikä valitun tiedoston aiempaa sisältöä voitu palauttaa.</string>
+    <string name="backup_target_too_large">Tiedosto on liian suuri korvattavaksi; valitse toinen tai luo uusi.</string>
 </resources>

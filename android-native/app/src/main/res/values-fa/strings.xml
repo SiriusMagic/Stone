@@ -587,4 +587,12 @@
     <string name="tags_recover_later">بعداً</string>
     <string name="tags_safe_no_space">برای نگه‌داشتن نسخهٔ ایمنی فایل هنگام تغییر جا نیست؛ چیزی تغییر نکرد.</string>
     <string name="tags_safe_restored">ذخیره نشد و فایل دقیقاً به حالت قبل برگشت.</string>
+    <string name="tags_safe_not_restored">فایل هنوز ذخیره یا بازگردانده نشد؛ Stone نسخهٔ ایمنی را نگه می‌دارد و با باز شدن دوباره آن را برمی‌گرداند.</string>
+    <string name="tags_safe_pending">ویرایش قبلی این فایل نیمه‌کاره ماند و هنوز تمام نشده؛ برای تمام کردنش Stone را دوباره باز کنید.</string>
+    <string name="tags_lost_title">یک فایل بازیابی نشد</string>
+    <string name="tags_lost_message">ویرایش برچسب‌های «%1$s» قطع شد و نسخهٔ ایمنی آن دیگر وجود ندارد، پس Stone نمی‌تواند آن را برگرداند؛ ممکن است آسیب دیده باشد. پس از پذیرفتن می‌توانید دوباره ویرایشش کنید.</string>
+    <string name="tags_lost_ok">متوجه شدم</string>
+    <string name="backup_save_failed_kept">نسخهٔ پشتیبان ذخیره نشد؛ فایل انتخاب‌شده محتوای قبلی‌اش را دارد.</string>
+    <string name="backup_save_failed_lost">نسخهٔ پشتیبان ذخیره نشد و محتوای قبلی فایل انتخاب‌شده هم برنگشت.</string>
+    <string name="backup_target_too_large">این فایل برای جایگزینی خیلی بزرگ است؛ فایل دیگری انتخاب کنید یا فایل تازه بسازید.</string>
 </resources>

@@ -590,4 +590,12 @@
     <string name="tags_recover_later">Später</string>
     <string name="tags_safe_no_space">Kein Platz für eine Sicherheitskopie der Datei während der Änderung; nichts wurde geändert.</string>
     <string name="tags_safe_restored">Speichern fehlgeschlagen; die Datei wurde genau so wiederhergestellt, wie sie war.</string>
+    <string name="tags_safe_not_restored">Die Datei konnte noch nicht gespeichert oder zurückgesetzt werden; Stone behält die Sicherheitskopie und stellt sie beim nächsten Öffnen wieder her.</string>
+    <string name="tags_safe_pending">Eine frühere Bearbeitung dieser Datei wurde unterbrochen und ist noch nicht abgeschlossen; öffne Stone erneut, um sie abzuschließen.</string>
+    <string name="tags_lost_title">Eine Datei konnte nicht wiederhergestellt werden</string>
+    <string name="tags_lost_message">Eine Tag-Bearbeitung von „%1$s“ wurde unterbrochen und ihre Sicherheitskopie existiert nicht mehr, daher kann Stone sie nicht wiederherstellen; sie könnte beschädigt sein. Nach dem Bestätigen kannst du sie wieder bearbeiten.</string>
+    <string name="tags_lost_ok">Verstanden</string>
+    <string name="backup_save_failed_kept">Die Sicherung konnte nicht gespeichert werden; die gewählte Datei behält ihren Inhalt.</string>
+    <string name="backup_save_failed_lost">Die Sicherung konnte nicht gespeichert werden, und der frühere Inhalt der gewählten Datei konnte nicht zurückgeschrieben werden.</string>
+    <string name="backup_target_too_large">Diese Datei ist zu groß zum Ersetzen; wähle eine andere oder erstelle eine neue.</string>
 </resources>

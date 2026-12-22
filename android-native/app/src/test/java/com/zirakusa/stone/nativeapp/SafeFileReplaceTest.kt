@@ -173,8 +173,40 @@ class SafeFileReplaceTest {
         assertThrows(ProcessDeath::class.java) { safety().replace(FaultyTarget(Fail.DEATH), replacement) }
         folder.listFiles()!!.filter { it.name.endsWith(".bak") }.forEach { it.delete() }
         val broken = song.readBytes()
-        assertThrows(IOException::class.java) { safety().replace(FaultyTarget(Fail.NONE), replacement) }
+        assertThrows(SafeFileReplace.Unfinished::class.java) { safety().replace(FaultyTarget(Fail.NONE), replacement) }
         assertArrayEquals(broken, song.readBytes())
+        // Once the person was told the file cannot be recovered, the marker goes and the file can be saved again.
+        val lost = safety().pending().single()
+        assertEquals(SafeFileReplace.Recovery.NO_BACKUP, safety().recover(lost, FaultyTarget(Fail.NONE)))
+        assertTrue(safety().abandon(lost))
+        safety().replace(FaultyTarget(Fail.NONE), replacement)
+        assertArrayEquals(edited, song.readBytes())
+        assertEquals(emptyList<String>(), leftovers())
+    }
+
+    /** The write fails and putting the file back fails too: marker and backup stay, and the next start fixes it. */
+    @Test fun whenPuttingTheFileBackFailsTheBackupWaitsForRecovery() {
+        var opens = 0
+        val target = object : SafeFileReplace.Target by FaultyTarget(Fail.MIDDLE) {
+            val faulty = FaultyTarget(Fail.MIDDLE)
+            override fun open(): SafeFileReplace.Sink = if (opens++ == 0) faulty.open() else throw IOException("storage gone")
+        }
+        val failure = assertThrows(SafeFileReplace.NotRestored::class.java) { safety().replace(target, replacement) }
+        assertTrue(failure.cause!!.suppressed.isNotEmpty())
+        assertEquals("marker and backup are kept", 2, leftovers().size)
+        val restart = safety()
+        assertEquals(SafeFileReplace.Recovery.RESTORED, restart.recover(restart.pending().single(), FaultyTarget(Fail.NONE)))
+        assertArrayEquals(original, song.readBytes())
+        assertEquals(emptyList<String>(), leftovers())
+    }
+
+    /** A backup no marker names (the app died between copying and marking; the file was not touched) is deleted. */
+    @Test fun orphanBackupsAreClearedAndNamedOnesKept() {
+        assertThrows(ProcessDeath::class.java) { safety().replace(FaultyTarget(Fail.DEATH), replacement) }
+        File(folder, "orphan.bak").writeBytes(original)
+        assertEquals(1, safety().clearOrphans())
+        assertEquals(2, leftovers().size)
+        assertFalse("a backup with its marker is kept", leftovers().contains("orphan.bak"))
     }
 
     /**

@@ -502,4 +502,12 @@
     <string name="tags_recover_later">Later</string>
     <string name="tags_safe_no_space">There is no room to keep a safety copy of the file while it changes; nothing was changed.</string>
     <string name="tags_safe_restored">It could not be saved and the file was put back exactly as it was.</string>
+    <string name="tags_safe_not_restored">The file could not be saved or put back yet; Stone keeps its safety copy and will put it back as it was when it opens again.</string>
+    <string name="tags_safe_pending">An earlier edit of this file was cut off and is not finished yet; open Stone again to finish it.</string>
+    <string name="tags_lost_title">A file could not be recovered</string>
+    <string name="tags_lost_message">A tag edit of “%1$s” was cut off and its safety copy no longer exists, so Stone cannot put it back as it was; it may be damaged. After you accept, you can edit it again.</string>
+    <string name="tags_lost_ok">Got it</string>
+    <string name="backup_save_failed_kept">The backup could not be saved; the chosen file keeps what it had.</string>
+    <string name="backup_save_failed_lost">The backup could not be saved, and what the chosen file had could not be put back.</string>
+    <string name="backup_target_too_large">That file is too big to replace; choose another or create a new one.</string>
 </resources>

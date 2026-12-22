@@ -587,4 +587,12 @@
     <string name="tags_recover_later">နောက်မှ</string>
     <string name="tags_safe_no_space">ဖိုင်ပြောင်းနေစဉ် လုံခြုံရေးမိတ္တူ ထားရန် နေရာမရှိပါ၊ ဘာမှ မပြောင်းလဲပါ။</string>
     <string name="tags_safe_restored">သိမ်း၍မရသဖြင့် ဖိုင်ကို မူလအတိုင်း ပြန်ထားပြီးပါပြီ။</string>
+    <string name="tags_safe_not_restored">ဖိုင်ကို မသိမ်းနိုင်သေး၊ ပြန်မထားနိုင်သေးပါ။ Stone က လုံခြုံရေးမိတ္တူကို ထိန်းထားပြီး ပြန်ဖွင့်သောအခါ မူလအတိုင်း ပြန်ထားပါမည်။</string>
+    <string name="tags_safe_pending">ဤဖိုင်၏ ယခင်တည်းဖြတ်မှု တစ်ဝက်တွင် ရပ်သွားပြီး မပြီးသေးပါ။ ပြီးအောင် Stone ကို ပြန်ဖွင့်ပါ။</string>
+    <string name="tags_lost_title">ဖိုင်တစ်ခုကို ပြန်မရနိုင်ပါ</string>
+    <string name="tags_lost_message">«%1$s» ၏ တဂ်တည်းဖြတ်မှု ရပ်သွားပြီး ၎င်း၏ လုံခြုံရေးမိတ္တူ မရှိတော့သဖြင့် Stone က ပြန်မထားနိုင်ပါ။ ပျက်စီးနေနိုင်သည်။ လက်ခံပြီးနောက် ထပ်မံတည်းဖြတ်နိုင်ပါမည်။</string>
+    <string name="tags_lost_ok">နားလည်ပါပြီ</string>
+    <string name="backup_save_failed_kept">အရန်ကို မသိမ်းနိုင်ပါ။ ရွေးထားသောဖိုင်တွင် ယခင်အတိုင်း ရှိနေပါသည်။</string>
+    <string name="backup_save_failed_lost">အရန်ကို မသိမ်းနိုင်သလို ရွေးထားသောဖိုင်၏ ယခင်အကြောင်းအရာကိုလည်း ပြန်မထားနိုင်ပါ။</string>
+    <string name="backup_target_too_large">ထိုဖိုင်သည် အစားထိုးရန် ကြီးလွန်းသည်။ အခြားတစ်ခု ရွေးပါ သို့မဟုတ် အသစ်ဖန်တီးပါ။</string>
 </resources>

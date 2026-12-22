@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Kamuva</string>
     <string name="tags_safe_no_space">Ayikho indawo yokugcina ikhophi yokuphepha yefayela ngesikhathi lishintshwa; akukho okushintshiwe.</string>
     <string name="tags_safe_restored">Akukwazanga ukulondoloza futhi ifayela libuyiselwe njengoba belinjalo.</string>
+    <string name="tags_safe_not_restored">Ifayela alikakwazi ukulondolozwa noma ukubuyiselwa; i-Stone igcina ikhophi yokuphepha futhi izolibuyisela uma ivulwa futhi.</string>
+    <string name="tags_safe_pending">Ukuhlela kwangaphambili kwaleli fayela kuphazamisekile futhi akukaqedwa; vula i-Stone futhi ukuze ikuqede.</string>
+    <string name="tags_lost_title">Ifayela elilodwa alikwazanga ukubuyiswa</string>
+    <string name="tags_lost_message">Ukuhlela amathegi e-«%1$s» kuphazamisekile futhi ikhophi yakho yokuphepha ayisekho, ngakho i-Stone ayikwazi ukulibuyisela; lingase lonakele. Ngemva kokwamukela, ungakwazi ukulihlela futhi.</string>
+    <string name="tags_lost_ok">Ngiyezwa</string>
+    <string name="backup_save_failed_kept">Isipele asikwazanga ukulondolozwa; ifayela elikhethiwe ligcina okuqukethwe kwalo.</string>
+    <string name="backup_save_failed_lost">Isipele asikwazanga ukulondolozwa, futhi okuqukethwe kwangaphambili kwefayela elikhethiwe akukwazanga ukubuyiselwa.</string>
+    <string name="backup_target_too_large">Lelo fayela likhulu kakhulu ukuthi lingashintshwa; khetha elinye noma udale elisha.</string>
 </resources>

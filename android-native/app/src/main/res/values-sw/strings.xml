@@ -587,4 +587,12 @@
     <string name="tags_recover_later">Baadaye</string>
     <string name="tags_safe_no_space">Hakuna nafasi ya kuweka nakala ya usalama ya faili wakati inabadilishwa; hakuna kilichobadilishwa.</string>
     <string name="tags_safe_restored">Imeshindwa kuhifadhi na faili limerudishwa jinsi lilivyokuwa.</string>
+    <string name="tags_safe_not_restored">Faili bado halijaweza kuhifadhiwa wala kurudishwa; Stone inaweka nakala ya usalama na italirudisha itakapofunguliwa tena.</string>
+    <string name="tags_safe_pending">Uhariri wa awali wa faili hili ulikatika na bado haujaisha; fungua Stone tena ili kuumaliza.</string>
+    <string name="tags_lost_title">Faili moja halikuweza kurejeshwa</string>
+    <string name="tags_lost_message">Uhariri wa lebo za «%1$s» ulikatika na nakala yake ya usalama haipo tena, kwa hiyo Stone haiwezi kulirudisha; huenda limeharibika. Ukikubali, utaweza kulihariri tena.</string>
+    <string name="tags_lost_ok">Nimeelewa</string>
+    <string name="backup_save_failed_kept">Nakala rudufu haikuweza kuhifadhiwa; faili lililochaguliwa lina kilichokuwemo.</string>
+    <string name="backup_save_failed_lost">Nakala rudufu haikuweza kuhifadhiwa, na kilichokuwa kwenye faili lililochaguliwa hakikuweza kurudishwa.</string>
+    <string name="backup_target_too_large">Faili hilo ni kubwa mno kubadilishwa; chagua jingine au unda jipya.</string>
 </resources>
