@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">የድምፅ እና የጥሪ ቀረጻዎች፣ እና የደበቋቸው። በመሣሪያው ላይ ይቆያሉ።</string>
     <string name="hidden_files_empty">ምንም የተደበቁ ፋይሎች የሉም።</string>
     <string name="show_hidden">አሳይ</string>
+    <string name="scan_filter_title">አጭር ወይም ትንሽ ድምፅ ደብቅ</string>
+    <string name="scan_filter_hint">የጥሪ ድምፆች፣ ድምፆች እና ቅንጥቦች። በተደበቁ ፋይሎች ውስጥ ማየት ይችላሉ።</string>
+    <string name="scan_min_duration">ዝቅተኛ ርዝመት</string>
+    <string name="scan_min_size">ዝቅተኛ መጠን</string>
+    <string name="scan_filter_off">ጠፍቷል</string>
+    <string name="backup_title">ምትኬ</string>
+    <string name="backup_hint">አጫዋች ዝርዝሮችዎን፣ ተወዳጆችን፣ ማጫወቻዎችን፣ ግጥሞችን፣ የተደበቁ ፋይሎችን፣ አመጣጣኝ እና ቅንብሮችን በፋይል ያስቀምጣል። ሙዚቃ አይካተትም፤ ምንም ነገር አይሰቀልም።</string>
+    <string name="backup_export">ምትኬ አስቀምጥ</string>
+    <string name="backup_restore">ምትኬ መልስ</string>
+    <string name="backup_saved">ምትኬ ተቀምጧል</string>
+    <string name="backup_save_failed">ምትኬውን ማስቀመጥ አልተቻለም</string>
+    <string name="backup_invalid">ያ ፋይል የStone ምትኬ አይደለም</string>
+    <string name="backup_confirm_title">ይህን ምትኬ ይመልሱ?</string>
+    <string name="backup_confirm_message">አሁን ያለዎት በምትኬው ይተካል።\nአጫዋች ዝርዝሮች: %1$d\nተወዳጆች: %2$d\nማጫወቻዎች: %3$d\nግጥሞች: %4$d\nቅንብሮች: %5$d\nይህ ሊቀለበስ አይችልም።</string>
+    <string name="backup_restore_action">መልስ</string>
+    <string name="backup_restored">ምትኬ ተመልሷል</string>
+    <string name="queue_save_playlist">ወረፋውን እንደ አጫዋች ዝርዝር አስቀምጥ</string>
+    <string name="queue_saved">አጫዋች ዝርዝር ተቀምጧል</string>
+    <string name="widget_strip_description">የሙዚቃ አሞሌ (4×1)</string>
+    <string name="shortcut_shuffle_all">ሁሉንም በውዝ</string>
 </resources>

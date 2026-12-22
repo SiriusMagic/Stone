@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Mga recording ng boses at tawag, at ang mga itinago mo. Nananatili sila sa device.</string>
     <string name="hidden_files_empty">Walang nakatagong file.</string>
     <string name="show_hidden">Ipakita</string>
+    <string name="scan_filter_title">Itago ang maiikli o maliliit na audio</string>
+    <string name="scan_filter_hint">Mga ringtone, tunog at clip. Makikita sa Mga nakatagong file.</string>
+    <string name="scan_min_duration">Pinakamaikling haba</string>
+    <string name="scan_min_size">Pinakamaliit na laki</string>
+    <string name="scan_filter_off">Off</string>
+    <string name="backup_title">Backup</string>
+    <string name="backup_hint">Sine-save sa isang file ang iyong mga playlist, paborito, bilang ng pag-play, lyrics, nakatagong file, equalizer at setting. Hindi kasama ang musika at walang ina-upload.</string>
+    <string name="backup_export">I-save ang backup</string>
+    <string name="backup_restore">I-restore ang backup</string>
+    <string name="backup_saved">Na-save ang backup</string>
+    <string name="backup_save_failed">Hindi ma-save ang backup</string>
+    <string name="backup_invalid">Hindi backup ng Stone ang file na iyon</string>
+    <string name="backup_confirm_title">I-restore ang backup na ito?</string>
+    <string name="backup_confirm_message">Papalitan ng backup ang kasalukuyang data.\nMga playlist: %1$d\nMga paborito: %2$d\nMga pag-play: %3$d\nLyrics: %4$d\nMga setting: %5$d\nHindi na ito maa-undo.</string>
+    <string name="backup_restore_action">I-restore</string>
+    <string name="backup_restored">Na-restore ang backup</string>
+    <string name="queue_save_playlist">I-save ang queue bilang playlist</string>
+    <string name="queue_saved">Na-save ang playlist</string>
+    <string name="widget_strip_description">Music bar (4×1)</string>
+    <string name="shortcut_shuffle_all">I-shuffle lahat</string>
 </resources>

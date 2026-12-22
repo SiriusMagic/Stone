@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">تسجيلات الصوت والمكالمات وما أخفيته. تبقى على الجهاز.</string>
     <string name="hidden_files_empty">لا توجد ملفات مخفية.</string>
     <string name="show_hidden">إظهار</string>
+    <string name="scan_filter_title">إخفاء المقاطع الصوتية القصيرة أو الصغيرة</string>
+    <string name="scan_filter_hint">النغمات والأصوات والمقاطع. يمكنك رؤيتها في الملفات المخفية.</string>
+    <string name="scan_min_duration">الحد الأدنى للمدة</string>
+    <string name="scan_min_size">الحد الأدنى للحجم</string>
+    <string name="scan_filter_off">إيقاف</string>
+    <string name="backup_title">نسخة احتياطية</string>
+    <string name="backup_hint">يحفظ قوائم التشغيل والمفضلة ومرات التشغيل وكلمات الأغاني والملفات المخفية والمعادل والإعدادات في ملف. لا تُضمَّن الموسيقى ولا يُرفع أي شيء.</string>
+    <string name="backup_export">حفظ نسخة</string>
+    <string name="backup_restore">استعادة نسخة</string>
+    <string name="backup_saved">تم حفظ النسخة</string>
+    <string name="backup_save_failed">تعذّر حفظ النسخة</string>
+    <string name="backup_invalid">هذا الملف ليس نسخة احتياطية من Stone</string>
+    <string name="backup_confirm_title">استعادة هذه النسخة؟</string>
+    <string name="backup_confirm_message">سيُستبدل ما لديك الآن بالنسخة.\nقوائم التشغيل: %1$d\nالمفضلة: %2$d\nمرات التشغيل: %3$d\nكلمات الأغاني: %4$d\nالإعدادات: %5$d\nلا يمكن التراجع عن ذلك.</string>
+    <string name="backup_restore_action">استعادة</string>
+    <string name="backup_restored">تمت استعادة النسخة</string>
+    <string name="queue_save_playlist">حفظ قائمة الانتظار كقائمة تشغيل</string>
+    <string name="queue_saved">تم حفظ القائمة</string>
+    <string name="widget_strip_description">شريط الموسيقى (4×1)</string>
+    <string name="shortcut_shuffle_all">تشغيل الكل عشوائيًا</string>
 </resources>

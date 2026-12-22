@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ການບັນທຶກສຽງ ແລະ ການໂທ, ແລະ ສິ່ງທີ່ທ່ານເຊື່ອງ. ພວກມັນຍັງຢູ່ໃນອຸປະກອນ.</string>
     <string name="hidden_files_empty">ບໍ່ມີໄຟລ໌ທີ່ເຊື່ອງໄວ້.</string>
     <string name="show_hidden">ສະແດງ</string>
+    <string name="scan_filter_title">ເຊື່ອງສຽງສັ້ນ ຫຼື ນ້ອຍ</string>
+    <string name="scan_filter_hint">ສຽງເອີ້ນເຂົ້າ, ສຽງ ແລະ ຄລິບ. ເບິ່ງໄດ້ໃນໄຟລ໌ທີ່ເຊື່ອງໄວ້.</string>
+    <string name="scan_min_duration">ຄວາມຍາວຕໍ່າສຸດ</string>
+    <string name="scan_min_size">ຂະໜາດຕໍ່າສຸດ</string>
+    <string name="scan_filter_off">ປິດ</string>
+    <string name="backup_title">ສຳຮອງຂໍ້ມູນ</string>
+    <string name="backup_hint">ບັນທຶກລາຍການຫຼິ້ນ, ລາຍການທີ່ມັກ, ຈຳນວນການຫຼິ້ນ, ເນື້ອເພງ, ໄຟລ໌ທີ່ເຊື່ອງ, ອີຄວາໄລເຊີ ແລະ ການຕັ້ງຄ່າ ລົງໃນໄຟລ໌. ບໍ່ລວມເພງ ແລະ ບໍ່ມີຫຍັງຖືກອັບໂຫຼດ.</string>
+    <string name="backup_export">ບັນທຶກສຳຮອງ</string>
+    <string name="backup_restore">ກູ້ຄືນສຳຮອງ</string>
+    <string name="backup_saved">ບັນທຶກສຳຮອງແລ້ວ</string>
+    <string name="backup_save_failed">ບໍ່ສາມາດບັນທຶກສຳຮອງໄດ້</string>
+    <string name="backup_invalid">ໄຟລ໌ນັ້ນບໍ່ແມ່ນສຳຮອງຂອງ Stone</string>
+    <string name="backup_confirm_title">ກູ້ຄືນສຳຮອງນີ້ບໍ?</string>
+    <string name="backup_confirm_message">ສິ່ງທີ່ມີຢູ່ຕອນນີ້ຈະຖືກແທນດ້ວຍສຳຮອງ.\nລາຍການຫຼິ້ນ: %1$d\nລາຍການທີ່ມັກ: %2$d\nຈຳນວນການຫຼິ້ນ: %3$d\nເນື້ອເພງ: %4$d\nການຕັ້ງຄ່າ: %5$d\nບໍ່ສາມາດຍົກເລີກໄດ້.</string>
+    <string name="backup_restore_action">ກູ້ຄືນ</string>
+    <string name="backup_restored">ກູ້ຄືນສຳຮອງແລ້ວ</string>
+    <string name="queue_save_playlist">ບັນທຶກຄິວເປັນລາຍການຫຼິ້ນ</string>
+    <string name="queue_saved">ບັນທຶກລາຍການຫຼິ້ນແລ້ວ</string>
+    <string name="widget_strip_description">ແຖບເພງ (4×1)</string>
+    <string name="shortcut_shuffle_all">ສຸ່ມທັງໝົດ</string>
 </resources>

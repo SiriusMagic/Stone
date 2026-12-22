@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Balso ir skambučių įrašai bei tai, ką paslėpėte. Jie lieka įrenginyje.</string>
     <string name="hidden_files_empty">Paslėptų failų nėra.</string>
     <string name="show_hidden">Rodyti</string>
+    <string name="scan_filter_title">Slėpti trumpus ar mažus garsus</string>
+    <string name="scan_filter_hint">Skambučių melodijos, garsai ir klipai. Juos rasite Paslėptuose failuose.</string>
+    <string name="scan_min_duration">Mažiausia trukmė</string>
+    <string name="scan_min_size">Mažiausias dydis</string>
+    <string name="scan_filter_off">Išj.</string>
+    <string name="backup_title">Atsarginė kopija</string>
+    <string name="backup_hint">Į failą išsaugo grojaraščius, mėgstamus, perklausas, dainų žodžius, paslėptus failus, glodintuvą ir nustatymus. Muzika neįtraukiama ir niekas neįkeliama.</string>
+    <string name="backup_export">Išsaugoti kopiją</string>
+    <string name="backup_restore">Atkurti kopiją</string>
+    <string name="backup_saved">Kopija išsaugota</string>
+    <string name="backup_save_failed">Nepavyko išsaugoti kopijos</string>
+    <string name="backup_invalid">Šis failas nėra Stone kopija</string>
+    <string name="backup_confirm_title">Atkurti šią kopiją?</string>
+    <string name="backup_confirm_message">Dabartiniai duomenys bus pakeisti kopija.\nGrojaraščiai: %1$d\nMėgstami: %2$d\nPerklausos: %3$d\nDainų žodžiai: %4$d\nNustatymai: %5$d\nTo atšaukti negalima.</string>
+    <string name="backup_restore_action">Atkurti</string>
+    <string name="backup_restored">Kopija atkurta</string>
+    <string name="queue_save_playlist">Išsaugoti eilę kaip grojaraštį</string>
+    <string name="queue_saved">Grojaraštis išsaugotas</string>
+    <string name="widget_strip_description">Muzikos juosta (4×1)</string>
+    <string name="shortcut_shuffle_all">Maišyti viską</string>
 </resources>

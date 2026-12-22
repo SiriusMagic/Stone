@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">آواز اور کال کی ریکارڈنگز، اور جو آپ نے چھپایا۔ یہ آلے پر ہی رہتی ہیں۔</string>
     <string name="hidden_files_empty">کوئی چھپی فائل نہیں۔</string>
     <string name="show_hidden">دکھائیں</string>
+    <string name="scan_filter_title">مختصر یا چھوٹی آڈیو چھپائیں</string>
+    <string name="scan_filter_hint">رنگ ٹونز، آوازیں اور کلپس۔ انہیں چھپی فائلوں میں دیکھ سکتے ہیں۔</string>
+    <string name="scan_min_duration">کم از کم دورانیہ</string>
+    <string name="scan_min_size">کم از کم سائز</string>
+    <string name="scan_filter_off">بند</string>
+    <string name="backup_title">بیک اپ</string>
+    <string name="backup_hint">آپ کی پلے لسٹس، پسندیدہ، پلے گنتی، بول، چھپی فائلیں، ایکولائزر اور ترتیبات ایک فائل میں محفوظ کرتا ہے۔ موسیقی شامل نہیں اور کچھ بھی اپ لوڈ نہیں ہوتا۔</string>
+    <string name="backup_export">بیک اپ محفوظ کریں</string>
+    <string name="backup_restore">بیک اپ بحال کریں</string>
+    <string name="backup_saved">بیک اپ محفوظ ہو گیا</string>
+    <string name="backup_save_failed">بیک اپ محفوظ نہیں ہو سکا</string>
+    <string name="backup_invalid">یہ فائل Stone کا بیک اپ نہیں ہے</string>
+    <string name="backup_confirm_title">یہ بیک اپ بحال کریں؟</string>
+    <string name="backup_confirm_message">جو ابھی ہے وہ بیک اپ سے بدل جائے گا۔\nپلے لسٹس: %1$d\nپسندیدہ: %2$d\nپلے گنتی: %3$d\nبول: %4$d\nترتیبات: %5$d\nاسے واپس نہیں کیا جا سکتا۔</string>
+    <string name="backup_restore_action">بحال کریں</string>
+    <string name="backup_restored">بیک اپ بحال ہو گیا</string>
+    <string name="queue_save_playlist">قطار کو پلے لسٹ کے طور پر محفوظ کریں</string>
+    <string name="queue_saved">پلے لسٹ محفوظ ہو گئی</string>
+    <string name="widget_strip_description">موسیقی بار (4×1)</string>
+    <string name="shortcut_shuffle_all">سب شفل کریں</string>
 </resources>

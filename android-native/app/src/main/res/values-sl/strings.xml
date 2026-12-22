@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Glasovni posnetki in posnetki klicev ter tisto, kar ste skrili. Ostanejo v napravi.</string>
     <string name="hidden_files_empty">Ni skritih datotek.</string>
     <string name="show_hidden">Prikaži</string>
+    <string name="scan_filter_title">Skrij kratke ali majhne zvoke</string>
+    <string name="scan_filter_hint">Toni zvonjenja, zvoki in posnetki. Najdete jih v Skritih datotekah.</string>
+    <string name="scan_min_duration">Najkrajša dolžina</string>
+    <string name="scan_min_size">Najmanjša velikost</string>
+    <string name="scan_filter_off">Izkl.</string>
+    <string name="backup_title">Varnostna kopija</string>
+    <string name="backup_hint">V datoteko shrani sezname predvajanja, priljubljene, predvajanja, besedila, skrite datoteke, izenačevalnik in nastavitve. Glasba ni vključena in nič se ne naloži.</string>
+    <string name="backup_export">Shrani kopijo</string>
+    <string name="backup_restore">Obnovi kopijo</string>
+    <string name="backup_saved">Kopija shranjena</string>
+    <string name="backup_save_failed">Kopije ni bilo mogoče shraniti</string>
+    <string name="backup_invalid">Ta datoteka ni kopija Stone</string>
+    <string name="backup_confirm_title">Želite obnoviti to kopijo?</string>
+    <string name="backup_confirm_message">Trenutno stanje bo zamenjala kopija.\nSeznami: %1$d\nPriljubljene: %2$d\nPredvajanja: %3$d\nBesedila: %4$d\nNastavitve: %5$d\nTega ni mogoče razveljaviti.</string>
+    <string name="backup_restore_action">Obnovi</string>
+    <string name="backup_restored">Kopija obnovljena</string>
+    <string name="queue_save_playlist">Shrani čakalno vrsto kot seznam</string>
+    <string name="queue_saved">Seznam shranjen</string>
+    <string name="widget_strip_description">Glasbena vrstica (4×1)</string>
+    <string name="shortcut_shuffle_all">Premešaj vse</string>
 </resources>

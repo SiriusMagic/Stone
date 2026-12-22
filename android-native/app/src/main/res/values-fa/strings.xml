@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ضبط‌های صدا و تماس، و هرچه پنهان کرده‌اید. روی دستگاه می‌مانند.</string>
     <string name="hidden_files_empty">فایل پنهانی وجود ندارد.</string>
     <string name="show_hidden">نمایش</string>
+    <string name="scan_filter_title">پنهان کردن صداهای کوتاه یا کوچک</string>
+    <string name="scan_filter_hint">زنگ‌ها، صداها و کلیپ‌ها. آن‌ها را در فایل‌های پنهان می‌بینید.</string>
+    <string name="scan_min_duration">حداقل مدت</string>
+    <string name="scan_min_size">حداقل اندازه</string>
+    <string name="scan_filter_off">خاموش</string>
+    <string name="backup_title">پشتیبان</string>
+    <string name="backup_hint">فهرست‌های پخش، علاقه‌مندی‌ها، دفعات پخش، متن ترانه‌ها، فایل‌های پنهان، اکولایزر و تنظیمات را در یک فایل ذخیره می‌کند. موسیقی شامل نمی‌شود و چیزی بارگذاری نمی‌شود.</string>
+    <string name="backup_export">ذخیره پشتیبان</string>
+    <string name="backup_restore">بازیابی پشتیبان</string>
+    <string name="backup_saved">پشتیبان ذخیره شد</string>
+    <string name="backup_save_failed">ذخیره پشتیبان ممکن نشد</string>
+    <string name="backup_invalid">این فایل پشتیبان Stone نیست</string>
+    <string name="backup_confirm_title">این پشتیبان بازیابی شود؟</string>
+    <string name="backup_confirm_message">آنچه اکنون دارید با پشتیبان جایگزین می‌شود.\nفهرست‌های پخش: %1$d\nعلاقه‌مندی‌ها: %2$d\nدفعات پخش: %3$d\nمتن ترانه‌ها: %4$d\nتنظیمات: %5$d\nاین کار برگشت‌پذیر نیست.</string>
+    <string name="backup_restore_action">بازیابی</string>
+    <string name="backup_restored">پشتیبان بازیابی شد</string>
+    <string name="queue_save_playlist">ذخیره صف به‌عنوان فهرست پخش</string>
+    <string name="queue_saved">فهرست پخش ذخیره شد</string>
+    <string name="widget_strip_description">نوار موسیقی (4×1)</string>
+    <string name="shortcut_shuffle_all">پخش تصادفی همه</string>
 </resources>

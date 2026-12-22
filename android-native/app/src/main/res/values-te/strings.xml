@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">వాయిస్, కాల్ రికార్డింగ్‌లు, మీరు దాచినవి. అవి పరికరంలోనే ఉంటాయి.</string>
     <string name="hidden_files_empty">దాచిన ఫైల్‌లు లేవు.</string>
     <string name="show_hidden">చూపు</string>
+    <string name="scan_filter_title">చిన్న ఆడియోను దాచు</string>
+    <string name="scan_filter_hint">రింగ్‌టోన్‌లు, శబ్దాలు మరియు క్లిప్‌లు. దాచిన ఫైల్‌లలో చూడవచ్చు.</string>
+    <string name="scan_min_duration">కనిష్ఠ నిడివి</string>
+    <string name="scan_min_size">కనిష్ఠ పరిమాణం</string>
+    <string name="scan_filter_off">ఆఫ్</string>
+    <string name="backup_title">బ్యాకప్</string>
+    <string name="backup_hint">మీ ప్లేలిస్ట్‌లు, ఇష్టమైనవి, ప్లే గణనలు, సాహిత్యం, దాచిన ఫైల్‌లు, ఈక్వలైజర్ మరియు సెట్టింగ్‌లను ఒక ఫైల్‌లో సేవ్ చేస్తుంది. సంగీతం చేర్చబడదు, ఏదీ అప్‌లోడ్ కాదు.</string>
+    <string name="backup_export">బ్యాకప్ సేవ్ చేయి</string>
+    <string name="backup_restore">బ్యాకప్ పునరుద్ధరించు</string>
+    <string name="backup_saved">బ్యాకప్ సేవ్ అయింది</string>
+    <string name="backup_save_failed">బ్యాకప్ సేవ్ చేయలేకపోయాం</string>
+    <string name="backup_invalid">ఈ ఫైల్ Stone బ్యాకప్ కాదు</string>
+    <string name="backup_confirm_title">ఈ బ్యాకప్‌ను పునరుద్ధరించాలా?</string>
+    <string name="backup_confirm_message">ఇప్పుడున్నది బ్యాకప్‌తో భర్తీ అవుతుంది.\nప్లేలిస్ట్‌లు: %1$d\nఇష్టమైనవి: %2$d\nప్లే గణనలు: %3$d\nసాహిత్యం: %4$d\nసెట్టింగ్‌లు: %5$d\nదీన్ని రద్దు చేయలేరు.</string>
+    <string name="backup_restore_action">పునరుద్ధరించు</string>
+    <string name="backup_restored">బ్యాకప్ పునరుద్ధరించబడింది</string>
+    <string name="queue_save_playlist">క్యూను ప్లేలిస్ట్‌గా సేవ్ చేయి</string>
+    <string name="queue_saved">ప్లేలిస్ట్ సేవ్ అయింది</string>
+    <string name="widget_strip_description">సంగీత బార్ (4×1)</string>
+    <string name="shortcut_shuffle_all">అన్నీ షఫుల్ చేయి</string>
 </resources>

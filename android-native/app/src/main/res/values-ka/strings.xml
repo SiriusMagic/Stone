@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ხმოვანი და ზარის ჩანაწერები და ის, რაც დამალეთ. ისინი მოწყობილობაზე რჩება.</string>
     <string name="hidden_files_empty">დამალული ფაილები არ არის.</string>
     <string name="show_hidden">ჩვენება</string>
+    <string name="scan_filter_title">მოკლე ან მცირე აუდიოს დამალვა</string>
+    <string name="scan_filter_hint">ზარის მელოდიები, ხმები და კლიპები. მათ დამალულ ფაილებში ნახავთ.</string>
+    <string name="scan_min_duration">მინიმალური ხანგრძლივობა</string>
+    <string name="scan_min_size">მინიმალური ზომა</string>
+    <string name="scan_filter_off">გამორთ.</string>
+    <string name="backup_title">სარეზერვო ასლი</string>
+    <string name="backup_hint">ინახავს ფაილში თქვენს სიებს, რჩეულებს, მოსმენებს, ტექსტებს, დამალულ ფაილებს, ეკვალაიზერს და პარამეტრებს. მუსიკა არ შედის და არაფერი იტვირთება.</string>
+    <string name="backup_export">ასლის შენახვა</string>
+    <string name="backup_restore">ასლის აღდგენა</string>
+    <string name="backup_saved">ასლი შენახულია</string>
+    <string name="backup_save_failed">ასლის შენახვა ვერ მოხერხდა</string>
+    <string name="backup_invalid">ეს ფაილი Stone-ის ასლი არ არის</string>
+    <string name="backup_confirm_title">აღვადგინოთ ეს ასლი?</string>
+    <string name="backup_confirm_message">ახლანდელი მონაცემები ასლით ჩანაცვლდება.\nსიები: %1$d\nრჩეულები: %2$d\nმოსმენები: %3$d\nტექსტები: %4$d\nპარამეტრები: %5$d\nამის გაუქმება შეუძლებელია.</string>
+    <string name="backup_restore_action">აღდგენა</string>
+    <string name="backup_restored">ასლი აღდგენილია</string>
+    <string name="queue_save_playlist">რიგის შენახვა სიად</string>
+    <string name="queue_saved">სია შენახულია</string>
+    <string name="widget_strip_description">მუსიკის ზოლი (4×1)</string>
+    <string name="shortcut_shuffle_all">ყველას არევა</string>
 </resources>

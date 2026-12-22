@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Гласовни снимци и снимци позива, и оно што сте сакрили. Остају на уређају.</string>
     <string name="hidden_files_empty">Нема скривених датотека.</string>
     <string name="show_hidden">Прикажи</string>
+    <string name="scan_filter_title">Сакриј кратке или мале звукове</string>
+    <string name="scan_filter_hint">Мелодије звона, звукови и клипови. Видећете их у Скривеним датотекама.</string>
+    <string name="scan_min_duration">Најмање трајање</string>
+    <string name="scan_min_size">Најмања величина</string>
+    <string name="scan_filter_off">Искљ.</string>
+    <string name="backup_title">Резервна копија</string>
+    <string name="backup_hint">Чува у датотеку плејлисте, омиљене, пуштања, текстове, скривене датотеке, еквилајзер и подешавања. Музика није укључена и ништа се не отпрема.</string>
+    <string name="backup_export">Сачувај копију</string>
+    <string name="backup_restore">Врати копију</string>
+    <string name="backup_saved">Копија је сачувана</string>
+    <string name="backup_save_failed">Копија није могла да се сачува</string>
+    <string name="backup_invalid">Та датотека није копија Stone-а</string>
+    <string name="backup_confirm_title">Вратити ову копију?</string>
+    <string name="backup_confirm_message">Тренутно стање ће бити замењено копијом.\nПлејлисте: %1$d\nОмиљене: %2$d\nПуштања: %3$d\nТекстови: %4$d\nПодешавања: %5$d\nОво не може да се опозове.</string>
+    <string name="backup_restore_action">Врати</string>
+    <string name="backup_restored">Копија је враћена</string>
+    <string name="queue_save_playlist">Сачувај ред као плејлисту</string>
+    <string name="queue_saved">Плејлиста је сачувана</string>
+    <string name="widget_strip_description">Музичка трака (4×1)</string>
+    <string name="shortcut_shuffle_all">Измешај све</string>
 </resources>

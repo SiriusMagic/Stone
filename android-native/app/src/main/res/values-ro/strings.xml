@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Înregistrări vocale și ale apelurilor, plus ce ai ascuns. Rămân pe dispozitiv.</string>
     <string name="hidden_files_empty">Nu există fișiere ascunse.</string>
     <string name="show_hidden">Afișează</string>
+    <string name="scan_filter_title">Ascunde sunetele scurte sau mici</string>
+    <string name="scan_filter_hint">Tonuri de apel, sunete și clipuri. Le vezi în Fișiere ascunse.</string>
+    <string name="scan_min_duration">Durată minimă</string>
+    <string name="scan_min_size">Dimensiune minimă</string>
+    <string name="scan_filter_off">Oprit</string>
+    <string name="backup_title">Copie de rezervă</string>
+    <string name="backup_hint">Salvează într-un fișier playlisturile, favoritele, redările, versurile, fișierele ascunse, egalizatorul și setările. Muzica nu este inclusă și nu se încarcă nimic.</string>
+    <string name="backup_export">Salvează copia</string>
+    <string name="backup_restore">Restabilește copia</string>
+    <string name="backup_saved">Copie salvată</string>
+    <string name="backup_save_failed">Copia nu a putut fi salvată</string>
+    <string name="backup_invalid">Fișierul nu este o copie Stone</string>
+    <string name="backup_confirm_title">Restabilești această copie?</string>
+    <string name="backup_confirm_message">Ce ai acum va fi înlocuit cu copia.\nPlaylisturi: %1$d\nFavorite: %2$d\nRedări: %3$d\nVersuri: %4$d\nSetări: %5$d\nNu se poate anula.</string>
+    <string name="backup_restore_action">Restabilește</string>
+    <string name="backup_restored">Copie restabilită</string>
+    <string name="queue_save_playlist">Salvează coada ca playlist</string>
+    <string name="queue_saved">Playlist salvat</string>
+    <string name="widget_strip_description">Bară muzicală (4×1)</string>
+    <string name="shortcut_shuffle_all">Amestecă tot</string>
 </resources>

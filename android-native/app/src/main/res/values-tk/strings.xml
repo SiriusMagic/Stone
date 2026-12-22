@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Ses we jaň ýazgylary hem-de siziň gizlänleriňiz. Olar enjamda galýar.</string>
     <string name="hidden_files_empty">Gizlin faýl ýok.</string>
     <string name="show_hidden">Görkez</string>
+    <string name="scan_filter_title">Gysga ýa-da kiçi sesleri gizle</string>
+    <string name="scan_filter_hint">Jaň sesleri, sesler we klipler. Olary Gizlin faýllarda görüp bilersiňiz.</string>
+    <string name="scan_min_duration">Iň az uzynlyk</string>
+    <string name="scan_min_size">Iň az ölçeg</string>
+    <string name="scan_filter_off">Öçük</string>
+    <string name="backup_title">Ätiýaçlyk nusga</string>
+    <string name="backup_hint">Sanawlaryňyzy, halanlaryňyzy, diňlenişleri, sözleri, gizlin faýllary, ekwalaýzeri we sazlamalary faýla ýazýar. Aýdym-saz goşulmaýar we hiç zat ýüklenmeýär.</string>
+    <string name="backup_export">Nusgany sakla</string>
+    <string name="backup_restore">Nusgany dikelt</string>
+    <string name="backup_saved">Nusga saklandy</string>
+    <string name="backup_save_failed">Nusgany saklap bolmady</string>
+    <string name="backup_invalid">Bu faýl Stone nusgasy däl</string>
+    <string name="backup_confirm_title">Bu nusga dikeldilsinmi?</string>
+    <string name="backup_confirm_message">Häzirki maglumatlar nusga bilen çalşylar.\nSanawlar: %1$d\nHalananlar: %2$d\nDiňlenişler: %3$d\nSözler: %4$d\nSazlamalar: %5$d\nMuny yzyna gaýtaryp bolmaýar.</string>
+    <string name="backup_restore_action">Dikelt</string>
+    <string name="backup_restored">Nusga dikeldildi</string>
+    <string name="queue_save_playlist">Nobaty sanaw hökmünde sakla</string>
+    <string name="queue_saved">Sanaw saklandy</string>
+    <string name="widget_strip_description">Saz zolagy (4×1)</string>
+    <string name="shortcut_shuffle_all">Hemmesini garyşdyr</string>
 </resources>

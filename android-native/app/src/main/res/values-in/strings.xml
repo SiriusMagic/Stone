@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Rekaman suara dan panggilan, serta yang Anda sembunyikan. Tetap ada di perangkat.</string>
     <string name="hidden_files_empty">Tidak ada file tersembunyi.</string>
     <string name="show_hidden">Tampilkan</string>
+    <string name="scan_filter_title">Sembunyikan audio pendek atau kecil</string>
+    <string name="scan_filter_hint">Nada dering, suara, dan klip. Bisa dilihat di File tersembunyi.</string>
+    <string name="scan_min_duration">Durasi minimum</string>
+    <string name="scan_min_size">Ukuran minimum</string>
+    <string name="scan_filter_off">Mati</string>
+    <string name="backup_title">Cadangan</string>
+    <string name="backup_hint">Menyimpan playlist, favorit, jumlah putar, lirik, file tersembunyi, equalizer, dan setelan ke sebuah file. Musik tidak disertakan dan tidak ada yang diunggah.</string>
+    <string name="backup_export">Simpan cadangan</string>
+    <string name="backup_restore">Pulihkan cadangan</string>
+    <string name="backup_saved">Cadangan disimpan</string>
+    <string name="backup_save_failed">Cadangan tidak dapat disimpan</string>
+    <string name="backup_invalid">File itu bukan cadangan Stone</string>
+    <string name="backup_confirm_title">Pulihkan cadangan ini?</string>
+    <string name="backup_confirm_message">Data saat ini akan diganti dengan cadangan.\nPlaylist: %1$d\nFavorit: %2$d\nJumlah putar: %3$d\nLirik: %4$d\nSetelan: %5$d\nTindakan ini tidak dapat diurungkan.</string>
+    <string name="backup_restore_action">Pulihkan</string>
+    <string name="backup_restored">Cadangan dipulihkan</string>
+    <string name="queue_save_playlist">Simpan antrean sebagai playlist</string>
+    <string name="queue_saved">Playlist disimpan</string>
+    <string name="widget_strip_description">Bilah musik (4×1)</string>
+    <string name="shortcut_shuffle_all">Acak semua</string>
 </resources>

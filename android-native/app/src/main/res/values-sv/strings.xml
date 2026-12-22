@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Röst- och samtalsinspelningar, och det du har dolt. De finns kvar på enheten.</string>
     <string name="hidden_files_empty">Inga dolda filer.</string>
     <string name="show_hidden">Visa</string>
+    <string name="scan_filter_title">Dölj korta eller små ljud</string>
+    <string name="scan_filter_hint">Ringsignaler, ljud och klipp. Du ser dem i Dolda filer.</string>
+    <string name="scan_min_duration">Minsta längd</string>
+    <string name="scan_min_size">Minsta storlek</string>
+    <string name="scan_filter_off">Av</string>
+    <string name="backup_title">Säkerhetskopia</string>
+    <string name="backup_hint">Sparar dina spellistor, favoriter, uppspelningar, låttexter, dolda filer, equalizer och inställningar i en fil. Musiken ingår inte och inget laddas upp.</string>
+    <string name="backup_export">Spara kopia</string>
+    <string name="backup_restore">Återställ kopia</string>
+    <string name="backup_saved">Kopia sparad</string>
+    <string name="backup_save_failed">Det gick inte att spara kopian</string>
+    <string name="backup_invalid">Filen är inte en Stone-kopia</string>
+    <string name="backup_confirm_title">Återställa den här kopian?</string>
+    <string name="backup_confirm_message">Det du har nu ersätts av kopian.\nSpellistor: %1$d\nFavoriter: %2$d\nUppspelningar: %3$d\nLåttexter: %4$d\nInställningar: %5$d\nDet går inte att ångra.</string>
+    <string name="backup_restore_action">Återställ</string>
+    <string name="backup_restored">Kopia återställd</string>
+    <string name="queue_save_playlist">Spara kön som spellista</string>
+    <string name="queue_saved">Spellista sparad</string>
+    <string name="widget_strip_description">Musikfält (4×1)</string>
+    <string name="shortcut_shuffle_all">Blanda allt</string>
 </resources>

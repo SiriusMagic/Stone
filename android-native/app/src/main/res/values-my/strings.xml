@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">အသံနှင့် ဖုန်းခေါ်ဆိုမှု အသံသွင်းချက်များ၊ သင်ဖျောက်ထားသည်များ။ စက်ပေါ်တွင် ဆက်ရှိနေသည်။</string>
     <string name="hidden_files_empty">ဖျောက်ထားသောဖိုင် မရှိပါ။</string>
     <string name="show_hidden">ပြရန်</string>
+    <string name="scan_filter_title">တိုသော သို့မဟုတ် သေးသော အသံများ ဝှက်ရန်</string>
+    <string name="scan_filter_hint">ဖုန်းမြည်သံ၊ အသံနှင့် ကလစ်များ။ ဝှက်ထားသောဖိုင်များတွင် ကြည့်နိုင်သည်။</string>
+    <string name="scan_min_duration">အနည်းဆုံး အရှည်</string>
+    <string name="scan_min_size">အနည်းဆုံး အရွယ်အစား</string>
+    <string name="scan_filter_off">ပိတ်</string>
+    <string name="backup_title">အရန်ကူးယူမှု</string>
+    <string name="backup_hint">သင့်ဖွင့်စာရင်း၊ အကြိုက်ဆုံး၊ ဖွင့်အကြိမ်၊ သီချင်းစာသား၊ ဝှက်ထားသောဖိုင်၊ အီကွာလိုက်ဇာနှင့် ဆက်တင်များကို ဖိုင်တစ်ခုတွင် သိမ်းသည်။ ဂီတ မပါဝင်ပါ၊ ဘာမှ အပ်လုဒ်မလုပ်ပါ။</string>
+    <string name="backup_export">အရန်သိမ်းရန်</string>
+    <string name="backup_restore">အရန်ပြန်ယူရန်</string>
+    <string name="backup_saved">အရန်သိမ်းပြီး</string>
+    <string name="backup_save_failed">အရန် မသိမ်းနိုင်ပါ</string>
+    <string name="backup_invalid">ထိုဖိုင်သည် Stone အရန်မဟုတ်ပါ</string>
+    <string name="backup_confirm_title">ဤအရန်ကို ပြန်ယူမလား?</string>
+    <string name="backup_confirm_message">လက်ရှိရှိသမျှကို အရန်ဖြင့် အစားထိုးမည်။\nဖွင့်စာရင်းများ: %1$d\nအကြိုက်ဆုံး: %2$d\nဖွင့်အကြိမ်: %3$d\nသီချင်းစာသား: %4$d\nဆက်တင်များ: %5$d\nပြန်ပြင်၍ မရပါ။</string>
+    <string name="backup_restore_action">ပြန်ယူရန်</string>
+    <string name="backup_restored">အရန်ပြန်ယူပြီး</string>
+    <string name="queue_save_playlist">တန်းစီကို ဖွင့်စာရင်းအဖြစ် သိမ်းရန်</string>
+    <string name="queue_saved">ဖွင့်စာရင်း သိမ်းပြီး</string>
+    <string name="widget_strip_description">ဂီတဘား (4×1)</string>
+    <string name="shortcut_shuffle_all">အားလုံး ရောဖွင့်ရန်</string>
 </resources>

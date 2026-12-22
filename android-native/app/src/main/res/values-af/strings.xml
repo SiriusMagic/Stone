@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Stem- en oproepopnames, en wat jy versteek het. Hulle bly op die toestel.</string>
     <string name="hidden_files_empty">Geen versteekte lêers nie.</string>
     <string name="show_hidden">Wys</string>
+    <string name="scan_filter_title">Versteek kort of klein klank</string>
+    <string name="scan_filter_hint">Luitone, klanke en snitte. Jy kan hulle in Versteekte lêers sien.</string>
+    <string name="scan_min_duration">Minimum lengte</string>
+    <string name="scan_min_size">Minimum grootte</string>
+    <string name="scan_filter_off">Af</string>
+    <string name="backup_title">Rugsteun</string>
+    <string name="backup_hint">Stoor jou snitlyste, gunstelinge, speeltellings, lirieke, versteekte lêers, gelykmaker en instellings in \'n lêer. Musiek is nie ingesluit nie en niks word opgelaai nie.</string>
+    <string name="backup_export">Stoor rugsteun</string>
+    <string name="backup_restore">Herstel rugsteun</string>
+    <string name="backup_saved">Rugsteun gestoor</string>
+    <string name="backup_save_failed">Kon nie die rugsteun stoor nie</string>
+    <string name="backup_invalid">Daardie lêer is nie \'n Stone-rugsteun nie</string>
+    <string name="backup_confirm_title">Herstel hierdie rugsteun?</string>
+    <string name="backup_confirm_message">Wat jy nou het, sal deur die rugsteun vervang word.\nSnitlyste: %1$d\nGunstelinge: %2$d\nSpeeltellings: %3$d\nLirieke: %4$d\nInstellings: %5$d\nDit kan nie ontdoen word nie.</string>
+    <string name="backup_restore_action">Herstel</string>
+    <string name="backup_restored">Rugsteun herstel</string>
+    <string name="queue_save_playlist">Stoor tou as snitlys</string>
+    <string name="queue_saved">Snitlys gestoor</string>
+    <string name="widget_strip_description">Musiekbalk (4×1)</string>
+    <string name="shortcut_shuffle_all">Skommel alles</string>
 </resources>

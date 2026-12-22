@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Ovoz va qo‘ng‘iroq yozuvlari hamda siz yashirganlar. Ular qurilmada qoladi.</string>
     <string name="hidden_files_empty">Yashirin fayllar yo‘q.</string>
     <string name="show_hidden">Ko‘rsatish</string>
+    <string name="scan_filter_title">Qisqa yoki kichik audiolarni yashirish</string>
+    <string name="scan_filter_hint">Qo‘ng‘iroq ohanglari, tovushlar va kliplar. Ularni Yashirin fayllarda ko‘rasiz.</string>
+    <string name="scan_min_duration">Eng qisqa uzunlik</string>
+    <string name="scan_min_size">Eng kichik hajm</string>
+    <string name="scan_filter_off">O‘chiq</string>
+    <string name="backup_title">Zaxira nusxa</string>
+    <string name="backup_hint">Pleylistlar, sevimlilar, tinglashlar, qo‘shiq matnlari, yashirin fayllar, ekvalayzer va sozlamalarni faylga saqlaydi. Musiqa kirmaydi va hech narsa yuklanmaydi.</string>
+    <string name="backup_export">Nusxani saqlash</string>
+    <string name="backup_restore">Nusxani tiklash</string>
+    <string name="backup_saved">Nusxa saqlandi</string>
+    <string name="backup_save_failed">Nusxani saqlab bo‘lmadi</string>
+    <string name="backup_invalid">Bu fayl Stone nusxasi emas</string>
+    <string name="backup_confirm_title">Bu nusxa tiklansinmi?</string>
+    <string name="backup_confirm_message">Hozirgi ma’lumotlar nusxa bilan almashtiriladi.\nPleylistlar: %1$d\nSevimlilar: %2$d\nTinglashlar: %3$d\nMatnlar: %4$d\nSozlamalar: %5$d\nBuni bekor qilib bo‘lmaydi.</string>
+    <string name="backup_restore_action">Tiklash</string>
+    <string name="backup_restored">Nusxa tiklandi</string>
+    <string name="queue_save_playlist">Navbatni pleylist sifatida saqlash</string>
+    <string name="queue_saved">Pleylist saqlandi</string>
+    <string name="widget_strip_description">Musiqa paneli (4×1)</string>
+    <string name="shortcut_shuffle_all">Hammasini aralashtirish</string>
 </resources>

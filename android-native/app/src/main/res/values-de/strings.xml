@@ -561,4 +561,24 @@
     <string name="hidden_files_hint">Sprach- und Anrufaufnahmen sowie alles, was du ausgeblendet hast. Sie bleiben auf dem Gerät.</string>
     <string name="hidden_files_empty">Keine ausgeblendeten Dateien.</string>
     <string name="show_hidden">Einblenden</string>
+    <string name="scan_filter_title">Kurze oder kleine Audios ausblenden</string>
+    <string name="scan_filter_hint">Klingeltöne, Töne und Clips. Du findest sie unter Ausgeblendete Dateien.</string>
+    <string name="scan_min_duration">Mindestlänge</string>
+    <string name="scan_min_size">Mindestgröße</string>
+    <string name="scan_filter_off">Aus</string>
+    <string name="backup_title">Sicherung</string>
+    <string name="backup_hint">Speichert Playlists, Favoriten, Wiedergaben, Songtexte, ausgeblendete Dateien, Equalizer und Einstellungen in einer Datei. Musik ist nicht enthalten und nichts wird hochgeladen.</string>
+    <string name="backup_export">Sicherung speichern</string>
+    <string name="backup_restore">Sicherung wiederherstellen</string>
+    <string name="backup_saved">Sicherung gespeichert</string>
+    <string name="backup_save_failed">Sicherung konnte nicht gespeichert werden</string>
+    <string name="backup_invalid">Diese Datei ist keine Stone-Sicherung</string>
+    <string name="backup_confirm_title">Diese Sicherung wiederherstellen?</string>
+    <string name="backup_confirm_message">Der aktuelle Stand wird durch die Sicherung ersetzt.\nPlaylists: %1$d\nFavoriten: %2$d\nWiedergaben: %3$d\nSongtexte: %4$d\nEinstellungen: %5$d\nDas kann nicht rückgängig gemacht werden.</string>
+    <string name="backup_restore_action">Wiederherstellen</string>
+    <string name="backup_restored">Sicherung wiederhergestellt</string>
+    <string name="queue_save_playlist">Warteschlange als Playlist speichern</string>
+    <string name="queue_saved">Playlist gespeichert</string>
+    <string name="widget_strip_description">Musikleiste (4×1)</string>
+    <string name="shortcut_shuffle_all">Alles zufällig</string>
 </resources>

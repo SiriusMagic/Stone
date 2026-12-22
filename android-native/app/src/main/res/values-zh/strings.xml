@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">语音录音、通话录音以及你隐藏的内容。文件仍保留在设备上。</string>
     <string name="hidden_files_empty">没有隐藏的文件。</string>
     <string name="show_hidden">显示</string>
+    <string name="scan_filter_title">隐藏短小音频</string>
+    <string name="scan_filter_hint">铃声、提示音和片段。可在“隐藏的文件”中查看。</string>
+    <string name="scan_min_duration">最短时长</string>
+    <string name="scan_min_size">最小大小</string>
+    <string name="scan_filter_off">关闭</string>
+    <string name="backup_title">备份</string>
+    <string name="backup_hint">将播放列表、收藏、播放次数、歌词、隐藏的文件、均衡器和设置保存到一个文件。不包含音乐，也不会上传任何内容。</string>
+    <string name="backup_export">保存备份</string>
+    <string name="backup_restore">恢复备份</string>
+    <string name="backup_saved">备份已保存</string>
+    <string name="backup_save_failed">无法保存备份</string>
+    <string name="backup_invalid">该文件不是 Stone 备份</string>
+    <string name="backup_confirm_title">要恢复此备份吗？</string>
+    <string name="backup_confirm_message">当前数据将被备份替换。\n播放列表: %1$d\n收藏: %2$d\n播放次数: %3$d\n歌词: %4$d\n设置: %5$d\n此操作无法撤消。</string>
+    <string name="backup_restore_action">恢复</string>
+    <string name="backup_restored">备份已恢复</string>
+    <string name="queue_save_playlist">将队列保存为播放列表</string>
+    <string name="queue_saved">播放列表已保存</string>
+    <string name="widget_strip_description">音乐栏 (4×1)</string>
+    <string name="shortcut_shuffle_all">全部随机播放</string>
 </resources>

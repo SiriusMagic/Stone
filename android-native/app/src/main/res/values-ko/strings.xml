@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">음성 녹음, 통화 녹음, 직접 숨긴 항목입니다. 파일은 기기에 그대로 있습니다.</string>
     <string name="hidden_files_empty">숨긴 파일이 없습니다.</string>
     <string name="show_hidden">표시</string>
+    <string name="scan_filter_title">짧거나 작은 오디오 숨기기</string>
+    <string name="scan_filter_hint">벨소리, 효과음, 클립입니다. 숨긴 파일에서 볼 수 있습니다.</string>
+    <string name="scan_min_duration">최소 길이</string>
+    <string name="scan_min_size">최소 크기</string>
+    <string name="scan_filter_off">끄기</string>
+    <string name="backup_title">백업</string>
+    <string name="backup_hint">재생목록, 즐겨찾기, 재생 횟수, 가사, 숨긴 파일, 이퀄라이저, 설정을 파일에 저장합니다. 음악은 포함되지 않으며 아무것도 업로드되지 않습니다.</string>
+    <string name="backup_export">백업 저장</string>
+    <string name="backup_restore">백업 복원</string>
+    <string name="backup_saved">백업이 저장됨</string>
+    <string name="backup_save_failed">백업을 저장할 수 없습니다</string>
+    <string name="backup_invalid">이 파일은 Stone 백업이 아닙니다</string>
+    <string name="backup_confirm_title">이 백업을 복원할까요?</string>
+    <string name="backup_confirm_message">현재 데이터가 백업으로 바뀝니다.\n재생목록: %1$d\n즐겨찾기: %2$d\n재생 횟수: %3$d\n가사: %4$d\n설정: %5$d\n되돌릴 수 없습니다.</string>
+    <string name="backup_restore_action">복원</string>
+    <string name="backup_restored">백업이 복원됨</string>
+    <string name="queue_save_playlist">대기열을 재생목록으로 저장</string>
+    <string name="queue_saved">재생목록이 저장됨</string>
+    <string name="widget_strip_description">음악 바 (4×1)</string>
+    <string name="shortcut_shuffle_all">모두 셔플</string>
 </resources>

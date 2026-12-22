@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ការថតសំឡេង និងការហៅ ព្រមទាំងអ្វីដែលអ្នកបានលាក់។ ពួកវានៅតែលើឧបករណ៍។</string>
     <string name="hidden_files_empty">គ្មានឯកសារដែលបានលាក់ទេ។</string>
     <string name="show_hidden">បង្ហាញ</string>
+    <string name="scan_filter_title">លាក់សំឡេងខ្លី ឬតូច</string>
+    <string name="scan_filter_hint">សំឡេងរោទ៍ សំឡេង និងឃ្លីប។ អាចមើលបាននៅក្នុងឯកសារដែលបានលាក់។</string>
+    <string name="scan_min_duration">រយៈពេលអប្បបរមា</string>
+    <string name="scan_min_size">ទំហំអប្បបរមា</string>
+    <string name="scan_filter_off">បិទ</string>
+    <string name="backup_title">ការបម្រុងទុក</string>
+    <string name="backup_hint">រក្សាទុកបញ្ជីចាក់ ចំណូលចិត្ត ចំនួនចាក់ ទំនុកច្រៀង ឯកសារដែលបានលាក់ អេគ្វាឡាយស៊ែរ និងការកំណត់ ក្នុងឯកសារមួយ។ មិនរួមបញ្ចូលតន្ត្រី ហើយគ្មានអ្វីត្រូវបានផ្ទុកឡើងទេ។</string>
+    <string name="backup_export">រក្សាទុកការបម្រុងទុក</string>
+    <string name="backup_restore">ស្ដារការបម្រុងទុក</string>
+    <string name="backup_saved">បានរក្សាទុកការបម្រុងទុក</string>
+    <string name="backup_save_failed">មិនអាចរក្សាទុកការបម្រុងទុកបានទេ</string>
+    <string name="backup_invalid">ឯកសារនោះមិនមែនជាការបម្រុងទុករបស់ Stone ទេ</string>
+    <string name="backup_confirm_title">ស្ដារការបម្រុងទុកនេះ?</string>
+    <string name="backup_confirm_message">អ្វីដែលអ្នកមានឥឡូវនឹងត្រូវជំនួសដោយការបម្រុងទុក។\nបញ្ជីចាក់: %1$d\nចំណូលចិត្ត: %2$d\nចំនួនចាក់: %3$d\nទំនុកច្រៀង: %4$d\nការកំណត់: %5$d\nមិនអាចមិនធ្វើវិញបានទេ។</string>
+    <string name="backup_restore_action">ស្ដារ</string>
+    <string name="backup_restored">បានស្ដារការបម្រុងទុក</string>
+    <string name="queue_save_playlist">រក្សាទុកជួរជាបញ្ជីចាក់</string>
+    <string name="queue_saved">បានរក្សាទុកបញ្ជីចាក់</string>
+    <string name="widget_strip_description">របារតន្ត្រី (4×1)</string>
+    <string name="shortcut_shuffle_all">ចាក់ចៃដន្យទាំងអស់</string>
 </resources>

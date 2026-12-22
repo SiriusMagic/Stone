@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Tale- og opkaldsoptagelser og det, du har skjult. De bliver på enheden.</string>
     <string name="hidden_files_empty">Ingen skjulte filer.</string>
     <string name="show_hidden">Vis</string>
+    <string name="scan_filter_title">Skjul korte eller små lyde</string>
+    <string name="scan_filter_hint">Ringetoner, lyde og klip. Du kan se dem i Skjulte filer.</string>
+    <string name="scan_min_duration">Minimumslængde</string>
+    <string name="scan_min_size">Minimumsstørrelse</string>
+    <string name="scan_filter_off">Fra</string>
+    <string name="backup_title">Sikkerhedskopi</string>
+    <string name="backup_hint">Gemmer dine playlister, favoritter, afspilninger, sangtekster, skjulte filer, equalizer og indstillinger i en fil. Musik er ikke med, og intet uploades.</string>
+    <string name="backup_export">Gem kopi</string>
+    <string name="backup_restore">Gendan kopi</string>
+    <string name="backup_saved">Kopi gemt</string>
+    <string name="backup_save_failed">Kopien kunne ikke gemmes</string>
+    <string name="backup_invalid">Den fil er ikke en Stone-kopi</string>
+    <string name="backup_confirm_title">Gendan denne kopi?</string>
+    <string name="backup_confirm_message">Det, du har nu, erstattes af kopien.\nPlaylister: %1$d\nFavoritter: %2$d\nAfspilninger: %3$d\nSangtekster: %4$d\nIndstillinger: %5$d\nDet kan ikke fortrydes.</string>
+    <string name="backup_restore_action">Gendan</string>
+    <string name="backup_restored">Kopi gendannet</string>
+    <string name="queue_save_playlist">Gem kø som playliste</string>
+    <string name="queue_saved">Playliste gemt</string>
+    <string name="widget_strip_description">Musikbjælke (4×1)</string>
+    <string name="shortcut_shuffle_all">Bland alt</string>
 </resources>

@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ਆਵਾਜ਼ ਅਤੇ ਕਾਲ ਰਿਕਾਰਡਿੰਗਾਂ, ਅਤੇ ਜੋ ਤੁਸੀਂ ਲੁਕਾਇਆ। ਇਹ ਡੀਵਾਈਸ \'ਤੇ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ।</string>
     <string name="hidden_files_empty">ਕੋਈ ਲੁਕੀ ਫ਼ਾਈਲ ਨਹੀਂ।</string>
     <string name="show_hidden">ਦਿਖਾਓ</string>
+    <string name="scan_filter_title">ਛੋਟੀ ਜਾਂ ਹਲਕੀ ਆਡੀਓ ਲੁਕਾਓ</string>
+    <string name="scan_filter_hint">ਰਿੰਗਟੋਨ, ਆਵਾਜ਼ਾਂ ਅਤੇ ਕਲਿੱਪ। ਇਹਨਾਂ ਨੂੰ ਲੁਕਾਈਆਂ ਫ਼ਾਈਲਾਂ ਵਿੱਚ ਦੇਖ ਸਕਦੇ ਹੋ।</string>
+    <string name="scan_min_duration">ਘੱਟੋ-ਘੱਟ ਲੰਬਾਈ</string>
+    <string name="scan_min_size">ਘੱਟੋ-ਘੱਟ ਆਕਾਰ</string>
+    <string name="scan_filter_off">ਬੰਦ</string>
+    <string name="backup_title">ਬੈਕਅੱਪ</string>
+    <string name="backup_hint">ਤੁਹਾਡੀਆਂ ਪਲੇਲਿਸਟਾਂ, ਪਸੰਦੀਦਾ, ਪਲੇ ਗਿਣਤੀ, ਬੋਲ, ਲੁਕਾਈਆਂ ਫ਼ਾਈਲਾਂ, ਇਕੁਅਲਾਈਜ਼ਰ ਅਤੇ ਸੈਟਿੰਗਾਂ ਇੱਕ ਫ਼ਾਈਲ ਵਿੱਚ ਸੰਭਾਲਦਾ ਹੈ। ਸੰਗੀਤ ਸ਼ਾਮਲ ਨਹੀਂ ਅਤੇ ਕੁਝ ਵੀ ਅੱਪਲੋਡ ਨਹੀਂ ਹੁੰਦਾ।</string>
+    <string name="backup_export">ਬੈਕਅੱਪ ਸੰਭਾਲੋ</string>
+    <string name="backup_restore">ਬੈਕਅੱਪ ਬਹਾਲ ਕਰੋ</string>
+    <string name="backup_saved">ਬੈਕਅੱਪ ਸੰਭਾਲਿਆ ਗਿਆ</string>
+    <string name="backup_save_failed">ਬੈਕਅੱਪ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="backup_invalid">ਇਹ ਫ਼ਾਈਲ Stone ਦਾ ਬੈਕਅੱਪ ਨਹੀਂ ਹੈ</string>
+    <string name="backup_confirm_title">ਇਹ ਬੈਕਅੱਪ ਬਹਾਲ ਕਰਨਾ ਹੈ?</string>
+    <string name="backup_confirm_message">ਜੋ ਹੁਣ ਹੈ ਉਹ ਬੈਕਅੱਪ ਨਾਲ ਬਦਲ ਜਾਵੇਗਾ।\nਪਲੇਲਿਸਟਾਂ: %1$d\nਪਸੰਦੀਦਾ: %2$d\nਪਲੇ ਗਿਣਤੀ: %3$d\nਬੋਲ: %4$d\nਸੈਟਿੰਗਾਂ: %5$d\nਇਹ ਵਾਪਸ ਨਹੀਂ ਹੋ ਸਕਦਾ।</string>
+    <string name="backup_restore_action">ਬਹਾਲ ਕਰੋ</string>
+    <string name="backup_restored">ਬੈਕਅੱਪ ਬਹਾਲ ਹੋਇਆ</string>
+    <string name="queue_save_playlist">ਕਤਾਰ ਨੂੰ ਪਲੇਲਿਸਟ ਵਜੋਂ ਸੰਭਾਲੋ</string>
+    <string name="queue_saved">ਪਲੇਲਿਸਟ ਸੰਭਾਲੀ ਗਈ</string>
+    <string name="widget_strip_description">ਸੰਗੀਤ ਪੱਟੀ (4×1)</string>
+    <string name="shortcut_shuffle_all">ਸਭ ਸ਼ਫ਼ਲ ਕਰੋ</string>
 </resources>

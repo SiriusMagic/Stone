@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Сабтҳои овоз ва зангҳо ва он чи пинҳон кардед. Онҳо дар дастгоҳ мемонанд.</string>
     <string name="hidden_files_empty">Файли пинҳон нест.</string>
     <string name="show_hidden">Нишон додан</string>
+    <string name="scan_filter_title">Пинҳон кардани аудиоҳои кӯтоҳ ё хурд</string>
+    <string name="scan_filter_hint">Оҳангҳои занг, садоҳо ва клипҳо. Онҳоро дар Файлҳои пинҳон мебинед.</string>
+    <string name="scan_min_duration">Дарозии ҳадди ақал</string>
+    <string name="scan_min_size">Андозаи ҳадди ақал</string>
+    <string name="scan_filter_off">Хомӯш</string>
+    <string name="backup_title">Нусхаи эҳтиётӣ</string>
+    <string name="backup_hint">Рӯйхатҳо, дӯстдоштаҳо, шумораи пахш, матнҳо, файлҳои пинҳон, эквалайзер ва танзимотро дар файл нигоҳ медорад. Мусиқӣ дохил намешавад ва ҳеҷ чиз бор карда намешавад.</string>
+    <string name="backup_export">Нигоҳ доштани нусха</string>
+    <string name="backup_restore">Барқарор кардани нусха</string>
+    <string name="backup_saved">Нусха нигоҳ дошта шуд</string>
+    <string name="backup_save_failed">Нусхаро нигоҳ доштан нашуд</string>
+    <string name="backup_invalid">Ин файл нусхаи Stone нест</string>
+    <string name="backup_confirm_title">Ин нусха барқарор карда шавад?</string>
+    <string name="backup_confirm_message">Маълумоти ҳозира бо нусха иваз мешавад.\nРӯйхатҳо: %1$d\nДӯстдоштаҳо: %2$d\nШумораи пахш: %3$d\nМатнҳо: %4$d\nТанзимот: %5$d\nИнро бекор кардан мумкин нест.</string>
+    <string name="backup_restore_action">Барқарор кардан</string>
+    <string name="backup_restored">Нусха барқарор шуд</string>
+    <string name="queue_save_playlist">Навбатро ҳамчун рӯйхат нигоҳ доштан</string>
+    <string name="queue_saved">Рӯйхат нигоҳ дошта шуд</string>
+    <string name="widget_strip_description">Лавҳаи мусиқӣ (4×1)</string>
+    <string name="shortcut_shuffle_all">Ҳамаро омехта кардан</string>
 </resources>

@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Enregistraments de veu i de trucades, i el que has amagat. Es queden al dispositiu.</string>
     <string name="hidden_files_empty">No hi ha fitxers amagats.</string>
     <string name="show_hidden">Mostra</string>
+    <string name="scan_filter_title">Amaga àudios curts o petits</string>
+    <string name="scan_filter_hint">Tons, sons i clips. Els pots veure a Fitxers amagats.</string>
+    <string name="scan_min_duration">Durada mínima</string>
+    <string name="scan_min_size">Mida mínima</string>
+    <string name="scan_filter_off">No</string>
+    <string name="backup_title">Còpia de seguretat</string>
+    <string name="backup_hint">Desa en un fitxer les teves llistes, preferides, reproduccions, lletres, fitxers amagats, equalitzador i ajustos. La música no s\'hi inclou i no es puja res.</string>
+    <string name="backup_export">Desa la còpia</string>
+    <string name="backup_restore">Restaura la còpia</string>
+    <string name="backup_saved">Còpia desada</string>
+    <string name="backup_save_failed">No s\'ha pogut desar la còpia</string>
+    <string name="backup_invalid">Aquest fitxer no és una còpia de Stone</string>
+    <string name="backup_confirm_title">Vols restaurar aquesta còpia?</string>
+    <string name="backup_confirm_message">El que tens ara se substituirà per la còpia.\nLlistes: %1$d\nPreferides: %2$d\nReproduccions: %3$d\nLletres: %4$d\nAjustos: %5$d\nNo es pot desfer.</string>
+    <string name="backup_restore_action">Restaura</string>
+    <string name="backup_restored">Còpia restaurada</string>
+    <string name="queue_save_playlist">Desa la cua com a llista</string>
+    <string name="queue_saved">Llista desada</string>
+    <string name="widget_strip_description">Barra de música (4×1)</string>
+    <string name="shortcut_shuffle_all">Barreja-ho tot</string>
 </resources>

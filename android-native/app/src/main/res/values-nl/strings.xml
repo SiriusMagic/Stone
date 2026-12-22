@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Spraak- en gespreksopnamen, en wat je hebt verborgen. Ze blijven op het apparaat.</string>
     <string name="hidden_files_empty">Geen verborgen bestanden.</string>
     <string name="show_hidden">Tonen</string>
+    <string name="scan_filter_title">Korte of kleine audio verbergen</string>
+    <string name="scan_filter_hint">Beltonen, geluiden en clips. Je ziet ze bij Verborgen bestanden.</string>
+    <string name="scan_min_duration">Minimale lengte</string>
+    <string name="scan_min_size">Minimale grootte</string>
+    <string name="scan_filter_off">Uit</string>
+    <string name="backup_title">Back-up</string>
+    <string name="backup_hint">Bewaart je playlists, favorieten, afspeelaantallen, songteksten, verborgen bestanden, equalizer en instellingen in een bestand. Muziek zit er niet in en er wordt niets geüpload.</string>
+    <string name="backup_export">Back-up opslaan</string>
+    <string name="backup_restore">Back-up herstellen</string>
+    <string name="backup_saved">Back-up opgeslagen</string>
+    <string name="backup_save_failed">Back-up kon niet worden opgeslagen</string>
+    <string name="backup_invalid">Dat bestand is geen Stone-back-up</string>
+    <string name="backup_confirm_title">Deze back-up herstellen?</string>
+    <string name="backup_confirm_message">Wat je nu hebt, wordt vervangen door de back-up.\nPlaylists: %1$d\nFavorieten: %2$d\nAfgespeeld: %3$d\nSongteksten: %4$d\nInstellingen: %5$d\nDit kan niet ongedaan worden gemaakt.</string>
+    <string name="backup_restore_action">Herstellen</string>
+    <string name="backup_restored">Back-up hersteld</string>
+    <string name="queue_save_playlist">Wachtrij opslaan als playlist</string>
+    <string name="queue_saved">Playlist opgeslagen</string>
+    <string name="widget_strip_description">Muziekbalk (4×1)</string>
+    <string name="shortcut_shuffle_all">Alles shuffelen</string>
 </resources>

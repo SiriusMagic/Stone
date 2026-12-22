@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Səs və zəng yazıları, həmçinin gizlətdikləriniz. Cihazda qalırlar.</string>
     <string name="hidden_files_empty">Gizli fayl yoxdur.</string>
     <string name="show_hidden">Göstər</string>
+    <string name="scan_filter_title">Qısa və ya kiçik səsləri gizlət</string>
+    <string name="scan_filter_hint">Zəng səsləri, səslər və kliplər. Onları Gizli fayllarda görə bilərsiniz.</string>
+    <string name="scan_min_duration">Minimum uzunluq</string>
+    <string name="scan_min_size">Minimum ölçü</string>
+    <string name="scan_filter_off">Söndür</string>
+    <string name="backup_title">Ehtiyat nüsxə</string>
+    <string name="backup_hint">Siyahılarınızı, sevimliləri, dinləmələri, sözləri, gizli faylları, ekvalayzeri və ayarları fayla saxlayır. Musiqi daxil deyil və heç nə yüklənmir.</string>
+    <string name="backup_export">Nüsxəni saxla</string>
+    <string name="backup_restore">Nüsxəni bərpa et</string>
+    <string name="backup_saved">Nüsxə saxlanıldı</string>
+    <string name="backup_save_failed">Nüsxəni saxlamaq olmadı</string>
+    <string name="backup_invalid">Bu fayl Stone nüsxəsi deyil</string>
+    <string name="backup_confirm_title">Bu nüsxə bərpa edilsin?</string>
+    <string name="backup_confirm_message">İndiki məlumatlar nüsxə ilə əvəz olunacaq.\nSiyahılar: %1$d\nSevimlilər: %2$d\nDinləmələr: %3$d\nSözlər: %4$d\nAyarlar: %5$d\nBunu geri qaytarmaq olmaz.</string>
+    <string name="backup_restore_action">Bərpa et</string>
+    <string name="backup_restored">Nüsxə bərpa edildi</string>
+    <string name="queue_save_playlist">Növbəni siyahı kimi saxla</string>
+    <string name="queue_saved">Siyahı saxlanıldı</string>
+    <string name="widget_strip_description">Musiqi zolağı (4×1)</string>
+    <string name="shortcut_shuffle_all">Hamısını qarışdır</string>
 </resources>

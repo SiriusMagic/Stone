@@ -561,4 +561,24 @@
     <string name="hidden_files_hint">Registrazioni vocali e delle chiamate, e ciò che hai nascosto. Restano sul dispositivo.</string>
     <string name="hidden_files_empty">Nessun file nascosto.</string>
     <string name="show_hidden">Mostra</string>
+    <string name="scan_filter_title">Nascondi audio brevi o piccoli</string>
+    <string name="scan_filter_hint">Suonerie, suoni e clip. Li trovi in File nascosti.</string>
+    <string name="scan_min_duration">Durata minima</string>
+    <string name="scan_min_size">Dimensione minima</string>
+    <string name="scan_filter_off">No</string>
+    <string name="backup_title">Backup</string>
+    <string name="backup_hint">Salva in un file playlist, preferiti, ascolti, testi, file nascosti, equalizzatore e impostazioni. La musica non è inclusa e non viene caricato nulla.</string>
+    <string name="backup_export">Salva backup</string>
+    <string name="backup_restore">Ripristina backup</string>
+    <string name="backup_saved">Backup salvato</string>
+    <string name="backup_save_failed">Impossibile salvare il backup</string>
+    <string name="backup_invalid">Questo file non è un backup di Stone</string>
+    <string name="backup_confirm_title">Ripristinare questo backup?</string>
+    <string name="backup_confirm_message">Ciò che hai ora verrà sostituito dal backup.\nPlaylist: %1$d\nPreferiti: %2$d\nAscolti: %3$d\nTesti: %4$d\nImpostazioni: %5$d\nNon si può annullare.</string>
+    <string name="backup_restore_action">Ripristina</string>
+    <string name="backup_restored">Backup ripristinato</string>
+    <string name="queue_save_playlist">Salva la coda come playlist</string>
+    <string name="queue_saved">Playlist salvata</string>
+    <string name="widget_strip_description">Barra musicale (4×1)</string>
+    <string name="shortcut_shuffle_all">Riproduci tutto a caso</string>
 </resources>

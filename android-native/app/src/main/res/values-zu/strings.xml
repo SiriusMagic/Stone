@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Okuqoshiwe kwezwi nokwezingcingo, nalokho okufihlile. Kuhlala kudivayisi.</string>
     <string name="hidden_files_empty">Awekho amafayela afihliwe.</string>
     <string name="show_hidden">Bonisa</string>
+    <string name="scan_filter_title">Fihla imisindo emifushane noma emincane</string>
+    <string name="scan_filter_hint">Amathoni okukhala, imisindo neziqeshana. Ungakubona kumafayela afihliwe.</string>
+    <string name="scan_min_duration">Ubude obuncane</string>
+    <string name="scan_min_size">Usayizi omncane</string>
+    <string name="scan_filter_off">Valiwe</string>
+    <string name="backup_title">Isipele</string>
+    <string name="backup_hint">Ilondoloza uhlu lwakho lokudlala, izintandokazi, ukudlalwa, amagama ezingoma, amafayela afihliwe, isilinganisi nezilungiselelo efayeleni. Umculo awufakiwe futhi akukho okulayishwayo.</string>
+    <string name="backup_export">Londoloza isipele</string>
+    <string name="backup_restore">Buyisela isipele</string>
+    <string name="backup_saved">Isipele silondoloziwe</string>
+    <string name="backup_save_failed">Isipele asikwazanga ukulondolozwa</string>
+    <string name="backup_invalid">Lelo fayela akusona isipele se-Stone</string>
+    <string name="backup_confirm_title">Buyisela lesi sipele?</string>
+    <string name="backup_confirm_message">Okukhona manje kuzoshintshwa yisipele.\nUhlu lokudlala: %1$d\nIzintandokazi: %2$d\nUkudlalwa: %3$d\nAmagama: %4$d\nIzilungiselelo: %5$d\nLokhu akukwazi ukuhlehliswa.</string>
+    <string name="backup_restore_action">Buyisela</string>
+    <string name="backup_restored">Isipele sibuyiselwe</string>
+    <string name="queue_save_playlist">Londoloza ulayini njengohlu lokudlala</string>
+    <string name="queue_saved">Uhlu lokudlala lulondoloziwe</string>
+    <string name="widget_strip_description">Ibha yomculo (4×1)</string>
+    <string name="shortcut_shuffle_all">Shova konke</string>
 </resources>

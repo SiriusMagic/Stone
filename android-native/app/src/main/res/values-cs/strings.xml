@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Hlasové nahrávky a záznamy hovorů a vše, co jste skryli. Zůstávají v zařízení.</string>
     <string name="hidden_files_empty">Žádné skryté soubory.</string>
     <string name="show_hidden">Zobrazit</string>
+    <string name="scan_filter_title">Skrýt krátké nebo malé zvuky</string>
+    <string name="scan_filter_hint">Vyzváněcí tóny, zvuky a klipy. Najdete je ve Skrytých souborech.</string>
+    <string name="scan_min_duration">Minimální délka</string>
+    <string name="scan_min_size">Minimální velikost</string>
+    <string name="scan_filter_off">Vyp.</string>
+    <string name="backup_title">Záloha</string>
+    <string name="backup_hint">Uloží do souboru vaše playlisty, oblíbené, přehrání, texty, skryté soubory, ekvalizér a nastavení. Hudba není zahrnuta a nic se nenahrává.</string>
+    <string name="backup_export">Uložit zálohu</string>
+    <string name="backup_restore">Obnovit zálohu</string>
+    <string name="backup_saved">Záloha uložena</string>
+    <string name="backup_save_failed">Zálohu se nepodařilo uložit</string>
+    <string name="backup_invalid">Tento soubor není záloha Stone</string>
+    <string name="backup_confirm_title">Obnovit tuto zálohu?</string>
+    <string name="backup_confirm_message">Současná data budou nahrazena zálohou.\nPlaylisty: %1$d\nOblíbené: %2$d\nPřehrání: %3$d\nTexty: %4$d\nNastavení: %5$d\nTuto akci nelze vrátit.</string>
+    <string name="backup_restore_action">Obnovit</string>
+    <string name="backup_restored">Záloha obnovena</string>
+    <string name="queue_save_playlist">Uložit frontu jako playlist</string>
+    <string name="queue_saved">Playlist uložen</string>
+    <string name="widget_strip_description">Hudební lišta (4×1)</string>
+    <string name="shortcut_shuffle_all">Zamíchat vše</string>
 </resources>

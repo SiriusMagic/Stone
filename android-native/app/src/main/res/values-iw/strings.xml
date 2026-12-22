@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">הקלטות קול ושיחות, ומה שהסתרת. הם נשארים במכשיר.</string>
     <string name="hidden_files_empty">אין קבצים מוסתרים.</string>
     <string name="show_hidden">הצגה</string>
+    <string name="scan_filter_title">הסתרת קטעי שמע קצרים או קטנים</string>
+    <string name="scan_filter_hint">רינגטונים, צלילים וקטעים. אפשר לראות אותם בקבצים מוסתרים.</string>
+    <string name="scan_min_duration">אורך מינימלי</string>
+    <string name="scan_min_size">גודל מינימלי</string>
+    <string name="scan_filter_off">כבוי</string>
+    <string name="backup_title">גיבוי</string>
+    <string name="backup_hint">שומר בקובץ את הפלייליסטים, המועדפים, ההשמעות, המילים, הקבצים המוסתרים, האקולייזר וההגדרות. המוזיקה לא נכללת ושום דבר לא מועלה.</string>
+    <string name="backup_export">שמירת גיבוי</string>
+    <string name="backup_restore">שחזור גיבוי</string>
+    <string name="backup_saved">הגיבוי נשמר</string>
+    <string name="backup_save_failed">לא ניתן לשמור את הגיבוי</string>
+    <string name="backup_invalid">הקובץ הזה אינו גיבוי של Stone</string>
+    <string name="backup_confirm_title">לשחזר את הגיבוי הזה?</string>
+    <string name="backup_confirm_message">מה שיש לך עכשיו יוחלף בגיבוי.\nפלייליסטים: %1$d\nמועדפים: %2$d\nהשמעות: %3$d\nמילים: %4$d\nהגדרות: %5$d\nאי אפשר לבטל את הפעולה.</string>
+    <string name="backup_restore_action">שחזור</string>
+    <string name="backup_restored">הגיבוי שוחזר</string>
+    <string name="queue_save_playlist">שמירת התור כפלייליסט</string>
+    <string name="queue_saved">הפלייליסט נשמר</string>
+    <string name="widget_strip_description">סרגל מוזיקה (4×1)</string>
+    <string name="shortcut_shuffle_all">ערבוב של הכול</string>
 </resources>

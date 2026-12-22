@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Гласови записи и записи на разговори, и това, което сте скрили. Остават на устройството.</string>
     <string name="hidden_files_empty">Няма скрити файлове.</string>
     <string name="show_hidden">Показване</string>
+    <string name="scan_filter_title">Скриване на кратки или малки аудиа</string>
+    <string name="scan_filter_hint">Мелодии, звуци и клипове. Можете да ги видите в Скрити файлове.</string>
+    <string name="scan_min_duration">Минимална дължина</string>
+    <string name="scan_min_size">Минимален размер</string>
+    <string name="scan_filter_off">Изкл.</string>
+    <string name="backup_title">Резервно копие</string>
+    <string name="backup_hint">Запазва плейлистите, любимите, слушанията, текстовете, скритите файлове, еквалайзера и настройките във файл. Музиката не е включена и нищо не се качва.</string>
+    <string name="backup_export">Запазване на копие</string>
+    <string name="backup_restore">Възстановяване на копие</string>
+    <string name="backup_saved">Копието е запазено</string>
+    <string name="backup_save_failed">Копието не можа да се запази</string>
+    <string name="backup_invalid">Този файл не е копие на Stone</string>
+    <string name="backup_confirm_title">Да се възстанови ли това копие?</string>
+    <string name="backup_confirm_message">Текущото ще бъде заменено с копието.\nПлейлисти: %1$d\nЛюбими: %2$d\nСлушания: %3$d\nТекстове: %4$d\nНастройки: %5$d\nТова не може да се отмени.</string>
+    <string name="backup_restore_action">Възстановяване</string>
+    <string name="backup_restored">Копието е възстановено</string>
+    <string name="queue_save_playlist">Запазване на опашката като плейлист</string>
+    <string name="queue_saved">Плейлистът е запазен</string>
+    <string name="widget_strip_description">Музикална лента (4×1)</string>
+    <string name="shortcut_shuffle_all">Разбъркай всичко</string>
 </resources>

@@ -561,4 +561,24 @@
     <string name="hidden_files_hint">Gravações de voz e de chamadas, e o que você ocultou. Continuam no dispositivo.</string>
     <string name="hidden_files_empty">Nenhum arquivo oculto.</string>
     <string name="show_hidden">Mostrar</string>
+    <string name="scan_filter_title">Ocultar áudios curtos ou pequenos</string>
+    <string name="scan_filter_hint">Toques, sons e clipes. Você pode vê-los em Arquivos ocultos.</string>
+    <string name="scan_min_duration">Duração mínima</string>
+    <string name="scan_min_size">Tamanho mínimo</string>
+    <string name="scan_filter_off">Não</string>
+    <string name="backup_title">Backup</string>
+    <string name="backup_hint">Salva em um arquivo suas playlists, favoritas, reproduções, letras, arquivos ocultos, equalizador e ajustes. A música não é incluída e nada é enviado.</string>
+    <string name="backup_export">Salvar backup</string>
+    <string name="backup_restore">Restaurar backup</string>
+    <string name="backup_saved">Backup salvo</string>
+    <string name="backup_save_failed">Não foi possível salvar o backup</string>
+    <string name="backup_invalid">Esse arquivo não é um backup do Stone</string>
+    <string name="backup_confirm_title">Restaurar este backup?</string>
+    <string name="backup_confirm_message">O que você tem agora será substituído pelo backup.\nPlaylists: %1$d\nFavoritas: %2$d\nReproduções: %3$d\nLetras: %4$d\nAjustes: %5$d\nNão é possível desfazer.</string>
+    <string name="backup_restore_action">Restaurar</string>
+    <string name="backup_restored">Backup restaurado</string>
+    <string name="queue_save_playlist">Salvar a fila como playlist</string>
+    <string name="queue_saved">Playlist salva</string>
+    <string name="widget_strip_description">Barra de música (4×1)</string>
+    <string name="shortcut_shuffle_all">Misturar tudo</string>
 </resources>

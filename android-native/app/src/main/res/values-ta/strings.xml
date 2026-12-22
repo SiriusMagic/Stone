@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">குரல் மற்றும் அழைப்புப் பதிவுகள், நீங்கள் மறைத்தவை. அவை சாதனத்திலேயே இருக்கும்.</string>
     <string name="hidden_files_empty">மறைக்கப்பட்ட கோப்புகள் இல்லை.</string>
     <string name="show_hidden">காட்டு</string>
+    <string name="scan_filter_title">குறுகிய அல்லது சிறிய ஆடியோவை மறை</string>
+    <string name="scan_filter_hint">ரிங்டோன்கள், ஒலிகள் மற்றும் கிளிப்புகள். மறைக்கப்பட்ட கோப்புகளில் பார்க்கலாம்.</string>
+    <string name="scan_min_duration">குறைந்தபட்ச நீளம்</string>
+    <string name="scan_min_size">குறைந்தபட்ச அளவு</string>
+    <string name="scan_filter_off">முடக்கு</string>
+    <string name="backup_title">காப்புப்பிரதி</string>
+    <string name="backup_hint">உங்கள் பிளேலிஸ்ட்கள், பிடித்தவை, இயக்க எண்ணிக்கை, பாடல் வரிகள், மறைக்கப்பட்ட கோப்புகள், ஈக்வலைசர் மற்றும் அமைப்புகளை ஒரு கோப்பில் சேமிக்கும். இசை சேர்க்கப்படாது; எதுவும் பதிவேற்றப்படாது.</string>
+    <string name="backup_export">காப்புப்பிரதியைச் சேமி</string>
+    <string name="backup_restore">காப்புப்பிரதியை மீட்டமை</string>
+    <string name="backup_saved">காப்புப்பிரதி சேமிக்கப்பட்டது</string>
+    <string name="backup_save_failed">காப்புப்பிரதியைச் சேமிக்க முடியவில்லை</string>
+    <string name="backup_invalid">இந்தக் கோப்பு Stone காப்புப்பிரதி அல்ல</string>
+    <string name="backup_confirm_title">இந்தக் காப்புப்பிரதியை மீட்டமைக்கவா?</string>
+    <string name="backup_confirm_message">இப்போது உள்ளவை காப்புப்பிரதியால் மாற்றப்படும்.\nபிளேலிஸ்ட்கள்: %1$d\nபிடித்தவை: %2$d\nஇயக்க எண்ணிக்கை: %3$d\nபாடல் வரிகள்: %4$d\nஅமைப்புகள்: %5$d\nஇதைச் செயல்தவிர்க்க முடியாது.</string>
+    <string name="backup_restore_action">மீட்டமை</string>
+    <string name="backup_restored">காப்புப்பிரதி மீட்டமைக்கப்பட்டது</string>
+    <string name="queue_save_playlist">வரிசையைப் பிளேலிஸ்ட்டாகச் சேமி</string>
+    <string name="queue_saved">பிளேலிஸ்ட் சேமிக்கப்பட்டது</string>
+    <string name="widget_strip_description">இசைப் பட்டி (4×1)</string>
+    <string name="shortcut_shuffle_all">அனைத்தையும் கலக்கு</string>
 </resources>

@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Bản ghi âm giọng nói và cuộc gọi, cùng những gì bạn đã ẩn. Chúng vẫn nằm trên thiết bị.</string>
     <string name="hidden_files_empty">Không có tệp nào bị ẩn.</string>
     <string name="show_hidden">Hiện</string>
+    <string name="scan_filter_title">Ẩn âm thanh ngắn hoặc nhỏ</string>
+    <string name="scan_filter_hint">Nhạc chuông, âm thanh và đoạn clip. Bạn có thể xem trong Tệp đã ẩn.</string>
+    <string name="scan_min_duration">Độ dài tối thiểu</string>
+    <string name="scan_min_size">Kích thước tối thiểu</string>
+    <string name="scan_filter_off">Tắt</string>
+    <string name="backup_title">Sao lưu</string>
+    <string name="backup_hint">Lưu danh sách phát, mục yêu thích, lượt phát, lời bài hát, tệp đã ẩn, bộ chỉnh âm và cài đặt vào một tệp. Không gồm nhạc và không tải gì lên.</string>
+    <string name="backup_export">Lưu bản sao lưu</string>
+    <string name="backup_restore">Khôi phục bản sao lưu</string>
+    <string name="backup_saved">Đã lưu bản sao lưu</string>
+    <string name="backup_save_failed">Không lưu được bản sao lưu</string>
+    <string name="backup_invalid">Tệp đó không phải bản sao lưu của Stone</string>
+    <string name="backup_confirm_title">Khôi phục bản sao lưu này?</string>
+    <string name="backup_confirm_message">Dữ liệu hiện tại sẽ bị thay bằng bản sao lưu.\nDanh sách phát: %1$d\nYêu thích: %2$d\nLượt phát: %3$d\nLời bài hát: %4$d\nCài đặt: %5$d\nKhông thể hoàn tác.</string>
+    <string name="backup_restore_action">Khôi phục</string>
+    <string name="backup_restored">Đã khôi phục bản sao lưu</string>
+    <string name="queue_save_playlist">Lưu hàng đợi thành danh sách phát</string>
+    <string name="queue_saved">Đã lưu danh sách phát</string>
+    <string name="widget_strip_description">Thanh nhạc (4×1)</string>
+    <string name="shortcut_shuffle_all">Phát ngẫu nhiên tất cả</string>
 </resources>

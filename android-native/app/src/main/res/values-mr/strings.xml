@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">व्हॉइस आणि कॉल रेकॉर्डिंग, आणि तुम्ही लपवलेले. त्या डिव्हाइसवरच राहतात.</string>
     <string name="hidden_files_empty">लपवलेल्या फाइल्स नाहीत.</string>
     <string name="show_hidden">दाखवा</string>
+    <string name="scan_filter_title">लहान किंवा छोटे ऑडिओ लपवा</string>
+    <string name="scan_filter_hint">रिंगटोन, आवाज आणि क्लिप. लपवलेल्या फाइलमध्ये पाहू शकता.</string>
+    <string name="scan_min_duration">किमान कालावधी</string>
+    <string name="scan_min_size">किमान आकार</string>
+    <string name="scan_filter_off">बंद</string>
+    <string name="backup_title">बॅकअप</string>
+    <string name="backup_hint">तुमच्या प्लेलिस्ट, आवडती गाणी, प्ले संख्या, गीत, लपवलेल्या फाइल, इक्वलायझर आणि सेटिंग्ज एका फाइलमध्ये जतन करते. संगीत समाविष्ट नाही आणि काहीही अपलोड होत नाही.</string>
+    <string name="backup_export">बॅकअप जतन करा</string>
+    <string name="backup_restore">बॅकअप पुनर्संचयित करा</string>
+    <string name="backup_saved">बॅकअप जतन झाला</string>
+    <string name="backup_save_failed">बॅकअप जतन करता आला नाही</string>
+    <string name="backup_invalid">ही फाइल Stone चा बॅकअप नाही</string>
+    <string name="backup_confirm_title">हा बॅकअप पुनर्संचयित करायचा?</string>
+    <string name="backup_confirm_message">सध्याचे सर्व बॅकअपने बदलले जाईल.\nप्लेलिस्ट: %1$d\nआवडती: %2$d\nप्ले संख्या: %3$d\nगीत: %4$d\nसेटिंग्ज: %5$d\nहे पूर्ववत करता येणार नाही.</string>
+    <string name="backup_restore_action">पुनर्संचयित करा</string>
+    <string name="backup_restored">बॅकअप पुनर्संचयित झाला</string>
+    <string name="queue_save_playlist">रांग प्लेलिस्ट म्हणून जतन करा</string>
+    <string name="queue_saved">प्लेलिस्ट जतन झाली</string>
+    <string name="widget_strip_description">संगीत पट्टी (4×1)</string>
+    <string name="shortcut_shuffle_all">सर्व शफल करा</string>
 </resources>

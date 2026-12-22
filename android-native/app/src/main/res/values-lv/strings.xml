@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Balss un zvanu ieraksti, kā arī tas, ko paslēpāt. Tie paliek ierīcē.</string>
     <string name="hidden_files_empty">Nav paslēptu failu.</string>
     <string name="show_hidden">Rādīt</string>
+    <string name="scan_filter_title">Slēpt īsus vai mazus audio</string>
+    <string name="scan_filter_hint">Zvana signāli, skaņas un klipi. Tos var redzēt Paslēptajos failos.</string>
+    <string name="scan_min_duration">Minimālais garums</string>
+    <string name="scan_min_size">Minimālais izmērs</string>
+    <string name="scan_filter_off">Izsl.</string>
+    <string name="backup_title">Dublējums</string>
+    <string name="backup_hint">Saglabā failā jūsu atskaņošanas sarakstus, izlasi, atskaņojumus, dziesmu vārdus, paslēptos failus, ekvalaizeru un iestatījumus. Mūzika netiek iekļauta, un nekas netiek augšupielādēts.</string>
+    <string name="backup_export">Saglabāt dublējumu</string>
+    <string name="backup_restore">Atjaunot dublējumu</string>
+    <string name="backup_saved">Dublējums saglabāts</string>
+    <string name="backup_save_failed">Dublējumu neizdevās saglabāt</string>
+    <string name="backup_invalid">Šis fails nav Stone dublējums</string>
+    <string name="backup_confirm_title">Atjaunot šo dublējumu?</string>
+    <string name="backup_confirm_message">Pašreizējie dati tiks aizstāti ar dublējumu.\nSaraksti: %1$d\nIzlase: %2$d\nAtskaņojumi: %3$d\nDziesmu vārdi: %4$d\nIestatījumi: %5$d\nTo nevar atsaukt.</string>
+    <string name="backup_restore_action">Atjaunot</string>
+    <string name="backup_restored">Dublējums atjaunots</string>
+    <string name="queue_save_playlist">Saglabāt rindu kā sarakstu</string>
+    <string name="queue_saved">Saraksts saglabāts</string>
+    <string name="widget_strip_description">Mūzikas josla (4×1)</string>
+    <string name="shortcut_shuffle_all">Jaukt visu</string>
 </resources>

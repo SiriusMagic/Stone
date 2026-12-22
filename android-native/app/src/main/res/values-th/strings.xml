@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ไฟล์บันทึกเสียงและการโทร และสิ่งที่คุณซ่อน ไฟล์ยังอยู่ในอุปกรณ์</string>
     <string name="hidden_files_empty">ไม่มีไฟล์ที่ซ่อน</string>
     <string name="show_hidden">แสดง</string>
+    <string name="scan_filter_title">ซ่อนเสียงที่สั้นหรือเล็ก</string>
+    <string name="scan_filter_hint">เสียงเรียกเข้า เสียง และคลิป ดูได้ในไฟล์ที่ซ่อนไว้</string>
+    <string name="scan_min_duration">ความยาวขั้นต่ำ</string>
+    <string name="scan_min_size">ขนาดขั้นต่ำ</string>
+    <string name="scan_filter_off">ปิด</string>
+    <string name="backup_title">ข้อมูลสำรอง</string>
+    <string name="backup_hint">บันทึกเพลย์ลิสต์ รายการโปรด จำนวนการเล่น เนื้อเพลง ไฟล์ที่ซ่อน อีควอไลเซอร์ และการตั้งค่าลงในไฟล์ ไม่รวมเพลงและไม่มีการอัปโหลดใดๆ</string>
+    <string name="backup_export">บันทึกข้อมูลสำรอง</string>
+    <string name="backup_restore">กู้คืนข้อมูลสำรอง</string>
+    <string name="backup_saved">บันทึกข้อมูลสำรองแล้ว</string>
+    <string name="backup_save_failed">บันทึกข้อมูลสำรองไม่ได้</string>
+    <string name="backup_invalid">ไฟล์นี้ไม่ใช่ข้อมูลสำรองของ Stone</string>
+    <string name="backup_confirm_title">กู้คืนข้อมูลสำรองนี้ไหม</string>
+    <string name="backup_confirm_message">ข้อมูลปัจจุบันจะถูกแทนที่ด้วยข้อมูลสำรอง\nเพลย์ลิสต์: %1$d\nรายการโปรด: %2$d\nจำนวนการเล่น: %3$d\nเนื้อเพลง: %4$d\nการตั้งค่า: %5$d\nย้อนกลับไม่ได้</string>
+    <string name="backup_restore_action">กู้คืน</string>
+    <string name="backup_restored">กู้คืนข้อมูลสำรองแล้ว</string>
+    <string name="queue_save_playlist">บันทึกคิวเป็นเพลย์ลิสต์</string>
+    <string name="queue_saved">บันทึกเพลย์ลิสต์แล้ว</string>
+    <string name="widget_strip_description">แถบเพลง (4×1)</string>
+    <string name="shortcut_shuffle_all">สุ่มทั้งหมด</string>
 </resources>

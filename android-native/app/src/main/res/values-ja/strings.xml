@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">音声録音と通話録音、および非表示にしたもの。ファイルは端末に残ります。</string>
     <string name="hidden_files_empty">非表示のファイルはありません。</string>
     <string name="show_hidden">表示</string>
+    <string name="scan_filter_title">短い・小さい音声を隠す</string>
+    <string name="scan_filter_hint">着信音、効果音、クリップ。非表示のファイルで確認できます。</string>
+    <string name="scan_min_duration">最短の長さ</string>
+    <string name="scan_min_size">最小サイズ</string>
+    <string name="scan_filter_off">オフ</string>
+    <string name="backup_title">バックアップ</string>
+    <string name="backup_hint">プレイリスト、お気に入り、再生回数、歌詞、非表示ファイル、イコライザー、設定をファイルに保存します。音楽は含まれず、何もアップロードされません。</string>
+    <string name="backup_export">バックアップを保存</string>
+    <string name="backup_restore">バックアップを復元</string>
+    <string name="backup_saved">バックアップを保存しました</string>
+    <string name="backup_save_failed">バックアップを保存できませんでした</string>
+    <string name="backup_invalid">このファイルは Stone のバックアップではありません</string>
+    <string name="backup_confirm_title">このバックアップを復元しますか？</string>
+    <string name="backup_confirm_message">現在のデータはバックアップで置き換えられます。\nプレイリスト: %1$d\nお気に入り: %2$d\n再生回数: %3$d\n歌詞: %4$d\n設定: %5$d\n元に戻せません。</string>
+    <string name="backup_restore_action">復元</string>
+    <string name="backup_restored">バックアップを復元しました</string>
+    <string name="queue_save_playlist">キューをプレイリストとして保存</string>
+    <string name="queue_saved">プレイリストを保存しました</string>
+    <string name="widget_strip_description">ミュージックバー (4×1)</string>
+    <string name="shortcut_shuffle_all">すべてシャッフル</string>
 </resources>

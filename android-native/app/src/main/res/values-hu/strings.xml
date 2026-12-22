@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Hang- és hívásfelvételek, valamint amit elrejtettél. Az eszközön maradnak.</string>
     <string name="hidden_files_empty">Nincsenek rejtett fájlok.</string>
     <string name="show_hidden">Megjelenítés</string>
+    <string name="scan_filter_title">Rövid vagy kis hangok elrejtése</string>
+    <string name="scan_filter_hint">Csengőhangok, hangok és klipek. A Rejtett fájlok között láthatod őket.</string>
+    <string name="scan_min_duration">Minimális hossz</string>
+    <string name="scan_min_size">Minimális méret</string>
+    <string name="scan_filter_off">Ki</string>
+    <string name="backup_title">Biztonsági mentés</string>
+    <string name="backup_hint">Fájlba menti a lejátszási listákat, kedvenceket, lejátszásokat, dalszövegeket, rejtett fájlokat, hangszínszabályzót és beállításokat. A zene nem része, és semmi sem kerül feltöltésre.</string>
+    <string name="backup_export">Mentés készítése</string>
+    <string name="backup_restore">Mentés visszaállítása</string>
+    <string name="backup_saved">Mentés kész</string>
+    <string name="backup_save_failed">A mentés nem sikerült</string>
+    <string name="backup_invalid">Ez a fájl nem Stone-mentés</string>
+    <string name="backup_confirm_title">Visszaállítod ezt a mentést?</string>
+    <string name="backup_confirm_message">A jelenlegi adatokat a mentés váltja fel.\nListák: %1$d\nKedvencek: %2$d\nLejátszások: %3$d\nDalszövegek: %4$d\nBeállítások: %5$d\nEz nem vonható vissza.</string>
+    <string name="backup_restore_action">Visszaállítás</string>
+    <string name="backup_restored">Mentés visszaállítva</string>
+    <string name="queue_save_playlist">Sor mentése listaként</string>
+    <string name="queue_saved">Lista mentve</string>
+    <string name="widget_strip_description">Zenesáv (4×1)</string>
+    <string name="shortcut_shuffle_all">Összes keverése</string>
 </resources>

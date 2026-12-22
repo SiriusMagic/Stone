@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Glasovne snimke i snimke poziva te ono što ste sakrili. Ostaju na uređaju.</string>
     <string name="hidden_files_empty">Nema skrivenih datoteka.</string>
     <string name="show_hidden">Prikaži</string>
+    <string name="scan_filter_title">Sakrij kratke ili male zvukove</string>
+    <string name="scan_filter_hint">Melodije zvona, zvukovi i isječci. Vidjet ćete ih u Skrivenim datotekama.</string>
+    <string name="scan_min_duration">Najmanje trajanje</string>
+    <string name="scan_min_size">Najmanja veličina</string>
+    <string name="scan_filter_off">Isklj.</string>
+    <string name="backup_title">Sigurnosna kopija</string>
+    <string name="backup_hint">Sprema u datoteku vaše popise, favorite, reprodukcije, tekstove, skrivene datoteke, ekvilizator i postavke. Glazba nije uključena i ništa se ne prenosi.</string>
+    <string name="backup_export">Spremi kopiju</string>
+    <string name="backup_restore">Vrati kopiju</string>
+    <string name="backup_saved">Kopija spremljena</string>
+    <string name="backup_save_failed">Kopiju nije moguće spremiti</string>
+    <string name="backup_invalid">Ta datoteka nije kopija Stonea</string>
+    <string name="backup_confirm_title">Vratiti ovu kopiju?</string>
+    <string name="backup_confirm_message">Trenutno stanje bit će zamijenjeno kopijom.\nPopisi: %1$d\nFavoriti: %2$d\nReprodukcije: %3$d\nTekstovi: %4$d\nPostavke: %5$d\nOvo se ne može poništiti.</string>
+    <string name="backup_restore_action">Vrati</string>
+    <string name="backup_restored">Kopija vraćena</string>
+    <string name="queue_save_playlist">Spremi red kao popis</string>
+    <string name="queue_saved">Popis spremljen</string>
+    <string name="widget_strip_description">Glazbena traka (4×1)</string>
+    <string name="shortcut_shuffle_all">Izmiješaj sve</string>
 </resources>

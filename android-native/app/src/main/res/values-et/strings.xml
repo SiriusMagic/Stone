@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Hääle- ja kõnesalvestised ning see, mille peitsid. Need jäävad seadmesse.</string>
     <string name="hidden_files_empty">Peidetud faile pole.</string>
     <string name="show_hidden">Näita</string>
+    <string name="scan_filter_title">Peida lühikesed või väikesed helid</string>
+    <string name="scan_filter_hint">Helinad, helid ja klipid. Need leiad peidetud failidest.</string>
+    <string name="scan_min_duration">Minimaalne pikkus</string>
+    <string name="scan_min_size">Minimaalne suurus</string>
+    <string name="scan_filter_off">Väljas</string>
+    <string name="backup_title">Varukoopia</string>
+    <string name="backup_hint">Salvestab su esitusloendid, lemmikud, esitused, laulusõnad, peidetud failid, ekvalaiseri ja seaded faili. Muusikat ei kaasata ja midagi ei laadita üles.</string>
+    <string name="backup_export">Salvesta koopia</string>
+    <string name="backup_restore">Taasta koopia</string>
+    <string name="backup_saved">Koopia salvestatud</string>
+    <string name="backup_save_failed">Koopiat ei õnnestunud salvestada</string>
+    <string name="backup_invalid">See fail pole Stone\'i koopia</string>
+    <string name="backup_confirm_title">Kas taastada see koopia?</string>
+    <string name="backup_confirm_message">Praegune asendatakse koopiaga.\nEsitusloendid: %1$d\nLemmikud: %2$d\nEsitused: %3$d\nLaulusõnad: %4$d\nSeaded: %5$d\nSeda ei saa tagasi võtta.</string>
+    <string name="backup_restore_action">Taasta</string>
+    <string name="backup_restored">Koopia taastatud</string>
+    <string name="queue_save_playlist">Salvesta järjekord esitusloendina</string>
+    <string name="queue_saved">Esitusloend salvestatud</string>
+    <string name="widget_strip_description">Muusikariba (4×1)</string>
+    <string name="shortcut_shuffle_all">Sega kõik</string>
 </resources>

@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Nagrania głosowe i rozmów oraz to, co ukryłeś. Pozostają na urządzeniu.</string>
     <string name="hidden_files_empty">Brak ukrytych plików.</string>
     <string name="show_hidden">Pokaż</string>
+    <string name="scan_filter_title">Ukryj krótkie lub małe nagrania</string>
+    <string name="scan_filter_hint">Dzwonki, dźwięki i klipy. Znajdziesz je w Ukrytych plikach.</string>
+    <string name="scan_min_duration">Minimalna długość</string>
+    <string name="scan_min_size">Minimalny rozmiar</string>
+    <string name="scan_filter_off">Wył.</string>
+    <string name="backup_title">Kopia zapasowa</string>
+    <string name="backup_hint">Zapisuje w pliku playlisty, ulubione, odtworzenia, teksty, ukryte pliki, korektor i ustawienia. Muzyka nie jest dołączana i nic nie jest wysyłane.</string>
+    <string name="backup_export">Zapisz kopię</string>
+    <string name="backup_restore">Przywróć kopię</string>
+    <string name="backup_saved">Kopia zapisana</string>
+    <string name="backup_save_failed">Nie udało się zapisać kopii</string>
+    <string name="backup_invalid">Ten plik nie jest kopią Stone</string>
+    <string name="backup_confirm_title">Przywrócić tę kopię?</string>
+    <string name="backup_confirm_message">Obecne dane zostaną zastąpione kopią.\nPlaylisty: %1$d\nUlubione: %2$d\nOdtworzenia: %3$d\nTeksty: %4$d\nUstawienia: %5$d\nTego nie można cofnąć.</string>
+    <string name="backup_restore_action">Przywróć</string>
+    <string name="backup_restored">Kopia przywrócona</string>
+    <string name="queue_save_playlist">Zapisz kolejkę jako playlistę</string>
+    <string name="queue_saved">Playlista zapisana</string>
+    <string name="widget_strip_description">Pasek muzyki (4×1)</string>
+    <string name="shortcut_shuffle_all">Losuj wszystko</string>
 </resources>

@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Ääni- ja puhelutallenteet sekä piilottamasi kohteet. Ne pysyvät laitteessa.</string>
     <string name="hidden_files_empty">Ei piilotettuja tiedostoja.</string>
     <string name="show_hidden">Näytä</string>
+    <string name="scan_filter_title">Piilota lyhyet tai pienet äänet</string>
+    <string name="scan_filter_hint">Soittoäänet, äänet ja leikkeet. Näet ne Piilotetuissa tiedostoissa.</string>
+    <string name="scan_min_duration">Vähimmäispituus</string>
+    <string name="scan_min_size">Vähimmäiskoko</string>
+    <string name="scan_filter_off">Pois</string>
+    <string name="backup_title">Varmuuskopio</string>
+    <string name="backup_hint">Tallentaa soittolistat, suosikit, toistot, sanoitukset, piilotetut tiedostot, taajuuskorjaimen ja asetukset tiedostoon. Musiikkia ei sisällytetä eikä mitään ladata verkkoon.</string>
+    <string name="backup_export">Tallenna kopio</string>
+    <string name="backup_restore">Palauta kopio</string>
+    <string name="backup_saved">Kopio tallennettu</string>
+    <string name="backup_save_failed">Kopiota ei voitu tallentaa</string>
+    <string name="backup_invalid">Tiedosto ei ole Stonen kopio</string>
+    <string name="backup_confirm_title">Palautetaanko tämä kopio?</string>
+    <string name="backup_confirm_message">Nykyiset tiedot korvataan kopiolla.\nSoittolistat: %1$d\nSuosikit: %2$d\nToistot: %3$d\nSanoitukset: %4$d\nAsetukset: %5$d\nTätä ei voi kumota.</string>
+    <string name="backup_restore_action">Palauta</string>
+    <string name="backup_restored">Kopio palautettu</string>
+    <string name="queue_save_playlist">Tallenna jono soittolistaksi</string>
+    <string name="queue_saved">Soittolista tallennettu</string>
+    <string name="widget_strip_description">Musiikkipalkki (4×1)</string>
+    <string name="shortcut_shuffle_all">Sekoita kaikki</string>
 </resources>

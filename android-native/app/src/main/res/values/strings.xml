@@ -556,4 +556,24 @@
     <string name="hidden_files_hint">Grabaciones de voz y llamadas, y lo que ocultaste. Siguen en el dispositivo.</string>
     <string name="hidden_files_empty">No hay archivos ocultos.</string>
     <string name="show_hidden">Mostrar</string>
+    <string name="scan_filter_title">Ocultar audios cortos o pequeños</string>
+    <string name="scan_filter_hint">Tonos, sonidos y clips. Se pueden ver en Archivos ocultos.</string>
+    <string name="scan_min_duration">Duración mínima</string>
+    <string name="scan_min_size">Tamaño mínimo</string>
+    <string name="scan_filter_off">No</string>
+    <string name="backup_title">Copia de seguridad</string>
+    <string name="backup_hint">Guarda en un archivo tus listas, favoritas, reproducciones, letras, archivos ocultos, ecualizador y ajustes. La música no se incluye y nada se sube a internet.</string>
+    <string name="backup_export">Guardar copia</string>
+    <string name="backup_restore">Restaurar copia</string>
+    <string name="backup_saved">Copia guardada</string>
+    <string name="backup_save_failed">No se pudo guardar la copia</string>
+    <string name="backup_invalid">Ese archivo no es una copia de Stone</string>
+    <string name="backup_confirm_title">¿Restaurar esta copia?</string>
+    <string name="backup_confirm_message">Lo actual se reemplazará por la copia.\nListas: %1$d\nFavoritas: %2$d\nReproducciones: %3$d\nLetras: %4$d\nAjustes: %5$d\nNo se puede deshacer.</string>
+    <string name="backup_restore_action">Restaurar</string>
+    <string name="backup_restored">Copia restaurada</string>
+    <string name="queue_save_playlist">Guardar la cola como lista</string>
+    <string name="queue_saved">Lista guardada</string>
+    <string name="widget_strip_description">Barra de música (4×1)</string>
+    <string name="shortcut_shuffle_all">Mezclar todo</string>
 </resources>

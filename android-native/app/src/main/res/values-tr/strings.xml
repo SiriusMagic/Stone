@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Ses ve arama kayıtları ile gizledikleriniz. Cihazda kalırlar.</string>
     <string name="hidden_files_empty">Gizli dosya yok.</string>
     <string name="show_hidden">Göster</string>
+    <string name="scan_filter_title">Kısa veya küçük sesleri gizle</string>
+    <string name="scan_filter_hint">Zil sesleri, sesler ve klipler. Gizli dosyalarda görebilirsiniz.</string>
+    <string name="scan_min_duration">En kısa süre</string>
+    <string name="scan_min_size">En küçük boyut</string>
+    <string name="scan_filter_off">Kapalı</string>
+    <string name="backup_title">Yedek</string>
+    <string name="backup_hint">Çalma listelerinizi, favorilerinizi, dinlemelerinizi, şarkı sözlerini, gizli dosyaları, ekolayzırı ve ayarları bir dosyaya kaydeder. Müzik dahil değildir ve hiçbir şey yüklenmez.</string>
+    <string name="backup_export">Yedeği kaydet</string>
+    <string name="backup_restore">Yedeği geri yükle</string>
+    <string name="backup_saved">Yedek kaydedildi</string>
+    <string name="backup_save_failed">Yedek kaydedilemedi</string>
+    <string name="backup_invalid">Bu dosya bir Stone yedeği değil</string>
+    <string name="backup_confirm_title">Bu yedek geri yüklensin mi?</string>
+    <string name="backup_confirm_message">Şu anki veriler yedekle değiştirilecek.\nÇalma listeleri: %1$d\nFavoriler: %2$d\nDinlemeler: %3$d\nŞarkı sözleri: %4$d\nAyarlar: %5$d\nBu işlem geri alınamaz.</string>
+    <string name="backup_restore_action">Geri yükle</string>
+    <string name="backup_restored">Yedek geri yüklendi</string>
+    <string name="queue_save_playlist">Kuyruğu çalma listesi olarak kaydet</string>
+    <string name="queue_saved">Çalma listesi kaydedildi</string>
+    <string name="widget_strip_description">Müzik çubuğu (4×1)</string>
+    <string name="shortcut_shuffle_all">Tümünü karıştır</string>
 </resources>

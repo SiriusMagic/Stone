@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">ಧ್ವನಿ ಮತ್ತು ಕರೆ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು, ಮತ್ತು ನೀವು ಮರೆಮಾಡಿದವು. ಅವು ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ.</string>
     <string name="hidden_files_empty">ಮರೆಮಾಡಿದ ಫೈಲ್‌ಗಳಿಲ್ಲ.</string>
     <string name="show_hidden">ತೋರಿಸಿ</string>
+    <string name="scan_filter_title">ಚಿಕ್ಕ ಅಥವಾ ಸಣ್ಣ ಆಡಿಯೊ ಮರೆಮಾಡಿ</string>
+    <string name="scan_filter_hint">ರಿಂಗ್‌ಟೋನ್‌ಗಳು, ಶಬ್ದಗಳು ಮತ್ತು ಕ್ಲಿಪ್‌ಗಳು. ಮರೆಮಾಡಿದ ಫೈಲ್‌ಗಳಲ್ಲಿ ನೋಡಬಹುದು.</string>
+    <string name="scan_min_duration">ಕನಿಷ್ಠ ಅವಧಿ</string>
+    <string name="scan_min_size">ಕನಿಷ್ಠ ಗಾತ್ರ</string>
+    <string name="scan_filter_off">ಆಫ್</string>
+    <string name="backup_title">ಬ್ಯಾಕಪ್</string>
+    <string name="backup_hint">ನಿಮ್ಮ ಪ್ಲೇಪಟ್ಟಿಗಳು, ಮೆಚ್ಚಿನವು, ಪ್ಲೇ ಎಣಿಕೆಗಳು, ಸಾಹಿತ್ಯ, ಮರೆಮಾಡಿದ ಫೈಲ್‌ಗಳು, ಈಕ್ವಲೈಜರ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಒಂದು ಫೈಲ್‌ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ. ಸಂಗೀತ ಸೇರಿಲ್ಲ ಮತ್ತು ಏನನ್ನೂ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದಿಲ್ಲ.</string>
+    <string name="backup_export">ಬ್ಯಾಕಪ್ ಉಳಿಸಿ</string>
+    <string name="backup_restore">ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="backup_saved">ಬ್ಯಾಕಪ್ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="backup_save_failed">ಬ್ಯಾಕಪ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ</string>
+    <string name="backup_invalid">ಈ ಫೈಲ್ Stone ಬ್ಯಾಕಪ್ ಅಲ್ಲ</string>
+    <string name="backup_confirm_title">ಈ ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಬೇಕೇ?</string>
+    <string name="backup_confirm_message">ಈಗಿರುವುದನ್ನು ಬ್ಯಾಕಪ್ ಬದಲಾಯಿಸುತ್ತದೆ.\nಪ್ಲೇಪಟ್ಟಿಗಳು: %1$d\nಮೆಚ್ಚಿನವು: %2$d\nಪ್ಲೇ ಎಣಿಕೆಗಳು: %3$d\nಸಾಹಿತ್ಯ: %4$d\nಸೆಟ್ಟಿಂಗ್‌ಗಳು: %5$d\nಇದನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗದು.</string>
+    <string name="backup_restore_action">ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="backup_restored">ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+    <string name="queue_save_playlist">ಸರತಿಯನ್ನು ಪ್ಲೇಪಟ್ಟಿಯಾಗಿ ಉಳಿಸಿ</string>
+    <string name="queue_saved">ಪ್ಲೇಪಟ್ಟಿ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="widget_strip_description">ಸಂಗೀತ ಪಟ್ಟಿ (4×1)</string>
+    <string name="shortcut_shuffle_all">ಎಲ್ಲವನ್ನೂ ಷಫಲ್ ಮಾಡಿ</string>
 </resources>

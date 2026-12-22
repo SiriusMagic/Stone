@@ -561,4 +561,24 @@
     <string name="hidden_files_hint">Enregistrements vocaux et d’appels, et ce que vous avez masqué. Ils restent sur l’appareil.</string>
     <string name="hidden_files_empty">Aucun fichier masqué.</string>
     <string name="show_hidden">Afficher</string>
+    <string name="scan_filter_title">Masquer les audios courts ou petits</string>
+    <string name="scan_filter_hint">Sonneries, sons et extraits. Visibles dans Fichiers masqués.</string>
+    <string name="scan_min_duration">Durée minimale</string>
+    <string name="scan_min_size">Taille minimale</string>
+    <string name="scan_filter_off">Non</string>
+    <string name="backup_title">Sauvegarde</string>
+    <string name="backup_hint">Enregistre dans un fichier vos playlists, favoris, écoutes, paroles, fichiers masqués, égaliseur et réglages. La musique n\'est pas incluse et rien n\'est envoyé en ligne.</string>
+    <string name="backup_export">Enregistrer la sauvegarde</string>
+    <string name="backup_restore">Restaurer une sauvegarde</string>
+    <string name="backup_saved">Sauvegarde enregistrée</string>
+    <string name="backup_save_failed">Impossible d\'enregistrer la sauvegarde</string>
+    <string name="backup_invalid">Ce fichier n\'est pas une sauvegarde de Stone</string>
+    <string name="backup_confirm_title">Restaurer cette sauvegarde ?</string>
+    <string name="backup_confirm_message">Ce que vous avez maintenant sera remplacé par la sauvegarde.\nPlaylists: %1$d\nFavoris: %2$d\nÉcoutes: %3$d\nParoles: %4$d\nRéglages: %5$d\nAction irréversible.</string>
+    <string name="backup_restore_action">Restaurer</string>
+    <string name="backup_restored">Sauvegarde restaurée</string>
+    <string name="queue_save_playlist">Enregistrer la file comme playlist</string>
+    <string name="queue_saved">Playlist enregistrée</string>
+    <string name="widget_strip_description">Barre de musique (4×1)</string>
+    <string name="shortcut_shuffle_all">Tout en aléatoire</string>
 </resources>

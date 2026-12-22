@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Rakaman suara dan panggilan, serta apa yang anda sembunyikan. Ia kekal pada peranti.</string>
     <string name="hidden_files_empty">Tiada fail tersembunyi.</string>
     <string name="show_hidden">Tunjukkan</string>
+    <string name="scan_filter_title">Sembunyikan audio pendek atau kecil</string>
+    <string name="scan_filter_hint">Nada dering, bunyi dan klip. Boleh dilihat dalam Fail tersembunyi.</string>
+    <string name="scan_min_duration">Panjang minimum</string>
+    <string name="scan_min_size">Saiz minimum</string>
+    <string name="scan_filter_off">Mati</string>
+    <string name="backup_title">Sandaran</string>
+    <string name="backup_hint">Menyimpan senarai main, kegemaran, kiraan main, lirik, fail tersembunyi, penyama dan tetapan ke dalam fail. Muzik tidak disertakan dan tiada apa-apa dimuat naik.</string>
+    <string name="backup_export">Simpan sandaran</string>
+    <string name="backup_restore">Pulihkan sandaran</string>
+    <string name="backup_saved">Sandaran disimpan</string>
+    <string name="backup_save_failed">Sandaran tidak dapat disimpan</string>
+    <string name="backup_invalid">Fail itu bukan sandaran Stone</string>
+    <string name="backup_confirm_title">Pulihkan sandaran ini?</string>
+    <string name="backup_confirm_message">Data semasa akan digantikan dengan sandaran.\nSenarai main: %1$d\nKegemaran: %2$d\nKiraan main: %3$d\nLirik: %4$d\nTetapan: %5$d\nTindakan ini tidak boleh dibuat asal.</string>
+    <string name="backup_restore_action">Pulihkan</string>
+    <string name="backup_restored">Sandaran dipulihkan</string>
+    <string name="queue_save_playlist">Simpan baris gilir sebagai senarai main</string>
+    <string name="queue_saved">Senarai main disimpan</string>
+    <string name="widget_strip_description">Bar muzik (4×1)</string>
+    <string name="shortcut_shuffle_all">Kocok semua</string>
 </resources>

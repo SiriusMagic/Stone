@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Rekodi za sauti na simu, na ulichoficha. Zinabaki kwenye kifaa.</string>
     <string name="hidden_files_empty">Hakuna faili zilizofichwa.</string>
     <string name="show_hidden">Onyesha</string>
+    <string name="scan_filter_title">Ficha sauti fupi au ndogo</string>
+    <string name="scan_filter_hint">Milio ya simu, sauti na vipande. Unaweza kuviona katika Faili zilizofichwa.</string>
+    <string name="scan_min_duration">Urefu wa chini</string>
+    <string name="scan_min_size">Ukubwa wa chini</string>
+    <string name="scan_filter_off">Zima</string>
+    <string name="backup_title">Nakala rudufu</string>
+    <string name="backup_hint">Huhifadhi orodha zako za kucheza, vipendwa, idadi ya michezo, maneno, faili zilizofichwa, kisawazishi na mipangilio katika faili. Muziki haujumuishwi na hakuna kinachopakiwa.</string>
+    <string name="backup_export">Hifadhi nakala</string>
+    <string name="backup_restore">Rejesha nakala</string>
+    <string name="backup_saved">Nakala imehifadhiwa</string>
+    <string name="backup_save_failed">Imeshindwa kuhifadhi nakala</string>
+    <string name="backup_invalid">Faili hilo si nakala ya Stone</string>
+    <string name="backup_confirm_title">Rejesha nakala hii?</string>
+    <string name="backup_confirm_message">Ulicho nacho sasa kitabadilishwa na nakala.\nOrodha za kucheza: %1$d\nVipendwa: %2$d\nIdadi ya michezo: %3$d\nManeno: %4$d\nMipangilio: %5$d\nHili haliwezi kutenduliwa.</string>
+    <string name="backup_restore_action">Rejesha</string>
+    <string name="backup_restored">Nakala imerejeshwa</string>
+    <string name="queue_save_playlist">Hifadhi foleni kama orodha ya kucheza</string>
+    <string name="queue_saved">Orodha imehifadhiwa</string>
+    <string name="widget_strip_description">Upau wa muziki (4×1)</string>
+    <string name="shortcut_shuffle_all">Changanya zote</string>
 </resources>

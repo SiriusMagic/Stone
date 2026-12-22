@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">آواز تے کال دیاں ریکارڈنگاں، تے جو تُسیں لُکایا۔ ایہہ ڈیوائس تے رہندیاں نیں۔</string>
     <string name="hidden_files_empty">کوئی لُکی فائل نہیں۔</string>
     <string name="show_hidden">وکھاؤ</string>
+    <string name="scan_filter_title">چھوٹی یاں ہلکی آواز لکاؤ</string>
+    <string name="scan_filter_hint">رنگ ٹون، آوازاں تے کلپاں۔ ایہناں نوں لکیاں فائلاں وچ ویکھ سکدے او۔</string>
+    <string name="scan_min_duration">گھٹ توں گھٹ لمبائی</string>
+    <string name="scan_min_size">گھٹ توں گھٹ سائز</string>
+    <string name="scan_filter_off">بند</string>
+    <string name="backup_title">بیک اپ</string>
+    <string name="backup_hint">تہاڈیاں پلے لسٹاں، پسندیدہ، چلائے گئے، بول، لکیاں فائلاں، ایکولائزر تے سیٹنگاں اک فائل وچ سانبھدا اے۔ موسیقی شامل نہیں تے کجھ وی اپلوڈ نہیں ہوندا۔</string>
+    <string name="backup_export">بیک اپ سانبھو</string>
+    <string name="backup_restore">بیک اپ بحال کرو</string>
+    <string name="backup_saved">بیک اپ سانبھیا گیا</string>
+    <string name="backup_save_failed">بیک اپ نہیں سانبھیا جا سکیا</string>
+    <string name="backup_invalid">ایہ فائل Stone دا بیک اپ نہیں</string>
+    <string name="backup_confirm_title">ایہ بیک اپ بحال کرنا اے؟</string>
+    <string name="backup_confirm_message">جو ہن اے اوہ بیک اپ نال بدل جاوے گا۔\nپلے لسٹاں: %1$d\nپسندیدہ: %2$d\nچلائے گئے: %3$d\nبول: %4$d\nسیٹنگاں: %5$d\nایہ واپس نہیں ہو سکدا۔</string>
+    <string name="backup_restore_action">بحال کرو</string>
+    <string name="backup_restored">بیک اپ بحال ہو گیا</string>
+    <string name="queue_save_playlist">قطار نوں پلے لسٹ وجوں سانبھو</string>
+    <string name="queue_saved">پلے لسٹ سانبھی گئی</string>
+    <string name="widget_strip_description">موسیقی پٹی (4×1)</string>
+    <string name="shortcut_shuffle_all">سب رلا کے چلاؤ</string>
 </resources>

@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">Ηχογραφήσεις φωνής και κλήσεων, και ό,τι αποκρύψατε. Παραμένουν στη συσκευή.</string>
     <string name="hidden_files_empty">Δεν υπάρχουν κρυφά αρχεία.</string>
     <string name="show_hidden">Εμφάνιση</string>
+    <string name="scan_filter_title">Απόκρυψη σύντομων ή μικρών ήχων</string>
+    <string name="scan_filter_hint">Ήχοι κλήσης, ήχοι και κλιπ. Θα τα βρείτε στα Κρυφά αρχεία.</string>
+    <string name="scan_min_duration">Ελάχιστη διάρκεια</string>
+    <string name="scan_min_size">Ελάχιστο μέγεθος</string>
+    <string name="scan_filter_off">Όχι</string>
+    <string name="backup_title">Αντίγραφο ασφαλείας</string>
+    <string name="backup_hint">Αποθηκεύει σε αρχείο λίστες, αγαπημένα, αναπαραγωγές, στίχους, κρυφά αρχεία, ισοσταθμιστή και ρυθμίσεις. Η μουσική δεν περιλαμβάνεται και τίποτα δεν ανεβαίνει.</string>
+    <string name="backup_export">Αποθήκευση αντιγράφου</string>
+    <string name="backup_restore">Επαναφορά αντιγράφου</string>
+    <string name="backup_saved">Το αντίγραφο αποθηκεύτηκε</string>
+    <string name="backup_save_failed">Δεν ήταν δυνατή η αποθήκευση</string>
+    <string name="backup_invalid">Αυτό το αρχείο δεν είναι αντίγραφο του Stone</string>
+    <string name="backup_confirm_title">Επαναφορά αυτού του αντιγράφου;</string>
+    <string name="backup_confirm_message">Ό,τι έχετε τώρα θα αντικατασταθεί από το αντίγραφο.\nΛίστες: %1$d\nΑγαπημένα: %2$d\nΑναπαραγωγές: %3$d\nΣτίχοι: %4$d\nΡυθμίσεις: %5$d\nΔεν αναιρείται.</string>
+    <string name="backup_restore_action">Επαναφορά</string>
+    <string name="backup_restored">Το αντίγραφο επανήλθε</string>
+    <string name="queue_save_playlist">Αποθήκευση ουράς ως λίστα</string>
+    <string name="queue_saved">Η λίστα αποθηκεύτηκε</string>
+    <string name="widget_strip_description">Γραμμή μουσικής (4×1)</string>
+    <string name="shortcut_shuffle_all">Τυχαία όλα</string>
 </resources>

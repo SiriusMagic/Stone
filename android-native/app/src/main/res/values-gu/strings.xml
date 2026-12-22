@@ -558,4 +558,24 @@
     <string name="hidden_files_hint">વૉઇસ અને કૉલ રેકોર્ડિંગ, અને તમે છુપાવેલું. તે ઉપકરણ પર જ રહે છે.</string>
     <string name="hidden_files_empty">કોઈ છુપાયેલી ફાઇલ નથી.</string>
     <string name="show_hidden">બતાવો</string>
+    <string name="scan_filter_title">ટૂંકા કે નાના ઑડિયો છુપાવો</string>
+    <string name="scan_filter_hint">રિંગટોન, અવાજો અને ક્લિપ્સ. તમે તેમને છુપાવેલી ફાઇલોમાં જોઈ શકો છો.</string>
+    <string name="scan_min_duration">ન્યૂનતમ લંબાઈ</string>
+    <string name="scan_min_size">ન્યૂનતમ કદ</string>
+    <string name="scan_filter_off">બંધ</string>
+    <string name="backup_title">બૅકઅપ</string>
+    <string name="backup_hint">તમારી પ્લેલિસ્ટ, મનપસંદ, પ્લે ગણતરી, ગીતના શબ્દો, છુપાવેલી ફાઇલો, ઇક્વલાઇઝર અને સેટિંગ્સ એક ફાઇલમાં સાચવે છે. સંગીત શામેલ નથી અને કંઈ અપલોડ થતું નથી.</string>
+    <string name="backup_export">બૅકઅપ સાચવો</string>
+    <string name="backup_restore">બૅકઅપ પુનઃસ્થાપિત કરો</string>
+    <string name="backup_saved">બૅકઅપ સાચવ્યું</string>
+    <string name="backup_save_failed">બૅકઅપ સાચવી શકાયું નહીં</string>
+    <string name="backup_invalid">આ ફાઇલ Stoneનું બૅકઅપ નથી</string>
+    <string name="backup_confirm_title">આ બૅકઅપ પુનઃસ્થાપિત કરીએ?</string>
+    <string name="backup_confirm_message">હાલનું બધું બૅકઅપથી બદલાશે.\nપ્લેલિસ્ટ: %1$d\nમનપસંદ: %2$d\nપ્લે ગણતરી: %3$d\nગીતના શબ્દો: %4$d\nસેટિંગ્સ: %5$d\nઆ પાછું ફેરવી શકાતું નથી.</string>
+    <string name="backup_restore_action">પુનઃસ્થાપિત કરો</string>
+    <string name="backup_restored">બૅકઅપ પુનઃસ્થાપિત થયું</string>
+    <string name="queue_save_playlist">કતારને પ્લેલિસ્ટ તરીકે સાચવો</string>
+    <string name="queue_saved">પ્લેલિસ્ટ સાચવી</string>
+    <string name="widget_strip_description">સંગીત પટ્ટી (4×1)</string>
+    <string name="shortcut_shuffle_all">બધું શફલ કરો</string>
 </resources>

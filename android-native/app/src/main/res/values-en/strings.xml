@@ -473,4 +473,24 @@
     <string name="hidden_files_hint">Voice and call recordings, and anything you hid. They stay on the device.</string>
     <string name="hidden_files_empty">No hidden files.</string>
     <string name="show_hidden">Show</string>
+    <string name="scan_filter_title">Hide short or small audio</string>
+    <string name="scan_filter_hint">Ringtones, sounds and clips. You can see them in Hidden files.</string>
+    <string name="scan_min_duration">Minimum length</string>
+    <string name="scan_min_size">Minimum size</string>
+    <string name="scan_filter_off">Off</string>
+    <string name="backup_title">Backup</string>
+    <string name="backup_hint">Saves your playlists, favorites, plays, lyrics, hidden files, equalizer and settings to a file. Music is not included and nothing is uploaded.</string>
+    <string name="backup_export">Save backup</string>
+    <string name="backup_restore">Restore backup</string>
+    <string name="backup_saved">Backup saved</string>
+    <string name="backup_save_failed">Couldn\'t save the backup</string>
+    <string name="backup_invalid">That file is not a Stone backup</string>
+    <string name="backup_confirm_title">Restore this backup?</string>
+    <string name="backup_confirm_message">What you have now will be replaced by the backup.\nPlaylists: %1$d\nFavorites: %2$d\nPlays: %3$d\nLyrics: %4$d\nSettings: %5$d\nThis can\'t be undone.</string>
+    <string name="backup_restore_action">Restore</string>
+    <string name="backup_restored">Backup restored</string>
+    <string name="queue_save_playlist">Save queue as playlist</string>
+    <string name="queue_saved">Playlist saved</string>
+    <string name="widget_strip_description">Music bar (4×1)</string>
+    <string name="shortcut_shuffle_all">Shuffle all</string>
 </resources>
