@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Datums</string>
     <string name="video_metadata_genre">Žanrs</string>
     <string name="video_metadata_frame">Izmantot pašreizējo kadru</string>
-    <string name="video_metadata_internal_status">.mmpt5 video izmaiņas tiek saglabātas Stone, nepārrakstot failu.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 video izmaiņas tiek saglabātas Stone, nepārrakstot failu.</string>
     <string name="video_metadata_saved_native">Metadati ierakstīti failā un saglabāti Stone.</string>
     <string name="video_metadata_saved_internal">Metadati saglabāti Stone; oriģinālais fails netika mainīts.</string>
     <string name="video_metadata_native_failed">Failu neizdevās mainīt. Izmaiņas saglabātas Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Attēlu neizdevās saglabāt</string>
     <string name="video_metadata_save_failed">Metadatus neizdevās saglabāt</string>
     <string name="device_scan">Skenēt visu ierīci</string>
-    <string name="device_scan_subtitle">Meklē jūsu .mmpt2 un .mmpt5 failus Android indeksā. Ja tie neparādās, izvēlieties to mapi.</string>
+    <string name="device_scan_subtitle">Meklē jūsu MP3, FLAC, MP4, .mmpt2 un .mmpt5 failus Android indeksā. Ja tie neparādās, izvēlieties to mapi.</string>
     <string name="device_scan_hint">Stone izmanto Android multivides indeksu: tas ir ātrs un neatver katru failu. Manuāli izvēlētās mapes joprojām darbojas.</string>
     <string name="auto_rescan">Automātiska skenēšana</string>
     <string name="auto_rescan_subtitle">Atjaunina bibliotēku, atverot Stone (ne biežāk kā reizi 15 minūtēs).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Piešķirt piekļuvi</string>
     <string name="device_scan_open_settings">Atvērt lietotnes iestatījumus</string>
     <string name="tags_saved_in_file">Tagi saglabāti oriģinālajā failā.</string>
-    <string name="tags_format_unsupported">Tagus var rediģēt tikai .mmpt2 failos. Vispirms konvertējiet šo failu.</string>
+    <string name="tags_format_unsupported">Rediģēt var tikai .mmpt2, MP3, M4A, FLAC un OGG failu tagus.</string>
     <string name="audio_mode_sleepy">Miegs</string>
     <string name="audio_mode_sleepy_info" formatted="false">Klausīšanās gultā bez traucējumiem: maksimālais skaļums paliek 10 %, un zemākie līmeņi skan maigi. Taupa akumulatoru.</string>
     <string name="audio_mode_sports">Sports</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Sekot dziesmai</string>
     <string name="lyrics_file_saved">Vārdi saglabāti arī failā: tie ceļo kopā ar dziesmu, kad to nosūtāt.</string>
     <string name="lyrics_file_failed">Vārdi saglabāti Stone, bet ne failā: %1$s</string>
-    <string name="lyrics_file_unsupported">Vārdi saglabāti Stone. Tikai .mmpt2 faili var glabāt vārdus faila iekšpusē.</string>
+    <string name="lyrics_file_unsupported">Vārdi saglabāti Stone. Tikai .mmpt2, MP3, M4A, FLAC, OGG faili var glabāt vārdus faila iekšpusē.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_notifications">Paziņojumi</string>
     <string name="personalization_title">Motīvs un pielāgošana</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Izslēgts</string>
     <string name="motor_folder">Mērķa mape</string>
     <string name="conv_menu">Pārveidotājs</string>
-    <string name="conv_hint">Pārveidojiet mūziku uz .mmpt2 un video uz .mmpt5 — Stone pašas formātiem: tā atskaņo tikai tos. Izvēlieties avota un mērķa mapi; oriģināli paliek nemainīti.</string>
-    <string name="conv_formats">Pieņem MP3, M4A, AAC, FLAC, OGG un WAV (uz .mmpt2) un video MP4, MOV, M4V un 3GP (uz .mmpt5, ar savu video kodeku; katrs video aizņem dažas minūtes).</string>
+    <string name="conv_hint">Pārveidojiet mūziku uz .mmpt2 un video uz .mmpt5 — Stone pašas formātiem. Izvēlieties avota un mērķa mapi; oriģināli paliek nemainīti.</string>
+    <string name="conv_formats">Pieņem MP3, M4A, AAC, FLAC, OGG, Opus un WAV (uz .mmpt2) un video MP4, MKV, WebM, MOV, M4V un 3GP (uz .mmpt5, ar savu video kodeku; katrs video aizņem dažas minūtes).</string>
     <string name="conv_source">Avota mape</string>
     <string name="conv_destination">Mērķa mape</string>
     <string name="conv_no_folder">Nav izvēlēta</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Rezerves kopiju neizdevās saglabāt; izvēlētais fails saglabāja savu saturu.</string>
     <string name="backup_save_failed_lost">Rezerves kopiju neizdevās saglabāt, un izvēlētā faila iepriekšējo saturu neizdevās atjaunot.</string>
     <string name="backup_target_too_large">Šis fails ir par lielu, lai to aizstātu; izvēlieties citu vai izveidojiet jaunu.</string>
+    <string name="play_error_open">Neizdevās atvērt “%1$s”. %2$s</string>
+    <string name="play_error_codec">Šim tālrunim nav dekodera formātam %1$s.</string>
+    <string name="play_error_damaged">Fails ir bojāts vai nav ne audio, ne video.</string>
+    <string name="play_error_missing">Faila vairs nav vai Stone nav atļaujas.</string>
+    <string name="play_error_output">Neizdevās atvērt skaņas izvadi.</string>
+    <string name="conv_too_long">Tā ir pārāk gara pārveidošanai.</string>
+    <string name="conv_optional">Pārveidošana nav obligāta: Stone atskaņo arī jūsu failus tādus, kādi tie ir.</string>
+    <string name="lite_import">Pārnest no Stone Lite</string>
+    <string name="lite_import_hint">Programmā Stone Lite saglabājiet kopiju (Iestatījumi › Dublējums) un izvēlieties šo failu šeit. Tiek pievienots tikai trūkstošais; no Stone nekas netiek dzēsts.</string>
+    <string name="lite_import_nothing">Stone jau ir viss no šīs kopijas.</string>
+    <string name="lite_import_confirm">Saraksti: %1$d\nIzlase: %2$d\nAtskaņojumi: %3$d\nPaslēptie faili: %4$d\nDziesmu vārdi: %5$d</string>
+    <string name="tags_undo">Atsaukt pēdējo izmaiņu</string>
+    <string name="tags_undone">Izmaiņa atsaukta</string>
+    <string name="tags_confirm_title">Mainīt failu?</string>
+    <string name="tags_confirm_message">Tagi tiek ierakstīti failā; skaņa nemainās. Vēlāk to varēsiet atsaukt.</string>
+    <string name="tags_needs_folder">Šajā Android versijā var rediģēt tikai dziesmas no iestatījumos izvēlētas mapes.</string>
+    <string name="backup_save_failed_unknown">Kopiju neizdevās saglabāt, un izvēlētā faila saturu neizdevās iepriekš nolasīt: tā iepriekšējais saturs var būt zudis.</string>
 </resources>

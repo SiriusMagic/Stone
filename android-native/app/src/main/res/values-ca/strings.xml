@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Data</string>
     <string name="video_metadata_genre">Gènere</string>
     <string name="video_metadata_frame">Fes servir el fotograma actual</string>
-    <string name="video_metadata_internal_status">Els canvis dels vídeos .mmpt5 es desen a Stone sense reescriure el fitxer.</string>
+    <string name="video_metadata_internal_status">Els canvis dels vídeos MP4 / .mmpt5 es desen a Stone sense reescriure el fitxer.</string>
     <string name="video_metadata_saved_native">Metadades escrites al fitxer i desades a Stone.</string>
     <string name="video_metadata_saved_internal">Metadades desades a Stone; el fitxer original no ha canviat.</string>
     <string name="video_metadata_native_failed">No s\'ha pogut modificar el fitxer. Els canvis queden desats a Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">No s\'ha pogut desar la imatge</string>
     <string name="video_metadata_save_failed">No s\'han pogut desar les metadades</string>
     <string name="device_scan">Escaneja tot el dispositiu</string>
-    <string name="device_scan_subtitle">Cerca els teus fitxers .mmpt2 i .mmpt5 a l\'índex d\'Android. Si no hi surten, tria\'n la carpeta.</string>
+    <string name="device_scan_subtitle">Cerca els teus fitxers MP3, FLAC, MP4, .mmpt2 i .mmpt5 a l\'índex d\'Android. Si no hi surten, tria\'n la carpeta.</string>
     <string name="device_scan_hint">Stone fa servir l\'índex multimèdia d\'Android: és ràpid i no obre cada fitxer. Les carpetes triades a mà continuen funcionant.</string>
     <string name="auto_rescan">Escaneja automàticament</string>
     <string name="auto_rescan_subtitle">Actualitza la biblioteca en obrir Stone (com a màxim un cop cada 15 minuts).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Concedeix l\'accés</string>
     <string name="device_scan_open_settings">Obre la configuració de l\'aplicació</string>
     <string name="tags_saved_in_file">Etiquetes desades al fitxer original.</string>
-    <string name="tags_format_unsupported">Les etiquetes només es poden editar en fitxers .mmpt2. Primer converteix aquest fitxer.</string>
+    <string name="tags_format_unsupported">Només es poden editar les etiquetes dels fitxers .mmpt2, MP3, M4A, FLAC i OGG.</string>
     <string name="audio_mode_sleepy">Son</string>
     <string name="audio_mode_sleepy_info" formatted="false">Per escoltar al llit sense molestar: el volum màxim es queda al 10% i els nivells més baixos sonen suaus. Estalvia bateria.</string>
     <string name="audio_mode_sports">Esport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Segueix la cançó</string>
     <string name="lyrics_file_saved">Lletra desada també al fitxer: viatja amb la cançó quan l\'envies.</string>
     <string name="lyrics_file_failed">Lletra desada a Stone, però no al fitxer: %1$s</string>
-    <string name="lyrics_file_unsupported">Lletra desada a Stone. Només els fitxers .mmpt2 poden guardar la lletra dins del fitxer.</string>
+    <string name="lyrics_file_unsupported">Lletra desada a Stone. Només els fitxers .mmpt2, MP3, M4A, FLAC, OGG poden guardar la lletra dins del fitxer.</string>
     <string name="settings_section_audio">Àudio</string>
     <string name="settings_section_notifications">Notificacions</string>
     <string name="personalization_title">Tema i personalització</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Desactivat</string>
     <string name="motor_folder">Carpeta de destinació</string>
     <string name="conv_menu">Convertidor</string>
-    <string name="conv_hint">Converteix la música a .mmpt2 i el vídeo a .mmpt5, els formats propis de Stone: només reprodueix aquests. Tria la carpeta d\'origen i la de destinació; els originals no es toquen.</string>
-    <string name="conv_formats">Accepta MP3, M4A, AAC, FLAC, OGG i WAV (a .mmpt2) i vídeo MP4, MOV, M4V i 3GP (a .mmpt5, amb el seu propi còdec de vídeo; cada vídeo triga uns minuts).</string>
+    <string name="conv_hint">Converteix la música a .mmpt2 i el vídeo a .mmpt5, els formats propis de Stone. Tria la carpeta d\'origen i la de destinació; els originals no es toquen.</string>
+    <string name="conv_formats">Accepta MP3, M4A, AAC, FLAC, OGG, Opus i WAV (a .mmpt2) i vídeo MP4, MKV, WebM, MOV, M4V i 3GP (a .mmpt5, amb el seu propi còdec de vídeo; cada vídeo triga uns minuts).</string>
     <string name="conv_source">Carpeta d\'origen</string>
     <string name="conv_destination">Carpeta de destinació</string>
     <string name="conv_no_folder">Sense triar</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">No s’ha pogut desar la còpia; el fitxer triat conserva el que tenia.</string>
     <string name="backup_save_failed_lost">No s’ha pogut desar la còpia ni tornar el que tenia el fitxer triat.</string>
     <string name="backup_target_too_large">Aquest fitxer és massa gran per substituir-lo; tria’n un altre o crea’n un de nou.</string>
+    <string name="play_error_open">No s\'ha pogut obrir «%1$s». %2$s</string>
+    <string name="play_error_codec">Aquest telèfon no té descodificador per a %1$s.</string>
+    <string name="play_error_damaged">El fitxer està malmès o no és d\'àudio ni de vídeo.</string>
+    <string name="play_error_missing">El fitxer ja no hi és o Stone no té permís.</string>
+    <string name="play_error_output">No s\'ha pogut obrir la sortida de so.</string>
+    <string name="conv_too_long">És massa llarga per convertir-la.</string>
+    <string name="conv_optional">Convertir és opcional: Stone també reprodueix els teus fitxers tal com són.</string>
+    <string name="lite_import">Porta de Stone Lite</string>
+    <string name="lite_import_hint">A Stone Lite desa una còpia (Configuració › Còpia de seguretat) i tria aquí aquest fitxer. Només s\'afegeix el que falta; no s\'esborra res de Stone.</string>
+    <string name="lite_import_nothing">Stone ja té tot el d\'aquesta còpia.</string>
+    <string name="lite_import_confirm">Llistes: %1$d\nPreferides: %2$d\nReproduccions: %3$d\nFitxers amagats: %4$d\nLletres: %5$d</string>
+    <string name="tags_undo">Desfés l\'últim canvi</string>
+    <string name="tags_undone">Canvi desfet</string>
+    <string name="tags_confirm_title">Vols canviar el fitxer?</string>
+    <string name="tags_confirm_message">Les etiquetes s\'escriuen dins del fitxer; l\'àudio no canvia. Ho pots desfer després.</string>
+    <string name="tags_needs_folder">En aquesta versió d\'Android només es poden editar les cançons d\'una carpeta triada a Configuració.</string>
+    <string name="backup_save_failed_unknown">No s\'ha pogut desar la còpia, i abans no s\'ha pogut llegir què tenia el fitxer triat: pot ser que el seu contingut anterior s\'hagi perdut.</string>
 </resources>

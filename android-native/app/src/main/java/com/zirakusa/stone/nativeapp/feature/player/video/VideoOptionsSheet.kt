@@ -6,6 +6,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.net.toUri
 import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
+import com.zirakusa.stone.nativeapp.data.library.scan.MediaTech
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import androidx.compose.material.icons.automirrored.filled.PlaylistAdd
@@ -84,7 +85,7 @@ private val PanelColor = Color(0xFF0E0D12)
     // Los datos técnicos se leen del archivo solo al abrir «Avanzado», fuera del hilo principal.
     val tags by produceState<Map<String, String>?>(null, song.uri, advanced) {
         if (advanced && value == null) value = withContext(Dispatchers.IO) {
-            runCatching { Mmpt2Songs(context).info(song.uri.toUri())?.tags.orEmpty() }.getOrDefault(emptyMap())
+            runCatching { Mmpt2Songs(context).info(song.uri.toUri())?.tags }.getOrNull() ?: MediaTech.read(context, song.uri.toUri())
         }
     }
     LazyColumn(Modifier.fillMaxWidth(), contentPadding = PaddingValues(start = 24.dp, end = 16.dp, bottom = 28.dp)) {

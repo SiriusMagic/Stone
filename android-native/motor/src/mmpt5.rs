@@ -193,8 +193,8 @@ pub fn a_rgba(c: &Cuadro, salida: &mut [u8], paso: usize) {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use convertidor::mmpt::Ficha;
-    use convertidor::video::{silencio, EscritorMmpt5, Fuente};
+    use crate::escritor::Ficha;
+    use crate::escritor_video::{silencio, EscritorMmpt5, Fuente};
     use mmpt_core::video::gsbv::Ajustes;
     use std::io::Cursor;
 
@@ -261,7 +261,7 @@ mod tests {
 
     #[test]
     fn no_es_video_o_esta_danado() {
-        let audio = convertidor::mmpt::write_mmpt2(&silencio(100), &Ficha::default()).unwrap();
+        let audio = crate::escritor::write_mmpt2(&silencio(100), &Ficha::default()).unwrap();
         assert!(Mmpt5Video::open(Cursor::new(audio)).is_err());
         assert!(Mmpt5Video::open(Cursor::new(Vec::new())).is_err());
         let bueno = archivo(6);

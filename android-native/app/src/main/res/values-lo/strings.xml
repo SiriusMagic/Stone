@@ -252,7 +252,7 @@
     <string name="video_metadata_date">ວັນທີ</string>
     <string name="video_metadata_genre">ປະເພດ</string>
     <string name="video_metadata_frame">ໃຊ້ເຟຣມປັດຈຸບັນ</string>
-    <string name="video_metadata_internal_status">ໃນວິດີໂອ .mmpt5 ການປ່ຽນແປງຈະຖືກບັນທຶກໃນ Stone ໂດຍບໍ່ຂຽນທັບໄຟລ໌.</string>
+    <string name="video_metadata_internal_status">ໃນວິດີໂອ MP4 / .mmpt5 ການປ່ຽນແປງຈະຖືກບັນທຶກໃນ Stone ໂດຍບໍ່ຂຽນທັບໄຟລ໌.</string>
     <string name="video_metadata_saved_native">ຂຽນເມຕາດາຕາລົງໄຟລ໌ ແລະ ບັນທຶກໃນ Stone ແລ້ວ.</string>
     <string name="video_metadata_saved_internal">ບັນທຶກເມຕາດາຕາໃນ Stone ແລ້ວ; ໄຟລ໌ຕົ້ນສະບັບບໍ່ຖືກປ່ຽນ.</string>
     <string name="video_metadata_native_failed">ບໍ່ສາມາດປ່ຽນໄຟລ໌ໄດ້. ການປ່ຽນແປງຖືກບັນທຶກໃນ Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">ບໍ່ສາມາດບັນທຶກຮູບໄດ້</string>
     <string name="video_metadata_save_failed">ບໍ່ສາມາດບັນທຶກເມຕາດາຕາໄດ້</string>
     <string name="device_scan">ສະແກນທັງອຸປະກອນ</string>
-    <string name="device_scan_subtitle">ຊອກຫາໄຟລ໌ .mmpt2 ແລະ .mmpt5 ຂອງທ່ານໃນດັດຊະນີ Android. ຖ້າບໍ່ພົບ, ເລືອກໂຟນເດີຂອງມັນ.</string>
+    <string name="device_scan_subtitle">ຊອກຫາໄຟລ໌ MP3, FLAC, MP4, .mmpt2 ແລະ .mmpt5 ຂອງທ່ານໃນດັດຊະນີ Android. ຖ້າບໍ່ພົບ, ເລືອກໂຟນເດີຂອງມັນ.</string>
     <string name="device_scan_hint">Stone ໃຊ້ດັດຊະນີສື່ຂອງ Android: ໄວ ແລະ ບໍ່ຕ້ອງເປີດແຕ່ລະໄຟລ໌. ໂຟນເດີທີ່ເລືອກເອງກໍໃຊ້ໄດ້ເຊັ່ນກັນ.</string>
     <string name="auto_rescan">ສະແກນອັດຕະໂນມັດ</string>
     <string name="auto_rescan_subtitle">ອັບເດດຄັງເພງເມື່ອເປີດ Stone (ສູງສຸດທຸກ 15 ນາທີ).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">ອະນຸຍາດການເຂົ້າເຖິງ</string>
     <string name="device_scan_open_settings">ເປີດການຕັ້ງຄ່າແອັບ</string>
     <string name="tags_saved_in_file">ບັນທຶກແທັກລົງໃນໄຟລ໌ຕົ້ນສະບັບແລ້ວ.</string>
-    <string name="tags_format_unsupported">ແກ້ໄຂແທັກໄດ້ສະເພາະໄຟລ໌ .mmpt2 ເທົ່ານັ້ນ. ແປງໄຟລ໌ນີ້ກ່ອນ.</string>
+    <string name="tags_format_unsupported">ແກ້ໄຂໄດ້ສະເພາະແທັກຂອງໄຟລ໌ .mmpt2, MP3, M4A, FLAC ແລະ OGG.</string>
     <string name="audio_mode_sleepy">ນອນ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ສຳລັບຟັງເທິງຕຽງໂດຍບໍ່ລົບກວນ: ສຽງສູງສຸດຢູ່ທີ່ 10 % ແລະ ລະດັບຕ່ຳຫຼາຍໄດ້ຍິນນຸ່ມນວນ. ປະຢັດແບັດເຕີຣີ.</string>
     <string name="audio_mode_sports">ກິລາ</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">ຕິດຕາມເພງ</string>
     <string name="lyrics_file_saved">ບັນທຶກເນື້ອເພງລົງໃນໄຟລ໌ນຳແລ້ວ: ຈະໄປພ້ອມເພງເມື່ອທ່ານສົ່ງມັນ.</string>
     <string name="lyrics_file_failed">ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ ແຕ່ບໍ່ແມ່ນໃນໄຟລ໌: %1$s</string>
-    <string name="lyrics_file_unsupported">ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ. ມີແຕ່ໄຟລ໌ .mmpt2 ທີ່ເກັບເນື້ອເພງໄວ້ພາຍໃນໄດ້.</string>
+    <string name="lyrics_file_unsupported">ບັນທຶກເນື້ອເພງໃນ Stone ແລ້ວ. ມີແຕ່ໄຟລ໌ .mmpt2, MP3, M4A, FLAC, OGG ທີ່ເກັບເນື້ອເພງໄວ້ພາຍໃນໄດ້.</string>
     <string name="settings_section_audio">ສຽງ</string>
     <string name="settings_section_notifications">ການແຈ້ງເຕືອນ</string>
     <string name="personalization_title">ທີມ ແລະ ການປັບແຕ່ງ</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">ປິດ</string>
     <string name="motor_folder">ໂຟນເດີປາຍທາງ</string>
     <string name="conv_menu">ຕົວແປງ</string>
-    <string name="conv_hint">ແປງເພງເປັນ .mmpt2 ແລະ ວິດີໂອເປັນ .mmpt5 — ຮູບແບບຂອງ Stone ເອງ: ມັນຫຼິ້ນໄດ້ແຕ່ຮູບແບບເຫຼົ່ານີ້. ເລືອກໂຟນເດີຕົ້ນທາງ ແລະ ປາຍທາງ; ໄຟລ໌ຕົ້ນສະບັບບໍ່ປ່ຽນ.</string>
-    <string name="conv_formats">ຮັບ MP3, M4A, AAC, FLAC, OGG, WAV (ເປັນ .mmpt2) ແລະ ວິດີໂອ MP4, MOV, M4V, 3GP (ເປັນ .mmpt5 ດ້ວຍໂຄເດັກວິດີໂອຂອງຕົນເອງ; ສອງສາມນາທີຕໍ່ວິດີໂອ).</string>
+    <string name="conv_hint">ແປງເພງເປັນ .mmpt2 ແລະ ວິດີໂອເປັນ .mmpt5 — ຮູບແບບຂອງ Stone ເອງ. ເລືອກໂຟນເດີຕົ້ນທາງ ແລະ ປາຍທາງ; ໄຟລ໌ຕົ້ນສະບັບບໍ່ປ່ຽນ.</string>
+    <string name="conv_formats">ຮັບ MP3, M4A, AAC, FLAC, OGG, Opus, WAV (ເປັນ .mmpt2) ແລະ ວິດີໂອ MP4, MKV, WebM, MOV, M4V, 3GP (ເປັນ .mmpt5 ດ້ວຍໂຄເດັກວິດີໂອຂອງຕົນເອງ; ສອງສາມນາທີຕໍ່ວິດີໂອ).</string>
     <string name="conv_source">ໂຟນເດີຕົ້ນທາງ</string>
     <string name="conv_destination">ໂຟນເດີປາຍທາງ</string>
     <string name="conv_no_folder">ຍັງບໍ່ໄດ້ເລືອກ</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">ບັນທຶກສຳຮອງບໍ່ໄດ້; ໄຟລ໌ທີ່ເລືອກຍັງມີເນື້ອຫາເດີມ.</string>
     <string name="backup_save_failed_lost">ບັນທຶກສຳຮອງບໍ່ໄດ້ ແລະ ສົ່ງເນື້ອຫາເດີມຂອງໄຟລ໌ທີ່ເລືອກຄືນກໍບໍ່ໄດ້.</string>
     <string name="backup_target_too_large">ໄຟລ໌ນັ້ນໃຫຍ່ເກີນທີ່ຈະແທນ; ເລືອກອັນອື່ນ ຫຼື ສ້າງໃໝ່.</string>
+    <string name="play_error_open">ເປີດ “%1$s” ບໍ່ໄດ້. %2$s</string>
+    <string name="play_error_codec">ໂທລະສັບນີ້ບໍ່ມີຕົວຖອດລະຫັດສຳລັບ %1$s.</string>
+    <string name="play_error_damaged">ໄຟລ໌ເສຍຫາຍ ຫຼື ບໍ່ແມ່ນສຽງ ຫຼື ວິດີໂອ.</string>
+    <string name="play_error_missing">ບໍ່ມີໄຟລ໌ນີ້ແລ້ວ ຫຼື Stone ບໍ່ໄດ້ຮັບອະນຸຍາດ.</string>
+    <string name="play_error_output">ເປີດຊ່ອງສຽງອອກບໍ່ໄດ້.</string>
+    <string name="conv_too_long">ຍາວເກີນໄປທີ່ຈະແປງ.</string>
+    <string name="conv_optional">ການແປງແມ່ນທາງເລືອກ: Stone ຍັງຫຼິ້ນໄຟລ໌ຂອງທ່ານຕາມທີ່ເປັນຢູ່.</string>
+    <string name="lite_import">ນຳມາຈາກ Stone Lite</string>
+    <string name="lite_import_hint">ໃນ Stone Lite ໃຫ້ບັນທຶກສຳເນົາ (ການຕັ້ງຄ່າ › ສຳຮອງຂໍ້ມູນ) ແລ້ວເລືອກໄຟລ໌ນັ້ນຢູ່ນີ້. ເພີ່ມສະເພາະສິ່ງທີ່ຍັງບໍ່ມີ; ບໍ່ລຶບຫຍັງໃນ Stone.</string>
+    <string name="lite_import_nothing">Stone ມີທຸກຢ່າງໃນສຳເນົານັ້ນແລ້ວ.</string>
+    <string name="lite_import_confirm">ລາຍການຫຼິ້ນ: %1$d\nລາຍການທີ່ມັກ: %2$d\nຈຳນວນການຫຼິ້ນ: %3$d\nໄຟລ໌ທີ່ເຊື່ອງໄວ້: %4$d\nເນື້ອເພງ: %5$d</string>
+    <string name="tags_undo">ຍົກເລີກການປ່ຽນແປງຫຼ້າສຸດ</string>
+    <string name="tags_undone">ຍົກເລີກການປ່ຽນແປງແລ້ວ</string>
+    <string name="tags_confirm_title">ປ່ຽນໄຟລ໌ບໍ?</string>
+    <string name="tags_confirm_message">ແທັກຖືກຂຽນໃນໄຟລ໌; ສຽງບໍ່ປ່ຽນ. ທ່ານສາມາດຍົກເລີກໄດ້ພາຍຫຼັງ.</string>
+    <string name="tags_needs_folder">ໃນ Android ລຸ້ນນີ້ ແກ້ໄຂໄດ້ສະເພາະເພງຈາກໂຟນເດີທີ່ເລືອກໃນການຕັ້ງຄ່າ.</string>
+    <string name="backup_save_failed_unknown">ບໍ່ສາມາດບັນທຶກສຳເນົາໄດ້ ແລະ ບໍ່ສາມາດອ່ານສິ່ງທີ່ໄຟລ໌ທີ່ເລືອກມີມາກ່ອນໄດ້: ເນື້ອຫາເກົ່າຂອງມັນອາດຈະສູນຫາຍ.</string>
 </resources>

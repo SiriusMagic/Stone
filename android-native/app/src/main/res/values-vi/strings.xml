@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Ngày</string>
     <string name="video_metadata_genre">Thể loại</string>
     <string name="video_metadata_frame">Dùng khung hình hiện tại</string>
-    <string name="video_metadata_internal_status">Thay đổi của video .mmpt5 được lưu trong Stone mà không ghi lại tệp.</string>
+    <string name="video_metadata_internal_status">Thay đổi của video MP4 / .mmpt5 được lưu trong Stone mà không ghi lại tệp.</string>
     <string name="video_metadata_saved_native">Đã ghi siêu dữ liệu vào tệp và lưu trong Stone.</string>
     <string name="video_metadata_saved_internal">Đã lưu siêu dữ liệu trong Stone; tệp gốc không thay đổi.</string>
     <string name="video_metadata_native_failed">Không thể sửa tệp. Thay đổi đã được lưu trong Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Không thể lưu hình ảnh</string>
     <string name="video_metadata_save_failed">Không thể lưu siêu dữ liệu</string>
     <string name="device_scan">Quét toàn bộ thiết bị</string>
-    <string name="device_scan_subtitle">Tìm các tệp .mmpt2 và .mmpt5 của bạn trong chỉ mục Android. Nếu không thấy, hãy chọn thư mục của chúng.</string>
+    <string name="device_scan_subtitle">Tìm các tệp MP3, FLAC, MP4, .mmpt2 và .mmpt5 của bạn trong chỉ mục Android. Nếu không thấy, hãy chọn thư mục của chúng.</string>
     <string name="device_scan_hint">Stone dùng chỉ mục phương tiện của Android: nhanh và không mở từng tệp. Các thư mục chọn thủ công vẫn tiếp tục hoạt động.</string>
     <string name="auto_rescan">Tự động quét</string>
     <string name="auto_rescan_subtitle">Cập nhật thư viện khi mở Stone (tối đa 15 phút một lần).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Cấp quyền truy cập</string>
     <string name="device_scan_open_settings">Mở cài đặt ứng dụng</string>
     <string name="tags_saved_in_file">Đã lưu thẻ vào tệp gốc.</string>
-    <string name="tags_format_unsupported">Chỉ có thể sửa thẻ của tệp .mmpt2. Hãy chuyển đổi tệp này trước.</string>
+    <string name="tags_format_unsupported">Chỉ có thể chỉnh sửa thẻ của tệp .mmpt2, MP3, M4A, FLAC và OGG.</string>
     <string name="audio_mode_sleepy">Ngủ</string>
     <string name="audio_mode_sleepy_info" formatted="false">Để nghe trên giường mà không làm phiền ai: âm lượng tối đa giữ ở 10 % và mức thấp nhất cũng nghe êm. Tiết kiệm pin.</string>
     <string name="audio_mode_sports">Thể thao</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Theo bài hát</string>
     <string name="lyrics_file_saved">Lời cũng được lưu trong tệp: khi chia sẻ, lời đi kèm bài hát.</string>
     <string name="lyrics_file_failed">Lời đã lưu trong Stone nhưng chưa lưu vào tệp: %1$s</string>
-    <string name="lyrics_file_unsupported">Lời đã lưu trong Stone. Chỉ tệp .mmpt2 mới lưu lời bên trong tệp.</string>
+    <string name="lyrics_file_unsupported">Lời đã lưu trong Stone. Chỉ tệp .mmpt2, MP3, M4A, FLAC, OGG mới lưu lời bên trong tệp.</string>
     <string name="settings_section_audio">Âm thanh</string>
     <string name="settings_section_notifications">Thông báo</string>
     <string name="personalization_title">Giao diện và cá nhân hóa</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Đã tắt</string>
     <string name="motor_folder">Thư mục đích</string>
     <string name="conv_menu">Bộ chuyển đổi</string>
-    <string name="conv_hint">Chuyển nhạc của bạn sang .mmpt2 và video sang .mmpt5, định dạng riêng của Stone: Stone chỉ phát các định dạng này. Chọn thư mục nguồn và thư mục đích; tệp gốc không bị đụng tới.</string>
-    <string name="conv_formats">Nhận MP3, M4A, AAC, FLAC, OGG và WAV (sang .mmpt2) cùng video MP4, MOV, M4V và 3GP (sang .mmpt5, bằng codec video riêng; mỗi video mất vài phút).</string>
+    <string name="conv_hint">Chuyển nhạc của bạn sang .mmpt2 và video sang .mmpt5, định dạng riêng của Stone. Chọn thư mục nguồn và thư mục đích; tệp gốc không bị đụng tới.</string>
+    <string name="conv_formats">Nhận MP3, M4A, AAC, FLAC, OGG, Opus và WAV (sang .mmpt2) cùng video MP4, MKV, WebM, MOV, M4V và 3GP (sang .mmpt5, bằng codec video riêng; mỗi video mất vài phút).</string>
     <string name="conv_source">Thư mục nguồn</string>
     <string name="conv_destination">Thư mục đích</string>
     <string name="conv_no_folder">Chưa chọn</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Không lưu được bản sao lưu; tệp đã chọn vẫn giữ nội dung cũ.</string>
     <string name="backup_save_failed_lost">Không lưu được bản sao lưu và cũng không trả lại được nội dung cũ của tệp đã chọn.</string>
     <string name="backup_target_too_large">Tệp đó quá lớn để thay thế; hãy chọn tệp khác hoặc tạo tệp mới.</string>
+    <string name="play_error_open">Không mở được “%1$s”. %2$s</string>
+    <string name="play_error_codec">Điện thoại này không có bộ giải mã cho %1$s.</string>
+    <string name="play_error_damaged">Tệp bị hỏng hoặc không phải âm thanh hay video.</string>
+    <string name="play_error_missing">Tệp không còn nữa hoặc Stone chưa có quyền.</string>
+    <string name="play_error_output">Không mở được đầu ra âm thanh.</string>
+    <string name="conv_too_long">Quá dài để chuyển đổi.</string>
+    <string name="conv_optional">Chuyển đổi là tùy chọn: Stone cũng phát các tệp của bạn nguyên trạng.</string>
+    <string name="lite_import">Mang sang từ Stone Lite</string>
+    <string name="lite_import_hint">Trong Stone Lite, hãy lưu một bản sao (Cài đặt › Sao lưu) rồi chọn tệp đó tại đây. Chỉ thêm những gì còn thiếu; không xóa gì trong Stone.</string>
+    <string name="lite_import_nothing">Stone đã có mọi thứ trong bản sao đó.</string>
+    <string name="lite_import_confirm">Danh sách phát: %1$d\nYêu thích: %2$d\nLượt phát: %3$d\nTệp đã ẩn: %4$d\nLời bài hát: %5$d</string>
+    <string name="tags_undo">Hoàn tác thay đổi gần nhất</string>
+    <string name="tags_undone">Đã hoàn tác thay đổi</string>
+    <string name="tags_confirm_title">Thay đổi tệp?</string>
+    <string name="tags_confirm_message">Thẻ được ghi bên trong tệp; âm thanh không đổi. Bạn có thể hoàn tác sau.</string>
+    <string name="tags_needs_folder">Trên phiên bản Android này, chỉ có thể chỉnh sửa bài hát từ thư mục đã chọn trong Cài đặt.</string>
+    <string name="backup_save_failed_unknown">Không lưu được bản sao, và trước đó không đọc được nội dung của tệp đã chọn: nội dung cũ của tệp có thể đã mất.</string>
 </resources>

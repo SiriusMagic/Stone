@@ -7,6 +7,7 @@ import android.net.Uri
 import androidx.core.net.toUri
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
+import com.zirakusa.stone.nativeapp.data.library.scan.MediaInfo
 import com.zirakusa.stone.nativeapp.data.persistence.StoneDatabase
 import org.json.JSONObject
 import java.io.File
@@ -14,7 +15,7 @@ import java.io.FileOutputStream
 import java.security.MessageDigest
 import java.util.Locale
 
-/** Contenedor de un video de la biblioteca: Stone solo reproduce `.mmpt5`. */
+/** Contenedor de un video de la biblioteca: el propio (`.mmpt5`) u otro que decodifica Android. */
 enum class VideoContainer(val extension: String) {
     MMPT5("mmpt5"), OTHER("");
 
@@ -168,7 +169,7 @@ class VideoArtworkStore(context: Context) {
 }
 
 /**
- * Ficha de un video para el editor: lo que trae el `.mmpt5` (leído por el motor) y, encima, lo que la persona
+ * Ficha de un video para el editor: lo que trae el archivo y, encima, lo que la persona
  * cambió, guardado en la base de datos de Stone. El archivo no se reescribe.
  */
 class VideoMetadataEditor(private val context: Context) {
@@ -198,7 +199,7 @@ class VideoMetadataEditor(private val context: Context) {
     }
 
     fun save(value: String, draft: VideoMetadataDraft): VideoMetadataSaveResult {
-        // La ficha del `.mmpt5` aún no se reescribe: los cambios se guardan en Stone (sin tocar el archivo).
+        // La ficha de un video no se reescribe: los cambios se guardan en Stone (sin tocar el archivo).
         store.save(value, draft, nativeFileWritten = false)
         return VideoMetadataSaveResult(false, nativeFailureMessage = null)
     }
@@ -219,8 +220,11 @@ class VideoMetadataEditor(private val context: Context) {
         val keywords: String = "",
     )
 
-    /** Lo que el `.mmpt5` guarda en su ficha (HEAD y TAGS), leído por el motor. */
+    /** Lo que el archivo guarda en su ficha: la de un `.mmpt5` la lee el motor; la de los demás, Android. */
     private fun readNative(value: String): NativeFields {
+        if (MediaFileIo.extension(context, value) != "mmpt5") return MediaInfo(context).info(value.toUri())?.let {
+            NativeFields(read = true, title = it.title, author = it.artist, album = it.album, genre = it.genre, date = it.year)
+        } ?: NativeFields()
         val info = Mmpt2Songs(context).info(value.toUri()) ?: return NativeFields()
         return NativeFields(read = true, title = info.title, author = info.artist, album = info.album,
             genre = info.genre, date = info.date.ifBlank { if (info.year > 0) info.year.toString() else "" },

@@ -29,8 +29,10 @@ import androidx.compose.ui.unit.sp
 import androidx.core.graphics.scale
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.automation.actions.MetadataEdits
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTagEditor
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTags
+import com.zirakusa.stone.nativeapp.data.library.tags.EditBackup
 import com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo
 import com.zirakusa.stone.nativeapp.ui.components.StoneArtwork
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
@@ -40,7 +42,8 @@ import kotlinx.coroutines.withContext
 import java.io.ByteArrayOutputStream
 
 /**
- * "Editar etiquetas": name, artist, album, genre and cover written into the original file.
+ * "Editar etiquetas": name, artist, album, genre and cover written into the original file, with «Deshacer el último
+ * cambio». An MP3, M4A, FLAC or OGG of a folder is only changed after «¿Cambiar el archivo?»; Android asks for the rest.
  * Tapping the cover (or "Cambiar") loads your own image. A suggestion parsed from the file
  * name can fill name and artist in one tap.
  */
@@ -49,7 +52,9 @@ import java.io.ByteArrayOutputStream
     val stoneResources = androidx.compose.ui.platform.LocalResources.current
     val scope = rememberCoroutineScope()
     val editor = remember { AudioTagEditor(context.applicationContext) }
-    val writeGate = rememberMediaWriteGate()
+    val edits = remember { MetadataEdits(context.applicationContext) }
+    val writeGate = rememberMediaWriteGate(confirmForeign = true)
+    var undoable by remember(song.id) { mutableStateOf<EditBackup?>(null) }
     var tags by remember(song.id) { mutableStateOf(AudioTags(song.title, song.artist, song.album)) }
     var original by remember(song.id) { mutableStateOf(tags) }
     var preview by remember(song.id) { mutableStateOf<Bitmap?>(null) }
@@ -62,6 +67,7 @@ import java.io.ByteArrayOutputStream
     LaunchedEffect(song.id) {
         withContext(Dispatchers.IO) {
             path = MediaFileIo.displayPath(context, song.uri)
+            undoable = edits.lastEdit(song)
             runCatching { editor.read(song.uri) }.getOrNull()
         }?.let { tags = it; original = it }
         busy = false
@@ -73,20 +79,20 @@ import java.io.ByteArrayOutputStream
             else { tags = tags.copy(cover = cover, removeCover = false); preview = previewBitmap(cover) }
         }
     }
-    fun save() = writeGate(song.uri) {
+    fun change(done: Int, write: () -> Unit) = writeGate(song.uri) {
         scope.launch {
             busy = true
-            error = withContext(Dispatchers.IO) { runCatching { editor.write(song.uri, tags) }.exceptionOrNull()
-                ?.let { com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo.describe(stoneResources, it) } }
+            error = withContext(Dispatchers.IO) { runCatching(write).exceptionOrNull()
+                ?.let { MediaFileIo.describe(stoneResources, it) } }
             busy = false
             if (error == null) {
-                android.widget.Toast.makeText(context, R.string.tags_saved_in_file, android.widget.Toast.LENGTH_SHORT).show()
+                android.widget.Toast.makeText(context, done, android.widget.Toast.LENGTH_SHORT).show()
                 saved()
             }
         }
     }
     TagEditorScreen(R.string.tags_edit_title, canSave = supported && tags != original, busy = busy,
-        onBack = close, onSave = ::save) {
+        onBack = close, onSave = { change(R.string.tags_saved_in_file) { edits.saveFromScreen(song, tags) } }) {
         val suggestion = remember(path) { suggestionFromFileName(path) }
         if (!suggestionDismissed && suggestion != null &&
             (suggestion.first != tags.title || suggestion.second != tags.artist)) {
@@ -139,6 +145,10 @@ import java.io.ByteArrayOutputStream
             OutlinedButton(onClick = { tags = tags.copy(cover = null, removeCover = true); preview = null }, enabled = supported) {
                 Icon(Icons.Default.HideImage, stringResource(R.string.video_metadata_remove_cover))
             }
+        }
+        undoable?.let { backup ->
+            OutlinedButton(onClick = { change(R.string.tags_undone) { edits.undoFromScreen(backup) } }, enabled = !busy,
+                modifier = Modifier.padding(top = 12.dp)) { Text(stringResource(R.string.tags_undo)) }
         }
         InfoRow(R.string.tags_path, path)
     }

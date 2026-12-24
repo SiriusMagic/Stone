@@ -252,7 +252,7 @@
     <string name="video_metadata_date">תאריך</string>
     <string name="video_metadata_genre">ז׳אנר</string>
     <string name="video_metadata_frame">שימוש בפריים הנוכחי</string>
-    <string name="video_metadata_internal_status">שינויים בסרטוני .mmpt5 נשמרים ב-Stone בלי לדרוס את הקובץ.</string>
+    <string name="video_metadata_internal_status">שינויים בסרטוני MP4 / .mmpt5 נשמרים ב-Stone בלי לדרוס את הקובץ.</string>
     <string name="video_metadata_saved_native">המטא-נתונים נכתבו לקובץ ונשמרו ב-Stone.</string>
     <string name="video_metadata_saved_internal">המטא-נתונים נשמרו ב-Stone; הקובץ המקורי לא שונה.</string>
     <string name="video_metadata_native_failed">לא ניתן היה לשנות את הקובץ. השינויים נשמרו ב-Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">לא ניתן היה לשמור את התמונה</string>
     <string name="video_metadata_save_failed">לא ניתן היה לשמור את המטא-נתונים</string>
     <string name="device_scan">סריקת כל המכשיר</string>
-    <string name="device_scan_subtitle">מחפש את קובצי ה-.mmpt2 וה-.mmpt5 שלכם באינדקס של Android. אם הם לא שם, בחרו את התיקייה שלהם.</string>
+    <string name="device_scan_subtitle">מחפש את קובצי ה-MP3, FLAC, MP4, .mmpt2 וה-.mmpt5 שלכם באינדקס של Android. אם הם לא שם, בחרו את התיקייה שלהם.</string>
     <string name="device_scan_hint">Stone משתמש באינדקס המדיה של Android: מהיר ובלי לפתוח כל קובץ. תיקיות שבחרתם ידנית ממשיכות לעבוד.</string>
     <string name="auto_rescan">סריקה אוטומטית</string>
     <string name="auto_rescan_subtitle">מעדכן את הספרייה כשפותחים את Stone (לכל היותר כל 15 דקות).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">מתן גישה</string>
     <string name="device_scan_open_settings">פתיחת הגדרות האפליקציה</string>
     <string name="tags_saved_in_file">התגים נשמרו בקובץ המקורי.</string>
-    <string name="tags_format_unsupported">אפשר לערוך תגים רק בקובצי .mmpt2. קודם המירו את הקובץ הזה.</string>
+    <string name="tags_format_unsupported">אפשר לערוך רק תגיות של קובצי .mmpt2, MP3,‏ M4A,‏ FLAC ו-OGG.</string>
     <string name="audio_mode_sleepy">שינה</string>
     <string name="audio_mode_sleepy_info" formatted="false">להאזנה במיטה בלי להפריע לאף אחד: עוצמת הקול המרבית נשארת על 10% והרמות הנמוכות ביותר נשמעות רכות. חוסך סוללה.</string>
     <string name="audio_mode_sports">ספורט</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">מעקב אחר השיר</string>
     <string name="lyrics_file_saved">המילים נשמרו גם בתוך הקובץ: הן עוברות עם השיר כשאתם שולחים אותו.</string>
     <string name="lyrics_file_failed">המילים נשמרו ב-Stone, אבל לא בקובץ: %1$s</string>
-    <string name="lyrics_file_unsupported">המילים נשמרו ב-Stone. רק קובצי .mmpt2 יכולים לשמור מילים בתוך הקובץ.</string>
+    <string name="lyrics_file_unsupported">המילים נשמרו ב-Stone. רק קובצי .mmpt2, MP3, M4A, FLAC, OGG יכולים לשמור מילים בתוך הקובץ.</string>
     <string name="settings_section_audio">שמע</string>
     <string name="settings_section_notifications">התראות</string>
     <string name="personalization_title">ערכת נושא והתאמה אישית</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">מושבת</string>
     <string name="motor_folder">תיקיית יעד</string>
     <string name="conv_menu">ממיר</string>
-    <string name="conv_hint">המירו מוזיקה ל-.mmpt2 ווידאו ל-.mmpt5, הפורמטים של Stone עצמו: רק אותם הוא משמיע. בחרו תיקיית מקור ותיקיית יעד; הקבצים המקוריים לא משתנים.</string>
-    <string name="conv_formats">מקבל MP3, M4A, AAC, FLAC, OGG ו-WAV (ל-.mmpt2) ווידאו MP4, MOV, M4V ו-3GP (ל-.mmpt5, עם קודק וידאו של Stone; כל סרטון לוקח כמה דקות).</string>
+    <string name="conv_hint">המירו מוזיקה ל-.mmpt2 ווידאו ל-.mmpt5, הפורמטים של Stone עצמו. בחרו תיקיית מקור ותיקיית יעד; הקבצים המקוריים לא משתנים.</string>
+    <string name="conv_formats">מקבל MP3, M4A, AAC, FLAC, OGG, Opus ו-WAV (ל-.mmpt2) ווידאו MP4, MKV, WebM, MOV, M4V ו-3GP (ל-.mmpt5, עם קודק וידאו של Stone; כל סרטון לוקח כמה דקות).</string>
     <string name="conv_source">תיקיית מקור</string>
     <string name="conv_destination">תיקיית יעד</string>
     <string name="conv_no_folder">לא נבחרה</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">לא ניתן היה לשמור את הגיבוי; הקובץ שנבחר שומר על תוכנו.</string>
     <string name="backup_save_failed_lost">לא ניתן היה לשמור את הגיבוי וגם לא להחזיר את התוכן הקודם של הקובץ שנבחר.</string>
     <string name="backup_target_too_large">הקובץ גדול מדי להחלפה; בחרו קובץ אחר או צרו חדש.</string>
+    <string name="play_error_open">לא ניתן לפתוח את “%1$s”. %2$s</string>
+    <string name="play_error_codec">בטלפון הזה אין מפענח עבור %1$s.</string>
+    <string name="play_error_damaged">הקובץ פגום או שאינו שמע או וידאו.</string>
+    <string name="play_error_missing">הקובץ כבר לא קיים או של-Stone אין הרשאה.</string>
+    <string name="play_error_output">לא ניתן לפתוח את פלט השמע.</string>
+    <string name="conv_too_long">ארוך מדי להמרה.</string>
+    <string name="conv_optional">ההמרה אופציונלית: Stone מנגן גם את הקבצים שלכם כמו שהם.</string>
+    <string name="lite_import">ייבוא מ-Stone Lite</string>
+    <string name="lite_import_hint">ב-Stone Lite שמרו גיבוי (הגדרות › גיבוי) ובחרו כאן את הקובץ. רק מה שחסר נוסף; שום דבר לא נמחק מ-Stone.</string>
+    <string name="lite_import_nothing">ב-Stone כבר יש הכול מהגיבוי הזה.</string>
+    <string name="lite_import_confirm">פלייליסטים: %1$d\nמועדפים: %2$d\nהשמעות: %3$d\nקבצים מוסתרים: %4$d\nמילים: %5$d</string>
+    <string name="tags_undo">ביטול השינוי האחרון</string>
+    <string name="tags_undone">השינוי בוטל</string>
+    <string name="tags_confirm_title">לשנות את הקובץ?</string>
+    <string name="tags_confirm_message">התגיות נכתבות בתוך הקובץ; השמע לא משתנה. אפשר לבטל אחר כך.</string>
+    <string name="tags_needs_folder">בגרסת Android זו אפשר לערוך רק שירים מתיקייה שנבחרה בהגדרות.</string>
+    <string name="backup_save_failed_unknown">לא ניתן היה לשמור את העותק, ולפני כן לא ניתן היה לקרוא את מה שהיה בקובץ שנבחר: ייתכן שהתוכן הקודם שלו אבד.</string>
 </resources>

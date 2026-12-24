@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Dátum</string>
     <string name="video_metadata_genre">Žáner</string>
     <string name="video_metadata_frame">Použiť aktuálnu snímku</string>
-    <string name="video_metadata_internal_status">Zmeny videí .mmpt5 sa ukladajú v Stone bez prepísania súboru.</string>
+    <string name="video_metadata_internal_status">Zmeny videí MP4 / .mmpt5 sa ukladajú v Stone bez prepísania súboru.</string>
     <string name="video_metadata_saved_native">Metadáta zapísané do súboru a uložené v Stone.</string>
     <string name="video_metadata_saved_internal">Metadáta uložené v Stone; pôvodný súbor sa nezmenil.</string>
     <string name="video_metadata_native_failed">Súbor sa nepodarilo zmeniť. Zmeny sú uložené v Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Obrázok sa nepodarilo uložiť</string>
     <string name="video_metadata_save_failed">Metadáta sa nepodarilo uložiť</string>
     <string name="device_scan">Prehľadať celé zariadenie</string>
-    <string name="device_scan_subtitle">Hľadá vaše súbory .mmpt2 a .mmpt5 v indexe Androidu. Ak tam nie sú, vyberte ich priečinok.</string>
+    <string name="device_scan_subtitle">Hľadá vaše súbory MP3, FLAC, MP4, .mmpt2 a .mmpt5 v indexe Androidu. Ak tam nie sú, vyberte ich priečinok.</string>
     <string name="device_scan_hint">Stone používa index médií Androidu: je rýchly a neotvára každý súbor. Ručne vybrané priečinky fungujú ďalej.</string>
     <string name="auto_rescan">Prehľadávať automaticky</string>
     <string name="auto_rescan_subtitle">Aktualizuje knižnicu pri otvorení Stone (najviac raz za 15 minút).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Udeliť prístup</string>
     <string name="device_scan_open_settings">Otvoriť nastavenia aplikácie</string>
     <string name="tags_saved_in_file">Značky uložené v pôvodnom súbore.</string>
-    <string name="tags_format_unsupported">Značky možno upravovať len v súboroch .mmpt2. Najprv tento súbor skonvertujte.</string>
+    <string name="tags_format_unsupported">Upravovať sa dajú len značky súborov .mmpt2, MP3, M4A, FLAC a OGG.</string>
     <string name="audio_mode_sleepy">Spánok</string>
     <string name="audio_mode_sleepy_info" formatted="false">Na počúvanie v posteli bez rušenia ostatných: maximálna hlasitosť zostáva na 10 % a najnižšie úrovne znejú jemne. Šetrí batériu.</string>
     <string name="audio_mode_sports">Šport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Sledovať skladbu</string>
     <string name="lyrics_file_saved">Text uložený aj v súbore: putuje so skladbou, keď ju pošlete.</string>
     <string name="lyrics_file_failed">Text uložený v Stone, ale nie v súbore: %1$s</string>
-    <string name="lyrics_file_unsupported">Text uložený v Stone. Text vo vnútri súboru môžu uchovávať len súbory .mmpt2.</string>
+    <string name="lyrics_file_unsupported">Text uložený v Stone. Text vo vnútri súboru môžu uchovávať len súbory .mmpt2, MP3, M4A, FLAC, OGG.</string>
     <string name="settings_section_audio">Zvuk</string>
     <string name="settings_section_notifications">Oznámenia</string>
     <string name="personalization_title">Motív a prispôsobenie</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Vypnuté</string>
     <string name="motor_folder">Cieľový priečinok</string>
     <string name="conv_menu">Konvertor</string>
-    <string name="conv_hint">Konvertujte hudbu do .mmpt2 a video do .mmpt5, vlastných formátov Stone: prehráva len ich. Vyberte zdrojový a cieľový priečinok; originály zostanú nezmenené.</string>
-    <string name="conv_formats">Prijíma MP3, M4A, AAC, FLAC, OGG a WAV (do .mmpt2) a video MP4, MOV, M4V a 3GP (do .mmpt5, s vlastným video kodekom; každé video trvá pár minút).</string>
+    <string name="conv_hint">Konvertujte hudbu do .mmpt2 a video do .mmpt5, vlastných formátov Stone. Vyberte zdrojový a cieľový priečinok; originály zostanú nezmenené.</string>
+    <string name="conv_formats">Prijíma MP3, M4A, AAC, FLAC, OGG, Opus a WAV (do .mmpt2) a video MP4, MKV, WebM, MOV, M4V a 3GP (do .mmpt5, s vlastným video kodekom; každé video trvá pár minút).</string>
     <string name="conv_source">Zdrojový priečinok</string>
     <string name="conv_destination">Cieľový priečinok</string>
     <string name="conv_no_folder">Nevybrané</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Zálohu sa nepodarilo uložiť; vybraný súbor si ponechal pôvodný obsah.</string>
     <string name="backup_save_failed_lost">Zálohu sa nepodarilo uložiť a pôvodný obsah vybraného súboru sa nepodarilo vrátiť.</string>
     <string name="backup_target_too_large">Tento súbor je príliš veľký na nahradenie; vyberte iný alebo vytvorte nový.</string>
+    <string name="play_error_open">„%1$s“ sa nepodarilo otvoriť. %2$s</string>
+    <string name="play_error_codec">Tento telefón nemá dekodér pre %1$s.</string>
+    <string name="play_error_damaged">Súbor je poškodený alebo nie je zvuk ani video.</string>
+    <string name="play_error_missing">Súbor už neexistuje alebo Stone nemá povolenie.</string>
+    <string name="play_error_output">Zvukový výstup sa nepodarilo otvoriť.</string>
+    <string name="conv_too_long">Je príliš dlhá na konverziu.</string>
+    <string name="conv_optional">Konverzia je voliteľná: Stone prehráva aj vaše súbory také, aké sú.</string>
+    <string name="lite_import">Preniesť zo Stone Lite</string>
+    <string name="lite_import_hint">V Stone Lite uložte zálohu (Nastavenia › Záloha) a tu vyberte ten súbor. Pridá sa len to, čo chýba; zo Stone sa nič nevymaže.</string>
+    <string name="lite_import_nothing">Stone už má z tejto zálohy všetko.</string>
+    <string name="lite_import_confirm">Playlisty: %1$d\nObľúbené: %2$d\nPrehrania: %3$d\nSkryté súbory: %4$d\nTexty: %5$d</string>
+    <string name="tags_undo">Vrátiť poslednú zmenu</string>
+    <string name="tags_undone">Zmena vrátená</string>
+    <string name="tags_confirm_title">Zmeniť súbor?</string>
+    <string name="tags_confirm_message">Značky sa zapíšu do súboru; zvuk sa nemení. Neskôr to môžete vrátiť.</string>
+    <string name="tags_needs_folder">V tejto verzii Androidu sa dajú upravovať len skladby z priečinka vybraného v Nastaveniach.</string>
+    <string name="backup_save_failed_unknown">Kópiu sa nepodarilo uložiť a obsah vybraného súboru sa predtým nepodarilo prečítať: jeho predchádzajúci obsah sa mohol stratiť.</string>
 </resources>

@@ -11,6 +11,7 @@ use std::sync::atomic::{AtomicBool, AtomicI64, AtomicU32, Ordering};
 use std::sync::{Arc, Condvar, Mutex};
 
 use crate::dsp::Effects;
+use crate::sonido::{encaja, Adaptado};
 use crate::stretch::Stretch;
 
 /// Segundos de sonido que se mantienen decodificados por delante.
@@ -81,6 +82,17 @@ struct Decoders {
     next: Option<(i64, Box<dyn Pcm>)>,
     /// La siguiente ya empezó a entrar en el colchón detrás de la actual.
     next_started: bool,
+}
+
+impl Decoders {
+    /// Si la siguiente ya es la que suena (`playing`), pasa a ser la actual: deja sitio para preparar otra y los
+    /// saltos actúan sobre ella.
+    fn rotate(&mut self, playing: Option<i64>) {
+        if self.next_started && playing.is_some() && self.next.as_ref().map(|n| n.0) == playing {
+            self.current = self.next.take();
+            self.next_started = false;
+        }
+    }
 }
 
 pub struct Engine {
@@ -269,9 +281,16 @@ impl Engine {
         (rate, channels)
     }
 
-    /// La que sonará después de la actual. Si comparte formato, entra sin silencio entre ambas.
+    /// Canción que suena ahora.
+    fn front(&self) -> Option<i64> {
+        self.inner.lock().unwrap().segments.front().map(|s| s.id)
+    }
+
+    /// La que sonará después de la actual. Si comparte formato (o se puede adaptar sin perder calidad apreciable,
+    /// [`encaja`]), entra sin silencio entre ambas.
     pub fn set_next(&self, id: i64, pcm: Box<dyn Pcm>) {
         let mut d = self.decoders.lock().unwrap();
+        d.rotate(self.front());
         if d.next_started {
             return; // ya está sonando detrás; cambiarla ahora cortaría el sonido
         }
@@ -282,6 +301,7 @@ impl Engine {
 
     pub fn clear_next(&self) {
         let mut d = self.decoders.lock().unwrap();
+        d.rotate(self.front());
         if !d.next_started {
             d.next = None;
         }
@@ -324,6 +344,7 @@ impl Engine {
     /// Salta dentro de la canción actual.
     pub fn seek(&self, ms: u64) {
         let mut d = self.decoders.lock().unwrap();
+        d.rotate(self.front());
         let Some((id, pcm)) = d.current.as_mut() else { return };
         let id = *id;
         let at = pcm.seek(ms);
@@ -390,10 +411,11 @@ impl Engine {
     /// La llama el hilo de decodificación (y las pruebas).
     pub fn pump(&self) -> bool {
         let mut d = self.decoders.lock().unwrap();
-        let (rate, channels, queued) = {
+        let (rate, channels, queued, front) = {
             let i = self.inner.lock().unwrap();
-            (i.rate, i.channels, i.buf.len())
+            (i.rate, i.channels, i.buf.len(), i.segments.front().map(|s| s.id))
         };
+        d.rotate(front);
         if queued >= rate as usize * channels as usize * AHEAD_SECONDS {
             return false;
         }
@@ -426,8 +448,14 @@ impl Engine {
                     // La siguiente también terminó: la cola sigue desde Kotlin.
                     return false;
                 }
-                // Empieza a entrar la siguiente, sin silencio, si comparte formato.
-                let fits = d.next.as_ref().is_some_and(|(_, n)| n.sample_rate() == rate && n.channels() == channels);
+                // Empieza a entrar la siguiente, sin silencio, si comparte formato o se puede adaptar.
+                let fits = d.next.as_ref().is_some_and(|(_, n)| encaja((rate, channels), (n.sample_rate(), n.channels())));
+                if fits {
+                    d.next = d.next.take().map(|(id, n)| {
+                        let same = n.sample_rate() == rate && n.channels() == channels;
+                        (id, if same { n } else { Box::new(Adaptado::new(n, (rate, channels))) as Box<dyn Pcm> })
+                    });
+                }
                 if fits {
                     let (next_id, duration_ms) = d.next.as_ref().map(|(id, n)| (*id, n.duration_ms())).unwrap();
                     d.next_started = true;
@@ -602,6 +630,48 @@ mod tests {
         assert!(s.ended && !s.playing);
     }
 
+    /// Antes, tras el primer cambio solo, la tercera canción se rechazaba y un salto volvía a la primera.
+    #[test]
+    fn a_long_queue_never_stops_being_gapless_and_seeks_the_right_song() {
+        let e = Engine::new();
+        e.load(1, fake(1000, 1), 0);
+        e.set_next(2, fake(3000, 2));
+        e.play();
+        fill(&e);
+        play_frames(&e, 1200);
+        assert_eq!(e.snapshot().track, 2);
+        e.set_next(3, fake(1000, 3));
+        e.seek(2500);
+        assert_eq!((e.snapshot().track, e.snapshot().position_ms), (2, 2500), "el salto es en la que suena");
+        e.set_next(3, fake(1000, 3));
+        fill(&e);
+        let out = play_frames(&e, 700);
+        assert_eq!((out[2 * 499], out[2 * 500]), (2, 3), "la tercera también entra sin silencio");
+        e.set_next(4, fake(1000, 4));
+        fill(&e);
+        let out = play_frames(&e, 1000);
+        assert_eq!((out[2 * 799], out[2 * 800]), (3, 4));
+        assert_eq!((e.snapshot().track, e.snapshot().advanced), (4, 3));
+    }
+
+    #[test]
+    fn a_song_with_another_rate_joins_without_a_gap() {
+        let e = Engine::new();
+        let song = |rate, ch, value| Box::new(Fake { rate, ch, total: rate as usize, pos: 0, value });
+        e.load(1, song(48_000, 2, 1000), 0);
+        e.set_next(2, song(22_050, 1, 2000));
+        e.play();
+        let mut sound = Vec::new();
+        for _ in 0..210 {
+            fill(&e);
+            sound.extend(play_frames(&e, 480));
+        }
+        let s = e.snapshot();
+        assert_eq!((s.track, s.advanced, s.ended, s.sample_rate), (2, 1, true, 48_000));
+        assert!((900..2100).contains(&sound[2 * 48_000 - 40]) && sound[2 * 48_100] == 2000, "sin silencio en la unión");
+        assert!((s.position_ms as i64 - 1000).abs() <= 1, "{}", s.position_ms);
+    }
+
     #[test]
     fn different_format_waits_for_kotlin() {
         let e = Engine::new();
@@ -668,7 +738,7 @@ mod tests {
         let (rate, frames) = (8000u32, 8000usize);
         let samples: Vec<i32> = (0..frames * 2).map(|i| ((i as i32 * 37) % 20_000) - 10_000).collect();
         let pcm = mmpt_core::gosbi::Pcm { sample_rate: rate, channels: 2, bits: 16, samples: samples.clone() };
-        let bytes = convertidor::mmpt::write_mmpt2(&pcm, &convertidor::mmpt::Ficha::default()).unwrap();
+        let bytes = crate::escritor::write_mmpt2(&pcm, &crate::escritor::Ficha::default()).unwrap();
         let reader = crate::mmpt2::Mmpt2Reader::open(std::io::Cursor::new(bytes)).unwrap();
         let e = Engine::new();
         assert_eq!(e.load(1, Box::new(reader), 0), (8000, 2));

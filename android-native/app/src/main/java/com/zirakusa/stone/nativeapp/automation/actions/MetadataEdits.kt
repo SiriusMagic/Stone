@@ -4,7 +4,6 @@ import android.content.Context
 import androidx.core.net.toUri
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTagEditor
-import com.zirakusa.stone.nativeapp.data.library.lyrics.EmbeddedLyricsReader
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTags
 import com.zirakusa.stone.nativeapp.data.library.artwork.CoverDownloader
 import com.zirakusa.stone.nativeapp.data.library.tags.EditBackup
@@ -13,18 +12,17 @@ import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsOverrides
 import com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo
 import com.zirakusa.stone.nativeapp.data.library.tags.SafeFileReplace
 import com.zirakusa.stone.nativeapp.data.library.tags.VideoMetadataEditor
-import com.zirakusa.stone.nativeapp.motor.MotorNative
 import org.json.JSONObject
 import java.io.File
 import java.util.UUID
 
 /**
- * Tag, lyrics and cover edits made by agents. Every edit stores what it replaced in the
+ * Tag, lyrics and cover edits made by agents and from the screen. Every edit stores what it replaced in the
  * [EditJournal] first, so metadata_undo can put it back. Runs on a background thread.
  */
 internal class MetadataEdits(private val context: Context) {
     val journal = EditJournal(context)
-    /** The person's `.mmpt2` files (a test puts a fake here to make saves fail). */
+    /** The person's song files (a test puts a fake here to make saves fail). */
     private val files: TagFiles = tagFiles(context)
     private val lyrics = LyricsOverrides(context)
 
@@ -106,13 +104,38 @@ internal class MetadataEdits(private val context: Context) {
         }
     }
 
+    /** «Guardar» in the tag editor: writes [tags] into the file and keeps what they replaced, so it can be undone. */
+    fun saveFromScreen(song: Song, tags: AudioTags) {
+        val before = current(song)
+        val coverChanged = tags.cover != null || tags.removeCover
+        val previousCover = if (coverChanged) files.cover(song.uri) else null
+        files.write(song.uri, tags)
+        val id = UUID.randomUUID().toString().take(12)
+        journal.add(EditBackup(id, System.currentTimeMillis(), id, song.id, song.uri, song.title, "audio", before,
+            coverChanged, previousCover?.let { journal.saveCover(id, it) }))
+    }
+
+    /** Lyrics saved in the lyrics sheet, also inside the file. [previous]: what Stone had for the song before. */
+    fun saveLyricsFromScreen(song: Song, text: String, previous: String?) {
+        val before = JSONObject().put("fileLyrics", files.lyrics(song.uri)).apply { previous?.let { put("lyrics", it) } }
+        files.write(song.uri, AudioTags(lyrics = text.trim(), lyricsOnly = true))
+        val id = UUID.randomUUID().toString().take(12)
+        journal.add(EditBackup(id, System.currentTimeMillis(), id, song.id, song.uri, song.title, "lyrics", before))
+    }
+
+    /** The newest edit inside [song]'s file that «Deshacer el último cambio» can revert, or null. */
+    fun lastEdit(song: Song): EditBackup? = journal.list().firstOrNull { it.uri == song.uri && it.kind != "video" }
+
+    /** «Deshacer el último cambio»: puts back what [backup] replaced and forgets it. */
+    fun undoFromScreen(backup: EditBackup) { undo(backup); journal.remove(setOf(backup.id)) }
+
     fun lyricsOf(song: Song): String = lyrics.get(song.id)
         ?: song.lyrics.ifEmpty { song.syncedLyrics.map { it.text } }.joinToString("\n")
 
     /**
-     * Saves lyrics in Stone and, when the file allows it (a writable `.mmpt2`), also inside the file
+     * Saves lyrics in Stone and, when the file allows it (a writable .mmpt2, MP3, M4A, FLAC or OGG), also inside the file
      * so they travel with it. Returns the backup id and whether the file got them (false only when the file cannot hold
-     * them: not a `.mmpt2`, or Android has not allowed writing it). The file goes first: if writing it fails in any
+     * them: another format, or Android has not allowed writing it). The file goes first: if writing it fails in any
      * way, nothing changes in Stone either, the journal gets nothing and the tool answers with the error.
      */
     fun setLyrics(song: Song, text: String, batch: String): Pair<String, Boolean> {
@@ -174,7 +197,7 @@ internal class MetadataEdits(private val context: Context) {
     /** Code and message when an audio file cannot be written, else null. */
     private fun writeProblem(song: Song): Pair<String, String>? = when {
         song.isVideo -> null
-        !files.supports(song.uri) -> "UNSUPPORTED_FORMAT" to "'${song.title}' cannot be tagged: Stone edits only .mmpt2 files."
+        !files.supports(song.uri) -> "UNSUPPORTED_FORMAT" to "'${song.title}' cannot be tagged: Stone edits .mmpt2, MP3, M4A, FLAC and OGG files."
         MediaFileIo.needsWriteConsent(context, song.uri) -> "ANDROID_CONSENT" to "Android has not allowed Stone to write '${song.title}' yet."
         else -> null
     }
@@ -182,7 +205,7 @@ internal class MetadataEdits(private val context: Context) {
 
     private fun List<Song>.ids() = map { it.id }.toSet()
 
-    /** Reads and writes the tags inside a person's `.mmpt2`; writes go through [SafeFileReplace]. */
+    /** Reads and writes the tags inside a person's song file; writes go through [SafeFileReplace]. */
     interface TagFiles {
         fun supports(uri: String): Boolean
         fun read(uri: String): AudioTags
@@ -196,10 +219,8 @@ internal class MetadataEdits(private val context: Context) {
         override fun supports(uri: String) = editor.supports(uri)
         override fun read(uri: String) = editor.read(uri)
         override fun write(uri: String, tags: AudioTags) = editor.write(uri, tags)
-        override fun lyrics(uri: String) = EmbeddedLyricsReader(context).read(uri.toUri())
-        override fun cover(uri: String): ByteArray? = runCatching {
-            context.contentResolver.openFileDescriptor(uri.toUri(), "r")?.detachFd()?.let(MotorNative::mmpt2Cover)
-        }.getOrNull()
+        override fun lyrics(uri: String) = editor.lyrics(uri)
+        override fun cover(uri: String): ByteArray? = runCatching { editor.cover(uri) }.getOrNull()
     }
 
     companion object {

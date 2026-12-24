@@ -1,6 +1,6 @@
 //! Vídeo del motor: `.mmpt5` con el códec propio GSBV. Rust lee y decodifica cada cuadro ([`crate::mmpt5`]), lo
 //! pasa a RGBA y lo pinta en la superficie (ANativeWindow) cuando el sonido que se oye (el reloj de [`Engine`])
-//! llega a su instante. Sin decodificadores del teléfono ni formatos ajenos.
+//! llega a su instante. Sin decodificadores del teléfono: los vídeos corrientes van por [`crate::video_ajeno`].
 //!
 //! Un hilo por vídeo. Kotlin manda órdenes (superficie, salto, fin) y nunca espera al decodificador.
 
@@ -14,13 +14,14 @@ use ndk::native_window::NativeWindow;
 
 use crate::mmpt5::{a_rgba, Mmpt5Video};
 use crate::player::Engine;
+use crate::tramo::Acotado;
 
 /// Un cuadro se muestra si le faltan menos de esto para su instante.
-const EARLY_US: i64 = 12_000;
+pub(crate) const EARLY_US: i64 = 12_000;
 /// Más retrasado que esto se decodifica pero no se pinta (el vídeo se pone al día con el sonido).
-const LATE_US: i64 = 80_000;
+pub(crate) const LATE_US: i64 = 80_000;
 
-enum Cmd {
+pub(crate) enum Cmd {
     Surface(Option<NativeWindow>),
     Seek(u64),
     Quit,
@@ -34,7 +35,7 @@ pub struct Video {
 
 impl Video {
     /// Empieza a preparar el vídeo de la canción `id` del motor, desde `start_ms`. Pinta cuando llegue una superficie.
-    pub fn start(video: Mmpt5Video<File>, engine: Arc<Engine>, id: i64, start_ms: u64) -> Video {
+    pub fn start(video: Mmpt5Video<Acotado<File>>, engine: Arc<Engine>, id: i64, start_ms: u64) -> Video {
         let (tx, rx) = channel();
         let thread = std::thread::Builder::new()
             .name("stone-motor-video".into())
@@ -52,6 +53,16 @@ impl Video {
                 // Un fallo dentro del decodificador apaga el vídeo, nunca Stone (el sonido sigue).
                 crate::guard((), || run.run(rx));
             })
+            .ok();
+        Video { tx, thread }
+    }
+
+    /// Igual, con un vídeo corriente que decodifica Android.
+    pub fn start_foreign(mut imagen: crate::video_ajeno::Imagen) -> Video {
+        let (tx, rx) = channel();
+        let thread = std::thread::Builder::new()
+            .name("stone-motor-video".into())
+            .spawn(move || crate::guard((), || imagen.run(rx)))
             .ok();
         Video { tx, thread }
     }
@@ -76,7 +87,7 @@ impl Drop for Video {
 }
 
 struct Run {
-    video: Mmpt5Video<File>,
+    video: Mmpt5Video<Acotado<File>>,
     engine: Arc<Engine>,
     id: i64,
     window: Option<NativeWindow>,

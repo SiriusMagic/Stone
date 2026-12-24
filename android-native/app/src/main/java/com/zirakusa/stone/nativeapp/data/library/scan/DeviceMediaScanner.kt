@@ -67,7 +67,7 @@ class DeviceMediaScanner(private val context: Context) {
                 fun column(name: String) = cursor.getColumnIndex(name)
                 val genre = column("genre"); val path = column(pathColumn()); val marked = column("is_recording")
                 while (cursor.moveToNext()) {
-                    // Solo `.mmpt2`/`.mmpt5`: MP3, M4A, MP4… no entran en la biblioteca (son del convertidor).
+                    // Solo los formatos de la biblioteca ([LibraryFormats]); lo demás no se podría reproducir.
                     if (LibraryFormats.kindOf(text(2)) == null) continue
                     val uri = ContentUris.withAppendedId(collection, cursor.getLong(0))
                     val name = text(2).substringBeforeLast('.')
@@ -77,7 +77,7 @@ class DeviceMediaScanner(private val context: Context) {
                         genre = if (genre >= 0) text(genre) else "",
                         // Android 12+ marks the recorder's files; older phones: the folder and the name tell.
                         recording = !video && ((marked >= 0 && cursor.getInt(marked) == 1) ||
-                            Recordings.matches(if (path >= 0) text(path) else folder, text(2))))
+                            Recordings.matches(if (path >= 0) text(path) else folder, text(2))), fileName = text(2))
                 }
             }
         }

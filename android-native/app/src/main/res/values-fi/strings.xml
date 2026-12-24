@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Päivämäärä</string>
     <string name="video_metadata_genre">Tyylilaji</string>
     <string name="video_metadata_frame">Käytä nykyistä kuvaa</string>
-    <string name="video_metadata_internal_status">.mmpt5-videoiden muutokset tallennetaan Stoneen tiedostoa korvaamatta.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5-videoiden muutokset tallennetaan Stoneen tiedostoa korvaamatta.</string>
     <string name="video_metadata_saved_native">Metatiedot kirjoitettu tiedostoon ja tallennettu Stoneen.</string>
     <string name="video_metadata_saved_internal">Metatiedot tallennettu Stoneen; alkuperäinen tiedosto ei muuttunut.</string>
     <string name="video_metadata_native_failed">Tiedostoa ei voitu muuttaa. Muutokset on tallennettu Stoneen.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Kuvaa ei voitu tallentaa</string>
     <string name="video_metadata_save_failed">Metatietoja ei voitu tallentaa</string>
     <string name="device_scan">Tarkista koko laite</string>
-    <string name="device_scan_subtitle">Etsii .mmpt2- ja .mmpt5-tiedostojasi Androidin hakemistosta. Jos ne eivät näy, valitse niiden kansio.</string>
+    <string name="device_scan_subtitle">Etsii MP3, FLAC, MP4, .mmpt2- ja .mmpt5-tiedostojasi Androidin hakemistosta. Jos ne eivät näy, valitse niiden kansio.</string>
     <string name="device_scan_hint">Stone käyttää Androidin mediahakemistoa: se on nopea eikä avaa jokaista tiedostoa. Käsin valitut kansiot toimivat edelleen.</string>
     <string name="auto_rescan">Tarkista automaattisesti</string>
     <string name="auto_rescan_subtitle">Päivittää kirjaston, kun Stone avataan (enintään kerran 15 minuutissa).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Myönnä käyttöoikeus</string>
     <string name="device_scan_open_settings">Avaa sovelluksen asetukset</string>
     <string name="tags_saved_in_file">Tunnisteet tallennettu alkuperäiseen tiedostoon.</string>
-    <string name="tags_format_unsupported">Tunnisteita voi muokata vain .mmpt2-tiedostoissa. Muunna tämä tiedosto ensin.</string>
+    <string name="tags_format_unsupported">Vain .mmpt2, MP3-, M4A-, FLAC- ja OGG-tiedostojen tunnisteita voi muokata.</string>
     <string name="audio_mode_sleepy">Uni</string>
     <string name="audio_mode_sleepy_info" formatted="false">Sängyssä kuunteluun häiritsemättä muita: suurin äänenvoimakkuus pysyy 10 %:ssa ja hiljaisimmat tasot kuulostavat pehmeiltä. Säästää akkua.</string>
     <string name="audio_mode_sports">Urheilu</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Seuraa kappaletta</string>
     <string name="lyrics_file_saved">Sanoitus tallennettu myös tiedostoon: se kulkee kappaleen mukana, kun lähetät sen.</string>
     <string name="lyrics_file_failed">Sanoitus tallennettu Stoneen mutta ei tiedostoon: %1$s</string>
-    <string name="lyrics_file_unsupported">Sanoitus tallennettu Stoneen. Vain .mmpt2-tiedostot voivat säilyttää sanoituksen tiedoston sisällä.</string>
+    <string name="lyrics_file_unsupported">Sanoitus tallennettu Stoneen. Vain .mmpt2, MP3, M4A, FLAC, OGG-tiedostot voivat säilyttää sanoituksen tiedoston sisällä.</string>
     <string name="settings_section_audio">Ääni</string>
     <string name="settings_section_notifications">Ilmoitukset</string>
     <string name="personalization_title">Teema ja mukautus</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Pois</string>
     <string name="motor_folder">Kohdekansio</string>
     <string name="conv_menu">Muunnin</string>
-    <string name="conv_hint">Muunna musiikki .mmpt2-muotoon ja video .mmpt5-muotoon, Stonen omiin muotoihin: vain niitä se toistaa. Valitse lähde- ja kohdekansio; alkuperäiset säilyvät ennallaan.</string>
-    <string name="conv_formats">Hyväksyy MP3, M4A, AAC, FLAC, OGG ja WAV (.mmpt2:een) sekä videot MP4, MOV, M4V ja 3GP (.mmpt5:een, omalla videokoodekilla; jokainen video kestää muutaman minuutin).</string>
+    <string name="conv_hint">Muunna musiikki .mmpt2-muotoon ja video .mmpt5-muotoon, Stonen omiin muotoihin. Valitse lähde- ja kohdekansio; alkuperäiset säilyvät ennallaan.</string>
+    <string name="conv_formats">Hyväksyy MP3, M4A, AAC, FLAC, OGG, Opus ja WAV (.mmpt2:een) sekä videot MP4, MKV, WebM, MOV, M4V ja 3GP (.mmpt5:een, omalla videokoodekilla; jokainen video kestää muutaman minuutin).</string>
     <string name="conv_source">Lähdekansio</string>
     <string name="conv_destination">Kohdekansio</string>
     <string name="conv_no_folder">Ei valittu</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Varmuuskopiota ei voitu tallentaa; valittu tiedosto säilyttää sisältönsä.</string>
     <string name="backup_save_failed_lost">Varmuuskopiota ei voitu tallentaa, eikä valitun tiedoston aiempaa sisältöä voitu palauttaa.</string>
     <string name="backup_target_too_large">Tiedosto on liian suuri korvattavaksi; valitse toinen tai luo uusi.</string>
+    <string name="play_error_open">Kohdetta ”%1$s” ei voitu avata. %2$s</string>
+    <string name="play_error_codec">Tässä puhelimessa ei ole dekooderia muodolle %1$s.</string>
+    <string name="play_error_damaged">Tiedosto on vioittunut tai se ei ole ääntä eikä videota.</string>
+    <string name="play_error_missing">Tiedostoa ei enää ole tai Stonella ei ole lupaa.</string>
+    <string name="play_error_output">Äänilähtöä ei voitu avata.</string>
+    <string name="conv_too_long">Se on liian pitkä muunnettavaksi.</string>
+    <string name="conv_optional">Muuntaminen on valinnaista: Stone toistaa tiedostosi myös sellaisinaan.</string>
+    <string name="lite_import">Tuo Stone Litestä</string>
+    <string name="lite_import_hint">Tallenna Stone Litessä varmuuskopio (Asetukset › Varmuuskopio) ja valitse tiedosto tässä. Vain puuttuvat lisätään; Stonesta ei poisteta mitään.</string>
+    <string name="lite_import_nothing">Stonessa on jo kaikki kopion sisältö.</string>
+    <string name="lite_import_confirm">Soittolistat: %1$d\nSuosikit: %2$d\nToistot: %3$d\nPiilotetut tiedostot: %4$d\nSanoitukset: %5$d</string>
+    <string name="tags_undo">Kumoa viimeisin muutos</string>
+    <string name="tags_undone">Muutos kumottu</string>
+    <string name="tags_confirm_title">Muutetaanko tiedostoa?</string>
+    <string name="tags_confirm_message">Tunnisteet kirjoitetaan tiedoston sisään; ääni ei muutu. Voit kumota sen myöhemmin.</string>
+    <string name="tags_needs_folder">Tässä Android-versiossa voi muokata vain asetuksissa valitun kansion kappaleita.</string>
+    <string name="backup_save_failed_unknown">Kopiota ei voitu tallentaa, eikä valitun tiedoston sisältöä voitu lukea ensin: sen aiempi sisältö on voinut kadota.</string>
 </resources>

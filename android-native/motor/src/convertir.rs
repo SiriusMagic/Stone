@@ -1,13 +1,11 @@
-//! Conversión de vídeo ajeno (MP4, MOV, 3GP con H.264, H.265…) a `.mmpt5`: el trabajo sucio del convertidor.
+//! Conversión opcional de lo ajeno a los formatos propios: canción → `.mmpt2`, vídeo → `.mmpt5`.
 //!
-//! El lector del contenedor es el del convertidor (`convertidor::importa::mp4`); el sonido lo decodifica el
-//! convertidor; la imagen ajena la decodifica **una sola vez** el decodificador del teléfono (AMediaCodec), que la
-//! deja en un `AImageReader` (YUV 4:2:0 con sus pasos), y de ahí pasa al códec propio GSBV
-//! (`convertidor::video::EscritorMmpt5`). Stone nunca reproduce el original: solo el `.mmpt5` resultante.
+//! El sonido y la imagen del original los lee y decodifica Android ([`crate::ajeno`], `AMediaCodec`); aquí no hay ningún
+//! lector ni códec ajeno. La imagen pasa **una sola vez** por el decodificador del teléfono, que la deja en un
+//! `AImageReader` (YUV 4:2:0 con sus pasos), y de ahí al códec propio GSBV ([`crate::escritor_video`]).
 //!
 //! Aquí vive la parte pura (pasar los planos de la imagen a I420, cuadros por segundo); la de Android, en `android`.
 
-use convertidor::importa::mp4::VideoTrack;
 use mmpt_core::meta::lyrc::{Line, Lyrics};
 
 use crate::mp4meta::{self, Metadatos};
@@ -41,34 +39,63 @@ pub fn planos_a_i420(planos: [Plano<'_>; 3], izq: usize, arriba: usize, real: (u
     true
 }
 
-/// Cuadros por segundo nominales de la pista (en milésimas, para no perder 29,97).
-pub fn fps(track: &VideoTrack) -> (u32, u32) {
-    let n = track.samples.len() as u64;
-    let dur = track.duration_us.max(1) as u64;
-    if n < 2 {
-        return (30, 1);
+/// Cuadros por segundo nominales, en milésimas (para no perder 29,97): lo que declara el archivo o, si no lo dice, la
+/// separación mediana de los primeros cuadros.
+pub fn fps(declarado: Option<f32>, instantes_us: &[i64]) -> (u32, u32) {
+    let medido = || {
+        let mut t = instantes_us.to_vec();
+        t.sort_unstable();
+        let mut pasos: Vec<i64> = t.windows(2).map(|w| w[1] - w[0]).filter(|&d| d > 0).collect();
+        pasos.sort_unstable();
+        pasos.get(pasos.len() / 2).map(|&d| 1_000_000.0 / d as f64)
+    };
+    match declarado.map(f64::from).filter(|n| *n > 0.0).or_else(medido) {
+        Some(n) => (((n * 1000.0).round()).clamp(1_000.0, 240_000.0) as u32, 1000),
+        None => (30, 1),
     }
-    let milesimas = (n.saturating_mul(1_000_000_000) / dur).clamp(1_000, 240_000);
-    (milesimas as u32, 1000)
+}
+
+/// De dónde vino el sonido, para el bloque `ORIG`. `bits` son los del original sin pérdida y `salen` los guardados.
+pub fn origen_sonido(formato: &str, bits: Option<u8>, salen: u8) -> String {
+    match bits {
+        Some(b) if b <= salen => format!("{formato}, sin pérdida ({b} bits)"),
+        Some(b) => format!("{formato} de {b} bits; este Android lo entregó a {salen}"),
+        None => format!("{formato}, con pérdida; decodificado por Android a PCM de {salen} bits"),
+    }
+}
+
+/// Nombre del formato por el principio del archivo (y, si no basta, por su extensión).
+pub fn nombre_formato(cabeza: &[u8], extension: &str) -> &'static str {
+    match cabeza {
+        [b'f', b'L', b'a', b'C', ..] => "FLAC",
+        [b'R', b'I', b'F', b'F', ..] => "WAV (PCM)",
+        [b'O', b'g', b'g', b'S', ..] => if extension == "opus" { "Opus (Ogg)" } else { "Ogg" },
+        _ => match extension {
+            "mp3" => "MP3",
+            "m4a" | "mp4" | "m4b" => "M4A/MP4",
+            "aac" => "AAC",
+            "flac" => "FLAC",
+            _ => "audio",
+        },
+    }
 }
 
 #[cfg(target_os = "android")]
 pub mod android {
     use std::fs::File;
-    use std::io::BufWriter;
+    use std::io::{BufWriter, Write};
+    use std::mem::MaybeUninit;
     use std::time::{Duration, Instant};
 
-    use convertidor::importa::mp4::{self, Mp4Error};
-    use convertidor::video::{self, EscritorMmpt5, Fuente};
     use ndk::media::image_reader::{AcquireResult, ImageFormat, ImageReader};
     use ndk::media::media_codec::{DequeuedInputBufferResult, DequeuedOutputBufferInfoResult, MediaCodec, MediaCodecDirection};
-    use ndk::media::media_format::MediaFormat;
 
-    use super::{fps, planos_a_i420, Plano};
-
-    const BUFFER_FLAG_END_OF_STREAM: u32 = 4;
-    /// Los instantes que van al decodificador se desplazan esto, para que nunca sean negativos.
-    const OFFSET_US: i64 = 10_000_000;
+    use super::{fps, nombre_formato, origen_sonido, planos_a_i420, Plano};
+    use crate::ajeno::{decodifica_todo, FIN};
+    use crate::escritor::{write_mmpt2, Ficha};
+    use crate::escritor_video::{ajustes_para, silencio, EscritorMmpt5, Fuente};
+    use crate::extractor::{Extractor, Tramo};
+    use crate::video_ajeno::{pista, OFFSET_US};
 
     /// Por qué no se convirtió: `SinVideo` (un MP4 solo de sonido: que vaya a `.mmpt2`), `Cancelado` u otro motivo.
     #[derive(Debug)]
@@ -92,103 +119,97 @@ pub mod android {
         pub sin_sonido: bool,
     }
 
+    /// Canción corriente → `.mmpt2`: el sonido lo decodifica Android; la ficha y el formato son propios.
+    pub fn cancion(entrada: &Tramo, extension: &str, titulo: &str) -> Result<Vec<u8>, String> {
+        let mut lector = entrada.lector().map_err(|e| format!("no se pudo leer: {e}"))?;
+        let extras = crate::etiquetas::leer(&mut lector);
+        let bits = crate::etiquetas::bits_sin_perdida(&mut lector);
+        let mut cabeza = [0u8; 4];
+        let _ = std::io::Seek::rewind(&mut lector).and_then(|_| std::io::Read::read_exact(&mut lector, &mut cabeza));
+        drop(lector);
+        let pcm = decodifica_todo(entrada, bits).map_err(|e| e.codigo())?;
+        let origen = origen_sonido(nombre_formato(&cabeza, extension), bits, pcm.bits);
+        write_mmpt2(&pcm, &Ficha::con_extras(titulo, origen, extras))
+    }
+
     /// Convierte el vídeo de `entrada` a `.mmpt5` en `salida`. `avisa(‰)` informa del avance y devuelve `false` para
     /// cancelar.
-    pub fn convierte(mut entrada: File, salida: File, titulo: &str, mut avisa: impl FnMut(u32) -> bool) -> Result<Hecho, Fallo> {
-        let info = match mp4::probe(&mut entrada) {
-            Ok(i) => i,
-            Err(Mp4Error::NoVideo) => return Err(Fallo::SinVideo),
-            Err(e) => return Err(Fallo::Otro(e.to_string())),
+    pub fn convierte(entrada: Tramo, salida: File, titulo: &str, mut avisa: impl FnMut(u32) -> bool) -> Result<Hecho, Fallo> {
+        // La ficha se lee antes de abrir los lectores de Android: comparten la posición del archivo.
+        let meta = entrada.lector().map(|mut l| crate::mp4meta::leer(&mut l)).unwrap_or_default();
+        let abre = || Extractor::abre(&entrada).ok_or_else(|| Fallo::Otro("unknown".into()));
+        let lector = abre()?;
+        let Some((indice, mut formato, datos)) = pista(&lector) else { return Err(Fallo::SinVideo) };
+        let codec = MediaCodec::from_decoder_type(&datos.mime).ok_or_else(|| Fallo::Otro(format!("codec:{}", datos.mime)))?;
+        lector.elige(indice);
+        let instantes: Vec<i64> = if datos.fps.is_some() { Vec::new() } else {
+            let mut hueco = vec![MaybeUninit::uninit(); 1];
+            let v = (0..60).map_while(|_| lector.paquete(&mut hueco)).map(|(_, t)| t).collect();
+            lector.salta(0);
+            v
         };
-        let track = info.video;
-        if track.samples.is_empty() {
-            return Err(Fallo::Otro("el vídeo no tiene imágenes".into()));
-        }
-        let codec = MediaCodec::from_decoder_type(track.mime)
-            .ok_or_else(|| Fallo::Otro(format!("este teléfono no lee {}", track.mime)))?;
 
-        // Sonido: el del original o, si no tiene (o no se puede leer), silencio del largo del vídeo.
-        let audio = if info.has_audio {
-            entrada.try_clone().ok().and_then(|f| convertidor::con_perdida::decodifica_archivo(f, "mp4").ok())
-        } else {
-            None
-        };
+        // Sonido: el del original o, si no tiene (o este teléfono no lo lee), silencio del largo del vídeo.
+        let audio = decodifica_todo(&entrada, None).ok();
         let sin_sonido = audio.is_none();
-        let pcm = audio.unwrap_or_else(|| video::silencio(info.duration_ms.max(1)));
+        let pcm = audio.unwrap_or_else(|| silencio(datos.duracion_ms.max(1)));
         if !avisa(0) {
             return Err(Fallo::Cancelado);
         }
 
-        let (ancho, alto) = ((track.width as usize) & !1, (track.height as usize) & !1);
-        let (fps_num, fps_den) = fps(&track);
-        let fuente = Fuente { ancho, alto, giro: track.rotation % 360, fps_num, fps_den };
+        let (ancho, alto) = ((datos.ancho as usize) & !1, (datos.alto as usize) & !1);
+        let (fps_num, fps_den) = fps(datos.fps, &instantes);
+        let fuente = Fuente { ancho, alto, giro: datos.giro, fps_num, fps_den };
         let origen = format!(
-            "{} ({}), {}x{}; imagen recodificada a GSBV, {}",
-            track.mime,
-            track.codec,
-            track.width,
-            track.height,
-            if sin_sonido { "sin sonido" } else { "sonido decodificado a PCM de 24 bits" }
+            "{}, {}x{}; imagen recodificada a GSBV, {}",
+            datos.mime,
+            datos.ancho,
+            datos.alto,
+            if sin_sonido { "sin sonido".to_owned() } else { format!("sonido decodificado por Android a PCM de {} bits", pcm.bits) }
         );
-        let meta = crate::mp4meta::leer(&mut entrada);
         let ficha = super::ficha_de(titulo, origen, meta);
-        let mut escritor = EscritorMmpt5::empieza(BufWriter::with_capacity(1 << 20, salida), &pcm, &ficha, fuente, video::ajustes_para(&fuente))?;
+        let mut escritor = EscritorMmpt5::empieza(BufWriter::with_capacity(1 << 20, salida), &pcm, &ficha, fuente, ajustes_para(&fuente))?;
         drop(pcm);
 
-        let reader = ImageReader::new(track.width as i32, track.height as i32, ImageFormat::YUV_420_888, 3)
+        let reader = ImageReader::new(datos.ancho as i32, datos.alto as i32, ImageFormat::YUV_420_888, 3)
             .map_err(|e| format!("lector de imágenes: {e}"))?;
         let window = reader.window().map_err(|e| format!("lector de imágenes: {e}"))?;
-        let mut format = MediaFormat::new();
-        format.set_str("mime", track.mime);
-        format.set_i32("width", track.width as i32);
-        format.set_i32("height", track.height as i32);
-        let biggest = track.samples.iter().map(|s| s.size).max().unwrap_or(0) as i32;
-        format.set_i32("max-input-size", biggest + biggest / 8 + 1024);
-        for (i, csd) in track.csd.iter().enumerate() {
-            format.set_buffer(&format!("csd-{i}"), csd);
-        }
-        codec.configure(&format, Some(&window), MediaCodecDirection::Decoder).map_err(|e| format!("decodificador: {e}"))?;
+        // El giro lo aplica el escritor, no el decodificador.
+        formato.set_i32("rotation-degrees", 0);
+        codec.configure(&formato, Some(&window), MediaCodecDirection::Decoder).map_err(|e| format!("decodificador: {e}"))?;
         codec.start().map_err(|e| format!("decodificador: {e}"))?;
 
-        let total_us = track.duration_us.max(1);
-        let mut siguiente = 0usize;
+        let total_us = (datos.duracion_ms.max(1) * 1000) as i64;
         let mut fin_enviado = false;
-        let mut muestra = Vec::new();
         let mut i420 = Vec::new();
         let mut ultimo_aviso = Instant::now();
         let mut sin_salida = Instant::now();
         loop {
-            // Entradas: los fotogramas del MP4 en orden de decodificación, y el fin.
+            // Entradas: los paquetes del vídeo en orden de decodificación, y el fin.
             for _ in 0..4 {
                 if fin_enviado {
                     break;
                 }
                 let Ok(DequeuedInputBufferResult::Buffer(mut input)) = codec.dequeue_input_buffer(Duration::ZERO) else { break };
-                let Some(s) = track.samples.get(siguiente).copied() else {
-                    let _ = codec.queue_input_buffer(input, 0, 0, 0, BUFFER_FLAG_END_OF_STREAM);
-                    fin_enviado = true;
-                    break;
-                };
-                siguiente += 1;
-                let ok = track.read_sample(&mut entrada, &s, &mut muestra).is_ok();
-                let room = input.buffer_mut();
-                let n = if ok { muestra.len().min(room.len()) } else { 0 };
-                for (dst, src) in room.iter_mut().zip(&muestra[..n]) {
-                    dst.write(*src);
+                match lector.paquete(input.buffer_mut()) {
+                    Some((n, pts)) => { let _ = codec.queue_input_buffer(input, 0, n, (pts + OFFSET_US).max(0) as u64, 0); }
+                    None => {
+                        let _ = codec.queue_input_buffer(input, 0, 0, 0, FIN);
+                        fin_enviado = true;
+                    }
                 }
-                let _ = codec.queue_input_buffer(input, 0, n, (s.pts_us + OFFSET_US).max(0) as u64, 0);
             }
             // Salidas: cada imagen se pinta en el lector, se recoge y se codifica antes de pedir la siguiente.
             match codec.dequeue_output_buffer(Duration::from_millis(10)) {
                 Ok(DequeuedOutputBufferInfoResult::Buffer(b)) => {
                     sin_salida = Instant::now();
                     let info = *b.info();
-                    if info.flags() & BUFFER_FLAG_END_OF_STREAM != 0 && info.size() == 0 {
+                    let fin = info.flags() & FIN != 0;
+                    if fin && info.size() == 0 {
                         let _ = codec.release_output_buffer(b, false);
                         break;
                     }
                     let pts = info.presentation_time_us() - OFFSET_US;
-                    let fin = info.flags() & BUFFER_FLAG_END_OF_STREAM != 0;
                     codec.release_output_buffer(b, true).map_err(|e| format!("decodificador: {e}"))?;
                     if let Some(img) = espera_imagen(&reader) {
                         let leida = (|| -> Option<bool> {
@@ -230,7 +251,6 @@ pub mod android {
         let (w, h) = escritor.tamaño();
         let cuadros = escritor.cuadros();
         let mut out = escritor.termina()?;
-        use std::io::Write;
         out.flush().map_err(|e| format!("no se pudo escribir: {e}"))?;
         avisa(1000);
         Ok(Hecho { ancho: w, alto: h, cuadros, sin_sonido })
@@ -249,12 +269,10 @@ pub mod android {
     }
 }
 
-/// Tono de llamada: `largo_ms` de la canción desde `inicio_ms`, en WAV PCM de 16 bits. Android no lee `.mmpt2`, así
-/// que el tono sale del convertidor en un formato que el sistema sabe sonar; Stone nunca lo reproduce.
 /// La ficha del `.mmpt5`: lo que trae el MP4 (título, artista, álbum, fecha, género, portada, idioma y subtítulos).
 /// Lo que el MP4 no trae queda vacío; el título de reserva es el nombre del archivo.
 #[cfg_attr(not(target_os = "android"), allow(dead_code))]
-fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> convertidor::mmpt::Ficha {
+fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> crate::escritor::Ficha {
     let idioma = meta.idioma.clone().unwrap_or_else(|| mp4meta::IDIOMA_NINGUNO.to_owned());
     let mut etiquetas = vec![("LANGUAGE".to_owned(), idioma.clone())];
     if let Some(fecha) = &meta.fecha {
@@ -289,11 +307,11 @@ fn ficha_de(titulo: &str, origen: String, meta: Metadatos) -> convertidor::mmpt:
         lang: idioma_bytes(meta.idioma_subtitulos.as_deref().unwrap_or(mp4meta::IDIOMA_NINGUNO)),
         lines: meta.subtitulos.iter().map(|l| Line { start_ms: l.start_ms, text: l.text.clone(), words: Vec::new() }).collect(),
     });
-    convertidor::mmpt::Ficha {
+    crate::escritor::Ficha {
         titulo: meta.titulo.unwrap_or_else(|| titulo.to_owned()),
         artista: meta.artista.unwrap_or_default(),
         album: meta.album.unwrap_or_default(),
-        anio: meta.fecha.as_deref().map(convertidor::etiquetas::anio_de).unwrap_or(0),
+        anio: meta.fecha.as_deref().map(crate::etiquetas::anio_de).unwrap_or(0),
         etiquetas,
         origen,
         portada: meta.portada,
@@ -308,16 +326,18 @@ fn idioma_bytes(codigo: &str) -> [u8; 3] {
     arr.filter(|b| b.iter().all(u8::is_ascii_lowercase)).unwrap_or(*b"und")
 }
 
-pub fn tono_wav<R: std::io::Read + std::io::Seek>(mut lector: crate::mmpt2::Mmpt2Reader<R>, inicio_ms: u64, largo_ms: u64) -> Result<Vec<u8>, String> {
-    let (canales, frecuencia) = lector.format();
-    let canales = canales.max(1) as usize;
-    let desde = lector.seek_ms(inicio_ms);
+/// Tono de llamada: `largo_ms` de la canción desde `inicio_ms`, en WAV PCM de 16 bits. Android no lee `.mmpt2`, así
+/// que el tono sale en un formato que el sistema sabe sonar.
+/// Vale para cualquier fuente del motor, propia o ajena.
+pub fn tono_wav(lector: &mut dyn crate::player::Pcm, inicio_ms: u64, largo_ms: u64) -> Result<Vec<u8>, String> {
+    let (canales, frecuencia) = (lector.channels().max(1) as usize, lector.sample_rate());
+    let desde = lector.seek(inicio_ms);
     // El punto de salto puede quedar antes de lo pedido: se descartan esas muestras.
     let mut saltar = (inicio_ms.saturating_sub(desde) * frecuencia as u64 / 1000) as usize * canales;
     let total = (largo_ms.min(10 * 60_000) * frecuencia as u64 / 1000) as usize * canales;
     let mut muestras: Vec<i16> = Vec::with_capacity(total.min(1 << 24));
     while muestras.len() < total {
-        let Some(bloque) = lector.next_block()? else { break };
+        let Some(bloque) = lector.next() else { break };
         let resto = &bloque[saltar.min(bloque.len())..];
         saltar = saltar.saturating_sub(bloque.len());
         muestras.extend_from_slice(&resto[..resto.len().min(total - muestras.len())]);
@@ -426,15 +446,15 @@ mod tests {
     fn el_tono_es_un_wav_del_trozo_pedido() {
         let samples: Vec<i32> = (0..8000 * 2 * 3).map(|i| ((i * 37) % 20_000) - 10_000).collect();
         let pcm = mmpt_core::gosbi::Pcm { sample_rate: 8000, channels: 2, bits: 16, samples };
-        let bytes = convertidor::mmpt::write_mmpt2(&pcm, &convertidor::mmpt::Ficha::default()).unwrap();
+        let bytes = crate::escritor::write_mmpt2(&pcm, &crate::escritor::Ficha::default()).unwrap();
         let abre = || crate::mmpt2::Mmpt2Reader::open(std::io::Cursor::new(bytes.clone())).unwrap();
-        let wav = tono_wav(abre(), 1000, 1000).unwrap();
+        let wav = tono_wav(&mut abre(), 1000, 1000).unwrap();
         assert_eq!(&wav[..4], b"RIFF");
         assert_eq!(&wav[8..16], b"WAVEfmt ");
         assert_eq!(wav.len(), 44 + 8000 * 2 * 2);
         // Pide más de lo que queda: sale hasta el final.
-        assert_eq!(tono_wav(abre(), 2500, 30_000).unwrap().len(), 44 + 4000 * 2 * 2);
-        assert!(tono_wav(abre(), 10_000, 1000).is_err());
+        assert_eq!(tono_wav(&mut abre(), 2500, 30_000).unwrap().len(), 44 + 4000 * 2 * 2);
+        assert!(tono_wav(&mut abre(), 10_000, 1000).is_err());
     }
     use super::*;
 
@@ -483,21 +503,19 @@ mod tests {
 
     #[test]
     fn cuadros_por_segundo() {
-        let mut t = VideoTrack {
-            mime: "video/avc",
-            codec: "avc1".into(),
-            width: 2,
-            height: 2,
-            rotation: 0,
-            csd: vec![],
-            nal_length: None,
-            samples: vec![],
-            duration_us: 10_000_000,
-        };
-        assert_eq!(fps(&t), (30, 1));
-        t.samples = vec![convertidor::importa::mp4::Sample { offset: 0, size: 1, pts_us: 0, sync: true }; 300];
-        assert_eq!(fps(&t), (30_000, 1000));
-        t.duration_us = 10_010_000;
-        assert_eq!(fps(&t), (29_970, 1000));
+        assert_eq!(fps(Some(29.97), &[]), (29_970, 1000));
+        // Sin declarar: por los instantes, aunque lleguen en orden de decodificación y falte alguno.
+        assert_eq!(fps(None, &[0, 120_000, 40_000, 80_000, 200_000, 240_000]), (25_000, 1000));
+        assert_eq!(fps(None, &[0]), (30, 1));
+        assert_eq!(fps(Some(0.0), &[]), (30, 1));
+    }
+
+    #[test]
+    fn el_origen_dice_la_verdad() {
+        assert_eq!(origen_sonido("FLAC", Some(16), 16), "FLAC, sin pérdida (16 bits)");
+        assert_eq!(origen_sonido("FLAC", Some(24), 16), "FLAC de 24 bits; este Android lo entregó a 16");
+        assert_eq!(origen_sonido("MP3", None, 24), "MP3, con pérdida; decodificado por Android a PCM de 24 bits");
+        assert_eq!(nombre_formato(b"ID3\x04", "mp3"), "MP3");
+        assert_eq!(nombre_formato(b"fLaC", "mp3"), "FLAC");
     }
 }

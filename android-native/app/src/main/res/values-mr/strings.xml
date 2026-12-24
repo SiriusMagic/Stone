@@ -252,7 +252,7 @@
     <string name="video_metadata_date">तारीख</string>
     <string name="video_metadata_genre">शैली</string>
     <string name="video_metadata_frame">सध्याची फ्रेम वापरा</string>
-    <string name="video_metadata_internal_status">.mmpt5 व्हिडिओंमधील बदल फाइल पुन्हा न लिहिता Stone मध्ये जतन होतात.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 व्हिडिओंमधील बदल फाइल पुन्हा न लिहिता Stone मध्ये जतन होतात.</string>
     <string name="video_metadata_saved_native">मेटाडेटा फाइलमध्ये लिहिला आणि Stone मध्ये जतन केला.</string>
     <string name="video_metadata_saved_internal">मेटाडेटा Stone मध्ये जतन केला; मूळ फाइल बदलली नाही.</string>
     <string name="video_metadata_native_failed">फाइल बदलता आली नाही. बदल Stone मध्ये जतन केले.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">प्रतिमा जतन करता आली नाही</string>
     <string name="video_metadata_save_failed">मेटाडेटा जतन करता आला नाही</string>
     <string name="device_scan">संपूर्ण डिव्हाइस स्कॅन करा</string>
-    <string name="device_scan_subtitle">तुमच्या .mmpt2 आणि .mmpt5 फाइल्स Android निर्देशांकात शोधते. त्या दिसत नसल्यास त्यांचे फोल्डर निवडा.</string>
+    <string name="device_scan_subtitle">तुमच्या MP3, FLAC, MP4, .mmpt2 आणि .mmpt5 फाइल्स Android निर्देशांकात शोधते. त्या दिसत नसल्यास त्यांचे फोल्डर निवडा.</string>
     <string name="device_scan_hint">Stone Android मीडिया निर्देशांक वापरते: जलद आहे आणि प्रत्येक फाइल उघडत नाही. हाताने निवडलेले फोल्डरही चालतात.</string>
     <string name="auto_rescan">स्वयंचलित स्कॅन</string>
     <string name="auto_rescan_subtitle">Stone उघडल्यावर लायब्ररी अपडेट करते (जास्तीत जास्त दर 15 मिनिटांनी एकदा).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">प्रवेश द्या</string>
     <string name="device_scan_open_settings">ॲप सेटिंग्ज उघडा</string>
     <string name="tags_saved_in_file">टॅग मूळ फाइलमध्ये जतन केले.</string>
-    <string name="tags_format_unsupported">टॅग फक्त .mmpt2 फाइल्समध्ये संपादित करता येतात. आधी ही फाइल रूपांतरित करा.</string>
+    <string name="tags_format_unsupported">फक्त .mmpt2, MP3, M4A, FLAC आणि OGG फाइलचे टॅग संपादित करता येतात.</string>
     <string name="audio_mode_sleepy">झोप</string>
     <string name="audio_mode_sleepy_info" formatted="false">अंथरुणात त्रास न देता ऐकण्यासाठी: कमाल आवाज 10 % वर राहतो आणि खूप कमी पातळ्या मृदू ऐकू येतात. बॅटरी वाचवते.</string>
     <string name="audio_mode_sports">खेळ</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">गाण्यासोबत चला</string>
     <string name="lyrics_file_saved">बोल फाइलमध्येही जतन झाले: तुम्ही गाणे पाठवल्यावर ते सोबत जातात.</string>
     <string name="lyrics_file_failed">बोल Stone मध्ये जतन झाले पण फाइलमध्ये नाही: %1$s</string>
-    <string name="lyrics_file_unsupported">बोल Stone मध्ये जतन झाले. फक्त .mmpt2 फाइल्स बोल स्वतःमध्ये ठेवू शकतात.</string>
+    <string name="lyrics_file_unsupported">बोल Stone मध्ये जतन झाले. फक्त .mmpt2, MP3, M4A, FLAC, OGG फाइल्स बोल स्वतःमध्ये ठेवू शकतात.</string>
     <string name="settings_section_audio">ऑडिओ</string>
     <string name="settings_section_notifications">सूचना</string>
     <string name="personalization_title">थीम आणि वैयक्तिकरण</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">बंद</string>
     <string name="motor_folder">गंतव्य फोल्डर</string>
     <string name="conv_menu">रूपांतरक</string>
-    <string name="conv_hint">संगीत .mmpt2 मध्ये आणि व्हिडिओ .mmpt5 मध्ये — Stone च्या स्वतःच्या फॉरमॅटमध्ये — रूपांतरित करा: ते फक्त हेच वाजवते. स्रोत आणि गंतव्य फोल्डर निवडा; मूळ फाइल्स जशाच्या तशा राहतात.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG आणि WAV (.mmpt2 मध्ये) आणि MP4, MOV, M4V आणि 3GP व्हिडिओ (.mmpt5 मध्ये, त्यांच्या व्हिडिओ कोडेकसह; प्रत्येक व्हिडिओला काही मिनिटे लागतात) स्वीकारते.</string>
+    <string name="conv_hint">संगीत .mmpt2 मध्ये आणि व्हिडिओ .mmpt5 मध्ये — Stone च्या स्वतःच्या फॉरमॅटमध्ये — रूपांतरित करा. स्रोत आणि गंतव्य फोल्डर निवडा; मूळ फाइल्स जशाच्या तशा राहतात.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus आणि WAV (.mmpt2 मध्ये) आणि MP4, MKV, WebM, MOV, M4V आणि 3GP व्हिडिओ (.mmpt5 मध्ये, त्यांच्या व्हिडिओ कोडेकसह; प्रत्येक व्हिडिओला काही मिनिटे लागतात) स्वीकारते.</string>
     <string name="conv_source">स्रोत फोल्डर</string>
     <string name="conv_destination">गंतव्य फोल्डर</string>
     <string name="conv_no_folder">निवडलेले नाही</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">बॅकअप जतन करता आला नाही; निवडलेल्या फाइलमध्ये आधीचेच आहे.</string>
     <string name="backup_save_failed_lost">बॅकअप जतन करता आला नाही आणि निवडलेल्या फाइलमधील आधीचे परतही ठेवता आले नाही.</string>
     <string name="backup_target_too_large">ती फाइल बदलण्यासाठी खूप मोठी आहे; दुसरी निवडा किंवा नवी तयार करा.</string>
+    <string name="play_error_open">“%1$s” उघडता आले नाही. %2$s</string>
+    <string name="play_error_codec">या फोनमध्ये %1$s साठी डिकोडर नाही.</string>
+    <string name="play_error_damaged">फाइल खराब आहे किंवा ऑडिओ वा व्हिडिओ नाही.</string>
+    <string name="play_error_missing">फाइल आता नाही किंवा Stone ला परवानगी नाही.</string>
+    <string name="play_error_output">आवाजाचे आउटपुट उघडता आले नाही.</string>
+    <string name="conv_too_long">रूपांतर करण्यासाठी खूप लांब आहे.</string>
+    <string name="conv_optional">रूपांतर ऐच्छिक आहे: Stone तुमच्या फाइल्स जशा आहेत तशाही वाजवते.</string>
+    <string name="lite_import">Stone Lite मधून आणा</string>
+    <string name="lite_import_hint">Stone Lite मध्ये प्रत जतन करा (सेटिंग्ज › बॅकअप) आणि ती फाइल इथे निवडा. फक्त जे नाही तेच जोडले जाते; Stone मधून काहीही हटवले जात नाही.</string>
+    <string name="lite_import_nothing">Stone मध्ये त्या प्रतीतील सर्व काही आधीच आहे.</string>
+    <string name="lite_import_confirm">प्लेलिस्ट: %1$d\nआवडती: %2$d\nप्ले संख्या: %3$d\nलपवलेल्या फाइल्स: %4$d\nगीत: %5$d</string>
+    <string name="tags_undo">शेवटचा बदल पूर्ववत करा</string>
+    <string name="tags_undone">बदल पूर्ववत केला</string>
+    <string name="tags_confirm_title">फाइल बदलायची?</string>
+    <string name="tags_confirm_message">टॅग फाइलमध्ये लिहिले जातात; ऑडिओ बदलत नाही. नंतर पूर्ववत करू शकता.</string>
+    <string name="tags_needs_folder">या Android आवृत्तीवर फक्त सेटिंग्जमध्ये निवडलेल्या फोल्डरमधील गाणी संपादित करता येतात.</string>
+    <string name="backup_save_failed_unknown">प्रत जतन करता आली नाही, आणि निवडलेल्या फाइलमध्ये काय होते ते आधी वाचता आले नाही: तिची आधीची सामग्री हरवली असू शकते.</string>
 </resources>

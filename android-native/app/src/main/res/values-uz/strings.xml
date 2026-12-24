@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Sana</string>
     <string name="video_metadata_genre">Janr</string>
     <string name="video_metadata_frame">Joriy kadrdan foydalanish</string>
-    <string name="video_metadata_internal_status">.mmpt5 videolaridagi o\'zgarishlar faylni qayta yozmasdan Stone\'da saqlanadi.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 videolaridagi o\'zgarishlar faylni qayta yozmasdan Stone\'da saqlanadi.</string>
     <string name="video_metadata_saved_native">Metama\'lumotlar faylga yozildi va Stone\'da saqlandi.</string>
     <string name="video_metadata_saved_internal">Metama\'lumotlar Stone\'da saqlandi; asl fayl o\'zgartirilmadi.</string>
     <string name="video_metadata_native_failed">Faylni o\'zgartirib bo\'lmadi. O\'zgarishlar Stone\'da saqlandi.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Rasmni saqlab bo\'lmadi</string>
     <string name="video_metadata_save_failed">Metama\'lumotlarni saqlab bo\'lmadi</string>
     <string name="device_scan">Butun qurilmani skanerlash</string>
-    <string name="device_scan_subtitle">.mmpt2 va .mmpt5 fayllaringizni Android indeksida qidiradi. Ko\'rinmasa, ularning jildini tanlang.</string>
+    <string name="device_scan_subtitle">MP3, FLAC, MP4, .mmpt2 va .mmpt5 fayllaringizni Android indeksida qidiradi. Ko\'rinmasa, ularning jildini tanlang.</string>
     <string name="device_scan_hint">Stone Android media indeksidan foydalanadi: tez va har bir faylni ochmaydi. Qo\'lda tanlangan jildlar ham ishlayveradi.</string>
     <string name="auto_rescan">Avtomatik skanerlash</string>
     <string name="auto_rescan_subtitle">Stone ochilganda kutubxonani yangilaydi (kamida 15 daqiqada bir marta).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Ruxsat berish</string>
     <string name="device_scan_open_settings">Ilova sozlamalarini ochish</string>
     <string name="tags_saved_in_file">Teglar asl faylga saqlandi.</string>
-    <string name="tags_format_unsupported">Teglarni faqat .mmpt2 fayllarida tahrirlash mumkin. Avval bu faylni o\'giring.</string>
+    <string name="tags_format_unsupported">Faqat .mmpt2, MP3, M4A, FLAC va OGG fayllarining teglarini tahrirlash mumkin.</string>
     <string name="audio_mode_sleepy">Uyqu</string>
     <string name="audio_mode_sleepy_info" formatted="false">Karavotda xalal bermasdan tinglash uchun: maksimal ovoz 10 % da qoladi, juda past darajalar esa yumshoq eshitiladi. Batareyani tejaydi.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Qo\'shiqqa ergashish</string>
     <string name="lyrics_file_saved">Matn faylga ham saqlandi: qo\'shiqni yuborganingizda u bilan birga boradi.</string>
     <string name="lyrics_file_failed">Matn Stone\'da saqlandi, lekin faylda emas: %1$s</string>
-    <string name="lyrics_file_unsupported">Matn Stone\'da saqlandi. Faqat .mmpt2 fayllari matnni o\'z ichida saqlay oladi.</string>
+    <string name="lyrics_file_unsupported">Matn Stone\'da saqlandi. Faqat .mmpt2, MP3, M4A, FLAC, OGG fayllari matnni o\'z ichida saqlay oladi.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_notifications">Bildirishnomalar</string>
     <string name="personalization_title">Mavzu va shaxsiylashtirish</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">O\'chirilgan</string>
     <string name="motor_folder">Maqsad jild</string>
     <string name="conv_menu">Konvertor</string>
-    <string name="conv_hint">Musiqani .mmpt2 ga, videoni .mmpt5 ga — Stone\'ning o\'z formatlariga o\'giring: u faqat shularni ijro etadi. Manba va maqsad jildni tanlang; asl fayllar o\'zgarmaydi.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG va WAV (.mmpt2 ga) hamda MP4, MOV, M4V va 3GP videolarni (.mmpt5 ga, video kodeki bilan; har bir video bir necha daqiqa oladi) qabul qiladi.</string>
+    <string name="conv_hint">Musiqani .mmpt2 ga, videoni .mmpt5 ga — Stone\'ning o\'z formatlariga o\'giring. Manba va maqsad jildni tanlang; asl fayllar o\'zgarmaydi.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus va WAV (.mmpt2 ga) hamda MP4, MKV, WebM, MOV, M4V va 3GP videolarni (.mmpt5 ga, video kodeki bilan; har bir video bir necha daqiqa oladi) qabul qiladi.</string>
     <string name="conv_source">Manba jild</string>
     <string name="conv_destination">Maqsad jild</string>
     <string name="conv_no_folder">Tanlanmagan</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Zaxira nusxa saqlanmadi; tanlangan fayl avvalgi tarkibini saqladi.</string>
     <string name="backup_save_failed_lost">Zaxira nusxa saqlanmadi va tanlangan faylning avvalgi tarkibini qaytarib bo‘lmadi.</string>
     <string name="backup_target_too_large">Bu fayl almashtirish uchun juda katta; boshqasini tanlang yoki yangisini yarating.</string>
+    <string name="play_error_open">“%1$s” ochilmadi. %2$s</string>
+    <string name="play_error_codec">Bu telefonda %1$s uchun dekoder yo\'q.</string>
+    <string name="play_error_damaged">Fayl shikastlangan yoki audio ham, video ham emas.</string>
+    <string name="play_error_missing">Fayl endi yo\'q yoki Stone\'da ruxsat yo\'q.</string>
+    <string name="play_error_output">Ovoz chiqishi ochilmadi.</string>
+    <string name="conv_too_long">O\'girish uchun juda uzun.</string>
+    <string name="conv_optional">O\'girish ixtiyoriy: Stone fayllaringizni borligicha ham ijro etadi.</string>
+    <string name="lite_import">Stone Lite\'dan olib kelish</string>
+    <string name="lite_import_hint">Stone Lite\'da nusxa saqlang (Sozlamalar › Zaxira nusxa) va shu faylni bu yerda tanlang. Faqat yetishmayotgani qo\'shiladi; Stone\'dan hech narsa o\'chirilmaydi.</string>
+    <string name="lite_import_nothing">Stone\'da bu nusxadagi hamma narsa allaqachon bor.</string>
+    <string name="lite_import_confirm">Pleylistlar: %1$d\nSevimlilar: %2$d\nTinglashlar: %3$d\nYashirin fayllar: %4$d\nMatnlar: %5$d</string>
+    <string name="tags_undo">Oxirgi oʻzgarishni bekor qilish</string>
+    <string name="tags_undone">Oʻzgarish bekor qilindi</string>
+    <string name="tags_confirm_title">Fayl oʻzgartirilsinmi?</string>
+    <string name="tags_confirm_message">Teglar fayl ichiga yoziladi; ovoz oʻzgarmaydi. Keyin bekor qilishingiz mumkin.</string>
+    <string name="tags_needs_folder">Android’ning bu versiyasida faqat Sozlamalarda tanlangan jilddagi qoʻshiqlar tahrirlanadi.</string>
+    <string name="backup_save_failed_unknown">Nusxani saqlab boʻlmadi va tanlangan fayldagi narsalarni oldindan oʻqib boʻlmadi: avvalgi mazmuni yoʻqolgan boʻlishi mumkin.</string>
 </resources>

@@ -69,5 +69,12 @@ internal object StoneCollectionActions {
             if (!host().openBackupDialog(restore = true)) throw ActionException("Open Stone on the phone.", "STONE_CLOSED")
             ok("The file picker is open on the phone; Stone asks again before replacing anything")
         },
+        StoneAction("backup.import_lite", "Bring playlists, favourites, play counts, hidden files and lyrics from a copy saved " +
+            "in the Stone Lite app (Stone Lite › Ajustes › Copia de seguridad): the person approves on the phone, picks the " +
+            "file, sees what it would add and confirms. It only adds; nothing in Stone is removed or replaced, and settings " +
+            "stay as they are.", ActionRisk.CRITICAL, summary = { "Traer listas, favoritas y letras de Stone Lite" }) {
+            if (!host().openLiteImport()) throw ActionException("Open Stone on the phone.", "STONE_CLOSED")
+            ok("The file picker is open on the phone; Stone asks again before adding anything")
+        },
     )
 }

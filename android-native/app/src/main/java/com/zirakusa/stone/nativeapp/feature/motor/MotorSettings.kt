@@ -35,7 +35,7 @@ import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.ui.components.SegmentBar
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 
-/** Ajustes › Convertidor: elige origen y destino; convierte cualquier audio soportado a `.mmpt2`. Sin recomprimir. */
+/** Ajustes › Convertidor: elige origen y destino; convierte música y videos a los formatos propios. Es opcional. */
 @Composable fun MotorSettings(store: StoneSettingsStore?) {
     val context = LocalContext.current
     val state by Mmpt2Converter.state.collectAsState()
@@ -45,6 +45,7 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     val pickDestination = treePicker { destination = it; store?.setConvertDestination(it) }
 
     Text(stringResource(R.string.conv_hint), color = StonePalette.Muted)
+    Text(stringResource(R.string.conv_optional), Modifier.padding(top = 4.dp), color = StonePalette.Text)
     Text(stringResource(R.string.conv_formats), Modifier.padding(top = 4.dp), color = StonePalette.Muted, fontSize = 13.sp)
 
     FolderRow(stringResource(R.string.conv_source), source, state.running) { pickSource.launch(null) }

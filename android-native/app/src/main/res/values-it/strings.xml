@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Data</string>
     <string name="video_metadata_genre">Genere</string>
     <string name="video_metadata_frame">Usa il fotogramma attuale</string>
-    <string name="video_metadata_internal_status">Le modifiche a un video .mmpt5 vengono salvate in Stone, senza riscrivere il file.</string>
+    <string name="video_metadata_internal_status">Le modifiche a un video MP4 / .mmpt5 vengono salvate in Stone, senza riscrivere il file.</string>
     <string name="video_metadata_saved_native">Metadati scritti nel file e salvati in Stone.</string>
     <string name="video_metadata_saved_internal">Metadati salvati in Stone; il file originale non è stato modificato.</string>
     <string name="video_metadata_native_failed">Impossibile modificare il file. Le modifiche sono state salvate in Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Impossibile salvare l\'immagine</string>
     <string name="video_metadata_save_failed">Impossibile salvare i metadati</string>
     <string name="device_scan">Scansiona tutto il dispositivo</string>
-    <string name="device_scan_subtitle">Cerca i tuoi .mmpt2 e .mmpt5 nell\'indice di Android. Se non compaiono, scegli la loro cartella.</string>
+    <string name="device_scan_subtitle">Cerca i tuoi MP3, FLAC, MP4, .mmpt2 e .mmpt5 nell\'indice di Android. Se non compaiono, scegli la loro cartella.</string>
     <string name="device_scan_hint">Stone usa l\'indice multimediale di Android: è veloce e non apre ogni file. Le cartelle scelte a mano continuano a funzionare.</string>
     <string name="auto_rescan">Scansiona automaticamente</string>
     <string name="auto_rescan_subtitle">Aggiorna la libreria all\'apertura di Stone (al massimo ogni 15 minuti).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Concedi permesso</string>
     <string name="device_scan_open_settings">Apri impostazioni dell\'app</string>
     <string name="tags_saved_in_file">Tag salvati nel file originale.</string>
-    <string name="tags_format_unsupported">Si possono modificare i tag solo dei file .mmpt2. Converti prima questo file.</string>
+    <string name="tags_format_unsupported">Si possono modificare solo i tag dei file .mmpt2, MP3, M4A, FLAC e OGG.</string>
     <string name="audio_mode_sleepy">Dormiglione</string>
     <string name="audio_mode_sleepy_info" formatted="false">Per ascoltare a letto senza disturbare: il volume massimo resta al 10&#160;% e anche il livello più basso suona morbido. Risparmia batteria.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Segui il brano</string>
     <string name="lyrics_file_saved">Testo salvato anche nel file: viaggia con il brano quando lo condividi.</string>
     <string name="lyrics_file_failed">Testo salvato in Stone, ma non nel file: %1$s</string>
-    <string name="lyrics_file_unsupported">Testo salvato in Stone. Solo i file .mmpt2 conservano il testo nel file.</string>
+    <string name="lyrics_file_unsupported">Testo salvato in Stone. Solo i file .mmpt2, MP3, M4A, FLAC, OGG conservano il testo nel file.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_notifications">Notifiche</string>
     <string name="personalization_title">Temi e personalizzazione</string>
@@ -502,8 +502,8 @@
     <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Cartella di destinazione</string>
     <string name="conv_menu">Convertitore</string>
-    <string name="conv_hint">Converte la tua musica in .mmpt2 e i tuoi video in .mmpt5, i formati propri di Stone: riproduce solo quelli. Scegli la cartella di origine e quella di destinazione; gli originali non vengono toccati.</string>
-    <string name="conv_formats">Accetta MP3, M4A, AAC, FLAC, OGG e WAV (in .mmpt2) e video MP4, MOV, M4V e 3GP (in .mmpt5, con il codec video proprio di Stone; qualche minuto per video).</string>
+    <string name="conv_hint">Converte la tua musica in .mmpt2 e i tuoi video in .mmpt5, i formati propri di Stone. Scegli la cartella di origine e quella di destinazione; gli originali non vengono toccati.</string>
+    <string name="conv_formats">Accetta MP3, M4A, AAC, FLAC, OGG, Opus e WAV (in .mmpt2) e video MP4, MKV, WebM, MOV, M4V e 3GP (in .mmpt5, con il codec video proprio di Stone; qualche minuto per video).</string>
     <string name="conv_source">Cartella di origine</string>
     <string name="conv_destination">Cartella di destinazione</string>
     <string name="conv_no_folder">Non scelta</string>
@@ -598,4 +598,21 @@
     <string name="backup_save_failed_kept">Impossibile salvare il backup; il file scelto conserva il suo contenuto.</string>
     <string name="backup_save_failed_lost">Impossibile salvare il backup e ripristinare il contenuto precedente del file scelto.</string>
     <string name="backup_target_too_large">Il file è troppo grande per essere sostituito; scegline un altro o creane uno nuovo.</string>
+    <string name="play_error_open">Impossibile aprire «%1$s». %2$s</string>
+    <string name="play_error_codec">Questo telefono non ha un decodificatore per %1$s.</string>
+    <string name="play_error_damaged">Il file è danneggiato o non è audio né video.</string>
+    <string name="play_error_missing">Il file non c\'è più o Stone non ha il permesso.</string>
+    <string name="play_error_output">Impossibile aprire l\'uscita audio.</string>
+    <string name="conv_too_long">È troppo lungo per essere convertito.</string>
+    <string name="conv_optional">Convertire è facoltativo: Stone riproduce anche i tuoi file così come sono.</string>
+    <string name="lite_import">Importa da Stone Lite</string>
+    <string name="lite_import_hint">In Stone Lite salva un backup (Impostazioni › Backup) e scegli qui quel file. Si aggiunge solo ciò che manca; in Stone non si cancella nulla.</string>
+    <string name="lite_import_nothing">Stone ha già tutto ciò che c\'è in quel backup.</string>
+    <string name="lite_import_confirm">Playlist: %1$d\nPreferiti: %2$d\nAscolti: %3$d\nFile nascosti: %4$d\nTesti: %5$d</string>
+    <string name="tags_undo">Annulla l\'ultima modifica</string>
+    <string name="tags_undone">Modifica annullata</string>
+    <string name="tags_confirm_title">Modificare il file?</string>
+    <string name="tags_confirm_message">I tag vengono scritti nel file; l\'audio non cambia. Puoi annullare in seguito.</string>
+    <string name="tags_needs_folder">Su questa versione di Android si possono modificare solo i brani di una cartella scelta nelle Impostazioni.</string>
+    <string name="backup_save_failed_unknown">Non è stato possibile salvare la copia, e prima non è stato possibile leggere il contenuto del file scelto: il suo contenuto precedente potrebbe essere andato perso.</string>
 </resources>

@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Datum</string>
     <string name="video_metadata_genre">Genre</string>
     <string name="video_metadata_frame">Huidig beeld gebruiken</string>
-    <string name="video_metadata_internal_status">Wijzigingen in .mmpt5-video\'s worden in Stone bewaard zonder het bestand te overschrijven.</string>
+    <string name="video_metadata_internal_status">Wijzigingen in MP4 / .mmpt5-video\'s worden in Stone bewaard zonder het bestand te overschrijven.</string>
     <string name="video_metadata_saved_native">Metadata in het bestand geschreven en in Stone bewaard.</string>
     <string name="video_metadata_saved_internal">Metadata in Stone bewaard; het originele bestand is niet gewijzigd.</string>
     <string name="video_metadata_native_failed">Het bestand kon niet worden gewijzigd. De wijzigingen zijn in Stone bewaard.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Afbeelding kon niet worden opgeslagen</string>
     <string name="video_metadata_save_failed">Metadata kon niet worden opgeslagen</string>
     <string name="device_scan">Heel apparaat scannen</string>
-    <string name="device_scan_subtitle">Zoekt je .mmpt2- en .mmpt5-bestanden in de Android-index. Als ze er niet zijn, kies dan hun map.</string>
+    <string name="device_scan_subtitle">Zoekt je MP3, FLAC, MP4, .mmpt2- en .mmpt5-bestanden in de Android-index. Als ze er niet zijn, kies dan hun map.</string>
     <string name="device_scan_hint">Stone gebruikt de mediaindex van Android: snel, en zonder elk bestand te openen. Handmatig gekozen mappen blijven werken.</string>
     <string name="auto_rescan">Automatisch scannen</string>
     <string name="auto_rescan_subtitle">Werkt de bibliotheek bij als je Stone opent (hoogstens elke 15 minuten).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Toegang geven</string>
     <string name="device_scan_open_settings">App-instellingen openen</string>
     <string name="tags_saved_in_file">Tags opgeslagen in het originele bestand.</string>
-    <string name="tags_format_unsupported">Tags kunnen alleen in .mmpt2-bestanden worden bewerkt. Converteer dit bestand eerst.</string>
+    <string name="tags_format_unsupported">Alleen tags van .mmpt2, MP3-, M4A-, FLAC- en OGG-bestanden kunnen worden bewerkt.</string>
     <string name="audio_mode_sleepy">Slapen</string>
     <string name="audio_mode_sleepy_info" formatted="false">Om in bed te luisteren zonder anderen te storen: het maximumvolume blijft op 10% en de laagste niveaus klinken zacht. Bespaart batterij.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Nummer volgen</string>
     <string name="lyrics_file_saved">Songtekst ook in het bestand opgeslagen: hij gaat mee als je het nummer verstuurt.</string>
     <string name="lyrics_file_failed">Songtekst in Stone opgeslagen, maar niet in het bestand: %1$s</string>
-    <string name="lyrics_file_unsupported">Songtekst in Stone opgeslagen. Alleen .mmpt2-bestanden kunnen de songtekst in het bestand bewaren.</string>
+    <string name="lyrics_file_unsupported">Songtekst in Stone opgeslagen. Alleen .mmpt2, MP3, M4A, FLAC, OGG-bestanden kunnen de songtekst in het bestand bewaren.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_notifications">Meldingen</string>
     <string name="personalization_title">Thema en personalisatie</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Uitgeschakeld</string>
     <string name="motor_folder">Doelmap</string>
     <string name="conv_menu">Converter</string>
-    <string name="conv_hint">Converteer muziek naar .mmpt2 en video naar .mmpt5, de eigen formaten van Stone: alleen die speelt het af. Kies een bronmap en een doelmap; je originelen blijven ongewijzigd.</string>
-    <string name="conv_formats">Accepteert MP3, M4A, AAC, FLAC, OGG en WAV (naar .mmpt2) en MP4-, MOV-, M4V- en 3GP-video (naar .mmpt5, met eigen videocodec; elke video duurt een paar minuten).</string>
+    <string name="conv_hint">Converteer muziek naar .mmpt2 en video naar .mmpt5, de eigen formaten van Stone. Kies een bronmap en een doelmap; je originelen blijven ongewijzigd.</string>
+    <string name="conv_formats">Accepteert MP3, M4A, AAC, FLAC, OGG, Opus en WAV (naar .mmpt2) en MP4-, MKV-, WebM-, MOV-, M4V- en 3GP-video (naar .mmpt5, met eigen videocodec; elke video duurt een paar minuten).</string>
     <string name="conv_source">Bronmap</string>
     <string name="conv_destination">Doelmap</string>
     <string name="conv_no_folder">Niet gekozen</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">De back-up kon niet worden opgeslagen; het gekozen bestand houdt zijn inhoud.</string>
     <string name="backup_save_failed_lost">De back-up kon niet worden opgeslagen en de vorige inhoud van het gekozen bestand kon niet worden teruggezet.</string>
     <string name="backup_target_too_large">Dat bestand is te groot om te vervangen; kies een ander of maak een nieuw.</string>
+    <string name="play_error_open">Kan ‘%1$s’ niet openen. %2$s</string>
+    <string name="play_error_codec">Deze telefoon heeft geen decoder voor %1$s.</string>
+    <string name="play_error_damaged">Het bestand is beschadigd of is geen audio of video.</string>
+    <string name="play_error_missing">Het bestand is er niet meer of Stone heeft geen toestemming.</string>
+    <string name="play_error_output">Kan de geluidsuitvoer niet openen.</string>
+    <string name="conv_too_long">Te lang om te converteren.</string>
+    <string name="conv_optional">Converteren is optioneel: Stone speelt je bestanden ook af zoals ze zijn.</string>
+    <string name="lite_import">Overnemen uit Stone Lite</string>
+    <string name="lite_import_hint">Bewaar in Stone Lite een back-up (Instellingen › Back-up) en kies dat bestand hier. Alleen wat ontbreekt wordt toegevoegd; er wordt niets uit Stone verwijderd.</string>
+    <string name="lite_import_nothing">Stone heeft alles uit deze back-up al.</string>
+    <string name="lite_import_confirm">Playlists: %1$d\nFavorieten: %2$d\nAfgespeeld: %3$d\nVerborgen bestanden: %4$d\nSongteksten: %5$d</string>
+    <string name="tags_undo">Laatste wijziging ongedaan maken</string>
+    <string name="tags_undone">Wijziging ongedaan gemaakt</string>
+    <string name="tags_confirm_title">Bestand wijzigen?</string>
+    <string name="tags_confirm_message">De tags worden in het bestand geschreven; het geluid verandert niet. Je kunt het later ongedaan maken.</string>
+    <string name="tags_needs_folder">Op deze Android-versie kunnen alleen nummers uit een in Instellingen gekozen map worden bewerkt.</string>
+    <string name="backup_save_failed_unknown">De kopie kon niet worden opgeslagen, en de inhoud van het gekozen bestand kon niet eerst worden gelezen: de eerdere inhoud is mogelijk verloren.</string>
 </resources>

@@ -252,7 +252,7 @@
     <string name="video_metadata_date">ရက်စွဲ</string>
     <string name="video_metadata_genre">အမျိုးအစား</string>
     <string name="video_metadata_frame">လက်ရှိ frame ကို သုံးရန်</string>
-    <string name="video_metadata_internal_status">.mmpt5 ဗီဒီယိုများတွင် ပြောင်းလဲမှုများကို ဖိုင်ကို ပြန်မရေးဘဲ Stone တွင် သိမ်းသည်။</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 ဗီဒီယိုများတွင် ပြောင်းလဲမှုများကို ဖိုင်ကို ပြန်မရေးဘဲ Stone တွင် သိမ်းသည်။</string>
     <string name="video_metadata_saved_native">မက်တာဒေတာကို ဖိုင်ထဲ ရေးပြီး Stone တွင် သိမ်းပြီးပါပြီ။</string>
     <string name="video_metadata_saved_internal">မက်တာဒေတာကို Stone တွင် သိမ်းပြီးပါပြီ၊ မူရင်းဖိုင်ကို မပြောင်းပါ။</string>
     <string name="video_metadata_native_failed">ဖိုင်ကို ပြောင်း၍ မရပါ။ ပြောင်းလဲမှုများကို Stone တွင် သိမ်းထားသည်။</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">ပုံကို သိမ်း၍ မရပါ</string>
     <string name="video_metadata_save_failed">မက်တာဒေတာကို သိမ်း၍ မရပါ</string>
     <string name="device_scan">စက်တစ်ခုလုံး စကင်ဖတ်ရန်</string>
-    <string name="device_scan_subtitle">သင့် .mmpt2 နှင့် .mmpt5 ဖိုင်များကို Android အညွှန်းတွင် ရှာသည်။ မတွေ့လျှင် ၎င်းတို့၏ ဖိုင်တွဲကို ရွေးပါ။</string>
+    <string name="device_scan_subtitle">သင့် MP3, FLAC, MP4, .mmpt2 နှင့် .mmpt5 ဖိုင်များကို Android အညွှန်းတွင် ရှာသည်။ မတွေ့လျှင် ၎င်းတို့၏ ဖိုင်တွဲကို ရွေးပါ။</string>
     <string name="device_scan_hint">Stone သည် Android မီဒီယာအညွှန်းကို သုံးသည်: မြန်ပြီး ဖိုင်တစ်ခုချင်း မဖွင့်ပါ။ ကိုယ်တိုင်ရွေးထားသော ဖိုင်တွဲများလည်း အလုပ်လုပ်သည်။</string>
     <string name="auto_rescan">အလိုအလျောက် စကင်ဖတ်ခြင်း</string>
     <string name="auto_rescan_subtitle">Stone ကို ဖွင့်သည့်အခါ စာကြည့်တိုက်ကို အပ်ဒိတ်လုပ်သည် (အများဆုံး ၁၅ မိနစ်တစ်ကြိမ်)။</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">ခွင့်ပြုရန်</string>
     <string name="device_scan_open_settings">အက်ပ်ဆက်တင်များ ဖွင့်ရန်</string>
     <string name="tags_saved_in_file">တဂ်များကို မူရင်းဖိုင်ထဲ သိမ်းပြီးပါပြီ။</string>
-    <string name="tags_format_unsupported">တဂ်များကို .mmpt2 ဖိုင်များတွင်သာ ပြင်နိုင်သည်။ ဤဖိုင်ကို အရင် ပြောင်းပါ။</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3၊ M4A၊ FLAC နှင့် OGG ဖိုင်များ၏ တဂ်များကိုသာ တည်းဖြတ်နိုင်သည်။</string>
     <string name="audio_mode_sleepy">အိပ်ရေး</string>
     <string name="audio_mode_sleepy_info" formatted="false">အိပ်ရာပေါ်တွင် မနှောင့်ယှက်ဘဲ နားထောင်ရန်: အမြင့်ဆုံးအသံ 10 % တွင်ရှိပြီး အလွန်နိမ့်သော အဆင့်များကို ညင်သာစွာ ကြားရသည်။ ဘက်ထရီ ချွေတာသည်။</string>
     <string name="audio_mode_sports">အားကစား</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">သီချင်းနှင့်အတူ လိုက်ရန်</string>
     <string name="lyrics_file_saved">စာသားကို ဖိုင်ထဲတွင်လည်း သိမ်းပြီးပါပြီ: သီချင်းကို ပို့သည့်အခါ အတူပါသွားမည်။</string>
     <string name="lyrics_file_failed">စာသားကို Stone တွင် သိမ်းပြီးသော်လည်း ဖိုင်ထဲ မသိမ်းရပါ: %1$s</string>
-    <string name="lyrics_file_unsupported">စာသားကို Stone တွင် သိမ်းပြီးပါပြီ။ .mmpt2 ဖိုင်များသာ စာသားကို အတွင်း၌ သိမ်းနိုင်သည်။</string>
+    <string name="lyrics_file_unsupported">စာသားကို Stone တွင် သိမ်းပြီးပါပြီ။ .mmpt2, MP3, M4A, FLAC, OGG ဖိုင်များသာ စာသားကို အတွင်း၌ သိမ်းနိုင်သည်။</string>
     <string name="settings_section_audio">အသံ</string>
     <string name="settings_section_notifications">အသိပေးချက်များ</string>
     <string name="personalization_title">အပြင်အဆင်နှင့် စိတ်ကြိုက်ပြင်ဆင်ခြင်း</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">ပိတ်</string>
     <string name="motor_folder">ဦးတည်ရာ ဖိုင်တွဲ</string>
     <string name="conv_menu">ပြောင်းလဲကိရိယာ</string>
-    <string name="conv_hint">သီချင်းကို .mmpt2 နှင့် ဗီဒီယိုကို .mmpt5 သို့ — Stone ၏ ကိုယ်ပိုင်ဖော်မတ်များ — ပြောင်းပါ: ၎င်းတို့ကိုသာ ဖွင့်နိုင်သည်။ မူရင်းနှင့် ဦးတည်ရာ ဖိုင်တွဲများကို ရွေးပါ၊ မူရင်းဖိုင်များ မပြောင်းပါ။</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, WAV (.mmpt2 သို့) နှင့် MP4, MOV, M4V, 3GP ဗီဒီယိုများ (.mmpt5 သို့၊ ကိုယ်ပိုင် ဗီဒီယိုကုဒ်ဖြင့်၊ ဗီဒီယိုတစ်ခုလျှင် မိနစ်အနည်းငယ်) ကို လက်ခံသည်။</string>
+    <string name="conv_hint">သီချင်းကို .mmpt2 နှင့် ဗီဒီယိုကို .mmpt5 သို့ — Stone ၏ ကိုယ်ပိုင်ဖော်မတ်များ — ပြောင်းပါ။ မူရင်းနှင့် ဦးတည်ရာ ဖိုင်တွဲများကို ရွေးပါ၊ မူရင်းဖိုင်များ မပြောင်းပါ။</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus, WAV (.mmpt2 သို့) နှင့် MP4, MKV, WebM, MOV, M4V, 3GP ဗီဒီယိုများ (.mmpt5 သို့၊ ကိုယ်ပိုင် ဗီဒီယိုကုဒ်ဖြင့်၊ ဗီဒီယိုတစ်ခုလျှင် မိနစ်အနည်းငယ်) ကို လက်ခံသည်။</string>
     <string name="conv_source">မူရင်း ဖိုင်တွဲ</string>
     <string name="conv_destination">ဦးတည်ရာ ဖိုင်တွဲ</string>
     <string name="conv_no_folder">မရွေးရသေးပါ</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">အရန်ကို မသိမ်းနိုင်ပါ။ ရွေးထားသောဖိုင်တွင် ယခင်အတိုင်း ရှိနေပါသည်။</string>
     <string name="backup_save_failed_lost">အရန်ကို မသိမ်းနိုင်သလို ရွေးထားသောဖိုင်၏ ယခင်အကြောင်းအရာကိုလည်း ပြန်မထားနိုင်ပါ။</string>
     <string name="backup_target_too_large">ထိုဖိုင်သည် အစားထိုးရန် ကြီးလွန်းသည်။ အခြားတစ်ခု ရွေးပါ သို့မဟုတ် အသစ်ဖန်တီးပါ။</string>
+    <string name="play_error_open">“%1$s” ကို ဖွင့်၍မရပါ။ %2$s</string>
+    <string name="play_error_codec">ဤဖုန်းတွင် %1$s အတွက် ဒီကုဒ်ဒါ မရှိပါ။</string>
+    <string name="play_error_damaged">ဖိုင်ပျက်နေသည် သို့မဟုတ် အသံ၊ ဗီဒီယို မဟုတ်ပါ။</string>
+    <string name="play_error_missing">ဖိုင်မရှိတော့ပါ သို့မဟုတ် Stone တွင် ခွင့်ပြုချက်မရှိပါ။</string>
+    <string name="play_error_output">အသံထွက်ပေါက်ကို ဖွင့်၍မရပါ။</string>
+    <string name="conv_too_long">ပြောင်းရန် ရှည်လွန်းသည်။</string>
+    <string name="conv_optional">ပြောင်းခြင်းသည် ရွေးချယ်နိုင်သည်: Stone သည် သင့်ဖိုင်များကို မူလအတိုင်းလည်း ဖွင့်ပေးသည်။</string>
+    <string name="lite_import">Stone Lite မှ ယူလာရန်</string>
+    <string name="lite_import_hint">Stone Lite တွင် မိတ္တူသိမ်းပြီး (ဆက်တင်များ › အရန်သိမ်းခြင်း) ထိုဖိုင်ကို ဤနေရာတွင် ရွေးပါ။ မရှိသေးသည်များကိုသာ ထည့်ပြီး Stone မှ မည်သည်ကိုမျှ မဖျက်ပါ။</string>
+    <string name="lite_import_nothing">ထိုမိတ္တူရှိ အရာအားလုံး Stone တွင် ရှိပြီးသားဖြစ်သည်။</string>
+    <string name="lite_import_confirm">ဖွင့်စာရင်းများ: %1$d\nအကြိုက်ဆုံး: %2$d\nဖွင့်အကြိမ်: %3$d\nဖျောက်ထားသောဖိုင်များ: %4$d\nသီချင်းစာသား: %5$d</string>
+    <string name="tags_undo">နောက်ဆုံးပြောင်းလဲမှုကို ပြန်ဖျက်ရန်</string>
+    <string name="tags_undone">ပြောင်းလဲမှုကို ပြန်ဖျက်ပြီး</string>
+    <string name="tags_confirm_title">ဖိုင်ကို ပြောင်းမလား။</string>
+    <string name="tags_confirm_message">တဂ်များကို ဖိုင်အတွင်း ရေးသည်၊ အသံ မပြောင်းပါ။ နောက်မှ ပြန်ဖျက်နိုင်သည်။</string>
+    <string name="tags_needs_folder">ဤ Android ဗားရှင်းတွင် ဆက်တင်များတွင် ရွေးထားသော ဖိုင်တွဲမှ သီချင်းများကိုသာ တည်းဖြတ်နိုင်သည်။</string>
+    <string name="backup_save_failed_unknown">မိတ္တူကို သိမ်းမရခဲ့ဘဲ ရွေးထားသောဖိုင်တွင် ရှိခဲ့သည်ကိုလည်း ကြိုတင်ဖတ်၍ မရခဲ့ပါ။ ယခင်အကြောင်းအရာ ပျောက်ဆုံးသွားနိုင်သည်။</string>
 </resources>

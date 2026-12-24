@@ -19,6 +19,9 @@ import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.Dispatchers
+import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
@@ -74,6 +77,13 @@ private fun LyricsDocument.editableText(): String = if (synced.isNotEmpty()) {
     var draft by remember(song.id) {
         val text = document.editableText()
         mutableStateOf(TextFieldValue(text, TextRange(text.length)))
+    }
+    // Lyrics inside an MP3, FLAC… are read when the song is shown, not while scanning.
+    LaunchedEffect(song.id) {
+        if (document.plain.isNotEmpty() || overrides.get(song.id) != null) return@LaunchedEffect
+        val inside = withContext(Dispatchers.IO) { LyricsIndex.insideFile(context.applicationContext, song) } ?: return@LaunchedEffect
+        document = LyricsParser.parse(inside)
+        if (draft.text.isEmpty()) draft = TextFieldValue(document.editableText(), TextRange(document.editableText().length))
     }
     val lines = if (document.synced.isNotEmpty()) document.synced else
         document.plain.mapIndexed { index, value -> LyricLine(index.toLong(), value) }
@@ -152,10 +162,11 @@ private fun LyricsDocument.editableText(): String = if (synced.isNotEmpty()) {
                         }
                     }) { Text(stringResource(R.string.lyrics_paste)) }
                     Button(enabled = draft.text.isNotBlank(), onClick = {
+                        val previous = overrides.get(song.id)
                         overrides.put(song.id, draft.text)
                         document = LyricsParser.parse(draft.text)
                         // Also inside the song file, so sharing it shares the lyrics.
-                        writeToFile(song, draft.text)
+                        writeToFile(song, draft.text, previous)
                         editor = false
                     }) { Text(stringResource(R.string.save)) }
                 }
@@ -234,9 +245,10 @@ private fun LyricsDocument.editableText(): String = if (synced.isNotEmpty()) {
                     editor = true
                 }) { Icon(Icons.Outlined.Edit, stringResource(R.string.lyrics_edit)) }
                 IconButton(onClick = {
+                    val previous = overrides.get(song.id)
                     overrides.clear(song.id)
                     overrides.deleteOffset(song.id)
-                    writeToFile(song, "")
+                    writeToFile(song, "", previous)
                     document = LyricsDocument(emptyList(), emptyList())
                     val text = document.editableText()
                     draft = TextFieldValue(text, TextRange(text.length))

@@ -12,8 +12,8 @@ android {
         applicationId = "com.zirakusa.stone.kotlin.preview"
         minSdk = 26
         targetSdk = 35
-        versionCode = 113
-        versionName = "1.9.1"
+        versionCode = 114
+        versionName = "2.0.0"
         // Solo las arquitecturas para las que se compila el núcleo Rust (motor/).
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
@@ -69,6 +69,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
+    // Etiquetas de MP3, M4A, FLAC y OGG (LGPL 2.1, sin modificar; no lleva códecs). Ver assets/legal/licenses_*.md.
+    implementation("net.jthink:jaudiotagger:3.0.1")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.18")
     testImplementation("androidx.compose.ui:ui-test-junit4")

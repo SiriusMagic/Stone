@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Дата</string>
     <string name="video_metadata_genre">Жанр</string>
     <string name="video_metadata_frame">Використати поточний кадр</string>
-    <string name="video_metadata_internal_status">Зміни відео .mmpt5 зберігаються в Stone без перезапису файлу.</string>
+    <string name="video_metadata_internal_status">Зміни відео MP4 / .mmpt5 зберігаються в Stone без перезапису файлу.</string>
     <string name="video_metadata_saved_native">Метадані записано у файл і збережено в Stone.</string>
     <string name="video_metadata_saved_internal">Метадані збережено в Stone; вихідний файл не змінено.</string>
     <string name="video_metadata_native_failed">Не вдалося змінити файл. Зміни збережено в Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Не вдалося зберегти зображення</string>
     <string name="video_metadata_save_failed">Не вдалося зберегти метадані</string>
     <string name="device_scan">Сканувати весь пристрій</string>
-    <string name="device_scan_subtitle">Шукає ваші файли .mmpt2 і .mmpt5 в індексі Android. Якщо їх немає, виберіть їхню папку.</string>
+    <string name="device_scan_subtitle">Шукає ваші файли MP3, FLAC, MP4, .mmpt2 і .mmpt5 в індексі Android. Якщо їх немає, виберіть їхню папку.</string>
     <string name="device_scan_hint">Stone використовує медіаіндекс Android: це швидко й не відкриває кожен файл. Вибрані вручну папки також працюють далі.</string>
     <string name="auto_rescan">Сканувати автоматично</string>
     <string name="auto_rescan_subtitle">Оновлює медіатеку під час відкриття Stone (не частіше ніж раз на 15 хвилин).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Надати доступ</string>
     <string name="device_scan_open_settings">Відкрити налаштування застосунку</string>
     <string name="tags_saved_in_file">Теги збережено у вихідному файлі.</string>
-    <string name="tags_format_unsupported">Теги можна редагувати лише у файлах .mmpt2. Спочатку конвертуйте цей файл.</string>
+    <string name="tags_format_unsupported">Можна редагувати лише теги файлів .mmpt2, MP3, M4A, FLAC і OGG.</string>
     <string name="audio_mode_sleepy">Сон</string>
     <string name="audio_mode_sleepy_info" formatted="false">Щоб слухати в ліжку й нікому не заважати: максимальна гучність лишається на 10 %, а найтихіші рівні звучать м’яко. Економить заряд.</string>
     <string name="audio_mode_sports">Спорт</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Стежити за піснею</string>
     <string name="lyrics_file_saved">Текст збережено й усередині файлу: під час надсилання він іде разом із піснею.</string>
     <string name="lyrics_file_failed">Текст збережено в Stone, але не у файлі: %1$s</string>
-    <string name="lyrics_file_unsupported">Текст збережено в Stone. Зберігати текст усередині файлу можуть лише файли .mmpt2.</string>
+    <string name="lyrics_file_unsupported">Текст збережено в Stone. Зберігати текст усередині файлу можуть лише файли .mmpt2, MP3, M4A, FLAC, OGG.</string>
     <string name="settings_section_audio">Звук</string>
     <string name="settings_section_notifications">Сповіщення</string>
     <string name="personalization_title">Тема та персоналізація</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Вимкнено</string>
     <string name="motor_folder">Папка призначення</string>
     <string name="conv_menu">Конвертер</string>
-    <string name="conv_hint">Конвертуйте музику в .mmpt2, а відео в .mmpt5 — власні формати Stone: він відтворює лише їх. Виберіть вихідну папку та папку призначення; оригінальні файли не змінюються.</string>
-    <string name="conv_formats">Приймає MP3, M4A, AAC, FLAC, OGG і WAV (у .mmpt2) та відео MP4, MOV, M4V і 3GP (у .mmpt5, із власним відеокодеком; кожне відео займає кілька хвилин).</string>
+    <string name="conv_hint">Конвертуйте музику в .mmpt2, а відео в .mmpt5 — власні формати Stone. Виберіть вихідну папку та папку призначення; оригінальні файли не змінюються.</string>
+    <string name="conv_formats">Приймає MP3, M4A, AAC, FLAC, OGG, Opus і WAV (у .mmpt2) та відео MP4, MKV, WebM, MOV, M4V і 3GP (у .mmpt5, із власним відеокодеком; кожне відео займає кілька хвилин).</string>
     <string name="conv_source">Вихідна папка</string>
     <string name="conv_destination">Папка призначення</string>
     <string name="conv_no_folder">Не вибрано</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Не вдалося зберегти копію; вибраний файл зберіг попередній вміст.</string>
     <string name="backup_save_failed_lost">Не вдалося зберегти копію й повернути попередній вміст вибраного файлу.</string>
     <string name="backup_target_too_large">Цей файл завеликий для заміни; виберіть інший або створіть новий.</string>
+    <string name="play_error_open">Не вдалося відкрити «%1$s». %2$s</string>
+    <string name="play_error_codec">На цьому телефоні немає декодера для %1$s.</string>
+    <string name="play_error_damaged">Файл пошкоджено або це не аудіо й не відео.</string>
+    <string name="play_error_missing">Файлу більше немає або Stone не має дозволу.</string>
+    <string name="play_error_output">Не вдалося відкрити виведення звуку.</string>
+    <string name="conv_too_long">Задовга для конвертування.</string>
+    <string name="conv_optional">Конвертувати необов\'язково: Stone відтворює і ваші файли такими, які вони є.</string>
+    <string name="lite_import">Перенести зі Stone Lite</string>
+    <string name="lite_import_hint">У Stone Lite збережіть копію (Налаштування › Резервна копія) і виберіть цей файл тут. Додається лише те, чого бракує; у Stone нічого не видаляється.</string>
+    <string name="lite_import_nothing">У Stone вже є все з цієї копії.</string>
+    <string name="lite_import_confirm">Плейлисти: %1$d\nУлюблене: %2$d\nПрослуховування: %3$d\nПриховані файли: %4$d\nТексти: %5$d</string>
+    <string name="tags_undo">Скасувати останню зміну</string>
+    <string name="tags_undone">Зміну скасовано</string>
+    <string name="tags_confirm_title">Змінити файл?</string>
+    <string name="tags_confirm_message">Теги записуються у файл; звук не змінюється. Пізніше це можна скасувати.</string>
+    <string name="tags_needs_folder">У цій версії Android можна редагувати лише пісні з папки, вибраної в налаштуваннях.</string>
+    <string name="backup_save_failed_unknown">Не вдалося зберегти копію, а вміст вибраного файлу не вдалося прочитати заздалегідь: його попередній вміст міг бути втрачений.</string>
 </resources>

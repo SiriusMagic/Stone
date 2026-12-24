@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Datum</string>
     <string name="video_metadata_genre">Genre</string>
     <string name="video_metadata_frame">Gebruik huidige raam</string>
-    <string name="video_metadata_internal_status">Veranderinge aan .mmpt5-video\'s word in Stone gestoor sonder om die lêer te oorskryf.</string>
+    <string name="video_metadata_internal_status">Veranderinge aan MP4 / .mmpt5-video\'s word in Stone gestoor sonder om die lêer te oorskryf.</string>
     <string name="video_metadata_saved_native">Metadata in die lêer geskryf en in Stone gestoor.</string>
     <string name="video_metadata_saved_internal">Metadata in Stone gestoor; die oorspronklike lêer is nie verander nie.</string>
     <string name="video_metadata_native_failed">Kon nie die lêer verander nie. Die veranderinge is in Stone gestoor.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Kon nie die prent stoor nie</string>
     <string name="video_metadata_save_failed">Kon nie die metadata stoor nie</string>
     <string name="device_scan">Skandeer die hele toestel</string>
-    <string name="device_scan_subtitle">Soek jou .mmpt2- en .mmpt5-lêers in Android se indeks. As hulle nie verskyn nie, kies hul vouer.</string>
+    <string name="device_scan_subtitle">Soek jou MP3, FLAC, MP4, .mmpt2- en .mmpt5-lêers in Android se indeks. As hulle nie verskyn nie, kies hul vouer.</string>
     <string name="device_scan_hint">Stone gebruik Android se media-indeks: dit is vinnig en maak nie elke lêer oop nie. Vouers wat jy self gekies het, werk steeds.</string>
     <string name="auto_rescan">Outomatiese skandering</string>
     <string name="auto_rescan_subtitle">Werk die biblioteek by wanneer Stone oopmaak (hoogstens een keer elke 15 minute).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Verleen toegang</string>
     <string name="device_scan_open_settings">Maak programinstellings oop</string>
     <string name="tags_saved_in_file">Etikette in die oorspronklike lêer gestoor.</string>
-    <string name="tags_format_unsupported">Etikette kan net in .mmpt2-lêers gewysig word. Skakel eers hierdie lêer om.</string>
+    <string name="tags_format_unsupported">Slegs die etikette van .mmpt2, MP3-, M4A-, FLAC- en OGG-lêers kan gewysig word.</string>
     <string name="audio_mode_sleepy">Slaap</string>
     <string name="audio_mode_sleepy_info" formatted="false">Om sonder steurnisse in die bed te luister: die maksimum volume bly op 10 % en die laagste vlakke klink sag. Bespaar battery.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Volg die liedjie</string>
     <string name="lyrics_file_saved">Lirieke ook in die lêer gestoor: hulle reis saam met die liedjie wanneer jy dit stuur.</string>
     <string name="lyrics_file_failed">Lirieke in Stone gestoor, maar nie in die lêer nie: %1$s</string>
-    <string name="lyrics_file_unsupported">Lirieke in Stone gestoor. Net .mmpt2-lêers kan lirieke binne die lêer hou.</string>
+    <string name="lyrics_file_unsupported">Lirieke in Stone gestoor. Net .mmpt2, MP3, M4A, FLAC, OGG-lêers kan lirieke binne die lêer hou.</string>
     <string name="settings_section_audio">Klank</string>
     <string name="settings_section_notifications">Kennisgewings</string>
     <string name="personalization_title">Tema en personalisering</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Af</string>
     <string name="motor_folder">Bestemmingsvouer</string>
     <string name="conv_menu">Omskakelaar</string>
-    <string name="conv_hint">Skakel musiek om na .mmpt2 en video na .mmpt5, Stone se eie formate: dit speel net hulle. Kies die bron- en bestemmingsvouer; die oorspronklikes bly onveranderd.</string>
-    <string name="conv_formats">Aanvaar MP3, M4A, AAC, FLAC, OGG en WAV (na .mmpt2) en video MP4, MOV, M4V en 3GP (na .mmpt5, met sy eie videokodek; elke video neem \'n paar minute).</string>
+    <string name="conv_hint">Skakel musiek om na .mmpt2 en video na .mmpt5, Stone se eie formate. Kies die bron- en bestemmingsvouer; die oorspronklikes bly onveranderd.</string>
+    <string name="conv_formats">Aanvaar MP3, M4A, AAC, FLAC, OGG, Opus en WAV (na .mmpt2) en video MP4, MKV, WebM, MOV, M4V en 3GP (na .mmpt5, met sy eie videokodek; elke video neem \'n paar minute).</string>
     <string name="conv_source">Bronvouer</string>
     <string name="conv_destination">Bestemmingsvouer</string>
     <string name="conv_no_folder">Nie gekies nie</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Die rugsteun kon nie gestoor word nie; die gekose lêer behou wat dit gehad het.</string>
     <string name="backup_save_failed_lost">Die rugsteun kon nie gestoor word nie, en die gekose lêer se inhoud kon nie teruggesit word nie.</string>
     <string name="backup_target_too_large">Daardie lêer is te groot om te vervang; kies ’n ander of skep ’n nuwe.</string>
+    <string name="play_error_open">Kon nie “%1$s” oopmaak nie. %2$s</string>
+    <string name="play_error_codec">Hierdie foon het geen dekodeerder vir %1$s nie.</string>
+    <string name="play_error_damaged">Die lêer is beskadig of is nie oudio of video nie.</string>
+    <string name="play_error_missing">Die lêer is weg of Stone het nie toestemming nie.</string>
+    <string name="play_error_output">Kon nie die klankuitset oopmaak nie.</string>
+    <string name="conv_too_long">Dit is te lank om om te skakel.</string>
+    <string name="conv_optional">Omskakeling is opsioneel: Stone speel ook jou lêers net soos hulle is.</string>
+    <string name="lite_import">Bring van Stone Lite</string>
+    <string name="lite_import_hint">Stoor in Stone Lite \'n rugsteun (Instellings › Rugsteun) en kies daardie lêer hier. Net wat ontbreek word bygevoeg; niks in Stone word uitgevee nie.</string>
+    <string name="lite_import_nothing">Stone het reeds alles in daardie rugsteun.</string>
+    <string name="lite_import_confirm">Snitlyste: %1$d\nGunstelinge: %2$d\nSpeeltellings: %3$d\nVersteekte lêers: %4$d\nLirieke: %5$d</string>
+    <string name="tags_undo">Ontdoen laaste verandering</string>
+    <string name="tags_undone">Verandering ontdoen</string>
+    <string name="tags_confirm_title">Verander die lêer?</string>
+    <string name="tags_confirm_message">Die etikette word binne die lêer geskryf; die klank verander nie. Jy kan dit later ontdoen.</string>
+    <string name="tags_needs_folder">Op hierdie Android-weergawe kan slegs liedjies uit \'n gids wat in Instellings gekies is, gewysig word.</string>
+    <string name="backup_save_failed_unknown">Die rugsteun kon nie gestoor word nie, en wat die gekose lêer bevat het, kon nie eers gelees word nie: die vorige inhoud is dalk verlore.</string>
 </resources>

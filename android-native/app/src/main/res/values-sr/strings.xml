@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Датум</string>
     <string name="video_metadata_genre">Жанр</string>
     <string name="video_metadata_frame">Користи тренутни кадар</string>
-    <string name="video_metadata_internal_status">Измене видеа .mmpt5 чувају се у апликацији Stone без преписивања датотеке.</string>
+    <string name="video_metadata_internal_status">Измене видеа MP4 / .mmpt5 чувају се у апликацији Stone без преписивања датотеке.</string>
     <string name="video_metadata_saved_native">Метаподаци су уписани у датотеку и сачувани у апликацији Stone.</string>
     <string name="video_metadata_saved_internal">Метаподаци су сачувани у апликацији Stone; оригинална датотека није промењена.</string>
     <string name="video_metadata_native_failed">Датотека није могла да се измени. Измене су сачуване у апликацији Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Слика није могла да се сачува</string>
     <string name="video_metadata_save_failed">Метаподаци нису могли да се сачувају</string>
     <string name="device_scan">Скенирај цео уређај</string>
-    <string name="device_scan_subtitle">Тражи ваше датотеке .mmpt2 и .mmpt5 у индексу Андроида. Ако се не појаве, изаберите њихову фасциклу.</string>
+    <string name="device_scan_subtitle">Тражи ваше датотеке MP3, FLAC, MP4, .mmpt2 и .mmpt5 у индексу Андроида. Ако се не појаве, изаберите њихову фасциклу.</string>
     <string name="device_scan_hint">Stone користи медијски индекс Андроида: брз је и не отвара сваку датотеку. Ручно изабране фасцикле и даље раде.</string>
     <string name="auto_rescan">Аутоматско скенирање</string>
     <string name="auto_rescan_subtitle">Ажурира библиотеку при отварању апликације Stone (највише једном на 15 минута).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Одобри приступ</string>
     <string name="device_scan_open_settings">Отвори подешавања апликације</string>
     <string name="tags_saved_in_file">Ознаке су сачуване у оригиналној датотеци.</string>
-    <string name="tags_format_unsupported">Ознаке могу да се мењају само у датотекама .mmpt2. Прво конвертујте ову датотеку.</string>
+    <string name="tags_format_unsupported">Могу да се мењају само ознаке датотека .mmpt2, MP3, M4A, FLAC и OGG.</string>
     <string name="audio_mode_sleepy">Спавање</string>
     <string name="audio_mode_sleepy_info" formatted="false">За слушање у кревету без ометања: максимална јачина остаје на 10 %, а најнижи нивои звуче благо. Штеди батерију.</string>
     <string name="audio_mode_sports">Спорт</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Прати песму</string>
     <string name="lyrics_file_saved">Текст је сачуван и у датотеци: путује са песмом када је пошаљете.</string>
     <string name="lyrics_file_failed">Текст је сачуван у апликацији Stone, али не и у датотеци: %1$s</string>
-    <string name="lyrics_file_unsupported">Текст је сачуван у апликацији Stone. Само датотеке .mmpt2 могу да чувају текст у себи.</string>
+    <string name="lyrics_file_unsupported">Текст је сачуван у апликацији Stone. Само датотеке .mmpt2, MP3, M4A, FLAC, OGG могу да чувају текст у себи.</string>
     <string name="settings_section_audio">Звук</string>
     <string name="settings_section_notifications">Обавештења</string>
     <string name="personalization_title">Тема и прилагођавање</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Искључено</string>
     <string name="motor_folder">Одредишна фасцикла</string>
     <string name="conv_menu">Конвертор</string>
-    <string name="conv_hint">Конвертујте музику у .mmpt2 и видео у .mmpt5, сопствене формате апликације Stone: само њих пушта. Изаберите изворну и одредишну фасциклу; оригинали остају непромењени.</string>
-    <string name="conv_formats">Прихвата MP3, M4A, AAC, FLAC, OGG и WAV (у .mmpt2) и видео MP4, MOV, M4V и 3GP (у .mmpt5, са сопственим видео кодеком; сваки видео траје неколико минута).</string>
+    <string name="conv_hint">Конвертујте музику у .mmpt2 и видео у .mmpt5, сопствене формате апликације Stone. Изаберите изворну и одредишну фасциклу; оригинали остају непромењени.</string>
+    <string name="conv_formats">Прихвата MP3, M4A, AAC, FLAC, OGG, Opus и WAV (у .mmpt2) и видео MP4, MKV, WebM, MOV, M4V и 3GP (у .mmpt5, са сопственим видео кодеком; сваки видео траје неколико минута).</string>
     <string name="conv_source">Изворна фасцикла</string>
     <string name="conv_destination">Одредишна фасцикла</string>
     <string name="conv_no_folder">Није изабрано</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Резервна копија није сачувана; изабрана датотека задржава свој садржај.</string>
     <string name="backup_save_failed_lost">Резервна копија није сачувана, а претходни садржај изабране датотеке није могао да се врати.</string>
     <string name="backup_target_too_large">Та датотека је превелика за замену; изаберите другу или направите нову.</string>
+    <string name="play_error_open">Није могуће отворити „%1$s“. %2$s</string>
+    <string name="play_error_codec">Овај телефон нема декодер за %1$s.</string>
+    <string name="play_error_damaged">Датотека је оштећена или није ни звук ни видео.</string>
+    <string name="play_error_missing">Датотеке више нема или Stone нема дозволу.</string>
+    <string name="play_error_output">Није могуће отворити излаз звука.</string>
+    <string name="conv_too_long">Предуга је за конверзију.</string>
+    <string name="conv_optional">Конверзија није обавезна: Stone пушта и ваше датотеке онакве какве јесу.</string>
+    <string name="lite_import">Пренеси из Stone Lite</string>
+    <string name="lite_import_hint">У апликацији Stone Lite сачувајте копију (Подешавања › Резервна копија) и овде изаберите ту датотеку. Додаје се само оно што недостаје; из Stone се ништа не брише.</string>
+    <string name="lite_import_nothing">Stone већ има све из те копије.</string>
+    <string name="lite_import_confirm">Плејлисте: %1$d\nОмиљене: %2$d\nПуштања: %3$d\nСкривене датотеке: %4$d\nТекстови: %5$d</string>
+    <string name="tags_undo">Опозови последњу измену</string>
+    <string name="tags_undone">Измена је опозвана</string>
+    <string name="tags_confirm_title">Изменити датотеку?</string>
+    <string name="tags_confirm_message">Ознаке се уписују у датотеку; звук се не мења. Касније можете да опозовете.</string>
+    <string name="tags_needs_folder">На овој верзији Android-а могу да се мењају само песме из фасцикле изабране у Подешавањима.</string>
+    <string name="backup_save_failed_unknown">Копија није могла да се сачува, а садржај изабране датотеке није могао претходно да се прочита: њен ранији садржај је можда изгубљен.</string>
 </resources>

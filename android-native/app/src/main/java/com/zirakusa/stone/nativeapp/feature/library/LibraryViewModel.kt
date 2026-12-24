@@ -34,7 +34,9 @@ data class LibraryState(val songs: List<Song> = emptyList(), val scanning: Boole
     /** Ajustes › Archivos ocultos: «Ocultar» and the recordings Stone hides on its own. */
     val hiddenSongs: List<Song> = emptyList(),
     val playlistCovers: Map<String, String> = emptyMap(),
-    val unreadableFolders: List<String> = emptyList())
+    val unreadableFolders: List<String> = emptyList(),
+    /** Originales que no se ven porque se ve su conversión (ver `ConvertedTwins`). */
+    val convertedOriginals: Int = 0)
 
 class LibraryViewModel(application: Application) : AndroidViewModel(application) {
     private data class UserSnapshot(val playlists: List<StonePlaylist>, val favorites: Set<String>,
@@ -58,7 +60,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         mutable.update { it.copy(songs = songs, playlists = user.playlists,
             favoriteIds = user.favorites, recentIds = user.recent,
             playCounts = user.counts,
-            deletedSongs = cached.deletedSongs, hiddenSongs = cached.hiddenSongs, playlistCovers = user.playlistCovers, loading = false) }
+            deletedSongs = cached.deletedSongs, hiddenSongs = cached.hiddenSongs, playlistCovers = user.playlistCovers, loading = false,
+            convertedOriginals = cached.convertedOriginals) }
     }
     private var loadJob: Job = loadCached()
     private var released = false
@@ -89,13 +92,17 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         val user = readUserSnapshot(cached.songs)
         mutable.update { it.copy(songs = cached.songs, deletedSongs = cached.deletedSongs, hiddenSongs = cached.hiddenSongs,
             playlists = user.playlists, favoriteIds = user.favorites, recentIds = user.recent, playCounts = user.counts,
-            playlistCovers = user.playlistCovers) }
+            playlistCovers = user.playlistCovers, convertedOriginals = cached.convertedOriginals) }
     }
 
     /** Vuelve a pintar lo guardado (rápido: no recorre carpetas). */
     private suspend fun showSaved() {
         val saved = repository.cached()
-        mutable.update { it.copy(songs = saved.songs, deletedSongs = saved.deletedSongs, hiddenSongs = saved.hiddenSongs) }
+        // Una canción recién convertida hereda favorita, listas y contador de su original.
+        val user = readUserSnapshot(saved.songs)
+        mutable.update { it.copy(songs = saved.songs, deletedSongs = saved.deletedSongs, hiddenSongs = saved.hiddenSongs,
+            playlists = user.playlists, favoriteIds = user.favorites, playCounts = user.counts,
+            convertedOriginals = saved.convertedOriginals) }
     }
 
     /** Refreshes which songs have lyrics (background, cached per file). */
@@ -128,7 +135,8 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         if (released) { released = false; loadJob = loadCached() }
         val s = settings.read()
         // «Escanear solo una vez»: al arrancar la app se escanea; las veces siguientes, no.
-        if (s.autoRescan && !(s.scanOnceOnLaunch && scannedThisLaunch)) { scannedThisLaunch = true; refresh(false) }
+        val upgrade = !scannedThisLaunch && repository.outdated()
+        if (upgrade || (s.autoRescan && !(s.scanOnceOnLaunch && scannedThisLaunch))) { scannedThisLaunch = true; refresh(false) }
     }
 
     /**
@@ -264,16 +272,17 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
         mutable.update { it.copy(scanning = true, failed = false) }
         try {
             val known = mutable.value.songs.mapTo(HashSet()) { it.id }
+            // Recién actualizado desde Stone 1.x, los MP3 de siempre aparecen por primera vez: no son «música nueva».
+            val upgrade = repository.outdated()
             repository.refresh(manual)?.let { refreshed ->
                 val songs = refreshed.songs
                 // Only after a first index exists, so a fresh install does not announce the whole library.
-                if (known.isNotEmpty() && settings.read().notifyNewFiles)
+                if (known.isNotEmpty() && !upgrade && settings.read().notifyNewFiles)
                     runCatching { NewFilesNotifier.notify(getApplication(), songs.filter { it.id !in known }) }
-                val (favorites, counts) = withContext(Dispatchers.IO) {
-                    userStore.favoriteIds() to userStore.playCounts(songs)
-                }
+                val user = readUserSnapshot(songs)
                 mutable.update { it.copy(songs = songs, deletedSongs = refreshed.deletedSongs, hiddenSongs = refreshed.hiddenSongs,
-                    favoriteIds = favorites, playCounts = counts, unreadableFolders = refreshed.unreadable) }
+                    playlists = user.playlists, favoriteIds = user.favorites, playCounts = user.counts, unreadableFolders = refreshed.unreadable,
+                    convertedOriginals = refreshed.convertedOriginals) }
                 indexLyrics()
                 // «Música nueva»: originales sin convertir en la carpeta de origen del convertidor.
                 viewModelScope.launch(Dispatchers.IO) { runCatching { NewMusicOffer.check(getApplication()) } }

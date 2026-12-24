@@ -15,7 +15,7 @@ import java.lang.ref.WeakReference
  * ajusta al tamaño del video según [resizeMode]: entero con bandas, recortado para llenar, o estirado.
  */
 class StoneVideoView(context: Context) : FrameLayout(context) {
-    private val surfaceView = SurfaceView(context)
+    private var surfaceView = SurfaceView(context)
     private var size = VideoSize.UNKNOWN
 
     var resizeMode: Int = RESIZE_MODE_FIT
@@ -34,10 +34,23 @@ class StoneVideoView(context: Context) : FrameLayout(context) {
 
     private val listener = object : StonePlayer.Listener {
         override fun onVideoSizeChanged(size: VideoSize) { this@StoneVideoView.size = size; requestLayout() }
+        override fun onVideoSurfaceSpent() { renewSurface() }
     }
 
     init {
         setBackgroundColor(Color.BLACK)
+        mount()
+    }
+
+    /** Otra superficie: en la que pintó el motor un `.mmpt5`, Android no deja entrar a un decodificador del teléfono. */
+    private fun renewSurface() {
+        if (owner?.get() !== this) return
+        removeView(surfaceView)
+        surfaceView = SurfaceView(context)
+        mount()
+    }
+
+    private fun mount() {
         addView(surfaceView, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT, Gravity.CENTER))
         surfaceView.holder.addCallback(object : SurfaceHolder.Callback {
             override fun surfaceCreated(holder: SurfaceHolder) = attach()

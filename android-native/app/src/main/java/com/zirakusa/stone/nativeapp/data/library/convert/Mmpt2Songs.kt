@@ -124,6 +124,7 @@ class Mmpt2Songs(context: Context) {
             artworkUri = if (info.hasCover) cover(uri, size, modified) else "",
             genre = info.genre,
             language = info.language,
+            fileName = name,
         )
     }
 

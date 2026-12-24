@@ -5,6 +5,7 @@ import android.net.Uri
 import android.os.SystemClock
 import androidx.core.content.edit
 import androidx.core.net.toUri
+import com.zirakusa.stone.core.ConvertedTwins
 import com.zirakusa.stone.core.Hidden
 import com.zirakusa.stone.core.RefreshPolicy
 import com.zirakusa.stone.core.Song
@@ -16,12 +17,15 @@ import kotlinx.coroutines.withContext
 import com.zirakusa.stone.nativeapp.data.library.tags.VideoMetadataStore
 import com.zirakusa.stone.nativeapp.data.library.user.SongDispositionStore
 import com.zirakusa.stone.nativeapp.data.library.user.SongFileDeleter
+import com.zirakusa.stone.nativeapp.data.library.user.TwinInheritance
 import com.zirakusa.stone.nativeapp.automation.gosbi.GosbiWriter
 
 /** [unreadable]: carpetas elegidas que esta vez no se pudieron leer (permiso perdido, carpeta borrada…). */
 data class CachedLibrary(val songs: List<Song>, val deletedSongs: List<Song>, val unreadable: List<String> = emptyList(),
     /** Ajustes › Archivos ocultos: chosen with «Ocultar» or recordings ([com.zirakusa.stone.core.Hidden]). */
-    val hiddenSongs: List<Song> = emptyList())
+    val hiddenSongs: List<Song> = emptyList(),
+    /** Originales que no se enseñan porque está su conversión. */
+    val convertedOriginals: Int = 0)
 
 class LibraryRepository(context: Context) {
     private val appContext = context.applicationContext
@@ -32,12 +36,16 @@ class LibraryRepository(context: Context) {
     private val disposition = SongDispositionStore(context)
     private val imported = ImportedLibraryStore(context)
     private val mmpt2Songs = com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs(context)
+    private val twins = TwinInheritance(context)
     private val policy = RefreshPolicy()
     private val device = DeviceMediaScanner(appContext)
     private val settings = com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore(appContext)
 
     /** Whole-device scanning is on and Android granted the media permission. */
     fun deviceScanActive(): Boolean = settings.read().deviceScan && DeviceMediaAccess.audioGranted(appContext)
+
+    /** El índice es de Stone 1.x, que no leía MP3, FLAC, MP4…: hay que recorrer las carpetas una vez para sumarlos. */
+    fun outdated(): Boolean = (folders + listOfNotNull(DEVICE_KEY.takeIf { deviceScanActive() })).any(cache::outdated)
     val hasSource: Boolean get() = folders.isNotEmpty() || deviceScanActive()
 
     /**
@@ -118,7 +126,7 @@ class LibraryRepository(context: Context) {
             success = true
             // La copia para Arka en Descargas/model es opcional: si Android no deja escribirla, la biblioteca sigue.
             runCatching { GosbiWriter.write(songs) }
-            entries(songs).copy(unreadable = unreadable)
+            withContext(Dispatchers.IO) { entries(songs) }.copy(unreadable = unreadable)
         } finally { policy.finish(success, SystemClock.elapsedRealtime()) }
     }
 
@@ -148,7 +156,15 @@ class LibraryRepository(context: Context) {
         val present = songs.filterNot { it.id in purged }.map(videoMetadata::applyToSong)
         val split = Hidden.split(present, disposition.deletedIds(), disposition.hiddenIds(), disposition.shownIds(),
             settings.read().scanFilter)
-        return CachedLibrary(split.visible, split.deleted, hiddenSongs = split.hidden)
+        // De un original y su conversión se ve solo la conversión (una oculta por la persona también cuenta; una en la
+        // papelera, no: entonces vuelve a verse el original).
+        val pairs = ConvertedTwins.of((split.visible + split.hidden).map { song ->
+            val name = song.fileName.ifEmpty { LibraryFormats.nameOfUri(song.uri) }
+            ConvertedTwins.File(song, name, own = LibraryFormats.isOwn(name))
+        })
+        runCatching { twins.apply(pairs) }
+        return CachedLibrary(split.visible.filterNot { it.id in pairs }, split.deleted, hiddenSongs = split.hidden.filterNot { it.id in pairs },
+            convertedOriginals = pairs.size)
     }
 
     private companion object { const val DEVICE_KEY = "device://mediastore"; const val MOTOR_KEY = "motor://mmpt2" }

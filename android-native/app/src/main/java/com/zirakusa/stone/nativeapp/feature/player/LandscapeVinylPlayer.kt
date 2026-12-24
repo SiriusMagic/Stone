@@ -171,8 +171,11 @@ private fun angleOf(point: Offset, cx: Float, cy: Float): Float =
         val id = song?.id ?: return@produceState
         value = withContext(Dispatchers.IO) { overrides.get(id) }
     }
-    val document = remember(song?.id, song?.lyrics, song?.syncedLyrics, custom) {
-        custom?.let(LyricsParser::parse) ?: song?.lyricsDocument() ?: LyricsDocument(emptyList(), emptyList())
+    val inside by produceState<String?>(null, song?.id) {
+        value = song?.let { withContext(Dispatchers.IO) { com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex.insideFile(context, it) } }
+    }
+    val document = remember(song?.id, song?.lyrics, song?.syncedLyrics, custom, inside) {
+        custom?.let(LyricsParser::parse) ?: inside?.let(LyricsParser::parse) ?: song?.lyricsDocument() ?: LyricsDocument(emptyList(), emptyList())
     }
     val lines = if (document.isTimed) document.synced.map { it.text.ifBlank { "♪" } } else document.plain
     val active = if (document.isTimed) LyricsParser.activeIndex(document.synced, positionMs) else -1

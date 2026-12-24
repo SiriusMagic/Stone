@@ -165,6 +165,13 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             AudioDiagnostics.log(getApplication(), "Player.onPlayerError($message)",
                 state = diagnosticState(controller), includeSystemEffects = true)
         }
+        // Una sola nota a la vez, aunque se salten varias seguidas.
+        private var skippedNote: android.widget.Toast? = null
+        override fun onSkipped(message: String) {
+            AudioDiagnostics.log(getApplication(), "Player.onSkipped($message)", state = diagnosticState(controller))
+            skippedNote?.cancel()
+            skippedNote = android.widget.Toast.makeText(getApplication(), message, android.widget.Toast.LENGTH_LONG).also { it.show() }
+        }
     }
 
     /** The service lives in the same process: binding hands over its player directly (no Media3 controller). */

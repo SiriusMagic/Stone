@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Datum</string>
     <string name="video_metadata_genre">Žanr</string>
     <string name="video_metadata_frame">Upotrijebi trenutačni okvir</string>
-    <string name="video_metadata_internal_status">Promjene videozapisa .mmpt5 spremaju se u Stone bez prepisivanja datoteke.</string>
+    <string name="video_metadata_internal_status">Promjene videozapisa MP4 / .mmpt5 spremaju se u Stone bez prepisivanja datoteke.</string>
     <string name="video_metadata_saved_native">Metapodaci zapisani u datoteku i spremljeni u Stone.</string>
     <string name="video_metadata_saved_internal">Metapodaci spremljeni u Stone; izvorna datoteka nije promijenjena.</string>
     <string name="video_metadata_native_failed">Datoteku nije moguće promijeniti. Promjene su spremljene u Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Sliku nije moguće spremiti</string>
     <string name="video_metadata_save_failed">Metapodatke nije moguće spremiti</string>
     <string name="device_scan">Skeniraj cijeli uređaj</string>
-    <string name="device_scan_subtitle">Traži vaše datoteke .mmpt2 i .mmpt5 u indeksu Androida. Ako se ne pojave, odaberite njihovu mapu.</string>
+    <string name="device_scan_subtitle">Traži vaše datoteke MP3, FLAC, MP4, .mmpt2 i .mmpt5 u indeksu Androida. Ako se ne pojave, odaberite njihovu mapu.</string>
     <string name="device_scan_hint">Stone koristi medijski indeks Androida: brz je i ne otvara svaku datoteku. Ručno odabrane mape i dalje rade.</string>
     <string name="auto_rescan">Automatsko skeniranje</string>
     <string name="auto_rescan_subtitle">Ažurira knjižnicu pri otvaranju aplikacije Stone (najviše jednom svakih 15 minuta).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Odobri pristup</string>
     <string name="device_scan_open_settings">Otvori postavke aplikacije</string>
     <string name="tags_saved_in_file">Oznake spremljene u izvornu datoteku.</string>
-    <string name="tags_format_unsupported">Oznake se mogu uređivati samo u datotekama .mmpt2. Najprije pretvorite ovu datoteku.</string>
+    <string name="tags_format_unsupported">Mogu se uređivati samo oznake datoteka .mmpt2, MP3, M4A, FLAC i OGG.</string>
     <string name="audio_mode_sleepy">Spavanje</string>
     <string name="audio_mode_sleepy_info" formatted="false">Za slušanje u krevetu bez ometanja: maksimalna glasnoća ostaje na 10 %, a najniže razine zvuče blago. Štedi bateriju.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Prati pjesmu</string>
     <string name="lyrics_file_saved">Tekst spremljen i u datoteku: putuje s pjesmom kada je pošaljete.</string>
     <string name="lyrics_file_failed">Tekst spremljen u Stone, ali ne i u datoteku: %1$s</string>
-    <string name="lyrics_file_unsupported">Tekst spremljen u Stone. Samo datoteke .mmpt2 mogu čuvati tekst unutar datoteke.</string>
+    <string name="lyrics_file_unsupported">Tekst spremljen u Stone. Samo datoteke .mmpt2, MP3, M4A, FLAC, OGG mogu čuvati tekst unutar datoteke.</string>
     <string name="settings_section_audio">Zvuk</string>
     <string name="settings_section_notifications">Obavijesti</string>
     <string name="personalization_title">Tema i prilagodba</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Isključeno</string>
     <string name="motor_folder">Odredišna mapa</string>
     <string name="conv_menu">Pretvarač</string>
-    <string name="conv_hint">Pretvorite glazbu u .mmpt2 i video u .mmpt5, vlastite formate aplikacije Stone: samo njih reproducira. Odaberite izvornu i odredišnu mapu; izvornici ostaju nepromijenjeni.</string>
-    <string name="conv_formats">Prihvaća MP3, M4A, AAC, FLAC, OGG i WAV (u .mmpt2) te video MP4, MOV, M4V i 3GP (u .mmpt5, s vlastitim video kodekom; svaki videozapis traje nekoliko minuta).</string>
+    <string name="conv_hint">Pretvorite glazbu u .mmpt2 i video u .mmpt5, vlastite formate aplikacije Stone. Odaberite izvornu i odredišnu mapu; izvornici ostaju nepromijenjeni.</string>
+    <string name="conv_formats">Prihvaća MP3, M4A, AAC, FLAC, OGG, Opus i WAV (u .mmpt2) te video MP4, MKV, WebM, MOV, M4V i 3GP (u .mmpt5, s vlastitim video kodekom; svaki videozapis traje nekoliko minuta).</string>
     <string name="conv_source">Izvorna mapa</string>
     <string name="conv_destination">Odredišna mapa</string>
     <string name="conv_no_folder">Nije odabrano</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Sigurnosna kopija nije spremljena; odabrana datoteka zadržava svoj sadržaj.</string>
     <string name="backup_save_failed_lost">Sigurnosna kopija nije spremljena, a prijašnji sadržaj odabrane datoteke nije se mogao vratiti.</string>
     <string name="backup_target_too_large">Ta je datoteka prevelika za zamjenu; odaberite drugu ili izradite novu.</string>
+    <string name="play_error_open">Nije moguće otvoriti „%1$s”. %2$s</string>
+    <string name="play_error_codec">Ovaj telefon nema dekoder za %1$s.</string>
+    <string name="play_error_damaged">Datoteka je oštećena ili nije ni zvuk ni video.</string>
+    <string name="play_error_missing">Datoteke više nema ili Stone nema dopuštenje.</string>
+    <string name="play_error_output">Nije moguće otvoriti izlaz zvuka.</string>
+    <string name="conv_too_long">Preduga je za pretvorbu.</string>
+    <string name="conv_optional">Pretvorba nije obavezna: Stone reproducira i vaše datoteke onakve kakve jesu.</string>
+    <string name="lite_import">Prenesi iz Stone Lite</string>
+    <string name="lite_import_hint">U aplikaciji Stone Lite spremite kopiju (Postavke › Sigurnosna kopija) i ovdje odaberite tu datoteku. Dodaje se samo ono što nedostaje; iz Stonea se ništa ne briše.</string>
+    <string name="lite_import_nothing">Stone već ima sve iz te kopije.</string>
+    <string name="lite_import_confirm">Popisi: %1$d\nFavoriti: %2$d\nReprodukcije: %3$d\nSkrivene datoteke: %4$d\nTekstovi: %5$d</string>
+    <string name="tags_undo">Poništi zadnju promjenu</string>
+    <string name="tags_undone">Promjena poništena</string>
+    <string name="tags_confirm_title">Promijeniti datoteku?</string>
+    <string name="tags_confirm_message">Oznake se zapisuju u datoteku; zvuk se ne mijenja. Kasnije to možete poništiti.</string>
+    <string name="tags_needs_folder">Na ovoj verziji Androida mogu se uređivati samo pjesme iz mape odabrane u Postavkama.</string>
+    <string name="backup_save_failed_unknown">Kopija se nije mogla spremiti, a sadržaj odabrane datoteke nije se mogao prije pročitati: njezin raniji sadržaj možda je izgubljen.</string>
 </resources>

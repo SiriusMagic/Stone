@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Tanggal</string>
     <string name="video_metadata_genre">Genre</string>
     <string name="video_metadata_frame">Gunakan frame saat ini</string>
-    <string name="video_metadata_internal_status">Perubahan video .mmpt5 disimpan di Stone tanpa menulis ulang file.</string>
+    <string name="video_metadata_internal_status">Perubahan video MP4 / .mmpt5 disimpan di Stone tanpa menulis ulang file.</string>
     <string name="video_metadata_saved_native">Metadata ditulis ke file dan disimpan di Stone.</string>
     <string name="video_metadata_saved_internal">Metadata disimpan di Stone; file asli tidak diubah.</string>
     <string name="video_metadata_native_failed">File tidak dapat diubah. Perubahan disimpan di Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Gambar tidak dapat disimpan</string>
     <string name="video_metadata_save_failed">Metadata tidak dapat disimpan</string>
     <string name="device_scan">Pindai seluruh perangkat</string>
-    <string name="device_scan_subtitle">Mencari file .mmpt2 dan .mmpt5 Anda di indeks Android. Jika tidak muncul, pilih foldernya.</string>
+    <string name="device_scan_subtitle">Mencari file MP3, FLAC, MP4, .mmpt2 dan .mmpt5 Anda di indeks Android. Jika tidak muncul, pilih foldernya.</string>
     <string name="device_scan_hint">Stone memakai indeks media Android: cepat dan tidak membuka setiap file. Folder yang dipilih manual tetap berfungsi.</string>
     <string name="auto_rescan">Pindai otomatis</string>
     <string name="auto_rescan_subtitle">Memperbarui pustaka saat Stone dibuka (paling sering setiap 15 menit).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Izinkan akses</string>
     <string name="device_scan_open_settings">Buka pengaturan aplikasi</string>
     <string name="tags_saved_in_file">Tag disimpan di file asli.</string>
-    <string name="tags_format_unsupported">Hanya tag file .mmpt2 yang dapat diedit. Konversikan file ini terlebih dahulu.</string>
+    <string name="tags_format_unsupported">Hanya tag file .mmpt2, MP3, M4A, FLAC, dan OGG yang dapat diedit.</string>
     <string name="audio_mode_sleepy">Tidur</string>
     <string name="audio_mode_sleepy_info" formatted="false">Untuk mendengarkan di tempat tidur tanpa mengganggu siapa pun: volume maksimum tetap 10 % dan level terendah pun terdengar lembut. Hemat baterai.</string>
     <string name="audio_mode_sports">Olahraga</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Ikuti lagu</string>
     <string name="lyrics_file_saved">Lirik juga disimpan di dalam file: ikut terkirim bersama lagu saat dibagikan.</string>
     <string name="lyrics_file_failed">Lirik disimpan di Stone, tetapi tidak di file: %1$s</string>
-    <string name="lyrics_file_unsupported">Lirik disimpan di Stone. Hanya file .mmpt2 yang menyimpan lirik di dalam file.</string>
+    <string name="lyrics_file_unsupported">Lirik disimpan di Stone. Hanya file .mmpt2, MP3, M4A, FLAC, OGG yang menyimpan lirik di dalam file.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_notifications">Notifikasi</string>
     <string name="personalization_title">Tema dan personalisasi</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Nonaktif</string>
     <string name="motor_folder">Folder tujuan</string>
     <string name="conv_menu">Konverter</string>
-    <string name="conv_hint">Konversikan musik Anda ke .mmpt2 dan video ke .mmpt5, format milik Stone: Stone hanya memutar format ini. Pilih folder sumber dan tujuan; file asli tidak disentuh.</string>
-    <string name="conv_formats">Menerima MP3, M4A, AAC, FLAC, OGG, dan WAV (ke .mmpt2) serta video MP4, MOV, M4V, dan 3GP (ke .mmpt5, dengan codec video sendiri; setiap video butuh beberapa menit).</string>
+    <string name="conv_hint">Konversikan musik Anda ke .mmpt2 dan video ke .mmpt5, format milik Stone. Pilih folder sumber dan tujuan; file asli tidak disentuh.</string>
+    <string name="conv_formats">Menerima MP3, M4A, AAC, FLAC, OGG, Opus, dan WAV (ke .mmpt2) serta video MP4, MKV, WebM, MOV, M4V, dan 3GP (ke .mmpt5, dengan codec video sendiri; setiap video butuh beberapa menit).</string>
     <string name="conv_source">Folder sumber</string>
     <string name="conv_destination">Folder tujuan</string>
     <string name="conv_no_folder">Belum dipilih</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Cadangan tidak bisa disimpan; file yang dipilih tetap berisi seperti semula.</string>
     <string name="backup_save_failed_lost">Cadangan tidak bisa disimpan, dan isi lama file yang dipilih tidak bisa dikembalikan.</string>
     <string name="backup_target_too_large">File itu terlalu besar untuk diganti; pilih yang lain atau buat yang baru.</string>
+    <string name="play_error_open">Tidak dapat membuka “%1$s”. %2$s</string>
+    <string name="play_error_codec">Ponsel ini tidak punya dekoder untuk %1$s.</string>
+    <string name="play_error_damaged">File rusak atau bukan audio maupun video.</string>
+    <string name="play_error_missing">File sudah tidak ada atau Stone tidak punya izin.</string>
+    <string name="play_error_output">Tidak dapat membuka keluaran suara.</string>
+    <string name="conv_too_long">Terlalu panjang untuk dikonversi.</string>
+    <string name="conv_optional">Konversi bersifat opsional: Stone juga memutar file Anda apa adanya.</string>
+    <string name="lite_import">Bawa dari Stone Lite</string>
+    <string name="lite_import_hint">Di Stone Lite, simpan cadangan (Setelan › Cadangan) lalu pilih file itu di sini. Hanya yang belum ada yang ditambahkan; tidak ada yang dihapus dari Stone.</string>
+    <string name="lite_import_nothing">Stone sudah punya semua isi cadangan itu.</string>
+    <string name="lite_import_confirm">Playlist: %1$d\nFavorit: %2$d\nJumlah putar: %3$d\nFile tersembunyi: %4$d\nLirik: %5$d</string>
+    <string name="tags_undo">Urungkan perubahan terakhir</string>
+    <string name="tags_undone">Perubahan diurungkan</string>
+    <string name="tags_confirm_title">Ubah file?</string>
+    <string name="tags_confirm_message">Tag ditulis di dalam file; audio tidak berubah. Anda bisa mengurungkannya nanti.</string>
+    <string name="tags_needs_folder">Di versi Android ini, hanya lagu dari folder yang dipilih di Setelan yang dapat diedit.</string>
+    <string name="backup_save_failed_unknown">Salinan tidak dapat disimpan, dan isi file yang dipilih tidak dapat dibaca lebih dulu: isi sebelumnya mungkin hilang.</string>
 </resources>

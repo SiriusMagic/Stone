@@ -252,7 +252,7 @@
     <string name="video_metadata_date">កាលបរិច្ឆេទ</string>
     <string name="video_metadata_genre">ប្រភេទ</string>
     <string name="video_metadata_frame">ប្រើស៊ុមបច្ចុប្បន្ន</string>
-    <string name="video_metadata_internal_status">នៅក្នុងវីដេអូ .mmpt5 ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកក្នុង Stone ដោយមិនសរសេរឯកសារឡើងវិញ។</string>
+    <string name="video_metadata_internal_status">នៅក្នុងវីដេអូ MP4 / .mmpt5 ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកក្នុង Stone ដោយមិនសរសេរឯកសារឡើងវិញ។</string>
     <string name="video_metadata_saved_native">បានសរសេរទិន្នន័យមេតាចូលឯកសារ ហើយរក្សាទុកក្នុង Stone។</string>
     <string name="video_metadata_saved_internal">បានរក្សាទុកទិន្នន័យមេតាក្នុង Stone។ ឯកសារដើមមិនត្រូវបានកែទេ។</string>
     <string name="video_metadata_native_failed">មិនអាចកែឯកសារបានទេ។ ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកក្នុង Stone។</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">មិនអាចរក្សាទុករូបភាពបានទេ</string>
     <string name="video_metadata_save_failed">មិនអាចរក្សាទុកទិន្នន័យមេតាបានទេ</string>
     <string name="device_scan">ស្កេនឧបករណ៍ទាំងមូល</string>
-    <string name="device_scan_subtitle">ស្វែងរកឯកសារ .mmpt2 និង .mmpt5 របស់អ្នកក្នុងសន្ទស្សន៍ Android។ បើមិនឃើញ សូមជ្រើសថតរបស់វា។</string>
+    <string name="device_scan_subtitle">ស្វែងរកឯកសារ MP3, FLAC, MP4, .mmpt2 និង .mmpt5 របស់អ្នកក្នុងសន្ទស្សន៍ Android។ បើមិនឃើញ សូមជ្រើសថតរបស់វា។</string>
     <string name="device_scan_hint">Stone ប្រើសន្ទស្សន៍មេឌៀរបស់ Android: លឿន និងមិនបើកឯកសារម្តងមួយៗ។ ថតដែលជ្រើសដោយដៃក៏ដំណើរការដែរ។</string>
     <string name="auto_rescan">ស្កេនស្វ័យប្រវត្តិ</string>
     <string name="auto_rescan_subtitle">ធ្វើបច្ចុប្បន្នភាពបណ្ណាល័យពេលបើក Stone (យ៉ាងច្រើនរៀងរាល់ 15 នាទី)។</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">អនុញ្ញាតការចូលប្រើ</string>
     <string name="device_scan_open_settings">បើកការកំណត់កម្មវិធី</string>
     <string name="tags_saved_in_file">ស្លាកត្រូវបានរក្សាទុកក្នុងឯកសារដើម។</string>
-    <string name="tags_format_unsupported">ស្លាកអាចកែបានតែក្នុងឯកសារ .mmpt2 ប៉ុណ្ណោះ។ សូមបម្លែងឯកសារនេះជាមុន។</string>
+    <string name="tags_format_unsupported">អាចកែបានតែស្លាករបស់ឯកសារ .mmpt2, MP3, M4A, FLAC និង OGG ប៉ុណ្ណោះ។</string>
     <string name="audio_mode_sleepy">គេង</string>
     <string name="audio_mode_sleepy_info" formatted="false">សម្រាប់ស្តាប់នៅលើគ្រែដោយមិនរំខាន: កម្រិតសំឡេងអតិបរមានៅត្រឹម 10 % ហើយកម្រិតទាបខ្លាំងស្តាប់ទៅទន់ភ្លន់។ សន្សំថ្ម។</string>
     <string name="audio_mode_sports">កីឡា</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">ធ្វើតាមបទចម្រៀង</string>
     <string name="lyrics_file_saved">ទំនុកច្រៀងក៏ត្រូវបានរក្សាទុកក្នុងឯកសារដែរ: វានឹងទៅជាមួយបទពេលអ្នកផ្ញើវា។</string>
     <string name="lyrics_file_failed">ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone ប៉ុន្តែមិនមែនក្នុងឯកសារទេ: %1$s</string>
-    <string name="lyrics_file_unsupported">ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone។ មានតែឯកសារ .mmpt2 ទេដែលអាចផ្ទុកទំនុកច្រៀងនៅខាងក្នុង។</string>
+    <string name="lyrics_file_unsupported">ទំនុកច្រៀងបានរក្សាទុកក្នុង Stone។ មានតែឯកសារ .mmpt2, MP3, M4A, FLAC, OGG ទេដែលអាចផ្ទុកទំនុកច្រៀងនៅខាងក្នុង។</string>
     <string name="settings_section_audio">សំឡេង</string>
     <string name="settings_section_notifications">ការជូនដំណឹង</string>
     <string name="personalization_title">រចនាបថ និងការប្តូរតាមបំណង</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">បិទ</string>
     <string name="motor_folder">ថតគោលដៅ</string>
     <string name="conv_menu">កម្មវិធីបម្លែង</string>
-    <string name="conv_hint">បម្លែងតន្ត្រីទៅ .mmpt2 និងវីដេអូទៅ .mmpt5 — ទម្រង់ផ្ទាល់របស់ Stone: វាចាក់តែទម្រង់ទាំងនេះប៉ុណ្ណោះ។ ជ្រើសថតប្រភព និងគោលដៅ។ ឯកសារដើមមិនផ្លាស់ប្តូរទេ។</string>
-    <string name="conv_formats">ទទួលយក MP3, M4A, AAC, FLAC, OGG, WAV (ទៅ .mmpt2) និងវីដេអូ MP4, MOV, M4V, 3GP (ទៅ .mmpt5 ជាមួយកូដិកវីដេអូផ្ទាល់ខ្លួន ពីរបីនាទីក្នុងមួយវីដេអូ)។</string>
+    <string name="conv_hint">បម្លែងតន្ត្រីទៅ .mmpt2 និងវីដេអូទៅ .mmpt5 — ទម្រង់ផ្ទាល់របស់ Stone។ ជ្រើសថតប្រភព និងគោលដៅ។ ឯកសារដើមមិនផ្លាស់ប្តូរទេ។</string>
+    <string name="conv_formats">ទទួលយក MP3, M4A, AAC, FLAC, OGG, Opus, WAV (ទៅ .mmpt2) និងវីដេអូ MP4, MKV, WebM, MOV, M4V, 3GP (ទៅ .mmpt5 ជាមួយកូដិកវីដេអូផ្ទាល់ខ្លួន ពីរបីនាទីក្នុងមួយវីដេអូ)។</string>
     <string name="conv_source">ថតប្រភព</string>
     <string name="conv_destination">ថតគោលដៅ</string>
     <string name="conv_no_folder">មិនទាន់បានជ្រើស</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">មិនអាចរក្សាទុកការបម្រុងទុកបានទេ; ឯកសារដែលបានជ្រើសនៅដដែល។</string>
     <string name="backup_save_failed_lost">មិនអាចរក្សាទុកការបម្រុងទុក ហើយក៏មិនអាចដាក់ខ្លឹមសារចាស់របស់ឯកសារដែលបានជ្រើសវិញបានដែរ។</string>
     <string name="backup_target_too_large">ឯកសារនោះធំពេកសម្រាប់ជំនួស; សូមជ្រើសមួយផ្សេង ឬបង្កើតថ្មី។</string>
+    <string name="play_error_open">មិនអាចបើក “%1$s” បានទេ។ %2$s</string>
+    <string name="play_error_codec">ទូរសព្ទនេះគ្មានឧបករណ៍ឌិកូដសម្រាប់ %1$s ទេ។</string>
+    <string name="play_error_damaged">ឯកសារខូច ឬមិនមែនជាសំឡេង ឬវីដេអូ។</string>
+    <string name="play_error_missing">ឯកសារលែងមាន ឬ Stone គ្មានការអនុញ្ញាត។</string>
+    <string name="play_error_output">មិនអាចបើកច្រកសំឡេងចេញបានទេ។</string>
+    <string name="conv_too_long">វែងពេកសម្រាប់ការបម្លែង។</string>
+    <string name="conv_optional">ការបម្លែងគឺជាជម្រើស៖ Stone ក៏ចាក់ឯកសាររបស់អ្នកដូចដើមដែរ។</string>
+    <string name="lite_import">នាំមកពី Stone Lite</string>
+    <string name="lite_import_hint">ក្នុង Stone Lite សូមរក្សាទុកច្បាប់ចម្លង (ការកំណត់ › បម្រុងទុក) រួចជ្រើសឯកសារនោះនៅទីនេះ។ បន្ថែមតែអ្វីដែលខ្វះ មិនលុបអ្វីពី Stone ទេ។</string>
+    <string name="lite_import_nothing">Stone មានអ្វីៗទាំងអស់ក្នុងច្បាប់ចម្លងនោះរួចហើយ។</string>
+    <string name="lite_import_confirm">បញ្ជីចាក់: %1$d\nចំណូលចិត្ត: %2$d\nចំនួនចាក់: %3$d\nឯកសារដែលបានលាក់: %4$d\nទំនុកច្រៀង: %5$d</string>
+    <string name="tags_undo">មិនធ្វើការផ្លាស់ប្ដូរចុងក្រោយវិញ</string>
+    <string name="tags_undone">បានមិនធ្វើការផ្លាស់ប្ដូរវិញ</string>
+    <string name="tags_confirm_title">ប្ដូរឯកសារ?</string>
+    <string name="tags_confirm_message">ស្លាកត្រូវបានសរសេរក្នុងឯកសារ ហើយសំឡេងមិនប្ដូរទេ។ អ្នកអាចមិនធ្វើវិញនៅពេលក្រោយ។</string>
+    <string name="tags_needs_folder">នៅលើកំណែ Android នេះ អាចកែបានតែបទចម្រៀងពីថតដែលបានជ្រើសក្នុងការកំណត់ប៉ុណ្ណោះ។</string>
+    <string name="backup_save_failed_unknown">មិនអាចរក្សាទុកច្បាប់ចម្លងបានទេ ហើយមិនអាចអានអ្វីដែលឯកសារដែលបានជ្រើសមានពីមុនបានទេ៖ ខ្លឹមសារពីមុនរបស់វាអាចបាត់បង់។</string>
 </resources>

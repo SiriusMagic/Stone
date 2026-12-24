@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Дата</string>
     <string name="video_metadata_genre">Жанр</string>
     <string name="video_metadata_frame">Използване на текущия кадър</string>
-    <string name="video_metadata_internal_status">Промените във видеоклипове .mmpt5 се запазват в Stone, без да се презаписва файлът.</string>
+    <string name="video_metadata_internal_status">Промените във видеоклипове MP4 / .mmpt5 се запазват в Stone, без да се презаписва файлът.</string>
     <string name="video_metadata_saved_native">Метаданните са записани във файла и запазени в Stone.</string>
     <string name="video_metadata_saved_internal">Метаданните са запазени в Stone; оригиналният файл не е променен.</string>
     <string name="video_metadata_native_failed">Файлът не можа да се промени. Промените са запазени в Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Изображението не можа да се запази</string>
     <string name="video_metadata_save_failed">Метаданните не можаха да се запазят</string>
     <string name="device_scan">Сканиране на цялото устройство</string>
-    <string name="device_scan_subtitle">Търси вашите файлове .mmpt2 и .mmpt5 в индекса на Android. Ако не се появяват, изберете папката им.</string>
+    <string name="device_scan_subtitle">Търси вашите файлове MP3, FLAC, MP4, .mmpt2 и .mmpt5 в индекса на Android. Ако не се появяват, изберете папката им.</string>
     <string name="device_scan_hint">Stone използва медийния индекс на Android: бърз е и не отваря всеки файл. Ръчно избраните папки продължават да работят.</string>
     <string name="auto_rescan">Автоматично сканиране</string>
     <string name="auto_rescan_subtitle">Обновява библиотеката при отваряне на Stone (най-много веднъж на 15 минути).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Предоставяне на достъп</string>
     <string name="device_scan_open_settings">Отваряне на настройките на приложението</string>
     <string name="tags_saved_in_file">Етикетите са запазени в оригиналния файл.</string>
-    <string name="tags_format_unsupported">Етикетите могат да се редактират само във файлове .mmpt2. Първо конвертирайте този файл.</string>
+    <string name="tags_format_unsupported">Могат да се редактират само етикетите на файлове .mmpt2, MP3, M4A, FLAC и OGG.</string>
     <string name="audio_mode_sleepy">Сън</string>
     <string name="audio_mode_sleepy_info" formatted="false">За слушане в леглото, без да пречите: максималната сила на звука остава на 10% и най-ниските нива звучат меко. Пести батерията.</string>
     <string name="audio_mode_sports">Спорт</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Следване на песента</string>
     <string name="lyrics_file_saved">Текстът е запазен и във файла: пътува с песента, когато я изпратите.</string>
     <string name="lyrics_file_failed">Текстът е запазен в Stone, но не и във файла: %1$s</string>
-    <string name="lyrics_file_unsupported">Текстът е запазен в Stone. Само файловете .mmpt2 могат да пазят текста във файла.</string>
+    <string name="lyrics_file_unsupported">Текстът е запазен в Stone. Само файловете .mmpt2, MP3, M4A, FLAC, OGG могат да пазят текста във файла.</string>
     <string name="settings_section_audio">Аудио</string>
     <string name="settings_section_notifications">Известия</string>
     <string name="personalization_title">Тема и персонализиране</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Изключено</string>
     <string name="motor_folder">Целева папка</string>
     <string name="conv_menu">Конвертор</string>
-    <string name="conv_hint">Конвертирайте музиката в .mmpt2 и видеото в .mmpt5, собствените формати на Stone: само тях възпроизвежда. Изберете изходна и целева папка; оригиналите остават непроменени.</string>
-    <string name="conv_formats">Приема MP3, M4A, AAC, FLAC, OGG и WAV (в .mmpt2) и видео MP4, MOV, M4V и 3GP (в .mmpt5, със собствен видеокодек; всяко видео отнема няколко минути).</string>
+    <string name="conv_hint">Конвертирайте музиката в .mmpt2 и видеото в .mmpt5, собствените формати на Stone. Изберете изходна и целева папка; оригиналите остават непроменени.</string>
+    <string name="conv_formats">Приема MP3, M4A, AAC, FLAC, OGG, Opus и WAV (в .mmpt2) и видео MP4, MKV, WebM, MOV, M4V и 3GP (в .mmpt5, със собствен видеокодек; всяко видео отнема няколко минути).</string>
     <string name="conv_source">Изходна папка</string>
     <string name="conv_destination">Целева папка</string>
     <string name="conv_no_folder">Не е избрана</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Копието не можа да се запази; избраният файл пази съдържанието си.</string>
     <string name="backup_save_failed_lost">Копието не можа да се запази и съдържанието на избрания файл не можа да се върне.</string>
     <string name="backup_target_too_large">Този файл е твърде голям за замяна; изберете друг или създайте нов.</string>
+    <string name="play_error_open">„%1$s“ не може да се отвори. %2$s</string>
+    <string name="play_error_codec">Този телефон няма декодер за %1$s.</string>
+    <string name="play_error_damaged">Файлът е повреден или не е нито аудио, нито видео.</string>
+    <string name="play_error_missing">Файлът вече го няма или Stone няма разрешение.</string>
+    <string name="play_error_output">Звуковият изход не може да се отвори.</string>
+    <string name="conv_too_long">Твърде дълга е за конвертиране.</string>
+    <string name="conv_optional">Конвертирането е по избор: Stone възпроизвежда и файловете ви такива, каквито са.</string>
+    <string name="lite_import">Прехвърляне от Stone Lite</string>
+    <string name="lite_import_hint">В Stone Lite запазете копие (Настройки › Резервно копие) и изберете този файл тук. Добавя се само липсващото; нищо в Stone не се изтрива.</string>
+    <string name="lite_import_nothing">Stone вече има всичко от това копие.</string>
+    <string name="lite_import_confirm">Плейлисти: %1$d\nЛюбими: %2$d\nСлушания: %3$d\nСкрити файлове: %4$d\nТекстове: %5$d</string>
+    <string name="tags_undo">Отмяна на последната промяна</string>
+    <string name="tags_undone">Промяната е отменена</string>
+    <string name="tags_confirm_title">Да се промени ли файлът?</string>
+    <string name="tags_confirm_message">Етикетите се записват във файла; звукът не се променя. Можете да го отмените по-късно.</string>
+    <string name="tags_needs_folder">В тази версия на Android могат да се редактират само песни от папка, избрана в Настройки.</string>
+    <string name="backup_save_failed_unknown">Копието не можа да се запази, а съдържанието на избрания файл не можа да се прочете предварително: предишното му съдържание може да е загубено.</string>
 </resources>

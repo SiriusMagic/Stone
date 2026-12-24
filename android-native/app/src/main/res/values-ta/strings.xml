@@ -252,7 +252,7 @@
     <string name="video_metadata_date">தேதி</string>
     <string name="video_metadata_genre">வகை</string>
     <string name="video_metadata_frame">தற்போதைய சட்டகத்தைப் பயன்படுத்து</string>
-    <string name="video_metadata_internal_status">.mmpt5 வீடியோக்களில் மாற்றங்கள் கோப்பை மீண்டும் எழுதாமல் Stone இல் சேமிக்கப்படும்.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 வீடியோக்களில் மாற்றங்கள் கோப்பை மீண்டும் எழுதாமல் Stone இல் சேமிக்கப்படும்.</string>
     <string name="video_metadata_saved_native">மெட்டாடேட்டா கோப்பில் எழுதப்பட்டு Stone இல் சேமிக்கப்பட்டது.</string>
     <string name="video_metadata_saved_internal">மெட்டாடேட்டா Stone இல் சேமிக்கப்பட்டது; மூலக் கோப்பு மாற்றப்படவில்லை.</string>
     <string name="video_metadata_native_failed">கோப்பை மாற்ற முடியவில்லை. மாற்றங்கள் Stone இல் சேமிக்கப்பட்டன.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">படத்தைச் சேமிக்க முடியவில்லை</string>
     <string name="video_metadata_save_failed">மெட்டாடேட்டாவைச் சேமிக்க முடியவில்லை</string>
     <string name="device_scan">முழுச் சாதனத்தையும் ஸ்கேன் செய்</string>
-    <string name="device_scan_subtitle">உங்கள் .mmpt2, .mmpt5 கோப்புகளை Android அட்டவணையில் தேடுகிறது. தெரியவில்லையெனில் அவற்றின் கோப்புறையைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="device_scan_subtitle">உங்கள் MP3, FLAC, MP4, .mmpt2, .mmpt5 கோப்புகளை Android அட்டவணையில் தேடுகிறது. தெரியவில்லையெனில் அவற்றின் கோப்புறையைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="device_scan_hint">Stone Android மீடியா அட்டவணையைப் பயன்படுத்துகிறது: வேகமானது, ஒவ்வொரு கோப்பையும் திறப்பதில்லை. கைமுறையாகத் தேர்ந்தெடுத்த கோப்புறைகளும் வேலை செய்யும்.</string>
     <string name="auto_rescan">தானியங்கு ஸ்கேன்</string>
     <string name="auto_rescan_subtitle">Stone ஐத் திறக்கும்போது நூலகத்தைப் புதுப்பிக்கும் (அதிகபட்சம் 15 நிமிடங்களுக்கு ஒருமுறை).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">அணுகலை வழங்கு</string>
     <string name="device_scan_open_settings">ஆப் அமைப்புகளைத் திற</string>
     <string name="tags_saved_in_file">குறிச்சொற்கள் மூலக் கோப்பில் சேமிக்கப்பட்டன.</string>
-    <string name="tags_format_unsupported">குறிச்சொற்களை .mmpt2 கோப்புகளில் மட்டுமே திருத்த முடியும். முதலில் இந்தக் கோப்பை மாற்றவும்.</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, FLAC, OGG கோப்புகளின் குறிச்சொற்களை மட்டுமே திருத்த முடியும்.</string>
     <string name="audio_mode_sleepy">உறக்கம்</string>
     <string name="audio_mode_sleepy_info" formatted="false">படுக்கையில் தொந்தரவின்றிக் கேட்க: அதிகபட்ச ஒலி 10 % இல் இருக்கும், மிகக் குறைந்த நிலைகள் மென்மையாக ஒலிக்கும். பேட்டரியைச் சேமிக்கும்.</string>
     <string name="audio_mode_sports">விளையாட்டு</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">பாடலுடன் தொடர்</string>
     <string name="lyrics_file_saved">வரிகள் கோப்பிலும் சேமிக்கப்பட்டன: பாடலை அனுப்பும்போது உடன் செல்லும்.</string>
     <string name="lyrics_file_failed">வரிகள் Stone இல் சேமிக்கப்பட்டன, ஆனால் கோப்பில் இல்லை: %1$s</string>
-    <string name="lyrics_file_unsupported">வரிகள் Stone இல் சேமிக்கப்பட்டன. .mmpt2 கோப்புகள் மட்டுமே வரிகளைத் தம்முள் வைத்திருக்கும்.</string>
+    <string name="lyrics_file_unsupported">வரிகள் Stone இல் சேமிக்கப்பட்டன. .mmpt2, MP3, M4A, FLAC, OGG கோப்புகள் மட்டுமே வரிகளைத் தம்முள் வைத்திருக்கும்.</string>
     <string name="settings_section_audio">ஆடியோ</string>
     <string name="settings_section_notifications">அறிவிப்புகள்</string>
     <string name="personalization_title">தீமும் தனிப்பயனாக்கமும்</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">முடக்கம்</string>
     <string name="motor_folder">இலக்குக் கோப்புறை</string>
     <string name="conv_menu">மாற்றி</string>
-    <string name="conv_hint">இசையை .mmpt2 ஆகவும் வீடியோக்களை .mmpt5 ஆகவும் — Stone இன் சொந்த வடிவங்களுக்கு — மாற்றவும்: அது இவற்றை மட்டுமே இயக்கும். மூல, இலக்குக் கோப்புறைகளைத் தேர்ந்தெடுக்கவும்; அசல் கோப்புகள் மாறாது.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, WAV (.mmpt2 ஆக), MP4, MOV, M4V, 3GP வீடியோக்களை (.mmpt5 ஆக, சொந்த வீடியோ கோடெக்குடன்; ஒவ்வொரு வீடியோவுக்கும் சில நிமிடங்கள்) ஏற்கும்.</string>
+    <string name="conv_hint">இசையை .mmpt2 ஆகவும் வீடியோக்களை .mmpt5 ஆகவும் — Stone இன் சொந்த வடிவங்களுக்கு — மாற்றவும். மூல, இலக்குக் கோப்புறைகளைத் தேர்ந்தெடுக்கவும்; அசல் கோப்புகள் மாறாது.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus, WAV (.mmpt2 ஆக), MP4, MKV, WebM, MOV, M4V, 3GP வீடியோக்களை (.mmpt5 ஆக, சொந்த வீடியோ கோடெக்குடன்; ஒவ்வொரு வீடியோவுக்கும் சில நிமிடங்கள்) ஏற்கும்.</string>
     <string name="conv_source">மூலக் கோப்புறை</string>
     <string name="conv_destination">இலக்குக் கோப்புறை</string>
     <string name="conv_no_folder">தேர்ந்தெடுக்கவில்லை</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">காப்புப்பிரதியைச் சேமிக்க முடியவில்லை; தேர்ந்தெடுத்த கோப்பில் முன்பு இருந்ததே உள்ளது.</string>
     <string name="backup_save_failed_lost">காப்புப்பிரதியைச் சேமிக்க முடியவில்லை, தேர்ந்தெடுத்த கோப்பின் முந்தைய உள்ளடக்கத்தையும் திருப்பி வைக்க முடியவில்லை.</string>
     <string name="backup_target_too_large">அந்தக் கோப்பு மாற்ற மிகப் பெரியது; வேறொன்றைத் தேர்ந்தெடுக்கவும் அல்லது புதியதை உருவாக்கவும்.</string>
+    <string name="play_error_open">“%1$s” ஐத் திறக்க முடியவில்லை. %2$s</string>
+    <string name="play_error_codec">இந்த ஃபோனில் %1$s க்கான டிகோடர் இல்லை.</string>
+    <string name="play_error_damaged">கோப்பு சேதமடைந்துள்ளது அல்லது ஆடியோவோ வீடியோவோ அல்ல.</string>
+    <string name="play_error_missing">கோப்பு இப்போது இல்லை அல்லது Stone க்கு அனுமதி இல்லை.</string>
+    <string name="play_error_output">ஒலி வெளியீட்டைத் திறக்க முடியவில்லை.</string>
+    <string name="conv_too_long">மாற்றுவதற்கு மிக நீளமானது.</string>
+    <string name="conv_optional">மாற்றுவது விருப்பத்தேர்வு: Stone உங்கள் கோப்புகளை உள்ளபடியே இயக்கும்.</string>
+    <string name="lite_import">Stone Lite இலிருந்து கொண்டுவா</string>
+    <string name="lite_import_hint">Stone Lite இல் ஒரு நகலைச் சேமித்து (அமைப்புகள் › காப்புப்பிரதி) அந்தக் கோப்பை இங்கே தேர்ந்தெடுக்கவும். இல்லாதது மட்டுமே சேர்க்கப்படும்; Stone இலிருந்து எதுவும் நீக்கப்படாது.</string>
+    <string name="lite_import_nothing">அந்த நகலில் உள்ள அனைத்தும் Stone இல் ஏற்கனவே உள்ளன.</string>
+    <string name="lite_import_confirm">பிளேலிஸ்ட்கள்: %1$d\nபிடித்தவை: %2$d\nஇயக்க எண்ணிக்கை: %3$d\nமறைக்கப்பட்ட கோப்புகள்: %4$d\nபாடல் வரிகள்: %5$d</string>
+    <string name="tags_undo">கடைசி மாற்றத்தைச் செயல்தவிர்</string>
+    <string name="tags_undone">மாற்றம் செயல்தவிர்க்கப்பட்டது</string>
+    <string name="tags_confirm_title">கோப்பை மாற்றவா?</string>
+    <string name="tags_confirm_message">குறிச்சொற்கள் கோப்பினுள் எழுதப்படும்; ஒலி மாறாது. பின்னர் செயல்தவிர்க்கலாம்.</string>
+    <string name="tags_needs_folder">இந்த Android பதிப்பில் அமைப்புகளில் தேர்ந்தெடுத்த கோப்புறையின் பாடல்களை மட்டுமே திருத்த முடியும்.</string>
+    <string name="backup_save_failed_unknown">நகலைச் சேமிக்க முடியவில்லை, தேர்ந்தெடுத்த கோப்பில் என்ன இருந்தது என்பதை முன்பே படிக்கவும் முடியவில்லை: அதன் முந்தைய உள்ளடக்கம் இழக்கப்பட்டிருக்கலாம்.</string>
 </resources>

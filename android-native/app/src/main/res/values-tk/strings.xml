@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Sene</string>
     <string name="video_metadata_genre">Žanr</string>
     <string name="video_metadata_frame">Häzirki kadry ulan</string>
-    <string name="video_metadata_internal_status">.mmpt5 wideolaryndaky üýtgeşmeler faýly üýtgetmän Stone-da saklanýar.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 wideolaryndaky üýtgeşmeler faýly üýtgetmän Stone-da saklanýar.</string>
     <string name="video_metadata_saved_native">Metamaglumatlar faýla ýazyldy we Stone-da saklandy.</string>
     <string name="video_metadata_saved_internal">Metamaglumatlar Stone-da saklandy; asyl faýl üýtgedilmedi.</string>
     <string name="video_metadata_native_failed">Faýly üýtgedip bolmady. Üýtgeşmeler Stone-da saklandy.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Suraty saklap bolmady</string>
     <string name="video_metadata_save_failed">Metamaglumatlary saklap bolmady</string>
     <string name="device_scan">Tutuş enjamy skanirle</string>
-    <string name="device_scan_subtitle">.mmpt2 we .mmpt5 faýllaryňyzy Android indeksinde gözleýär. Görünmese, olaryň bukjasyny saýlaň.</string>
+    <string name="device_scan_subtitle">MP3, FLAC, MP4, .mmpt2 we .mmpt5 faýllaryňyzy Android indeksinde gözleýär. Görünmese, olaryň bukjasyny saýlaň.</string>
     <string name="device_scan_hint">Stone Android media indeksini ulanýar: çalt we her faýly açmaýar. El bilen saýlanan bukjalar hem işleýär.</string>
     <string name="auto_rescan">Awtomatik skanirleme</string>
     <string name="auto_rescan_subtitle">Stone açylanda kitaphanany täzeleýär (azyndan 15 minutda bir gezek).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Rugsat ber</string>
     <string name="device_scan_open_settings">Programma sazlamalaryny aç</string>
     <string name="tags_saved_in_file">Tegler asyl faýla saklandy.</string>
-    <string name="tags_format_unsupported">Tegleri diňe .mmpt2 faýllarynda üýtgedip bolýar. Ilki bu faýly öwrüň.</string>
+    <string name="tags_format_unsupported">Diňe .mmpt2, MP3, M4A, FLAC we OGG faýllarynyň belliklerini üýtgedip bolýar.</string>
     <string name="audio_mode_sleepy">Uky</string>
     <string name="audio_mode_sleepy_info" formatted="false">Düşekde päsgel bermän diňlemek üçin: iň ýokary ses 10 % -de galýar we örän pes derejeler ýumşak eşidilýär. Batareýany tygşytlaýar.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Aýdyma eýer</string>
     <string name="lyrics_file_saved">Sözler faýla hem saklandy: aýdymy iberseňiz, onuň bilen gider.</string>
     <string name="lyrics_file_failed">Sözler Stone-da saklandy, ýöne faýlda däl: %1$s</string>
-    <string name="lyrics_file_unsupported">Sözler Stone-da saklandy. Diňe .mmpt2 faýllary sözleri öz içinde saklap bilýär.</string>
+    <string name="lyrics_file_unsupported">Sözler Stone-da saklandy. Diňe .mmpt2, MP3, M4A, FLAC, OGG faýllary sözleri öz içinde saklap bilýär.</string>
     <string name="settings_section_audio">Ses</string>
     <string name="settings_section_notifications">Bildirişler</string>
     <string name="personalization_title">Tema we şahsylaşdyrma</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Öçürilen</string>
     <string name="motor_folder">Maksat bukjasy</string>
     <string name="conv_menu">Öwrüji</string>
-    <string name="conv_hint">Sazy .mmpt2-ä, wideony .mmpt5-e — Stone-yň öz formatlaryna öwrüň: ol diňe olary çalýar. Çeşme we maksat bukjasyny saýlaň; asyl faýllar üýtgemeýär.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG we WAV (.mmpt2-ä) hem-de MP4, MOV, M4V we 3GP wideolaryny (.mmpt5-e, wideo kodegi bilen; her wideo birnäçe minut alýar) kabul edýär.</string>
+    <string name="conv_hint">Sazy .mmpt2-ä, wideony .mmpt5-e — Stone-yň öz formatlaryna öwrüň. Çeşme we maksat bukjasyny saýlaň; asyl faýllar üýtgemeýär.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus we WAV (.mmpt2-ä) hem-de MP4, MKV, WebM, MOV, M4V we 3GP wideolaryny (.mmpt5-e, wideo kodegi bilen; her wideo birnäçe minut alýar) kabul edýär.</string>
     <string name="conv_source">Çeşme bukjasy</string>
     <string name="conv_destination">Maksat bukjasy</string>
     <string name="conv_no_folder">Saýlanmadyk</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Ätiýaçlyk nusga saklanmady; saýlanan faýl öňki mazmunyny saklaýar.</string>
     <string name="backup_save_failed_lost">Ätiýaçlyk nusga saklanmady we saýlanan faýlyň öňki mazmunyny yzyna goýup bolmady.</string>
     <string name="backup_target_too_large">Bu faýl çalyşmak üçin gaty uly; başgasyny saýlaň ýa-da täzesini dörediň.</string>
+    <string name="play_error_open">“%1$s” açylmady. %2$s</string>
+    <string name="play_error_codec">Bu telefonda %1$s üçin dekoder ýok.</string>
+    <string name="play_error_damaged">Faýl zeperlenen ýa-da ses ýa wideo däl.</string>
+    <string name="play_error_missing">Faýl indi ýok ýa-da Stone-yň rugsady ýok.</string>
+    <string name="play_error_output">Ses çykyşy açylmady.</string>
+    <string name="conv_too_long">Öwürmek üçin gaty uzyn.</string>
+    <string name="conv_optional">Öwürmek hökman däl: Stone faýllaryňyzy bolşy ýaly hem çalýar.</string>
+    <string name="lite_import">Stone Lite-dan getir</string>
+    <string name="lite_import_hint">Stone Lite-da nusga saklaň (Sazlamalar › Ätiýaçlyk nusga) we şol faýly şu ýerde saýlaň. Diňe ýetmeýäni goşulýar; Stone-dan hiç zat öçürilmeýär.</string>
+    <string name="lite_import_nothing">Stone-da bu nusgadaky ähli zat eýýäm bar.</string>
+    <string name="lite_import_confirm">Sanawlar: %1$d\nHalananlar: %2$d\nDiňlenişler: %3$d\nGizlin faýllar: %4$d\nSözler: %5$d</string>
+    <string name="tags_undo">Soňky üýtgetmäni ýatyr</string>
+    <string name="tags_undone">Üýtgetme ýatyryldy</string>
+    <string name="tags_confirm_title">Faýl üýtgedilsinmi?</string>
+    <string name="tags_confirm_message">Bellikler faýlyň içine ýazylýar; ses üýtgemeýär. Soňra ýatyryp bilersiňiz.</string>
+    <string name="tags_needs_folder">Bu Android wersiýasynda diňe Sazlamalarda saýlanan bukjadaky aýdymlar üýtgedilýär.</string>
+    <string name="backup_save_failed_unknown">Nusga ýazdyrylyp bilinmedi we saýlanan faýlda bar zat öňünden okalyp bilinmedi: öňki mazmuny ýitip biler.</string>
 </resources>

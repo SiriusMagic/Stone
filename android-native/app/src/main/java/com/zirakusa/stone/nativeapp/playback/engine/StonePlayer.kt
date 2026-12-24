@@ -88,6 +88,10 @@ interface StonePlayer {
         fun onPlaybackStateChanged(state: Int) {}
         fun onVideoSizeChanged(size: VideoSize) {}
         fun onPlayerError(message: String) {}
+        /** Se saltó una canción que no se pudo abrir (la cola sigue); [message] dice cuál y por qué. */
+        fun onSkipped(message: String) {}
+        /** La superficie de video ya no sirve para lo que viene: la vista debe crear otra. */
+        fun onVideoSurfaceSpent() {}
     }
 
     companion object {

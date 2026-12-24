@@ -4,6 +4,7 @@ import android.content.Context
 import android.os.ParcelFileDescriptor
 import androidx.core.net.toUri
 import com.zirakusa.stone.nativeapp.data.library.convert.Mmpt2Songs
+import com.zirakusa.stone.nativeapp.data.library.lyrics.EmbeddedLyricsReader
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import org.json.JSONObject
 import java.io.File
@@ -21,21 +22,29 @@ data class AudioTags(val title: String = "", val artist: String = "", val album:
     val lyricsOnly: Boolean = false)
 
 /**
- * Edita la ficha de un `.mmpt2` (título, artista, álbum, género, portada, letra) sin tocar el audio: lo hace el
- * motor (`MotorNative.mmpt2Retag`). Stone ya no edita MP3, FLAC ni M4A: se convierten y se edita su `.mmpt2`.
+ * Edita la ficha de una canción (título, artista, álbum, género, portada, letra) sin tocar el audio: la de un `.mmpt2`,
+ * el motor (`MotorNative.mmpt2Retag`); la de MP3, M4A, FLAC y OGG, [ForeignTags].
  * El archivo nuevo se escribe aparte y solo cuando está entero sustituye al anterior, por el camino seguro de
  * [SafeFileReplace] (copia de seguridad, marca de pendiente, escritura verificada): nunca queda a medias.
  */
 class AudioTagEditor(private val context: Context) {
-    fun supports(value: String) = MediaFileIo.extension(context, value) == "mmpt2"
+    fun supports(value: String) = isOwn(value) || ForeignTags.supports(MediaFileIo.extension(context, value))
+
+    fun isOwn(value: String) = MediaFileIo.extension(context, value) == "mmpt2"
 
     fun read(value: String): AudioTags {
+        if (!isOwn(value)) return withCopy(value, ForeignTags::read)
         val info = Mmpt2Songs(context).info(value.toUri()) ?: error("No es un .mmpt2 válido")
         return AudioTags(info.title, info.artist, info.album, info.genre, info.language)
     }
 
     fun write(value: String, tags: AudioTags) {
-        check(supports(value)) { "Stone solo edita las etiquetas de los .mmpt2." }
+        check(supports(value)) { context.getString(com.zirakusa.stone.nativeapp.R.string.tags_format_unsupported) }
+        if (!isOwn(value)) {
+            withCopy(value) { file -> ForeignTags.write(file, tags); MediaFileIo.replaceWith(context, value.toUri(), file) }
+            MediaFileIo.rescan(context, value)
+            return
+        }
         val change = JSONObject()
         if (!tags.lyricsOnly) {
             change.put("title", tags.title).put("artist", tags.artist).put("album", tags.album).put("genre", tags.genre).put("language", tags.language)
@@ -58,7 +67,25 @@ class AudioTagEditor(private val context: Context) {
         MediaFileIo.rescan(context, value)
     }
 
-    /** Saves [lyrics] (LRC or plain text) inside the `.mmpt2`; blank removes them. */
+    /** Portada que lleva el archivo, o null. */
+    fun cover(value: String): ByteArray? = if (!isOwn(value)) withCopy(value, ForeignTags::cover)
+        else context.contentResolver.openFileDescriptor(value.toUri(), "r")?.detachFd()?.let(MotorNative::mmpt2Cover)
+
+    /** Letra que lleva el archivo (LRC si tiene tiempos), o vacía. */
+    fun lyrics(value: String): String = if (!isOwn(value)) withCopy(value, ForeignTags::lyrics)
+        else EmbeddedLyricsReader(context).read(value.toUri())
+
+    /** Copia privada de [value] para leerla o editarla; se borra siempre al terminar. */
+    private fun <T> withCopy(value: String, block: (File) -> T): T {
+        clearLeftovers(context)
+        val copy = File.createTempFile("stone-tags-", ".${MediaFileIo.extension(context, value)}", File(context.cacheDir, LEFTOVERS).apply { mkdirs() })
+        try {
+            MediaFileIo.open(context, value.toUri()).use { input -> copy.outputStream().use(input::copyTo) }
+            return block(copy)
+        } finally { copy.delete() }
+    }
+
+    /** Saves [lyrics] (LRC or plain text) inside the song file; blank removes them. */
     fun writeLyrics(value: String, lyrics: String) = write(value, AudioTags(lyrics = lyrics, lyricsOnly = true))
 
     companion object {

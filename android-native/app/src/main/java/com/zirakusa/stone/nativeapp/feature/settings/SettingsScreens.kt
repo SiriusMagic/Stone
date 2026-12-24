@@ -112,7 +112,7 @@ private data class SettingsMenuSection(val title: Int, val items: List<SettingsM
                         SettingsMenuItem(Icons.Default.VisibilityOff, stringResource(R.string.hidden_files), "",
                             "biblioteca ocultos ocultar grabaciones notas de voz llamadas mostrar cortos pequeños tonos", { onClose(); onLibrarySheet("hidden") }),
                         SettingsMenuItem(Icons.Default.SettingsBackupRestore, stringResource(R.string.backup_title), "",
-                            "copia seguridad respaldo guardar restaurar exportar importar listas favoritas ajustes archivo",
+                            "copia seguridad respaldo guardar restaurar exportar importar traer stone lite listas favoritas ajustes archivo",
                             { onPage("backup") })
                     )),
                     SettingsMenuSection(R.string.settings_section_audio, listOf(

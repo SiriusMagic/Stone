@@ -20,6 +20,8 @@ data class Song(
     val language: String = "",
     /** A voice or call recording ([Recordings]): kept out of the library unless the person shows it again. */
     val recording: Boolean = false,
+    /** Nombre del archivo («Canción.mp3»), o vacío si aún no se sabe. */
+    val fileName: String = "",
 ) {
     val id: String get() = "local:$uri"
     val artworkSource: String get() = artworkUri.ifBlank { uri }

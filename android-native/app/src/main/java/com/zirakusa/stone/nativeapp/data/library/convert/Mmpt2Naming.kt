@@ -2,11 +2,11 @@ package com.zirakusa.stone.nativeapp.data.library.convert
 
 /** Reglas puras del convertidor (sin Android): qué archivos entran, cómo se llaman y cuáles se saltan. */
 object Mmpt2Naming {
-    /** Videos (familia MP4) que el convertidor pasa a `.mmpt5`. Un MP4 sin imagen sale como `.mmpt2`. */
-    val VIDEO_EXTENSIONS = setOf("mp4", "m4v", "mov", "3gp", "3g2")
+    /** Videos que el convertidor pasa a `.mmpt5`. Uno sin imagen sale como `.mmpt2`. */
+    val VIDEO_EXTENSIONS = setOf("mp4", "m4v", "mov", "3gp", "3g2", "mkv", "webm")
 
-    /** Formatos que el convertidor sabe leer (`convertidor/`: MP3, AAC/M4A, FLAC, OGG, WAV y los videos MP4). */
-    val SOURCE_EXTENSIONS = setOf("mp3", "m4a", "aac", "flac", "ogg", "oga", "wav") + VIDEO_EXTENSIONS
+    /** Lo que el convertidor acepta: lo decodifica Android, así que depende de los formatos que traiga el teléfono. */
+    val SOURCE_EXTENSIONS = setOf("mp3", "m4a", "aac", "flac", "ogg", "oga", "opus", "wav") + VIDEO_EXTENSIONS
 
     fun extensionOf(name: String): String = name.substringAfterLast('.', "").lowercase()
 

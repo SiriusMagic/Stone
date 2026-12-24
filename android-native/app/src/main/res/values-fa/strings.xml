@@ -252,7 +252,7 @@
     <string name="video_metadata_date">تاریخ</string>
     <string name="video_metadata_genre">سبک</string>
     <string name="video_metadata_frame">استفاده از فریم فعلی</string>
-    <string name="video_metadata_internal_status">تغییرات ویدیوهای .mmpt5 بدون بازنویسی فایل در Stone ذخیره می‌شوند.</string>
+    <string name="video_metadata_internal_status">تغییرات ویدیوهای MP4 / .mmpt5 بدون بازنویسی فایل در Stone ذخیره می‌شوند.</string>
     <string name="video_metadata_saved_native">فراداده در فایل نوشته و در Stone ذخیره شد.</string>
     <string name="video_metadata_saved_internal">فراداده در Stone ذخیره شد؛ فایل اصلی تغییر نکرد.</string>
     <string name="video_metadata_native_failed">تغییر فایل ممکن نشد. تغییرات در Stone ذخیره شد.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">ذخیرهٔ تصویر ممکن نشد</string>
     <string name="video_metadata_save_failed">ذخیرهٔ فراداده ممکن نشد</string>
     <string name="device_scan">اسکن کل دستگاه</string>
-    <string name="device_scan_subtitle">فایل‌های .mmpt2 و .mmpt5 شما را در فهرست Android جستجو می‌کند. اگر نبودند، پوشهٔ آن‌ها را انتخاب کنید.</string>
+    <string name="device_scan_subtitle">فایل‌های MP3, FLAC, MP4, .mmpt2 و .mmpt5 شما را در فهرست Android جستجو می‌کند. اگر نبودند، پوشهٔ آن‌ها را انتخاب کنید.</string>
     <string name="device_scan_hint">Stone از فهرست رسانهٔ Android استفاده می‌کند: سریع است و هر فایل را باز نمی‌کند. پوشه‌هایی که دستی انتخاب کرده‌اید هم کار می‌کنند.</string>
     <string name="auto_rescan">اسکن خودکار</string>
     <string name="auto_rescan_subtitle">هنگام باز کردن Stone کتابخانه را به‌روز می‌کند (حداکثر هر ۱۵ دقیقه).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">دادن دسترسی</string>
     <string name="device_scan_open_settings">باز کردن تنظیمات برنامه</string>
     <string name="tags_saved_in_file">برچسب‌ها در فایل اصلی ذخیره شد.</string>
-    <string name="tags_format_unsupported">برچسب‌ها فقط در فایل‌های .mmpt2 ویرایش می‌شوند. ابتدا این فایل را تبدیل کنید.</string>
+    <string name="tags_format_unsupported">فقط برچسب‌های فایل‌های .mmpt2، MP3، M4A، FLAC و OGG قابل ویرایش‌اند.</string>
     <string name="audio_mode_sleepy">خواب</string>
     <string name="audio_mode_sleepy_info" formatted="false">برای گوش دادن در تخت بدون مزاحمت برای دیگران: صدای حداکثر روی ۱۰٪ می‌ماند و پایین‌ترین سطح‌ها نرم شنیده می‌شوند. باتری را حفظ می‌کند.</string>
     <string name="audio_mode_sports">ورزش</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">دنبال کردن آهنگ</string>
     <string name="lyrics_file_saved">متن ترانه داخل فایل هم ذخیره شد: هنگام ارسال آهنگ همراه آن می‌رود.</string>
     <string name="lyrics_file_failed">متن ترانه در Stone ذخیره شد، اما نه در فایل: %1$s</string>
-    <string name="lyrics_file_unsupported">متن ترانه در Stone ذخیره شد. فقط فایل‌های .mmpt2 می‌توانند متن را داخل فایل نگه دارند.</string>
+    <string name="lyrics_file_unsupported">متن ترانه در Stone ذخیره شد. فقط فایل‌های .mmpt2, MP3, M4A, FLAC, OGG می‌توانند متن را داخل فایل نگه دارند.</string>
     <string name="settings_section_audio">صدا</string>
     <string name="settings_section_notifications">اعلان‌ها</string>
     <string name="personalization_title">پوسته و شخصی‌سازی</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">غیرفعال</string>
     <string name="motor_folder">پوشهٔ مقصد</string>
     <string name="conv_menu">مبدل</string>
-    <string name="conv_hint">موسیقی را به .mmpt2 و ویدیو را به .mmpt5 تبدیل کنید؛ قالب‌های خود Stone که فقط آن‌ها را پخش می‌کند. پوشهٔ مبدأ و مقصد را انتخاب کنید؛ فایل‌های اصلی دست‌نخورده می‌مانند.</string>
-    <string name="conv_formats">MP3، M4A، AAC، FLAC، OGG و WAV (به .mmpt2) و ویدیوهای MP4، MOV، M4V و 3GP (به .mmpt5، با کدک ویدیوی خود Stone؛ هر ویدیو چند دقیقه طول می‌کشد) را می‌پذیرد.</string>
+    <string name="conv_hint">موسیقی را به .mmpt2 و ویدیو را به .mmpt5 تبدیل کنید؛ قالب‌های خود Stone. پوشهٔ مبدأ و مقصد را انتخاب کنید؛ فایل‌های اصلی دست‌نخورده می‌مانند.</string>
+    <string name="conv_formats">MP3، M4A، AAC، FLAC، OGG، Opus و WAV (به .mmpt2) و ویدیوهای MP4، MKV، WebM، MOV، M4V و 3GP (به .mmpt5، با کدک ویدیوی خود Stone؛ هر ویدیو چند دقیقه طول می‌کشد) را می‌پذیرد.</string>
     <string name="conv_source">پوشهٔ مبدأ</string>
     <string name="conv_destination">پوشهٔ مقصد</string>
     <string name="conv_no_folder">انتخاب نشده</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">نسخهٔ پشتیبان ذخیره نشد؛ فایل انتخاب‌شده محتوای قبلی‌اش را دارد.</string>
     <string name="backup_save_failed_lost">نسخهٔ پشتیبان ذخیره نشد و محتوای قبلی فایل انتخاب‌شده هم برنگشت.</string>
     <string name="backup_target_too_large">این فایل برای جایگزینی خیلی بزرگ است؛ فایل دیگری انتخاب کنید یا فایل تازه بسازید.</string>
+    <string name="play_error_open">«%1$s» باز نشد. %2$s</string>
+    <string name="play_error_codec">این تلفن برای %1$s رمزگشا ندارد.</string>
+    <string name="play_error_damaged">فایل خراب است یا صوت و ویدیو نیست.</string>
+    <string name="play_error_missing">فایل دیگر وجود ندارد یا Stone اجازه ندارد.</string>
+    <string name="play_error_output">خروجی صدا باز نشد.</string>
+    <string name="conv_too_long">برای تبدیل بیش از حد طولانی است.</string>
+    <string name="conv_optional">تبدیل اختیاری است: Stone فایل‌های شما را همان‌طور که هستند هم پخش می‌کند.</string>
+    <string name="lite_import">آوردن از Stone Lite</string>
+    <string name="lite_import_hint">در Stone Lite یک نسخه ذخیره کنید (تنظیمات › پشتیبان) و همان فایل را اینجا انتخاب کنید. فقط آنچه کم است اضافه می‌شود؛ چیزی از Stone پاک نمی‌شود.</string>
+    <string name="lite_import_nothing">Stone همهٔ محتوای آن نسخه را از قبل دارد.</string>
+    <string name="lite_import_confirm">فهرست‌های پخش: %1$d\nعلاقه‌مندی‌ها: %2$d\nدفعات پخش: %3$d\nفایل‌های پنهان: %4$d\nمتن ترانه‌ها: %5$d</string>
+    <string name="tags_undo">واگرد آخرین تغییر</string>
+    <string name="tags_undone">تغییر واگرد شد</string>
+    <string name="tags_confirm_title">فایل تغییر کند؟</string>
+    <string name="tags_confirm_message">برچسب‌ها داخل فایل نوشته می‌شوند و صدا تغییر نمی‌کند. بعداً می‌توانید واگرد کنید.</string>
+    <string name="tags_needs_folder">در این نسخه از Android فقط آهنگ‌های پوشه‌ای که در تنظیمات انتخاب شده ویرایش می‌شوند.</string>
+    <string name="backup_save_failed_unknown">نسخه ذخیره نشد و پیش از آن محتوای فایل انتخاب‌شده خوانده نشد: ممکن است محتوای قبلی آن از دست رفته باشد.</string>
 </resources>

@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Сана</string>
     <string name="video_metadata_genre">Жанр</string>
     <string name="video_metadata_frame">Истифодаи кадри ҷорӣ</string>
-    <string name="video_metadata_internal_status">Тағйирот дар видеоҳои .mmpt5 бе аз нав навиштани файл дар Stone нигоҳ дошта мешаванд.</string>
+    <string name="video_metadata_internal_status">Тағйирот дар видеоҳои MP4 / .mmpt5 бе аз нав навиштани файл дар Stone нигоҳ дошта мешаванд.</string>
     <string name="video_metadata_saved_native">Метамаълумот ба файл навишта шуд ва дар Stone нигоҳ дошта шуд.</string>
     <string name="video_metadata_saved_internal">Метамаълумот дар Stone нигоҳ дошта шуд; файли аслӣ тағйир наёфт.</string>
     <string name="video_metadata_native_failed">Файлро тағйир додан нашуд. Тағйирот дар Stone нигоҳ дошта шуданд.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Тасвирро нигоҳ доштан нашуд</string>
     <string name="video_metadata_save_failed">Метамаълумотро нигоҳ доштан нашуд</string>
     <string name="device_scan">Скан кардани тамоми дастгоҳ</string>
-    <string name="device_scan_subtitle">Файлҳои .mmpt2 ва .mmpt5-и шуморо дар индекси Android ҷустуҷӯ мекунад. Агар пайдо нашаванд, ҷузвдони онҳоро интихоб кунед.</string>
+    <string name="device_scan_subtitle">Файлҳои MP3, FLAC, MP4, .mmpt2 ва .mmpt5-и шуморо дар индекси Android ҷустуҷӯ мекунад. Агар пайдо нашаванд, ҷузвдони онҳоро интихоб кунед.</string>
     <string name="device_scan_hint">Stone индекси медиаи Android-ро истифода мебарад: зуд аст ва ҳар файлро намекушояд. Ҷузвдонҳои дастӣ интихобшуда низ кор мекунанд.</string>
     <string name="auto_rescan">Скани худкор</string>
     <string name="auto_rescan_subtitle">Ҳангоми кушодани Stone китобхонаро навсозӣ мекунад (на зиёда аз як бор дар 15 дақиқа).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Додани дастрасӣ</string>
     <string name="device_scan_open_settings">Кушодани танзимоти барнома</string>
     <string name="tags_saved_in_file">Тегҳо дар файли аслӣ нигоҳ дошта шуданд.</string>
-    <string name="tags_format_unsupported">Тегҳоро танҳо дар файлҳои .mmpt2 таҳрир кардан мумкин аст. Аввал ин файлро табдил диҳед.</string>
+    <string name="tags_format_unsupported">Танҳо тегҳои файлҳои .mmpt2, MP3, M4A, FLAC ва OGG таҳрир мешаванд.</string>
     <string name="audio_mode_sleepy">Хоб</string>
     <string name="audio_mode_sleepy_info" formatted="false">Барои шунидан дар бистар бе халал: баландии ҳадди аксар дар 10 % мемонад ва сатҳҳои хеле паст нарм шунида мешаванд. Батареяро сарфа мекунад.</string>
     <string name="audio_mode_sports">Варзиш</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Пайравӣ аз суруд</string>
     <string name="lyrics_file_saved">Матн инчунин дар файл нигоҳ дошта шуд: ҳангоми фиристодани суруд бо он меравад.</string>
     <string name="lyrics_file_failed">Матн дар Stone нигоҳ дошта шуд, вале на дар файл: %1$s</string>
-    <string name="lyrics_file_unsupported">Матн дар Stone нигоҳ дошта шуд. Танҳо файлҳои .mmpt2 метавонанд матнро дар дохили худ нигоҳ доранд.</string>
+    <string name="lyrics_file_unsupported">Матн дар Stone нигоҳ дошта шуд. Танҳо файлҳои .mmpt2, MP3, M4A, FLAC, OGG метавонанд матнро дар дохили худ нигоҳ доранд.</string>
     <string name="settings_section_audio">Аудио</string>
     <string name="settings_section_notifications">Огоҳиҳо</string>
     <string name="personalization_title">Мавзӯъ ва фардикунонӣ</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Хомӯш</string>
     <string name="motor_folder">Ҷузвдони таъинот</string>
     <string name="conv_menu">Табдилдиҳанда</string>
-    <string name="conv_hint">Мусиқиро ба .mmpt2 ва видеоро ба .mmpt5 — форматҳои худи Stone — табдил диҳед: он танҳо онҳоро пахш мекунад. Ҷузвдони манбаъ ва таъинотро интихоб кунед; файлҳои аслӣ бетағйир мемонанд.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG ва WAV (ба .mmpt2) ва видеоҳои MP4, MOV, M4V ва 3GP-ро (ба .mmpt5, бо кодеки видеоии худ; ҳар видео чанд дақиқа вақт мегирад) қабул мекунад.</string>
+    <string name="conv_hint">Мусиқиро ба .mmpt2 ва видеоро ба .mmpt5 — форматҳои худи Stone — табдил диҳед. Ҷузвдони манбаъ ва таъинотро интихоб кунед; файлҳои аслӣ бетағйир мемонанд.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus ва WAV (ба .mmpt2) ва видеоҳои MP4, MKV, WebM, MOV, M4V ва 3GP-ро (ба .mmpt5, бо кодеки видеоии худ; ҳар видео чанд дақиқа вақт мегирад) қабул мекунад.</string>
     <string name="conv_source">Ҷузвдони манбаъ</string>
     <string name="conv_destination">Ҷузвдони таъинот</string>
     <string name="conv_no_folder">Интихоб нашудааст</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Нусхаи эҳтиётӣ нигоҳ дошта нашуд; файли интихобшуда мӯҳтавои пештараашро дорад.</string>
     <string name="backup_save_failed_lost">Нусхаи эҳтиётӣ нигоҳ дошта нашуд ва мӯҳтавои пештараи файли интихобшуда ҳам барнагашт.</string>
     <string name="backup_target_too_large">Ин файл барои иваз кардан хеле калон аст; дигарашро интихоб кунед ё нав созед.</string>
+    <string name="play_error_open">“%1$s” кушода нашуд. %2$s</string>
+    <string name="play_error_codec">Ин телефон барои %1$s декодер надорад.</string>
+    <string name="play_error_damaged">Файл вайрон аст ё аудио ва видео нест.</string>
+    <string name="play_error_missing">Файл дигар нест ё Stone иҷозат надорад.</string>
+    <string name="play_error_output">Баромади садо кушода нашуд.</string>
+    <string name="conv_too_long">Барои табдил хеле дароз аст.</string>
+    <string name="conv_optional">Табдил ихтиёрӣ аст: Stone файлҳои шуморо чунон ки ҳастанд низ пахш мекунад.</string>
+    <string name="lite_import">Овардан аз Stone Lite</string>
+    <string name="lite_import_hint">Дар Stone Lite нусха нигоҳ доред (Танзимот › Нусхаи эҳтиётӣ) ва он файлро дар ин ҷо интихоб кунед. Танҳо чизи намерасида илова мешавад; аз Stone чизе нест намешавад.</string>
+    <string name="lite_import_nothing">Stone аллакай ҳама чизи ин нусхаро дорад.</string>
+    <string name="lite_import_confirm">Рӯйхатҳо: %1$d\nДӯстдоштаҳо: %2$d\nШумораи пахш: %3$d\nФайлҳои пинҳон: %4$d\nМатнҳо: %5$d</string>
+    <string name="tags_undo">Бекор кардани тағйири охирин</string>
+    <string name="tags_undone">Тағйир бекор шуд</string>
+    <string name="tags_confirm_title">Файл тағйир дода шавад?</string>
+    <string name="tags_confirm_message">Тегҳо дар дохили файл навишта мешаванд; садо тағйир намеёбад. Баъдтар бекор карда метавонед.</string>
+    <string name="tags_needs_folder">Дар ин версияи Android танҳо сурудҳои ҷузвдоне, ки дар Танзимот интихоб шудааст, таҳрир мешаванд.</string>
+    <string name="backup_save_failed_unknown">Нусха нигоҳ дошта нашуд ва мундариҷаи файли интихобшуда пешакӣ хонда нашуд: мундариҷаи пешинаи он шояд гум шуда бошад.</string>
 </resources>

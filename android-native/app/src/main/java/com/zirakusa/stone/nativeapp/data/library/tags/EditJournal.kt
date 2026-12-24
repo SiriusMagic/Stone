@@ -35,8 +35,8 @@ data class EditBackup(
 }
 
 /**
- * Backups of agent edits, newest first, kept in Stone's database (previous covers as files in
- * private storage). Only the last [LIMIT] edits are kept.
+ * Backups of the edits made from the screen and by agents, newest first, kept in Stone's database (previous covers as
+ * files in private storage). Only the last [LIMIT] edits are kept, with at most [MAX_DISK_BYTES] of covers.
  */
 class EditJournal(context: Context) {
     private val database = StoneDatabase.get(context)
@@ -49,8 +49,14 @@ class EditJournal(context: Context) {
 
     @Synchronized fun add(backup: EditBackup) {
         val all = listOf(backup) + list()
-        all.drop(LIMIT).forEach { old -> old.coverFile?.let { File(it).delete() } }
-        save(all.take(LIMIT))
+        // The oldest go first when there are too many or their covers take too much room.
+        var disk = 0L
+        val kept = all.take(LIMIT).takeWhile { entry ->
+            disk += entry.coverFile?.let { File(it).length() } ?: 0L
+            entry === backup || disk <= MAX_DISK_BYTES
+        }
+        (all - kept.toSet()).forEach { old -> old.coverFile?.let { File(it).delete() } }
+        save(kept)
     }
 
     /** Forgets entries once undone; their cover copies are deleted too. */
@@ -68,5 +74,6 @@ class EditJournal(context: Context) {
     private companion object {
         const val KEY = "mcp.journal"
         const val LIMIT = 300
+        const val MAX_DISK_BYTES = 40L * 1024 * 1024
     }
 }

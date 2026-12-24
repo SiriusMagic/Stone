@@ -252,7 +252,7 @@
     <string name="video_metadata_date">วันที่</string>
     <string name="video_metadata_genre">แนว</string>
     <string name="video_metadata_frame">ใช้เฟรมปัจจุบัน</string>
-    <string name="video_metadata_internal_status">การเปลี่ยนแปลงวิดีโอ .mmpt5 จะบันทึกใน Stone โดยไม่เขียนทับไฟล์</string>
+    <string name="video_metadata_internal_status">การเปลี่ยนแปลงวิดีโอ MP4 / .mmpt5 จะบันทึกใน Stone โดยไม่เขียนทับไฟล์</string>
     <string name="video_metadata_saved_native">เขียนข้อมูลเมตาลงไฟล์และบันทึกใน Stone แล้ว</string>
     <string name="video_metadata_saved_internal">บันทึกข้อมูลเมตาใน Stone แล้ว ไฟล์ต้นฉบับไม่เปลี่ยน</string>
     <string name="video_metadata_native_failed">แก้ไขไฟล์ไม่ได้ การเปลี่ยนแปลงถูกบันทึกใน Stone</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">บันทึกรูปภาพไม่ได้</string>
     <string name="video_metadata_save_failed">บันทึกข้อมูลเมตาไม่ได้</string>
     <string name="device_scan">สแกนทั้งอุปกรณ์</string>
-    <string name="device_scan_subtitle">ค้นหาไฟล์ .mmpt2 และ .mmpt5 ในดัชนีของ Android ถ้าไม่พบ ให้เลือกโฟลเดอร์ของไฟล์</string>
+    <string name="device_scan_subtitle">ค้นหาไฟล์ MP3, FLAC, MP4, .mmpt2 และ .mmpt5 ในดัชนีของ Android ถ้าไม่พบ ให้เลือกโฟลเดอร์ของไฟล์</string>
     <string name="device_scan_hint">Stone ใช้ดัชนีสื่อของ Android: รวดเร็วและไม่ต้องเปิดทุกไฟล์ โฟลเดอร์ที่เลือกเองยังใช้งานได้</string>
     <string name="auto_rescan">สแกนอัตโนมัติ</string>
     <string name="auto_rescan_subtitle">อัปเดตคลังเมื่อเปิด Stone (ไม่เกินทุก 15 นาที)</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">ให้สิทธิ์</string>
     <string name="device_scan_open_settings">เปิดการตั้งค่าแอป</string>
     <string name="tags_saved_in_file">บันทึกแท็กในไฟล์ต้นฉบับแล้ว</string>
-    <string name="tags_format_unsupported">แก้ไขแท็กได้เฉพาะไฟล์ .mmpt2 แปลงไฟล์นี้ก่อน</string>
+    <string name="tags_format_unsupported">แก้ไขได้เฉพาะแท็กของไฟล์ .mmpt2, MP3, M4A, FLAC และ OGG</string>
     <string name="audio_mode_sleepy">นอนหลับ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ฟังบนเตียงโดยไม่รบกวนใคร: ระดับเสียงสูงสุดอยู่ที่ 10% และระดับต่ำสุดฟังนุ่มนวล ประหยัดแบตเตอรี่</string>
     <string name="audio_mode_sports">กีฬา</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">ติดตามเพลง</string>
     <string name="lyrics_file_saved">บันทึกเนื้อเพลงในไฟล์ด้วย: เนื้อเพลงจะไปพร้อมเพลงเมื่อคุณส่ง</string>
     <string name="lyrics_file_failed">บันทึกเนื้อเพลงใน Stone แล้ว แต่ไม่ได้บันทึกในไฟล์: %1$s</string>
-    <string name="lyrics_file_unsupported">บันทึกเนื้อเพลงใน Stone แล้ว เฉพาะไฟล์ .mmpt2 ที่เก็บเนื้อเพลงในไฟล์ได้</string>
+    <string name="lyrics_file_unsupported">บันทึกเนื้อเพลงใน Stone แล้ว เฉพาะไฟล์ .mmpt2, MP3, M4A, FLAC, OGG ที่เก็บเนื้อเพลงในไฟล์ได้</string>
     <string name="settings_section_audio">เสียง</string>
     <string name="settings_section_notifications">การแจ้งเตือน</string>
     <string name="personalization_title">ธีมและการปรับแต่ง</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">ปิดอยู่</string>
     <string name="motor_folder">โฟลเดอร์ปลายทาง</string>
     <string name="conv_menu">ตัวแปลงไฟล์</string>
-    <string name="conv_hint">แปลงเพลงเป็น .mmpt2 และวิดีโอเป็น .mmpt5 ซึ่งเป็นรูปแบบของ Stone เอง (Stone เล่นได้เฉพาะรูปแบบเหล่านี้) เลือกโฟลเดอร์ต้นทางและปลายทาง ไฟล์ต้นฉบับจะไม่เปลี่ยน</string>
-    <string name="conv_formats">รองรับ MP3, M4A, AAC, FLAC, OGG และ WAV (เป็น .mmpt2) และวิดีโอ MP4, MOV, M4V และ 3GP (เป็น .mmpt5 ด้วยตัวแปลงสัญญาณวิดีโอของ Stone เอง ใช้เวลาสองสามนาทีต่อวิดีโอ)</string>
+    <string name="conv_hint">แปลงเพลงเป็น .mmpt2 และวิดีโอเป็น .mmpt5 ซึ่งเป็นรูปแบบของ Stone เอง เลือกโฟลเดอร์ต้นทางและปลายทาง ไฟล์ต้นฉบับจะไม่เปลี่ยน</string>
+    <string name="conv_formats">รองรับ MP3, M4A, AAC, FLAC, OGG, Opus และ WAV (เป็น .mmpt2) และวิดีโอ MP4, MKV, WebM, MOV, M4V และ 3GP (เป็น .mmpt5 ด้วยตัวแปลงสัญญาณวิดีโอของ Stone เอง ใช้เวลาสองสามนาทีต่อวิดีโอ)</string>
     <string name="conv_source">โฟลเดอร์ต้นทาง</string>
     <string name="conv_destination">โฟลเดอร์ปลายทาง</string>
     <string name="conv_no_folder">ยังไม่ได้เลือก</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">บันทึกข้อมูลสำรองไม่ได้ ไฟล์ที่เลือกยังมีเนื้อหาเดิม</string>
     <string name="backup_save_failed_lost">บันทึกข้อมูลสำรองไม่ได้ และคืนเนื้อหาเดิมของไฟล์ที่เลือกไม่ได้</string>
     <string name="backup_target_too_large">ไฟล์นั้นใหญ่เกินกว่าจะแทนที่ เลือกไฟล์อื่นหรือสร้างใหม่</string>
+    <string name="play_error_open">เปิด “%1$s” ไม่ได้ %2$s</string>
+    <string name="play_error_codec">โทรศัพท์นี้ไม่มีตัวถอดรหัสสำหรับ %1$s</string>
+    <string name="play_error_damaged">ไฟล์เสียหายหรือไม่ใช่เสียงหรือวิดีโอ</string>
+    <string name="play_error_missing">ไม่มีไฟล์นี้แล้วหรือ Stone ไม่ได้รับอนุญาต</string>
+    <string name="play_error_output">เปิดช่องเสียงออกไม่ได้</string>
+    <string name="conv_too_long">ยาวเกินกว่าจะแปลงได้</string>
+    <string name="conv_optional">จะแปลงหรือไม่ก็ได้: Stone เล่นไฟล์ของคุณตามที่เป็นอยู่ได้ด้วย</string>
+    <string name="lite_import">นำมาจาก Stone Lite</string>
+    <string name="lite_import_hint">ใน Stone Lite ให้บันทึกสำเนา (การตั้งค่า › สำรองข้อมูล) แล้วเลือกไฟล์นั้นที่นี่ ระบบจะเพิ่มเฉพาะสิ่งที่ยังไม่มี และไม่ลบอะไรใน Stone</string>
+    <string name="lite_import_nothing">Stone มีทุกอย่างในสำเนานั้นแล้ว</string>
+    <string name="lite_import_confirm">เพลย์ลิสต์: %1$d\nรายการโปรด: %2$d\nจำนวนการเล่น: %3$d\nไฟล์ที่ซ่อน: %4$d\nเนื้อเพลง: %5$d</string>
+    <string name="tags_undo">เลิกทำการเปลี่ยนแปลงล่าสุด</string>
+    <string name="tags_undone">เลิกทำการเปลี่ยนแปลงแล้ว</string>
+    <string name="tags_confirm_title">เปลี่ยนไฟล์ไหม</string>
+    <string name="tags_confirm_message">แท็กจะถูกเขียนลงในไฟล์ เสียงไม่เปลี่ยน คุณเลิกทำได้ภายหลัง</string>
+    <string name="tags_needs_folder">ใน Android เวอร์ชันนี้ แก้ไขได้เฉพาะเพลงจากโฟลเดอร์ที่เลือกในการตั้งค่า</string>
+    <string name="backup_save_failed_unknown">บันทึกสำเนาไม่ได้ และอ่านสิ่งที่อยู่ในไฟล์ที่เลือกไว้ก่อนไม่ได้ เนื้อหาเดิมอาจสูญหายไปแล้ว</string>
 </resources>

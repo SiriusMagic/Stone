@@ -3,6 +3,8 @@ package com.zirakusa.stone.nativeapp.data.persistence
 import android.content.Context
 import com.zirakusa.stone.core.BackupRules
 import com.zirakusa.stone.core.BackupRules.Part
+import com.zirakusa.stone.nativeapp.data.library.user.TwinInheritance
+import com.zirakusa.stone.nativeapp.data.library.user.UserDataMerge
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -15,7 +17,7 @@ import org.json.JSONObject
  * again; restored on another phone, the ids that phone does not have stay stored but are not shown, played or counted
  * (playlists, favourites and counts only resolve ids present in the library), so nothing fails.
  */
-class StoneBackup(context: Context) {
+class StoneBackup(private val context: Context) {
     private val db = StoneDatabase.get(context)
 
     /** How many of each thing a copy holds, for the question before restoring. */
@@ -85,6 +87,21 @@ class StoneBackup(context: Context) {
             if (BackupRules.part(key) in parts && BackupRules.include(key, value)) remove += key
         }
         db.replace(remove, copy.entries)
+    }
+
+    /**
+     * «Traer de Stone Lite»: lo que [copy] (una copia guardada en Stone Lite, que usa este mismo formato) sumaría a lo
+     * que ya hay, sin quitar nada: listas, favoritas, contadores, ocultas y letras. Los ajustes y el ecualizador de
+     * Stone no cambian. No guarda nada.
+     */
+    fun preview(copy: Copy): UserDataMerge.Result = UserDataMerge.merge(current().entries, copy.entries)
+
+    /** Lo suma de una vez (o todo o nada) y devuelve lo sumado. */
+    fun merge(copy: Copy): UserDataMerge.Report {
+        val result = preview(copy)
+        if (result.put.isNotEmpty()) db.replace(emptyList(), result.put)
+        TwinInheritance(context).forget(result.songIds)
+        return result.report
     }
 
     companion object {

@@ -15,6 +15,7 @@ import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.core.lyricsDocument
 import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsOverrides
 import com.zirakusa.stone.nativeapp.playback.control.PlaybackViewModel
+import com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
@@ -33,8 +34,11 @@ private val NoLyrics = LyricsDocument(emptyList(), emptyList())
         val id = song?.id ?: run { value = null; return@produceState }
         value = withContext(Dispatchers.IO) { overrides.get(id) }
     }
-    return remember(song?.id, song?.lyrics, song?.syncedLyrics, custom) {
-        custom?.let(LyricsParser::parse) ?: song?.lyricsDocument() ?: NoLyrics
+    val inside by produceState<String?>(null, song?.id, refreshKey) {
+        value = song?.let { withContext(Dispatchers.IO) { LyricsIndex.insideFile(context, it) } }
+    }
+    return remember(song?.id, song?.lyrics, song?.syncedLyrics, custom, inside) {
+        custom?.let(LyricsParser::parse) ?: inside?.let(LyricsParser::parse) ?: song?.lyricsDocument() ?: NoLyrics
     }
 }
 

@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Petsa</string>
     <string name="video_metadata_genre">Genre</string>
     <string name="video_metadata_frame">Gamitin ang kasalukuyang frame</string>
-    <string name="video_metadata_internal_status">Sine-save sa Stone ang mga pagbabago sa mga video na .mmpt5 nang hindi pinapalitan ang file.</string>
+    <string name="video_metadata_internal_status">Sine-save sa Stone ang mga pagbabago sa mga video na MP4 / .mmpt5 nang hindi pinapalitan ang file.</string>
     <string name="video_metadata_saved_native">Naisulat ang metadata sa file at na-save sa Stone.</string>
     <string name="video_metadata_saved_internal">Na-save ang metadata sa Stone; hindi binago ang orihinal na file.</string>
     <string name="video_metadata_native_failed">Hindi mabago ang file. Na-save sa Stone ang mga pagbabago.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Hindi ma-save ang larawan</string>
     <string name="video_metadata_save_failed">Hindi ma-save ang metadata</string>
     <string name="device_scan">I-scan ang buong device</string>
-    <string name="device_scan_subtitle">Hinahanap ang iyong mga file na .mmpt2 at .mmpt5 sa index ng Android. Kung wala roon, piliin ang folder nila.</string>
+    <string name="device_scan_subtitle">Hinahanap ang iyong mga file na MP3, FLAC, MP4, .mmpt2 at .mmpt5 sa index ng Android. Kung wala roon, piliin ang folder nila.</string>
     <string name="device_scan_hint">Ginagamit ng Stone ang media index ng Android: mabilis at hindi binubuksan ang bawat file. Gumagana pa rin ang mga folder na pinili mo nang manu-mano.</string>
     <string name="auto_rescan">Awtomatikong i-scan</string>
     <string name="auto_rescan_subtitle">Ina-update ang library kapag binuksan ang Stone (hanggang isang beses bawat 15 minuto).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Magbigay ng access</string>
     <string name="device_scan_open_settings">Buksan ang mga setting ng app</string>
     <string name="tags_saved_in_file">Na-save ang mga tag sa orihinal na file.</string>
-    <string name="tags_format_unsupported">Sa mga file na .mmpt2 lang mae-edit ang mga tag. I-convert muna ang file na ito.</string>
+    <string name="tags_format_unsupported">Ang mga tag lang ng .mmpt2, MP3, M4A, FLAC at OGG na file ang mae-edit.</string>
     <string name="audio_mode_sleepy">Tulog</string>
     <string name="audio_mode_sleepy_info" formatted="false">Para makinig sa kama nang hindi nakakaistorbo: nananatili sa 10% ang pinakamalakas na volume at malambot ang pinakamahihinang antas. Nakakatipid ng baterya.</string>
     <string name="audio_mode_sports">Sports</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Sundan ang kanta</string>
     <string name="lyrics_file_saved">Na-save rin ang liriko sa loob ng file: kasama ito ng kanta kapag ipinadala mo.</string>
     <string name="lyrics_file_failed">Na-save ang liriko sa Stone, pero hindi sa file: %1$s</string>
-    <string name="lyrics_file_unsupported">Na-save ang liriko sa Stone. Ang mga file na .mmpt2 lang ang makapag-iimbak ng liriko sa loob ng file.</string>
+    <string name="lyrics_file_unsupported">Na-save ang liriko sa Stone. Ang mga file na .mmpt2, MP3, M4A, FLAC, OGG lang ang makapag-iimbak ng liriko sa loob ng file.</string>
     <string name="settings_section_audio">Audio</string>
     <string name="settings_section_notifications">Mga abiso</string>
     <string name="personalization_title">Tema at pag-personalize</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Naka-disable</string>
     <string name="motor_folder">Destination folder</string>
     <string name="conv_menu">Converter</string>
-    <string name="conv_hint">I-convert ang musika sa .mmpt2 at ang video sa .mmpt5, ang sariling mga format ng Stone: iyon lang ang pinapatugtog nito. Pumili ng source at destination folder; hindi gagalawin ang mga orihinal mo.</string>
-    <string name="conv_formats">Tumatanggap ng MP3, M4A, AAC, FLAC, OGG at WAV (sa .mmpt2) at video na MP4, MOV, M4V at 3GP (sa .mmpt5, gamit ang sariling video codec ng Stone; ilang minuto bawat video).</string>
+    <string name="conv_hint">I-convert ang musika sa .mmpt2 at ang video sa .mmpt5, ang sariling mga format ng Stone. Pumili ng source at destination folder; hindi gagalawin ang mga orihinal mo.</string>
+    <string name="conv_formats">Tumatanggap ng MP3, M4A, AAC, FLAC, OGG, Opus at WAV (sa .mmpt2) at video na MP4, MKV, WebM, MOV, M4V at 3GP (sa .mmpt5, gamit ang sariling video codec ng Stone; ilang minuto bawat video).</string>
     <string name="conv_source">Source folder</string>
     <string name="conv_destination">Destination folder</string>
     <string name="conv_no_folder">Hindi pa napili</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Hindi ma-save ang backup; nananatili ang laman ng napiling file.</string>
     <string name="backup_save_failed_lost">Hindi ma-save ang backup, at hindi maibalik ang dating laman ng napiling file.</string>
     <string name="backup_target_too_large">Masyadong malaki ang file na iyon para palitan; pumili ng iba o gumawa ng bago.</string>
+    <string name="play_error_open">Hindi mabuksan ang “%1$s”. %2$s</string>
+    <string name="play_error_codec">Walang decoder ang teleponong ito para sa %1$s.</string>
+    <string name="play_error_damaged">Sira ang file o hindi ito audio o video.</string>
+    <string name="play_error_missing">Wala na ang file o walang pahintulot ang Stone.</string>
+    <string name="play_error_output">Hindi mabuksan ang labasan ng tunog.</string>
+    <string name="conv_too_long">Masyado itong mahaba para i-convert.</string>
+    <string name="conv_optional">Opsyonal ang pag-convert: pinapatugtog din ng Stone ang mga file mo kung ano sila.</string>
+    <string name="lite_import">Dalhin mula sa Stone Lite</string>
+    <string name="lite_import_hint">Sa Stone Lite, mag-save ng kopya (Mga Setting › Backup) at piliin dito ang file na iyon. Ang kulang lang ang idinadagdag; walang binubura sa Stone.</string>
+    <string name="lite_import_nothing">Nasa Stone na ang lahat ng laman ng kopyang iyon.</string>
+    <string name="lite_import_confirm">Mga playlist: %1$d\nMga paborito: %2$d\nMga pag-play: %3$d\nMga nakatagong file: %4$d\nLyrics: %5$d</string>
+    <string name="tags_undo">I-undo ang huling pagbabago</string>
+    <string name="tags_undone">Na-undo ang pagbabago</string>
+    <string name="tags_confirm_title">Baguhin ang file?</string>
+    <string name="tags_confirm_message">Isinusulat ang mga tag sa loob ng file; hindi nagbabago ang audio. Puwede mo itong i-undo mamaya.</string>
+    <string name="tags_needs_folder">Sa bersyong ito ng Android, mga kanta lang mula sa folder na pinili sa Mga Setting ang mae-edit.</string>
+    <string name="backup_save_failed_unknown">Hindi na-save ang kopya, at hindi rin nabasa muna ang laman ng napiling file: maaaring nawala ang dati nitong laman.</string>
 </resources>

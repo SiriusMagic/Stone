@@ -1,14 +1,15 @@
-//! Editar la ficha (título, artista, álbum, género, idioma, portada, letra) de un `.mmpt2` sin tocar el audio. Es el único
-//! editor de etiquetas de Stone: los MP3, FLAC o M4A ya no se tocan; se convierten y se edita su `.mmpt2`.
+//! Editar la ficha (título, artista, álbum, género, idioma, portada, letra) de un `.mmpt2` sin tocar el audio. Las de
+//! MP3, M4A, FLAC y OGG se editan desde Kotlin (`data/library/tags`).
 //!
 //! Lee lo que el archivo ya tiene (HEAD, TAGS, PICT, LYRC), cambia solo lo pedido y lo vuelve a escribir con
-//! `convertidor::reescribe_ficha`, que copia los demás bloques (el audio) tal cual.
+//! [`reescribe_ficha`], que copia los demás bloques (el audio) tal cual.
 
 use std::io::Cursor;
 
-use convertidor::mmpt::Ficha;
 use mmpt_core::meta::pict::{Picture, ROL_PORTADA};
 
+use crate::escritor::{reescribe_ficha, Ficha};
+use crate::etiquetas::letras_lyrc;
 use crate::mmpt2::{ficha_extra, portada, Mmpt2Reader};
 
 /// Lo que se quiere cambiar. `None`: se queda como está.
@@ -57,8 +58,8 @@ pub fn reetiqueta(datos: &[u8], cambio: &Cambio) -> Result<Vec<u8>, String> {
         None => portada(Cursor::new(datos))?,
     };
     let letras = match &cambio.letra {
-        Some(texto) => convertidor::etiquetas::letras_lyrc(texto.trim()),
-        None => convertidor::etiquetas::letras_lyrc(&texto_de(&extra.lyrics)),
+        Some(texto) => letras_lyrc(texto.trim()),
+        None => letras_lyrc(&texto_de(&extra.lyrics)),
     };
     let ficha = Ficha {
         titulo: cambio.titulo.clone().unwrap_or(meta.title),
@@ -70,7 +71,7 @@ pub fn reetiqueta(datos: &[u8], cambio: &Cambio) -> Result<Vec<u8>, String> {
         portada: portada_nueva,
         letras,
     };
-    convertidor::reescribe_ficha(datos, &ficha)
+    reescribe_ficha(datos, &ficha)
 }
 
 /// La letra guardada, otra vez como texto (LRC si tiene tiempos), para volver a escribirla igual.
@@ -107,10 +108,10 @@ mod tests {
         let ficha = Ficha {
             titulo: "Original".into(),
             etiquetas: vec![("GENRE".into(), "Rock".into())],
-            letras: convertidor::etiquetas::letras_lyrc("[00:01.00]Hola\n[00:02.50]Adiós"),
+            letras: letras_lyrc("[00:01.00]Hola\n[00:02.50]Adiós"),
             ..Default::default()
         };
-        convertidor::mmpt::write_mmpt2(&pcm, &ficha).unwrap()
+        crate::escritor::write_mmpt2(&pcm, &ficha).unwrap()
     }
 
     #[test]

@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Dátum</string>
     <string name="video_metadata_genre">Műfaj</string>
     <string name="video_metadata_frame">Aktuális képkocka használata</string>
-    <string name="video_metadata_internal_status">A .mmpt5 videók módosításai a Stone-ban mentődnek, a fájl felülírása nélkül.</string>
+    <string name="video_metadata_internal_status">A MP4 / .mmpt5 videók módosításai a Stone-ban mentődnek, a fájl felülírása nélkül.</string>
     <string name="video_metadata_saved_native">A metaadatok a fájlba írva és a Stone-ban mentve.</string>
     <string name="video_metadata_saved_internal">A metaadatok a Stone-ban mentve; az eredeti fájl nem változott.</string>
     <string name="video_metadata_native_failed">A fájlt nem sikerült módosítani. A módosítások a Stone-ban mentve vannak.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">A képet nem sikerült menteni</string>
     <string name="video_metadata_save_failed">A metaadatokat nem sikerült menteni</string>
     <string name="device_scan">Teljes eszköz átvizsgálása</string>
-    <string name="device_scan_subtitle">Megkeresi .mmpt2 és .mmpt5 fájljait az Android indexében. Ha nem jelennek meg, válassza ki a mappájukat.</string>
+    <string name="device_scan_subtitle">Megkeresi MP3, FLAC, MP4, .mmpt2 és .mmpt5 fájljait az Android indexében. Ha nem jelennek meg, válassza ki a mappájukat.</string>
     <string name="device_scan_hint">A Stone az Android médiaindexét használja: gyors, és nem nyit meg minden fájlt. A kézzel választott mappák továbbra is működnek.</string>
     <string name="auto_rescan">Automatikus átvizsgálás</string>
     <string name="auto_rescan_subtitle">Frissíti a könyvtárat a Stone megnyitásakor (legfeljebb 15 percenként egyszer).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Hozzáférés megadása</string>
     <string name="device_scan_open_settings">Alkalmazásbeállítások megnyitása</string>
     <string name="tags_saved_in_file">A címkék az eredeti fájlba mentve.</string>
-    <string name="tags_format_unsupported">A címkék csak .mmpt2 fájlokban szerkeszthetők. Először konvertálja ezt a fájlt.</string>
+    <string name="tags_format_unsupported">Csak .mmpt2, MP3, M4A, FLAC és OGG fájlok címkéi szerkeszthetők.</string>
     <string name="audio_mode_sleepy">Alvás</string>
     <string name="audio_mode_sleepy_info" formatted="false">Ágyban hallgatáshoz, mások zavarása nélkül: a maximális hangerő 10% marad, a legalacsonyabb szintek lágyan szólnak. Kíméli az akkumulátort.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Dal követése</string>
     <string name="lyrics_file_saved">A dalszöveg a fájlba is mentve: a dallal együtt utazik, ha elküldi.</string>
     <string name="lyrics_file_failed">A dalszöveg a Stone-ban mentve, de a fájlba nem: %1$s</string>
-    <string name="lyrics_file_unsupported">A dalszöveg a Stone-ban mentve. Csak a .mmpt2 fájlok tárolhatják a dalszöveget a fájlon belül.</string>
+    <string name="lyrics_file_unsupported">A dalszöveg a Stone-ban mentve. Csak a .mmpt2, MP3, M4A, FLAC, OGG fájlok tárolhatják a dalszöveget a fájlon belül.</string>
     <string name="settings_section_audio">Hang</string>
     <string name="settings_section_notifications">Értesítések</string>
     <string name="personalization_title">Téma és testreszabás</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Kikapcsolva</string>
     <string name="motor_folder">Célmappa</string>
     <string name="conv_menu">Konverter</string>
-    <string name="conv_hint">Konvertálja a zenét .mmpt2, a videót .mmpt5 formátumba, a Stone saját formátumaiba: csak ezeket játssza le. Válassza ki a forrás- és a célmappát; az eredetiek változatlanok maradnak.</string>
-    <string name="conv_formats">Elfogad MP3, M4A, AAC, FLAC, OGG és WAV fájlt (.mmpt2-be), valamint MP4, MOV, M4V és 3GP videót (.mmpt5-be, saját videokodekkel; minden videó néhány percig tart).</string>
+    <string name="conv_hint">Konvertálja a zenét .mmpt2, a videót .mmpt5 formátumba, a Stone saját formátumaiba. Válassza ki a forrás- és a célmappát; az eredetiek változatlanok maradnak.</string>
+    <string name="conv_formats">Elfogad MP3, M4A, AAC, FLAC, OGG, Opus és WAV fájlt (.mmpt2-be), valamint MP4, MKV, WebM, MOV, M4V és 3GP videót (.mmpt5-be, saját videokodekkel; minden videó néhány percig tart).</string>
     <string name="conv_source">Forrásmappa</string>
     <string name="conv_destination">Célmappa</string>
     <string name="conv_no_folder">Nincs kiválasztva</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">A biztonsági mentést nem sikerült menteni; a kiválasztott fájl megtartotta a tartalmát.</string>
     <string name="backup_save_failed_lost">A biztonsági mentést nem sikerült menteni, és a kiválasztott fájl korábbi tartalmát sem sikerült visszaírni.</string>
     <string name="backup_target_too_large">Ez a fájl túl nagy a cseréhez; válassz másikat vagy hozz létre újat.</string>
+    <string name="play_error_open">A(z) „%1$s” nem nyitható meg. %2$s</string>
+    <string name="play_error_codec">Ezen a telefonon nincs dekóder ehhez: %1$s.</string>
+    <string name="play_error_damaged">A fájl sérült, vagy se nem hang, se nem videó.</string>
+    <string name="play_error_missing">A fájl már nincs meg, vagy a Stone-nak nincs engedélye.</string>
+    <string name="play_error_output">A hangkimenet nem nyitható meg.</string>
+    <string name="conv_too_long">Túl hosszú a konvertáláshoz.</string>
+    <string name="conv_optional">A konvertálás nem kötelező: a Stone eredeti formájukban is lejátssza a fájljait.</string>
+    <string name="lite_import">Áthozás a Stone Lite-ból</string>
+    <string name="lite_import_hint">A Stone Lite-ban mentsen egy másolatot (Beállítások › Biztonsági mentés), majd itt válassza ki azt a fájlt. Csak a hiányzó kerül be; a Stone-ból semmi sem törlődik.</string>
+    <string name="lite_import_nothing">A Stone-ban már minden megvan ebből a másolatból.</string>
+    <string name="lite_import_confirm">Listák: %1$d\nKedvencek: %2$d\nLejátszások: %3$d\nRejtett fájlok: %4$d\nDalszövegek: %5$d</string>
+    <string name="tags_undo">Utolsó módosítás visszavonása</string>
+    <string name="tags_undone">Módosítás visszavonva</string>
+    <string name="tags_confirm_title">Módosítod a fájlt?</string>
+    <string name="tags_confirm_message">A címkék a fájlba íródnak; a hang nem változik. Később visszavonhatod.</string>
+    <string name="tags_needs_folder">Ezen az Android-verzión csak a Beállításokban kiválasztott mappa dalai szerkeszthetők.</string>
+    <string name="backup_save_failed_unknown">A másolatot nem sikerült menteni, és a kiválasztott fájl tartalmát sem sikerült előtte beolvasni: a korábbi tartalma elveszhetett.</string>
 </resources>

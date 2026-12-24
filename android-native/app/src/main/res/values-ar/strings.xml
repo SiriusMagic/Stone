@@ -252,7 +252,7 @@
     <string name="video_metadata_date">التاريخ</string>
     <string name="video_metadata_genre">النوع</string>
     <string name="video_metadata_frame">استخدام الإطار الحالي</string>
-    <string name="video_metadata_internal_status">تُحفظ تغييرات فيديو ‎.mmpt5 في Stone دون إعادة كتابة الملف.</string>
+    <string name="video_metadata_internal_status">تُحفظ تغييرات فيديو ‎MP4 / .mmpt5 في Stone دون إعادة كتابة الملف.</string>
     <string name="video_metadata_saved_native">كُتبت البيانات الوصفية في الملف وحُفظت في Stone.</string>
     <string name="video_metadata_saved_internal">حُفظت البيانات الوصفية في Stone؛ لم يُعدَّل الملف الأصلي.</string>
     <string name="video_metadata_native_failed">تعذّر تعديل الملف. حُفظت التغييرات في Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">تعذّر حفظ الصورة</string>
     <string name="video_metadata_save_failed">تعذّر حفظ البيانات الوصفية</string>
     <string name="device_scan">فحص الجهاز بالكامل</string>
-    <string name="device_scan_subtitle">يبحث عن ملفات ‎.mmpt2 و‎.mmpt5 في فهرس Android. إن لم تظهر، اختر مجلدها.</string>
+    <string name="device_scan_subtitle">يبحث عن ملفات ‎MP3, FLAC, MP4, .mmpt2 و‎.mmpt5 في فهرس Android. إن لم تظهر، اختر مجلدها.</string>
     <string name="device_scan_hint">يستخدم Stone فهرس الوسائط في Android: إنه سريع ولا يفتح كل ملف. تظل المجلدات المختارة يدويًا تعمل.</string>
     <string name="auto_rescan">فحص تلقائي</string>
     <string name="auto_rescan_subtitle">يحدّث المكتبة عند فتح Stone (مرة كل 15 دقيقة على الأكثر).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">منح الإذن</string>
     <string name="device_scan_open_settings">فتح إعدادات التطبيق</string>
     <string name="tags_saved_in_file">حُفظت الوسوم في الملف الأصلي.</string>
-    <string name="tags_format_unsupported">لا تُعدَّل إلا وسوم ملفات ‎.mmpt2. حوّل هذا الملف أولًا.</string>
+    <string name="tags_format_unsupported">يمكن تعديل وسوم ملفات .mmpt2، MP3 وM4A وFLAC وOGG فقط.</string>
     <string name="audio_mode_sleepy">وضع النوم</string>
     <string name="audio_mode_sleepy_info" formatted="false">للاستماع في السرير دون إزعاج: يبقى الحد الأقصى للصوت عند 10% وحتى أدنى مستوى يكون ناعمًا. يوفّر البطارية.</string>
     <string name="audio_mode_sports">الرياضة</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">متابعة الأغنية</string>
     <string name="lyrics_file_saved">حُفظت الكلمات أيضًا داخل الملف: ترافق الأغنية عند مشاركتها.</string>
     <string name="lyrics_file_failed">حُفظت الكلمات في Stone وليس في الملف: %1$s</string>
-    <string name="lyrics_file_unsupported">حُفظت الكلمات في Stone. ملفات ‎.mmpt2 فقط تحفظ الكلمات داخل الملف.</string>
+    <string name="lyrics_file_unsupported">حُفظت الكلمات في Stone. ملفات ‎.mmpt2, MP3, M4A, FLAC, OGG فقط تحفظ الكلمات داخل الملف.</string>
     <string name="settings_section_audio">الصوت</string>
     <string name="settings_section_notifications">الإشعارات</string>
     <string name="personalization_title">السمات والتخصيص</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">متوقف</string>
     <string name="motor_folder">مجلد الوجهة</string>
     <string name="conv_menu">المحوّل</string>
-    <string name="conv_hint">حوّل موسيقاك إلى ‎.mmpt2 وفيديوهاتك إلى ‎.mmpt5، وهما تنسيقا Stone الخاصان: فهو يشغّلهما فقط. اختر مجلد المصدر ومجلد الوجهة؛ لا تُمسّ الملفات الأصلية.</string>
-    <string name="conv_formats">يقبل MP3 وM4A وAAC وFLAC وOGG وWAV (إلى ‎.mmpt2) وفيديوهات MP4 وMOV وM4V و3GP (إلى ‎.mmpt5 بترميز الفيديو الخاص؛ يستغرق بضع دقائق لكل فيديو).</string>
+    <string name="conv_hint">حوّل موسيقاك إلى ‎.mmpt2 وفيديوهاتك إلى ‎.mmpt5، وهما تنسيقا Stone الخاصان. اختر مجلد المصدر ومجلد الوجهة؛ لا تُمسّ الملفات الأصلية.</string>
+    <string name="conv_formats">يقبل MP3 وM4A وAAC وFLAC وOGG وOpus وWAV (إلى ‎.mmpt2) وفيديوهات MP4 وMKV وWebM وMOV وM4V و3GP (إلى ‎.mmpt5 بترميز الفيديو الخاص؛ يستغرق بضع دقائق لكل فيديو).</string>
     <string name="conv_source">مجلد المصدر</string>
     <string name="conv_destination">مجلد الوجهة</string>
     <string name="conv_no_folder">لم يُختر</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">تعذّر حفظ النسخة الاحتياطية؛ يحتفظ الملف المختار بما كان فيه.</string>
     <string name="backup_save_failed_lost">تعذّر حفظ النسخة الاحتياطية وتعذّرت إعادة ما كان في الملف المختار.</string>
     <string name="backup_target_too_large">هذا الملف كبير جدًا لاستبداله؛ اختر ملفًا آخر أو أنشئ ملفًا جديدًا.</string>
+    <string name="play_error_open">تعذّر فتح «%1$s». %2$s</string>
+    <string name="play_error_codec">لا يحتوي هذا الهاتف على وحدة فك ترميز لـ %1$s.</string>
+    <string name="play_error_damaged">الملف تالف أو ليس صوتًا ولا فيديو.</string>
+    <string name="play_error_missing">لم يعد الملف موجودًا أو لا يملك Stone الإذن.</string>
+    <string name="play_error_output">تعذّر فتح مخرج الصوت.</string>
+    <string name="conv_too_long">طويل جدًا على التحويل.</string>
+    <string name="conv_optional">التحويل اختياري: يشغّل Stone ملفاتك أيضًا كما هي.</string>
+    <string name="lite_import">جلب من Stone Lite</string>
+    <string name="lite_import_hint">في Stone Lite احفظ نسخة (الإعدادات › النسخ الاحتياطي) ثم اختر ذلك الملف هنا. يُضاف الناقص فقط؛ ولا يُحذف شيء من Stone.</string>
+    <string name="lite_import_nothing">لدى Stone بالفعل كل ما في تلك النسخة.</string>
+    <string name="lite_import_confirm">قوائم التشغيل: %1$d\nالمفضلة: %2$d\nمرات التشغيل: %3$d\nالملفات المخفية: %4$d\nكلمات الأغاني: %5$d</string>
+    <string name="tags_undo">التراجع عن آخر تغيير</string>
+    <string name="tags_undone">تم التراجع عن التغيير</string>
+    <string name="tags_confirm_title">تغيير الملف؟</string>
+    <string name="tags_confirm_message">تُكتب الوسوم داخل الملف ولا يتغير الصوت. يمكنك التراجع لاحقًا.</string>
+    <string name="tags_needs_folder">في إصدار Android هذا، لا يمكن تعديل سوى الأغاني من مجلد تم اختياره في الإعدادات.</string>
+    <string name="backup_save_failed_unknown">تعذّر حفظ النسخة، وتعذّرت قبل ذلك قراءة ما كان في الملف المختار: ربما فُقد محتواه السابق.</string>
 </resources>

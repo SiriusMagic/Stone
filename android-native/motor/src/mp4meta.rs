@@ -2,7 +2,7 @@
 //! subtítulos. Se lee por cajas (`moov`), sin decodificar nada. Lo que no esté queda vacío y nunca hace fallar la
 //! conversión: un archivo raro da [`Metadatos::default`].
 //!
-//! Lo lee Stone (no el convertidor) porque el lector del convertidor solo saca la imagen y el sonido.
+//! Solo son datos de texto e imagen de portada: la imagen y el sonido del vídeo los lee Android.
 
 use std::io::{Read, Seek, SeekFrom};
 
@@ -47,6 +47,15 @@ pub struct Metadatos {
     pub ubicacion: Option<String>,
     /// Cámara o teléfono: fabricante y modelo (`©mak`, `©mod`).
     pub camara: Option<String>,
+    /// Artista del álbum (`aART`), compositor (`©wrt`) y letra (`©lyr`).
+    pub artista_album: Option<String>,
+    pub compositor: Option<String>,
+    pub letra: Option<String>,
+    /// Número de pista (`trkn`) y de disco (`disk`).
+    pub pista: Option<u16>,
+    pub disco: Option<u16>,
+    /// Género por número de ID3v1 (`gnre`, ya sin el uno de más), si no viene escrito.
+    pub genero_id3: Option<u16>,
     /// Datos técnicos de las pistas y capítulos; vacíos donde no se conocen.
     pub tecnico: Tecnico,
 }
@@ -74,12 +83,15 @@ pub struct Tecnico {
     pub capitulos: Vec<(u64, String)>,
 }
 
-/// Lee lo que haya en [entrada]. Nunca falla.
-pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
+/// Solo la ficha (`ilst`): para canciones M4A, sin recorrer las pistas. Nunca falla.
+pub fn leer_ficha<R: Read + Seek>(entrada: &mut R) -> Metadatos {
+    leer_moov(entrada).map(|moov| ficha_ilst(&moov)).unwrap_or_default()
+}
+
+fn ficha_ilst(moov: &[u8]) -> Metadatos {
     let mut out = Metadatos::default();
-    let Some(moov) = leer_moov(entrada) else { return out };
     let (mut fabricante, mut modelo) = (None, None);
-    if let Some(ilst) = hijo(&moov, b"udta").and_then(meta_ilst) {
+    if let Some(ilst) = hijo(moov, b"udta").and_then(meta_ilst) {
         for (clave, item) in cajas(ilst) {
             match &clave {
                 b"\xa9nam" => out.titulo = texto(item),
@@ -92,6 +104,12 @@ pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
                 b"\xa9xyz" => out.ubicacion = texto(item),
                 b"\xa9mak" => fabricante = texto(item),
                 b"\xa9mod" => modelo = texto(item),
+                b"aART" => out.artista_album = texto(item),
+                b"\xa9wrt" => out.compositor = texto(item),
+                b"\xa9lyr" => out.letra = texto(item),
+                b"trkn" => out.pista = numero(item, 2),
+                b"disk" => out.disco = numero(item, 2),
+                b"gnre" => out.genero_id3 = numero(item, 0).and_then(|n| n.checked_sub(1)),
                 _ => {}
             }
         }
@@ -101,6 +119,13 @@ pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
             (f, m) => f.or(m),
         };
     }
+    out
+}
+
+/// Lee lo que haya en [entrada]. Nunca falla.
+pub fn leer<R: Read + Seek>(entrada: &mut R) -> Metadatos {
+    let Some(moov) = leer_moov(entrada) else { return Metadatos::default() };
+    let mut out = ficha_ilst(&moov);
     out.tecnico.capitulos = hijo(&moov, b"udta").and_then(|u| hijo(u, b"chpl")).map(capitulos).unwrap_or_default();
     // Pistas: el idioma del video (o, si no hay, de la primera pista con idioma) y la primera pista de texto.
     let mut idioma_video = None;
@@ -215,6 +240,11 @@ fn texto(item: &[u8]) -> Option<String> {
     let valor = hijo(item, b"data")?.get(8..)?;
     let t = String::from_utf8_lossy(valor).trim().to_owned();
     (!t.is_empty()).then_some(t)
+}
+
+/// Número de dos bytes en `at` dentro del valor (`trkn`, `disk`: 2; `gnre`: 0).
+fn numero(item: &[u8], at: usize) -> Option<u16> {
+    u16_en(hijo(item, b"data")?.get(8..)?, at)
 }
 
 /// Portada de un elemento `covr`: JPEG (tipo 13) o PNG (tipo 14). Otro tipo o un tamaño raro = None.

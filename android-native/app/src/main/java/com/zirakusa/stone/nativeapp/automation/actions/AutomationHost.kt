@@ -84,6 +84,10 @@ interface AutomationHost {
     fun reorderPlaylist(playlistId: String, songIds: List<String>) {}
     /** Opens Android's «save as» (export) or «open» (restore) dialog for a local copy. False with no screen. */
     fun openBackupDialog(restore: Boolean): Boolean = false
+    /** «Traer de Stone Lite»: opens Android's file dialog; Stone shows what it would add and asks. False with no screen. */
+    fun openLiteImport(): Boolean = false
+    /** Originals (MP3, MP4…) not listed because their converted `.mmpt2`/`.mmpt5` is in the library. */
+    val convertedOriginals: Int get() = 0
     /** What a copy made now would hold (counts), or null when unknown. */
     fun backupSummary(): org.json.JSONObject? = null
 }

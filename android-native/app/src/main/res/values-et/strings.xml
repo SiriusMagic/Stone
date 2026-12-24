@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Kuupäev</string>
     <string name="video_metadata_genre">Žanr</string>
     <string name="video_metadata_frame">Kasuta praegust kaadrit</string>
-    <string name="video_metadata_internal_status">.mmpt5-video muudatused salvestatakse Stone\'i faili üle kirjutamata.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5-video muudatused salvestatakse Stone\'i faili üle kirjutamata.</string>
     <string name="video_metadata_saved_native">Metaandmed kirjutati faili ja salvestati Stone\'i.</string>
     <string name="video_metadata_saved_internal">Metaandmed salvestati Stone\'i; originaalfaili ei muudetud.</string>
     <string name="video_metadata_native_failed">Faili ei õnnestunud muuta. Muudatused salvestati Stone\'i.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Pilti ei õnnestunud salvestada</string>
     <string name="video_metadata_save_failed">Metaandmeid ei õnnestunud salvestada</string>
     <string name="device_scan">Skanni kogu seade</string>
-    <string name="device_scan_subtitle">Otsib teie .mmpt2- ja .mmpt5-faile Androidi indeksist. Kui neid ei kuvata, valige nende kaust.</string>
+    <string name="device_scan_subtitle">Otsib teie MP3, FLAC, MP4, .mmpt2- ja .mmpt5-faile Androidi indeksist. Kui neid ei kuvata, valige nende kaust.</string>
     <string name="device_scan_hint">Stone kasutab Androidi meediaindeksit: see on kiire ega ava iga faili. Käsitsi valitud kaustad töötavad endiselt.</string>
     <string name="auto_rescan">Automaatne skannimine</string>
     <string name="auto_rescan_subtitle">Värskendab kogu Stone\'i avamisel (kõige rohkem kord 15 minuti jooksul).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Anna juurdepääs</string>
     <string name="device_scan_open_settings">Ava rakenduse seaded</string>
     <string name="tags_saved_in_file">Sildid salvestati originaalfaili.</string>
-    <string name="tags_format_unsupported">Silte saab muuta ainult .mmpt2-failides. Teisendage esmalt see fail.</string>
+    <string name="tags_format_unsupported">Muuta saab ainult .mmpt2, MP3-, M4A-, FLAC- ja OGG-failide silte.</string>
     <string name="audio_mode_sleepy">Uni</string>
     <string name="audio_mode_sleepy_info" formatted="false">Voodis kuulamiseks häirimata: maksimaalne helitugevus jääb 10 % juurde ja madalaimad tasemed kõlavad pehmelt. Säästab akut.</string>
     <string name="audio_mode_sports">Sport</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Jälgi lugu</string>
     <string name="lyrics_file_saved">Sõnad salvestati ka faili: need liiguvad looga kaasa, kui selle saadate.</string>
     <string name="lyrics_file_failed">Sõnad salvestati Stone\'i, kuid mitte faili: %1$s</string>
-    <string name="lyrics_file_unsupported">Sõnad salvestati Stone\'i. Ainult .mmpt2-failid saavad sõnu enda sees hoida.</string>
+    <string name="lyrics_file_unsupported">Sõnad salvestati Stone\'i. Ainult .mmpt2, MP3, M4A, FLAC, OGG-failid saavad sõnu enda sees hoida.</string>
     <string name="settings_section_audio">Heli</string>
     <string name="settings_section_notifications">Teavitused</string>
     <string name="personalization_title">Teema ja kohandamine</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Väljas</string>
     <string name="motor_folder">Sihtkaust</string>
     <string name="conv_menu">Teisendaja</string>
-    <string name="conv_hint">Teisendage muusika .mmpt2-ks ja video .mmpt5-ks, Stone\'i enda vorminguteks: see esitab ainult neid. Valige lähte- ja sihtkaust; originaalid jäävad muutmata.</string>
-    <string name="conv_formats">Aktsepteerib MP3, M4A, AAC, FLAC, OGG ja WAV (.mmpt2-ks) ning videoid MP4, MOV, M4V ja 3GP (.mmpt5-ks, oma videokodekiga; iga video võtab mõne minuti).</string>
+    <string name="conv_hint">Teisendage muusika .mmpt2-ks ja video .mmpt5-ks, Stone\'i enda vorminguteks. Valige lähte- ja sihtkaust; originaalid jäävad muutmata.</string>
+    <string name="conv_formats">Aktsepteerib MP3, M4A, AAC, FLAC, OGG, Opus ja WAV (.mmpt2-ks) ning videoid MP4, MKV, WebM, MOV, M4V ja 3GP (.mmpt5-ks, oma videokodekiga; iga video võtab mõne minuti).</string>
     <string name="conv_source">Lähtekaust</string>
     <string name="conv_destination">Sihtkaust</string>
     <string name="conv_no_folder">Valimata</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Varukoopiat ei saanud salvestada; valitud fail jäi endiseks.</string>
     <string name="backup_save_failed_lost">Varukoopiat ei saanud salvestada ja valitud faili endist sisu ei saanud tagasi panna.</string>
     <string name="backup_target_too_large">See fail on asendamiseks liiga suur; vali teine või loo uus.</string>
+    <string name="play_error_open">Faili „%1$s“ ei saanud avada. %2$s</string>
+    <string name="play_error_codec">Selles telefonis pole vormingu %1$s dekoodrit.</string>
+    <string name="play_error_damaged">Fail on kahjustatud või pole heli ega video.</string>
+    <string name="play_error_missing">Faili pole enam või puudub Stone\'il luba.</string>
+    <string name="play_error_output">Heliväljundit ei saanud avada.</string>
+    <string name="conv_too_long">See on teisendamiseks liiga pikk.</string>
+    <string name="conv_optional">Teisendamine on valikuline: Stone esitab ka teie faile sellistena, nagu need on.</string>
+    <string name="lite_import">Too Stone Lite\'ist</string>
+    <string name="lite_import_hint">Salvestage Stone Lite\'is varukoopia (Seaded › Varukoopia) ja valige see fail siin. Lisatakse ainult puuduv; Stone\'ist ei kustutata midagi.</string>
+    <string name="lite_import_nothing">Stone\'is on kõik selle koopia sisu juba olemas.</string>
+    <string name="lite_import_confirm">Esitusloendid: %1$d\nLemmikud: %2$d\nEsitused: %3$d\nPeidetud failid: %4$d\nLaulusõnad: %5$d</string>
+    <string name="tags_undo">Võta viimane muudatus tagasi</string>
+    <string name="tags_undone">Muudatus võeti tagasi</string>
+    <string name="tags_confirm_title">Kas muuta faili?</string>
+    <string name="tags_confirm_message">Sildid kirjutatakse faili sisse; heli ei muutu. Saad selle hiljem tagasi võtta.</string>
+    <string name="tags_needs_folder">Selles Androidi versioonis saab muuta ainult seadetes valitud kausta lugusid.</string>
+    <string name="backup_save_failed_unknown">Koopiat ei õnnestunud salvestada ja valitud faili sisu ei õnnestunud enne lugeda: selle varasem sisu võib olla kadunud.</string>
 </resources>

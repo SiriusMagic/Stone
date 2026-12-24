@@ -252,7 +252,7 @@
     <string name="video_metadata_date">തീയതി</string>
     <string name="video_metadata_genre">വിഭാഗം</string>
     <string name="video_metadata_frame">നിലവിലെ ഫ്രെയിം ഉപയോഗിക്കുക</string>
-    <string name="video_metadata_internal_status">.mmpt5 വീഡിയോകളിലെ മാറ്റങ്ങൾ ഫയൽ വീണ്ടും എഴുതാതെ Stone ൽ സംരക്ഷിക്കുന്നു.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 വീഡിയോകളിലെ മാറ്റങ്ങൾ ഫയൽ വീണ്ടും എഴുതാതെ Stone ൽ സംരക്ഷിക്കുന്നു.</string>
     <string name="video_metadata_saved_native">മെറ്റാഡാറ്റ ഫയലിൽ എഴുതി Stone ൽ സംരക്ഷിച്ചു.</string>
     <string name="video_metadata_saved_internal">മെറ്റാഡാറ്റ Stone ൽ സംരക്ഷിച്ചു; യഥാർത്ഥ ഫയൽ മാറ്റിയിട്ടില്ല.</string>
     <string name="video_metadata_native_failed">ഫയൽ മാറ്റാനായില്ല. മാറ്റങ്ങൾ Stone ൽ സംരക്ഷിച്ചു.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">ചിത്രം സംരക്ഷിക്കാനായില്ല</string>
     <string name="video_metadata_save_failed">മെറ്റാഡാറ്റ സംരക്ഷിക്കാനായില്ല</string>
     <string name="device_scan">മുഴുവൻ ഉപകരണവും സ്കാൻ ചെയ്യുക</string>
-    <string name="device_scan_subtitle">നിങ്ങളുടെ .mmpt2, .mmpt5 ഫയലുകൾ Android സൂചികയിൽ തിരയുന്നു. കാണുന്നില്ലെങ്കിൽ അവയുടെ ഫോൾഡർ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="device_scan_subtitle">നിങ്ങളുടെ MP3, FLAC, MP4, .mmpt2, .mmpt5 ഫയലുകൾ Android സൂചികയിൽ തിരയുന്നു. കാണുന്നില്ലെങ്കിൽ അവയുടെ ഫോൾഡർ തിരഞ്ഞെടുക്കുക.</string>
     <string name="device_scan_hint">Stone Android മീഡിയ സൂചിക ഉപയോഗിക്കുന്നു: വേഗതയുള്ളതും ഓരോ ഫയലും തുറക്കാത്തതുമാണ്. കൈകൊണ്ട് തിരഞ്ഞെടുത്ത ഫോൾഡറുകളും പ്രവർത്തിക്കും.</string>
     <string name="auto_rescan">സ്വയമേവ സ്കാൻ</string>
     <string name="auto_rescan_subtitle">Stone തുറക്കുമ്പോൾ ലൈബ്രറി അപ്‌ഡേറ്റ് ചെയ്യുന്നു (പരമാവധി 15 മിനിറ്റിൽ ഒരിക്കൽ).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">ആക്‌സസ് നൽകുക</string>
     <string name="device_scan_open_settings">ആപ്പ് ക്രമീകരണങ്ങൾ തുറക്കുക</string>
     <string name="tags_saved_in_file">ടാഗുകൾ യഥാർത്ഥ ഫയലിൽ സംരക്ഷിച്ചു.</string>
-    <string name="tags_format_unsupported">ടാഗുകൾ .mmpt2 ഫയലുകളിൽ മാത്രമേ എഡിറ്റ് ചെയ്യാനാകൂ. ആദ്യം ഈ ഫയൽ പരിവർത്തനം ചെയ്യുക.</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, FLAC, OGG ഫയലുകളുടെ ടാഗുകൾ മാത്രമേ എഡിറ്റ് ചെയ്യാനാകൂ.</string>
     <string name="audio_mode_sleepy">ഉറക്കം</string>
     <string name="audio_mode_sleepy_info" formatted="false">കിടക്കയിൽ ശല്യമില്ലാതെ കേൾക്കാൻ: പരമാവധി ശബ്ദം 10 % ൽ നിൽക്കും, വളരെ താഴ്ന്ന നിലകൾ മൃദുവായി കേൾക്കും. ബാറ്ററി ലാഭിക്കുന്നു.</string>
     <string name="audio_mode_sports">കായികം</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">ഗാനത്തോടൊപ്പം പിന്തുടരുക</string>
     <string name="lyrics_file_saved">വരികൾ ഫയലിലും സംരക്ഷിച്ചു: ഗാനം അയയ്ക്കുമ്പോൾ ഒപ്പം പോകും.</string>
     <string name="lyrics_file_failed">വരികൾ Stone ൽ സംരക്ഷിച്ചു, പക്ഷേ ഫയലിൽ ഇല്ല: %1$s</string>
-    <string name="lyrics_file_unsupported">വരികൾ Stone ൽ സംരക്ഷിച്ചു. .mmpt2 ഫയലുകൾക്ക് മാത്രമേ വരികൾ ഉള്ളിൽ സൂക്ഷിക്കാനാകൂ.</string>
+    <string name="lyrics_file_unsupported">വരികൾ Stone ൽ സംരക്ഷിച്ചു. .mmpt2, MP3, M4A, FLAC, OGG ഫയലുകൾക്ക് മാത്രമേ വരികൾ ഉള്ളിൽ സൂക്ഷിക്കാനാകൂ.</string>
     <string name="settings_section_audio">ഓഡിയോ</string>
     <string name="settings_section_notifications">അറിയിപ്പുകൾ</string>
     <string name="personalization_title">തീമും വ്യക്തിഗതമാക്കലും</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">ഓഫ്</string>
     <string name="motor_folder">ലക്ഷ്യ ഫോൾഡർ</string>
     <string name="conv_menu">പരിവർത്തകൻ</string>
-    <string name="conv_hint">സംഗീതം .mmpt2 ലേക്കും വീഡിയോകൾ .mmpt5 ലേക്കും — Stone ന്റെ സ്വന്തം ഫോർമാറ്റുകളിലേക്ക് — പരിവർത്തനം ചെയ്യുക: അത് ഇവ മാത്രമേ പ്ലേ ചെയ്യൂ. ഉറവിട, ലക്ഷ്യ ഫോൾഡറുകൾ തിരഞ്ഞെടുക്കുക; യഥാർത്ഥ ഫയലുകൾ മാറില്ല.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, WAV (.mmpt2 ലേക്ക്), MP4, MOV, M4V, 3GP വീഡിയോകൾ (.mmpt5 ലേക്ക്, സ്വന്തം വീഡിയോ കോഡെക്കോടെ; ഓരോ വീഡിയോയ്ക്കും കുറച്ച് മിനിറ്റ്) സ്വീകരിക്കുന്നു.</string>
+    <string name="conv_hint">സംഗീതം .mmpt2 ലേക്കും വീഡിയോകൾ .mmpt5 ലേക്കും — Stone ന്റെ സ്വന്തം ഫോർമാറ്റുകളിലേക്ക് — പരിവർത്തനം ചെയ്യുക. ഉറവിട, ലക്ഷ്യ ഫോൾഡറുകൾ തിരഞ്ഞെടുക്കുക; യഥാർത്ഥ ഫയലുകൾ മാറില്ല.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus, WAV (.mmpt2 ലേക്ക്), MP4, MKV, WebM, MOV, M4V, 3GP വീഡിയോകൾ (.mmpt5 ലേക്ക്, സ്വന്തം വീഡിയോ കോഡെക്കോടെ; ഓരോ വീഡിയോയ്ക്കും കുറച്ച് മിനിറ്റ്) സ്വീകരിക്കുന്നു.</string>
     <string name="conv_source">ഉറവിട ഫോൾഡർ</string>
     <string name="conv_destination">ലക്ഷ്യ ഫോൾഡർ</string>
     <string name="conv_no_folder">തിരഞ്ഞെടുത്തിട്ടില്ല</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">ബാക്കപ്പ് സേവ് ചെയ്യാനായില്ല; തിരഞ്ഞെടുത്ത ഫയലിൽ പഴയത് തന്നെയുണ്ട്.</string>
     <string name="backup_save_failed_lost">ബാക്കപ്പ് സേവ് ചെയ്യാനായില്ല, തിരഞ്ഞെടുത്ത ഫയലിന്റെ പഴയ ഉള്ളടക്കം തിരികെ വെക്കാനും കഴിഞ്ഞില്ല.</string>
     <string name="backup_target_too_large">ആ ഫയൽ മാറ്റിസ്ഥാപിക്കാൻ വളരെ വലുതാണ്; മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ പുതിയത് സൃഷ്ടിക്കുക.</string>
+    <string name="play_error_open">“%1$s” തുറക്കാനായില്ല. %2$s</string>
+    <string name="play_error_codec">ഈ ഫോണിൽ %1$s നുള്ള ഡീകോഡർ ഇല്ല.</string>
+    <string name="play_error_damaged">ഫയൽ കേടായതാണ് അല്ലെങ്കിൽ ഓഡിയോയോ വീഡിയോയോ അല്ല.</string>
+    <string name="play_error_missing">ഫയൽ ഇപ്പോൾ ഇല്ല അല്ലെങ്കിൽ Stone ന് അനുമതിയില്ല.</string>
+    <string name="play_error_output">ശബ്ദ ഔട്ട്പുട്ട് തുറക്കാനായില്ല.</string>
+    <string name="conv_too_long">പരിവർത്തനം ചെയ്യാൻ വളരെ നീളം കൂടുതലാണ്.</string>
+    <string name="conv_optional">പരിവർത്തനം ഐച്ഛികമാണ്: Stone നിങ്ങളുടെ ഫയലുകൾ അതേപടി പ്ലേ ചെയ്യും.</string>
+    <string name="lite_import">Stone Lite ൽ നിന്ന് കൊണ്ടുവരിക</string>
+    <string name="lite_import_hint">Stone Lite ൽ ഒരു പകർപ്പ് സംരക്ഷിച്ച് (ക്രമീകരണം › ബാക്കപ്പ്) ആ ഫയൽ ഇവിടെ തിരഞ്ഞെടുക്കുക. ഇല്ലാത്തത് മാത്രം ചേർക്കും; Stone ൽ നിന്ന് ഒന്നും ഇല്ലാതാക്കില്ല.</string>
+    <string name="lite_import_nothing">ആ പകർപ്പിലുള്ളതെല്ലാം Stone ൽ ഇതിനകം ഉണ്ട്.</string>
+    <string name="lite_import_confirm">പ്ലേലിസ്റ്റുകൾ: %1$d\nപ്രിയപ്പെട്ടവ: %2$d\nപ്ലേ എണ്ണം: %3$d\nമറച്ച ഫയലുകൾ: %4$d\nവരികൾ: %5$d</string>
+    <string name="tags_undo">അവസാന മാറ്റം പഴയപടിയാക്കുക</string>
+    <string name="tags_undone">മാറ്റം പഴയപടിയാക്കി</string>
+    <string name="tags_confirm_title">ഫയൽ മാറ്റണോ?</string>
+    <string name="tags_confirm_message">ടാഗുകൾ ഫയലിനുള്ളിൽ എഴുതുന്നു; ഓഡിയോ മാറില്ല. പിന്നീട് പഴയപടിയാക്കാം.</string>
+    <string name="tags_needs_folder">ഈ Android പതിപ്പിൽ ക്രമീകരണത്തിൽ തിരഞ്ഞെടുത്ത ഫോൾഡറിലെ പാട്ടുകൾ മാത്രമേ എഡിറ്റ് ചെയ്യാനാകൂ.</string>
+    <string name="backup_save_failed_unknown">പകർപ്പ് സംരക്ഷിക്കാനായില്ല, തിരഞ്ഞെടുത്ത ഫയലിൽ എന്തായിരുന്നുവെന്ന് മുമ്പ് വായിക്കാനുമായില്ല: അതിന്റെ മുമ്പത്തെ ഉള്ളടക്കം നഷ്ടപ്പെട്ടിരിക്കാം.</string>
 </resources>

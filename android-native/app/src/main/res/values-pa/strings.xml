@@ -252,7 +252,7 @@
     <string name="video_metadata_date">ਤਾਰੀਖ</string>
     <string name="video_metadata_genre">ਸ਼ੈਲੀ</string>
     <string name="video_metadata_frame">ਮੌਜੂਦਾ ਫ੍ਰੇਮ ਵਰਤੋ</string>
-    <string name="video_metadata_internal_status">.mmpt5 ਵੀਡੀਓ ਵਿੱਚ ਬਦਲਾਅ ਫ਼ਾਈਲ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੇ ਬਿਨਾਂ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ।</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 ਵੀਡੀਓ ਵਿੱਚ ਬਦਲਾਅ ਫ਼ਾਈਲ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੇ ਬਿਨਾਂ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ।</string>
     <string name="video_metadata_saved_native">ਮੈਟਾਡਾਟਾ ਫ਼ਾਈਲ ਵਿੱਚ ਲਿਖਿਆ ਗਿਆ ਅਤੇ Stone ਵਿੱਚ ਸੰਭਾਲਿਆ ਗਿਆ।</string>
     <string name="video_metadata_saved_internal">ਮੈਟਾਡਾਟਾ Stone ਵਿੱਚ ਸੰਭਾਲਿਆ ਗਿਆ; ਮੂਲ ਫ਼ਾਈਲ ਨਹੀਂ ਬਦਲੀ ਗਈ।</string>
     <string name="video_metadata_native_failed">ਫ਼ਾਈਲ ਨਹੀਂ ਬਦਲੀ ਜਾ ਸਕੀ। ਬਦਲਾਅ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ।</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">ਚਿੱਤਰ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
     <string name="video_metadata_save_failed">ਮੈਟਾਡਾਟਾ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
     <string name="device_scan">ਪੂਰੀ ਡਿਵਾਈਸ ਸਕੈਨ ਕਰੋ</string>
-    <string name="device_scan_subtitle">ਤੁਹਾਡੀਆਂ .mmpt2 ਅਤੇ .mmpt5 ਫ਼ਾਈਲਾਂ Android ਸੂਚਕਾਂਕ ਵਿੱਚ ਲੱਭਦਾ ਹੈ। ਜੇ ਨਾ ਦਿਸਣ, ਤਾਂ ਉਹਨਾਂ ਦਾ ਫੋਲਡਰ ਚੁਣੋ।</string>
+    <string name="device_scan_subtitle">ਤੁਹਾਡੀਆਂ MP3, FLAC, MP4, .mmpt2 ਅਤੇ .mmpt5 ਫ਼ਾਈਲਾਂ Android ਸੂਚਕਾਂਕ ਵਿੱਚ ਲੱਭਦਾ ਹੈ। ਜੇ ਨਾ ਦਿਸਣ, ਤਾਂ ਉਹਨਾਂ ਦਾ ਫੋਲਡਰ ਚੁਣੋ।</string>
     <string name="device_scan_hint">Stone Android ਮੀਡੀਆ ਸੂਚਕਾਂਕ ਵਰਤਦਾ ਹੈ: ਤੇਜ਼ ਹੈ ਅਤੇ ਹਰ ਫ਼ਾਈਲ ਨਹੀਂ ਖੋਲ੍ਹਦਾ। ਹੱਥੀਂ ਚੁਣੇ ਫੋਲਡਰ ਵੀ ਕੰਮ ਕਰਦੇ ਹਨ।</string>
     <string name="auto_rescan">ਸਵੈਚਲਿਤ ਸਕੈਨ</string>
     <string name="auto_rescan_subtitle">Stone ਖੋਲ੍ਹਣ \'ਤੇ ਲਾਇਬ੍ਰੇਰੀ ਅੱਪਡੇਟ ਕਰਦਾ ਹੈ (ਵੱਧ ਤੋਂ ਵੱਧ ਹਰ 15 ਮਿੰਟ ਵਿੱਚ ਇੱਕ ਵਾਰ)।</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">ਪਹੁੰਚ ਦਿਓ</string>
     <string name="device_scan_open_settings">ਐਪ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
     <string name="tags_saved_in_file">ਟੈਗ ਮੂਲ ਫ਼ਾਈਲ ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ।</string>
-    <string name="tags_format_unsupported">ਟੈਗ ਸਿਰਫ਼ .mmpt2 ਫ਼ਾਈਲਾਂ ਵਿੱਚ ਸੰਪਾਦਿਤ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ। ਪਹਿਲਾਂ ਇਸ ਫ਼ਾਈਲ ਨੂੰ ਬਦਲੋ।</string>
+    <string name="tags_format_unsupported">ਸਿਰਫ਼ .mmpt2, MP3, M4A, FLAC ਅਤੇ OGG ਫ਼ਾਈਲਾਂ ਦੇ ਟੈਗ ਸੋਧੇ ਜਾ ਸਕਦੇ ਹਨ।</string>
     <string name="audio_mode_sleepy">ਨੀਂਦ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ਬਿਸਤਰੇ ਵਿੱਚ ਬਿਨਾਂ ਖਲਲ ਸੁਣਨ ਲਈ: ਵੱਧ ਤੋਂ ਵੱਧ ਆਵਾਜ਼ 10 % \'ਤੇ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਬਹੁਤ ਨੀਵੇਂ ਪੱਧਰ ਨਰਮ ਸੁਣਾਈ ਦਿੰਦੇ ਹਨ। ਬੈਟਰੀ ਬਚਾਉਂਦਾ ਹੈ।</string>
     <string name="audio_mode_sports">ਖੇਡਾਂ</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">ਗੀਤ ਦੇ ਨਾਲ ਚੱਲੋ</string>
     <string name="lyrics_file_saved">ਬੋਲ ਫ਼ਾਈਲ ਵਿੱਚ ਵੀ ਸੰਭਾਲੇ ਗਏ: ਗੀਤ ਭੇਜਣ \'ਤੇ ਨਾਲ ਜਾਂਦੇ ਹਨ।</string>
     <string name="lyrics_file_failed">ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ ਪਰ ਫ਼ਾਈਲ ਵਿੱਚ ਨਹੀਂ: %1$s</string>
-    <string name="lyrics_file_unsupported">ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ। ਸਿਰਫ਼ .mmpt2 ਫ਼ਾਈਲਾਂ ਬੋਲਾਂ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਰੱਖ ਸਕਦੀਆਂ ਹਨ।</string>
+    <string name="lyrics_file_unsupported">ਬੋਲ Stone ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ। ਸਿਰਫ਼ .mmpt2, MP3, M4A, FLAC, OGG ਫ਼ਾਈਲਾਂ ਬੋਲਾਂ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਰੱਖ ਸਕਦੀਆਂ ਹਨ।</string>
     <string name="settings_section_audio">ਆਡੀਓ</string>
     <string name="settings_section_notifications">ਸੂਚਨਾਵਾਂ</string>
     <string name="personalization_title">ਥੀਮ ਅਤੇ ਨਿੱਜੀਕਰਨ</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">ਬੰਦ</string>
     <string name="motor_folder">ਮੰਜ਼ਿਲ ਫੋਲਡਰ</string>
     <string name="conv_menu">ਪਰਿਵਰਤਕ</string>
-    <string name="conv_hint">ਸੰਗੀਤ ਨੂੰ .mmpt2 ਅਤੇ ਵੀਡੀਓ ਨੂੰ .mmpt5 ਵਿੱਚ — Stone ਦੇ ਆਪਣੇ ਫਾਰਮੈਟਾਂ ਵਿੱਚ — ਬਦਲੋ: ਇਹ ਸਿਰਫ਼ ਇਹੀ ਚਲਾਉਂਦਾ ਹੈ। ਸਰੋਤ ਅਤੇ ਮੰਜ਼ਿਲ ਫੋਲਡਰ ਚੁਣੋ; ਮੂਲ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਬਦਲਦੀਆਂ।</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG ਅਤੇ WAV (.mmpt2 ਵਿੱਚ) ਅਤੇ MP4, MOV, M4V ਅਤੇ 3GP ਵੀਡੀਓ (.mmpt5 ਵਿੱਚ, ਆਪਣੇ ਵੀਡੀਓ ਕੋਡੇਕ ਨਾਲ; ਹਰ ਵੀਡੀਓ ਕੁਝ ਮਿੰਟ ਲੈਂਦਾ ਹੈ) ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ।</string>
+    <string name="conv_hint">ਸੰਗੀਤ ਨੂੰ .mmpt2 ਅਤੇ ਵੀਡੀਓ ਨੂੰ .mmpt5 ਵਿੱਚ — Stone ਦੇ ਆਪਣੇ ਫਾਰਮੈਟਾਂ ਵਿੱਚ — ਬਦਲੋ। ਸਰੋਤ ਅਤੇ ਮੰਜ਼ਿਲ ਫੋਲਡਰ ਚੁਣੋ; ਮੂਲ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਬਦਲਦੀਆਂ।</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus ਅਤੇ WAV (.mmpt2 ਵਿੱਚ) ਅਤੇ MP4, MKV, WebM, MOV, M4V ਅਤੇ 3GP ਵੀਡੀਓ (.mmpt5 ਵਿੱਚ, ਆਪਣੇ ਵੀਡੀਓ ਕੋਡੇਕ ਨਾਲ; ਹਰ ਵੀਡੀਓ ਕੁਝ ਮਿੰਟ ਲੈਂਦਾ ਹੈ) ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ।</string>
     <string name="conv_source">ਸਰੋਤ ਫੋਲਡਰ</string>
     <string name="conv_destination">ਮੰਜ਼ਿਲ ਫੋਲਡਰ</string>
     <string name="conv_no_folder">ਨਹੀਂ ਚੁਣਿਆ</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">ਬੈਕਅੱਪ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ; ਚੁਣੀ ਫ਼ਾਈਲ ਵਿੱਚ ਪਹਿਲਾਂ ਵਾਲਾ ਹੀ ਹੈ।</string>
     <string name="backup_save_failed_lost">ਬੈਕਅੱਪ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ਅਤੇ ਚੁਣੀ ਫ਼ਾਈਲ ਦਾ ਪਹਿਲਾਂ ਵਾਲਾ ਵੀ ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਜਾ ਸਕਿਆ।</string>
     <string name="backup_target_too_large">ਇਹ ਫ਼ਾਈਲ ਬਦਲਣ ਲਈ ਬਹੁਤ ਵੱਡੀ ਹੈ; ਕੋਈ ਹੋਰ ਚੁਣੋ ਜਾਂ ਨਵੀਂ ਬਣਾਓ।</string>
+    <string name="play_error_open">“%1$s” ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕਿਆ। %2$s</string>
+    <string name="play_error_codec">ਇਸ ਫ਼ੋਨ ਵਿੱਚ %1$s ਦਾ ਡੀਕੋਡਰ ਨਹੀਂ ਹੈ।</string>
+    <string name="play_error_damaged">ਫ਼ਾਈਲ ਖ਼ਰਾਬ ਹੈ ਜਾਂ ਆਡੀਓ ਜਾਂ ਵੀਡੀਓ ਨਹੀਂ ਹੈ।</string>
+    <string name="play_error_missing">ਫ਼ਾਈਲ ਹੁਣ ਨਹੀਂ ਹੈ ਜਾਂ Stone ਕੋਲ ਇਜਾਜ਼ਤ ਨਹੀਂ।</string>
+    <string name="play_error_output">ਆਵਾਜ਼ ਦਾ ਆਉਟਪੁੱਟ ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕਿਆ।</string>
+    <string name="conv_too_long">ਬਦਲਣ ਲਈ ਬਹੁਤ ਲੰਮਾ ਹੈ।</string>
+    <string name="conv_optional">ਬਦਲਣਾ ਵਿਕਲਪਿਕ ਹੈ: Stone ਤੁਹਾਡੀਆਂ ਫ਼ਾਈਲਾਂ ਜਿਵੇਂ ਹਨ ਉਵੇਂ ਵੀ ਚਲਾਉਂਦਾ ਹੈ।</string>
+    <string name="lite_import">Stone Lite ਤੋਂ ਲਿਆਓ</string>
+    <string name="lite_import_hint">Stone Lite ਵਿੱਚ ਇੱਕ ਕਾਪੀ ਸੰਭਾਲੋ (ਸੈਟਿੰਗਾਂ › ਬੈਕਅੱਪ) ਅਤੇ ਉਹ ਫ਼ਾਈਲ ਇੱਥੇ ਚੁਣੋ। ਸਿਰਫ਼ ਜੋ ਨਹੀਂ ਹੈ ਉਹੀ ਜੁੜਦਾ ਹੈ; Stone ਵਿੱਚੋਂ ਕੁਝ ਨਹੀਂ ਮਿਟਾਇਆ ਜਾਂਦਾ।</string>
+    <string name="lite_import_nothing">Stone ਕੋਲ ਉਸ ਕਾਪੀ ਦਾ ਸਭ ਕੁਝ ਪਹਿਲਾਂ ਹੀ ਹੈ।</string>
+    <string name="lite_import_confirm">ਪਲੇਲਿਸਟਾਂ: %1$d\nਪਸੰਦੀਦਾ: %2$d\nਪਲੇ ਗਿਣਤੀ: %3$d\nਲੁਕੀਆਂ ਫ਼ਾਈਲਾਂ: %4$d\nਬੋਲ: %5$d</string>
+    <string name="tags_undo">ਪਿਛਲੀ ਤਬਦੀਲੀ ਅਣਕੀਤੀ ਕਰੋ</string>
+    <string name="tags_undone">ਤਬਦੀਲੀ ਅਣਕੀਤੀ ਕੀਤੀ ਗਈ</string>
+    <string name="tags_confirm_title">ਫ਼ਾਈਲ ਬਦਲਣੀ ਹੈ?</string>
+    <string name="tags_confirm_message">ਟੈਗ ਫ਼ਾਈਲ ਦੇ ਅੰਦਰ ਲਿਖੇ ਜਾਂਦੇ ਹਨ; ਆਡੀਓ ਨਹੀਂ ਬਦਲਦਾ। ਤੁਸੀਂ ਬਾਅਦ ਵਿੱਚ ਅਣਕੀਤਾ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="tags_needs_folder">ਇਸ Android ਵਰਜਨ \'ਤੇ ਸਿਰਫ਼ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚੁਣੇ ਫ਼ੋਲਡਰ ਦੇ ਗੀਤ ਸੋਧੇ ਜਾ ਸਕਦੇ ਹਨ।</string>
+    <string name="backup_save_failed_unknown">ਕਾਪੀ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ, ਅਤੇ ਚੁਣੀ ਫ਼ਾਈਲ ਵਿੱਚ ਕੀ ਸੀ ਇਹ ਪਹਿਲਾਂ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: ਹੋ ਸਕਦਾ ਹੈ ਉਸਦੀ ਪਿਛਲੀ ਸਮੱਗਰੀ ਗੁੰਮ ਗਈ ਹੋਵੇ।</string>
 </resources>

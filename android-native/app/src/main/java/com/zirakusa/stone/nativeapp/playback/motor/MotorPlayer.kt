@@ -5,7 +5,9 @@ import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.view.Surface
+import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.library.convert.MotorLibrary
+import com.zirakusa.stone.nativeapp.motor.MotorErrors
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import com.zirakusa.stone.nativeapp.playback.control.AudioMode
 import com.zirakusa.stone.nativeapp.playback.engine.StoneMedia
@@ -21,13 +23,14 @@ import java.util.concurrent.ScheduledFuture
 import java.util.concurrent.TimeUnit
 
 /**
- * El único reproductor de Stone: el sonido lo decodifica, procesa y entrega el motor Rust ([MotorNative]) y los
- * videos MP4 los lee Rust y los decodifica el hardware del teléfono, sincronizados con el sonido. Sin Media3.
+ * El único reproductor de Stone: todo el sonido lo procesa y entrega el motor Rust ([MotorNative]). Los `.mmpt2` y
+ * `.mmpt5` los decodifica él; los demás formatos los decodifica Android y el motor recibe el PCM, así que efectos,
+ * cola y controles son los mismos. El video va siempre al compás del reloj del motor. Sin Media3.
  *
  * Hilos: la cola y el estado viven en el hilo principal (ahí llegan los avisos); todas las llamadas a Rust van por
  * un único hilo propio ([worker]), que también pregunta el estado del motor cada [POLL_MS].
  */
-class MotorPlayer(context: Context) : StonePlayer {
+class MotorPlayer(private val context: Context) : StonePlayer {
     /** Una entrada de la cola; su identidad distingue dos veces la misma canción. */
     private class Item(val media: StoneMedia)
 
@@ -46,6 +49,10 @@ class MotorPlayer(context: Context) : StonePlayer {
         onDuck = { ducked = it; pushVolume() })
     private val listeners = java.util.concurrent.CopyOnWriteArrayList<StonePlayer.Listener>()
     private var handle = 0L // solo en worker
+    /** Solo en worker: el video abierto lo pinta el motor (`.mmpt5`) y no un decodificador del teléfono. */
+    private var paintsMotor = false
+    /** Solo en worker: superficie donde ya pintó el motor; Android no deja que un decodificador la use después. */
+    private var spent: Surface? = null
     private var poll: ScheduledFuture<*>? = null
 
     // Estado (hilo principal).
@@ -224,7 +231,18 @@ class MotorPlayer(context: Context) : StonePlayer {
         if (surface === this.surface) return
         this.surface = surface?.takeIf { it.isValid }
         val s = this.surface
-        engine { MotorNative.playerVideoSurface(handle, s) }
+        engine { giveSurface(s) }
+    }
+
+    /** Entrega [s] al video abierto; si ya no sirve para él, pide otra a la pantalla ([StonePlayer.Listener.onVideoSurfaceSpent]). */
+    private fun giveSurface(s: Surface?) {
+        if (s != null && !paintsMotor && s === spent) {
+            MotorNative.playerVideoSurface(handle, null)
+            main.post { if (surface === s) { surface = null; listeners.forEach { it.onVideoSurfaceSpent() } } }
+            return
+        }
+        if (s != null && paintsMotor) spent = s
+        MotorNative.playerVideoSurface(handle, s)
     }
 
     override fun addMediaItems(index: Int, items: List<StoneMedia>) {
@@ -281,7 +299,7 @@ class MotorPlayer(context: Context) : StonePlayer {
         wantPlay = true
         if (state == STATE_ENDED) { index = 0; loadCurrent(0); return }
         if (loaded !== items.getOrNull(index)) { loadCurrent(pendingPositionMs); return }
-        engine { if (!MotorNative.playerPlay(handle)) main.post { fail("No se pudo abrir la salida de sonido") } }
+        engine { if (!MotorNative.playerPlay(handle)) main.post { fail(context.getString(R.string.play_error_output)) } }
         startPolling()
         changed()
     }
@@ -307,39 +325,44 @@ class MotorPlayer(context: Context) : StonePlayer {
         val video = item.media.isVideo || MotorVideo.isVideoUri(uri)
         val screen = surface
         changed()
-        if (!MotorNative.available) { fail("El motor de Stone no está disponible en este teléfono"); return }
+        if (!MotorNative.available) { fail(context.getString(R.string.conv_no_engine)); return }
         worker.execute {
             var opened = VideoSize.UNKNOWN
             var problem = ""
+            var onlySound = false
             val ok = runCatching {
-                if (video) {
-                    val probe = library.video(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it)) }
-                        ?: MotorVideo.Probe(false, error = "Stone solo reproduce videos .mmpt5; conviértelo primero")
-                    problem = probe.error
-                    probe.ok && run {
-                        // Un `.mmpt5` siempre trae sonido (silencio si el original no tenía): es el reloj del video.
-                        val audio = library.open(uri)?.let { MotorNative.playerLoad(handle, id, it.fd, it.kind, startMs) } == true
-                        if (!audio) problem = "el sonido de este video está dañado"
-                        audio && library.video(uri)?.let { MotorNative.playerVideoOpen(handle, id, it, startMs) } == true
-                    }.also { done ->
-                        if (done) { opened = VideoSize(probe.width, probe.height); screen?.let { MotorNative.playerVideoSurface(handle, it) } }
-                    }
-                } else {
-                    val source = library.open(uri)
-                    if (source == null) problem = "Stone solo reproduce .mmpt2 y .mmpt5; conviértelo primero"
-                    source != null && MotorNative.playerLoad(handle, id, source.fd, source.kind, startMs)
+                val probe = if (!video) null else library.open(uri)?.let { MotorVideo.parse(MotorNative.videoProbe(it.fd, it.offset, it.length)) }
+                onlySound = probe?.noVideo == true
+                if (probe != null && !probe.ok && !probe.noVideo) { problem = probe.error; return@runCatching false }
+                // El sonido es el reloj del video; si el archivo no trae, el motor pone silencio de la misma duración.
+                val source = library.open(uri) ?: run { problem = context.getString(R.string.play_error_missing); return@runCatching false }
+                MotorNative.playerLoad(handle, id, source.fd, source.offset, source.length, startMs)?.let { problem = it; return@runCatching false }
+                if (probe?.ok != true) return@runCatching true
+                val image = library.open(uri) ?: return@runCatching false
+                paintsMotor = probe.own
+                MotorNative.playerVideoOpen(handle, id, image.fd, image.offset, image.length, startMs).also { done ->
+                    if (!done) { problem = MotorErrors.DAMAGED; return@also }
+                    opened = VideoSize(probe.width, probe.height)
+                    screen?.let(::giveSurface)
                 }
             }.getOrElse { problem = it.message.orEmpty(); false }
             if (ok) { runCatching { prepareNextOnWorker() }; if (play) MotorNative.playerPlay(handle) }
             main.post {
                 if (loaded !== item) return@post
                 size = opened
-                if (ok) { state = STATE_READY; error = null; skipped = 0; startPolling(); changed(); return@post }
-                val message = "No se pudo abrir «${item.media.title.ifEmpty { uri.substringAfterLast('/') }}»" +
-                    if (problem.isNotEmpty()) ": $problem" else ""
-                // Sonando: una canción rota (borrada, sin permiso) no detiene la música; se pasa a la siguiente.
+                if (ok) {
+                    state = STATE_READY; error = null; skipped = 0; startPolling(); changed()
+                    // Un MP4 o WebM sin imagen es una canción: la pantalla la muestra como tal.
+                    if (onlySound) replaceMediaItem(index, item.media.copy(isVideo = false))
+                    return@post
+                }
+                val title = item.media.title.ifEmpty { uri.substringAfterLast('/') }
+                val message = context.getString(R.string.play_error_open, title, MotorErrors.text(context.resources, problem)).trimEnd(' ', ':')
+                // Sonando: una canción que no se puede abrir (borrada, dañada, sin decodificador en este teléfono) se
+                // dice y se salta; la música no se para.
                 val next = nextIndex()?.takeIf { play && it != index && skipped < items.size }
                 if (next == null) { skipped = 0; fail(message); return@post }
+                listeners.forEach { it.onSkipped(message) }
                 skipped++; index = next
                 transitionReason = StonePlayer.TRANSITION_AUTO
                 loadCurrent(0)
@@ -371,7 +394,7 @@ class MotorPlayer(context: Context) : StonePlayer {
             id to next.media.uri.ifEmpty { next.media.mediaId }
         } ?: run { MotorNative.playerClearNext(handle); return }
         val source = library.open(uri) ?: return
-        MotorNative.playerSetNext(handle, id, source.fd, source.kind)
+        MotorNative.playerSetNext(handle, id, source.fd, source.offset, source.length)
     }
 
     private fun stopEngine() {
@@ -439,7 +462,7 @@ class MotorPlayer(context: Context) : StonePlayer {
             val next = nextIndex()
             if (next != null && wantPlay) {
                 index = next; transitionReason = StonePlayer.TRANSITION_AUTO
-                loadCurrent(0) // formato distinto: se vuelve a abrir la salida
+                loadCurrent(0) // un video, o una que no se pudo encadenar
                 return
             }
             state = STATE_ENDED; wantPlay = false; focus.release(); poll?.cancel(false); poll = null

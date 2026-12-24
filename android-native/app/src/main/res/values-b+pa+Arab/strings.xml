@@ -252,7 +252,7 @@
     <string name="video_metadata_date">تاریخ</string>
     <string name="video_metadata_genre">صنف</string>
     <string name="video_metadata_frame">ہن والا فریم ورتو</string>
-    <string name="video_metadata_internal_status">.mmpt5 ویڈیو وچ تبدیلیاں فائل نوں دوبارہ لکھے بغیر Stone وچ سانبھیاں جاندیاں نیں۔</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 ویڈیو وچ تبدیلیاں فائل نوں دوبارہ لکھے بغیر Stone وچ سانبھیاں جاندیاں نیں۔</string>
     <string name="video_metadata_saved_native">میٹا ڈیٹا فائل وچ لکھیا گیا تے Stone وچ سانبھیا گیا۔</string>
     <string name="video_metadata_saved_internal">میٹا ڈیٹا Stone وچ سانبھیا گیا؛ اصل فائل نہیں بدلی۔</string>
     <string name="video_metadata_native_failed">فائل نہیں بدلی جا سکی۔ تبدیلیاں Stone وچ سانبھیاں گئیاں۔</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">تصویر سانبھی نہیں جا سکی</string>
     <string name="video_metadata_save_failed">میٹا ڈیٹا سانبھیا نہیں جا سکیا</string>
     <string name="device_scan">پوری ڈیوائس سکین کرو</string>
-    <string name="device_scan_subtitle">تہاڈیاں .mmpt2 تے .mmpt5 فائلاں Android فہرست وچ لبھدا اے۔ جے نہ دسن تاں اوہناں دا فولڈر چنو۔</string>
+    <string name="device_scan_subtitle">تہاڈیاں MP3, FLAC, MP4, .mmpt2 تے .mmpt5 فائلاں Android فہرست وچ لبھدا اے۔ جے نہ دسن تاں اوہناں دا فولڈر چنو۔</string>
     <string name="device_scan_hint">Stone Android میڈیا فہرست ورتدا اے: تیز اے تے ہر فائل نہیں کھولدا۔ ہتھ نال چنے فولڈر وی کم کردے نیں۔</string>
     <string name="auto_rescan">آپے سکین</string>
     <string name="auto_rescan_subtitle">Stone کھولن تے لائبریری اپڈیٹ کردا اے (ودھ توں ودھ ہر 15 منٹ وچ اک واری)۔</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">رسائی دیو</string>
     <string name="device_scan_open_settings">ایپ سیٹنگاں کھولو</string>
     <string name="tags_saved_in_file">ٹیگ اصل فائل وچ سانبھے گئے۔</string>
-    <string name="tags_format_unsupported">ٹیگ صرف .mmpt2 فائلاں وچ بدلے جا سکدے نیں۔ پہلاں ایہ فائل تبدیل کرو۔</string>
+    <string name="tags_format_unsupported">صرف .mmpt2، MP3، M4A، FLAC تے OGG فائلاں دے ٹیگ سودھے جا سکدے نیں۔</string>
     <string name="audio_mode_sleepy">نیند</string>
     <string name="audio_mode_sleepy_info" formatted="false">بستر وچ بغیر رولے سنن لئی: ودھ توں ودھ آواز 10 % تے رہندی اے تے بہت نیویں لیول نرم سنائی دیندے نیں۔ بیٹری بچاؤندا اے۔</string>
     <string name="audio_mode_sports">کھیڈاں</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">گانے دے نال چلو</string>
     <string name="lyrics_file_saved">بول فائل وچ وی سانبھے گئے: گانا گھلن تے نال جاندے نیں۔</string>
     <string name="lyrics_file_failed">بول Stone وچ سانبھے گئے پر فائل وچ نہیں: %1$s</string>
-    <string name="lyrics_file_unsupported">بول Stone وچ سانبھے گئے۔ صرف .mmpt2 فائلاں بولاں نوں اپنے اندر رکھ سکدیاں نیں۔</string>
+    <string name="lyrics_file_unsupported">بول Stone وچ سانبھے گئے۔ صرف .mmpt2, MP3, M4A, FLAC, OGG فائلاں بولاں نوں اپنے اندر رکھ سکدیاں نیں۔</string>
     <string name="settings_section_audio">آڈیو</string>
     <string name="settings_section_notifications">اطلاعاں</string>
     <string name="personalization_title">تھیم تے اپنا بناؤ</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">بند</string>
     <string name="motor_folder">منزل فولڈر</string>
     <string name="conv_menu">بدلن والا</string>
-    <string name="conv_hint">موسیقی نوں .mmpt2 تے ویڈیو نوں .mmpt5 وچ — Stone دے اپنے فارمیٹاں وچ — بدلو: ایہ صرف ایہی چلاؤندا اے۔ ذریعہ تے منزل فولڈر چنو؛ اصل فائلاں نہیں بدلدیاں۔</string>
-    <string name="conv_formats">MP3، M4A، AAC، FLAC، OGG تے WAV (.mmpt2 وچ) تے MP4، MOV، M4V تے 3GP ویڈیو (.mmpt5 وچ، اپنے ویڈیو کوڈیک نال؛ ہر ویڈیو کجھ منٹ لیندا اے) منظور کردا اے۔</string>
+    <string name="conv_hint">موسیقی نوں .mmpt2 تے ویڈیو نوں .mmpt5 وچ — Stone دے اپنے فارمیٹاں وچ — بدلو۔ ذریعہ تے منزل فولڈر چنو؛ اصل فائلاں نہیں بدلدیاں۔</string>
+    <string name="conv_formats">MP3، M4A، AAC، FLAC، OGG، Opus تے WAV (.mmpt2 وچ) تے MP4، MKV، WebM، MOV، M4V تے 3GP ویڈیو (.mmpt5 وچ، اپنے ویڈیو کوڈیک نال؛ ہر ویڈیو کجھ منٹ لیندا اے) منظور کردا اے۔</string>
     <string name="conv_source">ذریعہ فولڈر</string>
     <string name="conv_destination">منزل فولڈر</string>
     <string name="conv_no_folder">نہیں چنیا</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">بیک اپ محفوظ نہیں ہو سکیا؛ چنی فائل وچ پہلاں والا ای اے۔</string>
     <string name="backup_save_failed_lost">بیک اپ محفوظ نہیں ہو سکیا تے چنی فائل دا پہلاں والا مواد وی واپس نہیں ہو سکیا۔</string>
     <string name="backup_target_too_large">ایہہ فائل بدلن لئی بہت وڈی اے؛ کوئی ہور چنو یا نویں بناؤ۔</string>
+    <string name="play_error_open">“%1$s” نہیں کھل سکیا۔ %2$s</string>
+    <string name="play_error_codec">ایس فون وچ %1$s دا ڈیکوڈر نہیں۔</string>
+    <string name="play_error_damaged">فائل خراب اے یا آڈیو یا ویڈیو نہیں۔</string>
+    <string name="play_error_missing">فائل ہن موجود نہیں یا Stone کول اجازت نہیں۔</string>
+    <string name="play_error_output">آواز دا آؤٹ پٹ نہیں کھل سکیا۔</string>
+    <string name="conv_too_long">بدلن لئی بہت لمبا اے۔</string>
+    <string name="conv_optional">بدلنا اختیاری اے: Stone تہاڈیاں فائلاں جیویں ہن اوویں وی چلاؤندا اے۔</string>
+    <string name="lite_import">Stone Lite توں لیاؤ</string>
+    <string name="lite_import_hint">Stone Lite وچ اک کاپی محفوظ کرو (سیٹنگاں › بیک اپ) تے اوہ فائل ایتھے چنو۔ صرف اوہی جڑدا اے جو گھٹ ہووے؛ Stone وچوں کجھ نہیں مٹایا جاندا۔</string>
+    <string name="lite_import_nothing">Stone کول ایس کاپی دی ہر شے پہلاں ای اے۔</string>
+    <string name="lite_import_confirm">پلے لسٹاں: %1$d\nپسندیدہ: %2$d\nچلائے گئے: %3$d\nلُکیاں فائلاں: %4$d\nبول: %5$d</string>
+    <string name="tags_undo">پچھلی تبدیلی واپس کرو</string>
+    <string name="tags_undone">تبدیلی واپس ہو گئی</string>
+    <string name="tags_confirm_title">فائل بدلنی اے؟</string>
+    <string name="tags_confirm_message">ٹیگ فائل دے اندر لکھے جاندے نیں؛ آڈیو نہیں بدلدا۔ تسیں بعد وچ واپس کر سکدے او۔</string>
+    <string name="tags_needs_folder">ایس Android ورژن تے صرف سیٹنگاں وچ چنے گئے فولڈر دے گانے سودھے جا سکدے نیں۔</string>
+    <string name="backup_save_failed_unknown">کاپی محفوظ نہیں ہو سکی، تے چنی گئی فائل وچ جو سی اوہ پہلاں پڑھیا نہیں جا سکیا: ہو سکدا اے اوہدا پرانا مواد گواچ گیا ہووے۔</string>
 </resources>

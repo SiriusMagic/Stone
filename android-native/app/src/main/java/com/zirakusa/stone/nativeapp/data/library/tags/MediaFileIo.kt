@@ -19,7 +19,7 @@ import java.io.FileInputStream
 import java.io.RandomAccessFile
 import java.nio.channels.FileChannel
 
-/** Acceso a archivos para el editor de etiquetas (`.mmpt2`): permisos de Android, nombre, ruta y reescritura segura. */
+/** Acceso a archivos para el editor de etiquetas: permisos de Android, nombre, ruta y reescritura segura. */
 object MediaFileIo {
     /** MediaStore files (found by "scan whole device") need the user's consent on Android 11+. */
     fun needsWriteConsent(context: Context, value: String): Boolean {
@@ -133,6 +133,8 @@ object MediaFileIo {
         is SafeFileReplace.Restored -> resources.getString(com.zirakusa.stone.nativeapp.R.string.tags_safe_restored)
         is SafeFileReplace.NotRestored -> resources.getString(com.zirakusa.stone.nativeapp.R.string.tags_safe_not_restored)
         is SafeFileReplace.Unfinished -> resources.getString(com.zirakusa.stone.nativeapp.R.string.tags_safe_pending)
+        // Android 8 a 10 no dejan escribir en un archivo del índice del teléfono: hay que elegir su carpeta en Stone.
+        is SecurityException -> resources.getString(com.zirakusa.stone.nativeapp.R.string.tags_needs_folder)
         else -> error.message.orEmpty()
     }
 

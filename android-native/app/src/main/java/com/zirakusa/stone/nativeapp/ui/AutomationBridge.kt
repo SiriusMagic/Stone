@@ -132,6 +132,8 @@ import com.zirakusa.stone.nativeapp.feature.settings.BackupRequests
             override fun reorderPlaylist(playlistId: String, songIds: List<String>) = library.reorderPlaylist(playlistId, songIds)
             override fun openBackupDialog(restore: Boolean) = BackupRequests.ask(
                 if (restore) BackupRequests.Kind.Restore else BackupRequests.Kind.Export)
+            override fun openLiteImport() = BackupRequests.ask(BackupRequests.Kind.ImportLite)
+            override val convertedOriginals get() = libraryState.convertedOriginals
             override fun backupSummary() = StoneBackup(context).current().summary.json()
             override fun setOrientation(key: String): Boolean {
                 val target = activity ?: return false

@@ -5,8 +5,10 @@ import android.content.ComponentCallbacks2
 import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.util.LruCache
+import androidx.core.graphics.scale
 import androidx.core.net.toUri
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import kotlinx.coroutines.Dispatchers
@@ -76,15 +78,34 @@ object ArtworkLoader {
                 else if (context.contentResolver.getType(source)?.startsWith("image/") == true) {
                     decodeArtworkContent(context, source)
                 }
-                // La portada que guarda el `.mmpt2`/`.mmpt5` (bloque PICT), leída por el motor.
-                else runCatching { context.contentResolver.openFileDescriptor(source, "r")?.detachFd() }.getOrNull()
-                    ?.let { if (MotorNative.available) MotorNative.mmpt2Cover(it) else null }
-                    ?.let(::decodeArtworkBytes)
-            } catch (_: RuntimeException) { null }
+                else {
+                    // La portada que guarda el `.mmpt2`/`.mmpt5` (bloque PICT), leída por el motor; la de los demás, Android.
+                    val own = runCatching { context.contentResolver.openFileDescriptor(source, "r")?.detachFd() }.getOrNull()
+                        ?.let { if (MotorNative.available) MotorNative.mmpt2Cover(it) else null }
+                    (own ?: withRetriever(context, source) { it.embeddedPicture })?.let(::decodeArtworkBytes)
+                }
+            } catch (_: Exception) { null }
             currentCoroutineContext().ensureActive()
             if (bitmap != null) cache.put(key, bitmap) else missing.put(key, true)
             bitmap
         }
+    }
+
+    private fun phoneFrame(context: Context, source: Uri, positionMs: Long, maxDimension: Int): VideoFrame =
+        withRetriever(context, source) { retriever ->
+            val full = retriever.getFrameAtTime(positionMs * 1000L, MediaMetadataRetriever.OPTION_CLOSEST_SYNC) ?: return@withRetriever null
+            val scale = minOf(1f, maxDimension.toFloat() / maxOf(full.width, full.height))
+            val small = if (scale == 1f) full else full.scale((full.width * scale).toInt().coerceAtLeast(1),
+                (full.height * scale).toInt().coerceAtLeast(1)).also { full.recycle() }
+            VideoFrame(small, small.width, small.height)
+        } ?: VideoFrame(null, 0, 0)
+
+    private fun <T> withRetriever(context: Context, source: Uri, read: (MediaMetadataRetriever) -> T?): T? {
+        val retriever = MediaMetadataRetriever()
+        return try {
+            retriever.setDataSource(context, source)
+            read(retriever)
+        } catch (_: RuntimeException) { null } finally { retriever.release() }
     }
 
     private fun decodeArtworkBytes(bytes: ByteArray): Bitmap? {
@@ -137,11 +158,11 @@ object ArtworkLoader {
             slots.withPermit {
                 currentCoroutineContext().ensureActive()
                 videoCache.get(key)?.let { return@withPermit it }
-                // El fotograma lo decodifica el motor desde el `.mmpt5`, ya reducido; nada de decodificadores ajenos.
+                // El fotograma de un `.mmpt5` lo decodifica el motor, ya reducido; el de los demás videos, Android.
                 val frame = runCatching {
                     val fd = context.contentResolver.openFileDescriptor(uri.toUri(), "r")?.detachFd()
                     val pixels = fd?.let { if (MotorNative.available) MotorNative.mmpt5Frame(it, safePosition, safeDimension) else null }
-                    if (pixels == null || pixels.size < 2) VideoFrame(null, 0, 0) else {
+                    if (pixels == null || pixels.size < 2) phoneFrame(context, uri.toUri(), safePosition, safeDimension) else {
                         val (width, height) = pixels[0] to pixels[1]
                         val bitmap = if (width > 0 && height > 0 && pixels.size == 2 + width * height)
                             Bitmap.createBitmap(pixels, 2, width, width, height, Bitmap.Config.ARGB_8888) else null

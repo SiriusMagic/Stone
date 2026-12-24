@@ -252,7 +252,7 @@
     <string name="video_metadata_date">日期</string>
     <string name="video_metadata_genre">流派</string>
     <string name="video_metadata_frame">使用当前画面</string>
-    <string name="video_metadata_internal_status">.mmpt5 视频的修改会保存在 Stone 中，不会重写文件。</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 视频的修改会保存在 Stone 中，不会重写文件。</string>
     <string name="video_metadata_saved_native">元数据已写入文件并保存在 Stone 中。</string>
     <string name="video_metadata_saved_internal">元数据已保存在 Stone 中；原始文件未更改。</string>
     <string name="video_metadata_native_failed">无法修改文件。更改已保存在 Stone 中。</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">无法保存图片</string>
     <string name="video_metadata_save_failed">无法保存元数据</string>
     <string name="device_scan">扫描整个设备</string>
-    <string name="device_scan_subtitle">在 Android 索引中查找你的 .mmpt2 和 .mmpt5 文件。如果没有出现，请选择它们所在的文件夹。</string>
+    <string name="device_scan_subtitle">在 Android 索引中查找你的 MP3, FLAC, MP4, .mmpt2 和 .mmpt5 文件。如果没有出现，请选择它们所在的文件夹。</string>
     <string name="device_scan_hint">Stone 使用 Android 的媒体索引：速度快，且不会逐个打开文件。手动选择的文件夹也会继续生效。</string>
     <string name="auto_rescan">自动扫描</string>
     <string name="auto_rescan_subtitle">打开 Stone 时更新音乐库（最多每 15 分钟一次）。</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">授予权限</string>
     <string name="device_scan_open_settings">打开应用设置</string>
     <string name="tags_saved_in_file">标签已保存到原始文件中。</string>
-    <string name="tags_format_unsupported">只能编辑 .mmpt2 文件的标签。请先转换此文件。</string>
+    <string name="tags_format_unsupported">只能编辑 .mmpt2、MP3、M4A、FLAC 和 OGG 文件的标签。</string>
     <string name="audio_mode_sleepy">睡眠</string>
     <string name="audio_mode_sleepy_info" formatted="false">在床上聆听而不打扰别人：最大音量保持在 10 %，最低档也听起来很柔和。节省电量。</string>
     <string name="audio_mode_sports">运动</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">跟随歌曲</string>
     <string name="lyrics_file_saved">歌词也已保存到文件中：分享时会随歌曲一起发送。</string>
     <string name="lyrics_file_failed">歌词已保存在 Stone 中，但未写入文件：%1$s</string>
-    <string name="lyrics_file_unsupported">歌词已保存在 Stone 中。只有 .mmpt2 文件能把歌词保存在文件内。</string>
+    <string name="lyrics_file_unsupported">歌词已保存在 Stone 中。只有 .mmpt2, MP3, M4A, FLAC, OGG 文件能把歌词保存在文件内。</string>
     <string name="settings_section_audio">音频</string>
     <string name="settings_section_notifications">通知</string>
     <string name="personalization_title">主题与个性化</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">已关闭</string>
     <string name="motor_folder">目标文件夹</string>
     <string name="conv_menu">转换器</string>
-    <string name="conv_hint">将你的音乐转换为 .mmpt2、视频转换为 .mmpt5，这是 Stone 的专有格式：它只播放这些格式。选择源文件夹和目标文件夹；原始文件不会被改动。</string>
-    <string name="conv_formats">支持 MP3、M4A、AAC、FLAC、OGG 和 WAV（转为 .mmpt2），以及 MP4、MOV、M4V 和 3GP 视频（转为 .mmpt5，使用自有视频编解码器；每个视频需要几分钟）。</string>
+    <string name="conv_hint">将你的音乐转换为 .mmpt2、视频转换为 .mmpt5，这是 Stone 的专有格式。选择源文件夹和目标文件夹；原始文件不会被改动。</string>
+    <string name="conv_formats">支持 MP3、M4A、AAC、FLAC、OGG、Opus 和 WAV（转为 .mmpt2），以及 MP4、MKV、WebM、MOV、M4V 和 3GP 视频（转为 .mmpt5，使用自有视频编解码器；每个视频需要几分钟）。</string>
     <string name="conv_source">源文件夹</string>
     <string name="conv_destination">目标文件夹</string>
     <string name="conv_no_folder">未选择</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">无法保存备份；所选文件保持原有内容。</string>
     <string name="backup_save_failed_lost">无法保存备份，也无法恢复所选文件的原有内容。</string>
     <string name="backup_target_too_large">该文件太大，无法替换；请选择其他文件或新建一个。</string>
+    <string name="play_error_open">无法打开“%1$s”。%2$s</string>
+    <string name="play_error_codec">这部手机没有 %1$s 的解码器。</string>
+    <string name="play_error_damaged">文件已损坏，或不是音频或视频。</string>
+    <string name="play_error_missing">文件已不存在，或 Stone 没有权限。</string>
+    <string name="play_error_output">无法打开声音输出。</string>
+    <string name="conv_too_long">太长，无法转换。</string>
+    <string name="conv_optional">转换是可选的：Stone 也能直接播放你的原文件。</string>
+    <string name="lite_import">从 Stone Lite 导入</string>
+    <string name="lite_import_hint">在 Stone Lite 中保存一份备份（设置 › 备份），然后在这里选择该文件。只添加缺少的内容，不会删除 Stone 中的任何内容。</string>
+    <string name="lite_import_nothing">Stone 已有该备份中的全部内容。</string>
+    <string name="lite_import_confirm">播放列表: %1$d\n收藏: %2$d\n播放次数: %3$d\n隐藏的文件： %4$d\n歌词: %5$d</string>
+    <string name="tags_undo">撤消上次更改</string>
+    <string name="tags_undone">已撤消更改</string>
+    <string name="tags_confirm_title">要更改文件吗？</string>
+    <string name="tags_confirm_message">标签会写入文件内部；音频不会改变。之后可以撤消。</string>
+    <string name="tags_needs_folder">在此 Android 版本上，只能编辑在设置中选择的文件夹里的歌曲。</string>
+    <string name="backup_save_failed_unknown">无法保存副本，且事先无法读取所选文件的内容：其原有内容可能已丢失。</string>
 </resources>

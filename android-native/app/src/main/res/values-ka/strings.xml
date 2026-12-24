@@ -252,7 +252,7 @@
     <string name="video_metadata_date">თარიღი</string>
     <string name="video_metadata_genre">ჟანრი</string>
     <string name="video_metadata_frame">მიმდინარე კადრის გამოყენება</string>
-    <string name="video_metadata_internal_status">.mmpt5 ვიდეოების ცვლილებები ინახება Stone-ში ფაილის გადაწერის გარეშე.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 ვიდეოების ცვლილებები ინახება Stone-ში ფაილის გადაწერის გარეშე.</string>
     <string name="video_metadata_saved_native">მეტამონაცემები ჩაიწერა ფაილში და შეინახა Stone-ში.</string>
     <string name="video_metadata_saved_internal">მეტამონაცემები შეინახა Stone-ში; ორიგინალი ფაილი არ შეცვლილა.</string>
     <string name="video_metadata_native_failed">ფაილის შეცვლა ვერ მოხერხდა. ცვლილებები შეინახა Stone-ში.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">სურათის შენახვა ვერ მოხერხდა</string>
     <string name="video_metadata_save_failed">მეტამონაცემების შენახვა ვერ მოხერხდა</string>
     <string name="device_scan">მთელი მოწყობილობის სკანირება</string>
-    <string name="device_scan_subtitle">ეძებს თქვენს .mmpt2 და .mmpt5 ფაილებს Android-ის ინდექსში. თუ არ ჩანს, აირჩიეთ მათი საქაღალდე.</string>
+    <string name="device_scan_subtitle">ეძებს თქვენს MP3, FLAC, MP4, .mmpt2 და .mmpt5 ფაილებს Android-ის ინდექსში. თუ არ ჩანს, აირჩიეთ მათი საქაღალდე.</string>
     <string name="device_scan_hint">Stone იყენებს Android-ის მედია ინდექსს: სწრაფია და თითოეულ ფაილს არ ხსნის. ხელით არჩეული საქაღალდეებიც მუშაობს.</string>
     <string name="auto_rescan">ავტომატური სკანირება</string>
     <string name="auto_rescan_subtitle">Stone-ის გახსნისას ანახლებს ბიბლიოთეკას (არაუმეტეს 15 წუთში ერთხელ).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">წვდომის მინიჭება</string>
     <string name="device_scan_open_settings">აპის პარამეტრების გახსნა</string>
     <string name="tags_saved_in_file">თეგები შეინახა ორიგინალ ფაილში.</string>
-    <string name="tags_format_unsupported">თეგების რედაქტირება შესაძლებელია მხოლოდ .mmpt2 ფაილებში. ჯერ გადააკეთეთ ეს ფაილი.</string>
+    <string name="tags_format_unsupported">რედაქტირება შესაძლებელია მხოლოდ .mmpt2, MP3, M4A, FLAC და OGG ფაილების ტეგებისა.</string>
     <string name="audio_mode_sleepy">ძილი</string>
     <string name="audio_mode_sleepy_info" formatted="false">საწოლში მოსასმენად ხელის შეშლის გარეშე: მაქსიმალური ხმა რჩება 10 %-ზე და ძალიან დაბალი დონეები რბილად ისმის. ზოგავს ბატარეას.</string>
     <string name="audio_mode_sports">სპორტი</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">სიმღერის მიყოლა</string>
     <string name="lyrics_file_saved">ტექსტი ფაილშიც შეინახა: სიმღერის გაგზავნისას თან გაჰყვება.</string>
     <string name="lyrics_file_failed">ტექსტი შეინახა Stone-ში, მაგრამ არა ფაილში: %1$s</string>
-    <string name="lyrics_file_unsupported">ტექსტი შეინახა Stone-ში. მხოლოდ .mmpt2 ფაილებს შეუძლიათ ტექსტის შიგნით შენახვა.</string>
+    <string name="lyrics_file_unsupported">ტექსტი შეინახა Stone-ში. მხოლოდ .mmpt2, MP3, M4A, FLAC, OGG ფაილებს შეუძლიათ ტექსტის შიგნით შენახვა.</string>
     <string name="settings_section_audio">აუდიო</string>
     <string name="settings_section_notifications">შეტყობინებები</string>
     <string name="personalization_title">თემა და პერსონალიზაცია</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">გამორთულია</string>
     <string name="motor_folder">დანიშნულების საქაღალდე</string>
     <string name="conv_menu">გადამყვანი</string>
-    <string name="conv_hint">გადააკეთეთ მუსიკა .mmpt2-ად და ვიდეო .mmpt5-ად — Stone-ის საკუთარ ფორმატებად: ის მხოლოდ მათ უკრავს. აირჩიეთ წყაროს და დანიშნულების საქაღალდე; ორიგინალები უცვლელი რჩება.</string>
-    <string name="conv_formats">იღებს MP3, M4A, AAC, FLAC, OGG და WAV (.mmpt2-ად) და MP4, MOV, M4V და 3GP ვიდეოებს (.mmpt5-ად, თავისი ვიდეო კოდეკით; თითოეულ ვიდეოს რამდენიმე წუთი სჭირდება).</string>
+    <string name="conv_hint">გადააკეთეთ მუსიკა .mmpt2-ად და ვიდეო .mmpt5-ად — Stone-ის საკუთარ ფორმატებად. აირჩიეთ წყაროს და დანიშნულების საქაღალდე; ორიგინალები უცვლელი რჩება.</string>
+    <string name="conv_formats">იღებს MP3, M4A, AAC, FLAC, OGG, Opus და WAV (.mmpt2-ად) და MP4, MKV, WebM, MOV, M4V და 3GP ვიდეოებს (.mmpt5-ად, თავისი ვიდეო კოდეკით; თითოეულ ვიდეოს რამდენიმე წუთი სჭირდება).</string>
     <string name="conv_source">წყაროს საქაღალდე</string>
     <string name="conv_destination">დანიშნულების საქაღალდე</string>
     <string name="conv_no_folder">არჩეული არ არის</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">სარეზერვო ასლი ვერ შეინახა; არჩეულ ფაილში ძველი შიგთავსი დარჩა.</string>
     <string name="backup_save_failed_lost">სარეზერვო ასლი ვერ შეინახა და არჩეული ფაილის ძველი შიგთავსიც ვერ დაბრუნდა.</string>
     <string name="backup_target_too_large">ეს ფაილი ჩასანაცვლებლად ძალიან დიდია; აირჩიეთ სხვა ან შექმენით ახალი.</string>
+    <string name="play_error_open">„%1$s“ ვერ გაიხსნა. %2$s</string>
+    <string name="play_error_codec">ამ ტელეფონს არ აქვს დეკოდერი %1$s-სთვის.</string>
+    <string name="play_error_damaged">ფაილი დაზიანებულია ან არც აუდიოა და არც ვიდეო.</string>
+    <string name="play_error_missing">ფაილი აღარ არსებობს ან Stone-ს ნებართვა არ აქვს.</string>
+    <string name="play_error_output">ხმის გამოსავალი ვერ გაიხსნა.</string>
+    <string name="conv_too_long">გადასაკეთებლად ძალიან გრძელია.</string>
+    <string name="conv_optional">გადაკეთება არჩევითია: Stone თქვენს ფაილებს ისეც უკრავს, როგორც არის.</string>
+    <string name="lite_import">გადმოტანა Stone Lite-დან</string>
+    <string name="lite_import_hint">Stone Lite-ში შეინახეთ ასლი (პარამეტრები › სარეზერვო ასლი) და აქ აირჩიეთ ეს ფაილი. ემატება მხოლოდ ის, რაც აკლია; Stone-დან არაფერი იშლება.</string>
+    <string name="lite_import_nothing">Stone-ს უკვე აქვს ყველაფერი ამ ასლიდან.</string>
+    <string name="lite_import_confirm">სიები: %1$d\nრჩეულები: %2$d\nმოსმენები: %3$d\nდამალული ფაილები: %4$d\nტექსტები: %5$d</string>
+    <string name="tags_undo">ბოლო ცვლილების გაუქმება</string>
+    <string name="tags_undone">ცვლილება გაუქმდა</string>
+    <string name="tags_confirm_title">შეიცვალოს ფაილი?</string>
+    <string name="tags_confirm_message">ტეგები იწერება ფაილში; ხმა არ იცვლება. შეგიძლიათ მოგვიანებით გააუქმოთ.</string>
+    <string name="tags_needs_folder">Android-ის ამ ვერსიაზე რედაქტირდება მხოლოდ პარამეტრებში არჩეული საქაღალდის სიმღერები.</string>
+    <string name="backup_save_failed_unknown">ასლის შენახვა ვერ მოხერხდა, და არჩეული ფაილის შიგთავსის წინასწარ წაკითხვაც ვერ მოხერხდა: მისი წინა შიგთავსი შეიძლება დაიკარგა.</string>
 </resources>

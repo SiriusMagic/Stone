@@ -14,10 +14,11 @@ import java.io.IOException
 
 /**
  * Uses Stone's selected SAF folder; never broadens access to the whole phone. Solo entra lo que
- * [LibraryFormats] lee: `.mmpt2` (audio, ficha leída por Rust) y `.mmpt5` (video); de ambos, la ficha la lee Rust.
+ * [LibraryFormats] lee: la ficha de los `.mmpt2` y `.mmpt5` la da el motor y la de los demás, Android ([MediaInfo]).
  */
 class FolderScanner(private val context: Context) {
     private val mmpt2 = Mmpt2Songs(context)
+    private val media = MediaInfo(context)
 
     suspend fun scan(tree: Uri, previous: List<Song>): List<Song> {
         val known = previous.associateBy { it.uri }
@@ -57,16 +58,18 @@ class FolderScanner(private val context: Context) {
                     val size = entry.size
                     val modified = entry.modified
                     val cached = known[uri.toString()]
+                    val video = kind == LibraryFormats.Kind.VIDEO
                     val read = when {
                         cached?.canReuse(size, modified) == true -> cached
-                        kind == LibraryFormats.Kind.AUDIO -> mmpt2.readFile(uri, entry.name, folder, size, modified)
+                        !LibraryFormats.isOwn(entry.name) -> media.readFile(uri, entry.name, kind, folder, size, modified)
+                        !video -> mmpt2.readFile(uri, entry.name, folder, size, modified)
                         // Un `.mmpt5` lleva la misma ficha que un `.mmpt2` (título, duración, portada): la lee Rust.
-                        else -> mmpt2.readFile(uri, entry.name, folder, size, modified) ?: Song(uri.toString(), entry.name.substringBeforeLast('.'), "", "", folder,
-                            durationMs = 0, size = size, modifiedMs = modified)
+                        else -> (mmpt2.readFile(uri, entry.name, folder, size, modified) ?: Song(uri.toString(), entry.name.substringBeforeLast('.'), "", "", folder,
+                            durationMs = 0, size = size, modifiedMs = modified)).copy(isVideo = true)
                     } ?: return@forEach
                     // The document id usually holds the path («primary:Recordings/…»): recorders' folders are hidden.
-                    var song = read.copy(isVideo = kind == LibraryFormats.Kind.VIDEO,
-                        recording = kind == LibraryFormats.Kind.AUDIO && Recordings.matches("$folder/${entry.id}", entry.name))
+                    var song = read.copy(fileName = entry.name,
+                        recording = !video && Recordings.matches("$folder/${entry.id}", entry.name))
                     sidecars[entry.name.substringBeforeLast('.').lowercase()]?.takeIf { !song.isVideo }?.let { lyric ->
                         val lyricUri = DocumentsContract.buildDocumentUriUsingTree(tree, lyric.id)
                         // Una letra ilegible no debe dejar fuera la carpeta entera.

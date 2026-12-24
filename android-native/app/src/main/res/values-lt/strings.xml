@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Data</string>
     <string name="video_metadata_genre">Žanras</string>
     <string name="video_metadata_frame">Naudoti dabartinį kadrą</string>
-    <string name="video_metadata_internal_status">.mmpt5 vaizdo įrašo pakeitimai išsaugomi Stone neperrašant failo.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 vaizdo įrašo pakeitimai išsaugomi Stone neperrašant failo.</string>
     <string name="video_metadata_saved_native">Metaduomenys įrašyti į failą ir išsaugoti Stone.</string>
     <string name="video_metadata_saved_internal">Metaduomenys išsaugoti Stone; originalus failas nepakeistas.</string>
     <string name="video_metadata_native_failed">Nepavyko pakeisti failo. Pakeitimai išsaugoti Stone.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Nepavyko išsaugoti vaizdo</string>
     <string name="video_metadata_save_failed">Nepavyko išsaugoti metaduomenų</string>
     <string name="device_scan">Nuskaityti visą įrenginį</string>
-    <string name="device_scan_subtitle">Ieško jūsų .mmpt2 ir .mmpt5 failų Android rodyklėje. Jei jie nepasirodo, pasirinkite jų aplanką.</string>
+    <string name="device_scan_subtitle">Ieško jūsų MP3, FLAC, MP4, .mmpt2 ir .mmpt5 failų Android rodyklėje. Jei jie nepasirodo, pasirinkite jų aplanką.</string>
     <string name="device_scan_hint">Stone naudoja Android medijos rodyklę: ji greita ir neatidaro kiekvieno failo. Rankiniu būdu pasirinkti aplankai toliau veikia.</string>
     <string name="auto_rescan">Automatinis nuskaitymas</string>
     <string name="auto_rescan_subtitle">Atnaujina biblioteką atidarius Stone (ne dažniau kaip kas 15 minučių).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Suteikti prieigą</string>
     <string name="device_scan_open_settings">Atidaryti programos nustatymus</string>
     <string name="tags_saved_in_file">Žymos išsaugotos originaliame faile.</string>
-    <string name="tags_format_unsupported">Žymas galima redaguoti tik .mmpt2 failuose. Pirmiausia konvertuokite šį failą.</string>
+    <string name="tags_format_unsupported">Galima redaguoti tik .mmpt2, MP3, M4A, FLAC ir OGG failų žymas.</string>
     <string name="audio_mode_sleepy">Miegas</string>
     <string name="audio_mode_sleepy_info" formatted="false">Klausytis lovoje be trukdžių: didžiausias garsumas lieka 10 %, o žemiausi lygiai skamba švelniai. Taupo akumuliatorių.</string>
     <string name="audio_mode_sports">Sportas</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Sekti dainą</string>
     <string name="lyrics_file_saved">Žodžiai išsaugoti ir faile: jie keliauja kartu su daina, kai ją siunčiate.</string>
     <string name="lyrics_file_failed">Žodžiai išsaugoti Stone, bet ne faile: %1$s</string>
-    <string name="lyrics_file_unsupported">Žodžiai išsaugoti Stone. Tik .mmpt2 failai gali laikyti žodžius savyje.</string>
+    <string name="lyrics_file_unsupported">Žodžiai išsaugoti Stone. Tik .mmpt2, MP3, M4A, FLAC, OGG failai gali laikyti žodžius savyje.</string>
     <string name="settings_section_audio">Garsas</string>
     <string name="settings_section_notifications">Pranešimai</string>
     <string name="personalization_title">Tema ir tinkinimas</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Išjungta</string>
     <string name="motor_folder">Paskirties aplankas</string>
     <string name="conv_menu">Keitiklis</string>
-    <string name="conv_hint">Konvertuokite muziką į .mmpt2 ir vaizdo įrašus į .mmpt5 – Stone nuosavus formatus: ji leidžia tik juos. Pasirinkite šaltinio ir paskirties aplankus; originalai lieka nepakeisti.</string>
-    <string name="conv_formats">Priima MP3, M4A, AAC, FLAC, OGG ir WAV (į .mmpt2) bei vaizdo įrašus MP4, MOV, M4V ir 3GP (į .mmpt5, su nuosavu vaizdo kodeku; kiekvienas vaizdo įrašas užtrunka kelias minutes).</string>
+    <string name="conv_hint">Konvertuokite muziką į .mmpt2 ir vaizdo įrašus į .mmpt5 – Stone nuosavus formatus. Pasirinkite šaltinio ir paskirties aplankus; originalai lieka nepakeisti.</string>
+    <string name="conv_formats">Priima MP3, M4A, AAC, FLAC, OGG, Opus ir WAV (į .mmpt2) bei vaizdo įrašus MP4, MKV, WebM, MOV, M4V ir 3GP (į .mmpt5, su nuosavu vaizdo kodeku; kiekvienas vaizdo įrašas užtrunka kelias minutes).</string>
     <string name="conv_source">Šaltinio aplankas</string>
     <string name="conv_destination">Paskirties aplankas</string>
     <string name="conv_no_folder">Nepasirinkta</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Atsarginės kopijos nepavyko išsaugoti; pasirinktas failas liko toks, koks buvo.</string>
     <string name="backup_save_failed_lost">Atsarginės kopijos nepavyko išsaugoti ir ankstesnio pasirinkto failo turinio nepavyko grąžinti.</string>
     <string name="backup_target_too_large">Šis failas per didelis pakeisti; pasirinkite kitą arba sukurkite naują.</string>
+    <string name="play_error_open">Nepavyko atidaryti „%1$s“. %2$s</string>
+    <string name="play_error_codec">Šis telefonas neturi %1$s dekoderio.</string>
+    <string name="play_error_damaged">Failas sugadintas arba nėra garso ar vaizdo įrašas.</string>
+    <string name="play_error_missing">Failo nebėra arba Stone neturi leidimo.</string>
+    <string name="play_error_output">Nepavyko atidaryti garso išvesties.</string>
+    <string name="conv_too_long">Per ilga konvertuoti.</string>
+    <string name="conv_optional">Konvertuoti neprivaloma: Stone leidžia ir jūsų failus tokius, kokie yra.</string>
+    <string name="lite_import">Perkelti iš Stone Lite</string>
+    <string name="lite_import_hint">Programoje Stone Lite išsaugokite kopiją (Nustatymai › Atsarginė kopija) ir čia pasirinkite tą failą. Pridedama tik tai, ko trūksta; iš Stone nieko neištrinama.</string>
+    <string name="lite_import_nothing">Stone jau turi viską iš tos kopijos.</string>
+    <string name="lite_import_confirm">Grojaraščiai: %1$d\nMėgstami: %2$d\nPerklausos: %3$d\nPaslėpti failai: %4$d\nDainų žodžiai: %5$d</string>
+    <string name="tags_undo">Anuliuoti paskutinį pakeitimą</string>
+    <string name="tags_undone">Pakeitimas anuliuotas</string>
+    <string name="tags_confirm_title">Pakeisti failą?</string>
+    <string name="tags_confirm_message">Žymos įrašomos į failą; garsas nesikeičia. Vėliau galėsite anuliuoti.</string>
+    <string name="tags_needs_folder">Šioje „Android“ versijoje galima redaguoti tik dainas iš nustatymuose pasirinkto aplanko.</string>
+    <string name="backup_save_failed_unknown">Kopijos išsaugoti nepavyko, o pasirinkto failo turinio nepavyko perskaityti iš anksto: ankstesnis jo turinys galėjo būti prarastas.</string>
 </resources>

@@ -12,6 +12,7 @@ import android.provider.MediaStore
 import android.provider.Settings
 import androidx.core.content.FileProvider
 import androidx.core.net.toUri
+import com.zirakusa.stone.nativeapp.motor.MotorErrors
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import org.json.JSONObject
 import java.io.File
@@ -60,8 +61,8 @@ object SongActions {
     fun canSetRingtone(context: Context) = Settings.System.canWrite(context)
 
     /**
-     * Tono de llamada: 30 s desde [startMs]. Android no sabe sonar `.mmpt2`, así que el motor (su convertidor) saca
-     * ese trozo en WAV; el tono se guarda en Tonos/Stone.
+     * Tono de llamada: 30 s desde [startMs]. el motor saca ese trozo en WAV, sea cual sea
+     * el formato de la canción (Android no sabe sonar `.mmpt2`); el tono se guarda en Tonos/Stone.
      */
     fun setRingtone(context: Context, source: String, title: String, startMs: Int) {
         check(canSetRingtone(context)) { "Debes permitir que Stone modifique los ajustes del sistema." }
@@ -96,13 +97,19 @@ object SongActions {
             val outFd = ParcelFileDescriptor.open(output, ParcelFileDescriptor.MODE_WRITE_ONLY or
                 ParcelFileDescriptor.MODE_TRUNCATE).detachFd()
             val result = JSONObject(MotorNative.mmpt2Ringtone(inFd, outFd, startMs.coerceAtLeast(0).toLong(), 30_000))
-            check(result.optBoolean("ok")) { result.optString("error", "No se pudo crear el tono") }
+            check(result.optBoolean("ok")) { MotorErrors.text(context.resources, result.optString("error", "No se pudo crear el tono")) }
             return output
         } catch (error: Exception) { output.delete(); throw error }
     }
 
     private fun audioMime(value: String) = when (value.substringAfterLast('.', "").lowercase()) {
-        "mmpt5" -> "video/*"
+        "mp3" -> "audio/mpeg"
+        "m4a", "aac" -> "audio/mp4"
+        "flac" -> "audio/flac"
+        "ogg", "oga", "opus" -> "audio/ogg"
+        "wav" -> "audio/wav"
+        "mp4", "m4v" -> "video/mp4"
+        "mmpt5", "mkv", "webm", "mov", "3gp" -> "video/*"
         else -> "application/octet-stream"
     }
 }

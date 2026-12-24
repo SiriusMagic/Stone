@@ -1,0 +1,1 @@
+Tono de 440 Hz de 0,3 s hecho con ffmpeg para las pruebas (sin música de nadie): MP3, M4A, OGG, Opus, FLAC y WAV de 24 bits, con etiquetas inventadas y un cuadrado rojo de portada.

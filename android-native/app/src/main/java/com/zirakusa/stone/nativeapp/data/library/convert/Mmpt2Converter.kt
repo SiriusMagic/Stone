@@ -7,6 +7,7 @@ import android.os.ParcelFileDescriptor
 import android.os.Process
 import androidx.documentfile.provider.DocumentFile
 import com.zirakusa.stone.nativeapp.R
+import com.zirakusa.stone.nativeapp.motor.MotorErrors
 import com.zirakusa.stone.nativeapp.motor.MotorNative
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -23,6 +24,7 @@ import kotlin.concurrent.thread
 /**
  * Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino,
  * espejando las subcarpetas.
+ * Es opcional (la biblioteca reproduce también los originales). Android decodifica el original; el motor lo escribe.
  * Los originales no se tocan. Cada salida se escribe como `.part` y solo se renombra si terminó bien.
  * Corre en un proceso de Stone, acompañada de [ConvertService] (primer plano), así que sigue con la pantalla apagada.
  * Si Android cierra la app, lo ya hecho se salta al volver a iniciarla.
@@ -189,7 +191,7 @@ object Mmpt2Converter {
                         result == null -> pass.converted++
                         result == ALREADY -> pass.skipped++
                         result == CANCELLED -> Unit
-                        else -> { pass.failed++; pass.lastError = "${job.source}: $result" }
+                        else -> { pass.failed++; pass.lastError = "${job.source}: ${MotorErrors.text(pass.ctx.resources, result)}" }
                     }
                 }
             }
@@ -309,7 +311,7 @@ object Mmpt2Converter {
             dst.delete(part); return Completion.FAILED
         }
         val ok = runCatching {
-            JSONObject(MotorNative.mmpt2Complete(srcFd, Mmpt2Naming.extensionOf(name), mmptFd, outFd,
+            JSONObject(MotorNative.mmpt2Complete(srcFd, mmptFd, outFd,
                 Mmpt2Naming.displayTitleOf(name))).optBoolean("ok")
         }.getOrDefault(false)
         if (!ok) { dst.delete(part); return Completion.FAILED }

@@ -284,44 +284,21 @@ impl<R: Read + Seek + Send> Pcm for Mmpt2Reader<R> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::escritor::{reescribe_ficha, write_mmpt2, Ficha};
     use std::io::Cursor;
 
-    /// WAV de 16 bits hecho a mano, con una etiqueta de título (LIST/INFO).
-    pub(crate) fn wav(frames: usize, rate: u32, channels: u16) -> (Vec<u8>, Vec<i16>) {
+    /// `.mmpt2` con dos tonos, y las muestras originales.
+    fn mmpt2(frames: usize, rate: u32, channels: u16) -> (Vec<u8>, Vec<i16>) {
         let pcm: Vec<i16> = (0..frames)
             .flat_map(|i| {
                 let t = i as f32 / rate as f32;
                 (0..channels).map(move |c| ((t * (440.0 + 220.0 * c as f32) * std::f32::consts::TAU).sin() * 9000.0) as i16)
             })
             .collect();
-        let data: Vec<u8> = pcm.iter().flat_map(|s| s.to_le_bytes()).collect();
-        let title = b"INAM\x06\x00\x00\x00Prueba";
-        let list_len = 4 + title.len() as u32;
-        let mut out = Vec::new();
-        out.extend_from_slice(b"RIFF");
-        out.extend_from_slice(&(4 + 24 + 8 + data.len() as u32 + 8 + list_len).to_le_bytes());
-        out.extend_from_slice(b"WAVEfmt ");
-        out.extend_from_slice(&16u32.to_le_bytes());
-        out.extend_from_slice(&1u16.to_le_bytes());
-        out.extend_from_slice(&channels.to_le_bytes());
-        out.extend_from_slice(&rate.to_le_bytes());
-        out.extend_from_slice(&(rate * channels as u32 * 2).to_le_bytes());
-        out.extend_from_slice(&(channels * 2).to_le_bytes());
-        out.extend_from_slice(&16u16.to_le_bytes());
-        out.extend_from_slice(b"LIST");
-        out.extend_from_slice(&list_len.to_le_bytes());
-        out.extend_from_slice(b"INFO");
-        out.extend_from_slice(title);
-        out.extend_from_slice(b"data");
-        out.extend_from_slice(&(data.len() as u32).to_le_bytes());
-        out.extend_from_slice(&data);
-        (out, pcm)
-    }
-
-    /// `.mmpt2` hecho por el convertidor a partir de un WAV de prueba, y las muestras originales.
-    fn mmpt2(frames: usize, rate: u32, channels: u16) -> (Vec<u8>, Vec<i16>) {
-        let (wav, pcm) = wav(frames, rate, channels);
-        (convertidor::a_mmpt2(&wav, "wav", "Prueba").expect("convertir"), pcm)
+        let samples = pcm.iter().map(|&s| s as i32).collect();
+        let ficha = Ficha { titulo: "Canción de prueba".into(), ..Ficha::default() };
+        let bytes = write_mmpt2(&gosbi::Pcm { sample_rate: rate, channels: channels as u8, bits: 16, samples }, &ficha);
+        (bytes.expect("escribir"), pcm)
     }
 
     fn leer_todo(r: &mut Mmpt2Reader<Cursor<Vec<u8>>>) -> Vec<i16> {
@@ -334,7 +311,6 @@ mod tests {
 
     /// `.mmpt2` con portada, letra y etiquetas (lo que escribe el convertidor desde un MP3 etiquetado).
     fn con_ficha() -> Vec<u8> {
-        use convertidor::mmpt::Ficha;
         use mmpt_core::meta::lyrc::{Line, Lyrics};
         let (base, _) = mmpt2(4000, 44100, 2);
         let ficha = Ficha {
@@ -350,7 +326,7 @@ mod tests {
             ] }),
             ..Ficha::default()
         };
-        convertidor::mmpt::reescribe_ficha(&base, &ficha).expect("ficha")
+        reescribe_ficha(&base, &ficha).expect("ficha")
     }
 
     #[test]
@@ -427,8 +403,7 @@ mod tests {
 
     #[test]
     fn la_ficha_sale_del_bloque_head() {
-        let (wav, _) = wav(FRAME, 44_100, 2);
-        let bytes = convertidor::a_mmpt2(&wav, "wav", "Canción de prueba").unwrap();
+        let (bytes, _) = mmpt2(FRAME, 44_100, 2);
         let r = Mmpt2Reader::open(Cursor::new(bytes)).unwrap();
         assert_eq!(r.meta().title, "Canción de prueba");
         assert_eq!(r.format(), (2, 44_100));

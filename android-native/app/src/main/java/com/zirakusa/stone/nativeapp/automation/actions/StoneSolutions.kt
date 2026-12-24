@@ -70,7 +70,7 @@ internal object StoneSolutions {
             "or at least its player running.", listOf("player_state"), "Ask the user to open Stone and retry."),
         e("NOT_FOUND", "Unknown id", "The song, playlist, job or backup id does not exist (ids change after files move).",
             listOf("library_search", "stone_job_status", "metadata_history"), "Get fresh ids with library_search."),
-        e("UNSUPPORTED_FORMAT", "Tags cannot be written in this file", "Stone writes tags into .mmpt2 files only (.mmpt5 videos keep edits in Stone).",
+        e("UNSUPPORTED_FORMAT", "Tags cannot be written in this file", "Stone writes tags into .mmpt2, MP3, M4A, FLAC and OGG files; other songs cannot be tagged and videos keep edits in Stone.",
             listOf("metadata_set_lyrics"), "Lyrics are still saved in Stone with metadata_set_lyrics."),
         e("USER_DENIED", "The user said no on the phone", "Tokens with 'Lectura y escritura' ask before persistent changes.",
             emptyList(), "Ask the user, or have them use a token with 'Acceso completo'."),

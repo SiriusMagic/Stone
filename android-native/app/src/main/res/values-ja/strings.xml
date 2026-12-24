@@ -252,7 +252,7 @@
     <string name="video_metadata_date">日付</string>
     <string name="video_metadata_genre">ジャンル</string>
     <string name="video_metadata_frame">現在のフレームを使用</string>
-    <string name="video_metadata_internal_status">.mmpt5 動画の変更は、ファイルを書き換えずに Stone に保存されます。</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 動画の変更は、ファイルを書き換えずに Stone に保存されます。</string>
     <string name="video_metadata_saved_native">メタデータをファイルに書き込み、Stone に保存しました。</string>
     <string name="video_metadata_saved_internal">メタデータを Stone に保存しました。元のファイルは変更されていません。</string>
     <string name="video_metadata_native_failed">ファイルを変更できませんでした。変更は Stone に保存されています。</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">画像を保存できませんでした</string>
     <string name="video_metadata_save_failed">メタデータを保存できませんでした</string>
     <string name="device_scan">デバイス全体をスキャン</string>
-    <string name="device_scan_subtitle">Android のインデックスから .mmpt2 と .mmpt5 ファイルを探します。表示されない場合はそのフォルダを選んでください。</string>
+    <string name="device_scan_subtitle">Android のインデックスから MP3, FLAC, MP4, .mmpt2 と .mmpt5 ファイルを探します。表示されない場合はそのフォルダを選んでください。</string>
     <string name="device_scan_hint">Stone は Android のメディアインデックスを使います。高速で、ファイルを 1 つずつ開くことはありません。手動で選んだフォルダも引き続き使えます。</string>
     <string name="auto_rescan">自動でスキャン</string>
     <string name="auto_rescan_subtitle">Stone を開いたときにライブラリを更新します（最大 15 分に 1 回）。</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">アクセスを許可</string>
     <string name="device_scan_open_settings">アプリの設定を開く</string>
     <string name="tags_saved_in_file">タグを元のファイルに保存しました。</string>
-    <string name="tags_format_unsupported">タグを編集できるのは .mmpt2 ファイルだけです。先にこのファイルを変換してください。</string>
+    <string name="tags_format_unsupported">編集できるのは .mmpt2、MP3、M4A、FLAC、OGG ファイルのタグだけです。</string>
     <string name="audio_mode_sleepy">おやすみ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ベッドで誰の邪魔もせずに聴くためのモード：最大音量は 10 % にとどまり、最小レベルもやわらかく聞こえます。バッテリーを節約します。</string>
     <string name="audio_mode_sports">スポーツ</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">曲に合わせる</string>
     <string name="lyrics_file_saved">歌詞はファイル内にも保存されました。共有すると曲と一緒に送られます。</string>
     <string name="lyrics_file_failed">歌詞は Stone に保存されましたが、ファイルには保存されませんでした：%1$s</string>
-    <string name="lyrics_file_unsupported">歌詞は Stone に保存されました。歌詞をファイル内に保存できるのは .mmpt2 ファイルだけです。</string>
+    <string name="lyrics_file_unsupported">歌詞は Stone に保存されました。歌詞をファイル内に保存できるのは .mmpt2, MP3, M4A, FLAC, OGG ファイルだけです。</string>
     <string name="settings_section_audio">音声</string>
     <string name="settings_section_notifications">通知</string>
     <string name="personalization_title">テーマとカスタマイズ</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">オフ</string>
     <string name="motor_folder">保存先フォルダ</string>
     <string name="conv_menu">コンバーター</string>
-    <string name="conv_hint">音楽を .mmpt2 に、動画を .mmpt5 に変換します。これは Stone 独自のフォーマットで、Stone はこれだけを再生します。元のフォルダと保存先フォルダを選んでください。元のファイルには手を加えません。</string>
-    <string name="conv_formats">MP3、M4A、AAC、FLAC、OGG、WAV（.mmpt2 へ）と、MP4、MOV、M4V、3GP の動画（.mmpt5 へ、独自のビデオコーデックで。動画 1 本に数分かかります）に対応しています。</string>
+    <string name="conv_hint">音楽を .mmpt2 に、動画を .mmpt5 に変換します。これは Stone 独自のフォーマットです。元のフォルダと保存先フォルダを選んでください。元のファイルには手を加えません。</string>
+    <string name="conv_formats">MP3、M4A、AAC、FLAC、OGG、Opus、WAV（.mmpt2 へ）と、MP4、MKV、WebM、MOV、M4V、3GP の動画（.mmpt5 へ、独自のビデオコーデックで。動画 1 本に数分かかります）に対応しています。</string>
     <string name="conv_source">元のフォルダ</string>
     <string name="conv_destination">保存先フォルダ</string>
     <string name="conv_no_folder">未選択</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">バックアップを保存できませんでした。選んだファイルの内容はそのままです。</string>
     <string name="backup_save_failed_lost">バックアップを保存できず、選んだファイルの元の内容も戻せませんでした。</string>
     <string name="backup_target_too_large">このファイルは大きすぎて置き換えられません。別のファイルを選ぶか新しく作成してください。</string>
+    <string name="play_error_open">「%1$s」を開けませんでした。%2$s</string>
+    <string name="play_error_codec">この端末には %1$s のデコーダーがありません。</string>
+    <string name="play_error_damaged">ファイルが壊れているか、音声でも動画でもありません。</string>
+    <string name="play_error_missing">ファイルがもうないか、Stone に権限がありません。</string>
+    <string name="play_error_output">音声出力を開けませんでした。</string>
+    <string name="conv_too_long">長すぎて変換できません。</string>
+    <string name="conv_optional">変換は任意です。Stone は元のファイルもそのまま再生します。</string>
+    <string name="lite_import">Stone Lite から取り込む</string>
+    <string name="lite_import_hint">Stone Lite でバックアップを保存し（設定 › バックアップ）、そのファイルをここで選んでください。足りないものだけを追加し、Stone のものは何も削除しません。</string>
+    <string name="lite_import_nothing">そのバックアップの内容はすべて Stone にあります。</string>
+    <string name="lite_import_confirm">プレイリスト: %1$d\nお気に入り: %2$d\n再生回数: %3$d\n非表示のファイル: %4$d\n歌詞: %5$d</string>
+    <string name="tags_undo">最後の変更を元に戻す</string>
+    <string name="tags_undone">変更を元に戻しました</string>
+    <string name="tags_confirm_title">ファイルを変更しますか？</string>
+    <string name="tags_confirm_message">タグはファイル内に書き込まれ、音声は変わりません。後で元に戻せます。</string>
+    <string name="tags_needs_folder">この Android バージョンでは、設定で選んだフォルダの曲だけを編集できます。</string>
+    <string name="backup_save_failed_unknown">コピーを保存できず、選んだファイルの中身も事前に読めませんでした。以前の内容は失われた可能性があります。</string>
 </resources>

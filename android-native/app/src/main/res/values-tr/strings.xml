@@ -252,7 +252,7 @@
     <string name="video_metadata_date">Tarih</string>
     <string name="video_metadata_genre">Tür</string>
     <string name="video_metadata_frame">Mevcut kareyi kullan</string>
-    <string name="video_metadata_internal_status">.mmpt5 videolarındaki değişiklikler dosya yeniden yazılmadan Stone\'a kaydedilir.</string>
+    <string name="video_metadata_internal_status">MP4 / .mmpt5 videolarındaki değişiklikler dosya yeniden yazılmadan Stone\'a kaydedilir.</string>
     <string name="video_metadata_saved_native">Meta veriler dosyaya yazıldı ve Stone\'a kaydedildi.</string>
     <string name="video_metadata_saved_internal">Meta veriler Stone\'a kaydedildi; orijinal dosya değiştirilmedi.</string>
     <string name="video_metadata_native_failed">Dosya değiştirilemedi. Değişiklikler Stone\'a kaydedildi.</string>
@@ -263,7 +263,7 @@
     <string name="video_metadata_image_failed">Görüntü kaydedilemedi</string>
     <string name="video_metadata_save_failed">Meta veriler kaydedilemedi</string>
     <string name="device_scan">Tüm cihazı tara</string>
-    <string name="device_scan_subtitle">.mmpt2 ve .mmpt5 dosyalarınızı Android dizininde arar. Görünmezlerse klasörlerini seçin.</string>
+    <string name="device_scan_subtitle">MP3, FLAC, MP4, .mmpt2 ve .mmpt5 dosyalarınızı Android dizininde arar. Görünmezlerse klasörlerini seçin.</string>
     <string name="device_scan_hint">Stone, Android medya dizinini kullanır: hızlıdır ve her dosyayı açmaz. Elle seçilen klasörler de çalışmaya devam eder.</string>
     <string name="auto_rescan">Otomatik tara</string>
     <string name="auto_rescan_subtitle">Stone açıldığında kitaplığı günceller (en fazla 15 dakikada bir).</string>
@@ -274,7 +274,7 @@
     <string name="device_scan_grant">Erişime izin ver</string>
     <string name="device_scan_open_settings">Uygulama ayarlarını aç</string>
     <string name="tags_saved_in_file">Etiketler orijinal dosyaya kaydedildi.</string>
-    <string name="tags_format_unsupported">Yalnızca .mmpt2 dosyalarının etiketleri düzenlenebilir. Önce bu dosyayı dönüştürün.</string>
+    <string name="tags_format_unsupported">Yalnızca .mmpt2, MP3, M4A, FLAC ve OGG dosyalarının etiketleri düzenlenebilir.</string>
     <string name="audio_mode_sleepy">Uyku</string>
     <string name="audio_mode_sleepy_info" formatted="false">Kimseyi rahatsız etmeden yatakta dinlemek için: en yüksek ses %10\'da kalır ve en düşük seviye bile yumuşak duyulur. Pil tasarrufu sağlar.</string>
     <string name="audio_mode_sports">Spor</string>
@@ -424,7 +424,7 @@
     <string name="lyrics_follow">Şarkıyı takip et</string>
     <string name="lyrics_file_saved">Sözler dosyanın içine de kaydedildi: paylaşıldığında şarkıyla birlikte gider.</string>
     <string name="lyrics_file_failed">Sözler Stone\'a kaydedildi ama dosyaya kaydedilmedi: %1$s</string>
-    <string name="lyrics_file_unsupported">Sözler Stone\'a kaydedildi. Sözleri dosyanın içinde yalnızca .mmpt2 dosyaları tutar.</string>
+    <string name="lyrics_file_unsupported">Sözler Stone\'a kaydedildi. Sözleri dosyanın içinde yalnızca .mmpt2, MP3, M4A, FLAC, OGG dosyaları tutar.</string>
     <string name="settings_section_audio">Ses</string>
     <string name="settings_section_notifications">Bildirimler</string>
     <string name="personalization_title">Tema ve kişiselleştirme</string>
@@ -499,8 +499,8 @@
     <string name="hub_ipc_status_off">Kapalı</string>
     <string name="motor_folder">Hedef klasör</string>
     <string name="conv_menu">Dönüştürücü</string>
-    <string name="conv_hint">Müziğinizi .mmpt2\'ye, videolarınızı .mmpt5\'e dönüştürün; bunlar Stone\'un kendi biçimleridir ve yalnızca bunları çalar. Kaynak ve hedef klasörü seçin; orijinallere dokunulmaz.</string>
-    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG ve WAV (.mmpt2\'ye) ile MP4, MOV, M4V ve 3GP videoları (.mmpt5\'e, kendi video codec\'iyle; her video birkaç dakika sürer) kabul eder.</string>
+    <string name="conv_hint">Müziğinizi .mmpt2\'ye, videolarınızı .mmpt5\'e dönüştürün; bunlar Stone\'un kendi biçimleridir. Kaynak ve hedef klasörü seçin; orijinallere dokunulmaz.</string>
+    <string name="conv_formats">MP3, M4A, AAC, FLAC, OGG, Opus ve WAV (.mmpt2\'ye) ile MP4, MKV, WebM, MOV, M4V ve 3GP videoları (.mmpt5\'e, kendi video codec\'iyle; her video birkaç dakika sürer) kabul eder.</string>
     <string name="conv_source">Kaynak klasör</string>
     <string name="conv_destination">Hedef klasör</string>
     <string name="conv_no_folder">Seçilmedi</string>
@@ -595,4 +595,21 @@
     <string name="backup_save_failed_kept">Yedek kaydedilemedi; seçilen dosya içeriğini koruyor.</string>
     <string name="backup_save_failed_lost">Yedek kaydedilemedi ve seçilen dosyanın önceki içeriği geri getirilemedi.</string>
     <string name="backup_target_too_large">Bu dosya değiştirilemeyecek kadar büyük; başka birini seçin ya da yeni bir dosya oluşturun.</string>
+    <string name="play_error_open">“%1$s” açılamadı. %2$s</string>
+    <string name="play_error_codec">Bu telefonda %1$s için kod çözücü yok.</string>
+    <string name="play_error_damaged">Dosya bozuk ya da ses veya video değil.</string>
+    <string name="play_error_missing">Dosya artık yok ya da Stone\'un izni yok.</string>
+    <string name="play_error_output">Ses çıkışı açılamadı.</string>
+    <string name="conv_too_long">Dönüştürmek için çok uzun.</string>
+    <string name="conv_optional">Dönüştürmek isteğe bağlıdır: Stone dosyalarınızı oldukları gibi de çalar.</string>
+    <string name="lite_import">Stone Lite\'tan getir</string>
+    <string name="lite_import_hint">Stone Lite\'ta bir yedek kaydedin (Ayarlar › Yedekleme) ve o dosyayı burada seçin. Yalnızca eksik olanlar eklenir; Stone\'dan hiçbir şey silinmez.</string>
+    <string name="lite_import_nothing">Stone\'da bu yedekteki her şey zaten var.</string>
+    <string name="lite_import_confirm">Çalma listeleri: %1$d\nFavoriler: %2$d\nDinlemeler: %3$d\nGizli dosyalar: %4$d\nŞarkı sözleri: %5$d</string>
+    <string name="tags_undo">Son değişikliği geri al</string>
+    <string name="tags_undone">Değişiklik geri alındı</string>
+    <string name="tags_confirm_title">Dosya değiştirilsin mi?</string>
+    <string name="tags_confirm_message">Etiketler dosyanın içine yazılır; ses değişmez. Daha sonra geri alabilirsiniz.</string>
+    <string name="tags_needs_folder">Bu Android sürümünde yalnızca Ayarlar\'da seçilen klasördeki şarkılar düzenlenebilir.</string>
+    <string name="backup_save_failed_unknown">Kopya kaydedilemedi ve seçilen dosyanın içeriği önceden okunamadı: önceki içeriği kaybolmuş olabilir.</string>
 </resources>
