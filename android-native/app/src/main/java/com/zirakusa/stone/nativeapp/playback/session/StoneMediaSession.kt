@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.playback.session
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -125,9 +126,9 @@ class StoneMediaSession(private val service: Service, private val player: StoneP
 
     private fun notification(item: StoneMedia, playing: Boolean): Notification {
         notifications?.createNotificationChannel(NotificationChannel(CHANNEL,
-            service.getString(R.string.playback_channel), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) })
+            service.words.getString(R.string.playback_channel), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) })
         fun action(icon: Int, title: Int, name: String) = Notification.Action.Builder(
-            android.graphics.drawable.Icon.createWithResource(service, icon), service.getString(title), intent(name)).build()
+            android.graphics.drawable.Icon.createWithResource(service, icon), service.words.getString(title), intent(name)).build()
         return Notification.Builder(service, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_new_media)
             .setContentTitle(item.title.ifEmpty { item.uri.substringAfterLast('/') })

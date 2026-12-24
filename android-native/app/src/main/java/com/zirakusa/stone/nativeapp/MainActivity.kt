@@ -40,10 +40,7 @@ class MainActivity : ComponentActivity() {
         val language = runCatching {
             StoneSettingsStore(newBase).apply { adoptSystemLanguage() }.read().language
         }.getOrDefault("es")
-        val configuration = Configuration(newBase.resources.configuration)
-        // setLocale also sets the layout direction: Arabic, Hebrew, Persian, Urdu and Shahmukhi read right to left.
-        configuration.setLocale(StoneLanguages.locale(language))
-        super.attachBaseContext(newBase.createConfigurationContext(configuration))
+        super.attachBaseContext(StoneLanguages.context(newBase, language))
     }
 
     override fun onUserInteraction() {

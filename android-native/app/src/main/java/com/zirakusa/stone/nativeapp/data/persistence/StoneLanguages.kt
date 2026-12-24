@@ -55,6 +55,15 @@ object StoneLanguages {
     /** The Locale Stone's resources are looked up with. */
     fun locale(code: String): Locale = Locale.forLanguageTag(code)
 
+    /** [base] con el idioma elegido en Stone, que puede no ser el del teléfono; [code] nulo: el guardado. */
+    fun context(base: Context, code: String? = null): Context {
+        val language = code ?: runCatching { StoneSettingsStore(base).read().language }.getOrDefault("es")
+        val configuration = android.content.res.Configuration(base.resources.configuration)
+        // setLocale also sets the layout direction: Arabic, Hebrew, Persian, Urdu and Shahmukhi read right to left.
+        configuration.setLocale(locale(language))
+        return base.createConfigurationContext(configuration)
+    }
+
     /** Phone language when Stone has it, else Spanish; used until the user picks one. */
     fun deviceDefault(): String = runCatching {
         normalize(android.content.res.Resources.getSystem().configuration.locales[0])
@@ -80,3 +89,9 @@ object StoneLanguages {
         }
     }
 }
+
+/**
+ * Textos en el idioma elegido en Stone. La pantalla ya lo aplica sola; los avisos que nacen fuera de ella (reproductor,
+ * notificaciones, widgets, Convertidor) deben usar esto o saldrían en el idioma del teléfono.
+ */
+val Context.words: android.content.res.Resources get() = StoneLanguages.context(this).resources

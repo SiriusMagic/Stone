@@ -149,8 +149,13 @@ pub mod android {
             v
         };
 
-        // Sonido: el del original o, si no tiene (o este teléfono no lo lee), silencio del largo del vídeo.
-        let audio = decodifica_todo(&entrada, None).ok();
+        // Sonido: el del original o, si no tiene (o este teléfono no lo lee), silencio del largo del vídeo. Si lo tiene y
+        // falla a medias, no se convierte: una copia muda taparía al original en la biblioteca.
+        let audio = match decodifica_todo(&entrada, None) {
+            Ok(pcm) => Some(pcm),
+            Err(crate::ajeno::Fallo::SinCodec(_) | crate::ajeno::Fallo::NoReconocido) => None,
+            Err(e) => return Err(Fallo::Otro(e.codigo())),
+        };
         let sin_sonido = audio.is_none();
         let pcm = audio.unwrap_or_else(|| silencio(datos.duracion_ms.max(1)));
         if !avisa(0) {

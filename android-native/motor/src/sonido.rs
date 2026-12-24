@@ -273,6 +273,8 @@ pub struct Montaje<T: Salida> {
     frecuencia: u32,
     canales: usize,
     retardo: u64,
+    /// Parte del retardo (µs) que Android ya descontó en los tiempos del archivo: un M4A puede empezar en −23 ms.
+    descontado: i64,
     /// Muestras del final que se retienen hasta saber si son las últimas.
     cola: usize,
     /// Tras un salto: instante (µs, en el tiempo del archivo) desde el que vale el sonido.
@@ -292,6 +294,7 @@ impl<T: Salida> Montaje<T> {
             frecuencia,
             canales: canales as usize,
             retardo: cuerdo(retardo) as u64,
+            descontado: 0,
             cola: cuerdo(relleno) as usize * canales as usize,
             objetivo: None,
             saltar: cuerdo(retardo) as usize,
@@ -299,12 +302,21 @@ impl<T: Salida> Montaje<T> {
         }
     }
 
+    fn retardo_us(&self) -> i64 {
+        (self.retardo * 1_000_000 / self.frecuencia.max(1) as u64) as i64
+    }
+
+    /// Instante del archivo en que empieza su primer trozo: si es negativo, el retardo ya está descontado en los tiempos.
+    pub fn empieza_en(&mut self, pts_us: i64) {
+        self.descontado = pts_us.saturating_neg().clamp(0, self.retardo_us());
+    }
+
     /// Prepara un salto al instante `us` de la canción; devuelve el instante del archivo que hay que alcanzar.
     pub fn salta(&mut self, us: i64) -> i64 {
         self.norma.reinicia();
         self.espera.clear();
         self.saltar = 0;
-        let en_archivo = us.max(0) + (self.retardo * 1_000_000 / self.frecuencia.max(1) as u64) as i64;
+        let en_archivo = us.max(0) + self.retardo_us() - self.descontado;
         self.objetivo = Some(en_archivo);
         en_archivo
     }
@@ -539,6 +551,22 @@ mod tests {
         assert!(out.is_empty());
         m.trozo(590_000, &bytes(&(590..620).collect::<Vec<i16>>()), S16(1000, 1), &mut out);
         assert_eq!((out[0], out.len()), (600, 20));
+    }
+
+    #[test]
+    fn el_retardo_no_se_descuenta_dos_veces() {
+        // Android 11 entrega un M4A empezando en −100 y además declara 100 de retardo.
+        let mut m: Montaje<i16> = Montaje::new(1000, 1, 100, 0);
+        m.empieza_en(-100_000);
+        let mut out = Vec::new();
+        m.trozo(-100_000, &bytes(&(0..300).collect::<Vec<i16>>()), S16(1000, 1), &mut out);
+        assert_eq!((out[0], out.len()), (100, 200));
+        assert_eq!(m.salta(500_000), 500_000);
+        // Sin descontar (otros Android, MP3) sigue igual; un inicio absurdo no se cree.
+        m.empieza_en(0);
+        assert_eq!(m.salta(500_000), 600_000);
+        m.empieza_en(i64::MIN);
+        assert_eq!(m.salta(500_000), 500_000);
     }
 
     #[test]

@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.data.library.notifications
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.Manifest
 import android.app.Activity
 import android.app.NotificationChannel
@@ -83,7 +84,7 @@ object NewMusicOffer {
     private fun post(context: Context, offer: List<String>, token: String) {
         val manager = context.getSystemService(NotificationManager::class.java) ?: return
         manager.createNotificationChannel(NotificationChannel(CHANNEL,
-            context.getString(R.string.new_music_channel), NotificationManager.IMPORTANCE_DEFAULT))
+            context.words.getString(R.string.new_music_channel), NotificationManager.IMPORTANCE_DEFAULT))
         val convert = PendingIntent.getActivity(context, ID, Intent(context, MainActivity::class.java)
             .setAction(ACTION).putExtra(EXTRA_TOKEN, token)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP),
@@ -91,10 +92,10 @@ object NewMusicOffer {
         val names = offer.take(5).joinToString("\n") { NewMusicRules.label(it) } + if (offer.size > 5) "\n…" else ""
         val notification = NotificationCompat.Builder(context, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_new_media)
-            .setContentTitle(context.resources.getQuantityString(R.plurals.new_music_title, offer.size, offer.size))
-            .setContentText(context.getString(R.string.new_music_text))
-            .setStyle(NotificationCompat.BigTextStyle().bigText(context.getString(R.string.new_music_text) + "\n" + names))
-            .addAction(0, context.getString(R.string.new_music_convert), convert)
+            .setContentTitle(context.words.getQuantityString(R.plurals.new_music_title, offer.size, offer.size))
+            .setContentText(context.words.getString(R.string.new_music_text))
+            .setStyle(NotificationCompat.BigTextStyle().bigText(context.words.getString(R.string.new_music_text) + "\n" + names))
+            .addAction(0, context.words.getString(R.string.new_music_convert), convert)
             .setContentIntent(PendingIntent.getActivity(context, 0, Intent(context, MainActivity::class.java)
                 .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE))
             .setAutoCancel(true).build()

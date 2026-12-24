@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.data.library.user
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.content.ClipData
 import android.content.ContentValues
 import android.content.Context
@@ -97,7 +98,7 @@ object SongActions {
             val outFd = ParcelFileDescriptor.open(output, ParcelFileDescriptor.MODE_WRITE_ONLY or
                 ParcelFileDescriptor.MODE_TRUNCATE).detachFd()
             val result = JSONObject(MotorNative.mmpt2Ringtone(inFd, outFd, startMs.coerceAtLeast(0).toLong(), 30_000))
-            check(result.optBoolean("ok")) { MotorErrors.text(context.resources, result.optString("error", "No se pudo crear el tono")) }
+            check(result.optBoolean("ok")) { MotorErrors.text(context.words, result.optString("error", "No se pudo crear el tono")) }
             return output
         } catch (error: Exception) { output.delete(); throw error }
     }

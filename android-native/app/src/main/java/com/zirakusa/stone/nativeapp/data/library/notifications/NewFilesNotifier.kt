@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.data.library.notifications
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.Manifest
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -55,11 +56,11 @@ object NewFilesNotifier {
         if (!canPost(context)) return
         val manager = context.getSystemService(NotificationManager::class.java) ?: return
         manager.createNotificationChannel(NotificationChannel(REMINDER_CHANNEL,
-            context.getString(R.string.music_reminders), NotificationManager.IMPORTANCE_DEFAULT))
+            context.words.getString(R.string.music_reminders), NotificationManager.IMPORTANCE_DEFAULT))
         val notification = NotificationCompat.Builder(context, REMINDER_CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_new_media)
-            .setContentTitle(context.getString(R.string.reminder_title))
-            .setContentText(context.getString(R.string.reminder_text))
+            .setContentTitle(context.words.getString(R.string.reminder_title))
+            .setContentText(context.words.getString(R.string.reminder_text))
             .setContentIntent(openApp(context)).setAutoCancel(true).build()
         if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS)
             != PackageManager.PERMISSION_GRANTED) return
@@ -74,14 +75,14 @@ object NewFilesNotifier {
         if (added.isEmpty() || !canPost(context)) return
         val manager = context.getSystemService(NotificationManager::class.java) ?: return
         manager.createNotificationChannel(NotificationChannel(CHANNEL,
-            context.getString(R.string.notify_new_files), NotificationManager.IMPORTANCE_DEFAULT))
+            context.words.getString(R.string.notify_new_files), NotificationManager.IMPORTANCE_DEFAULT))
         val videos = added.count { it.third }
-        val title = context.resources.getQuantityString(R.plurals.new_files_title, added.size, added.size)
+        val title = context.words.getQuantityString(R.plurals.new_files_title, added.size, added.size)
         val names = added.take(5).joinToString("\n") { (name, artist, _) -> listOf(name, artist).filter { it.isNotBlank() }.joinToString(" · ") }
         val notification = NotificationCompat.Builder(context, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_new_media)
             .setContentTitle(title)
-            .setContentText(context.getString(R.string.new_files_split, added.size - videos, videos))
+            .setContentText(context.words.getString(R.string.new_files_split, added.size - videos, videos))
             .setStyle(NotificationCompat.BigTextStyle().bigText(names + if (added.size > 5) "\n…" else ""))
             .setContentIntent(openApp(context)).setAutoCancel(true).build()
         if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS)

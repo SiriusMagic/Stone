@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.playback
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
@@ -86,8 +87,8 @@ open class StoneWidgetProvider : AppWidgetProvider() {
                     setInt(R.id.widget_bg, "setColorFilter", WidgetLook.card(tone))
                     setInt(R.id.widget_bg, "setImageAlpha", WidgetLook.CARD_ALPHA)
                     setImageViewResource(R.id.widget_mascot, mascot.drawable)
-                    setTextViewText(R.id.widget_title, current?.title?.takeIf { it.isNotEmpty() } ?: app.getString(R.string.app_name))
-                    setTextViewText(R.id.widget_artist, if (current == null) app.getString(R.string.widget_idle)
+                    setTextViewText(R.id.widget_title, current?.title?.takeIf { it.isNotEmpty() } ?: app.words.getString(R.string.app_name))
+                    setTextViewText(R.id.widget_artist, if (current == null) app.words.getString(R.string.widget_idle)
                         else current.artist)
                     if (cover != null) setImageViewBitmap(R.id.widget_cover, cover)
                     else setImageViewResource(R.id.widget_cover, R.drawable.ic_stat_new_media)
@@ -96,7 +97,7 @@ open class StoneWidgetProvider : AppWidgetProvider() {
                     setInt(R.id.widget_play, "setColorFilter", WidgetLook.OnAccent)
                     val playing = !idle && player.isPlaying == true
                     setImageViewResource(R.id.widget_play, if (playing) R.drawable.ic_widget_pause else R.drawable.ic_widget_play)
-                    setContentDescription(R.id.widget_play, app.getString(if (playing) R.string.pause else R.string.play))
+                    setContentDescription(R.id.widget_play, app.words.getString(if (playing) R.string.pause else R.string.play))
                     // Idle: one play button that opens Stone; nothing that would do nothing.
                     val controls = if (idle) android.view.View.GONE else android.view.View.VISIBLE
                     setViewVisibility(R.id.widget_prev, controls)

@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.playback
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.app.SearchManager
 import android.content.Context
 import android.content.Intent
@@ -33,7 +34,7 @@ object ShuffleShortcut {
         runCatching {
             val manager = context.getSystemService(ShortcutManager::class.java) ?: return
             val shortcut = ShortcutInfo.Builder(context, ID)
-                .setShortLabel(context.getString(R.string.shortcut_shuffle_all))
+                .setShortLabel(context.words.getString(R.string.shortcut_shuffle_all))
                 .setIcon(Icon.createWithResource(context, R.drawable.ic_shortcut_shuffle))
                 .setIntent(intent(context)).build()
             manager.dynamicShortcuts = listOf(shortcut)

@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.data.library.convert
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.app.ActivityManager
 import android.content.Context
 import android.net.Uri
@@ -124,8 +125,8 @@ object Mmpt2Converter {
         val dstRoot = SafDir.root(ctx.contentResolver, destination)
         val writable = runCatching { DocumentFile.fromTreeUri(ctx, destination)?.canWrite() == true }.getOrDefault(false)
         val message = when {
-            !MotorNative.available -> ctx.getString(R.string.conv_no_engine)
-            srcRoot == null || dstRoot == null || !writable -> ctx.getString(R.string.conv_no_access)
+            !MotorNative.available -> ctx.words.getString(R.string.conv_no_engine)
+            srcRoot == null || dstRoot == null || !writable -> ctx.words.getString(R.string.conv_no_access)
             else -> convertTree(Pass(ctx), srcRoot, dstRoot, only)
         }
         _state.update { it.copy(running = false, current = "", message = message) }
@@ -146,7 +147,7 @@ object Mmpt2Converter {
                 tasks += Task(folder.dir.uri(byName.getValue(job.source)), dst, job)
         }
         _state.update { it.copy(total = tasks.size) }
-        if (tasks.isEmpty()) return pass.ctx.getString(R.string.conv_empty)
+        if (tasks.isEmpty()) return pass.ctx.words.getString(R.string.conv_empty)
 
         val queue = ConcurrentLinkedQueue(tasks)
         val workers = ConvertPace.workers(slow, Runtime.getRuntime().availableProcessors(), freeMemoryMb(pass.ctx), lowRam(pass.ctx))
@@ -163,9 +164,9 @@ object Mmpt2Converter {
             }
         }.forEach { it.join() }
 
-        val base = pass.ctx.getString(
+        val base = pass.ctx.words.getString(
             if (stopRequested) R.string.conv_stopped else R.string.conv_done, pass.converted, pass.skipped, pass.failed)
-        val done = if (pass.completed > 0) "$base " + pass.ctx.resources.getQuantityString(
+        val done = if (pass.completed > 0) "$base " + pass.ctx.words.getQuantityString(
             R.plurals.conv_completed, pass.completed, pass.completed) else base
         return if (pass.failed > 0 && pass.lastError.isNotEmpty()) "$done ${pass.lastError}" else done
     }
@@ -191,7 +192,7 @@ object Mmpt2Converter {
                         result == null -> pass.converted++
                         result == ALREADY -> pass.skipped++
                         result == CANCELLED -> Unit
-                        else -> { pass.failed++; pass.lastError = "${job.source}: ${MotorErrors.text(pass.ctx.resources, result)}" }
+                        else -> { pass.failed++; pass.lastError = "${job.source}: ${MotorErrors.text(pass.ctx.words, result)}" }
                     }
                 }
             }

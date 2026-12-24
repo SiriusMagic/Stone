@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.playback.motor
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
@@ -42,8 +43,9 @@ class MotorPlayer(context: Context) : StonePlayer {
     private data class Seen(val playing: Boolean, val item: Item?, val state: Int, val size: VideoSize,
         val count: Int, val repeat: Int, val error: String?, val duration: Long)
 
-    /** Textos de los avisos: se guarda esto y no el contexto, porque [MotorEffects] tiene al reproductor en un campo estático. */
-    private val resources = context.resources
+    /** El de la app y no el del servicio, porque [MotorEffects] tiene al reproductor en un campo estático. */
+    private val app = context.applicationContext
+    private val resources get() = app.words
     private val library = MotorLibrary(context)
     private val worker = Executors.newSingleThreadScheduledExecutor { Thread(it, "stone-motor-player") }
     private val main = Handler(Looper.getMainLooper())
@@ -362,7 +364,8 @@ class MotorPlayer(context: Context) : StonePlayer {
                 val message = resources.getString(R.string.play_error_open, title, MotorErrors.text(resources, problem)).trimEnd(' ', ':')
                 // Sonando: una canción que no se puede abrir (borrada, dañada, sin decodificador en este teléfono) se
                 // dice y se salta; la música no se para.
-                val next = nextIndex()?.takeIf { play && it != index && skipped < items.size }
+                // Se mira ahora: al tocar una canción, la orden de reproducir llega cuando esta ya se estaba abriendo.
+                val next = nextIndex()?.takeIf { wantPlay && it != index && skipped < items.size }
                 if (next == null) { skipped = 0; fail(message); return@post }
                 listeners.forEach { it.onSkipped(message) }
                 skipped++; index = next

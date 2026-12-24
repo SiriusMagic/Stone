@@ -15,9 +15,13 @@ use crate::sonido::{Formato, Montaje, Muestra, Silencio};
 
 pub const FIN: u32 = 4; // AMEDIACODEC_BUFFER_FLAG_END_OF_STREAM
 /// Se entra un poco antes del punto pedido: MP3, AAC y Opus necesitan los paquetes anteriores para sonar bien.
-const ARRANQUE_US: i64 = 120_000;
-/// Sin noticias del decodificador durante este tiempo: se da por roto.
+/// Un MP3 de poco caudal guarda sonido hasta nueve cuadros antes (235 ms).
+const ARRANQUE_US: i64 = 250_000;
+/// Sin noticias del decodificador durante este tiempo: se da por roto. Al abrir y al convertir se espera más: un teléfono
+/// ocupado tarda, y rendirse antes dejaría un vídeo mudo o una copia cortada.
 const ATASCO: Duration = Duration::from_secs(4);
+const ATASCO_ABRIR: Duration = Duration::from_secs(15);
+const ATASCO_CONVERTIR: Duration = Duration::from_secs(60);
 /// Tope de muestras de una conversión (unos 45 minutos de estéreo a 44,1 kHz): todo pasa por la memoria.
 const MAX_MUESTRAS: usize = 240_000_000;
 
@@ -60,6 +64,12 @@ struct Decodificador {
     entrada_fin: bool,
     fin: bool,
     reintentos: u8,
+    atasco: Duration,
+    /// Se rindió antes del final: lo entregado está incompleto.
+    roto: bool,
+    /// Lo que se suma a los tiempos que van al decodificador, que no admite negativos (un M4A puede empezar en −23 ms).
+    /// El primer paquete debe seguir en cero: ahí el decodificador de Opus descarta el arranque, no 80 ms de música.
+    adelanto: i64,
     /// Tamaño del búfer para PCM sin decodificar.
     crudo: usize,
 }
@@ -116,7 +126,8 @@ impl Decodificador {
                 continue;
             }
             let tope = pista.i32("max-input-size").and_then(|n| usize::try_from(n).ok()).unwrap_or(0).clamp(1 << 16, 1 << 22);
-            let d = Decodificador { lector, codec, pista, mime, formato, entrada_fin: false, fin: false, reintentos: 3, crudo: tope };
+            let d = Decodificador { lector, codec, pista, mime, formato, entrada_fin: false, fin: false, reintentos: 3,
+                atasco: ATASCO_ABRIR, roto: false, adelanto: 0, crudo: tope };
             return Ok((d, retardo, relleno, duracion));
         }
         Err(fallo)
@@ -139,7 +150,7 @@ impl Decodificador {
             }
         }
         let inicio = Instant::now();
-        while inicio.elapsed() < ATASCO {
+        while inicio.elapsed() < self.atasco {
             match self.paso() {
                 Ok(Some(t)) => return Some(t),
                 Ok(None) if self.fin => return None,
@@ -159,6 +170,7 @@ impl Decodificador {
             }
         }
         self.fin = true;
+        self.roto = true;
         None
     }
 
@@ -167,7 +179,10 @@ impl Decodificador {
         while !self.entrada_fin {
             let Ok(DequeuedInputBufferResult::Buffer(mut entrada)) = codec.dequeue_input_buffer(Duration::ZERO) else { break };
             match self.lector.paquete(entrada.buffer_mut()) {
-                Some((n, pts)) => codec.queue_input_buffer(entrada, 0, n, pts.max(0) as u64, 0).map_err(|_| ())?,
+                Some((n, pts)) => {
+                    self.adelanto = self.adelanto.max(pts.saturating_neg());
+                    codec.queue_input_buffer(entrada, 0, n, (pts + self.adelanto) as u64, 0).map_err(|_| ())?
+                }
                 None => {
                     self.entrada_fin = true;
                     codec.queue_input_buffer(entrada, 0, 0, 0, FIN).map_err(|_| ())?;
@@ -185,7 +200,7 @@ impl Decodificador {
                 };
                 let _ = codec.release_output_buffer(b, false);
                 self.fin = info.flags() & FIN != 0;
-                let t = Trozo { pts: info.presentation_time_us(), datos, formato: self.formato };
+                let t = Trozo { pts: info.presentation_time_us() - self.adelanto, datos, formato: self.formato };
                 Ok((!t.datos.is_empty()).then_some(t))
             }
             DequeuedOutputBufferInfoResult::OutputFormatChanged => {
@@ -195,6 +210,11 @@ impl Decodificador {
             }
             _ => Ok(None),
         }
+    }
+
+    /// Por qué no salió ni un trozo: se rindió, o la pista está vacía.
+    fn sin_nada(&self) -> Fallo {
+        if self.roto { Fallo::Danado } else { Fallo::NoReconocido }
     }
 
     fn salta(&mut self, us: i64) {
@@ -241,12 +261,15 @@ pub fn suena(t: &Tramo) -> bool {
 
 fn abre_sonido(t: &Tramo) -> Result<Ajeno, Fallo> {
     let (mut dec, retardo, relleno, duracion) = Decodificador::abre(t, false)?;
-    let primero = dec.siguiente().ok_or(Fallo::Danado)?;
+    let Some(primero) = dec.siguiente() else { return Err(dec.sin_nada()) };
+    dec.atasco = ATASCO;
     let formato = (primero.formato.frecuencia, primero.formato.canales.min(2) as u8);
     let sobra = (retardo + relleno) as u64 * 1000 / formato.0.max(1) as u64;
+    let mut montaje = Montaje::new(formato.0, formato.1, retardo, relleno);
+    montaje.empieza_en(primero.pts);
     Ok(Ajeno {
         dec,
-        montaje: Montaje::new(formato.0, formato.1, retardo, relleno),
+        montaje,
         formato,
         duracion: duracion.saturating_sub(sobra),
         listo: Some(primero),
@@ -295,7 +318,8 @@ impl Ajeno {
 /// lo demás se pide en coma flotante y se guarda a 24 (o a 16 si este Android no da más).
 pub fn decodifica_todo(t: &Tramo, bits: Option<u8>) -> Result<gosbi::Pcm, Fallo> {
     let (mut dec, retardo, relleno, _) = Decodificador::abre(t, bits.is_none_or(|b| b > 16))?;
-    let primero = dec.siguiente().ok_or(Fallo::Danado)?;
+    dec.atasco = ATASCO_CONVERTIR;
+    let Some(primero) = dec.siguiente() else { return Err(dec.sin_nada()) };
     let profundo = primero.formato.muestra != Muestra::I16 && primero.formato.muestra != Muestra::U8;
     let (frecuencia, canales) = (primero.formato.frecuencia, primero.formato.canales.min(2) as u8);
     let mut montaje: Montaje<i32> = Montaje::new(frecuencia, canales, retardo, relleno);
@@ -308,9 +332,12 @@ pub fn decodifica_todo(t: &Tramo, bits: Option<u8>) -> Result<gosbi::Pcm, Fallo>
         }
         trozo = dec.siguiente();
     }
+    if dec.roto {
+        return Err(Fallo::Danado); // mejor ninguna copia que una cortada que parece buena
+    }
     montaje.fin(&mut samples);
     if samples.is_empty() {
-        return Err(Fallo::Danado);
+        return Err(Fallo::NoReconocido);
     }
     if !profundo {
         samples.iter_mut().for_each(|s| *s >>= 8);

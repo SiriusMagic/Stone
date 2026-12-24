@@ -1,5 +1,6 @@
 package com.zirakusa.stone.nativeapp.feature.player.lyrics
 
+import com.zirakusa.stone.nativeapp.data.persistence.words
 import android.widget.Toast
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -36,9 +37,9 @@ import com.zirakusa.stone.nativeapp.feature.player.tags.rememberMediaWriteGate
                     val error = withContext(Dispatchers.IO) {
                         runCatching { MetadataEdits(app).saveLyricsFromScreen(song, lyrics, previous) }.exceptionOrNull()
                     }
-                    val message = if (error == null) app.getString(R.string.lyrics_file_saved)
-                        else app.getString(R.string.lyrics_file_failed,
-                        com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo.describe(app.resources, error))
+                    val message = if (error == null) app.words.getString(R.string.lyrics_file_saved)
+                        else app.words.getString(R.string.lyrics_file_failed,
+                        com.zirakusa.stone.nativeapp.data.library.tags.MediaFileIo.describe(app.words, error))
                     Toast.makeText(app, message, Toast.LENGTH_LONG).show()
                 }
             }

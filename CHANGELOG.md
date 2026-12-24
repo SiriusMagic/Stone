@@ -29,8 +29,8 @@ Stone y Stone Lite se unen: una sola app para toda tu música y tus videos.
 - **Al actualizar** se conservan biblioteca, listas, favoritas, contadores, ajustes y carpetas. La primera vez que abras
   Stone revisa tus carpetas para sumar los formatos nuevos.
 - Misma firma que 1.9.1: actualiza sin desinstalar. Stone Lite es otra app y no se desinstala sola.
-- **Límites:** qué formatos suenan depende del teléfono; el Convertidor acepta piezas de hasta unos 45 minutos; el motor trabaja a 16 bits; en un MP3 de caudal variable el salto a
-  un punto puede no ser exacto; en Android 8 a 10, editar un archivo que Stone encontró sin elegir su carpeta pide elegirla.
+- **Límites:** qué formatos suenan depende del teléfono; el Convertidor acepta piezas de hasta unos 45 minutos; el motor trabaja a 16 bits; en un MP3 el salto a
+  un punto puede caer unas centésimas de segundo después; en Android 8 a 10, editar un archivo que Stone encontró sin elegir su carpeta pide elegirla.
 - **No probado en un teléfono real:** nada de lo que hace Android en esta versión: decodificar cada formato, video con
   sonido sincronizado, pasar de un video a otro, el retardo inicial y los cortes entre canciones, el Convertidor con el
   lector nuevo, los permisos para editar y el selector de «Traer de Stone Lite». Solo hay pruebas del motor en el ordenador,
