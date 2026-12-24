@@ -46,6 +46,26 @@ class PlaySelectionTest {
         assertEquals(listOf(songs[2].id), seen)
     }
 
+    /** «Abrir con Stone» o una orden de Arka con Stone cerrada: la pantalla llega antes que el reproductor. */
+    @Test fun aRequestMadeBeforeThePlayerIsReadyWinsOverTheSavedQueue() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        val old = Song("content://fixture/old.mp3", "Old", "", "", "", 1, 1, 1)
+        com.zirakusa.stone.nativeapp.data.persistence.PlaybackDataStore(app).saveQueue(
+            com.zirakusa.stone.nativeapp.data.persistence.SavedPlayback(listOf(
+                com.zirakusa.stone.nativeapp.data.persistence.SavedQueueItem(old.id, old.uri, "Old", "", "", "", 0)), 0, 0, false, 0))
+        val controller = Robolectric.buildService(StonePlaybackService::class.java).create(); service = controller
+        val component = ComponentName(app, StonePlaybackService::class.java)
+        shadowOf(app).setComponentNameAndServiceForBindService(component,
+            controller.get().onBind(Intent().setComponent(component)))
+        val opened = Song("content://media/external/video/media/24", "v", "", "", "", 0, 0, 0, isVideo = true)
+        shadowOf(Looper.getMainLooper()).pause()
+        val playback = PlaybackViewModel(app)
+        assertNull("el reproductor aún no está", playback.player())
+        playback.play(opened, listOf(opened))
+        repeat(50) { shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(20)) }
+        assertEquals(opened.id, playback.player()?.currentMediaItem?.mediaId)
+    }
+
     @Test fun guardShowsTheTappedSongUntilThePlayerIsReadyWithIt() {
         var now = 0L
         val guard = com.zirakusa.stone.nativeapp.playback.control.RequestedItemGuard(3_000L) { now }

@@ -176,6 +176,8 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     }
 
     /** The service lives in the same process: binding hands over its player directly (no Media3 controller). */
+    /** «Abrir con Stone» o una orden de Arka con Stone cerrada: llega antes que el reproductor y espera aquí. */
+    private var waiting: Pair<Song, List<Song>>? = null
     private val connection = object : ServiceConnection {
         override fun onServiceConnected(name: ComponentName?, binder: IBinder?) {
             val service = (binder as? StonePlaybackService.LocalBinder)?.service
@@ -187,7 +189,10 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             applyAudioMixing(player, playWithOthers)
             service.applyAudioMode(audioMode)
             service.applyHardwareAcceleration(hardwareAcceleration)
-            if (player.mediaItemCount == 0) restoreQueue(player)
+            // Lo que se pidió mientras el reproductor arrancaba manda sobre la cola guardada.
+            val asked = waiting; waiting = null
+            if (asked != null) play(asked.first, asked.second)
+            else if (player.mediaItemCount == 0) restoreQueue(player)
             configureEqualizer(equalizerEnabled)
             AudioDiagnostics.log(getApplication(), "Player.connected", before,
                 diagnosticState(player), includeSystemEffects = true)
@@ -248,6 +253,7 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
     fun play(song: Song, songs: List<Song>) {
         val index = songs.indexOfFirst { it.id == song.id }
         if (index < 0) return
+        if (controller == null) { waiting = song to songs; return }
         prepareSystemArtworkSources(songs)
         originalQueueIds = songs.map { it.id }
         manualShuffle = false

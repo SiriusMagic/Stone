@@ -21,7 +21,11 @@ Stone y Stone Lite se unen: una sola app para toda tu música y tus videos.
   Copia de seguridad › «Traer de Stone Lite». Te enseña cuánto sumaría y solo añade: listas, favoritas, reproducciones,
   archivos ocultos y letras. Los ajustes y el ecualizador de Stone no cambian. Las canciones que Stone Lite leía de una
   carpeta elegida solo se reconocen si eliges esa misma carpeta en Stone.
-- **«Abrir con Stone»** acepta cualquiera de esos formatos y solo reproduce.
+- **«Abrir con Stone»** acepta cualquiera de esos formatos y solo reproduce. Con Stone cerrada también: antes, la orden se perdía y
+  aparecía en pausa lo último que sonaba (igual con lo que pide Arka).
+- **Los avisos salen en el idioma elegido en Stone** (reproductor, notificaciones, widgets, Convertidor y guardado de
+  etiquetas); antes salían en el del teléfono.
+- **Convertidor:** si el sonido del original falla a medias, no se guarda una copia muda o cortada: se dice.
 - **Cola larga:** corregido un fallo que podía hacer que una cola larga dejara de encadenar canciones sin corte.
 - **Copia de seguridad:** si no se pudo leer lo que tenía el archivo elegido y la escritura falla, el aviso lo dice.
 - **Arka:** `library_formats` (qué formatos hay y cuántas de cada uno) y `backup_import_lite` (abre «Traer de Stone Lite»;
@@ -31,10 +35,12 @@ Stone y Stone Lite se unen: una sola app para toda tu música y tus videos.
 - Misma firma que 1.9.1: actualiza sin desinstalar. Stone Lite es otra app y no se desinstala sola.
 - **Límites:** qué formatos suenan depende del teléfono; el Convertidor acepta piezas de hasta unos 45 minutos; el motor trabaja a 16 bits; en un MP3 el salto a
   un punto puede caer unas centésimas de segundo después; en Android 8 a 10, editar un archivo que Stone encontró sin elegir su carpeta pide elegirla.
-- **No probado en un teléfono real:** nada de lo que hace Android en esta versión: decodificar cada formato, video con
-  sonido sincronizado, pasar de un video a otro, el retardo inicial y los cortes entre canciones, el Convertidor con el
-  lector nuevo, los permisos para editar y el selector de «Traer de Stone Lite». Solo hay pruebas del motor en el ordenador,
-  pruebas unitarias y Robolectric, y lint.
+- **Probado en un Android 11 emulado** (sin pantalla visible): MP3, M4A, AAC, FLAC, OGG, Opus, WAV y el sonido de MP4, MKV y
+  WebM se decodifican enteros y casi todos desde la primera muestra (AAC suelto y MKV, 23 milésimas después); los saltos;
+  la conversión de canciones y videos y su vuelta; pasar de una canción a otra; saltar un archivo dañado, y «Abrir con
+  Stone» con la app cerrada.
+- **No probado en un teléfono real:** cómo se oye y se ve de verdad (salida de sonido, imagen, sincronía, cortes entre
+  canciones), los permisos para editar y el selector de «Traer de Stone Lite».
 
 # Stone Kotlin 1.9.1
 

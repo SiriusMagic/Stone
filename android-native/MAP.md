@@ -4,7 +4,7 @@ Generado por `tools/update_map.py`. Lee este mapa, abre solo el archivo que nece
 si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/
-- `MainActivity.kt` (138) Volume keys drive Stone's own overlay;
+- `MainActivity.kt` (135) Volume keys drive Stone's own overlay;
 
 ## app/automation/actions
 - `AutomationHost.kt` (94) What the running app offers to automation.
@@ -51,7 +51,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/data/library/convert
 - `ConvertService.kt` (130) Mantiene viva una pasada de [Mmpt2Converter] aunque la persona salga de Stone o apague la pantalla:
-- `Mmpt2Converter.kt` (337) Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino, espejando las subcarpetas.
+- `Mmpt2Converter.kt` (338) Convierte la música de una carpeta de origen (SAF) a `.mmpt2`, y los videos a `.mmpt5`, en una carpeta de destino, espejando las subcarpetas.
 - `Mmpt2Naming.kt` (62) Reglas puras del convertidor (sin Android):
 - `Mmpt2Songs.kt` (183) Canciones `.mmpt2` de la carpeta de destino de Ajustes › Convertidor.
 - `MotorLibrary.kt` (28) Dada una canción o un video (su `content://`), abre el archivo para el motor.
@@ -68,8 +68,8 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricsTextCleaner.kt` (27) Cleans lyrics copied from a web page:
 
 ## app/data/library/notifications
-- `NewFilesNotifier.kt` (96) "Notificación de nuevos archivos":
-- `NewMusicOffer.kt` (106) «Música nueva»:
+- `NewFilesNotifier.kt` (97) "Notificación de nuevos archivos":
+- `NewMusicOffer.kt` (107) «Música nueva»:
 - `NotificationScheduler.kt` (51) Ajustes › Notificaciones:
 
 ## app/data/library/scan
@@ -98,7 +98,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LibraryUserStore.kt` (78) Manual order (drag in the list):
 - `PlaylistCoverStore.kt` (72) Copies selected playlist artwork into app-private storage so it remains available later.
 - `RenameTemplate.kt` (50) Values a rename template can use for one item.
-- `SongActions.kt` (116) Shares several songs or videos in one chooser.
+- `SongActions.kt` (117) Shares several songs or videos in one chooser.
 - `SongDispositionStore.kt` (32) Ids whose file was removed from the device;
 - `SongFileDeleter.kt` (30) Removes the physical media file.
 - `TwinInheritance.kt` (49) Cuando la biblioteca deja de enseñar un original porque ya está su conversión (`ConvertedTwins`), la conversión hereda una sola vez lo que la persona
@@ -114,7 +114,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SafeDocumentWrite.kt` (65) Writes a finished copy into a document the person chose, which may already hold something (an older copy):
 - `StoneBackup.kt` (122) Local copy of the person's data (Ajustes › Copia de seguridad):
 - `StoneDatabase.kt` (99) Versioned source of truth for user-created Stone data.
-- `StoneLanguages.kt` (83) Languages with a complete translation in res/values-xx (Spanish, res/values, is the default), named in their own language and in the order of Android'
+- `StoneLanguages.kt` (98) Languages with a complete translation in res/values-xx (Spanish, res/values, is the default), named in their own language and in the order of Android'
 - `StoneSettings.kt` (151) Last custom duration chosen in the sleep timer (minutes).
 
 ## app/feature/library
@@ -188,7 +188,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LyricPhrase.kt` (45) One phrase on a single line, left aligned (or centred, in the player's glass pill).
 - `LyricsAutoSearch.kt` (77) "Buscar automáticamente":
 - `LyricsClock.kt` (94) The song's lyrics:
-- `LyricsFileSync.kt` (48) Copies saved lyrics into the song file itself (.mmpt2, MP3 USLT, FLAC and OGG LYRICS, M4A ©lyr), so they travel with the file when it is shared or ope
+- `LyricsFileSync.kt` (49) Copies saved lyrics into the song file itself (.mmpt2, MP3 USLT, FLAC and OGG LYRICS, M4A ©lyr), so they travel with the file when it is shared or ope
 - `LyricsSearchBrowser.kt` (128) Search engines offered as chips;
 - `LyricsSheet.kt` (260)
 - `LyricsWebExtractor.kt` (60) Finds the lyrics on the page open in the lyrics browser.
@@ -262,9 +262,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
-- `ShuffleShortcut.kt` (43) «Mezclar todo» in the launcher's long-press menu on Stone's icon:
+- `ShuffleShortcut.kt` (44) «Mezclar todo» in the launcher's long-press menu on Stone's icon:
 - `StonePlaybackService.kt` (443) Sole owner of playback:
-- `StoneWidgetProvider.kt` (135) Home-screen player (4×2):
+- `StoneWidgetProvider.kt` (136) Home-screen player (4×2):
 - `StoneWidgetStripProvider.kt` (5) Home-screen player as a 4×1 strip (cover, title, previous / play / next / favourite);
 - `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
 
@@ -276,7 +276,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (675) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (681) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -291,12 +291,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/playback/motor
 - `MotorEffects.kt` (41) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
-- `MotorPlayer.kt` (493) El único reproductor de Stone:
+- `MotorPlayer.kt` (496) El único reproductor de Stone:
 - `MotorVideo.kt` (27) Lo que [MotorPlayer] necesita para el video:
 - `PollPolicy.kt` (33) Cada cuántos milisegundos la app pregunta al motor su estado.
 
 ## app/playback/session
-- `StoneMediaSession.kt` (162) La cara de Stone hacia el sistema, sin Media3:
+- `StoneMediaSession.kt` (163) La cara de Stone hacia el sistema, sin Media3:
 
 ## app/ui
 - `AutomationBridge.kt` (184) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
