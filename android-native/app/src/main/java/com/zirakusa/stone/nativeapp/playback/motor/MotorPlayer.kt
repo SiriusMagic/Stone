@@ -43,9 +43,9 @@ class MotorPlayer(context: Context) : StonePlayer {
     private data class Seen(val playing: Boolean, val item: Item?, val state: Int, val size: VideoSize,
         val count: Int, val repeat: Int, val error: String?, val duration: Long)
 
-    /** El de la app y no el del servicio, porque [MotorEffects] tiene al reproductor en un campo estático. */
-    private val app = context.applicationContext
-    private val resources get() = app.words
+    /** Textos de los avisos, en el idioma elegido ahora. Usa la app y no el servicio: [MotorEffects] tiene al reproductor en un campo estático. */
+    private val currentWords: () -> android.content.res.Resources = context.applicationContext.let { app -> { app.words } }
+    private val resources get() = currentWords()
     private val library = MotorLibrary(context)
     private val worker = Executors.newSingleThreadScheduledExecutor { Thread(it, "stone-motor-player") }
     private val main = Handler(Looper.getMainLooper())
