@@ -1,32 +1,36 @@
 # Motor Rust: Stone sin Media3
 
-## Estado actual (1.8.18): solo formatos propios
+## Estado actual (2.0.0): formatos propios con código propio, lo demás con Android
 
-- **Stone reproduce solo `.mmpt2` (audio) y `.mmpt5` (video)**, con su propio motor (`android-native/motor`). No abre
-  ni reproduce MP3, M4A, FLAC, MP4… y no usa decodificadores del teléfono para reproducir.
-- **Dependencias:** `mmpt-core` (contenedor MMPT v2, códec de audio GSBI, códec de video propio GSBV, sin dependencias)
-  y `convertidor` (el único que lee formatos ajenos), ambos de
-  [motor-de-audio](https://github.com/SiriusMagic/motor-de-audio) en el commit `a85ab92` (desde la 1.8.21: codificador GSBI en paralelo). Ya no se usa `motor-audio`
-  (`e48a50a`) ni `.mpt4`.
-- **Módulos:** `mmpt2.rs` (audio por partes desde disco; también lee el sonido de un `.mmpt5`), `mmpt5.rs` (video GSBV
-  por partes, a RGBA; fotograma de vista previa), `video.rs` (Android: un hilo pinta cada cuadro en la superficie
-  cuando el sonido llega a su instante, `Engine::clock_us`), `ficha.rs` (editar título, artista, álbum, género,
-  portada y letra de un `.mmpt2` sin tocar el audio), `convertir.rs` (trabajo sucio: MP4 → `.mmpt5`; tono WAV),
-  `player.rs`, `dsp.rs`, `anc.rs`, `jni.rs`.
-- **Convertir video (Ajustes › Convertidor):** el lector MP4 del convertidor saca las muestras; `AMediaCodec` las
-  decodifica **una sola vez** a un `AImageReader` (YUV 4:2:0); la imagen se endereza, se reduce a 1280 px de lado
-  mayor y se codifica con GSBV (qp 26, cuadro clave cada 2 s). El sonido lo decodifica el convertidor y va como en
-  `.mmpt2` (silencio si el video no tenía). Un MP4 sin imagen sale como `.mmpt2`.
-- **Kotlin:** `MotorNative` (puente), `MotorLibrary` (abre solo `.mmpt2`/`.mmpt5`), `MotorPlayer`, `MotorVideo`,
-  `Mmpt2Converter` (audio y video, con avance y cancelación), `AudioTagEditor` (solo `.mmpt2`, vía `mmpt2Retag`),
-  `ArtworkLoader` (portada y fotogramas desde el motor).
-- **Límites:** el codificador de video es de un hilo y de calidad fija; el sonido de un video largo se convierte en
-  memoria; MKV/WebM no se convierten aún; la ficha de un `.mmpt5` no se reescribe (los cambios se guardan en Stone).
+- **`.mmpt2` (audio) y `.mmpt5` (video)** los decodifica el motor (`android-native/motor`). **Todo lo demás** (MP3,
+  M4A/AAC, FLAC, OGG, Opus, WAV; MP4, M4V, MKV, WebM, MOV, 3GP) lo decodifica Android: el motor llama a
+  `AMediaExtractor` y `AMediaCodec` (NDK) y el sonido entra por el mismo camino que el propio. Qué formatos suenan
+  depende, por tanto, de cada teléfono; si falta el decodificador, Stone lo dice y pasa a la siguiente.
+- **Sin códecs ajenos en la app:** fuera `convertidor` y `symphonia`. Queda `mmpt-core` (contenedor MMPT v2, audio
+  GSBI, video GSBV, sin dependencias), de [motor-de-audio](https://github.com/SiriusMagic/motor-de-audio) en el commit
+  `a85ab92`. Lo comprueban `motor/tests/sin_codecs_ajenos.rs` y `tools/sin_codecs.py`.
+- **Módulos propios:** `mmpt2.rs`, `mmpt5.rs`, `video.rs`, `ficha.rs`, `escritor.rs` (escribir `.mmpt2`),
+  `escritor_video.rs` (`.mmpt5`), `convertir.rs`, `player.rs`, `dsp.rs`, `anc.rs` (sin conectar a la app), `jni.rs`.
+- **Módulos para lo de Android:** `tramo.rs` (un archivo desde un descriptor, con desplazamiento y largo), `extractor.rs`
+  (pistas y muestras), `ajeno.rs` (sonido: decodificar, convertir 16/24/32 bits y float a lo que usa el motor, bajar a
+  estéreo, descartar el retardo inicial, saltar a un instante), `sonido.rs` (elige lector por la marca «MMPT» del
+  archivo, no por su nombre), `video_ajeno.rs` (imagen directa a la superficie, al compás del sonido), `mp4meta.rs` y
+  `etiquetas.rs` (título, portada y letra; solo texto e imagen).
+- **Todo lo del motor vale para todos los formatos:** ecualizador, volumen y refuerzo, velocidad, cola sin cortes,
+  fundidos, temporizador, notificación, widgets y sesión.
+- **Convertidor (opcional):** lee los originales con Android y escribe `.mmpt2`/`.mmpt5` con código propio. Un video sin
+  imagen sale como `.mmpt2`. Los originales no se tocan.
+- **Límites:** el motor trabaja a 16 bits (un original de 24 bits se baja); la exactitud al saltar en un MP3 de caudal
+  variable depende de Android; el sonido de un video largo se convierte en memoria; el codificador de video es de un hilo
+  y calidad fija; la ficha de un video no se reescribe (los cambios se guardan en Stone); sin subtítulos ni elegir pista.
+- **Qué se prueba sin teléfono:** en el ordenador no hay `AMediaCodec`. Las pruebas de Rust cubren los formatos propios, el
+  reproductor, la conversión de muestras, las etiquetas de archivos reales pequeños y los descriptores con desplazamiento;
+  la decodificación por Android, la sincronía del video y el retardo real solo se comprueban en un teléfono.
 
-## Historia (antes de 1.8.18)
+## Historia (antes de 2.0.0)
 
-Lo que sigue describe el camino hasta aquí; parte ya no aplica (`.mpt4`, symphonia en el reproductor, MP4 por
-hardware al reproducir).
+De la 1.8.18 a la 1.9.1 Stone solo reproducía `.mmpt2` y `.mmpt5` y había que convertir lo demás. Lo que sigue describe
+el camino anterior; parte ya no aplica (`.mpt4`, symphonia, conversión obligatoria).
 
 Objetivo: el núcleo de Stone en Rust (sin recolector de basura), Media3 fuera para siempre y Kotlin solo para pantallas
 y un puente fino (JNI). La música se convierte una vez al formato propio del motor (`.mpt4`) en una carpeta de destino

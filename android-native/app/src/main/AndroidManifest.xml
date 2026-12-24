@@ -48,6 +48,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:scheme="content" android:mimeType="video/*" />
                 <data android:scheme="content" android:mimeType="audio/*" />
+                <data android:scheme="content" android:mimeType="application/ogg" />
             </intent-filter>
             <meta-data android:name="com.zirakusa.gatewayhub.module" android:value="music_" />
             <meta-data android:name="com.zirakusa.gatewayhub.link" android:value="${applicationId}.hublink" />

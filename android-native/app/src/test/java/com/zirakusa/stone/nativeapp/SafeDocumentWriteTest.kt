@@ -57,4 +57,34 @@ class SafeDocumentWriteTest {
         val doc = Document(ByteArray(0)).apply { failures = 1 }
         assertEquals(Outcome.FAILED_WAS_EMPTY, save(doc))
     }
+
+    /** A document that exists but cannot be read is not called empty: a failure says its old content is unknown. */
+    @Test fun anUnreadableDocumentIsNeverCalledEmpty() {
+        listOf<() -> java.io.InputStream?>({ throw SecurityException("no read access") }, { null }).forEach { read ->
+            val failing = Document("old copy".toByteArray()).apply { failures = 1 }
+            assertEquals(Outcome.FAILED_OLD_UNKNOWN,
+                SafeDocumentWrite.write("new copy".toByteArray(), tmp.root, read, failing::output))
+            val fine = Document("old copy".toByteArray())
+            assertEquals(Outcome.WRITTEN, SafeDocumentWrite.write("new copy".toByteArray(), tmp.root, read, fine::output))
+            assertArrayEquals("new copy".toByteArray(), fine.content)
+        }
+        assertEquals(0, tmp.root.listFiles()!!.size)
+    }
+
+    /** A document bigger than the largest copy Stone accepts is not touched at all. */
+    @Test fun aTooBigDocumentIsLeftAlone() {
+        var left = SafeDocumentWrite.MAX_BYTES + 1
+        val huge = object : java.io.InputStream() {
+            override fun read() = if (left-- > 0) 1 else -1
+            override fun read(b: ByteArray, off: Int, len: Int): Int {
+                if (left <= 0) return -1
+                val n = minOf(len.toLong(), left).toInt(); left -= n; return n
+            }
+        }
+        var opened = false
+        assertEquals(Outcome.TOO_LARGE, SafeDocumentWrite.write("new copy".toByteArray(), tmp.root, { huge },
+            { opened = true; ByteArrayOutputStream() }))
+        assertEquals("never opened for writing", false, opened)
+        assertEquals(0, tmp.root.listFiles()!!.size)
+    }
 }

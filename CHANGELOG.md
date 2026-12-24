@@ -1,3 +1,41 @@
+# Stone Kotlin 2.0.0
+
+Stone y Stone Lite se unen: una sola app para toda tu música y tus videos.
+
+- **Stone reproduce tus archivos tal como están:** además de `.mmpt2` y `.mmpt5`, ahora entran MP3, M4A, AAC, FLAC, OGG,
+  Opus y WAV, y videos MP4, M4V, MKV, WebM, MOV y 3GP. Los decodifica Android con lo que trae tu teléfono y suenan por el
+  motor de Stone: ecualizador, volumen, velocidad, transiciones, cola sin cortes, temporizador, notificación y widgets
+  funcionan igual con todos.
+- **Convertir es opcional.** El Convertidor sigue en Ajustes y ahora también acepta Opus, MKV y WebM.
+- **Ningún códec ajeno dentro de la app:** el convertidor ya no lleva los lectores de MP3, AAC, Vorbis… que tenía; usa los
+  de Android.
+- **Sin duplicados:** si están el original y su `.mmpt2` o `.mmpt5`, se ve solo el convertido, que hereda una vez las
+  favoritas, listas, contador y letra del original. Si no está claro que sean la misma canción, se ven los dos. Si borras el
+  convertido, vuelve a verse el original. Ningún archivo se toca.
+- **Lo que tu teléfono no puede leer se dice:** si falta el decodificador o el archivo está dañado, Stone lo explica y sigue
+  con la siguiente canción.
+- **Etiquetas, portada y letra** de MP3, M4A, FLAC y OGG: se editan dentro del archivo, sin tocar el audio, con la misma
+  escritura segura de la 1.9.1. Stone pregunta antes y el editor tiene «Deshacer el último cambio». En WAV, AAC, Opus y
+  videos no se escriben etiquetas dentro del archivo.
+- **Traer de Stone Lite:** guarda una copia en Stone Lite (Ajustes › Copia de seguridad) y elígela en Stone, en Ajustes ›
+  Copia de seguridad › «Traer de Stone Lite». Te enseña cuánto sumaría y solo añade: listas, favoritas, reproducciones,
+  archivos ocultos y letras. Los ajustes y el ecualizador de Stone no cambian. Las canciones que Stone Lite leía de una
+  carpeta elegida solo se reconocen si eliges esa misma carpeta en Stone.
+- **«Abrir con Stone»** acepta cualquiera de esos formatos y solo reproduce.
+- **Cola larga:** corregido un fallo que podía hacer que una cola larga dejara de encadenar canciones sin corte.
+- **Copia de seguridad:** si no se pudo leer lo que tenía el archivo elegido y la escritura falla, el aviso lo dice.
+- **Arka:** `library_formats` (qué formatos hay y cuántas de cada uno) y `backup_import_lite` (abre «Traer de Stone Lite»;
+  se aprueba en el teléfono). Las canciones traen su `format`.
+- **Al actualizar** se conservan biblioteca, listas, favoritas, contadores, ajustes y carpetas. La primera vez que abras
+  Stone revisa tus carpetas para sumar los formatos nuevos.
+- Misma firma que 1.9.1: actualiza sin desinstalar. Stone Lite es otra app y no se desinstala sola.
+- **Límites:** qué formatos suenan depende del teléfono; el Convertidor acepta piezas de hasta unos 45 minutos; el motor trabaja a 16 bits; en un MP3 de caudal variable el salto a
+  un punto puede no ser exacto; en Android 8 a 10, editar un archivo que Stone encontró sin elegir su carpeta pide elegirla.
+- **No probado en un teléfono real:** nada de lo que hace Android en esta versión: decodificar cada formato, video con
+  sonido sincronizado, pasar de un video a otro, el retardo inicial y los cortes entre canciones, el Convertidor con el
+  lector nuevo, los permisos para editar y el selector de «Traer de Stone Lite». Solo hay pruebas del motor en el ordenador,
+  pruebas unitarias y Robolectric, y lint.
+
 # Stone Kotlin 1.9.1
 
 Solo arreglos.

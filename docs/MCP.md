@@ -71,6 +71,14 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
   en el selector de Android; Arka pone letras con `metadata_set_lyrics`). `video_set_scale` acepta también `16:9` y
   `4:3`. Arka: «oculta los audios de menos de 30 segundos», «pon esta canción primero en
   Rock», «guarda la cola como lista Viaje», «mezcla todo», «haz una copia de seguridad», «restaura mi copia».
+- **2.0.0**: `library_formats` (lectura: cuántas canciones y videos hay de cada formato, quién los decodifica —`stone` o
+  `android`— y `convertedOriginalsNotListed`, los originales que no se listan porque está su conversión) y
+  `backup_import_lite` (crítica: abre en el teléfono el selector para elegir una copia guardada en Stone Lite; Stone
+  enseña cuánto sumaría y pregunta; solo añade listas, favoritas, contadores, ocultas y letras). Cada canción de
+  `library_search` y similares trae `format`. `stone_troubleshoot code=NOT_PLAYABLE` explica qué hacer con un formato
+  que el teléfono no decodifica. Sin herramienta: «Abrir con Stone» (lo pide la persona desde otra app y solo
+  reproduce) y saltar un archivo que no suena (lo hace el reproductor solo). «Deshacer el último cambio» del editor
+  usa el mismo historial que `metadata_undo`. Arka: «¿qué formatos hay en mi música?», «trae mis listas de Stone Lite».
 - **motor (Rust)**: `library_motor_status` (carpeta, calidad y progreso; `phase` puede ser `compressing`; `status` dice working, stalled, paused, failed, problems o empty, con `seen`, `unsupported` y `unreadable` para explicar una pasada vacía),
   `library_motor_convert` (convertir lo que falta en Cine y luego comprimir a la calidad elegida, en segundo plano), `library_motor_load` (cargar en la biblioteca lo ya convertido de la carpeta de destino; devuelve `songs`, `alreadyInLibrary` y `missingFiles`) y `library_motor_pause`. Elegir la carpeta de destino no tiene herramienta: lo hace la
   persona en Ajustes › Carpeta de destino.
@@ -112,9 +120,9 @@ una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de ped
 - `metadata_rename`: plantillas `{title} {artist} {album} {file} {date} {n} {n:2}`, `clean`
   (quita `_`, extensiones, `[1080p]`, `x264`, IDs de YouTube…) y `find`/`replace` con regex.
 - Los lotes devuelven `total`, `updated`, `failed`, `durationMs`, `batchId` y un resultado por elemento.
-- Las letras guardadas por API también se escriben dentro del archivo cuando es un `.mmpt2` y Android
-  ya lo permite: `embeddedInFile: true`. `metadata_undo` restaura también el archivo. Desde 1.8.18 Stone solo
-  escribe fichas en `.mmpt2` (lo hace su motor); los cambios de un video `.mmpt5` se guardan en Stone.
+- Las letras guardadas por API también se escriben dentro del archivo cuando es un `.mmpt2`, MP3, M4A, FLAC u OGG
+  y Android ya lo permite: `embeddedInFile: true`. `metadata_undo` restaura también el archivo. La ficha de un WAV, AAC
+  u Opus no se escribe; los cambios de un video se guardan en Stone.
 
 ### Lotes grandes, trabajos y límites de lrclib.net / iTunes
 

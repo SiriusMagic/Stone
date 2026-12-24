@@ -8,7 +8,7 @@ import org.junit.Test
 
 class Mmpt2NamingTest {
     @Test fun acepta_los_formatos_del_convertidor_sin_importar_mayusculas() {
-        listOf("a.mp3", "b.M4A", "c.mp4", "d.aac", "e.flac", "f.ogg", "g.oga", "h.WAV").forEach {
+        listOf("a.mp3", "b.M4A", "c.mp4", "d.aac", "e.flac", "f.ogg", "g.oga", "h.WAV", "i.opus", "j.mkv", "k.webm").forEach {
             assertTrue(it, Mmpt2Naming.isSource(it))
         }
     }
@@ -58,8 +58,8 @@ class Mmpt2NamingTest {
     }
 
     @Test fun los_videos_salen_como_mmpt5_y_reservan_su_mmpt2_por_si_no_traen_imagen() {
-        listOf("a.mp4", "b.MOV", "c.m4v", "d.3gp", "e.3g2").forEach { assertTrue(it, Mmpt2Naming.isVideoSource(it)) }
-        listOf("a.mp3", "b.m4a", "c.flac", "d.mkv").forEach { assertFalse(it, Mmpt2Naming.isVideoSource(it)) }
+        listOf("a.mp4", "b.MOV", "c.m4v", "d.3gp", "e.3g2", "f.mkv", "g.webm").forEach { assertTrue(it, Mmpt2Naming.isVideoSource(it)) }
+        listOf("a.mp3", "b.m4a", "c.flac", "d.opus").forEach { assertFalse(it, Mmpt2Naming.isVideoSource(it)) }
         val jobs = Mmpt2Naming.plan(listOf("clip.mp4", "clip.mp3"), emptySet())
         assertEquals(listOf("clip.mmpt5", "clip (2).mmpt2"), jobs.map { it.output })
         assertTrue(jobs[0].video); assertFalse(jobs[1].video)

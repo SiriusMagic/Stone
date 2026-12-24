@@ -166,11 +166,12 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
                 state = diagnosticState(controller), includeSystemEffects = true)
         }
         // Una sola nota a la vez, aunque se salten varias seguidas.
-        private var skippedNote: android.widget.Toast? = null
+        private var hideSkippedNote: () -> Unit = {}
         override fun onSkipped(message: String) {
             AudioDiagnostics.log(getApplication(), "Player.onSkipped($message)", state = diagnosticState(controller))
-            skippedNote?.cancel()
-            skippedNote = android.widget.Toast.makeText(getApplication(), message, android.widget.Toast.LENGTH_LONG).also { it.show() }
+            hideSkippedNote()
+            val note = android.widget.Toast.makeText(getApplication(), message, android.widget.Toast.LENGTH_LONG)
+            note.show(); hideSkippedNote = note::cancel
         }
     }
 

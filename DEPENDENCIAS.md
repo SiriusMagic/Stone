@@ -1,12 +1,14 @@
 # Dependencias de Stone
 
-Revisado el 17-11-2026 contra la base de datos pública de vulnerabilidades **OSV.dev**
+La tabla y el árbol de abajo son de la 2.0.0. La revisión de vulnerabilidades se hizo el 17-11-2026, **antes** de quitar
+Media3 y de añadir jaudiotagger, y no se ha repetido (hace falta internet). Se hizo contra la base de datos pública de vulnerabilidades **OSV.dev**
 (la de Google, que reúne GitHub Advisories, NVD y otras), dependencia por dependencia,
 incluidas las que llegan arrastradas por otras.
 
 | Parte | Paquetes | Vulnerables | Licencias |
 |---|---|---|---|
-| App (va dentro del APK) | 168 | **0** | Todas Apache-2.0 |
+| App, Kotlin/Java (va dentro del APK) | ver árbol | **0** en la revisión de noviembre; jaudiotagger, sin revisar | Apache-2.0, salvo **jaudiotagger: LGPL 2.1 o posterior** |
+| App, motor en Rust (va dentro del APK) | ver «Motor en Rust» | sin revisar | MIT, Apache-2.0 o ambas; `mmpt-core` es propio |
 | Compilación (Gradle, Kotlin) | 2 plugins | **1 pendiente** (solo afecta al ordenador que compila, ver abajo) | Apache-2.0 |
 | Solo pruebas (no van en el APK) | 63 | **0** | Apache-2.0, MIT, BSD, EPL-1.0, CDDL+GPLv2-CE, Bouncy Castle, Unicode |
 
@@ -26,15 +28,36 @@ Stone (app)
 │   └── material-icons-extended 1.7.8
 ├── activity-compose 1.13.0
 ├── lifecycle-runtime-compose / viewmodel-compose 2.10.0
-├── Media3 1.6.1 ................................ reproductor (Google, Apache-2.0)
-│   ├── media3-exoplayer
-│   │   ├── media3-common · datasource · decoder · extractor · container
-│   │   └── Guava 33.7.2-android ⚠ forzada (ver abajo)
-│   │       └── failureaccess · jspecify · error_prone_annotations · j2objc
-│   ├── media3-session → androidx.media 1.7.0
-│   └── media3-ui → recyclerview 1.3.0
-└── (sin OkHttp: era solo para el relay, que ya no existe; Arka habla con la app por IPC firmado)
+├── documentfile 1.0.0 ........................ carpetas elegidas (Google, Apache-2.0)
+├── jaudiotagger 3.0.1 ........................ etiquetas de MP3, M4A, FLAC y OGG (LGPL 2.1 o posterior)
+├── libstone_motor.so ......................... motor propio en Rust (ver abajo)
+└── (sin Media3 ni ExoPlayer, sin OkHttp, sin códecs ajenos)
 ```
+
+## Motor en Rust (`android-native/motor`)
+
+Licencias leídas del `Cargo.toml` de cada paquete. Los de «macros» solo trabajan al compilar.
+
+| Paquetes | Licencia |
+|---|---|
+| `mmpt-core` (propio, repo motor-de-audio) | No consta: ese repositorio no tiene archivo de licencia ni campo `license` |
+| `ndk`, `ndk-sys`, `jni-sys`, `bitflags`, `cfg-if`, `libc`, `log`, `thiserror`, `serde`, `serde_core`, `serde_json`, `itoa` | MIT o Apache-2.0 |
+| `jni`, `cesu8` | MIT/Apache-2.0 |
+| `num_enum` | BSD-3-Clause, MIT o Apache-2.0 |
+| `memchr` | Unlicense o MIT |
+| `combine`, `bytes`, `zmij` | MIT |
+
+Lista completa y cerrada: `motor/tests/sin_codecs_ajenos.rs`.
+
+## Códecs y formatos ajenos
+
+La app no lleva ningún decodificador ni codificador de MP3, AAC, FLAC, Vorbis, Opus, H.264, etc.: los usa del teléfono, por
+las API públicas de Android. `python3 android-native/tools/sin_codecs.py <apk>` lo comprueba. Esto describe lo que hay
+dentro del APK; no es una opinión legal.
+
+**jaudiotagger** no es un códec: lee y escribe etiquetas y copia el audio tal cual. Es la única pieza con licencia LGPL.
+Va sin modificar y sin ofuscar, con su aviso en Ajustes › Licencias. Es la misma que ya llevaba Stone Lite. Si algún día no
+se quiere, quitarla deja de permitir editar etiquetas de MP3, M4A, FLAC y OGG; reproducirlos no depende de ella.
 
 ## Compilación
 
@@ -44,7 +67,7 @@ Gradle 8.14.3
 └── Kotlin Gradle Plugin 2.3.21 (+ plugin de Compose 2.3.21) ⚠ ver "Pendiente"
 ```
 
-## Cambios de esta revisión
+## Cambios de la revisión de noviembre (Media3 y Guava ya no están)
 
 | Paquete | Antes | Ahora | Motivo |
 |---|---|---|---|

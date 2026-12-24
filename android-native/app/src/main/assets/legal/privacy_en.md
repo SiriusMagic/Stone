@@ -13,7 +13,7 @@ Stone is a music and video player that runs on your device. This policy explains
 - Your playlists, favourites, recent playback history and play counts.
 - Your settings: theme, language, equalizer, sleep timer, home shortcuts, colours, background photo and similar.
 - Lyrics you save or import.
-- From the connection with Arka (Gateway Hub): the activity log of the latest calls (time, tool, result; never arguments or answers), and backups of the tags, lyrics and covers an assistant changes, so they can be undone.
+- From the connection with Arka (Gateway Hub): the activity log of the latest calls (time, tool, result; never arguments or answers), and the previous values of the tags, lyrics and covers that you or an assistant change, so the change can be undone.
 - While Stone writes tags, lyrics or a cover into one of your files, it prepares the edited version as a temporary copy in its cache and keeps a temporary safety copy of the original file in its private storage, to put the file back as it was if the write is interrupted. Both are deleted as soon as the file is saved correctly (or after putting it back); if Stone closed midway, they are deleted or used to put the file back the next time it starts.
 - When you save a backup over a file that already held something, Stone briefly keeps that earlier content in its cache to put it back if the write fails, and deletes it when done.
 - The backup you ask for in Settings › Backup is saved only in the file you choose; Stone does not send it anywhere.

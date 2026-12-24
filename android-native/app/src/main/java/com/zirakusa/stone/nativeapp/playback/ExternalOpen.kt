@@ -43,7 +43,7 @@ object ExternalOpen {
         if (intent?.action != Intent.ACTION_VIEW) return
         val uri = intent.data?.takeIf { it.scheme == "content" } ?: return
         val type = intent.type ?: context.contentResolver.getType(uri).orEmpty()
-        if (!type.startsWith("video/") && !type.startsWith("audio/")) return
+        if (!type.startsWith("video/") && !type.startsWith("audio/") && type != "application/ogg") return
         pending = Song(uri.toString(), name(context, uri), "", "", "", 0, 0, 0, isVideo = type.startsWith("video/"))
     }
 

@@ -15,23 +15,24 @@ import org.robolectric.annotation.Config
 import java.io.File
 
 /**
- * Stone solo edita la ficha de sus `.mmpt2` (lo hace el motor; ver `motor/src/ficha.rs`, con sus pruebas). Los MP3,
- * FLAC o M4A ya no se abren ni se tocan.
+ * La ficha de un `.mmpt2` la edita el motor (`motor/src/ficha.rs`, con sus pruebas); la de MP3, M4A, FLAC y OGG,
+ * `ForeignTags` (ver `ForeignTagsTest`). Lo demás no se escribe.
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class OwnTagsTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
-    @Test fun onlyMmpt2CanBeTagged() {
+    @Test fun onlyFormatsThatCanBeRewrittenSafelyAreTagged() {
         val editor = AudioTagEditor(context)
         assertTrue(editor.supports("file:///sdcard/Music/canci%C3%B3n.mmpt2"))
-        listOf("a.mp3", "b.flac", "c.m4a", "d.mp4", "e.mmpt5").forEach {
+        listOf("a.mp3", "b.flac", "c.m4a", "d.ogg").forEach { assertTrue(it, editor.supports("file:///sdcard/Music/$it")) }
+        listOf("a.wav", "b.aac", "c.opus", "d.mp4", "e.mkv", "f.mmpt5").forEach {
             assertFalse(it, editor.supports("file:///sdcard/Music/$it"))
         }
     }
 
-    @Test fun aForeignFileIsNeverWritten() {
+    @Test fun aDamagedForeignFileIsNeverWritten() {
         val file = File(context.cacheDir, "stone-${System.nanoTime()}.mp3")
         val bytes = "ID3\u0004\u0000\u0000\u0000\u0000\u0000\u0000audio".toByteArray(Charsets.ISO_8859_1)
         file.writeBytes(bytes)

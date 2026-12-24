@@ -1,0 +1,25 @@
+//! El motor no lleva ningún códec ajeno: sus dependencias son exactamente estas. Añadir una obliga a mirarla aquí (y a
+//! anotar su licencia en `DEPENDENCIAS.md`). El `.so` y el APK ya hechos se miran con `tools/sin_codecs.py`.
+
+use std::collections::BTreeSet;
+
+/// Núcleo propio, JSON y enlaces con Android; el resto son piezas de compilación de esos (y las de Windows, que Cargo
+/// anota siempre aunque nunca se compilen).
+const PERMITIDAS: &[&str] = &[
+    "bitflags", "bytes", "cesu8", "cfg-if", "combine", "equivalent", "hashbrown", "indexmap", "itoa", "jni", "jni-sys",
+    "jni-sys-macros", "libc", "log", "memchr", "mmpt-core", "ndk", "ndk-sys", "num_enum", "num_enum_derive",
+    "proc-macro-crate", "proc-macro2", "quote", "rustversion", "same-file", "serde", "serde_core", "serde_derive",
+    "serde_json", "stone-motor", "syn", "thiserror", "thiserror-impl", "toml_datetime", "toml_edit", "toml_parser",
+    "unicode-ident", "walkdir", "winapi-util", "windows-link", "windows-sys", "windows-targets",
+    "windows_aarch64_gnullvm", "windows_aarch64_msvc", "windows_i686_gnu", "windows_i686_msvc", "windows_x86_64_gnu",
+    "windows_x86_64_gnullvm", "windows_x86_64_msvc", "winnow", "zmij",
+];
+
+#[test]
+fn las_dependencias_son_las_conocidas_y_ninguna_es_un_codec() {
+    let lock = include_str!("../Cargo.lock");
+    let halladas: BTreeSet<&str> =
+        lock.lines().filter_map(|l| l.strip_prefix("name = \"")?.strip_suffix('"')).collect();
+    let conocidas: BTreeSet<&str> = PERMITIDAS.iter().copied().collect();
+    assert_eq!(halladas, conocidas);
+}

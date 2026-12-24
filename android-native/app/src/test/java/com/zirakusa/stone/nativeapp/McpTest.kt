@@ -53,6 +53,7 @@ class McpTest {
     private var created: Pair<String, List<String>>? = null
     private var reordered: List<String>? = null
     private var backupDialog: Boolean? = null
+    private var liteImport: Boolean? = null
     private var queue = listOf<com.zirakusa.stone.nativeapp.playback.control.QueueEntry>()
     private var myPlaylists = listOf(StonePlaylist("custom-1", "Mix", listOf("content://fixture/1.mp3", "content://fixture/2.mp3").map { "local:$it" }))
 
@@ -92,6 +93,8 @@ class McpTest {
             override fun createPlaylistWith(name: String, songIds: List<String>): String { created = name to songIds; return "custom-9" }
             override fun reorderPlaylist(playlistId: String, songIds: List<String>) { reordered = songIds }
             override fun openBackupDialog(restore: Boolean): Boolean { backupDialog = restore; return true }
+            override fun openLiteImport(): Boolean { val open = liteImport != null; liteImport = true; return open }
+            override val convertedOriginals get() = 3
             override fun backupSummary() = JSONObject().put("playlists", 1)
         }
     }
@@ -129,6 +132,27 @@ class McpTest {
         assertNull(answer.getString("error"))
         assertTrue(JSONObject(answer.getString("response")!!).getJSONObject("result").getJSONArray("tools").length() > 40)
         assertEquals("IPC_ONLY", ask("link").getString("error"))   // no public link any more
+    }
+
+    @Test fun libraryFormatsCountsEveryFormatAndSaysWhoDecodesIt() {
+        extraSongs = listOf(Song("content://fixture/3.mmpt2", "Propia", "", "", "", 1, 1, 1),
+            Song("content://media/external/audio/media/9", "Índice", "", "", "", 1, 1, 1, fileName = "a.FLAC"))
+        val answer = tool("library_formats").getJSONObject("structuredContent")
+        val formats = answer.getJSONArray("formats")
+        val seen = (0 until formats.length()).map { formats.getJSONObject(it) }.associate { it.getString("format") to (it.getInt("count") to it.getString("decodedBy")) }
+        assertEquals(mapOf("mp3" to (2 to "android"), "mmpt2" to (1 to "stone"), "flac" to (1 to "android")), seen)
+        assertEquals(3, answer.getInt("convertedOriginalsNotListed"))
+    }
+
+    /** Only opens the phone's file dialog; critical, so in Arka's mode the phone asks first. */
+    @Test fun bringingFromStoneLiteNeedsThePerson() {
+        val action = StoneAutomation.find("backup_import_lite")!!
+        assertEquals(ActionRisk.CRITICAL, action.risk)
+        assertTrue(AccessMode.WRITE.needsApproval(action.risk))
+        val full = AuthContext("f", "Total", AccessMode.FULL, emptySet())
+        assertEquals("STONE_CLOSED", code(tool("backup_import_lite", caller = full)))
+        assertFalse(tool("backup_import_lite", caller = full).getBoolean("isError"))
+        assertEquals(true, liteImport)
     }
 
     @Test fun initializeAndListTools() {

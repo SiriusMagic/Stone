@@ -12,7 +12,7 @@ Stone se ofrece gratis. Su código se publica bajo la Licencia Apache 2.0; los c
 Tú eres responsable de los archivos que reproduces, editas o compartes con Stone y de contar con los derechos o permisos necesarios. No uses Stone para infringir derechos de autor ni otras leyes.
 
 ## 4. Funciones que modifican archivos
-El editor de etiquetas, el cambio de carátulas, las letras y la eliminación de archivos actúan sobre tus archivos originales cuando tú lo pides o cuando lo pide el asistente de Arka con la conexión IPC encendida. Stone guarda una copia de las etiquetas, letras y portadas que cambia un asistente para poder deshacerlas, pero esa copia es limitada y algunos cambios (como borrar archivos) no se pueden deshacer. Conserva copias de seguridad de lo que te importe.
+El editor de etiquetas, el cambio de carátulas, las letras y la eliminación de archivos actúan sobre tus archivos originales cuando tú lo pides o cuando lo pide el asistente de Arka con la conexión IPC encendida. Stone guarda una copia de las etiquetas, letras y portadas que cambies tú o un asistente para poder deshacerlas, pero esa copia es limitada y algunos cambios (como borrar archivos) no se pueden deshacer. Conserva copias de seguridad de lo que te importe.
 
 ## 5. Volumen y audición
 Stone permite amplificar el sonido por encima del 100 %. Escuchar a volumen alto durante mucho tiempo puede dañar tu audición y tus altavoces o auriculares. Tú decides el nivel y asumes ese riesgo.

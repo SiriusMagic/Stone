@@ -8,7 +8,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-/** The engine plays only `.mmpt2`/`.mmpt5`; these rules say what is a video and read its probe. */
+/** These rules say what is a video (Stone's own or one Android decodes) and read its probe. */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class MotorVideoTest {
@@ -23,6 +23,7 @@ class MotorVideoTest {
         assertTrue(MotorVideo.isVideoUri("file:///sdcard/Movies/clip.MMPT5"))
         assertTrue(MotorVideo.isVideoUri("content://com.android.externalstorage.documents/document/primary%3AMovies%2Fclip.mmpt5"))
         assertTrue(MotorVideo.isVideoUri("content://x/2", "video/mp4"))
+        assertTrue(MotorVideo.isVideoUri("content://com.android.externalstorage.documents/document/primary%3AMovies%2Fclip.mkv"))
     }
 
     @Test fun probeAnswersAreRead() {
@@ -31,5 +32,8 @@ class MotorVideoTest {
         val no = MotorVideo.parse("""{"ok":false,"error":"no es un .mmpt5"}""")
         assertFalse(no.ok); assertTrue(no.error == "no es un .mmpt5")
         assertFalse(MotorVideo.parse("basura").ok)
+        assertTrue(MotorVideo.parse("""{"ok":true,"own":true,"width":2,"height":2,"durationMs":1,"hasAudio":false}""").own)
+        assertFalse("decoded by Android", ok.own)
+        assertTrue("an MP4 with only sound", MotorVideo.parse("""{"ok":false,"noVideo":true,"error":"x"}""").noVideo)
     }
 }

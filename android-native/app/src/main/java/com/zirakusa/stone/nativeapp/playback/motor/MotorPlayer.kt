@@ -30,7 +30,7 @@ import java.util.concurrent.TimeUnit
  * Hilos: la cola y el estado viven en el hilo principal (ahí llegan los avisos); todas las llamadas a Rust van por
  * un único hilo propio ([worker]), que también pregunta el estado del motor cada [POLL_MS].
  */
-class MotorPlayer(private val context: Context) : StonePlayer {
+class MotorPlayer(context: Context) : StonePlayer {
     /** Una entrada de la cola; su identidad distingue dos veces la misma canción. */
     private class Item(val media: StoneMedia)
 
@@ -42,6 +42,8 @@ class MotorPlayer(private val context: Context) : StonePlayer {
     private data class Seen(val playing: Boolean, val item: Item?, val state: Int, val size: VideoSize,
         val count: Int, val repeat: Int, val error: String?, val duration: Long)
 
+    /** Textos de los avisos: se guarda esto y no el contexto, porque [MotorEffects] tiene al reproductor en un campo estático. */
+    private val resources = context.resources
     private val library = MotorLibrary(context)
     private val worker = Executors.newSingleThreadScheduledExecutor { Thread(it, "stone-motor-player") }
     private val main = Handler(Looper.getMainLooper())
@@ -299,7 +301,7 @@ class MotorPlayer(private val context: Context) : StonePlayer {
         wantPlay = true
         if (state == STATE_ENDED) { index = 0; loadCurrent(0); return }
         if (loaded !== items.getOrNull(index)) { loadCurrent(pendingPositionMs); return }
-        engine { if (!MotorNative.playerPlay(handle)) main.post { fail(context.getString(R.string.play_error_output)) } }
+        engine { if (!MotorNative.playerPlay(handle)) main.post { fail(resources.getString(R.string.play_error_output)) } }
         startPolling()
         changed()
     }
@@ -325,7 +327,7 @@ class MotorPlayer(private val context: Context) : StonePlayer {
         val video = item.media.isVideo || MotorVideo.isVideoUri(uri)
         val screen = surface
         changed()
-        if (!MotorNative.available) { fail(context.getString(R.string.conv_no_engine)); return }
+        if (!MotorNative.available) { fail(resources.getString(R.string.conv_no_engine)); return }
         worker.execute {
             var opened = VideoSize.UNKNOWN
             var problem = ""
@@ -335,7 +337,7 @@ class MotorPlayer(private val context: Context) : StonePlayer {
                 onlySound = probe?.noVideo == true
                 if (probe != null && !probe.ok && !probe.noVideo) { problem = probe.error; return@runCatching false }
                 // El sonido es el reloj del video; si el archivo no trae, el motor pone silencio de la misma duración.
-                val source = library.open(uri) ?: run { problem = context.getString(R.string.play_error_missing); return@runCatching false }
+                val source = library.open(uri) ?: run { problem = resources.getString(R.string.play_error_missing); return@runCatching false }
                 MotorNative.playerLoad(handle, id, source.fd, source.offset, source.length, startMs)?.let { problem = it; return@runCatching false }
                 if (probe?.ok != true) return@runCatching true
                 val image = library.open(uri) ?: return@runCatching false
@@ -357,7 +359,7 @@ class MotorPlayer(private val context: Context) : StonePlayer {
                     return@post
                 }
                 val title = item.media.title.ifEmpty { uri.substringAfterLast('/') }
-                val message = context.getString(R.string.play_error_open, title, MotorErrors.text(context.resources, problem)).trimEnd(' ', ':')
+                val message = resources.getString(R.string.play_error_open, title, MotorErrors.text(resources, problem)).trimEnd(' ', ':')
                 // Sonando: una canción que no se puede abrir (borrada, dañada, sin decodificador en este teléfono) se
                 // dice y se salta; la música no se para.
                 val next = nextIndex()?.takeIf { play && it != index && skipped < items.size }

@@ -12,7 +12,7 @@ Stone is offered free of charge. Its code is published under the Apache License 
 You are responsible for the files you play, edit or share with Stone and for having the necessary rights or permissions. Do not use Stone to infringe copyright or any other law.
 
 ## 4. Features that modify files
-The tag editor, cover changes, lyrics and file deletion act on your original files when you ask, or when Arka's assistant asks with the IPC connection on. Stone keeps a copy of the tags, lyrics and covers an assistant changes so they can be undone, but that copy is limited and some changes (such as deleting files) cannot be undone. Keep backups of anything you care about.
+The tag editor, cover changes, lyrics and file deletion act on your original files when you ask, or when Arka's assistant asks with the IPC connection on. Stone keeps a copy of the tags, lyrics and covers that you or an assistant change so they can be undone, but that copy is limited and some changes (such as deleting files) cannot be undone. Keep backups of anything you care about.
 
 ## 5. Volume and hearing
 Stone can amplify sound above 100%. Listening at high volume for long periods can damage your hearing and your speakers or headphones. You choose the level and assume that risk.

@@ -8,7 +8,7 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** La biblioteca acepta solo `.mmpt2` (audio) y `.mmpt5` (video): ningún formato ajeno ni el `.mpt4` viejo. */
+/** La biblioteca acepta los formatos propios (`.mmpt2`, `.mmpt5`) y los que decodifica Android; nada más. */
 class LibraryFormatsTest {
     @Test fun keepsMmpt2AsAudioAndMmpt5AsVideoWithoutCaringAboutCase() {
         assertEquals(Kind.AUDIO, LibraryFormats.kindOf("cancion.mmpt2"))
@@ -16,20 +16,31 @@ class LibraryFormatsTest {
         assertEquals(Kind.VIDEO, LibraryFormats.kindOf("clip.mmpt5"))
     }
 
-    @Test fun dropsForeignFormatsAndTheOldMpt4() {
-        listOf("a.mp3", "b.m4a", "c.aac", "d.wav", "e.flac", "f.ogg", "g.mp4", "h.mkv", "i.mov", "j.webm",
-            "k.mpt4", "l.lrc", "m.txt", "sin_extension", "n.mmpt2.part").forEach {
+    @Test fun acceptsEverydayMusicAndVideoFiles() {
+        listOf("a.mp3", "b.M4A", "c.aac", "d.wav", "e.flac", "f.ogg", "g.oga", "h.opus").forEach {
+            assertEquals(it, Kind.AUDIO, LibraryFormats.kindOf(it)); assertFalse(it, LibraryFormats.isOwn(it))
+        }
+        listOf("a.mp4", "b.m4v", "c.MKV", "d.webm", "e.mov", "f.3gp").forEach {
+            assertEquals(it, Kind.VIDEO, LibraryFormats.kindOf(it)); assertFalse(it, LibraryFormats.isOwn(it))
+        }
+        assertTrue(LibraryFormats.isOwn("a.MMPT2") && LibraryFormats.isOwn("b.mmpt5"))
+    }
+
+    @Test fun dropsTheOldMpt4AndWhatIsNotMusic() {
+        listOf("k.mpt4", "l.lrc", "m.txt", "sin_extension", "n.mmpt2.part", "o.mp3.tmp", "foto.jpg").forEach {
             assertNull(it, LibraryFormats.kindOf(it))
         }
     }
 
-    @Test fun oldIndexEntriesAreKeptOnlyForMmptFiles() {
+    @Test fun savedAddressesAreReadByTheirFileName() {
         val tree = "content://com.android.externalstorage.documents/tree/primary%3AMusic/document/primary%3AMusic%2F"
         assertTrue(LibraryFormats.acceptsUri(tree + "Mi%20canci%C3%B3n%2B1.mmpt2"))
         assertTrue(LibraryFormats.acceptsUri(tree + "clip.MMPT5"))
-        assertFalse(LibraryFormats.acceptsUri(tree + "_Let_s_raise_a_glass_or_two__(MP3_320K).mp3"))
+        assertTrue(LibraryFormats.acceptsUri(tree + "_Let_s_raise_a_glass_or_two__(MP3_320K).mp3"))
+        assertTrue(LibraryFormats.acceptsUri("file:///data/user/0/x/files/imported-media/a.m4a"))
         assertFalse(LibraryFormats.acceptsUri(tree + "viejo.mpt4"))
-        assertFalse(LibraryFormats.acceptsUri("content://media/external/audio/media/42"))
-        assertFalse(LibraryFormats.acceptsUri("file:///data/user/0/x/files/imported-media/a.m4a"))
+        assertFalse("MediaStore addresses do not say the format", LibraryFormats.acceptsUri("content://media/external/audio/media/42"))
+        assertEquals("Mi canción+1.mmpt2", LibraryFormats.nameOfUri(tree + "Mi%20canci%C3%B3n%2B1.mmpt2"))
+        assertEquals("a.mp3", LibraryFormats.nameOfUri("content://x/document/primary%3Aa.mp3"))
     }
 }

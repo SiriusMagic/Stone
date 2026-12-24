@@ -15,8 +15,8 @@ Stone/
 ├── docs/                           # Documentación, planes y migración a Kotlin
 │
 └── android-native/                 # App Android
-    ├── motor/                      # 🦀 Núcleo Rust sin recolector de basura: leer audio, convertir a .mpt4,
-    │                               #    índice (docs/MOTOR-RUST.md). Gradle lo compila a libstone_motor.so
+    ├── motor/                      # 🦀 Núcleo Rust: decodifica .mmpt2/.mmpt5, pide a Android lo demás, ecualiza y
+    │                               #    convierte (docs/MOTOR-RUST.md). Gradle lo compila a libstone_motor.so
     ├── core/                       # 🧠 Lógica pura compartida, sin Android (letras, Song, diseño, HubSession)
     │
     └── app/src/
@@ -35,10 +35,10 @@ Stone/
         │   │   └── library/
         │   │       ├── scan/       # Encontrar canciones y videos
         │   │       ├── user/       # Playlists, favoritos, papelera
-        │   │       ├── tags/       # Etiquetas MP3/FLAC/MP4
+        │   │       ├── tags/       # Etiquetas: .mmpt2 (motor), MP3/M4A/FLAC/OGG (jaudiotagger)
         │   │       ├── lyrics/     # Letras (archivo, LRCLIB, índice)
         │   │       ├── artwork/    # Portadas
-        │   │       ├── convert/    # Conversión al motor: conversor, carpeta de destino (SAF), servicio
+        │   │       ├── convert/    # Conversión opcional: conversor, carpeta de destino (SAF), servicio
         │   │       ├── web/        # Ritmo de peticiones a internet
         │   │       └── notifications/
         │   │
@@ -78,6 +78,19 @@ Interfaz (feature/, ui/) ──────────────────�
 - **Lo nuevo va en `feature/<nombre>/`.** Por ejemplo, un identificador de canciones tendría su
   carpeta propia; si su lógica la necesita también el MCP, esa lógica va en `data/` o `playback/`.
 - **Las dependencias van en una sola dirección:** `feature` → `playback` / `data` / `automation` → `core`.
+
+## Formatos: quién decodifica qué
+
+```text
+.mmpt2 / .mmpt5 ──▶ motor Rust (mmpt-core, propio) ─────────────┐
+                                                                ├─▶ PCM ─▶ player.rs + dsp.rs ─▶ AAudio
+MP3, M4A, FLAC, OGG, Opus, WAV, MP4, MKV… ──▶ Android           │         (ecualizador, volumen, cola sin cortes,
+   (AMediaExtractor + AMediaCodec, desde el mismo motor) ───────┘          fundidos: iguales para todos)
+```
+
+- **Ningún códec ajeno dentro de la app.** Lo vigilan `motor/tests/sin_codecs_ajenos.rs` (lista cerrada de crates) y
+  `tools/sin_codecs.py` (mira el APK ya hecho).
+- **Una canción y su conversión se ven una sola vez** (`core/ConvertedTwins`): se ve la `.mmpt2`; ante la duda, las dos.
 
 ## Seguridad del canal
 

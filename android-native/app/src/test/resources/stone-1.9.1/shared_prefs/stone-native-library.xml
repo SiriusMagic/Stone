@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="folders">
+        <string>content://com.android.externalstorage.documents/tree/primary%3AMusic</string>
+    </set>
+    <string name="folder">content://com.android.externalstorage.documents/tree/primary%3AMusic</string>
+</map>

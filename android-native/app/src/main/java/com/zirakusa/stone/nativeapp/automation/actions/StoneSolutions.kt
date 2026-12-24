@@ -80,6 +80,12 @@ internal object StoneSolutions {
             "Ask the user to enable it."),
         e("TIMEOUT", "The call took too long through the link", "Big batches can exceed the relay's 75 s.",
             listOf("stone_job_status"), "Use 5-10 songs per call or background=true and poll stone_job_status."),
+        e("NOT_PLAYABLE", "The song does not play and the phone says it has no decoder", "Stone plays .mmpt2/.mmpt5 with its " +
+            "own engine and everything else with the decoders this phone brings; some formats (ALAC, AC-3, HEVC…) are missing " +
+            "on some phones. A damaged file fails too. Stone says why and goes on with the next song.",
+            listOf("library_formats", "player_next"),
+            "library_formats counts the formats of the library.",
+            "Converting does not help: Stone's converter uses the same phone decoders. The user can convert the file elsewhere."),
         // ---- workflows ----
         e("WORKFLOW_LYRICS", "Fix songs without lyrics", "Recommended order; process 5-10 songs per call.",
             listOf("library_lyrics", "metadata_rename", "metadata_search_lyrics", "metadata_fetch_lyrics", "metadata_history"),

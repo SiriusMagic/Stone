@@ -17,7 +17,7 @@ internal object StoneGuide {
         "appearance" to "Theme, colours, sizes, home icon",
         "audio" to "Volume ceiling and gain of each audio mode (Niveles de audio)",
         "settings" to "Language, audio mode, gapless/crossfade, hardware acceleration and other switches",
-        "backup" to "Local copy of playlists, favourites, counts, lyrics and settings (save and restore a file on the phone)",
+        "backup" to "Local copy of playlists, favourites, counts, lyrics and settings (save and restore a file on the phone; bring those of Stone Lite)",
         "stone" to "Help, tool search, solutions dictionary (stone_troubleshoot), recent errors (stone_activity), background jobs")
 
     private fun StoneAction.brief() = JSONObject().put("name", toolName).put("description", description)
