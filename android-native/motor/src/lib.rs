@@ -15,6 +15,8 @@
 //! - [`player`]: reproductor (colchón, sin cortes entre canciones, fundidos) que alimenta la salida de sonido.
 //! - [`dsp`]: ecualizador de 10 bandas, refuerzo de volumen y limitador.
 //! - [`volumen`]: lo fuerte que suena cada canción y su ganancia («Igualar el volumen»).
+//! - [`juntos`]: «Escuchar juntos»: la hora común y las reglas del grupo de teléfonos.
+//! - [`pegado`]: mantiene lo que suena pegado a esa hora.
 //! - `output` (solo Android): la salida de sonido AAudio que pide sonido al reproductor.
 //! - `video` (solo Android): pinta el vídeo en la superficie al ritmo del sonido.
 //! - `jni` (solo Android): el puente fino que usa Kotlin (`motor/MotorNative.kt`).
@@ -27,9 +29,11 @@ pub mod escritor_video;
 pub mod etiquetar;
 pub mod etiquetas;
 pub mod ficha;
+pub mod juntos;
 pub mod mmpt2;
 pub mod mmpt5;
 pub mod mp4meta;
+pub mod pegado;
 pub mod player;
 pub mod sonido;
 pub mod stretch;

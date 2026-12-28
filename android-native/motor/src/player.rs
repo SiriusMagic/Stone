@@ -11,6 +11,7 @@ use std::sync::atomic::{AtomicBool, AtomicI64, AtomicU32, Ordering};
 use std::sync::{Arc, Condvar, Mutex};
 
 use crate::dsp::Effects;
+use crate::pegado::{Linea, Tirador, ADELANTO_US, JUSTO_US, LEJOS_US, SALTO_US};
 use crate::sonido::{encaja, Adaptado};
 use crate::stretch::Stretch;
 use crate::volumen::Nivel;
@@ -75,6 +76,15 @@ struct Inner {
     /// Cambio de velocidad sin cambiar el tono; `fifo` guarda lo ya estirado y aún no sonado.
     stretch: Stretch,
     fifo: VecDeque<f32>,
+    /// «Escuchar juntos»: por dónde tiene que ir la canción. Sin línea, el sonido sale tal cual.
+    linea: Option<Linea>,
+    tirador: Tirador,
+    /// Parte de fotograma ya consumida mientras se corrige la velocidad.
+    pico: f64,
+    /// Lo último entregado: canción, posición (µs) y hora (µs) a la que se oye.
+    oido: Option<(i64, i64, i64)>,
+    /// 0 = los dos lados; 1 = solo el izquierdo; 2 = solo el derecho (por todos los altavoces de este teléfono).
+    lado: u8,
 }
 
 /// Decodificadores: solo los toca el hilo de decodificación y las órdenes, nunca la salida de sonido.
@@ -152,6 +162,20 @@ impl Inner {
         ((self.fifo.len() / ch) as f32 * self.stretch.tempo()) as u64
     }
 
+    /// Quita un fotograma de la canción que suena.
+    fn quita_uno(&mut self, ch: usize) {
+        self.buf.drain(..ch.min(self.buf.len()));
+        if let Some(s) = self.segments.front_mut() {
+            s.queued = s.queued.saturating_sub(ch);
+            s.played_frames += 1;
+        }
+    }
+
+    /// Posición (µs) del próximo fotograma de la canción que suena.
+    fn va_us(&self) -> Option<(i64, i64)> {
+        self.segments.front().map(|s| (s.id, ((s.start_frame + s.played_frames) as f64 + self.pico) as i64 * 1_000_000 / self.rate.max(1) as i64))
+    }
+
     /// Un salto de velocidad: pasa la entrada a `fifo` y consume lo que avanza. `false` si aún no hay
     /// entrada suficiente (y el resto de la canción no ha terminado).
     fn stretch_hop(&mut self) -> bool {
@@ -207,6 +231,11 @@ impl Engine {
                 fx: Effects::default(),
                 stretch: Stretch::new(),
                 fifo: VecDeque::new(),
+                linea: None,
+                tirador: Tirador::default(),
+                pico: 0.0,
+                oido: None,
+                lado: 0,
             }),
             decoders: Mutex::new(Decoders { current: None, next: None, next_started: false, levels: Vec::new() }),
             wake: Condvar::new(),
@@ -403,6 +432,38 @@ impl Engine {
         i.playing = false;
     }
 
+    /// «Escuchar juntos»: pega la canción a `linea` (`None`: suelta). Si va muy lejos, salta en el archivo.
+    pub fn sigue(&self, linea: Option<Linea>, ahora_us: i64) {
+        let salto = {
+            let mut i = self.inner.lock().unwrap();
+            i.linea = linea;
+            if linea.is_none() {
+                i.pico = 0.0;
+            }
+            match (linea, i.va_us(), i.segments.front().map(|s| s.duration_ms)) {
+                (Some(l), Some((id, va)), Some(dura)) if id == l.track => {
+                    let debe = l.debe(ahora_us);
+                    let cabe = debe >= 0 && (dura == 0 || debe + ADELANTO_US < dura as i64 * 1000);
+                    ((debe - va).abs() > LEJOS_US && cabe).then_some((debe + ADELANTO_US) / 1000)
+                }
+                _ => None,
+            }
+        };
+        if let Some(ms) = salto {
+            self.seek(ms as u64);
+        }
+    }
+
+    /// (canción, posición, hora) de lo último entregado al altavoz, en µs. Solo si la salida sabe la hora.
+    pub fn oido(&self) -> Option<(i64, i64, i64)> {
+        self.inner.lock().unwrap().oido
+    }
+
+    /// Qué lado del estéreo sale por este teléfono: 0 los dos, 1 izquierdo, 2 derecho.
+    pub fn set_side(&self, lado: u8) {
+        self.inner.lock().unwrap().lado = lado;
+    }
+
     /// Formato de la canción actual: la salida se abre con él.
     pub fn format(&self) -> (u32, u8) {
         let i = self.inner.lock().unwrap();
@@ -494,15 +555,68 @@ impl Engine {
     /// Llena `out` (intercalado, con el formato de [`Engine::format`]). Nunca espera: si el candado está
     /// ocupado, entrega silencio.
     pub fn render(&self, out: &mut [i16]) {
+        self.render_at(out, None);
+    }
+
+    /// Como [`Engine::render`], sabiendo a qué hora (µs) se oirá el primer fotograma.
+    pub fn render_at(&self, out: &mut [i16], sale_us: Option<i64>) {
         let Ok(mut i) = self.inner.try_lock() else {
             out.fill(0);
             return;
         };
         let ch = i.channels.max(1) as usize;
         let frames = out.len() / ch;
-        let target = if i.playing { i.volume } else { 0.0 };
+        let mut target = if i.playing { i.volume } else { 0.0 };
         let step = 1.0 / RAMP_FRAMES as f32;
         let mut written = 0;
+        let mut paso = 1.0;
+        i.oido = None;
+        if i.playing && i.stretch.tempo() == 1.0 {
+            let rate = i.rate.max(1) as i64;
+            match (i.linea, i.va_us(), sale_us) {
+                (Some(l), Some((id, va)), Some(sale)) if l.track == id => {
+                    let error = l.debe(sale) - va;
+                    // En silencio (al empezar o tras un salto) no se oye el ajuste: entra clavada.
+                    let cabe = if i.gain > 0.0 { SALTO_US } else { JUSTO_US };
+                    if error.abs() <= cabe {
+                        paso = i.tirador.paso(error);
+                    } else if i.gain > 0.0 {
+                        target = 0.0; // este trozo se apaga donde iba; el siguiente ya empieza en su sitio
+                    } else if error < 0 {
+                        written = frames.min((-error * rate / 1_000_000) as usize);
+                        out[..written * ch].fill(0);
+                    } else {
+                        let sobran = ((error * rate / 1_000_000) as usize).min(i.segments.front().map_or(0, |s| s.queued / ch));
+                        i.buf.drain(..sobran * ch);
+                        if let Some(s) = i.segments.front_mut() {
+                            s.queued -= sobran * ch;
+                            s.played_frames += sobran as u64;
+                        }
+                        if error - sobran as i64 * 1_000_000 / rate > JUSTO_US {
+                            written = frames; // falta decodificar: sigue en silencio hasta alcanzarla
+                            out.fill(0);
+                            self.wake.notify_all();
+                        }
+                    }
+                }
+                // Todavía no se sabe la hora de salida: mejor un instante de silencio que empezar mal.
+                (Some(l), Some((id, _)), None) if l.track == id => {
+                    out.fill(0);
+                    self.publish_clock(&i, false);
+                    return;
+                }
+                _ => {}
+            }
+            if let (Some((id, va)), Some(sale)) = (i.va_us(), sale_us) {
+                if written < frames {
+                    i.oido = Some((id, va, sale + written as i64 * 1_000_000 / rate));
+                }
+            }
+        }
+        if paso == 1.0 {
+            i.pico = 0.0;
+        }
+        let mudos = written;
         let mut advanced = false;
         while written < frames {
             // Silencio en pausa una vez terminado el fundido: no se consume nada.
@@ -545,18 +659,38 @@ impl Engine {
             }
             let gain = if i.gain < target { (i.gain + step).min(target) } else { (i.gain - step).max(target) };
             i.gain = gain;
-            for c in 0..ch {
-                let s = i.buf.pop_front().unwrap_or(0);
-                out[written * ch + c] = (s as f32 * gain) as i16;
+            if paso == 1.0 {
+                for c in 0..ch {
+                    let s = i.buf.pop_front().unwrap_or(0);
+                    out[written * ch + c] = (s as f32 * gain) as i16;
+                }
+                let seg = i.segments.front_mut().unwrap();
+                seg.queued -= ch;
+                seg.played_frames += 1;
+            } else {
+                // Entre dos fotogramas: así se va un pelo más rápido o más lento.
+                for c in 0..ch {
+                    let a = i.buf.get(c).map_or(0.0, |&v| v as f32);
+                    let b = i.buf.get(ch + c).map_or(a, |&v| v as f32);
+                    out[written * ch + c] = ((a + (b - a) * i.pico as f32) * gain) as i16;
+                }
+                i.pico += paso;
+                while i.pico >= 1.0 {
+                    i.pico -= 1.0;
+                    i.quita_uno(ch);
+                }
             }
-            let seg = i.segments.front_mut().unwrap();
-            seg.queued -= ch;
-            seg.played_frames += 1;
             written += 1;
         }
         out[written * ch..].fill(0);
+        if i.lado != 0 && ch == 2 {
+            let lado = (i.lado as usize - 1).min(1);
+            for f in out[..written * ch].chunks_exact_mut(2) {
+                f[1 - lado] = f[lado];
+            }
+        }
         i.fx.process(&mut out[..written * ch], ch);
-        self.publish_clock(&i, written > 0);
+        self.publish_clock(&i, written > mudos);
         drop(i);
         if advanced || written > 0 {
             self.wake.notify_all();
@@ -792,6 +926,112 @@ mod tests {
         e.set_latency_us(200_000);
         let later = e.clock_us(4).unwrap();
         assert!(later < heard, "con retraso de salida, el video espera a que se oiga");
+    }
+
+    /// Una canción que cuenta: la muestra `n` vale `n`, para saber por dónde va lo que se oye.
+    fn cuenta(e: &Engine, desde_ms: u64) {
+        struct Regla { pos: usize }
+        impl Pcm for Regla {
+            fn sample_rate(&self) -> u32 { 48_000 }
+            fn channels(&self) -> u8 { 2 }
+            fn duration_ms(&self) -> u64 { 60_000 }
+            fn next(&mut self) -> Option<Vec<i16>> {
+                if self.pos >= 60 * 48_000 { return None; }
+                let v = (self.pos..self.pos + 960).flat_map(|n| [(n / 100) as i16, -((n / 100) as i16)]).collect();
+                self.pos += 960;
+                Some(v)
+            }
+            fn seek(&mut self, ms: u64) -> u64 { self.pos = ms as usize * 48; ms }
+        }
+        e.load(9, Box::new(Regla { pos: 0 }), desde_ms);
+        e.play();
+    }
+
+    /// Toca `ms` en trozos de 10 ms con la hora de salida de verdad; devuelve lo que se separa al final (µs).
+    fn a_la_hora(e: &Engine, hora: &mut i64, ms: usize, reloj: f64) -> i64 {
+        for _ in 0..ms / 10 {
+            fill(e);
+            e.render_at(&mut [0; 960], Some(*hora));
+            *hora += (10_000.0 * reloj) as i64;
+        }
+        let l = e.inner.lock().unwrap().linea.unwrap();
+        let (_, va, sale) = e.oido().expect("suena");
+        l.debe(sale) - va
+    }
+
+    #[test]
+    fn listening_together_waits_skips_and_stays_glued() {
+        let e = Engine::new();
+        cuenta(&e, 0);
+        let mut hora = 5_000_000;
+        // Empieza dentro de medio segundo: hasta entonces, silencio y sin gastar canción.
+        e.sigue(Some(Linea { track: 9, pos_us: 0, at_us: hora + 500_000 }), hora);
+        fill(&e);
+        let mut out = vec![1; 480 * 2 * 49];
+        e.render_at(&mut out, Some(hora));
+        assert!(out.iter().all(|&v| v == 0) && e.oido().is_none());
+        assert_eq!(e.snapshot().position_ms, 0);
+        hora += 490_000;
+        assert!(a_la_hora(&e, &mut hora, 500, 1.0).abs() < 100, "entra clavada");
+        // El anfitrión va 300 ms por delante: se salta lo que falta.
+        e.sigue(Some(Linea { track: 9, pos_us: 800_000, at_us: hora }), hora);
+        assert!(a_la_hora(&e, &mut hora, 200, 1.0).abs() < 100);
+        // Y 200 ms por detrás: espera.
+        e.sigue(Some(Linea { track: 9, pos_us: 800_000, at_us: hora }), hora);
+        assert!(a_la_hora(&e, &mut hora, 400, 1.0).abs() < 100);
+        // Una diferencia de 12 ms se arrastra sin cortes en unos segundos.
+        let l = e.inner.lock().unwrap().linea.unwrap();
+        e.sigue(Some(Linea { pos_us: l.pos_us + 12_000, ..l }), hora);
+        let antes = a_la_hora(&e, &mut hora, 500, 1.0);
+        assert!((8_000..11_500).contains(&antes), "poco a poco: {antes}");
+        let despues = a_la_hora(&e, &mut hora, 6_000, 1.0);
+        assert!(despues.abs() < 1_500, "{despues}");
+        // Un altavoz cuyo cristal corre 100 millonésimas de más nunca se separa.
+        assert!(a_la_hora(&e, &mut hora, 30_000, 1.0001).abs() < 3_200);
+        // Suelta: vuelve a sonar tal cual.
+        e.sigue(None, hora);
+        let mut out = vec![0; 960];
+        fill(&e);
+        e.render_at(&mut out, Some(hora));
+        assert!(out[0] > 0 && out[1] == -out[0]);
+    }
+
+    #[test]
+    fn far_away_it_jumps_in_the_file_and_without_a_clock_it_stays_quiet() {
+        let e = Engine::new();
+        cuenta(&e, 0);
+        fill(&e);
+        let mut hora = 1_000_000;
+        e.sigue(Some(Linea { track: 9, pos_us: 30_000_000, at_us: hora }), hora);
+        assert_eq!(e.snapshot().position_ms, 30_500);
+        assert_eq!(play_frames(&e, 480), vec![0; 960], "sin saber la hora de salida, silencio");
+        assert!(a_la_hora(&e, &mut hora, 1_000, 1.0).abs() < 100);
+        // La línea de otra canción no estorba a la que suena.
+        e.sigue(Some(Linea { track: 77, pos_us: 0, at_us: hora }), hora);
+        fill(&e);
+        assert!(play_frames(&e, 480).iter().any(|&v| v != 0));
+        // Ni una hora absurda llegada de fuera rompe nada.
+        for l in [i64::MIN, i64::MAX] {
+            e.sigue(Some(Linea { track: 9, pos_us: l, at_us: -l.max(-i64::MAX) }), hora);
+            e.render_at(&mut [0; 960], Some(hora));
+        }
+    }
+
+    #[test]
+    fn one_phone_can_be_the_left_or_the_right_speaker() {
+        let e = Engine::new();
+        cuenta(&e, 1_000);
+        fill(&e);
+        e.set_side(1);
+        play_frames(&e, 480);
+        let out = play_frames(&e, 480);
+        assert!(out[0] > 0 && out.chunks(2).all(|f| f[0] == f[1]));
+        e.set_side(2);
+        let out = play_frames(&e, 480);
+        assert!(out[0] < 0 && out.chunks(2).all(|f| f[0] == f[1]));
+        e.set_side(0);
+        let out = play_frames(&e, 480);
+        assert!(out[0] == -out[1]);
     }
 
     /// Reproduce en bloques hasta el final; devuelve cuántos fotogramas salieron.
