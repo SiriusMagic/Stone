@@ -237,6 +237,8 @@
     <string name="gapless_hint">Spojí skladby bez ticha mezi nimi a přeskočí ticho nahrané na začátku a konci každého souboru.</string>
     <string name="crossfade">Plynulý přechod</string>
     <string name="crossfade_hint">Ztlumí konec každé skladby a plynule nastoupí další.</string>
+    <string name="volume_leveling">Vyrovnat hlasitost</string>
+    <string name="volume_leveling_hint">Všechny skladby hrají stejně nahlas. Každá se změří jednou, ve vašem telefonu; soubor se nemění.</string>
     <string name="notify_new_files">Upozornit na nové soubory</string>
     <string name="audio_output_intro">Podívejte se, který výstup Android právě používá. Pokročilý výběr závisí na systému a připojených zařízeních.</string>
     <string name="audio_output_current">Aktuální výstup</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Udělit přístup</string>
     <string name="device_scan_open_settings">Otevřít nastavení aplikace</string>
     <string name="tags_saved_in_file">Štítky uloženy v původním souboru.</string>
-    <string name="tags_format_unsupported">Upravovat lze jen štítky souborů .mmpt2, MP3, M4A, FLAC a OGG.</string>
+    <string name="tags_format_unsupported">Upravovat lze jen štítky souborů .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC a OGG.</string>
     <string name="audio_mode_sleepy">Spánek</string>
     <string name="audio_mode_sleepy_info" formatted="false">K poslechu v posteli bez rušení ostatních: maximální hlasitost zůstává na 10 % a nejnižší úrovně zní jemně. Šetří baterii.</string>
     <string name="audio_mode_sports">Sport</string>

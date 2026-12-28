@@ -237,6 +237,8 @@
     <string name="gapless_hint">Mahnıları aralarında sükut olmadan birləşdirir və hər faylın əvvəlində və sonunda yazılmış sükutu ötürür.</string>
     <string name="crossfade">Keçid</string>
     <string name="crossfade_hint">Növbəti mahnı başlayarkən hər mahnının sonunu səssizləşdirir.</string>
+    <string name="volume_leveling">Səsi bərabərləşdir</string>
+    <string name="volume_leveling_hint">Bütün mahnılar eyni ucalıqda səslənir. Hər biri telefonunuzda bir dəfə ölçülür; fayl dəyişmir.</string>
     <string name="notify_new_files">Yeni fayllar barədə bildirişlər</string>
     <string name="audio_output_intro">Android-in hazırda hansı çıxışdan istifadə etdiyinə baxın. Genişləndirilmiş seçim sistemdən və qoşulmuş cihazlardan asılıdır.</string>
     <string name="audio_output_current">Cari çıxış</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Giriş ver</string>
     <string name="device_scan_open_settings">Tətbiq ayarlarını aç</string>
     <string name="tags_saved_in_file">Teqlər orijinal faylda saxlanıldı.</string>
-    <string name="tags_format_unsupported">Yalnız .mmpt2, MP3, M4A, FLAC və OGG fayllarının teqləri redaktə edilə bilər.</string>
+    <string name="tags_format_unsupported">Yalnız .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC və OGG fayllarının teqləri redaktə edilə bilər.</string>
     <string name="audio_mode_sleepy">Yuxu</string>
     <string name="audio_mode_sleepy_info" formatted="false">Yataqda narahat olmadan dinləmək üçün: maksimum səs 10 %-də qalır və ən aşağı səviyyələr yumşaq səslənir. Batareyaya qənaət edir.</string>
     <string name="audio_mode_sports">İdman</string>

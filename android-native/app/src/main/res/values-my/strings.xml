@@ -237,6 +237,8 @@
     <string name="gapless_hint">သီချင်းများကို ကြားတွင် တိတ်ဆိတ်မှုမရှိဘဲ ဆက်ပြီး ဖိုင်တစ်ခုစီ၏ အစနှင့် အဆုံးတွင် ရိုက်ကူးထားသော တိတ်ဆိတ်မှုကို ကျော်သည်။</string>
     <string name="crossfade">ချောမွေ့သော ကူးပြောင်းမှု</string>
     <string name="crossfade_hint">နောက်သီချင်း စသည့်အခါ သီချင်းတစ်ပုဒ်စီ၏ အဆုံးတွင် အသံကို လျှော့ချသည်။</string>
+    <string name="volume_leveling">အသံအတိုးအကျယ် ညှိရန်</string>
+    <string name="volume_leveling_hint">သီချင်းအားလုံး တူညီသော အသံအကျယ်ဖြင့် ဖွင့်သည်။ တစ်ပုဒ်စီကို သင့်ဖုန်းတွင် တစ်ကြိမ်သာ တိုင်းတာပြီး ဖိုင်ကို မပြောင်းလဲပါ။</string>
     <string name="notify_new_files">ဖိုင်အသစ် အသိပေးချက်များ</string>
     <string name="audio_output_intro">Android ယခု မည်သည့် အသံထွက်ပေါက်ကို သုံးနေကြောင်း ကြည့်ပါ။ အဆင့်မြင့် ရွေးချယ်မှုသည် စနစ်နှင့် ချိတ်ဆက်ထားသော စက်များပေါ် မူတည်သည်။</string>
     <string name="audio_output_current">လက်ရှိ အသံထွက်ပေါက်</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">ခွင့်ပြုရန်</string>
     <string name="device_scan_open_settings">အက်ပ်ဆက်တင်များ ဖွင့်ရန်</string>
     <string name="tags_saved_in_file">တဂ်များကို မူရင်းဖိုင်ထဲ သိမ်းပြီးပါပြီ။</string>
-    <string name="tags_format_unsupported">.mmpt2, MP3၊ M4A၊ FLAC နှင့် OGG ဖိုင်များ၏ တဂ်များကိုသာ တည်းဖြတ်နိုင်သည်။</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3၊ M4A၊ AAC၊ WAV၊ Opus၊ FLAC နှင့် OGG ဖိုင်များ၏ တဂ်များကိုသာ တည်းဖြတ်နိုင်သည်။</string>
     <string name="audio_mode_sleepy">အိပ်ရေး</string>
     <string name="audio_mode_sleepy_info" formatted="false">အိပ်ရာပေါ်တွင် မနှောင့်ယှက်ဘဲ နားထောင်ရန်: အမြင့်ဆုံးအသံ 10 % တွင်ရှိပြီး အလွန်နိမ့်သော အဆင့်များကို ညင်သာစွာ ကြားရသည်။ ဘက်ထရီ ချွေတာသည်။</string>
     <string name="audio_mode_sports">အားကစား</string>

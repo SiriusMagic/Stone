@@ -237,6 +237,8 @@
     <string name="gapless_hint">Forbinder sange uden stilhed imellem og springer stilheden over, der er optaget i starten og slutningen af hver fil.</string>
     <string name="crossfade">Overtoning</string>
     <string name="crossfade_hint">Toner slutningen af hver sang ned, mens den næste kommer ind.</string>
+    <string name="volume_leveling">Udjævn lydstyrken</string>
+    <string name="volume_leveling_hint">Alle sange spiller lige højt. Hver sang måles én gang på din telefon; filen ændres ikke.</string>
     <string name="notify_new_files">Giv besked om nye filer</string>
     <string name="audio_output_intro">Se, hvilken udgang Android bruger nu. Avanceret valg afhænger af systemet og de tilsluttede enheder.</string>
     <string name="audio_output_current">Aktuel udgang</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Giv adgang</string>
     <string name="device_scan_open_settings">Åbn appindstillinger</string>
     <string name="tags_saved_in_file">Tags gemt i originalfilen.</string>
-    <string name="tags_format_unsupported">Kun tags i .mmpt2, MP3-, M4A-, FLAC- og OGG-filer kan redigeres.</string>
+    <string name="tags_format_unsupported">Kun tags i .mmpt2, MP3-, M4A-, AAC-, WAV-, Opus-, FLAC- og OGG-filer kan redigeres.</string>
     <string name="audio_mode_sleepy">Søvn</string>
     <string name="audio_mode_sleepy_info" formatted="false">Til at lytte i sengen uden at forstyrre: den maksimale lydstyrke bliver på 10 %, og de laveste niveauer lyder blødt. Sparer batteri.</string>
     <string name="audio_mode_sports">Sport</string>

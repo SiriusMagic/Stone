@@ -237,6 +237,8 @@
     <string name="gapless_hint">ਗੀਤਾਂ ਨੂੰ ਵਿਚਕਾਰ ਚੁੱਪ ਤੋਂ ਬਿਨਾਂ ਜੋੜਦਾ ਹੈ ਅਤੇ ਹਰ ਫ਼ਾਈਲ ਦੇ ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦੀ ਰਿਕਾਰਡ ਕੀਤੀ ਚੁੱਪ ਛੱਡ ਦਿੰਦਾ ਹੈ।</string>
     <string name="crossfade">ਹੌਲੀ ਤਬਦੀਲੀ</string>
     <string name="crossfade_hint">ਹਰ ਗੀਤ ਦੇ ਅੰਤ \'ਤੇ ਆਵਾਜ਼ ਘਟਾਉਂਦਾ ਹੈ ਜਦੋਂ ਅਗਲਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="volume_leveling">ਆਵਾਜ਼ ਬਰਾਬਰ ਕਰੋ</string>
+    <string name="volume_leveling_hint">ਸਾਰੇ ਗੀਤ ਇੱਕੋ ਜਿੰਨੀ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਚੱਲਦੇ ਹਨ। ਹਰ ਗੀਤ ਤੁਹਾਡੇ ਫ਼ੋਨ \'ਤੇ ਇੱਕ ਵਾਰ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ; ਫ਼ਾਈਲ ਨਹੀਂ ਬਦਲਦੀ।</string>
     <string name="notify_new_files">ਨਵੀਆਂ ਫ਼ਾਈਲਾਂ ਬਾਰੇ ਸੂਚਨਾਵਾਂ</string>
     <string name="audio_output_intro">ਦੇਖੋ ਕਿ Android ਹੁਣ ਕਿਹੜਾ ਆਊਟਪੁੱਟ ਵਰਤ ਰਿਹਾ ਹੈ। ਉੱਨਤ ਚੋਣ ਸਿਸਟਮ ਅਤੇ ਜੁੜੀਆਂ ਡਿਵਾਈਸਾਂ \'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।</string>
     <string name="audio_output_current">ਮੌਜੂਦਾ ਆਊਟਪੁੱਟ</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">ਪਹੁੰਚ ਦਿਓ</string>
     <string name="device_scan_open_settings">ਐਪ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
     <string name="tags_saved_in_file">ਟੈਗ ਮੂਲ ਫ਼ਾਈਲ ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ।</string>
-    <string name="tags_format_unsupported">ਸਿਰਫ਼ .mmpt2, MP3, M4A, FLAC ਅਤੇ OGG ਫ਼ਾਈਲਾਂ ਦੇ ਟੈਗ ਸੋਧੇ ਜਾ ਸਕਦੇ ਹਨ।</string>
+    <string name="tags_format_unsupported">ਸਿਰਫ਼ .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC ਅਤੇ OGG ਫ਼ਾਈਲਾਂ ਦੇ ਟੈਗ ਸੋਧੇ ਜਾ ਸਕਦੇ ਹਨ।</string>
     <string name="audio_mode_sleepy">ਨੀਂਦ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ਬਿਸਤਰੇ ਵਿੱਚ ਬਿਨਾਂ ਖਲਲ ਸੁਣਨ ਲਈ: ਵੱਧ ਤੋਂ ਵੱਧ ਆਵਾਜ਼ 10 % \'ਤੇ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਬਹੁਤ ਨੀਵੇਂ ਪੱਧਰ ਨਰਮ ਸੁਣਾਈ ਦਿੰਦੇ ਹਨ। ਬੈਟਰੀ ਬਚਾਉਂਦਾ ਹੈ।</string>
     <string name="audio_mode_sports">ਖੇਡਾਂ</string>

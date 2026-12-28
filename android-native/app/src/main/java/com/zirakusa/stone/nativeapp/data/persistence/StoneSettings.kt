@@ -13,6 +13,8 @@ data class StoneSettings(
     val gapless: Boolean = true,
     val crossfade: Boolean = false,
     val crossfadeSeconds: Int = 5,
+    /** «Igualar el volumen» entre canciones. */
+    val volumeLeveling: Boolean = false,
     val notifyNewFiles: Boolean = false,
     val pushNotifications: Boolean = false,
     /** Last custom duration chosen in the sleep timer (minutes). */
@@ -50,6 +52,7 @@ class StoneSettingsStore(context: Context) {
         gapless = db.setting("gapless", "true").toBoolean(),
         crossfade = db.setting("crossfade", "false").toBoolean(),
         crossfadeSeconds = db.setting("crossfadeSeconds", "5").toIntOrNull()?.coerceIn(0, 12) ?: 5,
+        volumeLeveling = db.setting("volumeLeveling", "false").toBoolean(),
         notifyNewFiles = db.setting("notifyNewFiles", "false").toBoolean(),
         pushNotifications = db.setting("pushNotifications", "false").toBoolean(),
         sleepMinutes = db.setting("sleepMinutes", "0").toIntOrNull()?.coerceAtLeast(0) ?: 0,

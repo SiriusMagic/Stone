@@ -237,6 +237,8 @@
     <string name="gapless_hint">آهنگ‌ها را بدون سکوت بینشان به هم وصل می‌کند و از سکوت ضبط‌شده در ابتدا و انتهای هر فایل می‌گذرد.</string>
     <string name="crossfade">گذر نرم</string>
     <string name="crossfade_hint">انتهای هر آهنگ را آرام می‌کند و آهنگ بعدی را به‌آرامی وارد می‌کند.</string>
+    <string name="volume_leveling">یکسان‌سازی بلندی صدا</string>
+    <string name="volume_leveling_hint">همهٔ آهنگ‌ها با بلندی یکسان پخش می‌شوند. هر آهنگ یک بار در تلفن شما اندازه‌گیری می‌شود؛ فایل تغییر نمی‌کند.</string>
     <string name="notify_new_files">اطلاع از فایل‌های جدید</string>
     <string name="audio_output_intro">ببینید Android اکنون از کدام خروجی استفاده می‌کند. انتخاب پیشرفته به سیستم و دستگاه‌های متصل بستگی دارد.</string>
     <string name="audio_output_current">خروجی فعلی</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">دادن دسترسی</string>
     <string name="device_scan_open_settings">باز کردن تنظیمات برنامه</string>
     <string name="tags_saved_in_file">برچسب‌ها در فایل اصلی ذخیره شد.</string>
-    <string name="tags_format_unsupported">فقط برچسب‌های فایل‌های .mmpt2، MP3، M4A، FLAC و OGG قابل ویرایش‌اند.</string>
+    <string name="tags_format_unsupported">فقط برچسب‌های فایل‌های .mmpt2، MP3، M4A، AAC، WAV، Opus، FLAC و OGG قابل ویرایش‌اند.</string>
     <string name="audio_mode_sleepy">خواب</string>
     <string name="audio_mode_sleepy_info" formatted="false">برای گوش دادن در تخت بدون مزاحمت برای دیگران: صدای حداکثر روی ۱۰٪ می‌ماند و پایین‌ترین سطح‌ها نرم شنیده می‌شوند. باتری را حفظ می‌کند.</string>
     <string name="audio_mode_sports">ورزش</string>

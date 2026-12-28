@@ -237,6 +237,8 @@
     <string name="gapless_hint">Une as músicas sem silêncio entre elas e pula o silêncio gravado no início e no fim de cada arquivo.</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_hint">Abaixa o volume no fim de cada música e o aumenta quando a próxima começa.</string>
+    <string name="volume_leveling">Igualar o volume</string>
+    <string name="volume_leveling_hint">Todas as músicas tocam com a mesma intensidade. Cada uma é medida uma vez, no seu telefone; o arquivo não muda.</string>
     <string name="notify_new_files">Notificação de novos arquivos</string>
     <string name="audio_output_intro">Veja a saída que o Android está usando agora. A seleção avançada depende do sistema e do aparelho conectado.</string>
     <string name="audio_output_current">Saída atual</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Conceder permissão</string>
     <string name="device_scan_open_settings">Abrir configurações do app</string>
     <string name="tags_saved_in_file">Tags salvas no arquivo original.</string>
-    <string name="tags_format_unsupported">Só é possível editar as tags de arquivos .mmpt2, MP3, M4A, FLAC e OGG.</string>
+    <string name="tags_format_unsupported">Só é possível editar as tags de arquivos .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC e OGG.</string>
     <string name="audio_mode_sleepy">Dorminhoco</string>
     <string name="audio_mode_sleepy_info" formatted="false">Para ouvir na cama sem incomodar: o volume máximo fica em 10&#160;% e até o nível mais baixo soa suave. Economiza bateria.</string>
     <string name="audio_mode_sports">Esportes</string>

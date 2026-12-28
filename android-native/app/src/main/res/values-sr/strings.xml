@@ -237,6 +237,8 @@
     <string name="gapless_hint">Спаја песме без тишине између њих и прескаче тишину снимљену на почетку и крају сваке датотеке.</string>
     <string name="crossfade">Претапање</string>
     <string name="crossfade_hint">Утишава крај сваке песме док улази следећа.</string>
+    <string name="volume_leveling">Изједначи јачину звука</string>
+    <string name="volume_leveling_hint">Све песме звуче једнако гласно. Свака се мери једном, на вашем телефону; датотека се не мења.</string>
     <string name="notify_new_files">Обавештења о новим датотекама</string>
     <string name="audio_output_intro">Погледајте који излаз Андроид сада користи. Напредни избор зависи од система и повезаних уређаја.</string>
     <string name="audio_output_current">Тренутни излаз</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Одобри приступ</string>
     <string name="device_scan_open_settings">Отвори подешавања апликације</string>
     <string name="tags_saved_in_file">Ознаке су сачуване у оригиналној датотеци.</string>
-    <string name="tags_format_unsupported">Могу да се мењају само ознаке датотека .mmpt2, MP3, M4A, FLAC и OGG.</string>
+    <string name="tags_format_unsupported">Могу да се мењају само ознаке датотека .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC и OGG.</string>
     <string name="audio_mode_sleepy">Спавање</string>
     <string name="audio_mode_sleepy_info" formatted="false">За слушање у кревету без ометања: максимална јачина остаје на 10 %, а најнижи нивои звуче благо. Штеди батерију.</string>
     <string name="audio_mode_sports">Спорт</string>

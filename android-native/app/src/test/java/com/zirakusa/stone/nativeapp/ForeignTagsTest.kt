@@ -8,7 +8,6 @@ import com.zirakusa.stone.nativeapp.data.library.lyrics.EmbeddedLyricsReader
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTagEditor
 import com.zirakusa.stone.nativeapp.data.library.tags.AudioTags
 import com.zirakusa.stone.nativeapp.data.persistence.StoneDatabase
-import org.jaudiotagger.audio.AudioFileIO
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
@@ -22,7 +21,7 @@ import org.robolectric.annotation.Config
 import java.io.File
 
 /**
- * Etiquetas de MP3, M4A, FLAC y OGG sobre archivos reales, diminutos y en silencio (los mismos de Stone Lite): se
+ * Etiquetas de MP3, M4A, FLAC, OGG, Opus, AAC y WAV sobre archivos reales, diminutos y en silencio (los mismos de Stone Lite): se
  * escriben dentro, el audio no cambia y «Deshacer el último cambio» devuelve lo que había.
  */
 @RunWith(RobolectricTestRunner::class)
@@ -45,16 +44,28 @@ class ForeignTagsTest {
     }
 
     private fun fixture(ext: String) = File(context.cacheDir, "tema.$ext").apply {
-        writeBytes(if (ext == "mp3") silentMp3() else ForeignTagsTest::class.java.getResourceAsStream("/tags/silence.$ext")!!.use { it.readBytes() })
+        writeBytes(if (ext == "mp3") silentMp3() else ForeignTagsTest::class.java.getResourceAsStream("/tags/silence.$ext")?.use { it.readBytes() }
+            ?: File("../motor/tests/fixtures/${if (ext == "wav") "tono24.wav" else "tono.$ext"}").readBytes())
+    }
+
+    /** El sonido del archivo: en FLAC, todo lo que sigue a los bloques de datos; en MP3 y AAC, el final. */
+    private fun sound(ext: String, file: File): List<Byte> {
+        val bytes = file.readBytes()
+        if (ext != "flac") return bytes.takeLast(200)
+        var at = 4
+        while (true) {
+            val last = bytes[at] < 0
+            at += 4 + (1..3).fold(0) { n, i -> n * 256 + (bytes[at + i].toInt() and 255) }
+            if (last) return bytes.drop(at).also { assertTrue(it.isNotEmpty()) }
+        }
     }
 
     private fun song(file: File) = Song("file://${file.absolutePath}", "tema", "", "", "", 1_000, file.length(), 1)
 
     @Test fun everyFieldTheCoverAndTheLyricsRoundTripWithTheAudioIntact() {
-        listOf("mp3", "m4a", "flac", "ogg").forEach { ext ->
+        listOf("mp3", "m4a", "flac", "ogg", "opus", "aac", "wav").forEach { ext ->
             val file = fixture(ext); val uri = song(file).uri
-            val audio = file.readBytes().takeLast(200)
-            val header = AudioFileIO.read(file).audioHeader
+            val audio = sound(ext, file)
             editor.write(uri, AudioTags("Luz", "Ana", "Día", "Folk", "spa", cover = jpeg, lyrics = "Uno\nDos"))
             assertEquals(ext, AudioTags("Luz", "Ana", "Día", "Folk", "spa"), editor.read(uri))
             assertArrayEquals(ext, jpeg, editor.cover(uri))
@@ -63,10 +74,8 @@ class ForeignTagsTest {
             editor.writeLyrics(uri, "[00:01.00]Tres")
             assertEquals(ext, "Luz", editor.read(uri).title); assertArrayEquals(ext, jpeg, editor.cover(uri))
             assertEquals(ext, "[00:01.00]Tres", editor.lyrics(uri))
-            val after = AudioFileIO.read(file).audioHeader
-            assertEquals(ext, header.preciseTrackLength, after.preciseTrackLength, 0.03)
-            assertEquals(ext, header.sampleRateAsNumber, after.sampleRateAsNumber)
-            if (ext == "mp3" || ext == "flac") assertEquals("$ext: el audio se copia tal cual", audio, file.readBytes().takeLast(200))
+            // La duración la comprueba el motor en cada escritura; en WAV, OGG, Opus y M4A el final no es solo sonido.
+            if (ext == "mp3" || ext == "flac" || ext == "aac") assertEquals("$ext: el audio se copia tal cual", audio, sound(ext, file))
         }
     }
 
@@ -85,7 +94,7 @@ class ForeignTagsTest {
     }
 
     @Test fun aDamagedFileStaysByteForByteAndLeavesNoCopies() {
-        listOf("mp3", "m4a", "flac", "ogg").forEach { ext ->
+        listOf("mp3", "m4a", "flac", "ogg", "opus", "aac", "wav").forEach { ext ->
             val file = File(context.cacheDir, "roto.$ext").apply { writeBytes(ByteArray(3_000) { (it * 7).toByte() }) }
             val before = file.readBytes()
             assertTrue(ext, runCatching { editor.write(song(file).uri, AudioTags("X")) }.isFailure)

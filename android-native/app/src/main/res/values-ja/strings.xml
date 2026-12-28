@@ -237,6 +237,8 @@
     <string name="gapless_hint">曲と曲の間を無音なしでつなぎ、各ファイルの最初と最後に録音された無音を飛ばします。</string>
     <string name="crossfade">クロスフェード</string>
     <string name="crossfade_hint">曲の終わりで音量を下げ、次の曲の始まりで徐々に上げます。</string>
+    <string name="volume_leveling">音量をそろえる</string>
+    <string name="volume_leveling_hint">どの曲も同じ大きさで再生します。各曲はスマートフォン上で一度だけ測定され、ファイルは変更されません。</string>
     <string name="notify_new_files">新しいファイルを通知</string>
     <string name="audio_output_intro">Android が現在使っている出力を確認できます。詳細な選択はシステムと接続中のデバイスによります。</string>
     <string name="audio_output_current">現在の出力</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">アクセスを許可</string>
     <string name="device_scan_open_settings">アプリの設定を開く</string>
     <string name="tags_saved_in_file">タグを元のファイルに保存しました。</string>
-    <string name="tags_format_unsupported">編集できるのは .mmpt2、MP3、M4A、FLAC、OGG ファイルのタグだけです。</string>
+    <string name="tags_format_unsupported">編集できるのは .mmpt2、MP3、M4A、AAC、WAV、Opus、FLAC、OGG ファイルのタグだけです。</string>
     <string name="audio_mode_sleepy">おやすみ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ベッドで誰の邪魔もせずに聴くためのモード：最大音量は 10 % にとどまり、最小レベルもやわらかく聞こえます。バッテリーを節約します。</string>
     <string name="audio_mode_sports">スポーツ</string>

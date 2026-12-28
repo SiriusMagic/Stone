@@ -237,6 +237,8 @@
     <string name="gapless_hint">Menyambung lagu tanpa hening di antaranya dan melewati hening yang terekam di awal dan akhir setiap file.</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_hint">Memelankan akhir setiap lagu dan menaikkan volume saat lagu berikutnya dimulai.</string>
+    <string name="volume_leveling">Samakan volume</string>
+    <string name="volume_leveling_hint">Semua lagu terdengar sama kerasnya. Setiap lagu diukur sekali di ponsel Anda; filenya tidak berubah.</string>
     <string name="notify_new_files">Beri tahu file baru</string>
     <string name="audio_output_intro">Lihat output yang sedang dipakai Android. Pilihan lanjutan bergantung pada sistem dan perangkat yang terhubung.</string>
     <string name="audio_output_current">Output saat ini</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Izinkan akses</string>
     <string name="device_scan_open_settings">Buka pengaturan aplikasi</string>
     <string name="tags_saved_in_file">Tag disimpan di file asli.</string>
-    <string name="tags_format_unsupported">Hanya tag file .mmpt2, MP3, M4A, FLAC, dan OGG yang dapat diedit.</string>
+    <string name="tags_format_unsupported">Hanya tag file .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC, dan OGG yang dapat diedit.</string>
     <string name="audio_mode_sleepy">Tidur</string>
     <string name="audio_mode_sleepy_info" formatted="false">Untuk mendengarkan di tempat tidur tanpa mengganggu siapa pun: volume maksimum tetap 10 % dan level terendah pun terdengar lembut. Hemat baterai.</string>
     <string name="audio_mode_sports">Olahraga</string>

@@ -237,6 +237,8 @@
     <string name="gapless_hint">ዘፈኖችን በመካከላቸው ዝምታ ሳይኖር ያገናኛል እና በእያንዳንዱ ፋይል መጀመሪያ እና መጨረሻ የተቀዳውን ዝምታ ይዘላል።</string>
     <string name="crossfade">ለስላሳ ሽግግር</string>
     <string name="crossfade_hint">በእያንዳንዱ ዘፈን መጨረሻ ድምፁን ይቀንሳል ቀጣዩ ሲገባ።</string>
+    <string name="volume_leveling">ድምፅ አመጣጥን</string>
+    <string name="volume_leveling_hint">ሁሉም ዘፈኖች በእኩል ድምፅ ይጫወታሉ። እያንዳንዱ በስልክህ ላይ አንድ ጊዜ ይለካል፤ ፋይሉ አይቀየርም።</string>
     <string name="notify_new_files">ስለ አዲስ ፋይሎች ማሳወቂያዎች</string>
     <string name="audio_output_intro">Android አሁን የትኛውን ውፅዓት እንደሚጠቀም ይመልከቱ። የላቀ ምርጫ በስርዓቱ እና በተገናኙ መሣሪያዎች ይወሰናል።</string>
     <string name="audio_output_current">የአሁኑ ውፅዓት</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">መዳረሻ ስጥ</string>
     <string name="device_scan_open_settings">የመተግበሪያ ቅንብሮችን ክፈት</string>
     <string name="tags_saved_in_file">መለያዎቹ በመጀመሪያው ፋይል ውስጥ ተቀምጠዋል።</string>
-    <string name="tags_format_unsupported">የ.mmpt2፣ MP3፣ M4A፣ FLAC እና OGG ፋይሎች መለያዎች ብቻ ናቸው ሊስተካከሉ የሚችሉት።</string>
+    <string name="tags_format_unsupported">የ.mmpt2፣ MP3፣ M4A፣ AAC፣ WAV፣ Opus፣ FLAC እና OGG ፋይሎች መለያዎች ብቻ ናቸው ሊስተካከሉ የሚችሉት።</string>
     <string name="audio_mode_sleepy">እንቅልፍ</string>
     <string name="audio_mode_sleepy_info" formatted="false">በአልጋ ላይ ያለ መረበሽ ለማዳመጥ፦ ከፍተኛው ድምፅ በ10 % ይቆያል እና በጣም ዝቅተኛ ደረጃዎች ለስላሳ ሆነው ይሰማሉ። ባትሪ ይቆጥባል።</string>
     <string name="audio_mode_sports">ስፖርት</string>

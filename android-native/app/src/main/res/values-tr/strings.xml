@@ -237,6 +237,8 @@
     <string name="gapless_hint">Şarkıları aralarında sessizlik olmadan birleştirir ve her dosyanın başında ve sonunda kaydedilmiş sessizliği atlar.</string>
     <string name="crossfade">Çapraz geçiş</string>
     <string name="crossfade_hint">Her şarkının sonunda sesi azaltır ve sonraki başlarken artırır.</string>
+    <string name="volume_leveling">Ses düzeyini eşitle</string>
+    <string name="volume_leveling_hint">Tüm şarkılar aynı yükseklikte çalar. Her biri telefonunuzda bir kez ölçülür; dosya değişmez.</string>
     <string name="notify_new_files">Yeni dosyaları bildir</string>
     <string name="audio_output_intro">Android\'in şu an hangi çıkışı kullandığını görün. Gelişmiş seçim sisteme ve bağlı cihazlara bağlıdır.</string>
     <string name="audio_output_current">Mevcut çıkış</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Erişime izin ver</string>
     <string name="device_scan_open_settings">Uygulama ayarlarını aç</string>
     <string name="tags_saved_in_file">Etiketler orijinal dosyaya kaydedildi.</string>
-    <string name="tags_format_unsupported">Yalnızca .mmpt2, MP3, M4A, FLAC ve OGG dosyalarının etiketleri düzenlenebilir.</string>
+    <string name="tags_format_unsupported">Yalnızca .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC ve OGG dosyalarının etiketleri düzenlenebilir.</string>
     <string name="audio_mode_sleepy">Uyku</string>
     <string name="audio_mode_sleepy_info" formatted="false">Kimseyi rahatsız etmeden yatakta dinlemek için: en yüksek ses %10\'da kalır ve en düşük seviye bile yumuşak duyulur. Pil tasarrufu sağlar.</string>
     <string name="audio_mode_sports">Spor</string>

@@ -237,6 +237,8 @@
     <string name="gapless_hint">ഗാനങ്ങളെ ഇടയിൽ നിശ്ശബ്ദതയില്ലാതെ ചേർക്കുകയും ഓരോ ഫയലിന്റെയും തുടക്കത്തിലും ഒടുക്കത്തിലും റെക്കോർഡ് ചെയ്ത നിശ്ശബ്ദത ഒഴിവാക്കുകയും ചെയ്യുന്നു.</string>
     <string name="crossfade">സുഗമമായ മാറ്റം</string>
     <string name="crossfade_hint">അടുത്ത ഗാനം തുടങ്ങുമ്പോൾ ഓരോ ഗാനത്തിന്റെയും ഒടുവിൽ ശബ്ദം കുറയ്ക്കുന്നു.</string>
+    <string name="volume_leveling">ശബ്ദനില തുല്യമാക്കുക</string>
+    <string name="volume_leveling_hint">എല്ലാ ഗാനങ്ങളും ഒരേ ശബ്ദനിലയിൽ കേൾക്കാം. ഓരോന്നും നിങ്ങളുടെ ഫോണിൽ ഒരിക്കൽ അളക്കുന്നു; ഫയൽ മാറുന്നില്ല.</string>
     <string name="notify_new_files">പുതിയ ഫയലുകളുടെ അറിയിപ്പുകൾ</string>
     <string name="audio_output_intro">Android ഇപ്പോൾ ഏത് ഔട്ട്‌പുട്ട് ഉപയോഗിക്കുന്നുവെന്ന് കാണുക. വിപുലമായ തിരഞ്ഞെടുപ്പ് സിസ്റ്റത്തെയും ബന്ധിപ്പിച്ച ഉപകരണങ്ങളെയും ആശ്രയിച്ചിരിക്കുന്നു.</string>
     <string name="audio_output_current">നിലവിലെ ഔട്ട്‌പുട്ട്</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">ആക്‌സസ് നൽകുക</string>
     <string name="device_scan_open_settings">ആപ്പ് ക്രമീകരണങ്ങൾ തുറക്കുക</string>
     <string name="tags_saved_in_file">ടാഗുകൾ യഥാർത്ഥ ഫയലിൽ സംരക്ഷിച്ചു.</string>
-    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, FLAC, OGG ഫയലുകളുടെ ടാഗുകൾ മാത്രമേ എഡിറ്റ് ചെയ്യാനാകൂ.</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC, OGG ഫയലുകളുടെ ടാഗുകൾ മാത്രമേ എഡിറ്റ് ചെയ്യാനാകൂ.</string>
     <string name="audio_mode_sleepy">ഉറക്കം</string>
     <string name="audio_mode_sleepy_info" formatted="false">കിടക്കയിൽ ശല്യമില്ലാതെ കേൾക്കാൻ: പരമാവധി ശബ്ദം 10 % ൽ നിൽക്കും, വളരെ താഴ്ന്ന നിലകൾ മൃദുവായി കേൾക്കും. ബാറ്ററി ലാഭിക്കുന്നു.</string>
     <string name="audio_mode_sports">കായികം</string>

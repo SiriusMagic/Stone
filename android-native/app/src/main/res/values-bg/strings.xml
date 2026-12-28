@@ -237,6 +237,8 @@
     <string name="gapless_hint">Свързва песните без тишина помежду им и пропуска тишината, записана в началото и края на всеки файл.</string>
     <string name="crossfade">Плавен преход</string>
     <string name="crossfade_hint">Заглушава края на всяка песен, докато влиза следващата.</string>
+    <string name="volume_leveling">Изравняване на звука</string>
+    <string name="volume_leveling_hint">Всички песни звучат еднакво силно. Всяка се измерва веднъж на телефона ви; файлът не се променя.</string>
     <string name="notify_new_files">Известяване за нови файлове</string>
     <string name="audio_output_intro">Вижте кой изход използва Android сега. Разширеният избор зависи от системата и свързаните устройства.</string>
     <string name="audio_output_current">Текущ изход</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Предоставяне на достъп</string>
     <string name="device_scan_open_settings">Отваряне на настройките на приложението</string>
     <string name="tags_saved_in_file">Етикетите са запазени в оригиналния файл.</string>
-    <string name="tags_format_unsupported">Могат да се редактират само етикетите на файлове .mmpt2, MP3, M4A, FLAC и OGG.</string>
+    <string name="tags_format_unsupported">Могат да се редактират само етикетите на файлове .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC и OGG.</string>
     <string name="audio_mode_sleepy">Сън</string>
     <string name="audio_mode_sleepy_info" formatted="false">За слушане в леглото, без да пречите: максималната сила на звука остава на 10% и най-ниските нива звучат меко. Пести батерията.</string>
     <string name="audio_mode_sports">Спорт</string>

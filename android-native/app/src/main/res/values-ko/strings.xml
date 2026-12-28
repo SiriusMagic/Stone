@@ -237,6 +237,8 @@
     <string name="gapless_hint">노래 사이를 무음 없이 이어 주고, 각 파일의 시작과 끝에 녹음된 무음을 건너뜁니다.</string>
     <string name="crossfade">크로스페이드</string>
     <string name="crossfade_hint">노래가 끝날 때 볼륨을 줄이고 다음 노래가 시작될 때 점점 키웁니다.</string>
+    <string name="volume_leveling">음량 맞추기</string>
+    <string name="volume_leveling_hint">모든 노래가 같은 크기로 재생됩니다. 각 노래는 휴대전화에서 한 번만 측정하며 파일은 바뀌지 않습니다.</string>
     <string name="notify_new_files">새 파일 알림</string>
     <string name="audio_output_intro">Android가 현재 사용하는 출력을 확인하세요. 고급 선택은 시스템과 연결된 기기에 따라 다릅니다.</string>
     <string name="audio_output_current">현재 출력</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">접근 허용</string>
     <string name="device_scan_open_settings">앱 설정 열기</string>
     <string name="tags_saved_in_file">태그를 원본 파일에 저장했습니다.</string>
-    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, FLAC, OGG 파일의 태그만 편집할 수 있습니다.</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC, OGG 파일의 태그만 편집할 수 있습니다.</string>
     <string name="audio_mode_sleepy">수면</string>
     <string name="audio_mode_sleepy_info" formatted="false">다른 사람을 방해하지 않고 침대에서 듣기 위한 모드: 최대 볼륨이 10 %로 유지되고 가장 낮은 단계도 부드럽게 들립니다. 배터리를 절약합니다.</string>
     <string name="audio_mode_sports">스포츠</string>

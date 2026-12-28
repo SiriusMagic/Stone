@@ -237,6 +237,8 @@
     <string name="gapless_hint">Voegt nummers samen zonder stilte ertussen en slaat de stilte over die aan het begin en einde van elk bestand is opgenomen.</string>
     <string name="crossfade">Vloeiende overgang</string>
     <string name="crossfade_hint">Laat het einde van elk nummer wegsterven en het volgende rustig opkomen.</string>
+    <string name="volume_leveling">Volume gelijkmaken</string>
+    <string name="volume_leveling_hint">Alle nummers klinken even hard. Elk nummer wordt één keer op je telefoon gemeten; het bestand verandert niet.</string>
     <string name="notify_new_files">Melden bij nieuwe bestanden</string>
     <string name="audio_output_intro">Bekijk welke uitvoer Android nu gebruikt. Geavanceerde keuze hangt af van het systeem en de verbonden apparaten.</string>
     <string name="audio_output_current">Huidige uitvoer</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Toegang geven</string>
     <string name="device_scan_open_settings">App-instellingen openen</string>
     <string name="tags_saved_in_file">Tags opgeslagen in het originele bestand.</string>
-    <string name="tags_format_unsupported">Alleen tags van .mmpt2, MP3-, M4A-, FLAC- en OGG-bestanden kunnen worden bewerkt.</string>
+    <string name="tags_format_unsupported">Alleen tags van .mmpt2, MP3-, M4A-, AAC-, WAV-, Opus-, FLAC- en OGG-bestanden kunnen worden bewerkt.</string>
     <string name="audio_mode_sleepy">Slapen</string>
     <string name="audio_mode_sleepy_info" formatted="false">Om in bed te luisteren zonder anderen te storen: het maximumvolume blijft op 10% en de laagste niveaus klinken zacht. Bespaart batterij.</string>
     <string name="audio_mode_sports">Sport</string>

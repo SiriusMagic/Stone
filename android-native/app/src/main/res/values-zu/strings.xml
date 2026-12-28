@@ -237,6 +237,8 @@
     <string name="gapless_hint">Ixhuma izingoma ngaphandle kokuthula phakathi kwazo futhi yeqe ukuthula okuqoshwe ekuqaleni nasekugcineni kwefayela ngalinye.</string>
     <string name="crossfade">Ukushintsha kancane</string>
     <string name="crossfade_hint">Yehlisa umsindo ekupheleni kwengoma ngayinye ngenkathi elandelayo ingena.</string>
+    <string name="volume_leveling">Linganisa ivolumu</string>
+    <string name="volume_leveling_hint">Zonke izingoma zizwakala ngokulinganayo. Ingoma ngayinye ilinganiswa kanye efonini yakho; ifayela alishintshi.</string>
     <string name="notify_new_files">Izaziso zamafayela amasha</string>
     <string name="audio_output_intro">Bona ukuthi iyiphi indlela yokuphuma i-Android eyisebenzisayo manje. Ukukhetha okuthuthukisiwe kuncike kusistimu nakumadivayisi axhunyiwe.</string>
     <string name="audio_output_current">Ukuphuma kwamanje</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Nika ukufinyelela</string>
     <string name="device_scan_open_settings">Vula izilungiselelo zohlelo</string>
     <string name="tags_saved_in_file">Amathegi agcinwe efayeleni lokuqala.</string>
-    <string name="tags_format_unsupported">Kungahlelwa kuphela omaka bamafayela e-.mmpt2, MP3, M4A, FLAC ne-OGG.</string>
+    <string name="tags_format_unsupported">Kungahlelwa kuphela omaka bamafayela e-.mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC ne-OGG.</string>
     <string name="audio_mode_sleepy">Ukulala</string>
     <string name="audio_mode_sleepy_info" formatted="false">Ukulalela embhedeni ngaphandle kokuphazamiseka: ivolumu ephezulu ihlala ku-10 % futhi amazinga aphansi kakhulu azwakala ethambile. Yonga ibhethri.</string>
     <string name="audio_mode_sports">Ezemidlalo</string>

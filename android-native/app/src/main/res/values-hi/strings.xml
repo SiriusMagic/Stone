@@ -237,6 +237,8 @@
     <string name="gapless_hint">गानों को बीच में बिना ख़ामोशी के जोड़ता है और हर फ़ाइल की शुरुआत और अंत में रिकॉर्ड हुई ख़ामोशी छोड़ देता है।</string>
     <string name="crossfade">क्रॉसफ़ेड</string>
     <string name="crossfade_hint">हर गाने के अंत में वॉल्यूम घटाता है और अगला गाना शुरू होने पर बढ़ाता है।</string>
+    <string name="volume_leveling">आवाज़ बराबर करें</string>
+    <string name="volume_leveling_hint">सभी गाने एक जैसी तेज़ आवाज़ में बजते हैं। हर गाना आपके फ़ोन पर एक बार मापा जाता है; फ़ाइल नहीं बदलती।</string>
     <string name="notify_new_files">नई फ़ाइलों की सूचना</string>
     <string name="audio_output_intro">देखें कि Android अभी कौन-सा आउटपुट इस्तेमाल कर रहा है। उन्नत चयन सिस्टम और जुड़े डिवाइस पर निर्भर करता है।</string>
     <string name="audio_output_current">मौजूदा आउटपुट</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">अनुमति दें</string>
     <string name="device_scan_open_settings">ऐप सेटिंग खोलें</string>
     <string name="tags_saved_in_file">टैग मूल फ़ाइल में सहेजे गए।</string>
-    <string name="tags_format_unsupported">केवल .mmpt2, MP3, M4A, FLAC और OGG फ़ाइलों के टैग संपादित किए जा सकते हैं।</string>
+    <string name="tags_format_unsupported">केवल .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC और OGG फ़ाइलों के टैग संपादित किए जा सकते हैं।</string>
     <string name="audio_mode_sleepy">नींद</string>
     <string name="audio_mode_sleepy_info" formatted="false">बिस्तर में बिना किसी को परेशान किए सुनने के लिए: अधिकतम वॉल्यूम 10 % पर रहता है और सबसे कम लेवल भी नरम लगता है। बैटरी बचाता है।</string>
     <string name="audio_mode_sports">खेल</string>

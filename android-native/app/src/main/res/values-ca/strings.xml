@@ -237,6 +237,8 @@
     <string name="gapless_hint">Uneix les cançons sense silenci entre elles i salta el silenci gravat a l\'inici i al final de cada fitxer.</string>
     <string name="crossfade">Transició suau</string>
     <string name="crossfade_hint">Esvaeix el final de cada cançó mentre entra la següent.</string>
+    <string name="volume_leveling">Iguala el volum</string>
+    <string name="volume_leveling_hint">Totes les cançons sonen igual de fort. Cadascuna es mesura un cop, al teu telèfon; el fitxer no canvia.</string>
     <string name="notify_new_files">Avisa de fitxers nous</string>
     <string name="audio_output_intro">Mira quina sortida fa servir ara Android. La selecció avançada depèn del sistema i dels dispositius connectats.</string>
     <string name="audio_output_current">Sortida actual</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Concedeix l\'accés</string>
     <string name="device_scan_open_settings">Obre la configuració de l\'aplicació</string>
     <string name="tags_saved_in_file">Etiquetes desades al fitxer original.</string>
-    <string name="tags_format_unsupported">Només es poden editar les etiquetes dels fitxers .mmpt2, MP3, M4A, FLAC i OGG.</string>
+    <string name="tags_format_unsupported">Només es poden editar les etiquetes dels fitxers .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC i OGG.</string>
     <string name="audio_mode_sleepy">Son</string>
     <string name="audio_mode_sleepy_info" formatted="false">Per escoltar al llit sense molestar: el volum màxim es queda al 10% i els nivells més baixos sonen suaus. Estalvia bateria.</string>
     <string name="audio_mode_sports">Esport</string>

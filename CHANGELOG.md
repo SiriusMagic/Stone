@@ -1,3 +1,15 @@
+# Stone Kotlin 2.1.0
+
+- **Igualar el volumen** (Ajustes, junto a Crossfade; apagado de fábrica): todas las canciones suenan igual de fuerte. Stone
+  mide cada una una sola vez, en el teléfono, y sube o baja la canción entera; no comprime nada ni cambia el archivo. La
+  primera vez que suena una canción el volumen se ajusta suavemente a los pocos segundos; después entra ya igualada. Las
+  muy fuertes sonarán más bajas: es lo que las iguala con las demás. Apagado, el sonido sale idéntico al de antes.
+- **Etiquetas, portada y letra también en WAV, AAC y Opus.** Ahora las escribe el motor de Stone en Rust para todos los
+  formatos; el audio se copia tal cual y lo que no editas se queda como estaba. En los videos siguen sin escribirse dentro.
+- **Letras guardadas en un WAV:** ahora se leen.
+- Fuera jaudiotagger, la única pieza con licencia LGPL.
+- MCP: `settings_set_volume_leveling`; el dato, en `settings_get`. Arka: «iguala el volumen de mis canciones».
+
 # Stone Kotlin 2.0.0
 
 Stone y Stone Lite se unen: una sola app para toda tu música y tus videos.

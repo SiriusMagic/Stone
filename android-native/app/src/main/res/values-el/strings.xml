@@ -237,6 +237,8 @@
     <string name="gapless_hint">Ενώνει τα τραγούδια χωρίς σιωπή ανάμεσά τους και παραλείπει τη σιωπή που έχει ηχογραφηθεί στην αρχή και στο τέλος κάθε αρχείου.</string>
     <string name="crossfade">Σταδιακή μετάβαση</string>
     <string name="crossfade_hint">Χαμηλώνει το τέλος κάθε τραγουδιού ενώ μπαίνει το επόμενο.</string>
+    <string name="volume_leveling">Εξίσωση έντασης</string>
+    <string name="volume_leveling_hint">Όλα τα τραγούδια ακούγονται το ίδιο δυνατά. Το καθένα μετριέται μία φορά στο τηλέφωνό σας· το αρχείο δεν αλλάζει.</string>
     <string name="notify_new_files">Ειδοποίηση για νέα αρχεία</string>
     <string name="audio_output_intro">Δείτε ποια έξοδο χρησιμοποιεί τώρα το Android. Η προηγμένη επιλογή εξαρτάται από το σύστημα και τις συνδεδεμένες συσκευές.</string>
     <string name="audio_output_current">Τρέχουσα έξοδος</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Παροχή πρόσβασης</string>
     <string name="device_scan_open_settings">Άνοιγμα ρυθμίσεων εφαρμογής</string>
     <string name="tags_saved_in_file">Οι ετικέτες αποθηκεύτηκαν στο αρχικό αρχείο.</string>
-    <string name="tags_format_unsupported">Μπορούν να επεξεργαστούν μόνο οι ετικέτες αρχείων .mmpt2, MP3, M4A, FLAC και OGG.</string>
+    <string name="tags_format_unsupported">Μπορούν να επεξεργαστούν μόνο οι ετικέτες αρχείων .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC και OGG.</string>
     <string name="audio_mode_sleepy">Ύπνος</string>
     <string name="audio_mode_sleepy_info" formatted="false">Για ακρόαση στο κρεβάτι χωρίς να ενοχλείτε: η μέγιστη ένταση μένει στο 10% και τα χαμηλότερα επίπεδα ακούγονται απαλά. Εξοικονομεί μπαταρία.</string>
     <string name="audio_mode_sports">Άθληση</string>

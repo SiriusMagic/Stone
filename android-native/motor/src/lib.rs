@@ -10,9 +10,11 @@
 //! - [`escritor`], [`escritor_video`]: escritura de `.mmpt2` y `.mmpt5`.
 //! - [`convertir`]: canción o vídeo corriente → formato propio (opcional; decodifica Android).
 //! - [`etiquetas`], [`mp4meta`]: ficha, letra y portada de los archivos corrientes (solo datos, nunca el sonido).
+//! - [`etiquetar`]: escribe ficha, letra y portada dentro de los archivos corrientes, sin tocar el sonido.
 //! - [`tramo`]: un trozo de un archivo visto como archivo entero.
 //! - [`player`]: reproductor (colchón, sin cortes entre canciones, fundidos) que alimenta la salida de sonido.
 //! - [`dsp`]: ecualizador de 10 bandas, refuerzo de volumen y limitador.
+//! - [`volumen`]: lo fuerte que suena cada canción y su ganancia («Igualar el volumen»).
 //! - `output` (solo Android): la salida de sonido AAudio que pide sonido al reproductor.
 //! - `video` (solo Android): pinta el vídeo en la superficie al ritmo del sonido.
 //! - `jni` (solo Android): el puente fino que usa Kotlin (`motor/MotorNative.kt`).
@@ -22,6 +24,7 @@ pub mod convertir;
 pub mod dsp;
 pub mod escritor;
 pub mod escritor_video;
+pub mod etiquetar;
 pub mod etiquetas;
 pub mod ficha;
 pub mod mmpt2;
@@ -31,6 +34,7 @@ pub mod player;
 pub mod sonido;
 pub mod stretch;
 pub mod tramo;
+pub mod volumen;
 
 #[cfg(target_os = "android")]
 mod ajeno;

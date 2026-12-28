@@ -237,6 +237,8 @@
     <string name="gapless_hint">מחבר שירים בלי שקט ביניהם ומדלג על השקט שהוקלט בתחילת כל קובץ ובסופו.</string>
     <string name="crossfade">מעבר רך</string>
     <string name="crossfade_hint">מנמיך את סוף כל שיר ומעלה בהדרגה את הבא.</string>
+    <string name="volume_leveling">השוואת עוצמת הקול</string>
+    <string name="volume_leveling_hint">כל השירים מתנגנים באותה עוצמה. כל שיר נמדד פעם אחת בטלפון שלך; הקובץ לא משתנה.</string>
     <string name="notify_new_files">התראה על קבצים חדשים</string>
     <string name="audio_output_intro">בדקו באיזו יציאה Android משתמשת עכשיו. בחירה מתקדמת תלויה במערכת ובמכשירים המחוברים.</string>
     <string name="audio_output_current">היציאה הנוכחית</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">מתן גישה</string>
     <string name="device_scan_open_settings">פתיחת הגדרות האפליקציה</string>
     <string name="tags_saved_in_file">התגים נשמרו בקובץ המקורי.</string>
-    <string name="tags_format_unsupported">אפשר לערוך רק תגיות של קובצי .mmpt2, MP3,‏ M4A,‏ FLAC ו-OGG.</string>
+    <string name="tags_format_unsupported">אפשר לערוך רק תגיות של קובצי .mmpt2, MP3,‏ M4A,‏ AAC,‏ WAV,‏ Opus,‏ FLAC ו-OGG.</string>
     <string name="audio_mode_sleepy">שינה</string>
     <string name="audio_mode_sleepy_info" formatted="false">להאזנה במיטה בלי להפריע לאף אחד: עוצמת הקול המרבית נשארת על 10% והרמות הנמוכות ביותר נשמעות רכות. חוסך סוללה.</string>
     <string name="audio_mode_sports">ספורט</string>

@@ -52,8 +52,8 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
   aprobación; `changes` es un array JSON) y `set_lyrics` (texto o LRC; vacío borra). Todas piden aprobación en el teléfono.
 - **appearance**: `get`, `set_theme`, `set_accent`, `set_look`, `reset_look`.
 - **audio**: `get_levels`, `set_level` (techo de volumen y ganancia de cada modo), `reset_levels`.
-- **settings**: `get`, `set_language`, `set_audio_mode`, `set_transitions`, `set_hardware_acceleration`,
-  `set_play_with_others`, `set_option`.
+- **settings**: `get`, `set_language`, `set_audio_mode`, `set_transitions`, `set_volume_leveling` («Igualar el volumen»),
+  `set_hardware_acceleration`, `set_play_with_others`, `set_option`.
 - **library / playlist (extra)**: `library_set_favorite`, `playlist_rename`, `playlist_delete`.
 - **archivos ocultos** (Ajustes › Archivos ocultos): `library_hidden_list` (lo oculto, con `recording` para las grabaciones
   de voz y llamadas que Stone oculta solo), `library_hide` (`songIds`; el archivo sigue en el teléfono) y
@@ -120,9 +120,9 @@ una sola vez por lote; con "Acceso a todos los archivos" (Seguridad) deja de ped
 - `metadata_rename`: plantillas `{title} {artist} {album} {file} {date} {n} {n:2}`, `clean`
   (quita `_`, extensiones, `[1080p]`, `x264`, IDs de YouTube…) y `find`/`replace` con regex.
 - Los lotes devuelven `total`, `updated`, `failed`, `durationMs`, `batchId` y un resultado por elemento.
-- Las letras guardadas por API también se escriben dentro del archivo cuando es un `.mmpt2`, MP3, M4A, FLAC u OGG
-  y Android ya lo permite: `embeddedInFile: true`. `metadata_undo` restaura también el archivo. La ficha de un WAV, AAC
-  u Opus no se escribe; los cambios de un video se guardan en Stone.
+- Las letras guardadas por API también se escriben dentro del archivo cuando es un `.mmpt2`, MP3, M4A, FLAC, OGG, Opus,
+  AAC o WAV y Android ya lo permite: `embeddedInFile: true`. `metadata_undo` restaura también el archivo. Los
+  cambios de un video se guardan en Stone.
 
 ### Lotes grandes, trabajos y límites de lrclib.net / iTunes
 

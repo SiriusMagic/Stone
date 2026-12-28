@@ -237,6 +237,8 @@
     <string name="gapless_hint">Łączy utwory bez ciszy między nimi i pomija ciszę nagraną na początku i końcu każdego pliku.</string>
     <string name="crossfade">Płynne przejście</string>
     <string name="crossfade_hint">Wycisza koniec każdego utworu, a następny płynnie się pojawia.</string>
+    <string name="volume_leveling">Wyrównaj głośność</string>
+    <string name="volume_leveling_hint">Wszystkie utwory brzmią tak samo głośno. Każdy jest mierzony raz, w telefonie; plik się nie zmienia.</string>
     <string name="notify_new_files">Powiadamiaj o nowych plikach</string>
     <string name="audio_output_intro">Sprawdź, którego wyjścia Android używa teraz. Zaawansowany wybór zależy od systemu i podłączonych urządzeń.</string>
     <string name="audio_output_current">Bieżące wyjście</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Przyznaj dostęp</string>
     <string name="device_scan_open_settings">Otwórz ustawienia aplikacji</string>
     <string name="tags_saved_in_file">Tagi zapisano w oryginalnym pliku.</string>
-    <string name="tags_format_unsupported">Można edytować tylko tagi plików .mmpt2, MP3, M4A, FLAC i OGG.</string>
+    <string name="tags_format_unsupported">Można edytować tylko tagi plików .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC i OGG.</string>
     <string name="audio_mode_sleepy">Sen</string>
     <string name="audio_mode_sleepy_info" formatted="false">Do słuchania w łóżku bez przeszkadzania innym: maksymalna głośność zostaje na 10%, a najniższe poziomy brzmią łagodnie. Oszczędza baterię.</string>
     <string name="audio_mode_sports">Sport</string>

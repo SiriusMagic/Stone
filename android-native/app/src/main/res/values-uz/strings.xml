@@ -237,6 +237,8 @@
     <string name="gapless_hint">Qo\'shiqlarni oradagi sukunatsiz ulaydi va har bir fayl boshi va oxiridagi yozilgan jimlikni o\'tkazib yuboradi.</string>
     <string name="crossfade">Silliq o\'tish</string>
     <string name="crossfade_hint">Har bir qo\'shiq oxirida ovozni pasaytiradi, keyingisi esa kirib keladi.</string>
+    <string name="volume_leveling">Ovozni tenglashtirish</string>
+    <string name="volume_leveling_hint">Barcha qo‘shiqlar bir xil balandlikda yangraydi. Har biri telefoningizda bir marta o‘lchanadi; fayl o‘zgarmaydi.</string>
     <string name="notify_new_files">Yangi fayllar haqida bildirishnomalar</string>
     <string name="audio_output_intro">Android hozir qaysi chiqishdan foydalanayotganini ko\'ring. Kengaytirilgan tanlov tizim va ulangan qurilmalarga bog\'liq.</string>
     <string name="audio_output_current">Joriy chiqish</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Ruxsat berish</string>
     <string name="device_scan_open_settings">Ilova sozlamalarini ochish</string>
     <string name="tags_saved_in_file">Teglar asl faylga saqlandi.</string>
-    <string name="tags_format_unsupported">Faqat .mmpt2, MP3, M4A, FLAC va OGG fayllarining teglarini tahrirlash mumkin.</string>
+    <string name="tags_format_unsupported">Faqat .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC va OGG fayllarining teglarini tahrirlash mumkin.</string>
     <string name="audio_mode_sleepy">Uyqu</string>
     <string name="audio_mode_sleepy_info" formatted="false">Karavotda xalal bermasdan tinglash uchun: maksimal ovoz 10 % da qoladi, juda past darajalar esa yumshoq eshitiladi. Batareyani tejaydi.</string>
     <string name="audio_mode_sports">Sport</string>

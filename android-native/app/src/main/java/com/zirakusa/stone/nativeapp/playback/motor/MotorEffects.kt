@@ -24,6 +24,12 @@ internal object MotorEffects {
         player?.onEngine(::apply)
     }
 
+    /** «Igualar el volumen»: cada canción sube o baja entera para que todas suenen igual de fuerte. Llamar en el hilo principal. */
+    var leveling: Boolean
+        get() = level
+        set(value) { if (level != value) { level = value; player?.levelingChanged() } }
+    @Volatile private var level = false
+
     /** Velocidad de reproducción (0,5 a 2), sin cambiar el tono. */
     fun speed(value: Float) {
         tempo = value.coerceIn(.5f, 2f)

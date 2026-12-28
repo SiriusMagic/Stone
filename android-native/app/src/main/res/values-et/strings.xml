@@ -237,6 +237,8 @@
     <string name="gapless_hint">Ühendab lood ilma vaikuseta nende vahel ja jätab vahele iga faili algusesse ja lõppu salvestatud vaikuse.</string>
     <string name="crossfade">Sujuv üleminek</string>
     <string name="crossfade_hint">Vaigistab iga loo lõpu, kui järgmine algab.</string>
+    <string name="volume_leveling">Ühtlusta helitugevus</string>
+    <string name="volume_leveling_hint">Kõik lood kõlavad sama valjult. Igaüks mõõdetakse üks kord sinu telefonis; faili ei muudeta.</string>
     <string name="notify_new_files">Teavitused uutest failidest</string>
     <string name="audio_output_intro">Vaadake, millist väljundit Android praegu kasutab. Täpsem valik sõltub süsteemist ja ühendatud seadmetest.</string>
     <string name="audio_output_current">Praegune väljund</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Anna juurdepääs</string>
     <string name="device_scan_open_settings">Ava rakenduse seaded</string>
     <string name="tags_saved_in_file">Sildid salvestati originaalfaili.</string>
-    <string name="tags_format_unsupported">Muuta saab ainult .mmpt2, MP3-, M4A-, FLAC- ja OGG-failide silte.</string>
+    <string name="tags_format_unsupported">Muuta saab ainult .mmpt2, MP3-, M4A-, AAC-, WAV-, Opus-, FLAC- ja OGG-failide silte.</string>
     <string name="audio_mode_sleepy">Uni</string>
     <string name="audio_mode_sleepy_info" formatted="false">Voodis kuulamiseks häirimata: maksimaalne helitugevus jääb 10 % juurde ja madalaimad tasemed kõlavad pehmelt. Säästab akut.</string>
     <string name="audio_mode_sports">Sport</string>

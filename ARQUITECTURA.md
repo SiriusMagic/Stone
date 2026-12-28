@@ -37,7 +37,7 @@ Stone/
         │   │   └── library/
         │   │       ├── scan/       # Encontrar canciones y videos
         │   │       ├── user/       # Playlists, favoritos, papelera
-        │   │       ├── tags/       # Etiquetas: .mmpt2 (motor), MP3/M4A/FLAC/OGG (jaudiotagger)
+        │   │       ├── tags/       # Etiquetas: .mmpt2 (motor), MP3/M4A/FLAC/OGG/Opus/AAC/WAV (motor, con lofty)
         │   │       ├── lyrics/     # Letras (archivo, LRCLIB, índice)
         │   │       ├── artwork/    # Portadas
         │   │       ├── convert/    # Conversión opcional: conversor, carpeta de destino (SAF), servicio

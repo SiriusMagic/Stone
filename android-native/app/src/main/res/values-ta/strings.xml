@@ -237,6 +237,8 @@
     <string name="gapless_hint">பாடல்களை இடையில் அமைதியின்றி இணைத்து, ஒவ்வொரு கோப்பின் தொடக்கத்திலும் முடிவிலும் பதிவான அமைதியைத் தவிர்க்கிறது.</string>
     <string name="crossfade">மென்மையான மாற்றம்</string>
     <string name="crossfade_hint">அடுத்த பாடல் தொடங்கும்போது ஒவ்வொரு பாடலின் முடிவிலும் ஒலியைக் குறைக்கிறது.</string>
+    <string name="volume_leveling">ஒலியளவைச் சமமாக்கு</string>
+    <string name="volume_leveling_hint">எல்லாப் பாடல்களும் ஒரே அளவு சத்தத்தில் ஒலிக்கும். ஒவ்வொன்றும் உங்கள் ஃபோனில் ஒருமுறை அளவிடப்படும்; கோப்பு மாறாது.</string>
     <string name="notify_new_files">புதிய கோப்புகள் பற்றிய அறிவிப்புகள்</string>
     <string name="audio_output_intro">Android இப்போது எந்த வெளியீட்டைப் பயன்படுத்துகிறது என்று பாருங்கள். மேம்பட்ட தேர்வு சிஸ்டத்தையும் இணைத்த சாதனங்களையும் பொறுத்தது.</string>
     <string name="audio_output_current">தற்போதைய வெளியீடு</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">அணுகலை வழங்கு</string>
     <string name="device_scan_open_settings">ஆப் அமைப்புகளைத் திற</string>
     <string name="tags_saved_in_file">குறிச்சொற்கள் மூலக் கோப்பில் சேமிக்கப்பட்டன.</string>
-    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, FLAC, OGG கோப்புகளின் குறிச்சொற்களை மட்டுமே திருத்த முடியும்.</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC, OGG கோப்புகளின் குறிச்சொற்களை மட்டுமே திருத்த முடியும்.</string>
     <string name="audio_mode_sleepy">உறக்கம்</string>
     <string name="audio_mode_sleepy_info" formatted="false">படுக்கையில் தொந்தரவின்றிக் கேட்க: அதிகபட்ச ஒலி 10 % இல் இருக்கும், மிகக் குறைந்த நிலைகள் மென்மையாக ஒலிக்கும். பேட்டரியைச் சேமிக்கும்.</string>
     <string name="audio_mode_sports">விளையாட்டு</string>

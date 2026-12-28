@@ -10,13 +10,13 @@ github.com/SiriusMagic/Stone
 - Material Icons — Google.
 - Kotlin and its standard library — JetBrains and contributors.
 - kotlinx.coroutines — JetBrains and contributors.
-- From the Rust engine: ndk, ndk-sys, jni, jni-sys, log, bitflags, cfg-if, libc, cesu8, thiserror, num_enum, serde, serde_json, itoa — their authors, as stated in each package (MIT or Apache 2.0, at your choice).
+- From the Rust engine: ndk, ndk-sys, jni, jni-sys, log, bitflags, cfg-if, libc, cesu8, thiserror, num_enum, serde, serde_json, itoa, lofty, lofty_attr, ogg_pager, sirocco, flate2, crc32fast, miniz_oxide, adler2, adler32furious, dasp_frame, dasp_sample, smallvec — their authors, as stated in each package (MIT or Apache 2.0, at your choice).
 
 ## Third-party components (MIT)
-- combine, bytes, memchr (MIT or Unlicense), zmij — their authors, as stated in each crates.io package.
+- combine, bytes, ebur128, data-encoding, simd-adler32, byteorder (MIT or Unlicense), memchr (MIT or Unlicense), zmij — their authors, as stated in each crates.io package.
 
-## Third-party components (LGPL 2.1)
-- jaudiotagger 3.0.1 — Paul Taylor and contributors. Reads and writes the tags of MP3, M4A, FLAC and OGG files; it does not decode audio. Included unmodified and unobfuscated. GNU Lesser General Public License, version 2.1 or later: www.gnu.org/licenses/old-licenses/lgpl-2.1.html. Source code: bitbucket.org/ijabz/jaudiotagger and the net.jthink:jaudiotagger:3.0.1 package on Maven Central.
+## Third-party components (Zlib)
+- zlib-rs — its authors.
 
 ## Audio and video formats
 Stone decodes with its own code only its own formats, .mmpt2 and .mmpt5. The others (MP3, AAC, FLAC, OGG, H.264…) are decoded by Android with what each phone brings: Stone includes no decoders for those formats.

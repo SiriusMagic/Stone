@@ -237,6 +237,8 @@
     <string name="gapless_hint">Sujungia dainas be tylos tarp jų ir praleidžia tylą, įrašytą kiekvieno failo pradžioje ir pabaigoje.</string>
     <string name="crossfade">Perėjimas</string>
     <string name="crossfade_hint">Nutildo kiekvienos dainos pabaigą, kol prasideda kita.</string>
+    <string name="volume_leveling">Suvienodinti garsumą</string>
+    <string name="volume_leveling_hint">Visos dainos skamba vienodai garsiai. Kiekviena išmatuojama vieną kartą jūsų telefone; failas nekeičiamas.</string>
     <string name="notify_new_files">Pranešimai apie naujus failus</string>
     <string name="audio_output_intro">Pažiūrėkite, kurią išvestį Android dabar naudoja. Išplėstinis pasirinkimas priklauso nuo sistemos ir prijungtų įrenginių.</string>
     <string name="audio_output_current">Dabartinė išvestis</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Suteikti prieigą</string>
     <string name="device_scan_open_settings">Atidaryti programos nustatymus</string>
     <string name="tags_saved_in_file">Žymos išsaugotos originaliame faile.</string>
-    <string name="tags_format_unsupported">Galima redaguoti tik .mmpt2, MP3, M4A, FLAC ir OGG failų žymas.</string>
+    <string name="tags_format_unsupported">Galima redaguoti tik .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC ir OGG failų žymas.</string>
     <string name="audio_mode_sleepy">Miegas</string>
     <string name="audio_mode_sleepy_info" formatted="false">Klausytis lovoje be trukdžių: didžiausias garsumas lieka 10 %, o žemiausi lygiai skamba švelniai. Taupo akumuliatorių.</string>
     <string name="audio_mode_sports">Sportas</string>

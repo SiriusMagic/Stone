@@ -237,6 +237,8 @@
     <string name="gapless_hint">Csend nélkül fűzi össze a dalokat, és átugorja az egyes fájlok elején és végén rögzített csendet.</string>
     <string name="crossfade">Áttűnés</string>
     <string name="crossfade_hint">Minden dal végét elhalkítja, miközben a következő belép.</string>
+    <string name="volume_leveling">Hangerő kiegyenlítése</string>
+    <string name="volume_leveling_hint">Minden dal egyforma hangosan szól. Mindegyiket egyszer méri meg a telefonod; a fájl nem változik.</string>
     <string name="notify_new_files">Értesítés új fájlokról</string>
     <string name="audio_output_intro">Nézze meg, melyik kimenetet használja most az Android. A speciális választás a rendszertől és a csatlakoztatott eszközöktől függ.</string>
     <string name="audio_output_current">Aktuális kimenet</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Hozzáférés megadása</string>
     <string name="device_scan_open_settings">Alkalmazásbeállítások megnyitása</string>
     <string name="tags_saved_in_file">A címkék az eredeti fájlba mentve.</string>
-    <string name="tags_format_unsupported">Csak .mmpt2, MP3, M4A, FLAC és OGG fájlok címkéi szerkeszthetők.</string>
+    <string name="tags_format_unsupported">Csak .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC és OGG fájlok címkéi szerkeszthetők.</string>
     <string name="audio_mode_sleepy">Alvás</string>
     <string name="audio_mode_sleepy_info" formatted="false">Ágyban hallgatáshoz, mások zavarása nélkül: a maximális hangerő 10% marad, a legalacsonyabb szintek lágyan szólnak. Kíméli az akkumulátort.</string>
     <string name="audio_mode_sports">Sport</string>

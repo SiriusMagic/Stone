@@ -237,6 +237,8 @@
     <string name="gapless_hint">ต่อเพลงโดยไม่มีช่วงเงียบระหว่างกัน และข้ามความเงียบที่บันทึกไว้ต้นและท้ายแต่ละไฟล์</string>
     <string name="crossfade">การเปลี่ยนเพลงแบบนุ่มนวล</string>
     <string name="crossfade_hint">ค่อยๆ ลดเสียงท้ายเพลงและค่อยๆ เพิ่มเสียงเพลงถัดไป</string>
+    <string name="volume_leveling">ปรับเสียงให้ดังเท่ากัน</string>
+    <string name="volume_leveling_hint">ทุกเพลงดังเท่ากัน แต่ละเพลงจะถูกวัดครั้งเดียวในโทรศัพท์ของคุณ โดยไฟล์ไม่เปลี่ยนแปลง</string>
     <string name="notify_new_files">แจ้งเตือนไฟล์ใหม่</string>
     <string name="audio_output_intro">ดูว่าตอนนี้ Android ใช้เอาต์พุตใด การเลือกขั้นสูงขึ้นอยู่กับระบบและอุปกรณ์ที่เชื่อมต่อ</string>
     <string name="audio_output_current">เอาต์พุตปัจจุบัน</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">ให้สิทธิ์</string>
     <string name="device_scan_open_settings">เปิดการตั้งค่าแอป</string>
     <string name="tags_saved_in_file">บันทึกแท็กในไฟล์ต้นฉบับแล้ว</string>
-    <string name="tags_format_unsupported">แก้ไขได้เฉพาะแท็กของไฟล์ .mmpt2, MP3, M4A, FLAC และ OGG</string>
+    <string name="tags_format_unsupported">แก้ไขได้เฉพาะแท็กของไฟล์ .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC และ OGG</string>
     <string name="audio_mode_sleepy">นอนหลับ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ฟังบนเตียงโดยไม่รบกวนใคร: ระดับเสียงสูงสุดอยู่ที่ 10% และระดับต่ำสุดฟังนุ่มนวล ประหยัดแบตเตอรี่</string>
     <string name="audio_mode_sports">กีฬา</string>

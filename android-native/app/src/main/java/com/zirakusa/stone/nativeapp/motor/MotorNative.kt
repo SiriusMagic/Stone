@@ -61,6 +61,10 @@ object MotorNative {
     @JvmStatic external fun playerStop(handle: Long)
     @JvmStatic external fun playerEqualizer(handle: Long, enabled: Boolean, values: IntArray)
     @JvmStatic external fun playerBoost(handle: Long, percent: Int)
+    /** `[LUFS, pico]` de un archivo (decodifica medio minuto), o null si es silencio o no se pudo. */
+    @JvmStatic external fun loudness(fd: Int, offset: Long, length: Long): FloatArray?
+    /** «Igualar el volumen»: lo medido de la canción [id], antes o después de cargarla. Con [peak] 0 queda como está. */
+    @JvmStatic external fun playerLevel(handle: Long, id: Long, lufs: Float, peak: Float)
     /** `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]`; ver `Snapshot` en `motor/src/player.rs`. */
     @JvmStatic external fun playerState(handle: Long): LongArray?
 

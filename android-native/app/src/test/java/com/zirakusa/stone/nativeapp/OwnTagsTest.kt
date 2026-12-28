@@ -26,8 +26,8 @@ class OwnTagsTest {
     @Test fun onlyFormatsThatCanBeRewrittenSafelyAreTagged() {
         val editor = AudioTagEditor(context)
         assertTrue(editor.supports("file:///sdcard/Music/canci%C3%B3n.mmpt2"))
-        listOf("a.mp3", "b.flac", "c.m4a", "d.ogg").forEach { assertTrue(it, editor.supports("file:///sdcard/Music/$it")) }
-        listOf("a.wav", "b.aac", "c.opus", "d.mp4", "e.mkv", "f.mmpt5").forEach {
+        listOf("a.mp3", "b.flac", "c.m4a", "d.ogg", "e.opus", "f.aac", "g.WAV").forEach { assertTrue(it, editor.supports("file:///sdcard/Music/$it")) }
+        listOf("d.mp4", "e.mkv", "f.mmpt5", "g.webm").forEach {
             assertFalse(it, editor.supports("file:///sdcard/Music/$it"))
         }
     }

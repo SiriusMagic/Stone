@@ -13,6 +13,7 @@ use std::sync::{Arc, Condvar, Mutex};
 use crate::dsp::Effects;
 use crate::sonido::{encaja, Adaptado};
 use crate::stretch::Stretch;
+use crate::volumen::Nivel;
 
 /// Segundos de sonido que se mantienen decodificados por delante.
 const AHEAD_SECONDS: usize = 2;
@@ -82,9 +83,24 @@ struct Decoders {
     next: Option<(i64, Box<dyn Pcm>)>,
     /// La siguiente ya empezó a entrar en el colchón detrás de la actual.
     next_started: bool,
+    /// Ganancia de cada canción («Igualar el volumen»), por su número. Puede llegar antes o después de cargarla.
+    levels: Vec<(i64, Nivel)>,
 }
 
 impl Decoders {
+    fn level(&mut self, id: i64) -> &mut Nivel {
+        let at = self.levels.iter().position(|l| l.0 == id).unwrap_or_else(|| {
+            // Las que ya sonaron se olvidan: los números solo crecen.
+            if self.levels.len() >= 8 {
+                let old = (0..self.levels.len()).min_by_key(|&i| self.levels[i].0).unwrap();
+                self.levels.swap_remove(old);
+            }
+            self.levels.push((id, Nivel::nuevo()));
+            self.levels.len() - 1
+        });
+        &mut self.levels[at].1
+    }
+
     /// Si la siguiente ya es la que suena (`playing`), pasa a ser la actual: deja sitio para preparar otra y los
     /// saltos actúan sobre ella.
     fn rotate(&mut self, playing: Option<i64>) {
@@ -192,7 +208,7 @@ impl Engine {
                 stretch: Stretch::new(),
                 fifo: VecDeque::new(),
             }),
-            decoders: Mutex::new(Decoders { current: None, next: None, next_started: false }),
+            decoders: Mutex::new(Decoders { current: None, next: None, next_started: false, levels: Vec::new() }),
             wake: Condvar::new(),
             quit: AtomicBool::new(false),
             clock: Clock {
@@ -328,6 +344,11 @@ impl Engine {
         self.inner.lock().unwrap().fx.set_equalizer(enabled, values);
     }
 
+    /// Ganancia de la canción `id` para que suene como las demás (1 = como está). Lo ya decodificado no cambia.
+    pub fn set_level(&self, id: i64, gain: f32) {
+        self.decoders.lock().unwrap().level(id).pon(gain);
+    }
+
     /// Refuerzo por encima del 100 % (hasta 300 %).
     pub fn set_boost_percent(&self, percent: i32) {
         self.inner.lock().unwrap().fx.set_boost_percent(percent);
@@ -425,7 +446,8 @@ impl Engine {
         let Some((id, pcm)) = source else { return false };
         let id = *id;
         match pcm.next() {
-            Some(chunk) => {
+            Some(mut chunk) => {
+                d.level(id).aplica(&mut chunk, channels as usize, rate);
                 let mut i = self.inner.lock().unwrap();
                 if i.segments.back().map(|s| s.id) != Some(id) {
                     return true; // un salto o una carga cambió todo mientras decodificábamos
@@ -784,6 +806,20 @@ mod tests {
             }
         }
         frames
+    }
+
+    #[test]
+    fn each_song_has_its_own_level_from_its_first_sample() {
+        let e = Engine::new();
+        e.set_level(2, 0.5);
+        e.load(1, fake(1000, 10_000), 0);
+        e.set_next(2, fake(1000, 20_000));
+        e.play();
+        fill(&e);
+        let mut out = Vec::new();
+        for _ in 0..20 { out.extend(play_frames(&e, 100)); fill(&e); }
+        assert!(out[1_000..2_000].iter().all(|&v| v == 10_000), "la primera, como está");
+        assert!(out[2_000..4_000].iter().all(|&v| v == 10_000), "la segunda baja a la mitad justo en el corte");
     }
 
     #[test]

@@ -12,8 +12,8 @@ android {
         applicationId = "com.zirakusa.stone.kotlin.preview"
         minSdk = 26
         targetSdk = 35
-        versionCode = 114
-        versionName = "2.0.0"
+        versionCode = 115
+        versionName = "2.1.0"
         // Solo las arquitecturas para las que se compila el núcleo Rust (motor/).
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
@@ -33,6 +33,8 @@ android {
         unitTests.all {
             it.systemProperty("robolectric.dependency.repo.url", "https://repo.maven.apache.org/maven2")
             it.systemProperty("roborazzi.test.record", "true")
+            // El motor compilado para el PC: las pruebas de etiquetas escriben archivos de verdad.
+            it.systemProperty("stone.motor.host", layout.buildDirectory.file("motor/host/libstone_motor.so").get().asFile.path)
         }
     }
     compileOptions {
@@ -69,8 +71,6 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
-    // Etiquetas de MP3, M4A, FLAC y OGG (LGPL 2.1, sin modificar; no lleva códecs). Ver assets/legal/licenses_*.md.
-    implementation("net.jthink:jaudiotagger:3.0.1")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.18")
     testImplementation("androidx.compose.ui:ui-test-junit4")
@@ -100,6 +100,15 @@ val testMotor by tasks.registering(Exec::class) {
     workingDir = motorDir
     commandLine("cargo", "test", "--release", "--locked")
 }
+val hostMotor by tasks.registering(Exec::class) {
+    description = "El mismo motor para el PC, que cargan las pruebas de etiquetas."
+    workingDir = motorDir
+    dependsOn(testMotor)
+    val built = (System.getenv("CARGO_TARGET_DIR")?.let(::File) ?: motorDir.resolve("target")).resolve("release/libstone_motor.so")
+    val copy = layout.buildDirectory.file("motor/host/libstone_motor.so").get().asFile
+    commandLine("cargo", "build", "--release", "--locked")
+    doLast { built.copyTo(copy, overwrite = true) }
+}
 tasks.named("preBuild") { dependsOn(buildMotor) }
-tasks.matching { it.name == "testDebugUnitTest" }.configureEach { dependsOn(testMotor) }
+tasks.matching { it.name == "testDebugUnitTest" }.configureEach { dependsOn(testMotor, hostMotor) }
 

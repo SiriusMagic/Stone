@@ -28,6 +28,7 @@ import com.zirakusa.stone.nativeapp.playback.control.TrackTransitions
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnosticSnapshot
 import com.zirakusa.stone.nativeapp.playback.diagnostics.AudioDiagnostics
 import com.zirakusa.stone.nativeapp.playback.engine.StonePlayer
+import com.zirakusa.stone.nativeapp.playback.motor.MotorEffects
 import com.zirakusa.stone.nativeapp.playback.motor.MotorPlayer
 import com.zirakusa.stone.nativeapp.playback.session.StoneMediaSession
 
@@ -351,6 +352,7 @@ class StonePlaybackService : Service() {
         transitions = TrackTransitions(player) { fade -> transitionFade = fade; applyPlayerVolume() }.also {
             it.configure(saved.gapless, saved.crossfade, saved.crossfadeSeconds)
         }
+        MotorEffects.leveling = saved.volumeLeveling
         ecoEngine?.setGaplessRequired(saved.gapless)
         volumeBoost = PlaybackVolumeBoost().apply { attach(playbackAudioSessionId) }
         setVolumePercent(volumePercent, showOverlay = false)

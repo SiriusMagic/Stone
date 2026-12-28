@@ -237,6 +237,8 @@
     <string name="gapless_hint">ຕໍ່ເພງເຂົ້າກັນໂດຍບໍ່ມີຄວາມງຽບລະຫວ່າງກາງ ແລະ ຂ້າມຄວາມງຽບທີ່ບັນທຶກໄວ້ຕອນເລີ່ມ ແລະ ຕອນຈົບຂອງແຕ່ລະໄຟລ໌.</string>
     <string name="crossfade">ການປ່ຽນແບບນຸ່ມນວນ</string>
     <string name="crossfade_hint">ຫຼຸດສຽງຕອນທ້າຍຂອງແຕ່ລະເພງ ໃນຂະນະທີ່ເພງຕໍ່ໄປເລີ່ມ.</string>
+    <string name="volume_leveling">ປັບສຽງໃຫ້ເທົ່າກັນ</string>
+    <string name="volume_leveling_hint">ທຸກເພງດັງເທົ່າກັນ. ແຕ່ລະເພງຖືກວັດແທກເທື່ອດຽວໃນໂທລະສັບຂອງທ່ານ; ໄຟລ໌ບໍ່ປ່ຽນແປງ.</string>
     <string name="notify_new_files">ແຈ້ງເຕືອນໄຟລ໌ໃໝ່</string>
     <string name="audio_output_intro">ເບິ່ງວ່າ Android ກຳລັງໃຊ້ຊ່ອງສຽງອອກໃດ. ການເລືອກຂັ້ນສູງຂຶ້ນກັບລະບົບ ແລະ ອຸປະກອນທີ່ເຊື່ອມຕໍ່.</string>
     <string name="audio_output_current">ຊ່ອງສຽງອອກປັດຈຸບັນ</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">ອະນຸຍາດການເຂົ້າເຖິງ</string>
     <string name="device_scan_open_settings">ເປີດການຕັ້ງຄ່າແອັບ</string>
     <string name="tags_saved_in_file">ບັນທຶກແທັກລົງໃນໄຟລ໌ຕົ້ນສະບັບແລ້ວ.</string>
-    <string name="tags_format_unsupported">ແກ້ໄຂໄດ້ສະເພາະແທັກຂອງໄຟລ໌ .mmpt2, MP3, M4A, FLAC ແລະ OGG.</string>
+    <string name="tags_format_unsupported">ແກ້ໄຂໄດ້ສະເພາະແທັກຂອງໄຟລ໌ .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC ແລະ OGG.</string>
     <string name="audio_mode_sleepy">ນອນ</string>
     <string name="audio_mode_sleepy_info" formatted="false">ສຳລັບຟັງເທິງຕຽງໂດຍບໍ່ລົບກວນ: ສຽງສູງສຸດຢູ່ທີ່ 10 % ແລະ ລະດັບຕ່ຳຫຼາຍໄດ້ຍິນນຸ່ມນວນ. ປະຢັດແບັດເຕີຣີ.</string>
     <string name="audio_mode_sports">ກິລາ</string>

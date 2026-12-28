@@ -14,9 +14,14 @@ crate-type = ["rlib", "cdylib"]
 mmpt-core = { git = "https://github.com/SiriusMagic/motor-de-audio", rev = "a85ab92f0db36abf37a5c113925825d7d2ec583d" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+# Medir lo fuerte que suena una canción (ITU-R BS.1770), para igualar el volumen. MIT; no es un códec.
+ebur128 = "0.1.11"
+# Escribir etiquetas, portada y letra dentro de los archivos corrientes, sin tocar el sonido. MIT o Apache-2.0; no es un códec.
+lofty = "0.26"
+# Puente con Kotlin. También en las pruebas de la JVM (etiquetas).
+jni = { version = "0.21", default-features = false }
 
 [target.'cfg(target_os = "android")'.dependencies]
-jni = { version = "0.21", default-features = false }
 # Salida de sonido nativa (AAudio, Android 8+).
 # Vídeo: se pinta en la superficie (ANativeWindow). AMediaCodec decodifica lo que no es propio; AImageReader, al convertir.
 ndk = { version = "0.9", default-features = false, features = ["audio", "media", "nativewindow", "api-level-26"] }

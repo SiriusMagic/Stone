@@ -237,6 +237,8 @@
     <string name="gapless_hint">Enchaîne les chansons sans silence entre elles et saute le silence enregistré au début et à la fin de chaque fichier.</string>
     <string name="crossfade">Fondu enchaîné</string>
     <string name="crossfade_hint">Baisse le volume à la fin de chaque chanson et le remonte au début de la suivante.</string>
+    <string name="volume_leveling">Égaliser le volume</string>
+    <string name="volume_leveling_hint">Toutes les chansons ont le même niveau sonore. Chacune est mesurée une fois, sur votre téléphone ; le fichier ne change pas.</string>
     <string name="notify_new_files">Notification des nouveaux fichiers</string>
     <string name="audio_output_intro">Consultez la sortie qu\'Android utilise actuellement. La sélection avancée dépend du système et de l\'appareil connecté.</string>
     <string name="audio_output_current">Sortie actuelle</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Accorder l\'autorisation</string>
     <string name="device_scan_open_settings">Ouvrir les paramètres de l\'application</string>
     <string name="tags_saved_in_file">Tags enregistrés dans le fichier d\'origine.</string>
-    <string name="tags_format_unsupported">Seuls les tags des fichiers .mmpt2, MP3, M4A, FLAC et OGG peuvent être modifiés.</string>
+    <string name="tags_format_unsupported">Seuls les tags des fichiers .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC et OGG peuvent être modifiés.</string>
     <string name="audio_mode_sleepy">Dodo</string>
     <string name="audio_mode_sleepy_info" formatted="false">Pour écouter au lit sans déranger : le volume maximal reste à 10&#160;% et même le niveau le plus bas reste doux. Économise la batterie.</string>
     <string name="audio_mode_sports">Sport</string>

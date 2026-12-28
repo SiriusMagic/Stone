@@ -5,6 +5,7 @@ import com.zirakusa.stone.nativeapp.playback.control.AudioLevels
 import com.zirakusa.stone.nativeapp.playback.control.AudioMode
 import com.zirakusa.stone.nativeapp.playback.control.HardwareAcceleration
 import com.zirakusa.stone.nativeapp.playback.StonePlaybackService
+import com.zirakusa.stone.nativeapp.playback.motor.MotorEffects
 import org.json.JSONArray
 import org.json.JSONObject
 import kotlin.math.roundToInt
@@ -106,6 +107,7 @@ internal object StoneSettingsActions {
             val s = store().read()
             JSONObject().put("theme", s.theme).put("language", s.language).put("audioMode", s.audioMode)
                 .put("gapless", s.gapless).put("crossfade", s.crossfade).put("crossfadeSeconds", s.crossfadeSeconds)
+                .put("volumeLeveling", s.volumeLeveling)
                 .put("hardwareAcceleration", s.hardwareAcceleration).put("playWithOthers", s.playWithOthers)
                 .put("autoRescan", s.autoRescan).put("scanOnceOnLaunch", s.scanOnceOnLaunch).put("deviceScan", s.deviceScan).put("notifyNewFiles", s.notifyNewFiles)
                 .put("musicReminders", s.musicReminders).put("shakeToReport", s.shakeToReport)
@@ -127,6 +129,13 @@ internal object StoneSettingsActions {
             store.setBoolean("gapless", gapless); store.setBoolean("crossfade", crossfade); store.setCrossfadeSeconds(seconds)
             StonePlaybackService.configureTransitions(gapless, crossfade, seconds)
             ok("gapless=$gapless, crossfade=$crossfade ($seconds s)")
+        },
+        StoneAction("settings.set_volume_leveling", "«Igualar el volumen»: make every song play equally loud (it raises or lowers the " +
+            "whole song, nothing is compressed). Each song is measured once, on the phone.", ActionRisk.REVERSIBLE,
+            listOf(ActionParam("enabled", "boolean", "On or off.", true))) { args ->
+            val on = args.getBoolean("enabled")
+            store().setBoolean("volumeLeveling", on); MotorEffects.leveling = on
+            ok("Volume leveling: $on")
         },
         StoneAction("settings.set_hardware_acceleration", "Hardware decoding policy for audio and video.", ActionRisk.REVERSIBLE,
             listOf(ActionParam("mode", "string", "Policy.", true, accelerationKeys))) { args ->

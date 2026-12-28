@@ -531,6 +531,30 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
 }
 
 /// Refuerzo de volumen por encima del 100 % (hasta 300 %).
+/// Lo fuerte que suena un archivo: `[LUFS, pico]`, o `null` si es silencio o no se pudo abrir. Decodifica medio minuto.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_loudness(
+    env: JNIEnv, _: JClass, fd: jint, offset: jlong, length: jlong,
+) -> jni::sys::jfloatArray {
+    let m = crate::guard(None, || crate::volumen::mide(open_pcm(&tramo(fd, offset, length)?).ok()?.as_mut()));
+    let Some(m) = m else { return std::ptr::null_mut() };
+    match env.new_float_array(2) {
+        Ok(a) if env.set_float_array_region(&a, 0, &[m.lufs, m.pico]).is_ok() => a.into_raw(),
+        _ => std::ptr::null_mut(),
+    }
+}
+
+/// «Igualar el volumen»: lo medido con `loudness` para la canción `id`. Con `peak` 0, la canción queda como está.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerLevel(
+    _: JNIEnv, _: JClass, handle: jlong, id: jlong, lufs: jni::sys::jfloat, peak: jni::sys::jfloat,
+) {
+    if let Some(p) = player(handle) {
+        let gain = if peak > 0.0 { crate::volumen::ganancia(crate::volumen::Medida { lufs, pico: peak }) } else { 1.0 };
+        p.engine.set_level(id, gain);
+    }
+}
+
 #[no_mangle]
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerBoost(_: JNIEnv, _: JClass, handle: jlong, percent: jint) {
     if let Some(p) = player(handle) {

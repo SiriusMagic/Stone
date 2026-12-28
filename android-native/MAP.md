@@ -22,7 +22,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneLookActions.kt` (100) Appearance and settings actions:
 - `StoneMediaActions.kt` (206) Queue, equalizer, video and library-view actions (added in 1.6.7).
 - `StoneMetadataActions.kt` (157) Tags, lyrics and covers of songs and videos:
-- `StoneSettingsActions.kt` (148) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
+- `StoneSettingsActions.kt` (157) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (125) Dictionary of solutions for agents, like a skill they can look up:
 
 ## app/automation/activity
@@ -87,7 +87,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/data/library/tags
 - `AudioTagEditor.kt` (110) Idioma de la canción (etiqueta LANGUAGE:
 - `EditJournal.kt` (80) What a tag, lyrics or cover edit replaced, so it can be undone.
-- `ForeignTags.kt` (84) Etiquetas, portada y letra de MP3, M4A, FLAC y OGG con jaudiotagger (LGPL 2.1, sin modificar;
+- `ForeignTags.kt` (37) Etiquetas, portada y letra de MP3, M4A, FLAC, OGG, Opus, AAC y WAV:
 - `MediaFileIo.kt` (190) Acceso a archivos para el editor de etiquetas:
 - `SafeFileReplace.kt` (208) Replaces the bytes of a person's music file without ever leaving it broken (a tag edit or its undo):
 - `TagSuggestions.kt` (34) A possible set of tags for a song, with how sure Stone is that it is the same song (0-1).
@@ -115,7 +115,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneBackup.kt` (122) Local copy of the person's data (Ajustes › Copia de seguridad):
 - `StoneDatabase.kt` (99) Versioned source of truth for user-created Stone data.
 - `StoneLanguages.kt` (98) Languages with a complete translation in res/values-xx (Spanish, res/values, is the default), named in their own language and in the order of Android'
-- `StoneSettings.kt` (151) Last custom duration chosen in the sleep timer (minutes).
+- `StoneSettings.kt` (154) «Igualar el volumen» entre canciones.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (60) Ascending:
@@ -237,7 +237,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SettingsParts.kt` (42)
 - `SettingsPlaybackDetails.kt` (191)
 - `SettingsScreens.kt` (264) Languages Stone ships complete translations for (names in their own language).
-- `TransitionSettings.kt` (40) Reproducción sin pausas and Crossfade switches;
+- `TransitionSettings.kt` (45) Reproducción sin pausas, Crossfade and Igualar el volumen switches;
 
 ## app/feature/settings/feedback
 - `CrashReportCard.kt` (41) Ajustes › Diagnóstico:
@@ -258,12 +258,13 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/motor
 - `MotorErrors.kt` (25) Los códigos de error del motor ([MotorNative]) dichos a la persona, en su idioma.
-- `MotorNative.kt` (97) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (101) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `TagsNative.kt` (16) Etiquetas de los archivos corrientes, escritas por el motor (`motor/src/etiquetar.rs`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
 - `ShuffleShortcut.kt` (44) «Mezclar todo» in the launcher's long-press menu on Stone's icon:
-- `StonePlaybackService.kt` (443) Sole owner of playback:
+- `StonePlaybackService.kt` (445) Sole owner of playback:
 - `StoneWidgetProvider.kt` (136) Home-screen player (4×2):
 - `StoneWidgetStripProvider.kt` (5) Home-screen player as a 4×1 strip (cover, title, previous / play / next / favourite);
 - `WidgetLook.kt` (49) Colours and states of the home-screen widget, kept apart from RemoteViews so they can be tested.
@@ -289,9 +290,10 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StonePlayer.kt` (125) Una canción o un video de la cola:
 
 ## app/playback/motor
-- `MotorEffects.kt` (41) Ecualizador y refuerzo de volumen para el motor.
+- `Loudness.kt` (57) What was measured of a song:
+- `MotorEffects.kt` (47) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
-- `MotorPlayer.kt` (496) El único reproductor de Stone:
+- `MotorPlayer.kt` (514) El único reproductor de Stone:
 - `MotorVideo.kt` (27) Lo que [MotorPlayer] necesita para el video:
 - `PollPolicy.kt` (33) Cada cuántos milisegundos la app pregunta al motor su estado.
 

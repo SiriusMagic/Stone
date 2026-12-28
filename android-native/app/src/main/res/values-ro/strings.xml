@@ -237,6 +237,8 @@
     <string name="gapless_hint">Leagă melodiile fără liniște între ele și sare peste liniștea înregistrată la începutul și sfârșitul fiecărui fișier.</string>
     <string name="crossfade">Tranziție lină</string>
     <string name="crossfade_hint">Estompează finalul fiecărei melodii în timp ce intră următoarea.</string>
+    <string name="volume_leveling">Egalizează volumul</string>
+    <string name="volume_leveling_hint">Toate melodiile se aud la fel de tare. Fiecare se măsoară o singură dată, pe telefonul tău; fișierul nu se schimbă.</string>
     <string name="notify_new_files">Notificați fișierele noi</string>
     <string name="audio_output_intro">Vedeți ce ieșire folosește Android acum. Selecția avansată depinde de sistem și de dispozitivele conectate.</string>
     <string name="audio_output_current">Ieșirea curentă</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Acordați acces</string>
     <string name="device_scan_open_settings">Deschideți setările aplicației</string>
     <string name="tags_saved_in_file">Etichete salvate în fișierul original.</string>
-    <string name="tags_format_unsupported">Se pot edita doar etichetele fișierelor .mmpt2, MP3, M4A, FLAC și OGG.</string>
+    <string name="tags_format_unsupported">Se pot edita doar etichetele fișierelor .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC și OGG.</string>
     <string name="audio_mode_sleepy">Somn</string>
     <string name="audio_mode_sleepy_info" formatted="false">Pentru a asculta în pat fără a deranja: volumul maxim rămâne la 10% și nivelurile cele mai joase sună blând. Economisește bateria.</string>
     <string name="audio_mode_sports">Sport</string>

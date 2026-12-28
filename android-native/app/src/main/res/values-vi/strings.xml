@@ -237,6 +237,8 @@
     <string name="gapless_hint">Nối các bài hát không có khoảng lặng ở giữa và bỏ qua khoảng lặng được ghi ở đầu và cuối mỗi tệp.</string>
     <string name="crossfade">Chuyển mờ</string>
     <string name="crossfade_hint">Giảm âm cuối mỗi bài và tăng dần âm lượng khi bài tiếp theo bắt đầu.</string>
+    <string name="volume_leveling">Cân bằng âm lượng</string>
+    <string name="volume_leveling_hint">Mọi bài hát phát to như nhau. Mỗi bài được đo một lần ngay trên điện thoại của bạn; tệp không thay đổi.</string>
     <string name="notify_new_files">Thông báo tệp mới</string>
     <string name="audio_output_intro">Xem Android đang dùng đầu ra nào. Lựa chọn nâng cao tùy thuộc vào hệ thống và thiết bị đã kết nối.</string>
     <string name="audio_output_current">Đầu ra hiện tại</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Cấp quyền truy cập</string>
     <string name="device_scan_open_settings">Mở cài đặt ứng dụng</string>
     <string name="tags_saved_in_file">Đã lưu thẻ vào tệp gốc.</string>
-    <string name="tags_format_unsupported">Chỉ có thể chỉnh sửa thẻ của tệp .mmpt2, MP3, M4A, FLAC và OGG.</string>
+    <string name="tags_format_unsupported">Chỉ có thể chỉnh sửa thẻ của tệp .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC và OGG.</string>
     <string name="audio_mode_sleepy">Ngủ</string>
     <string name="audio_mode_sleepy_info" formatted="false">Để nghe trên giường mà không làm phiền ai: âm lượng tối đa giữ ở 10 % và mức thấp nhất cũng nghe êm. Tiết kiệm pin.</string>
     <string name="audio_mode_sports">Thể thao</string>

@@ -237,6 +237,8 @@
     <string name="gapless_hint">گانوں کو درمیان میں خاموشی کے بغیر جوڑتا ہے اور ہر فائل کے شروع اور آخر کی ریکارڈ شدہ خاموشی چھوڑ دیتا ہے۔</string>
     <string name="crossfade">نرم منتقلی</string>
     <string name="crossfade_hint">ہر گانے کا اختتام دھیما کرتا ہے اور اگلا گانا آہستہ سے شروع کرتا ہے۔</string>
+    <string name="volume_leveling">آواز برابر کریں</string>
+    <string name="volume_leveling_hint">تمام گانے ایک جتنی بلند آواز میں چلتے ہیں۔ ہر گانا آپ کے فون پر ایک بار ناپا جاتا ہے؛ فائل نہیں بدلتی۔</string>
     <string name="notify_new_files">نئی فائلوں کی اطلاع دیں</string>
     <string name="audio_output_intro">دیکھیں Android ابھی کون سا آؤٹ پٹ استعمال کر رہا ہے۔ جدید انتخاب سسٹم اور منسلک ڈیوائسز پر منحصر ہے۔</string>
     <string name="audio_output_current">موجودہ آؤٹ پٹ</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">رسائی دیں</string>
     <string name="device_scan_open_settings">ایپ کی ترتیبات کھولیں</string>
     <string name="tags_saved_in_file">ٹیگز اصل فائل میں محفوظ ہو گئے۔</string>
-    <string name="tags_format_unsupported">صرف .mmpt2، MP3، M4A، FLAC اور OGG فائلوں کے ٹیگز میں ترمیم ہو سکتی ہے۔</string>
+    <string name="tags_format_unsupported">صرف .mmpt2، MP3، M4A، AAC، WAV، Opus، FLAC اور OGG فائلوں کے ٹیگز میں ترمیم ہو سکتی ہے۔</string>
     <string name="audio_mode_sleepy">نیند</string>
     <string name="audio_mode_sleepy_info" formatted="false">بستر میں کسی کو پریشان کیے بغیر سننے کے لیے: زیادہ سے زیادہ آواز 10% رہتی ہے اور سب سے کم سطحیں نرم سنائی دیتی ہیں۔ بیٹری بچاتا ہے۔</string>
     <string name="audio_mode_sports">کھیل</string>

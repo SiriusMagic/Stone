@@ -1,14 +1,14 @@
 # Dependencias de Stone
 
-La tabla y el árbol de abajo son de la 2.0.0. La revisión de vulnerabilidades se hizo el 17-11-2026, **antes** de quitar
-Media3 y de añadir jaudiotagger, y no se ha repetido (hace falta internet). Se hizo contra la base de datos pública de vulnerabilidades **OSV.dev**
+La tabla y el árbol de abajo son de la 2.1.0. La revisión de vulnerabilidades se hizo el 17-11-2026, **antes** de quitar
+Media3 y de añadir las piezas de Rust, y no se ha repetido (hace falta internet). Se hizo contra la base de datos pública de vulnerabilidades **OSV.dev**
 (la de Google, que reúne GitHub Advisories, NVD y otras), dependencia por dependencia,
 incluidas las que llegan arrastradas por otras.
 
 | Parte | Paquetes | Vulnerables | Licencias |
 |---|---|---|---|
-| App, Kotlin/Java (va dentro del APK) | ver árbol | **0** en la revisión de noviembre; jaudiotagger, sin revisar | Apache-2.0, salvo **jaudiotagger: LGPL 2.1 o posterior** |
-| App, motor en Rust (va dentro del APK) | ver «Motor en Rust» | sin revisar | MIT, Apache-2.0 o ambas; `mmpt-core` es propio |
+| App, Kotlin/Java (va dentro del APK) | ver árbol | **0** en la revisión de noviembre | Apache-2.0 |
+| App, motor en Rust (va dentro del APK) | ver «Motor en Rust» | sin revisar | MIT, Apache-2.0 o ambas, y Zlib (`zlib-rs`); `mmpt-core` es propio |
 | Compilación (Gradle, Kotlin) | 2 plugins | **1 pendiente** (solo afecta al ordenador que compila, ver abajo) | Apache-2.0 |
 | Solo pruebas (no van en el APK) | 63 | **0** | Apache-2.0, MIT, BSD, EPL-1.0, CDDL+GPLv2-CE, Bouncy Castle, Unicode |
 
@@ -29,7 +29,6 @@ Stone (app)
 ├── activity-compose 1.13.0
 ├── lifecycle-runtime-compose / viewmodel-compose 2.10.0
 ├── documentfile 1.0.0 ........................ carpetas elegidas (Google, Apache-2.0)
-├── jaudiotagger 3.0.1 ........................ etiquetas de MP3, M4A, FLAC y OGG (LGPL 2.1 o posterior)
 ├── libstone_motor.so ......................... motor propio en Rust (ver abajo)
 └── (sin Media3 ni ExoPlayer, sin OkHttp, sin códecs ajenos)
 ```
@@ -42,6 +41,10 @@ Licencias leídas del `Cargo.toml` de cada paquete. Los de «macros» solo traba
 |---|---|
 | `mmpt-core` (propio, repo motor-de-audio) | No consta: ese repositorio no tiene archivo de licencia ni campo `license` |
 | `ndk`, `ndk-sys`, `jni-sys`, `bitflags`, `cfg-if`, `libc`, `log`, `thiserror`, `serde`, `serde_core`, `serde_json`, `itoa` | MIT o Apache-2.0 |
+| `lofty`, `lofty_attr`, `ogg_pager`, `sirocco` (etiquetas); `flate2`, `crc32fast`, `miniz_oxide`, `adler2`, `adler32furious`, `paste`; `dasp_frame`, `dasp_sample`, `smallvec` | MIT o Apache-2.0 |
+| `ebur128` (medir el volumen), `data-encoding`, `simd-adler32` | MIT |
+| `byteorder` | Unlicense o MIT |
+| `zlib-rs` | Zlib |
 | `jni`, `cesu8` | MIT/Apache-2.0 |
 | `num_enum` | BSD-3-Clause, MIT o Apache-2.0 |
 | `memchr` | Unlicense o MIT |
@@ -55,9 +58,8 @@ La app no lleva ningún decodificador ni codificador de MP3, AAC, FLAC, Vorbis, 
 las API públicas de Android. `python3 android-native/tools/sin_codecs.py <apk>` lo comprueba. Esto describe lo que hay
 dentro del APK; no es una opinión legal.
 
-**jaudiotagger** no es un códec: lee y escribe etiquetas y copia el audio tal cual. Es la única pieza con licencia LGPL.
-Va sin modificar y sin ofuscar, con su aviso en Ajustes › Licencias. Es la misma que ya llevaba Stone Lite. Si algún día no
-se quiere, quitarla deja de permitir editar etiquetas de MP3, M4A, FLAC y OGG; reproducirlos no depende de ella.
+**lofty** y **ebur128** no son códecs: el primero lee y escribe etiquetas y copia el audio tal cual; el segundo mide lo fuerte
+que suena el PCM ya decodificado. Desde la 2.1.0 no queda ninguna pieza LGPL dentro del APK (antes, jaudiotagger).
 
 ## Compilación
 

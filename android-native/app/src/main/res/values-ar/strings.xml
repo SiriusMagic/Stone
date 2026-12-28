@@ -237,6 +237,8 @@
     <string name="gapless_hint">يصل الأغاني دون صمت بينها ويتخطى الصمت المسجَّل في بداية كل ملف ونهايته.</string>
     <string name="crossfade">تلاشي متقاطع</string>
     <string name="crossfade_hint">يخفض الصوت في نهاية كل أغنية ويرفعه عند بدء التالية.</string>
+    <string name="volume_leveling">توحيد مستوى الصوت</string>
+    <string name="volume_leveling_hint">تُشغَّل كل الأغاني بنفس العلوّ. تُقاس كل أغنية مرة واحدة على هاتفك، ولا يتغير الملف.</string>
     <string name="notify_new_files">إشعار بالملفات الجديدة</string>
     <string name="audio_output_intro">اطّلع على المخرج الذي يستخدمه Android حاليًا. يعتمد الاختيار المتقدم على النظام والجهاز المتصل.</string>
     <string name="audio_output_current">المخرج الحالي</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">منح الإذن</string>
     <string name="device_scan_open_settings">فتح إعدادات التطبيق</string>
     <string name="tags_saved_in_file">حُفظت الوسوم في الملف الأصلي.</string>
-    <string name="tags_format_unsupported">يمكن تعديل وسوم ملفات .mmpt2، MP3 وM4A وFLAC وOGG فقط.</string>
+    <string name="tags_format_unsupported">يمكن تعديل وسوم ملفات .mmpt2، MP3 وM4A وAAC وWAV وOpus وFLAC وOGG فقط.</string>
     <string name="audio_mode_sleepy">وضع النوم</string>
     <string name="audio_mode_sleepy_info" formatted="false">للاستماع في السرير دون إزعاج: يبقى الحد الأقصى للصوت عند 10% وحتى أدنى مستوى يكون ناعمًا. يوفّر البطارية.</string>
     <string name="audio_mode_sports">الرياضة</string>

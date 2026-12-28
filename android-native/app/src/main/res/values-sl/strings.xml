@@ -237,6 +237,8 @@
     <string name="gapless_hint">Poveže skladbe brez tišine med njimi in preskoči tišino, posneto na začetku in koncu vsake datoteke.</string>
     <string name="crossfade">Prelivanje</string>
     <string name="crossfade_hint">Utiša konec vsake skladbe, medtem ko vstopa naslednja.</string>
+    <string name="volume_leveling">Izenači glasnost</string>
+    <string name="volume_leveling_hint">Vse skladbe zvenijo enako glasno. Vsaka se izmeri enkrat, v vašem telefonu; datoteka se ne spremeni.</string>
     <string name="notify_new_files">Obvestila o novih datotekah</string>
     <string name="audio_output_intro">Oglejte si, kateri izhod Android trenutno uporablja. Napredna izbira je odvisna od sistema in povezanih naprav.</string>
     <string name="audio_output_current">Trenutni izhod</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Odobri dostop</string>
     <string name="device_scan_open_settings">Odpri nastavitve aplikacije</string>
     <string name="tags_saved_in_file">Oznake so shranjene v izvirno datoteko.</string>
-    <string name="tags_format_unsupported">Urejati je mogoče samo oznake datotek .mmpt2, MP3, M4A, FLAC in OGG.</string>
+    <string name="tags_format_unsupported">Urejati je mogoče samo oznake datotek .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC in OGG.</string>
     <string name="audio_mode_sleepy">Spanje</string>
     <string name="audio_mode_sleepy_info" formatted="false">Za poslušanje v postelji brez motenj: največja glasnost ostane pri 10 %, najnižje ravni pa zvenijo nežno. Varčuje z baterijo.</string>
     <string name="audio_mode_sports">Šport</string>

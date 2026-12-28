@@ -237,6 +237,8 @@
     <string name="gapless_hint">歌曲之间无静音衔接，并跳过每个文件开头和结尾录制的静音。</string>
     <string name="crossfade">淡入淡出</string>
     <string name="crossfade_hint">每首歌曲结束时降低音量，下一首开始时逐渐升高。</string>
+    <string name="volume_leveling">统一音量</string>
+    <string name="volume_leveling_hint">所有歌曲以相同的响度播放。每首歌只在您的手机上测量一次，文件不会改变。</string>
     <string name="notify_new_files">通知新文件</string>
     <string name="audio_output_intro">查看 Android 当前使用的输出。高级选择取决于系统和已连接的设备。</string>
     <string name="audio_output_current">当前输出</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">授予权限</string>
     <string name="device_scan_open_settings">打开应用设置</string>
     <string name="tags_saved_in_file">标签已保存到原始文件中。</string>
-    <string name="tags_format_unsupported">只能编辑 .mmpt2、MP3、M4A、FLAC 和 OGG 文件的标签。</string>
+    <string name="tags_format_unsupported">只能编辑 .mmpt2、MP3、M4A、AAC、WAV、Opus、FLAC 和 OGG 文件的标签。</string>
     <string name="audio_mode_sleepy">睡眠</string>
     <string name="audio_mode_sleepy_info" formatted="false">在床上聆听而不打扰别人：最大音量保持在 10 %，最低档也听起来很柔和。节省电量。</string>
     <string name="audio_mode_sports">运动</string>

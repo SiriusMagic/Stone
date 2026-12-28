@@ -127,6 +127,8 @@
     <string name="play_with_others">Play alongside other apps</string><string name="play_with_others_hint">Let Stone audio mix with audio from other apps.</string>
     <string name="gapless">Gapless playback</string><string name="gapless_hint">Joins songs with no silence between them and skips the silence recorded at the start and end of each file.</string>
     <string name="crossfade">Crossfade</string><string name="crossfade_hint">Fades the volume out at the end of each song and back in as the next one starts.</string>
+    <string name="volume_leveling">Even out volume</string>
+    <string name="volume_leveling_hint">Every song plays equally loud. Each one is measured once, on your phone; the file is not changed.</string>
     <string name="notify_new_files">New file notifications</string>
     <string name="analyze_audio">Analyze audio</string>
     <string name="compare_original">Compare original</string>
@@ -185,7 +187,7 @@
     <string name="device_scan_grant">Grant permission</string>
     <string name="device_scan_open_settings">Open app settings</string>
     <string name="tags_saved_in_file">Tags saved in the original file.</string>
-    <string name="tags_format_unsupported">Only the tags of .mmpt2, MP3, M4A, FLAC and OGG files can be edited.</string>
+    <string name="tags_format_unsupported">Only the tags of .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC and OGG files can be edited.</string>
     <string name="audio_mode_sleepy">Sleepy</string>
     <string name="audio_mode_sleepy_info" formatted="false">Listen in bed without disturbing anyone: maximum volume is 10% and even the lowest step is soft. Saves battery.</string>
     <string name="audio_mode_sports">Sports</string>

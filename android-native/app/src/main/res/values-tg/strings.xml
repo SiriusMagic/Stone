@@ -237,6 +237,8 @@
     <string name="gapless_hint">Сурудҳоро бе хомӯшӣ дар байн мепайвандад ва хомӯшии сабтшудаи аввал ва охири ҳар файлро мегузарад.</string>
     <string name="crossfade">Гузариши ҳамвор</string>
     <string name="crossfade_hint">Дар охири ҳар суруд садоро паст мекунад, дар ҳоле ки суруди навбатӣ ворид мешавад.</string>
+    <string name="volume_leveling">Баробар кардани садо</string>
+    <string name="volume_leveling_hint">Ҳамаи сурудҳо якхела баланд садо медиҳанд. Ҳар кадомаш як бор дар телефони шумо чен карда мешавад; файл тағйир намеёбад.</string>
     <string name="notify_new_files">Огоҳиҳо дар бораи файлҳои нав</string>
     <string name="audio_output_intro">Бинед, ки Android ҳоло кадом баромадро истифода мебарад. Интихоби васеъ аз система ва дастгоҳҳои пайвастшуда вобаста аст.</string>
     <string name="audio_output_current">Баромади ҷорӣ</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Додани дастрасӣ</string>
     <string name="device_scan_open_settings">Кушодани танзимоти барнома</string>
     <string name="tags_saved_in_file">Тегҳо дар файли аслӣ нигоҳ дошта шуданд.</string>
-    <string name="tags_format_unsupported">Танҳо тегҳои файлҳои .mmpt2, MP3, M4A, FLAC ва OGG таҳрир мешаванд.</string>
+    <string name="tags_format_unsupported">Танҳо тегҳои файлҳои .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC ва OGG таҳрир мешаванд.</string>
     <string name="audio_mode_sleepy">Хоб</string>
     <string name="audio_mode_sleepy_info" formatted="false">Барои шунидан дар бистар бе халал: баландии ҳадди аксар дар 10 % мемонад ва сатҳҳои хеле паст нарм шунида мешаванд. Батареяро сарфа мекунад.</string>
     <string name="audio_mode_sports">Варзиш</string>

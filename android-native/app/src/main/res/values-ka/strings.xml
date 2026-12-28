@@ -237,6 +237,8 @@
     <string name="gapless_hint">აერთებს სიმღერებს სიჩუმის გარეშე და გამოტოვებს თითოეული ფაილის დასაწყისსა და ბოლოში ჩაწერილ სიჩუმეს.</string>
     <string name="crossfade">რბილი გადასვლა</string>
     <string name="crossfade_hint">ყოველი სიმღერის ბოლოს ხმას ამცირებს, ხოლო შემდეგი შემოდის.</string>
+    <string name="volume_leveling">ხმის გათანაბრება</string>
+    <string name="volume_leveling_hint">ყველა სიმღერა ერთნაირად ხმამაღლა ჟღერს. თითოეული ერთხელ იზომება თქვენს ტელეფონში; ფაილი არ იცვლება.</string>
     <string name="notify_new_files">შეტყობინებები ახალ ფაილებზე</string>
     <string name="audio_output_intro">ნახეთ, რომელ გამოსავალს იყენებს Android ახლა. გაფართოებული არჩევანი დამოკიდებულია სისტემაზე და დაკავშირებულ მოწყობილობებზე.</string>
     <string name="audio_output_current">მიმდინარე გამოსავალი</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">წვდომის მინიჭება</string>
     <string name="device_scan_open_settings">აპის პარამეტრების გახსნა</string>
     <string name="tags_saved_in_file">თეგები შეინახა ორიგინალ ფაილში.</string>
-    <string name="tags_format_unsupported">რედაქტირება შესაძლებელია მხოლოდ .mmpt2, MP3, M4A, FLAC და OGG ფაილების ტეგებისა.</string>
+    <string name="tags_format_unsupported">რედაქტირება შესაძლებელია მხოლოდ .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC და OGG ფაილების ტეგებისა.</string>
     <string name="audio_mode_sleepy">ძილი</string>
     <string name="audio_mode_sleepy_info" formatted="false">საწოლში მოსასმენად ხელის შეშლის გარეშე: მაქსიმალური ხმა რჩება 10 %-ზე და ძალიან დაბალი დონეები რბილად ისმის. ზოგავს ბატარეას.</string>
     <string name="audio_mode_sports">სპორტი</string>

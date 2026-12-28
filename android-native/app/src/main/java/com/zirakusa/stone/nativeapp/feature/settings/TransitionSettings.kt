@@ -12,10 +12,11 @@ import androidx.compose.ui.unit.sp
 import com.zirakusa.stone.nativeapp.R
 import com.zirakusa.stone.nativeapp.data.persistence.StoneSettingsStore
 import com.zirakusa.stone.nativeapp.playback.StonePlaybackService
+import com.zirakusa.stone.nativeapp.playback.motor.MotorEffects
 import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 import kotlin.math.roundToInt
 
-/** Reproducción sin pausas and Crossfade switches; saved and applied to the running player at once. */
+/** Reproducción sin pausas, Crossfade and Igualar el volumen switches; saved and applied to the running player at once. */
 @Composable internal fun TransitionSettings(store: StoneSettingsStore?) {
     val saved = remember(store) { store?.read() }
     var gapless by remember { mutableStateOf(saved?.gapless ?: true) }
@@ -35,5 +36,9 @@ import kotlin.math.roundToInt
             onValueChangeFinished = { store?.setCrossfadeSeconds(seconds); apply() })
         Text(stringResource(R.string.crossfade_seconds, seconds), Modifier.width(56.dp).padding(start = 8.dp),
             color = StonePalette.Secondary, fontSize = 14.sp)
+    }
+    var leveling by remember { mutableStateOf(saved?.volumeLeveling ?: false) }
+    ToggleSetting(R.string.volume_leveling, R.string.volume_leveling_hint, leveling) {
+        leveling = it; store?.setBoolean("volumeLeveling", it); MotorEffects.leveling = it
     }
 }

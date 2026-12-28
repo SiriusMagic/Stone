@@ -237,6 +237,8 @@
     <string name="gapless_hint">ភ្ជាប់បទចម្រៀងដោយគ្មានភាពស្ងាត់នៅចន្លោះ ហើយរំលងភាពស្ងាត់ដែលបានថតនៅដើម និងចុងនៃឯកសារនីមួយៗ។</string>
     <string name="crossfade">ការផ្លាស់ប្តូររលូន</string>
     <string name="crossfade_hint">បន្ថយសំឡេងនៅចុងបទនីមួយៗ ពេលបទបន្ទាប់ចាប់ផ្តើម។</string>
+    <string name="volume_leveling">ធ្វើឱ្យកម្រិតសំឡេងស្មើគ្នា</string>
+    <string name="volume_leveling_hint">បទទាំងអស់ចាក់ឮស្មើគ្នា។ បទនីមួយៗត្រូវវាស់ម្តងក្នុងទូរសព្ទរបស់អ្នក ឯកសារមិនផ្លាស់ប្តូរទេ។</string>
     <string name="notify_new_files">ការជូនដំណឹងឯកសារថ្មី</string>
     <string name="audio_output_intro">មើលថា Android កំពុងប្រើច្រកចេញសំឡេងណា។ ការជ្រើសកម្រិតខ្ពស់អាស្រ័យលើប្រព័ន្ធ និងឧបករណ៍ដែលបានភ្ជាប់។</string>
     <string name="audio_output_current">ច្រកចេញបច្ចុប្បន្ន</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">អនុញ្ញាតការចូលប្រើ</string>
     <string name="device_scan_open_settings">បើកការកំណត់កម្មវិធី</string>
     <string name="tags_saved_in_file">ស្លាកត្រូវបានរក្សាទុកក្នុងឯកសារដើម។</string>
-    <string name="tags_format_unsupported">អាចកែបានតែស្លាករបស់ឯកសារ .mmpt2, MP3, M4A, FLAC និង OGG ប៉ុណ្ណោះ។</string>
+    <string name="tags_format_unsupported">អាចកែបានតែស្លាករបស់ឯកសារ .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC និង OGG ប៉ុណ្ណោះ។</string>
     <string name="audio_mode_sleepy">គេង</string>
     <string name="audio_mode_sleepy_info" formatted="false">សម្រាប់ស្តាប់នៅលើគ្រែដោយមិនរំខាន: កម្រិតសំឡេងអតិបរមានៅត្រឹម 10 % ហើយកម្រិតទាបខ្លាំងស្តាប់ទៅទន់ភ្លន់។ សន្សំថ្ម។</string>
     <string name="audio_mode_sports">កីឡា</string>

@@ -237,6 +237,8 @@
     <string name="gapless_hint">Yhdistää kappaleet ilman hiljaisuutta ja ohittaa jokaisen tiedoston alkuun ja loppuun tallennetun hiljaisuuden.</string>
     <string name="crossfade">Ristihäivytys</string>
     <string name="crossfade_hint">Häivyttää kunkin kappaleen lopun samalla kun seuraava alkaa.</string>
+    <string name="volume_leveling">Tasaa äänenvoimakkuus</string>
+    <string name="volume_leveling_hint">Kaikki kappaleet soivat yhtä kovaa. Jokainen mitataan kerran puhelimessasi; tiedosto ei muutu.</string>
     <string name="notify_new_files">Ilmoita uusista tiedostoista</string>
     <string name="audio_output_intro">Katso, mitä lähtöä Android käyttää nyt. Edistynyt valinta riippuu järjestelmästä ja yhdistetyistä laitteista.</string>
     <string name="audio_output_current">Nykyinen lähtö</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Myönnä käyttöoikeus</string>
     <string name="device_scan_open_settings">Avaa sovelluksen asetukset</string>
     <string name="tags_saved_in_file">Tunnisteet tallennettu alkuperäiseen tiedostoon.</string>
-    <string name="tags_format_unsupported">Vain .mmpt2, MP3-, M4A-, FLAC- ja OGG-tiedostojen tunnisteita voi muokata.</string>
+    <string name="tags_format_unsupported">Vain .mmpt2, MP3-, M4A-, AAC-, WAV-, Opus-, FLAC- ja OGG-tiedostojen tunnisteita voi muokata.</string>
     <string name="audio_mode_sleepy">Uni</string>
     <string name="audio_mode_sleepy_info" formatted="false">Sängyssä kuunteluun häiritsemättä muita: suurin äänenvoimakkuus pysyy 10 %:ssa ja hiljaisimmat tasot kuulostavat pehmeiltä. Säästää akkua.</string>
     <string name="audio_mode_sports">Urheilu</string>

@@ -237,6 +237,8 @@
     <string name="gapless_hint">Fügt Songs ohne Stille aneinander und überspringt die Stille am Anfang und Ende jeder Datei.</string>
     <string name="crossfade">Überblenden</string>
     <string name="crossfade_hint">Senkt die Lautstärke am Ende jedes Songs und hebt sie beim nächsten wieder an.</string>
+    <string name="volume_leveling">Lautstärke angleichen</string>
+    <string name="volume_leveling_hint">Alle Lieder klingen gleich laut. Jedes wird einmal auf deinem Telefon gemessen; die Datei bleibt unverändert.</string>
     <string name="notify_new_files">Benachrichtigung über neue Dateien</string>
     <string name="audio_output_intro">Sieh nach, welche Ausgabe Android gerade nutzt. Die erweiterte Auswahl hängt vom System und vom verbundenen Gerät ab.</string>
     <string name="audio_output_current">Aktuelle Ausgabe</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Berechtigung erteilen</string>
     <string name="device_scan_open_settings">App-Einstellungen öffnen</string>
     <string name="tags_saved_in_file">Tags in der Originaldatei gespeichert.</string>
-    <string name="tags_format_unsupported">Nur die Tags von .mmpt2, MP3-, M4A-, FLAC- und OGG-Dateien können bearbeitet werden.</string>
+    <string name="tags_format_unsupported">Nur die Tags von .mmpt2, MP3-, M4A-, AAC-, WAV-, Opus-, FLAC- und OGG-Dateien können bearbeitet werden.</string>
     <string name="audio_mode_sleepy">Schlafmütze</string>
     <string name="audio_mode_sleepy_info" formatted="false">Zum Hören im Bett, ohne zu stören: Die Höchstlautstärke bleibt bei 10&#160;% und selbst die niedrigste Stufe klingt sanft. Spart Akku.</string>
     <string name="audio_mode_sports">Sport</string>

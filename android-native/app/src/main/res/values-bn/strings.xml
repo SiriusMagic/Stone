@@ -237,6 +237,8 @@
     <string name="gapless_hint">গানগুলোর মাঝে নীরবতা ছাড়াই জোড়া দেয় এবং প্রতিটি ফাইলের শুরু ও শেষে রেকর্ড করা নীরবতা বাদ দেয়।</string>
     <string name="crossfade">মসৃণ রূপান্তর</string>
     <string name="crossfade_hint">প্রতিটি গানের শেষ ধীরে কমায় এবং পরের গানটি ধীরে আনে।</string>
+    <string name="volume_leveling">ভলিউম সমান করুন</string>
+    <string name="volume_leveling_hint">সব গান একই জোরে বাজে। প্রতিটি গান আপনার ফোনে একবার মাপা হয়; ফাইল বদলায় না।</string>
     <string name="notify_new_files">নতুন ফাইলের বিজ্ঞপ্তি দিন</string>
     <string name="audio_output_intro">Android এখন কোন আউটপুট ব্যবহার করছে দেখুন। উন্নত নির্বাচন সিস্টেম ও সংযুক্ত ডিভাইসের উপর নির্ভর করে।</string>
     <string name="audio_output_current">বর্তমান আউটপুট</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">অনুমতি দিন</string>
     <string name="device_scan_open_settings">অ্যাপ সেটিংস খুলুন</string>
     <string name="tags_saved_in_file">ট্যাগ মূল ফাইলে সংরক্ষিত হয়েছে।</string>
-    <string name="tags_format_unsupported">শুধু .mmpt2, MP3, M4A, FLAC এবং OGG ফাইলের ট্যাগ সম্পাদনা করা যায়।</string>
+    <string name="tags_format_unsupported">শুধু .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC এবং OGG ফাইলের ট্যাগ সম্পাদনা করা যায়।</string>
     <string name="audio_mode_sleepy">ঘুম</string>
     <string name="audio_mode_sleepy_info" formatted="false">কাউকে বিরক্ত না করে বিছানায় শোনার জন্য: সর্বোচ্চ ভলিউম ১০%-এ থাকে এবং সবচেয়ে নিচের স্তরগুলো নরম শোনায়। ব্যাটারি বাঁচায়।</string>
     <string name="audio_mode_sports">খেলাধুলা</string>

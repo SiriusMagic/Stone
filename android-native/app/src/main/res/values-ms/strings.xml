@@ -237,6 +237,8 @@
     <string name="gapless_hint">Menyambung lagu tanpa senyap di antaranya dan melangkau senyap yang dirakam di awal dan akhir setiap fail.</string>
     <string name="crossfade">Resapan silang</string>
     <string name="crossfade_hint">Memperlahankan akhir setiap lagu dan menaikkan kelantangan apabila lagu seterusnya bermula.</string>
+    <string name="volume_leveling">Samakan kelantangan</string>
+    <string name="volume_leveling_hint">Semua lagu berbunyi sama kuat. Setiap lagu diukur sekali pada telefon anda; fail tidak berubah.</string>
     <string name="notify_new_files">Maklumkan fail baharu</string>
     <string name="audio_output_intro">Lihat output yang sedang digunakan Android. Pilihan lanjutan bergantung pada sistem dan peranti yang disambungkan.</string>
     <string name="audio_output_current">Output semasa</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Benarkan akses</string>
     <string name="device_scan_open_settings">Buka tetapan aplikasi</string>
     <string name="tags_saved_in_file">Tag disimpan dalam fail asal.</string>
-    <string name="tags_format_unsupported">Hanya teg fail .mmpt2, MP3, M4A, FLAC dan OGG boleh diedit.</string>
+    <string name="tags_format_unsupported">Hanya teg fail .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC dan OGG boleh diedit.</string>
     <string name="audio_mode_sleepy">Tidur</string>
     <string name="audio_mode_sleepy_info" formatted="false">Untuk mendengar di katil tanpa mengganggu sesiapa: kelantangan maksimum kekal pada 10 % dan tahap paling rendah pun kedengaran lembut. Menjimatkan bateri.</string>
     <string name="audio_mode_sports">Sukan</string>

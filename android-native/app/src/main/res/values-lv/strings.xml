@@ -237,6 +237,8 @@
     <string name="gapless_hint">Savieno dziesmas bez klusuma starp tām un izlaiž klusumu, kas ierakstīts katra faila sākumā un beigās.</string>
     <string name="crossfade">Pārejas efekts</string>
     <string name="crossfade_hint">Klusina katras dziesmas beigas, kamēr sākas nākamā.</string>
+    <string name="volume_leveling">Izlīdzināt skaļumu</string>
+    <string name="volume_leveling_hint">Visas dziesmas skan vienlīdz skaļi. Katru vienreiz izmēra jūsu tālrunī; fails netiek mainīts.</string>
     <string name="notify_new_files">Paziņojumi par jauniem failiem</string>
     <string name="audio_output_intro">Skatiet, kuru izvadi Android pašlaik izmanto. Papildu izvēle ir atkarīga no sistēmas un pievienotajām ierīcēm.</string>
     <string name="audio_output_current">Pašreizējā izvade</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Piešķirt piekļuvi</string>
     <string name="device_scan_open_settings">Atvērt lietotnes iestatījumus</string>
     <string name="tags_saved_in_file">Tagi saglabāti oriģinālajā failā.</string>
-    <string name="tags_format_unsupported">Rediģēt var tikai .mmpt2, MP3, M4A, FLAC un OGG failu tagus.</string>
+    <string name="tags_format_unsupported">Rediģēt var tikai .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC un OGG failu tagus.</string>
     <string name="audio_mode_sleepy">Miegs</string>
     <string name="audio_mode_sleepy_info" formatted="false">Klausīšanās gultā bez traucējumiem: maksimālais skaļums paliek 10 %, un zemākie līmeņi skan maigi. Taupa akumulatoru.</string>
     <string name="audio_mode_sports">Sports</string>

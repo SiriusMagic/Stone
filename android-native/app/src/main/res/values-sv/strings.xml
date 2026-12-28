@@ -237,6 +237,8 @@
     <string name="gapless_hint">Binder ihop låtar utan tystnad emellan och hoppar över tystnaden som spelats in i början och slutet av varje fil.</string>
     <string name="crossfade">Övertoning</string>
     <string name="crossfade_hint">Tonar ned slutet av varje låt medan nästa kommer in.</string>
+    <string name="volume_leveling">Jämna ut volymen</string>
+    <string name="volume_leveling_hint">Alla låtar spelas lika högt. Varje låt mäts en gång i din telefon; filen ändras inte.</string>
     <string name="notify_new_files">Avisera om nya filer</string>
     <string name="audio_output_intro">Se vilken utgång Android använder nu. Avancerat val beror på systemet och anslutna enheter.</string>
     <string name="audio_output_current">Aktuell utgång</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Ge åtkomst</string>
     <string name="device_scan_open_settings">Öppna appinställningar</string>
     <string name="tags_saved_in_file">Taggar sparade i originalfilen.</string>
-    <string name="tags_format_unsupported">Bara taggar i .mmpt2, MP3-, M4A-, FLAC- och OGG-filer kan redigeras.</string>
+    <string name="tags_format_unsupported">Bara taggar i .mmpt2, MP3-, M4A-, AAC-, WAV-, Opus-, FLAC- och OGG-filer kan redigeras.</string>
     <string name="audio_mode_sleepy">Sömn</string>
     <string name="audio_mode_sleepy_info" formatted="false">För att lyssna i sängen utan att störa: maxvolymen stannar på 10 % och de lägsta nivåerna låter mjukt. Sparar batteri.</string>
     <string name="audio_mode_sports">Sport</string>

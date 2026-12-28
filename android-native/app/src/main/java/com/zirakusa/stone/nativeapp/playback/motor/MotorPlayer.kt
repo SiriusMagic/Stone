@@ -47,6 +47,7 @@ class MotorPlayer(context: Context) : StonePlayer {
     private val currentWords: () -> android.content.res.Resources = context.applicationContext.let { app -> { app.words } }
     private val resources get() = currentWords()
     private val library = MotorLibrary(context)
+    private val loudness = LoudnessStore(context)
     private val worker = Executors.newSingleThreadScheduledExecutor { Thread(it, "stone-motor-player") }
     private val main = Handler(Looper.getMainLooper())
     private val focus = MotorFocus(context, onPause = { pauseFromSystem() }, onResume = { startPlayback() },
@@ -227,6 +228,7 @@ class MotorPlayer(context: Context) : StonePlayer {
         poll?.cancel(false)
         listeners.clear()
         if (MotorEffects.player === this) MotorEffects.player = null
+        loudness.release()
         engine { MotorNative.playerRelease(handle); handle = 0 }
         worker.shutdown()
     }
@@ -340,6 +342,7 @@ class MotorPlayer(context: Context) : StonePlayer {
                 if (probe != null && !probe.ok && !probe.noVideo) { problem = probe.error; return@runCatching false }
                 // El sonido es el reloj del video; si el archivo no trae, el motor pone silencio de la misma duración.
                 val source = library.open(uri) ?: run { problem = resources.getString(R.string.play_error_missing); return@runCatching false }
+                level(id, uri)
                 MotorNative.playerLoad(handle, id, source.fd, source.offset, source.length, startMs)?.let { problem = it; return@runCatching false }
                 if (probe?.ok != true) return@runCatching true
                 val image = library.open(uri) ?: return@runCatching false
@@ -399,7 +402,22 @@ class MotorPlayer(context: Context) : StonePlayer {
             id to next.media.uri.ifEmpty { next.media.mediaId }
         } ?: run { MotorNative.playerClearNext(handle); return }
         val source = library.open(uri) ?: return
+        level(id, uri)
         MotorNative.playerSetNext(handle, id, source.fd, source.offset, source.length)
+    }
+
+    /** «Igualar el volumen» (en [worker]): lo ya medido entra desde la primera nota; lo demás se mide aparte y llega sonando. */
+    private fun level(id: Long, uri: String) {
+        if (!MotorEffects.leveling) return
+        fun give(l: Loudness) = MotorNative.playerLevel(handle, id, l.lufs, l.peak)
+        loudness.known(uri)?.let(::give) ?: loudness.measure(uri) { l -> engine { if (MotorEffects.leveling) give(l) } }
+    }
+
+    /** Se encendió o apagó: vale también para la que suena y la siguiente. */
+    fun levelingChanged() {
+        val now = tracks.map { (id, item) -> id to item.media.uri.ifEmpty { item.media.mediaId } }
+        val on = MotorEffects.leveling
+        engine { now.forEach { (id, uri) -> if (on) level(id, uri) else MotorNative.playerLevel(handle, id, 0f, 0f) } }
     }
 
     private fun stopEngine() {

@@ -237,6 +237,8 @@
     <string name="gapless_hint">పాటల మధ్య నిశ్శబ్దం లేకుండా కలుపుతుంది, ప్రతి ఫైల్ ప్రారంభం, ముగింపులో రికార్డ్ అయిన నిశ్శబ్దాన్ని దాటవేస్తుంది.</string>
     <string name="crossfade">మృదువైన మార్పు</string>
     <string name="crossfade_hint">తర్వాతి పాట ప్రారంభమయ్యేటప్పుడు ప్రతి పాట చివర వాల్యూమ్‌ను తగ్గిస్తుంది.</string>
+    <string name="volume_leveling">వాల్యూమ్ సమం చేయి</string>
+    <string name="volume_leveling_hint">అన్ని పాటలు ఒకే స్థాయి శబ్దంతో వినిపిస్తాయి. ప్రతి పాటను మీ ఫోన్‌లో ఒకసారి కొలుస్తారు; ఫైల్ మారదు.</string>
     <string name="notify_new_files">కొత్త ఫైల్‌ల నోటిఫికేషన్‌లు</string>
     <string name="audio_output_intro">Android ఇప్పుడు ఏ అవుట్‌పుట్ వాడుతోందో చూడండి. అధునాతన ఎంపిక సిస్టమ్, కనెక్ట్ చేసిన పరికరాలపై ఆధారపడి ఉంటుంది.</string>
     <string name="audio_output_current">ప్రస్తుత అవుట్‌పుట్</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">యాక్సెస్ ఇవ్వండి</string>
     <string name="device_scan_open_settings">యాప్ సెట్టింగ్‌లను తెరవండి</string>
     <string name="tags_saved_in_file">ట్యాగ్‌లు అసలు ఫైల్‌లో సేవ్ అయ్యాయి.</string>
-    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, FLAC, OGG ఫైల్‌ల ట్యాగ్‌లను మాత్రమే ఎడిట్ చేయవచ్చు.</string>
+    <string name="tags_format_unsupported">.mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC, OGG ఫైల్‌ల ట్యాగ్‌లను మాత్రమే ఎడిట్ చేయవచ్చు.</string>
     <string name="audio_mode_sleepy">నిద్ర</string>
     <string name="audio_mode_sleepy_info" formatted="false">పడకపై ఇబ్బంది లేకుండా వినడానికి: గరిష్ఠ వాల్యూమ్ 10 % వద్ద ఉంటుంది, చాలా తక్కువ స్థాయిలు మృదువుగా వినిపిస్తాయి. బ్యాటరీ ఆదా చేస్తుంది.</string>
     <string name="audio_mode_sports">క్రీడలు</string>

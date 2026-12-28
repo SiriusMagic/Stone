@@ -237,6 +237,8 @@
     <string name="gapless_hint">Huunganisha nyimbo bila kimya kati yake na huruka kimya kilichorekodiwa mwanzoni na mwishoni mwa kila faili.</string>
     <string name="crossfade">Mpito</string>
     <string name="crossfade_hint">Hupunguza sauti ya mwisho wa kila wimbo unaofuata unapoanza.</string>
+    <string name="volume_leveling">Sawazisha sauti</string>
+    <string name="volume_leveling_hint">Nyimbo zote husikika kwa sauti sawa. Kila wimbo hupimwa mara moja kwenye simu yako; faili haibadiliki.</string>
     <string name="notify_new_files">Arifa za faili mpya</string>
     <string name="audio_output_intro">Angalia ni utoaji upi Android inatumia sasa. Uchaguzi wa kina unategemea mfumo na vifaa vilivyounganishwa.</string>
     <string name="audio_output_current">Utoaji wa sasa</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">Toa ufikiaji</string>
     <string name="device_scan_open_settings">Fungua mipangilio ya programu</string>
     <string name="tags_saved_in_file">Lebo zimehifadhiwa kwenye faili asili.</string>
-    <string name="tags_format_unsupported">Lebo za faili za .mmpt2, MP3, M4A, FLAC na OGG pekee ndizo zinaweza kuhaririwa.</string>
+    <string name="tags_format_unsupported">Lebo za faili za .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC na OGG pekee ndizo zinaweza kuhaririwa.</string>
     <string name="audio_mode_sleepy">Kulala</string>
     <string name="audio_mode_sleepy_info" formatted="false">Kusikiliza kitandani bila usumbufu: sauti ya juu kabisa inabaki 10 % na viwango vya chini kabisa husikika kwa upole. Huokoa betri.</string>
     <string name="audio_mode_sports">Michezo</string>

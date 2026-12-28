@@ -237,6 +237,8 @@
     <string name="gapless_hint">گانیاں نوں وچکار چپ توں بغیر جوڑدا اے تے ہر فائل دے شروع تے انت دی ریکارڈ کیتی چپ چھڈ دیندا اے۔</string>
     <string name="crossfade">ہولی تبدیلی</string>
     <string name="crossfade_hint">ہر گانے دے انت تے آواز گھٹاؤندا اے جدوں اگلا شروع ہوندا اے۔</string>
+    <string name="volume_leveling">آواز برابر کرو</string>
+    <string name="volume_leveling_hint">سارے گانے اکو جنی اُچی آواز وچ چلدے نیں۔ ہر گانا تہاڈے فون تے اک وار ناپیا جاندا اے؛ فائل نئیں بدلدی۔</string>
     <string name="notify_new_files">نویاں فائلاں بارے اطلاعاں</string>
     <string name="audio_output_intro">ویکھو Android ہن کیہڑا آؤٹ پٹ ورت رہیا اے۔ ودھیا چون سسٹم تے جڑیاں ڈیوائساں اتے منحصر اے۔</string>
     <string name="audio_output_current">ہن والا آؤٹ پٹ</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">رسائی دیو</string>
     <string name="device_scan_open_settings">ایپ سیٹنگاں کھولو</string>
     <string name="tags_saved_in_file">ٹیگ اصل فائل وچ سانبھے گئے۔</string>
-    <string name="tags_format_unsupported">صرف .mmpt2، MP3، M4A، FLAC تے OGG فائلاں دے ٹیگ سودھے جا سکدے نیں۔</string>
+    <string name="tags_format_unsupported">صرف .mmpt2، MP3، M4A، AAC، WAV، Opus، FLAC تے OGG فائلاں دے ٹیگ سودھے جا سکدے نیں۔</string>
     <string name="audio_mode_sleepy">نیند</string>
     <string name="audio_mode_sleepy_info" formatted="false">بستر وچ بغیر رولے سنن لئی: ودھ توں ودھ آواز 10 % تے رہندی اے تے بہت نیویں لیول نرم سنائی دیندے نیں۔ بیٹری بچاؤندا اے۔</string>
     <string name="audio_mode_sports">کھیڈاں</string>

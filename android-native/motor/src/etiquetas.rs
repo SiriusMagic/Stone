@@ -1,9 +1,10 @@
-//! Etiquetas, portada y letra de los formatos corrientes (MP3, AAC/M4A/MP4, Ogg Vorbis/Opus, FLAC). Lectores propios y
+//! Etiquetas, portada y letra de los formatos corrientes (MP3, AAC/M4A/MP4, Ogg Vorbis/Opus, FLAC, WAV). Lectores propios y
 //! pequeños: solo leen los datos de texto y la imagen, nunca el sonido (eso es trabajo de Android).
 //!
 //! - MP3 y AAC: ID3v2.2, 2.3 y 2.4 (título, artista, álbum, género, fecha, pista, letra, portada) e ID3v1 de reserva.
 //! - M4A/MP4: átomos `ilst`, con el lector de [`crate::mp4meta`].
 //! - Ogg (Vorbis, Opus) y FLAC: comentarios Vorbis e imagen (`METADATA_BLOCK_PICTURE` o bloque `PICTURE`).
+//! - WAV: su bloque ID3 y la ficha `LIST INFO`.
 //!
 //! Se lee desde el archivo a saltos, sin cargarlo entero. Lo dañado se ignora: nunca falla ni entra en pánico.
 
@@ -115,7 +116,9 @@ fn leer_con<R: Read + Seek>(entrada: &mut R, portada: bool) -> Extras {
         ogg(entrada, inicio, portada, &mut extras);
     } else if cabeza.get(4..8) == Some(&b"ftyp"[..]) {
         mp4(entrada, portada, &mut extras);
-    } else if !cabeza.starts_with(b"RIFF") {
+    } else if cabeza.starts_with(b"RIFF") {
+        wav(entrada, inicio + 12, portada, &mut extras);
+    } else {
         id3v1(entrada, &mut extras);
     }
     extras
@@ -343,6 +346,37 @@ fn descifra(cod: u8, d: &[u8]) -> String {
         _ => String::from_utf8_lossy(d).into_owned(),
     };
     t.trim_end_matches('\0').to_owned()
+}
+
+/// WAV: una etiqueta ID3 en su propio bloque y, de reserva, la ficha `LIST INFO` de siempre.
+fn wav<R: Read + Seek>(e: &mut R, mut pos: u64, portada: bool, extras: &mut Extras) {
+    let mut info = Vec::new();
+    // Un WAV tiene un puñado de bloques; el tope evita dar vueltas en uno dañado.
+    for _ in 0..200 {
+        let Some(c) = exacto(e, pos, 8) else { break };
+        let tam = u32::from_le_bytes([c[4], c[5], c[6], c[7]]) as usize;
+        let cuerpo = pos + 8;
+        match &c[..4] {
+            b"id3 " | b"ID3 " if tam <= MAX_BLOQUE => if let Some(d) = trozo(e, cuerpo, tam) {
+                let cab = d[..d.len().min(12)].to_vec();
+                if cab.starts_with(b"ID3") { id3v2(&mut std::io::Cursor::new(d), &cab, portada, extras); }
+            },
+            b"LIST" if tam <= MAX_TEXTO => if let Some(d) = trozo(e, cuerpo, tam) { if d.starts_with(b"INFO") { info = d } },
+            _ => {}
+        }
+        pos = cuerpo + (tam + tam % 2) as u64;
+    }
+    let mut d = info.get(4..).unwrap_or_default();
+    while d.len() >= 8 {
+        let tam = u32::from_le_bytes([d[4], d[5], d[6], d[7]]) as usize;
+        let Some(texto) = d.get(8..8 + tam) else { break };
+        let clave = match &d[..4] {
+            b"INAM" => "TITLE", b"IART" => "ARTIST", b"IPRD" => "ALBUM", b"IGNR" => "GENRE", b"ICRD" => "DATE",
+            b"ITRK" | b"IPRT" => "TRACKNUMBER", b"ICMT" => "COMMENT", b"ILNG" => "LANGUAGE", _ => "",
+        };
+        if !clave.is_empty() { extras.pon(clave, &descifra(0, texto)) }
+        d = d.get(8 + tam + tam % 2..).unwrap_or_default();
+    }
 }
 
 /// Géneros de ID3v1, por número.

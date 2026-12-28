@@ -237,6 +237,8 @@
     <string name="gapless_hint">ગીતોને વચ્ચે મૌન વિના જોડે છે અને દરેક ફાઇલની શરૂઆત અને અંતનું રેકોર્ડ થયેલું મૌન છોડી દે છે.</string>
     <string name="crossfade">ધીમું સંક્રમણ</string>
     <string name="crossfade_hint">દરેક ગીતના અંતે અવાજ ઘટાડે છે જ્યારે આગળનું શરૂ થાય છે.</string>
+    <string name="volume_leveling">વૉલ્યૂમ સરખું કરો</string>
+    <string name="volume_leveling_hint">બધાં ગીતો સરખા અવાજે વાગે છે. દરેક ગીત તમારા ફોનમાં એક વાર માપવામાં આવે છે; ફાઇલ બદલાતી નથી.</string>
     <string name="notify_new_files">નવી ફાઇલોની સૂચનાઓ</string>
     <string name="audio_output_intro">Android હાલમાં કયું આઉટપુટ વાપરે છે તે જુઓ. ઉન્નત પસંદગી સિસ્ટમ અને જોડાયેલાં ડિવાઇસ પર આધાર રાખે છે.</string>
     <string name="audio_output_current">હાલનું આઉટપુટ</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">ઍક્સેસ આપો</string>
     <string name="device_scan_open_settings">ઍપ સેટિંગ્સ ખોલો</string>
     <string name="tags_saved_in_file">ટૅગ મૂળ ફાઇલમાં સચવાયા.</string>
-    <string name="tags_format_unsupported">ફક્ત .mmpt2, MP3, M4A, FLAC અને OGG ફાઇલોના ટૅગ જ ફેરફાર કરી શકાય છે.</string>
+    <string name="tags_format_unsupported">ફક્ત .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC અને OGG ફાઇલોના ટૅગ જ ફેરફાર કરી શકાય છે.</string>
     <string name="audio_mode_sleepy">ઊંઘ</string>
     <string name="audio_mode_sleepy_info" formatted="false">પથારીમાં ખલેલ વિના સાંભળવા: મહત્તમ અવાજ 10 % પર રહે છે અને ખૂબ નીચાં સ્તર નરમ સંભળાય છે. બૅટરી બચાવે છે.</string>
     <string name="audio_mode_sports">રમતગમત</string>

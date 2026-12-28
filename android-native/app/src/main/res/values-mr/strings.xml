@@ -237,6 +237,8 @@
     <string name="gapless_hint">गाणी मधे शांतता न ठेवता जोडते आणि प्रत्येक फाइलच्या सुरुवातीची व शेवटची रेकॉर्ड केलेली शांतता वगळते.</string>
     <string name="crossfade">हळूवार संक्रमण</string>
     <string name="crossfade_hint">प्रत्येक गाण्याच्या शेवटी आवाज कमी करते आणि पुढचे गाणे सुरू होते.</string>
+    <string name="volume_leveling">आवाज समान करा</string>
+    <string name="volume_leveling_hint">सर्व गाणी सारख्याच मोठ्या आवाजात वाजतात. प्रत्येक गाणे तुमच्या फोनवर एकदा मोजले जाते; फाइल बदलत नाही.</string>
     <string name="notify_new_files">नवीन फाइल्सबद्दल सूचना</string>
     <string name="audio_output_intro">Android सध्या कोणता आउटपुट वापरत आहे ते पाहा. प्रगत निवड सिस्टम आणि कनेक्ट केलेल्या डिव्हाइसवर अवलंबून असते.</string>
     <string name="audio_output_current">सध्याचा आउटपुट</string>
@@ -274,7 +276,7 @@
     <string name="device_scan_grant">प्रवेश द्या</string>
     <string name="device_scan_open_settings">ॲप सेटिंग्ज उघडा</string>
     <string name="tags_saved_in_file">टॅग मूळ फाइलमध्ये जतन केले.</string>
-    <string name="tags_format_unsupported">फक्त .mmpt2, MP3, M4A, FLAC आणि OGG फाइलचे टॅग संपादित करता येतात.</string>
+    <string name="tags_format_unsupported">फक्त .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC आणि OGG फाइलचे टॅग संपादित करता येतात.</string>
     <string name="audio_mode_sleepy">झोप</string>
     <string name="audio_mode_sleepy_info" formatted="false">अंथरुणात त्रास न देता ऐकण्यासाठी: कमाल आवाज 10 % वर राहतो आणि खूप कमी पातळ्या मृदू ऐकू येतात. बॅटरी वाचवते.</string>
     <string name="audio_mode_sports">खेळ</string>
