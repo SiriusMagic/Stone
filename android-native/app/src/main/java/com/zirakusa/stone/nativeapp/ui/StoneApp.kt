@@ -257,6 +257,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
             if (player.failed) PlaybackErrorBanner(
                 player.error.ifEmpty { stringResource(if (player.ready) R.string.playback_failed
                     else R.string.playback_connect_failed) }, playback::dismissError)
+            com.zirakusa.stone.nativeapp.feature.together.TogetherStrip()
             if (layout.fullPlayer) PlayerScreen(player, currentSong, playback,
                 { playerOpen = false }, library::delete, { library.refresh() },
                 state.playlists, library::createPlaylist, library::addToPlaylist,
@@ -402,6 +403,7 @@ import com.zirakusa.stone.nativeapp.ui.system.VolumeOverlay
                 )
             }
         }
+        com.zirakusa.stone.nativeapp.feature.together.TogetherHost(state.songs)
         if (shakeReportVisible) FeedbackReportSheet(
             initialKind = FeedbackKind.BUG,
             screenLabel = if (layout.fullPlayer) "Reproductor" else "Biblioteca",

@@ -84,6 +84,10 @@ limpiar título → buscar → validar artista/duración/versión → guardar �
   persona en Ajustes › Carpeta de destino.
 - **metadata (lotes)**: `search_lyrics`, `fetch_lyrics`, `suggest_tags`, `suggest_tags_many`, `rename`,
   `prepare_write`, `history`, `undo`.
+- **together** (2.2.0, «Escuchar juntos»): `status` (lectura: fase, teléfonos, qué suena, qué sigue y quién lo puso), `start`
+  (`mode` = host o join; abre la hoja en el teléfono, con Stone delante), `leave`, `everyone_adds` (solo el anfitrión) y `sound`
+  (`adjustMs` de −300 a 300 para un altavoz que suena tarde; `side` = both, left o right). Sin herramienta, a propósito: dejar
+  entrar a alguien (la persona compara el código de las dos pantallas) y añadir una canción como invitado (se elige en la hoja).
 - **stone**: `help`, `troubleshoot` (diccionario de soluciones), `activity` (tus últimas llamadas y errores),
   `job_status`, `job_resume`, `job_cancel` (trabajos en segundo plano; cada trabajo pertenece a quien lo inició y se
   detiene si se apaga la Conexión IPC).

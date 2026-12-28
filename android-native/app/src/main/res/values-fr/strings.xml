@@ -209,7 +209,7 @@
     <string name="feedback_current_screen">Écran : %1$s</string>
     <string name="feedback_shake_title">Secouer pour signaler</string>
     <string name="feedback_shake_hint">Ouvre le formulaire quand une secousse volontaire est détectée.</string>
-            <string name="feedback_lyrics">Paroles</string>
+    <string name="feedback_lyrics">Paroles</string>
     <string name="feedback_ads">Publicités</string>
     <string name="feedback_missing_file">Fichier introuvable</string>
     <string name="feedback_unplayable">Le fichier ne peut pas être lu</string>
@@ -278,7 +278,7 @@
     <string name="tags_saved_in_file">Tags enregistrés dans le fichier d\'origine.</string>
     <string name="tags_format_unsupported">Seuls les tags des fichiers .mmpt2, MP3, M4A, AAC, WAV, Opus, FLAC et OGG peuvent être modifiés.</string>
     <string name="audio_mode_sleepy">Dodo</string>
-    <string name="audio_mode_sleepy_info" formatted="false">Pour écouter au lit sans déranger : le volume maximal reste à 10&#160;% et même le niveau le plus bas reste doux. Économise la batterie.</string>
+    <string name="audio_mode_sleepy_info" formatted="false">Pour écouter au lit sans déranger : le volume maximal reste à 10 % et même le niveau le plus bas reste doux. Économise la batterie.</string>
     <string name="audio_mode_sports">Sport</string>
     <string name="audio_mode_sports_info" formatted="false">Pour se concentrer en mouvement : bonne qualité et lecture stable. Conçu pour la réduction de bruit.</string>
     <string name="anc_coming_soon">La réduction de bruit arrive avec les casques filaires. Pas encore disponible.</string>
@@ -368,7 +368,7 @@
     <string name="custom_color_hint">Déplacez les curseurs ou saisissez une couleur comme #3FA7FF.</string>
     <string name="custom_launcher_icon">Mascotte et icône d\'accueil</string>
     <string name="custom_launcher_icon_hint">La mascotte choisie apparaît dans Stone et comme icône sur l\'écran d\'accueil. Certains lanceurs mettent quelques secondes à l\'actualiser.</string>
-        <string name="sleep_timer_remaining">Reste %1$s · jusqu\'à %2$s</string>
+    <string name="sleep_timer_remaining">Reste %1$s · jusqu\'à %2$s</string>
     <string name="sleep_add_minutes">+%1$d min</string>
     <string name="sleep_fade_out">Baisser le volume peu à peu à la fin</string>
     <string name="sleep_fade_out_hint">Pendant la dernière demi-minute, le son s\'éteint en douceur.</string>
@@ -486,7 +486,6 @@
     <string name="genre_sort_name_reverse">Nom (Z–A)</string>
     <string name="genre_sort_most">Plus de titres d’abord</string>
     <string name="genre_sort_least">Moins de titres d’abord</string>
-    <!-- Conexión IPC con Gateway Hub, the same words as the familia module -->
     <string name="hub_ipc_title">Connexion IPC avec Gateway Hub</string>
     <string name="hub_ipc_intro">Stone n\'ouvre aucun port et n\'a pas de lien public : ses outils n\'atteignent Arka (Gateway Hub) que par l\'IPC natif d\'Android. Arka décide ce qui est utilisé par la voix, le chat ou son pont externe.</string>
     <string name="hub_ipc_on">Arka peut utiliser les outils de Stone</string>
@@ -500,8 +499,6 @@
     <string name="hub_ipc_no_arka">Installez Arka (Gateway Hub) pour connecter Stone.</string>
     <string name="hub_ipc_status_on">Connecté par IPC</string>
     <string name="hub_ipc_status_off">Désactivée</string>
-
-    <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Dossier de destination</string>
     <string name="conv_menu">Convertisseur</string>
     <string name="conv_hint">Convertit ta musique en .mmpt2 et tes vidéos en .mmpt5, les formats propres à Stone. Choisis le dossier source et le dossier de destination ; les originaux ne sont pas touchés.</string>
@@ -617,4 +614,38 @@
     <string name="tags_confirm_message">Les tags sont écrits dans le fichier ; le son ne change pas. Vous pourrez annuler plus tard.</string>
     <string name="tags_needs_folder">Sur cette version d\'Android, seuls les titres d\'un dossier choisi dans les Paramètres peuvent être modifiés.</string>
     <string name="backup_save_failed_unknown">La copie n\'a pas pu être enregistrée, et le contenu du fichier choisi n\'a pas pu être lu avant : son contenu précédent est peut-être perdu.</string>
+    <string name="together">Écouter ensemble</string>
+    <string name="together_info">Plusieurs téléphones proches entendent la même chanson en même temps, sans internet.</string>
+    <string name="together_host">Mettre la musique</string>
+    <string name="together_host_info">Les autres entendent ce qui joue ici</string>
+    <string name="together_join">Rejoindre</string>
+    <string name="together_join_info">Entendre ce que joue un autre téléphone</string>
+    <string name="together_copies">Les chansons sont copiées un moment sur les autres téléphones et supprimées en partant.</string>
+    <string name="together_permission">L’autorisation est nécessaire pour trouver les téléphones proches. Tu peux la donner dans les paramètres d’Android.</string>
+    <string name="together_searching">Recherche de téléphones…</string>
+    <string name="together_waiting">En attente d’autres téléphones…</string>
+    <string name="together_code_host">%1$s voit-il ce même code sur son écran ?</string>
+    <string name="together_code_guest">Montre ce code à %1$s pour qu’on te laisse entrer.</string>
+    <string name="together_let_in">Laisser entrer</string>
+    <plurals name="together_phones"><item quantity="one">%1$d téléphone</item><item quantity="many">%1$d téléphones</item><item quantity="other">%1$d téléphones</item></plurals>
+    <string name="together_nothing">Rien ne joue</string>
+    <string name="together_added_by">Ajoutée par %1$s</string>
+    <string name="together_copying">Copie…</string>
+    <string name="together_cannot_play">Ce téléphone ne peut pas l’ouvrir</string>
+    <string name="together_add">Ajouter une chanson</string>
+    <string name="together_allow">Tout le monde peut ajouter des chansons</string>
+    <string name="together_pause_here">Mettre en pause ici</string>
+    <string name="together_resume_here">Réécouter</string>
+    <string name="together_side">Ce téléphone joue</string>
+    <string name="together_side_both">Les deux côtés</string>
+    <string name="together_side_left">Côté gauche</string>
+    <string name="together_side_right">Côté droit</string>
+    <string name="together_adjust">Réglage du son</string>
+    <string name="together_adjust_info">Si on l’entend ici avant ou après les autres, déplace le curseur jusqu’à ce que ça coïncide.</string>
+    <string name="together_leave">Quitter</string>
+    <string name="together_no_radio">Connexion impossible. Active le Bluetooth et le Wi‑Fi, puis réessaie.</string>
+    <string name="together_not_admitted">Impossible d’entrer.</string>
+    <string name="together_host_left">C’est fini : le téléphone qui mettait la musique est parti.</string>
+    <string name="together_song_refused">Impossible d’ajouter cette chanson.</string>
+    <string name="together_song_too_big">Cette chanson est trop grande.</string>
 </resources>

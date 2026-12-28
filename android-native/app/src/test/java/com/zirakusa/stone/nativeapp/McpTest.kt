@@ -220,6 +220,17 @@ class McpTest {
         assertTrue(tool("playlist_delete", JSONObject().put("playlistId", "nope")).getBoolean("isError"))
     }
 
+    @Test fun listeningTogetherSaysWhereItIsAndNeverLetsAnyoneIn() {
+        val state = tool("together_status").getJSONObject("structuredContent")
+        assertEquals("out", state.getString("phase")); assertEquals(0, state.getJSONArray("phones").length())
+        assertEquals("NOT_TOGETHER", code(tool("together_everyone_adds", JSONObject().put("enabled", true))))
+        assertEquals("INVALID_PARAM", code(tool("together_start", JSONObject().put("mode", "radio"))))
+        assertFalse(tool("together_leave").getBoolean("isError"))
+        // Dejar entrar a alguien lo decide quien compara el código en la pantalla: no hay herramienta.
+        val names = StoneAutomation.actions.map { it.name }.filter { it.startsWith("together.") }.toSet()
+        assertEquals(setOf("together.status", "together.start", "together.leave", "together.everyone_adds", "together.sound"), names)
+    }
+
     @Test fun helpFindsToolsByIntention() {
         val help = tool("stone_help", JSONObject().put("query", "brightness")).getJSONObject("structuredContent")
         val names = help.getJSONArray("tools").let { found -> (0 until found.length()).map { found.getJSONObject(it).getString("name") } }

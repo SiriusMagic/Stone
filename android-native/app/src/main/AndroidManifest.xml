@@ -18,6 +18,22 @@
     <permission android:name="com.zirakusa.gatewayhub.permission.LINK" android:protectionLevel="signature"
         android:label="@string/hub_link_permission" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- «Escuchar juntos» (Nearby Connections): teléfonos cercanos por Bluetooth y Wi-Fi directo. Se piden al usarlo. -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" tools:targetApi="s" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:usesPermissionFlags="neverForLocation" tools:targetApi="33" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+    <uses-feature android:name="android.hardware.wifi" android:required="false" />
+    <uses-feature android:name="android.hardware.location" android:required="false" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
@@ -94,6 +110,9 @@
             </intent-filter>
         </activity-alias>
         <service android:name=".playback.StonePlaybackService" android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+        <!-- «Escuchar juntos» con la pantalla apagada. -->
+        <service android:name=".playback.together.TogetherService" android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
         <!-- Convertidor: mantiene viva la pasada con la pantalla apagada (Android 15+: procesamiento de medios). -->
         <service android:name=".data.library.convert.ConvertService" android:exported="false"

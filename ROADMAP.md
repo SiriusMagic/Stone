@@ -16,6 +16,7 @@ Una línea por idea. Nada de esto está hecho.
 - Widget 3×2 y widget redimensionable con portada grande (hoy: 4×2 y 4×1).
 - «No repetir» como «parar al terminar la canción» (en la especificación, sin confirmar).
 - Borrar una canción con su video musical asociado avisando antes (regla del video musical; en la especificación, sin confirmar).
+- Comprobar «Escuchar juntos» (2.2.0) con dos o tres teléfonos reales: conexión, sincronía a oído, altavoces Bluetooth y pantalla apagada.
 - Comprobar en teléfonos reales «Igualar el volumen» (2.1.0) y el guardado de etiquetas en WAV, AAC y Opus.
 - Comprobar la 2.0.0 en teléfonos reales: qué formatos decodifica cada uno, sincronía de video y cortes entre canciones.
 - Editar artista del álbum, año y pista (Stone Lite lo tenía; Stone edita título, artista, álbum, género, idioma, portada y letra).

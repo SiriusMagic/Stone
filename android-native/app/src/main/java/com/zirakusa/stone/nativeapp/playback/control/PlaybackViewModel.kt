@@ -579,14 +579,19 @@ class PlaybackViewModel(application: Application) : AndroidViewModel(application
             data.saveQueue(SavedPlayback(emptyList(), 0, 0L, false, StonePlayer.REPEAT_MODE_OFF))
             return
         }
-        data.saveQueue(SavedPlayback(List(player.mediaItemCount) { index ->
+        // Lo que pusieron otros en «Escuchar juntos» era una copia prestada: no se guarda.
+        val own = (0 until player.mediaItemCount).filterNot {
+            com.zirakusa.stone.nativeapp.playback.together.HostPlayer.isGuests(player.getMediaItemAt(it))
+        }
+        val at = player.currentMediaItemIndex
+        data.saveQueue(SavedPlayback(own.map { index ->
             val item = player.getMediaItemAt(index)
             val mediaUri = item.uri
             val artwork = systemArtworkSources[item.mediaId]
                 ?.takeIf { it.uri.isNotBlank() && it.uri != mediaUri }
             SavedQueueItem(item.mediaId, mediaUri, item.title, item.artist, item.album, artwork?.uri.orEmpty(),
                 artwork?.modifiedMs ?: 0L)
-        }, player.currentMediaItemIndex, player.currentPosition.coerceAtLeast(0), manualShuffle, player.repeatMode))
+        }, own.indexOfLast { it <= at }.coerceAtLeast(0), if (at in own) player.currentPosition.coerceAtLeast(0) else 0L, manualShuffle, player.repeatMode))
     }
 
     private fun restoreQueue(player: StonePlayer) {

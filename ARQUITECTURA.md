@@ -29,6 +29,7 @@ Stone/
         │   ├── playback/           # 🎵 Motor de audio (lo usan la interfaz y el MCP)
         │   │   ├── StonePlaybackService.kt · StoneWidgetProvider.kt
         │   │   ├── control/        # Cola, transiciones, modo Eco
+        │   │   ├── together/       # «Escuchar juntos»: conexión (Nearby), copias, cola del grupo y reproductores
         │   │   ├── audio/          # Volumen, ecualizador, género
         │   │   └── diagnostics/
         │   │
@@ -54,6 +55,7 @@ Stone/
         │   ├── feature/            # 🧩 Funciones visibles, una carpeta cada una
         │   │   ├── library/        # Biblioteca (components/, video/)
         │   │   ├── player/         # Reproductor (lyrics/, sheets/, tags/, video/)
+        │   │   ├── together/       # Hoja de «Escuchar juntos» y su franja
         │   │   ├── motor/          # Carpeta de destino, calidad y la pantalla de carga de la conversión
         │   │   ├── settings/       # Ajustes (look/, feedback/, HubIpcSettings: Conexión IPC con Gateway Hub)
         │   │   └── onboarding/
@@ -93,6 +95,19 @@ MP3, M4A, FLAC, OGG, Opus, WAV, MP4, MKV… ──▶ Android           │     
 - **Ningún códec ajeno dentro de la app.** Lo vigilan `motor/tests/sin_codecs_ajenos.rs` (lista cerrada de crates) y
   `tools/sin_codecs.py` (mira el APK ya hecho).
 - **Una canción y su conversión se ven una sola vez** (`core/ConvertedTwins`): se ve la `.mmpt2`; ante la duda, las dos.
+
+## Escuchar juntos
+
+```text
+Anfitrión: MotorPlayer ─ qué suena y cuándo ─▶ motor/src/juntos/grupo.rs ─▶ TogetherAir (Nearby, cifrado) ─▶ invitados
+Invitado:  TogetherAir ─▶ grupo.rs ─▶ seguidor.rs ─▶ AAudio, pegado a la hora del anfitrión
+```
+
+- **Las reglas y la hora común viven en Rust** (`motor/src/juntos/`), y se prueban con teléfonos simulados
+  (`motor/tests/juntos.rs`). Kotlin solo conecta, copia archivos y dibuja.
+- **Cada canción viaja entera y se comprueba** (tamaño y huella) antes de sonar; la copia vive en la caché y se borra al salir.
+- **Un invitado no manda:** puede ofrecer canciones si el anfitrión lo permite, y nadie entra sin comparar el código.
+- Con «Escuchar juntos» la velocidad queda en 1×. Los videos no se comparten.
 
 ## Seguridad del canal
 

@@ -10,6 +10,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material.icons.outlined.GraphicEq
+import androidx.compose.material.icons.outlined.Groups
 import androidx.compose.material.icons.outlined.Headphones
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -49,10 +50,10 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     }
 }
 
-/** "Herramientas rápidas": the sound modes, with the active one highlighted. */
+/** "Herramientas rápidas": the sound modes, with the active one highlighted, and «Escuchar juntos». */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable internal fun QuickToolsSheet(actions: List<QuickActionDefinition>, activeIds: Set<String>,
-    onAction: (String) -> Unit, onDismiss: () -> Unit) {
+    onAction: (String) -> Unit, onTogether: () -> Unit = {}, onDismiss: () -> Unit) {
     ModalBottomSheet(onDismissRequest = onDismiss, containerColor = StonePalette.Surface) {
         ImmersiveWindowEffect()
         LazyColumn(Modifier.fillMaxWidth(), contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp)) {
@@ -79,6 +80,19 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
                         Text(action.description, color = StonePalette.SongSubtitle, fontSize = 12.sp, maxLines = 1)
                     }
                     if (active) Icon(Icons.Outlined.Check, null, tint = StonePalette.Yellow)
+                }
+            }
+            item {
+                HorizontalDivider(Modifier.padding(vertical = 8.dp), color = StonePalette.Border)
+                Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable(role = Role.Button, onClick = onTogether)
+                    .padding(horizontal = 8.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Box(Modifier.size(40.dp).clip(CircleShape).background(StonePalette.Border), contentAlignment = Alignment.Center) {
+                        Icon(Icons.Outlined.Groups, null, tint = StonePalette.IconTint, modifier = Modifier.size(22.dp))
+                    }
+                    Column(Modifier.weight(1f).padding(horizontal = 14.dp)) {
+                        Text(stringResource(R.string.together), fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                        Text(stringResource(R.string.together_info), color = StonePalette.SongSubtitle, fontSize = 12.sp)
+                    }
                 }
             }
         }

@@ -17,6 +17,7 @@ Stone is a music and video player that runs on your device. This policy explains
 - While Stone writes tags, lyrics or a cover into one of your files, it prepares the edited version as a temporary copy in its cache and keeps a temporary safety copy of the original file in its private storage, to put the file back as it was if the write is interrupted. Both are deleted as soon as the file is saved correctly (or after putting it back); if Stone closed midway, they are deleted or used to put the file back the next time it starts.
 - When you save a backup over a file that already held something, Stone briefly keeps that earlier content in its cache to put it back if the write fails, and deletes it when done.
 - The backup you ask for in Settings › Backup is saved only in the file you choose; Stone does not send it anywhere.
+- In "Listen together", each phone keeps temporary copies of the group's songs in its cache. They are deleted when no longer needed and on leaving; if Stone was closed midway, the next time it opens.
 This data lives in the app's private storage and is erased when you uninstall the app or clear its data in Android settings.
 
 ## Android permissions
@@ -25,8 +26,12 @@ This data lives in the app's private storage and is erased when you uninstall th
 - Audio settings: for volume, the equalizer and sound modes.
 - Modify system settings: only if you choose to set a song as your ringtone.
 - All files access (optional, only if you grant it in Android): so tag edits do not ask for permission file by file. Stone does not use it to read other kinds of files.
+- Bluetooth, nearby Wi-Fi devices and, up to Android 12, location: only for "Listen together", and Android asks for them when you use it. They are used to find nearby phones; Stone does not work out or store where you are.
 - Internet: only for the features described below.
 Stone edits or deletes files only when you ask, or when Arka's assistant asks with the IPC connection on; critical actions, such as deleting a playlist, ask for your confirmation on the phone.
+
+## Listen together
+If you use it, the nearby phones you admit receive, over Bluetooth or direct Wi-Fi and encrypted, your phone's name, the titles and artists in the queue and a temporary copy of those songs. They do not go through the internet or a server of ours. Nobody enters unless the host accepts after comparing a code. The connection is made by Nearby Connections, part of the phone's Google Play Services, with its own policy.
 
 ## Features that use the internet
 - IPC connection with Gateway Hub (off by default). When on, only Arka (Gateway Hub), from the same developer and with the same signature, can read or control Stone, through Android's internal communication system: no server, port, relay or tokens. Each call is signed and expires after one minute. What Arka does with that data (for example, sending it to the AI model you choose in Arka) is governed by Arka's policy. You can turn the connection off at any time.

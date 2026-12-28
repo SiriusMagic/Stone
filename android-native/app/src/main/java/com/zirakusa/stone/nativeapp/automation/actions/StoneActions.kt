@@ -188,5 +188,5 @@ internal object StoneActions {
             ok("${targets.size} song(s) added to '${playlist.name}'")
         },
     ) + StoneMediaActions.all() + StoneMetadataActions.all() + StoneSettingsActions.all() + StoneLookActions.all() +
-        StoneBulkActions.all() + StoneAgentActions.all() + StoneCollectionActions.all() + StoneGuide.action
+        StoneBulkActions.all() + StoneAgentActions.all() + StoneCollectionActions.all() + StoneTogetherActions.all() + StoneGuide.action
 }

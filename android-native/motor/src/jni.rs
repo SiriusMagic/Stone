@@ -284,6 +284,8 @@ struct Player {
     decoder: Option<std::thread::JoinHandle<()>>,
     /// Video de la canción actual (fase 3), si es un video.
     video: Option<crate::video::Video>,
+    /// «Escuchar juntos», en un invitado: quien lo lleva pegado al anfitrión.
+    seguidor: Option<crate::juntos::seguidor::Seguidor>,
 }
 
 fn player<'a>(handle: jlong) -> Option<&'a mut Player> {
@@ -314,7 +316,7 @@ fn open_pcm(t: &Tramo) -> Result<Box<dyn Pcm>, String> {
 pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerCreate(_: JNIEnv, _: JClass) -> jlong {
     let engine = Engine::new();
     let decoder = Some(engine.spawn_decoder());
-    Box::into_raw(Box::new(Player { engine, output: Output::new(), decoder, video: None })) as jlong
+    Box::into_raw(Box::new(Player { engine, output: Output::new(), decoder, video: None, seguidor: None })) as jlong
 }
 
 #[no_mangle]
@@ -560,4 +562,59 @@ pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playe
     if let Some(p) = player(handle) {
         p.engine.set_boost_percent(percent);
     }
+}
+
+/// «Escuchar juntos»: con `on`, el motor sabe a qué hora se oye cada trozo; `adjust_us`, lo que tarda de más el altavoz.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerTogether(
+    _: JNIEnv, _: JClass, handle: jlong, on: jboolean, adjust_us: jlong,
+) {
+    if let Some(p) = player(handle) {
+        p.output.set_together(on != JNI_FALSE, adjust_us);
+    }
+}
+
+/// `[canción, posición, hora]` (µs) de lo último entregado al altavoz, o `null` si no suena o no se sabe la hora.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerHeard(env: JNIEnv, _: JClass, handle: jlong) -> jlongArray {
+    let Some((track, pos, at)) = player(handle).and_then(|p| p.engine.oido()) else { return std::ptr::null_mut() };
+    let Ok(a) = env.new_long_array(3) else { return std::ptr::null_mut() };
+    if env.set_long_array_region(&a, 0, &[track, pos, at]).is_err() { return std::ptr::null_mut() }
+    a.into_raw()
+}
+
+/// Qué lado del estéreo sale por este teléfono: 0 los dos, 1 izquierdo, 2 derecho.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerSide(_: JNIEnv, _: JClass, handle: jlong, side: jint) {
+    if let Some(p) = player(handle) {
+        p.engine.set_side(side.clamp(0, 2) as u8);
+    }
+}
+
+/// Un paso del invitado del grupo `group` (`TogetherNative`): carga de `dir` la canción que toca y la mantiene pegada a la
+/// hora del anfitrión. Con `muted` calla. Devuelve si está sonando.
+#[no_mangle]
+pub extern "system" fn Java_com_zirakusa_stone_nativeapp_motor_MotorNative_playerFollow(
+    mut env: JNIEnv, _: JClass, handle: jlong, group: jlong, dir: JString, muted: jboolean, now_us: jlong,
+) -> jboolean {
+    use crate::juntos::{mensaje, puente, seguidor::Seguidor};
+    let Some(p) = player(handle) else { return JNI_FALSE };
+    let dir = std::path::PathBuf::from(from_java(&mut env, &dir));
+    let suena = crate::guard(false, || {
+        let que = puente::que_sigue(group).filter(|_| muted == JNI_FALSE);
+        let (marcha, desfase, luego, tengo) = que.unwrap_or_default();
+        let engine = &p.engine;
+        let s = p.seguidor.get_or_insert_with(|| Seguidor::nuevo(Arc::clone(engine)));
+        s.sigue(marcha, desfase, luego, now_us, |clave| {
+            if !tengo.contains(clave) { return None }
+            let abre = || {
+                let f = File::open(dir.join(mensaje::en_texto(clave))).map_err(|_| "damaged".to_string())?;
+                open_pcm(&Tramo::new(f, 0, -1).ok_or("damaged")?)
+            };
+            Some(abre())
+        })
+    });
+    if let Some(s) = p.seguidor.as_ref() { puente::pon_mudas(group, &s.mudas); }
+    p.output.keep(suena, &p.engine);
+    if suena { JNI_TRUE } else { JNI_FALSE }
 }

@@ -17,6 +17,7 @@ Stone es un reproductor de música y video que funciona en tu dispositivo. Esta 
 - Mientras Stone escribe las etiquetas, la letra o la portada dentro de uno de tus archivos, prepara la versión editada en una copia temporal en su caché y guarda una copia temporal de seguridad del archivo original en su almacenamiento privado, para devolverlo a como estaba si la escritura se interrumpe. Ambas se borran en cuanto el archivo queda bien guardado (o tras devolverlo); si Stone se cerró a mitad, se borran o se usan para devolver el archivo la próxima vez que arranca.
 - Al guardar una copia de seguridad encima de un archivo que ya tenía algo, Stone guarda un momento ese contenido anterior en su caché para devolverlo si la escritura falla, y lo borra al terminar.
 - La copia de seguridad que tú pidas en Ajustes › Copia de seguridad se guarda solo en el archivo que eliges; Stone no la envía a ninguna parte.
+- En «Escuchar juntos», cada teléfono guarda en su caché copias temporales de las canciones del grupo. Se borran cuando dejan de hacer falta y al salir; si Stone se cerró a mitad, la próxima vez que se abre.
 Estos datos se guardan en el almacenamiento privado de la aplicación y se borran al desinstalarla o al borrar sus datos desde los ajustes de Android.
 
 ## Permisos de Android
@@ -25,8 +26,12 @@ Estos datos se guardan en el almacenamiento privado de la aplicación y se borra
 - Ajustes de audio: para el volumen, el ecualizador y los modos de sonido.
 - Modificar ajustes del sistema: solo si eliges poner una canción como tono de llamada.
 - Acceso a todos los archivos (opcional, solo si lo concedes en Android): para que las ediciones de etiquetas no pidan permiso archivo por archivo. Stone no lo usa para leer otros tipos de archivo.
+- Bluetooth, dispositivos Wi-Fi cercanos y, hasta Android 12, ubicación: solo para «Escuchar juntos», y Android los pide cuando lo usas. Sirven para encontrar teléfonos cercanos; Stone no calcula ni guarda dónde estás.
 - Internet: solo para las funciones descritas abajo.
 Stone edita o elimina archivos únicamente cuando tú lo pides o cuando lo pide el asistente de Arka con la conexión IPC encendida; las acciones críticas, como borrar una lista, piden tu confirmación en el teléfono.
+
+## Escuchar juntos
+Si lo usas, los teléfonos cercanos que admitas reciben, por Bluetooth o Wi-Fi directo y cifrados, el nombre de tu teléfono, los títulos y artistas de la cola y una copia temporal de esas canciones. No pasan por internet ni por un servidor nuestro. Nadie entra sin que el anfitrión lo acepte tras comparar un código. La conexión la hace Nearby Connections, parte de los Servicios de Google Play del teléfono, con su propia política.
 
 ## Funciones que usan internet
 - Conexión IPC con Gateway Hub (apagada por defecto). Si la enciendes, solo Arka (Gateway Hub), del mismo desarrollador y con la misma firma, puede consultar o controlar Stone, a través del sistema de comunicación interno de Android: sin servidor, puerto, relevo ni tokens. Cada llamada va firmada y caduca en un minuto. Lo que Arka haga con esos datos (por ejemplo, enviarlos al modelo de IA que tú elijas en Arka) se rige por la política de Arka. Puedes apagar la conexión en cualquier momento.

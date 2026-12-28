@@ -18,6 +18,7 @@ internal object StoneGuide {
         "audio" to "Volume ceiling and gain of each audio mode (Niveles de audio)",
         "settings" to "Language, audio mode, gapless/crossfade, hardware acceleration and other switches",
         "backup" to "Local copy of playlists, favourites, counts, lyrics and settings (save and restore a file on the phone; bring those of Stone Lite)",
+        "together" to "Escuchar juntos (jam): nearby phones hear the same song at the same time, with a shared queue",
         "stone" to "Help, tool search, solutions dictionary (stone_troubleshoot), recent errors (stone_activity), background jobs")
 
     private fun StoneAction.brief() = JSONObject().put("name", toolName).put("description", description)

@@ -12,6 +12,7 @@ tokens ni tu biblioteca: solo lo que se busca (título y artista).
 | Servidor de la portada elegida | Descargar la imagen | La dirección de la imagen | Al aplicar una portada | No | `data/library/artwork/CoverDownloader.kt` |
 | **Google, Letras.com, Genius, Musixmatch** | Navegador de letras dentro de la app | La búsqueda que tú escribes; cada web pone sus cookies | Solo si abres "Buscar en la web" | No | `feature/player/lyrics/LyricsSearchBrowser.kt` |
 | **GitHub** (`github.com/SiriusMagic/Stone`) | Enlace al código y a las descargas | Nada (solo se abre el enlace) | Si lo tocas en Ajustes | No | `feature/settings/LegalScreens.kt` |
+| **Nearby Connections** (Servicios de Google Play, dentro del teléfono) | «Escuchar juntos»: conectar teléfonos cercanos por Bluetooth y Wi‑Fi directo | A los teléfonos admitidos: nombre del teléfono, cola y copia temporal de esas canciones, cifrado. No pasa por internet | Solo mientras se usa «Escuchar juntos» | No | `playback/together/TogetherAir.kt` |
 
 Stone respeta los límites de cada servicio: espera entre peticiones y, si alguno responde
 "demasiadas peticiones" (HTTP 429), se detiene y espera (`data/library/web/WebPacer.kt`).
@@ -55,6 +56,7 @@ Stone respeta los límites de cada servicio: espera entre peticiones y, si algun
 
 ## Licencias del código que usa Stone
 
-Ver [`DEPENDENCIAS.md`](DEPENDENCIAS.md). Todo lo que va dentro del APK es **Apache-2.0**, que
-permite su uso comercial y exige conservar los avisos de copyright. El código propio de Stone se
+Ver [`DEPENDENCIAS.md`](DEPENDENCIAS.md). Casi todo lo que va dentro del APK es Apache-2.0, MIT o Zlib, que
+permiten su uso comercial y exigen conservar los avisos de copyright; la excepción es Nearby Connections, de Google, con la
+Android SDK License. El código propio de Stone se
 publica bajo la licencia de [`LICENSE`](LICENSE).

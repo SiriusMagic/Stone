@@ -16,7 +16,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneAutomation.kt` (156) A CRITICAL action waiting for the user's answer on screen.
 - `StoneBulkActions.kt` (81) Many songs at once:
 - `StoneCollectionActions.kt` (81) Added in 1.9.0:
-- `StoneGuide.kt` (56) Discovery help for agents:
+- `StoneGuide.kt` (57) Discovery help for agents:
 - `StoneJobs.kt` (127) Background batches for agents.
 - `StoneLibraryEditActions.kt` (161) Bulk tools:
 - `StoneLookActions.kt` (100) Appearance and settings actions:
@@ -24,6 +24,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `StoneMetadataActions.kt` (157) Tags, lyrics and covers of songs and videos:
 - `StoneSettingsActions.kt` (157) Favourites by id, playlist management, audio levels and the remaining Ajustes switches.
 - `StoneSolutions.kt` (125) Dictionary of solutions for agents, like a skill they can look up:
+- `StoneTogetherActions.kt` (66) «Escuchar juntos» para agentes.
 
 ## app/automation/activity
 - `ActivityLog.kt` (74) Keeps the tool calls on the phone, so the last calls and their errors are still there after Stone is closed and an agent can read them with stone_acti
@@ -119,7 +120,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/feature/library
 - `LibraryOrdering.kt` (60) Ascending:
-- `LibraryScreen.kt` (263) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
+- `LibraryScreen.kt` (264) Folds the search bar while the list moves down and brings it back when it moves up (or is pulled at the top).
 - `LibraryViewModel.kt` (295) Revisando la carpeta del convertidor (las `.mmpt2`):
 - `LibraryViewState.kt` (17) Library order shared by the sort sheet and automation (MCP mode), so both stay in sync.
 - `QuickActions.kt` (32) "Herramientas rápidas":
@@ -146,7 +147,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaylistDetail.kt` (226) How the songs of one playlist are listed (the order they were added in is the default).
 - `PlaylistEditor.kt` (174) What the playlist screens ask of the library (create returns the new id, or null when the name is blank).
 - `PlaylistLibrary.kt` (149) How each automatic list fills up, for its empty state.
-- `QuickToolsSheet.kt` (87) The header's wave button:
+- `QuickToolsSheet.kt` (101) The header's wave button:
 - `RecentlyDeletedSheet.kt` (172) Trash:
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
 - `SelectionIcons.kt` (54) "Compartir":
@@ -195,9 +196,9 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlayerLyricChip.kt` (86) Compact lyric window under the player controls:
 
 ## app/feature/player/sheets
-- `PlayerSheetsHost.kt` (102) Shared by the full player and the home dock;
+- `PlayerSheetsHost.kt` (106) Shared by the full player and the home dock;
 - `PlayerSheetsState.kt` (37) Item whose shared options menu is open;
-- `PlayerToolsSheets.kt` (395) Song currently played as audio only;
+- `PlayerToolsSheets.kt` (396) Song currently played as audio only;
 - `QueueSheet.kt` (262) «Guardar la cola como lista»:
 - `RecommendationsSheet.kt` (80) Songs to play after [current]:
 - `SleepTimerSheet.kt` (134) Preset durations offered in the sheet (0 = off).
@@ -256,10 +257,17 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `LookSettingsParts.kt` (73) Small building blocks shared by the Personalizado screens.
 - `ThemeExtras.kt` (58) Top of "Temas y personalización":
 
+## app/feature/together
+- `TogetherHost.kt` (94) Une la hoja de «Escuchar juntos» con [Together] y pide los permisos justo al empezar.
+- `TogetherInside.kt` (144) Dentro del grupo, como anfitrión o como invitado.
+- `TogetherSheet.kt` (110) Lo que se ve según dónde esté la persona.
+- `TogetherSongPicker.kt` (47) La música de este teléfono, para poner una canción en la cola de todos.
+
 ## app/motor
 - `MotorErrors.kt` (25) Los códigos de error del motor ([MotorNative]) dichos a la persona, en su idioma.
-- `MotorNative.kt` (101) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
+- `MotorNative.kt` (112) Puente con el núcleo Rust (`android-native/motor`, `libstone_motor.so`).
 - `TagsNative.kt` (16) Etiquetas de los archivos corrientes, escritas por el motor (`motor/src/etiquetar.rs`).
+- `TogetherNative.kt` (40) Las reglas de «Escuchar juntos» (`motor/src/juntos`).
 
 ## app/playback
 - `ExternalOpen.kt` (59) «Abrir con Stone» from another app (Luma, a file manager):
@@ -277,7 +285,7 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `PlaybackVolumeBoost.kt` (166) A percentage above 100 maps to a logarithmic gain;
 
 ## app/playback/control
-- `PlaybackViewModel.kt` (681) [gain] is a software attenuation applied on top of Android's volume.
+- `PlaybackViewModel.kt` (686) [gain] is a software attenuation applied on top of Android's volume.
 - `RequestedItemGuard.kt` (26) Keeps the song the user just tapped as the current one while the player loads the new list.
 - `StoneEcoEngine.kt` (97) Lightweight playback policy.
 - `SystemArtworkOverlay.kt` (108) Builds the artwork sent to Android's media controls without changing the artwork embedded in, or next to, the user's media file.
@@ -291,18 +299,27 @@ si es grande, busca con grep la función antes de leerlo entero.
 
 ## app/playback/motor
 - `Loudness.kt` (57) What was measured of a song:
-- `MotorEffects.kt` (47) Ecualizador y refuerzo de volumen para el motor.
+- `MotorEffects.kt` (53) Ecualizador y refuerzo de volumen para el motor.
 - `MotorFocus.kt` (87) Lo que hace el reproductor de Stone por sí mismo:
-- `MotorPlayer.kt` (514) El único reproductor de Stone:
+- `MotorPlayer.kt` (533) El único reproductor de Stone:
 - `MotorVideo.kt` (27) Lo que [MotorPlayer] necesita para el video:
 - `PollPolicy.kt` (33) Cada cuántos milisegundos la app pregunta al motor su estado.
 
 ## app/playback/session
 - `StoneMediaSession.kt` (163) La cara de Stone hacia el sistema, sin Media3:
 
+## app/playback/together
+- `Together.kt` (87) «Escuchar juntos»:
+- `TogetherAir.kt` (119) Lo que llega de los otros teléfonos;
+- `TogetherFiles.kt` (77) Las copias prestadas de «Escuchar juntos»:
+- `TogetherPlayers.kt` (129) Lo que suena en el anfitrión.
+- `TogetherService.kt` (85) Mantiene «Escuchar juntos» con la pantalla apagada:
+- `TogetherSession.kt` (324) Un rato escuchando juntos, de principio a fin.
+- `TogetherState.kt` (64) Dónde está la persona.
+
 ## app/ui
 - `AutomationBridge.kt` (184) Registers the running UI as the automation host (so agents use the same view models as the buttons) and shows the confirmation dialog for actions that
-- `StoneApp.kt` (522) Mini player button:
+- `StoneApp.kt` (524) Mini player button:
 
 ## app/ui/components
 - `BurstHeart.kt` (133) Un corazoncito del estallido:

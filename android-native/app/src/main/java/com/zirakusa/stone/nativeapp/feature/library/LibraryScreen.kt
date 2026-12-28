@@ -235,7 +235,8 @@ import kotlinx.coroutines.delay
         onImmersiveEnabledChange = onImmersiveEnabledChange,
         shakeToReport = shakeToReport,
         onShakeToReportChange = onShakeToReportChange)
-    if (quickToolsOpen) QuickToolsSheet(headerTools, highlightedQuickActionIds, dispatchQuickAction) {
+    if (quickToolsOpen) QuickToolsSheet(headerTools, highlightedQuickActionIds, dispatchQuickAction,
+        onTogether = { quickToolsOpen = false; com.zirakusa.stone.nativeapp.playback.together.Together.sheet = true }) {
         quickToolsOpen = false
     }
 }

@@ -495,6 +495,25 @@ class MotorPlayer(context: Context) : StonePlayer {
         changed(extra)
     }
 
+    // ── «Escuchar juntos» ──
+
+    /** La que suena y las que vienen, según repetir. Hasta [max]. */
+    internal fun upcoming(max: Int): List<StoneMedia> {
+        if (items.isEmpty()) return emptyList()
+        if (repeat == StonePlayer.REPEAT_MODE_ONE) return List(2) { items[index].media }
+        val last = if (repeat == StonePlayer.REPEAT_MODE_ALL) index + max - 1 else items.size - 1
+        return (index..last.coerceAtMost(index + max - 1)).map { items[it % items.size].media }
+    }
+
+    /** Lo que se oye: la canción y `[_, posición, hora]` en µs. Nulos si no suena o no se sabe. Avisa en el hilo principal. */
+    internal fun heard(done: (StoneMedia?, LongArray?) -> Unit) {
+        engine { MotorNative.playerHeard(handle).let { h -> main.post { done(h?.let { tracks[it[0]]?.media }, h) } } }
+    }
+
+    internal fun together(on: Boolean, adjustUs: Long, side: Int) = engine {
+        MotorNative.playerTogether(handle, on, adjustUs); MotorNative.playerSide(handle, side)
+    }
+
     /** Ejecuta [block] en el hilo del motor con su número (para los efectos). */
     internal fun onEngine(block: (Long) -> Unit) = engine { block(handle) }
 

@@ -68,6 +68,17 @@ object MotorNative {
     /** `[canción, posiciónMs, duraciónMs, sonando, cargando, terminó, avances]`; ver `Snapshot` en `motor/src/player.rs`. */
     @JvmStatic external fun playerState(handle: Long): LongArray?
 
+    // ── «Escuchar juntos» (el grupo, en [TogetherNative]) ──
+
+    /** Con [on], el motor sabe a qué hora se oye cada trozo; [adjustUs], lo que el altavoz tarda de más. */
+    @JvmStatic external fun playerTogether(handle: Long, on: Boolean, adjustUs: Long)
+    /** `[canción, posición, hora]` en µs de lo último entregado, o null si no suena o aún no se sabe la hora. */
+    @JvmStatic external fun playerHeard(handle: Long): LongArray?
+    /** 0 los dos lados del estéreo, 1 solo el izquierdo, 2 solo el derecho. */
+    @JvmStatic external fun playerSide(handle: Long, side: Int)
+    /** Un paso del invitado de [group]: carga de [dir] la canción que toca y la mantiene a la hora del anfitrión. */
+    @JvmStatic external fun playerFollow(handle: Long, group: Long, dir: String, muted: Boolean, nowUs: Long): Boolean
+
     /** Ficha y formato de un `.mmpt2` (JSON, ver `Mmpt2Songs`); no lo reproduce. */
     @JvmStatic external fun mmpt2Info(fd: Int): String
 

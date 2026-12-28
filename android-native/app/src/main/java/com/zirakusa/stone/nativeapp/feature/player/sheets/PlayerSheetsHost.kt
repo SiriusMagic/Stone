@@ -96,6 +96,10 @@ internal fun selectPlayerTool(context: Context, sheets: PlayerSheetsState, selec
                 .onFailure { error -> Toast.makeText(context, error.message, Toast.LENGTH_LONG).show() } }
             sheets.actionSong = null
         }
+        PlayerTool.Together -> {
+            com.zirakusa.stone.nativeapp.playback.together.Together.sheet = true
+            sheets.actionSong = null
+        }
         else -> sheets.tool = selected
     }
 }

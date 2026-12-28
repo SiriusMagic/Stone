@@ -1,3 +1,19 @@
+# Stone Kotlin 2.2.0
+
+- **Escuchar juntos:** varios teléfonos cercanos oyen la misma canción a la vez, sin internet ni cuentas. Uno pone la música
+  y hasta siete se unen; quien pone la música compara un código y deja entrar. Está en Herramientas rápidas y en las opciones
+  del reproductor.
+- **Cola entre todos:** los invitados añaden canciones de su propia biblioteca y se ve quién puso cada una. El anfitrión puede
+  apagarlo.
+- **Cada quien, a su manera:** pausar solo en tu teléfono, usarlo como lado izquierdo o derecho del estéreo y corregir a oído
+  un altavoz Bluetooth que suena tarde.
+- Las canciones se copian por un rato a los otros teléfonos y se borran al salir. Los videos no se comparten y, mientras dura,
+  la velocidad queda en 1×.
+- Pide permisos nuevos (Bluetooth, Wi‑Fi cercano o, hasta Android 12, ubicación) solo al usarlo. Necesita los Servicios de
+  Google Play.
+- Comprobado con teléfonos simulados en el ordenador; falta oírlo en teléfonos reales.
+- MCP: `together_status`, `together_start`, `together_leave`, `together_everyone_adds` y `together_sound`.
+
 # Stone Kotlin 2.1.0
 
 - **Igualar el volumen** (Ajustes, junto a Crossfade; apagado de fábrica): todas las canciones suenan igual de fuerte. Stone

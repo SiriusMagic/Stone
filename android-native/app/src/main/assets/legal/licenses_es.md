@@ -5,7 +5,7 @@ Código publicado bajo la Licencia Apache 2.0.
 github.com/SiriusMagic/Stone
 
 ## Componentes de terceros (Licencia Apache 2.0)
-- AndroidX: Activity, Core, Lifecycle y ViewModel — The Android Open Source Project.
+- AndroidX: Activity, Core, Fragment, Lifecycle y ViewModel — The Android Open Source Project.
 - Jetpack Compose (UI, Foundation, Material 3) — The Android Open Source Project.
 - Material Icons — Google.
 - Kotlin y su biblioteca estándar — JetBrains y colaboradores.
@@ -17,6 +17,9 @@ github.com/SiriusMagic/Stone
 
 ## Componentes de terceros (Zlib)
 - zlib-rs — sus autores.
+
+## Componentes de Google con licencia propia
+- Nearby Connections (play-services-nearby y las piezas de Servicios de Google Play que necesita), para «Escuchar juntos» — Google. Android Software Development Kit License.
 
 ## Formatos de audio y video
 Stone decodifica con código propio solo sus formatos, .mmpt2 y .mmpt5. Los demás (MP3, AAC, FLAC, OGG, H.264…) los decodifica Android con lo que trae cada teléfono: Stone no incluye decodificadores de esos formatos.

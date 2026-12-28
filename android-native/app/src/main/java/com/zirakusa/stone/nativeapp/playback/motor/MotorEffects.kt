@@ -36,11 +36,17 @@ internal object MotorEffects {
         player?.onEngine(::apply)
     }
 
+    /** «Escuchar juntos»: todos los teléfonos van a velocidad normal; la elegida vuelve al salir. */
+    var together: Boolean
+        get() = steady
+        set(value) { steady = value; player?.onEngine(::apply) }
+    @Volatile private var steady = false
+
     /** En el hilo del motor. */
     fun apply(handle: Long) {
         if (handle == 0L) return
         MotorNative.playerEqualizer(handle, eqEnabled, eqValues)
         MotorNative.playerBoost(handle, boostPercent)
-        MotorNative.playerSpeed(handle, tempo)
+        MotorNative.playerSpeed(handle, if (steady) 1f else tempo)
     }
 }

@@ -1,13 +1,13 @@
 # Dependencias de Stone
 
-La tabla y el árbol de abajo son de la 2.1.0. La revisión de vulnerabilidades se hizo el 17-11-2026, **antes** de quitar
-Media3 y de añadir las piezas de Rust, y no se ha repetido (hace falta internet). Se hizo contra la base de datos pública de vulnerabilidades **OSV.dev**
+La tabla y el árbol de abajo son de la 2.2.0. La revisión de vulnerabilidades se hizo el 17-11-2026, **antes** de quitar
+Media3 y de añadir las piezas de Rust y Nearby Connections, y no se ha repetido (hace falta internet). Se hizo contra la base de datos pública de vulnerabilidades **OSV.dev**
 (la de Google, que reúne GitHub Advisories, NVD y otras), dependencia por dependencia,
 incluidas las que llegan arrastradas por otras.
 
 | Parte | Paquetes | Vulnerables | Licencias |
 |---|---|---|---|
-| App, Kotlin/Java (va dentro del APK) | ver árbol | **0** en la revisión de noviembre | Apache-2.0 |
+| App, Kotlin/Java (va dentro del APK) | ver árbol | **0** en la revisión de noviembre | Apache-2.0; `play-services-*`, Android SDK License (Google, código cerrado) |
 | App, motor en Rust (va dentro del APK) | ver «Motor en Rust» | sin revisar | MIT, Apache-2.0 o ambas, y Zlib (`zlib-rs`); `mmpt-core` es propio |
 | Compilación (Gradle, Kotlin) | 2 plugins | **1 pendiente** (solo afecta al ordenador que compila, ver abajo) | Apache-2.0 |
 | Solo pruebas (no van en el APK) | 63 | **0** | Apache-2.0, MIT, BSD, EPL-1.0, CDDL+GPLv2-CE, Bouncy Castle, Unicode |
@@ -29,6 +29,9 @@ Stone (app)
 ├── activity-compose 1.13.0
 ├── lifecycle-runtime-compose / viewmodel-compose 2.10.0
 ├── documentfile 1.0.0 ........................ carpetas elegidas (Google, Apache-2.0)
+├── play-services-nearby 19.5.1 ............... «Escuchar juntos» (Google, Android SDK License; sin Servicios de
+│                                               Google Play en el teléfono, solo falla esa función)
+├── fragment 1.8.9 ............................ la pide la anterior, al día (Google, Apache-2.0)
 ├── libstone_motor.so ......................... motor propio en Rust (ver abajo)
 └── (sin Media3 ni ExoPlayer, sin OkHttp, sin códecs ajenos)
 ```

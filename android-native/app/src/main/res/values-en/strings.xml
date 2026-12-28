@@ -1,63 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="home">Home</string>
     <string name="choose_song_to_play">Choose a song to play</string>
     <string name="open_player">Open player</string>
     <string name="open_video">Open video</string>
-    <string name="app_name">Stone</string><string name="stone">Stone</string>
+    <string name="app_name">Stone</string>
     <string name="playback_channel">Playback</string>
+    <string name="stone">Stone</string>
     <string name="choose_folder">Add folder</string>
-    <string name="search">Search songs, artists, albums…</string><string name="songs">Songs</string>
-    <string name="folders">Folders</string><string name="artists">Artists</string><string name="albums">Albums</string>
+    <string name="search">Search songs, artists, albums…</string>
+    <string name="songs">Songs</string>
+    <string name="folders">Folders</string>
+    <string name="artists">Artists</string>
+    <string name="albums">Albums</string>
     <string name="no_results">No songs found.</string>
     <string name="scan_failed">Could not update the library. The previous one is kept; try again in a moment.</string>
     <string name="scan_folder_unreadable">Couldn’t read %1$s. Tap here to choose it again; the rest of the library is up to date.</string>
     <string name="playback_failed">Could not play this song. Check the file and folder access.</string>
     <string name="playback_connect_failed">Could not connect to the player. Reopen Stone.</string>
-    <string name="play">Play</string><string name="pause">Pause</string><string name="next">Next</string>
-    <string name="previous">Previous</string><string name="back">Back</string><string name="shuffle">Shuffle</string>
-    <string name="repeat">Repeat</string><string name="queue">Up next</string><string name="now_playing">Now playing</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="back">Back</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
     <string name="volume">Volume</string>
+    <string name="queue">Up next</string>
+    <string name="now_playing">Now playing</string>
     <string name="seek">Playback position</string>
-    <string name="search_toggle">Search</string><string name="clear_search">Clear search</string>
-    <plurals name="video_count"><item quantity="one">%1$d video</item><item quantity="other">%1$d videos</item></plurals><string name="video_details">%1$s | %2$s</string>
+    <string name="search_toggle">Search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="no_songs">No songs yet</string>
+    <string name="videos">Videos</string>
+    <plurals name="video_count"><item quantity="one">%1$d video</item><item quantity="other">%1$d videos</item></plurals>
+    <string name="video_details">%1$s | %2$s</string>
+    <string name="audio_only">Audio only</string>
     <string name="video_folders">Video folders</string>
     <string name="video_layout_grid">Switch to grid</string>
     <string name="video_layout_list">Switch to list</string>
-    <string name="no_songs">No songs yet</string>
-    <string name="videos">Videos</string><string name="playlists">Playlists</string>
-    <string name="sort">Sort</string><string name="settings">Settings</string><string name="sort_title">Title (A-Z)</string>
-    <string name="sort_duration">Duration</string><string name="sort_size">Size</string><string name="sort_most_played">Most played</string><string name="ascending">Ascending</string><string name="descending">Descending</string>
+    <string name="playlists">Playlists</string>
+    <string name="sort">Sort</string>
+    <string name="settings">Settings</string>
+    <string name="sort_title">Title (A-Z)</string>
+    <string name="sort_duration">Duration</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_most_played">Most played</string>
+    <string name="sort_lyrics">Lyrics</string>
+    <string name="ascending">Ascending</string>
+    <string name="descending">Descending</string>
     <plurals name="song_count"><item quantity="one">%1$d song</item><item quantity="other">%1$d songs</item></plurals>
     <string name="tap_to_play">Tap to play</string>
-    <string name="player_now">NOW PLAYING</string><string name="close_player">Close player</string><string name="favorite">Favorite</string>
-    <string name="more_options">More options</string><string name="equalizer">Equalizer</string><string name="lyrics">Lyrics</string><string name="lyrics_badge">LYRICS</string>
-    <string name="lyrics_add">Add lyrics</string><string name="lyrics_edit">Edit lyrics</string><string name="lyrics_paste">Paste</string><string name="save">Save</string>
-    <string name="lyrics_placeholder">Paste lyrics or LRC content…</string><string name="no_lyrics">No lyrics</string>
-    <string name="search_lyrics">Search lyrics</string><string name="lyrics_browser_title">Search lyrics</string><string name="lyrics_browser_copy">Copy</string><string name="lyrics_select_to_copy">Select the lyric text first.</string><string name="go_to_current_song">Go to current song</string>
-    <string name="hold_to_reorder">Press and hold to reorder</string><string name="repeat_one">Repeat one</string>
-    <string name="repeat_all">Repeat all</string><string name="tag_editor">Tag editor</string>
-    <string name="add_to_playlist">Add to playlist</string><string name="share">Share</string><string name="speed">Speed</string>
-    <string name="set_ringtone">Set as ringtone</string><string name="sleep_timer">Sleep timer</string>    <string name="delete">Delete</string>
-    <string name="default_value">Default</string><string name="off">Off</string><string name="manage">Manage</string><string name="delete_album">Delete album</string><string name="select_all">Select all</string><plurals name="selected_count"><item quantity="one">%1$d selected</item><item quantity="other">%1$d selected</item></plurals>    <string name="finish_current_track">Finish current track</string><string name="artist">Artist</string>
-    <string name="custom_sleep_time">Custom time</string><string name="hours">Hours</string>
-    <string name="minutes_short">Min</string><string name="set_sleep_timer">Set timer</string>
-    <string name="custom">Custom</string><string name="set_custom">Set</string>
-    <string name="album">Album</string><string name="genre">Genre</string>
+    <string name="player_now">NOW PLAYING</string>
+    <string name="close_player">Close player</string>
+    <string name="favorite">Favorite</string>
+    <string name="more_options">More options</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="analyze_audio">Analyze audio</string>
+    <string name="compare_original">Compare original</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="lyrics_badge">LYRICS</string>
+    <string name="lyrics_add">Add lyrics</string>
+    <string name="lyrics_edit">Edit lyrics</string>
+    <string name="lyrics_paste">Paste</string>
+    <string name="save">Save</string>
+    <string name="lyrics_placeholder">Paste lyrics or LRC content…</string>
+    <string name="no_lyrics">No lyrics</string>
+    <string name="search_lyrics">Search lyrics</string>
+    <string name="lyrics_browser_title">Search lyrics</string>
+    <string name="lyrics_browser_copy">Copy</string>
+    <string name="lyrics_select_to_copy">Select the lyric text first.</string>
+    <string name="go_to_current_song">Go to current song</string>
+    <string name="clear_queue">Clear queue</string>
+    <string name="clear_queue_title">Clear playback queue</string>
+    <string name="clear_queue_message">Do you want to clear the current playback queue?</string>
+    <string name="hold_to_reorder">Press and hold to reorder</string>
+    <string name="repeat_one">Repeat one</string>
+    <string name="repeat_all">Repeat all</string>
+    <string name="tag_editor">Tag editor</string>
+    <string name="cover">Cover</string>
+    <string name="add_to_playlist">Add to playlist</string>
+    <string name="share">Share</string>
+    <string name="speed">Speed</string>
+    <string name="set_ringtone">Set as ringtone</string>
+    <string name="sleep_timer">Sleep timer</string>
+    <string name="sleep_timer_active">Sleep timer active</string>
+    <string name="delete">Delete</string>
+    <string name="manage">Manage</string>
+    <string name="delete_album">Delete album</string>
+    <string name="select_all">Select all</string>
+    <plurals name="selected_count"><item quantity="one">%1$d selected</item><item quantity="other">%1$d selected</item></plurals>
+    <string name="default_value">Default</string>
+    <string name="off">Off</string>
+    <plurals name="minutes_later"><item quantity="one">%1$d minute later</item><item quantity="other">%1$d minutes later</item></plurals>
+    <string name="finish_current_track">Finish current track</string>
+    <string name="custom_sleep_time">Custom time</string>
+    <string name="hours">Hours</string>
+    <string name="minutes_short">Min</string>
+    <string name="set_sleep_timer">Set timer</string>
+    <string name="custom">Custom</string>
+    <string name="set_custom">Set</string>
+    <string name="artist">Artist</string>
+    <string name="album">Album</string>
+    <string name="genre">Genre</string>
     <string name="ringtone_start">Trim start: %1$s</string>
-    <string name="ringtone_ready">Ringtone set</string><string name="ringtone_failed">Could not set ringtone</string>
-    <string name="allow_and_continue">Allow and continue</string><string name="delete_song_title">Delete song?</string>
+    <string name="ringtone_ready">Ringtone set</string>
+    <string name="ringtone_failed">Could not set ringtone</string>
+    <string name="allow_and_continue">Allow and continue</string>
+    <string name="delete_song_title">Delete song?</string>
     <string name="delete_song_message">This song will move to “Recently deleted”. The physical file will not be deleted now.</string>
     <string name="cancel">Cancel</string>
-    <string name="eq_normal">Normal</string><string name="eq_bass">Bass boost</string><string name="eq_voice">Voice boost</string>
-    <string name="eq_treble">Treble boost</string><string name="eq_pop">Pop</string><string name="eq_custom">Custom</string>
+    <string name="eq_normal">Normal</string>
+    <string name="eq_bass">Bass boost</string>
+    <string name="eq_voice">Voice boost</string>
+    <string name="eq_treble">Treble boost</string>
+    <string name="eq_pop">Pop</string>
+    <string name="eq_custom">Custom</string>
     <string name="eq_by_genre">By genre</string>
     <string name="eq_by_genre_hint">When the song changes, applies its genre\'s preset (Electronic, Rock, Latin…). No genre: your own setting.</string>
-    <string name="eq_hiphop">HipHop</string><string name="eq_rock">Rock</string><string name="favorite_songs">Favorite songs</string>
-    <string name="recently_played">Recently played</string><string name="most_played">Most played</string><string name="with_lyrics">With lyrics</string>
-    <string name="new_playlist">New playlist</string><string name="playlist_name">Playlist name</string><string name="create">Create</string>
+    <string name="eq_hiphop">HipHop</string>
+    <string name="eq_rock">Rock</string>
+    <string name="eq_electronic">Electronic</string>
+    <string name="eq_heavy_metal">Heavy metal</string>
+    <string name="eq_rnb">R&amp;B</string>
+    <string name="eq_folk">Folk</string>
+    <string name="eq_dance">Dance</string>
+    <string name="eq_jazz">Jazz</string>
+    <string name="eq_classical">Classical</string>
+    <string name="eq_latin">Latin</string>
+    <string name="favorite_songs">Favorite songs</string>
+    <string name="recently_played">Recently played</string>
+    <string name="most_played">Most played</string>
+    <string name="with_lyrics">With lyrics</string>
+    <string name="new_playlist">New playlist</string>
+    <string name="playlist_name">Playlist name</string>
+    <string name="create">Create</string>
     <string name="add_to_playlist_title">Add to playlist</string>
     <string name="no_playlists">Create a playlist first</string>
-    <string name="recently_deleted">Recently deleted</string><string name="restore">Restore</string>
+    <string name="recently_deleted">Recently deleted</string>
+    <string name="restore">Restore</string>
     <string name="recently_deleted_hint">Restore or permanently delete from the device.</string>
     <string name="trash_empty">The trash is empty.</string>
     <string name="empty_trash">Empty</string>
@@ -68,23 +149,45 @@
     <string name="video_media">Video</string>
     <string name="no_videos">No videos yet</string>
     <string name="choose_video_folder">Choose video folder</string>
-    <string name="hardware_acceleration">Hardware acceleration</string><string name="hardware_acceleration_intro">Availability depends on the device, audio output and file format.</string>
-    <string name="accel_automatic">Automatic</string><string name="accel_disabled">Disabled</string>
-    <string name="accel_decoding">Decoding acceleration</string><string name="accel_full">Full acceleration</string>
+    <string name="hardware_acceleration">Hardware acceleration</string>
+    <string name="hardware_acceleration_intro">Availability depends on the device, audio output and file format.</string>
+    <string name="accel_automatic">Automatic</string>
+    <string name="accel_disabled">Disabled</string>
+    <string name="accel_decoding">Decoding acceleration</string>
+    <string name="accel_full">Full acceleration</string>
     <string name="accel_adaptive">Ultra battery saver</string>
-    <string name="accel_automatic_info">Android selects the compatible path.</string><string name="accel_disabled_info">Does not request additional acceleration.</string>
-    <string name="accel_decoding_info">Prefers hardware decoding when available.</string><string name="accel_full_info">Prioritizes audio offload when hardware supports it.</string>
+    <string name="accel_automatic_info">Android selects the compatible path.</string>
+    <string name="accel_disabled_info">Does not request additional acceleration.</string>
+    <string name="accel_decoding_info">Prefers hardware decoding when available.</string>
+    <string name="accel_full_info">Prioritizes audio offload when hardware supports it.</string>
     <string name="accel_adaptive_info">Minimizes sustained work and releases the CPU when the audio route allows it, with a safe fallback.</string>
     <string name="hardware_acceleration_note">Hardware decoding and audio offload are not equivalent. Android may use a conventional fallback path.</string>
-    <string name="settings_theme">Theme</string><string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
     <string name="immersive_screen">Immersive screen</string>
     <string name="immersive_screen_hint">Hides system bars across the entire app: home, library, players, videos, playlists and settings. Android can show them temporarily with a gesture.</string>
+    <string name="settings_language">Language</string>
     <string name="settings_playback">Playback settings</string>
-        <string name="video_preview_empty">Video preview</string>
+    <string name="video_preview_empty">Video preview</string>
     <string name="video_preview_empty_hint">Choose a video to begin. Stone will keep the last one you played here.</string>
     <string name="video_scale_toggle">Change framing</string>
+    <string name="settings_search_hint">Search a setting…</string>
+    <string name="settings_no_results">No settings matched your search.</string>
+    <string name="settings_section_library">Library</string>
     <string name="settings_section_system">System</string>
-    <string name="theme_dark">Charcoal</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_about">About</string>
+    <string name="playback_section_mode">Playback mode</string>
+    <string name="playback_section_behavior">Playback behavior</string>
+    <string name="audio_mode">Playback mode</string>
+    <string name="not_available">Not available</string>
+    <string name="audio_mode_intro">Choose how you want to listen to your music.</string>
+    <string name="audio_mode_battery">Battery saver</string>
+    <string name="audio_mode_balanced">Balanced</string>
+    <string name="audio_mode_hifi">Cinema</string>
+    <string name="audio_mode_battery_info">Reduces processor work and suspends audio effects while active to prioritize battery life.</string>
+    <string name="audio_mode_balanced_info">Balance between power, stability and quality.</string>
+    <string name="audio_mode_hifi_info">Priority quality and full acceleration when supported by the device.</string>
+    <string name="quick_action_activated">%1$s activated</string>
     <string name="about_stone">About Stone</string>
     <string name="feedback_title">Opinions and suggestions</string>
     <string name="feedback_report_bug">Report a bug</string>
@@ -106,53 +209,40 @@
     <string name="feedback_current_screen">Screen: %1$s</string>
     <string name="feedback_shake_title">Shake to report</string>
     <string name="feedback_shake_hint">Open the form after detecting a deliberate shake.</string>
-        <string name="feedback_lyrics">Lyrics</string>
-    <string name="feedback_ads">Ads</string><string name="feedback_missing_file">File not found</string>
-    <string name="feedback_unplayable">File cannot be played</string><string name="feedback_stops">Music stops</string>
-    <string name="feedback_slow">App is slow</string><string name="feedback_other">Other</string>
-    <string name="feedback_details">Details *</string><string name="feedback_details_hint">Describe your feedback, suggestion or problem…</string>
+    <string name="feedback_lyrics">Lyrics</string>
+    <string name="feedback_ads">Ads</string>
+    <string name="feedback_missing_file">File not found</string>
+    <string name="feedback_unplayable">File cannot be played</string>
+    <string name="feedback_stops">Music stops</string>
+    <string name="feedback_slow">App is slow</string>
+    <string name="feedback_other">Other</string>
+    <string name="feedback_details">Details *</string>
+    <string name="feedback_details_hint">Describe your feedback, suggestion or problem…</string>
     <string name="feedback_attachments">Screenshots or videos (optional)</string>
-    <string name="music_reminders">Music reminders</string>    <string name="version_label">Version %1$s</string><string name="rate_stone">Rate Stone</string>
+    <string name="music_reminders">Music reminders</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="rate_stone">Rate Stone</string>
     <string name="privacy_policy">Privacy policy</string>
-    <string name="terms_service">Terms of service</string><string name="open_source_licenses">Open-source licenses</string>
+    <string name="terms_service">Terms of service</string>
+    <string name="open_source_licenses">Open-source licenses</string>
     <string name="copyright_stone">© 2026 Stone.</string>
-    <string name="audio_mode">Playback mode</string><string name="audio_mode_intro">Choose how you want to listen to your music.</string>
-    <string name="audio_mode_battery">Battery saver</string><string name="audio_mode_balanced">Balanced</string><string name="audio_mode_hifi">Cinema</string>
-    <string name="audio_mode_battery_info">Reduces processor work and suspends audio effects while active to prioritize battery life.</string><string name="audio_mode_balanced_info">Balance between power, stability and quality.</string>
-    <string name="audio_mode_hifi_info">Priority quality and full acceleration when supported by the device.</string>
-    <string name="quick_action_activated">%1$s activated</string>
-    <string name="theme_gray">Gray</string><string name="theme_light">Light</string>
+    <string name="theme_dark">Charcoal</string>
+    <string name="theme_gray">Gray</string>
     <string name="theme_midnight">Midnight</string>
     <string name="theme_amoled">AMOLED black</string>
-    <string name="play_with_others">Play alongside other apps</string><string name="play_with_others_hint">Let Stone audio mix with audio from other apps.</string>
-    <string name="gapless">Gapless playback</string><string name="gapless_hint">Joins songs with no silence between them and skips the silence recorded at the start and end of each file.</string>
-    <string name="crossfade">Crossfade</string><string name="crossfade_hint">Fades the volume out at the end of each song and back in as the next one starts.</string>
+    <string name="theme_light">Light</string>
+    <string name="play_with_others">Play alongside other apps</string>
+    <string name="play_with_others_hint">Let Stone audio mix with audio from other apps.</string>
+    <string name="gapless">Gapless playback</string>
+    <string name="gapless_hint">Joins songs with no silence between them and skips the silence recorded at the start and end of each file.</string>
+    <string name="crossfade">Crossfade</string>
+    <string name="crossfade_hint">Fades the volume out at the end of each song and back in as the next one starts.</string>
     <string name="volume_leveling">Even out volume</string>
     <string name="volume_leveling_hint">Every song plays equally loud. Each one is measured once, on your phone; the file is not changed.</string>
     <string name="notify_new_files">New file notifications</string>
-    <string name="analyze_audio">Analyze audio</string>
-    <string name="compare_original">Compare original</string>
-    <string name="eq_electronic">Electronic</string><string name="eq_heavy_metal">Heavy metal</string>
-    <string name="eq_rnb">R&amp;B</string><string name="eq_folk">Folk</string><string name="eq_dance">Dance</string>
-    <string name="eq_jazz">Jazz</string><string name="eq_classical">Classical</string><string name="eq_latin">Latin</string>
-<string name="audio_output_intro">See the output Android is currently using. Advanced selection depends on the system and connected device.</string>
+    <string name="audio_output_intro">See the output Android is currently using. Advanced selection depends on the system and connected device.</string>
     <string name="audio_output_current">Current output</string>
     <string name="audio_output_open_settings">Open system sound settings</string>
-    <string name="audio_only">Audio only</string>
-    <string name="clear_queue">Clear queue</string>
-    <string name="clear_queue_message">Do you want to clear the current playback queue?</string>
-    <string name="clear_queue_title">Clear playback queue</string>
-    <string name="cover">Cover</string>
-    <string name="not_available">Not available</string>
-    <string name="playback_section_behavior">Playback behavior</string>
-    <string name="playback_section_mode">Playback mode</string>
-    <string name="settings_no_results">No settings matched your search.</string>
-    <string name="settings_search_hint">Search a setting…</string>
-    <string name="settings_section_about">About</string>
-    <string name="settings_section_appearance">Appearance</string>
-    <string name="settings_section_library">Library</string>
-    <string name="sleep_timer_active">Sleep timer active</string>
-    <string name="sort_lyrics">Lyrics</string>
     <string name="playlist_cover_title">Playlist cover</string>
     <string name="playlist_cover_message">Choose a custom cover or restore the automatic artwork mosaic.</string>
     <string name="choose_cover">Choose cover</string>
@@ -174,7 +264,6 @@
     <string name="video_metadata_remove_cover">Remove thumbnail</string>
     <string name="video_metadata_image_failed">The image could not be saved</string>
     <string name="video_metadata_save_failed">The metadata could not be saved</string>
-
     <string name="device_scan">Scan the whole device</string>
     <string name="device_scan_subtitle">Finds your MP3, FLAC, MP4, .mmpt2 and .mmpt5 files in Android\'s index. If they do not show up, choose their folder.</string>
     <string name="device_scan_hint">Stone uses Android\'s media index: fast and without opening every file. Folders chosen by hand keep working.</string>
@@ -259,7 +348,7 @@
     <string name="audio_levels_intro">Set each mode\'s maximum volume and gain. Gain lowers or raises the sound on top of Android\'s volume.</string>
     <string name="audio_levels_battery" formatted="false">Battery saver always uses Android\'s plain 100 %, with no effects.</string>
     <string name="audio_levels_reset">Reset levels</string>
-                <string name="layout_compact_action">Switch to compact list</string>
+    <string name="layout_compact_action">Switch to compact list</string>
     <string name="theme_ocean">Ocean</string>
     <string name="theme_forest">Forest</string>
     <string name="theme_wine">Wine</string>
@@ -279,7 +368,7 @@
     <string name="custom_color_hint">Move the sliders or type a colour such as #3FA7FF.</string>
     <string name="custom_launcher_icon">Mascot and home icon</string>
     <string name="custom_launcher_icon_hint">The chosen mascot appears inside Stone and as the icon on your home screen. Some launchers take a few seconds to update it.</string>
-        <string name="sleep_timer_remaining">%1$s left · until %2$s</string>
+    <string name="sleep_timer_remaining">%1$s left · until %2$s</string>
     <string name="sleep_add_minutes">+%1$d min</string>
     <string name="sleep_fade_out">Lower the volume gradually at the end</string>
     <string name="sleep_fade_out_hint">During the last half minute the sound fades out softly.</string>
@@ -397,7 +486,6 @@
     <string name="genre_sort_name_reverse">Name (Z–A)</string>
     <string name="genre_sort_most">Most songs first</string>
     <string name="genre_sort_least">Fewest songs first</string>
-    <!-- Conexión IPC con Gateway Hub, the same words as the familia module -->
     <string name="hub_ipc_title">IPC connection with Gateway Hub</string>
     <string name="hub_ipc_intro">Stone opens no ports and has no public link: its tools only reach Arka (Gateway Hub) through Android\'s native IPC. Arka decides what is used by voice, chat or its external bridge.</string>
     <string name="hub_ipc_on">Arka can use Stone\'s tools</string>
@@ -411,8 +499,6 @@
     <string name="hub_ipc_no_arka">Install Arka (Gateway Hub) to connect Stone.</string>
     <string name="hub_ipc_status_on">Connected over IPC</string>
     <string name="hub_ipc_status_off">Off</string>
-
-    <!-- Motor: carpeta de destino y conversión -->
     <string name="motor_folder">Destination folder</string>
     <string name="conv_menu">Converter</string>
     <string name="conv_hint">Converts your music to .mmpt2 and your videos to .mmpt5, Stone\'s own formats. Choose the source and destination folders; the originals are not touched.</string>
@@ -468,7 +554,6 @@
     <string name="tech_location">Location</string>
     <string name="tech_language">Language</string>
     <string name="tech_date">Date</string>
-    <plurals name="minutes_later"><item quantity="one">%1$d minute later</item><item quantity="other">%1$d minutes later</item></plurals>
     <string name="hide">Hide</string>
     <string name="hidden_done">Hidden. You can show it again in Settings › Hidden files.</string>
     <string name="hidden_files">Hidden files</string>
@@ -529,4 +614,38 @@
     <string name="tags_confirm_message">The tags are written inside the file; the audio doesn\'t change. You can undo it later.</string>
     <string name="tags_needs_folder">On this Android version, only songs from a folder chosen in Settings can be edited.</string>
     <string name="backup_save_failed_unknown">The copy could not be saved, and what the chosen file held could not be read first: its earlier content may be lost.</string>
+    <string name="together">Listen together</string>
+    <string name="together_info">Several nearby phones hear the same song at the same time, without internet.</string>
+    <string name="together_host">Play the music</string>
+    <string name="together_host_info">Others hear what plays here</string>
+    <string name="together_join">Join</string>
+    <string name="together_join_info">Hear what another phone is playing</string>
+    <string name="together_copies">Songs are copied to the other phones for a while and deleted on leaving.</string>
+    <string name="together_permission">Permission is needed to find nearby phones. You can grant it in Android settings.</string>
+    <string name="together_searching">Looking for phones…</string>
+    <string name="together_waiting">Waiting for other phones…</string>
+    <string name="together_code_host">Does %1$s see this same code on its screen?</string>
+    <string name="together_code_guest">Show this code to %1$s so they let you in.</string>
+    <string name="together_let_in">Let in</string>
+    <plurals name="together_phones"><item quantity="one">%1$d phone</item><item quantity="other">%1$d phones</item></plurals>
+    <string name="together_nothing">Nothing is playing</string>
+    <string name="together_added_by">Added by %1$s</string>
+    <string name="together_copying">Copying…</string>
+    <string name="together_cannot_play">This phone can’t open it</string>
+    <string name="together_add">Add a song</string>
+    <string name="together_allow">Everyone can add songs</string>
+    <string name="together_pause_here">Pause here</string>
+    <string name="together_resume_here">Listen again</string>
+    <string name="together_side">This phone plays as</string>
+    <string name="together_side_both">Both sides</string>
+    <string name="together_side_left">Left side</string>
+    <string name="together_side_right">Right side</string>
+    <string name="together_adjust">Sound adjustment</string>
+    <string name="together_adjust_info">If you hear it here earlier or later than on the others, move the slider until they match.</string>
+    <string name="together_leave">Leave</string>
+    <string name="together_no_radio">Couldn’t connect. Turn on Bluetooth and Wi‑Fi and try again.</string>
+    <string name="together_not_admitted">Couldn’t get in.</string>
+    <string name="together_host_left">It’s over: the phone playing the music left.</string>
+    <string name="together_song_refused">That song couldn’t be added.</string>
+    <string name="together_song_too_big">That song is too big.</string>
 </resources>
