@@ -13,6 +13,8 @@ Stone/
 ├── ARQUITECTURA.md                 # Este árbol
 ├── README.md · CHANGELOG.md
 ├── docs/                           # Documentación, planes y migración a Kotlin
+├── enjambre/                       # 🐟 Stone Enjambre: otra app, con su propio Gradle, motor y CLAUDE.md (no comparte
+│                                   #    código con Stone)
 │
 └── android-native/                 # App Android
     ├── motor/                      # 🦀 Núcleo Rust: decodifica .mmpt2/.mmpt5, pide a Android lo demás, ecualiza y

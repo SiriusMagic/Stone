@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Stone Enjambre</string>
+    <string name="lema">Varios teléfonos, un solo ser</string>
+    <string name="inicio_como">Pon los teléfonos en fila sobre la mesa. Uno crea el enjambre y los demás se unen. Sin internet.</string>
+    <string name="crear">Crear enjambre</string>
+    <string name="unirme">Unirme a uno</string>
+    <string name="buscando">Buscando enjambres cerca…</string>
+    <string name="buscando_ayuda">En el otro teléfono, abre Stone Enjambre y pulsa «Crear enjambre».</string>
+    <string name="entrando">Entrando…</string>
+    <string name="codigo_invitado">Comprueba que %1$s muestra este mismo código y pulsa allí «Dejar entrar».</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="esperando">Esperando sitio en la mesa…</string>
+    <string name="sin_capitan">El capitán se fue: el enjambre sigue solo</string>
+    <string name="controles">Controles</string>
+    <string name="invitado_sonando">Toca el agua para dar de comer al pez.</string>
+    <string name="invitado_espera">Listo. Empieza cuando el capitán pulse «Tocar».</string>
+    <string name="salir">Salir</string>
+    <string name="ver_agua">Ver el agua</string>
+    <string name="capitan_ayuda">En los otros teléfonos abre la app y pulsa «Unirme a uno». También puedes probarlo solo.</string>
+    <string name="parar">Parar</string>
+    <string name="tocar">Tocar</string>
+    <string name="este">%1$s (este)</string>
+    <string name="izquierda">Mover %1$s a la izquierda</string>
+    <string name="derecha">Mover %1$s a la derecha</string>
+    <string name="ajuste">Ajuste de este altavoz: %1$s ms</string>
+    <string name="reloj">Reloj común: ±%1$d ms como mucho</string>
+    <string name="ajuste_ayuda">Con «Clic de prueba» los teléfonos hacen clic a la vez. Si este suena tarde, sube el ajuste; si suena antes, bájalo.</string>
+    <string name="afinar">Clic de prueba</string>
+    <string name="quiere_entrar">%1$s quiere entrar</string>
+    <string name="codigo_capitan">Déjalo entrar solo si su pantalla muestra este mismo código.</string>
+    <string name="dejar_entrar">Dejar entrar</string>
+    <string name="rechazar">Rechazar</string>
+    <string name="parte_melodia">Melodía</string>
+    <string name="parte_bajo">Bajo</string>
+    <string name="parte_arpa">Arpa</string>
+    <string name="parte_ritmo">Ritmo</string>
+    <string name="parte_cuerdas">Cuerdas</string>
+    <string name="fallo_permiso">Sin el permiso de dispositivos cercanos no puedo encontrar otros teléfonos. Puedes darlo en Ajustes › Aplicaciones.</string>
+    <string name="fallo_radio">No pude usar la conexión cercana. Enciende Bluetooth y Wi‑Fi (y la ubicación en Android 12 o anterior).</string>
+    <string name="fallo_no_entro">No se pudo entrar. Acerca los teléfonos y prueba otra vez.</string>
+    <string name="fallo_corto">Se cortó la conexión con el enjambre.</string>
+    <plurals name="lugar">
+        <item quantity="one">Solo este teléfono</item>
+        <item quantity="many">Teléfono %1$d de %2$d</item>
+        <item quantity="other">Teléfono %1$d de %2$d</item>
+    </plurals>
+</resources>

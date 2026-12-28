@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lema">Many phones, one creature</string>
+    <string name="inicio_como">Line the phones up on the table. One creates the swarm and the rest join. No internet.</string>
+    <string name="crear">Create a swarm</string>
+    <string name="unirme">Join one</string>
+    <string name="buscando">Looking for swarms nearby…</string>
+    <string name="buscando_ayuda">On the other phone, open Stone Enjambre and tap “Create a swarm”.</string>
+    <string name="entrando">Joining…</string>
+    <string name="codigo_invitado">Check that %1$s shows this same code, then tap “Let in” there.</string>
+    <string name="cancelar">Cancel</string>
+    <string name="esperando">Waiting for a place at the table…</string>
+    <string name="sin_capitan">The captain left: the swarm carries on</string>
+    <string name="controles">Controls</string>
+    <string name="invitado_sonando">Tap the water to feed the fish.</string>
+    <string name="invitado_espera">Ready. It starts when the captain taps “Play”.</string>
+    <string name="salir">Leave</string>
+    <string name="ver_agua">Show the water</string>
+    <string name="capitan_ayuda">On the other phones, open the app and tap “Join one”. You can also try it alone.</string>
+    <string name="parar">Stop</string>
+    <string name="tocar">Play</string>
+    <string name="este">%1$s (this one)</string>
+    <string name="izquierda">Move %1$s left</string>
+    <string name="derecha">Move %1$s right</string>
+    <string name="ajuste">This speaker’s adjustment: %1$s ms</string>
+    <string name="reloj">Shared clock: ±%1$d ms at most</string>
+    <string name="ajuste_ayuda">With “Test click” all phones click together. If this one is late, raise it; if it is early, lower it.</string>
+    <string name="afinar">Test click</string>
+    <string name="quiere_entrar">%1$s wants to join</string>
+    <string name="codigo_capitan">Let it in only if its screen shows this same code.</string>
+    <string name="dejar_entrar">Let in</string>
+    <string name="rechazar">Reject</string>
+    <string name="parte_melodia">Melody</string>
+    <string name="parte_bajo">Bass</string>
+    <string name="parte_arpa">Harp</string>
+    <string name="parte_ritmo">Rhythm</string>
+    <string name="parte_cuerdas">Strings</string>
+    <string name="fallo_permiso">Without the nearby devices permission I can’t find other phones. You can grant it in Settings › Apps.</string>
+    <string name="fallo_radio">I couldn’t use the nearby connection. Turn on Bluetooth and Wi‑Fi (and location on Android 12 or older).</string>
+    <string name="fallo_no_entro">Couldn’t join. Bring the phones closer and try again.</string>
+    <string name="fallo_corto">The connection to the swarm was lost.</string>
+    <plurals name="lugar">
+        <item quantity="one">Just this phone</item>
+        <item quantity="other">Phone %1$d of %2$d</item>
+    </plurals>
+</resources>
