@@ -73,14 +73,13 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
     var managing by remember(collection) { mutableStateOf(false) }
     var selectedIds by remember(collection) { mutableStateOf<Set<String>>(emptySet()) }
     var menuVisible by remember(collection) { mutableStateOf(false) }
-    val bin = remember { BinAnchor() }
-    val cascade = LocalTrashCascade.current
-    // Borra lo seleccionado. La animación sale sobre la app y el borrado se completa al terminar; se puede navegar mientras tanto.
+    val bubbles = LocalBubbles.current
+    // Lo seleccionado se deshace en burbujas y se borra; se puede navegar mientras tanto.
     fun deleteSelected() {
         val chosen = visible.filter { it.id in selectedIds }
         managing = false; selectedIds = emptySet()
         val remove = { chosen.forEach(onDelete) }
-        if (cascade != null) cascade.start(chosen, bin, remove) else remove()
+        if (bubbles != null) bubbles.start(chosen, remove) else remove()
     }
     var pickPlaylist by remember { mutableStateOf(false) }
     var tagSong by remember { mutableStateOf<Song?>(null) }
@@ -214,7 +213,7 @@ import com.zirakusa.stone.nativeapp.feature.library.video.VideoLibraryLayout
         onAddTo = { pickPlaylist = true },
         onPlayNext = { selectionActions.onPlayNext(selectedSongs); managing = false; selectedIds = emptySet() },
         onShare = { runCatching { com.zirakusa.stone.nativeapp.data.library.user.SongActions.shareMany(context, selectedSongs) } },
-        onDelete = { deleteSelected() }, bin = bin)
+        onDelete = { deleteSelected() })
     }
     if (menuVisible) ModalBottomSheet(onDismissRequest = { menuVisible = false }) {
         ImmersiveWindowEffect()

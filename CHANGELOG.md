@@ -1,3 +1,12 @@
+# Stone Kotlin 2.2.1
+
+- **Al borrar, burbujas:** la canción se deshace en burbujas que suben y estallan, y desaparece. Sustituye a las letras que volaban a la
+  papelera. Dura poco más de un segundo y no bloquea la pantalla.
+- Ahora se ve en **todas** las filas que borras a la vez, no solo en la primera, y también en los videos.
+- La canción sale de la lista antes: en cuanto su fila se deshace, sin esperar a que terminen las burbujas.
+- Si el teléfono tiene las animaciones apagadas, se borra sin burbujas. Lo borrado sigue yendo a «Eliminado recientemente».
+- Sin herramienta MCP ni frase en Arka: es solo cómo se ve.
+
 # Stone Kotlin 2.2.0
 
 - **Escuchar juntos:** varios teléfonos cercanos oyen la misma canción a la vez, sin internet ni cuentas. Uno pone la música

@@ -67,13 +67,13 @@ class MainActivity : ComponentActivity() {
         com.zirakusa.stone.nativeapp.playback.ShuffleShortcut.publish(this)
         com.zirakusa.stone.nativeapp.playback.ShuffleShortcut.reportIfUsed(this, intent)
         setContent {
-            val cascade = remember { com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeState() }
+            val bubbles = remember { com.zirakusa.stone.nativeapp.feature.library.components.BubbleState() }
             CompositionLocalProvider(
-                com.zirakusa.stone.nativeapp.feature.library.components.LocalTrashCascade provides cascade) {
+                com.zirakusa.stone.nativeapp.feature.library.components.LocalBubbles provides bubbles) {
                 Box(Modifier.fillMaxSize()) {
                     com.zirakusa.stone.nativeapp.ui.StoneApp(windowOrientation = windowOrientation)
                     // Encima de toda la app, sin bloquear toques.
-                    com.zirakusa.stone.nativeapp.feature.library.components.TrashCascadeHost(cascade)
+                    com.zirakusa.stone.nativeapp.feature.library.components.BubbleHost(bubbles)
                 }
             }
         }

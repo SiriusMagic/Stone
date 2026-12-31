@@ -128,20 +128,22 @@ si es grande, busca con grep la función antes de leerlo entero.
 ## app/feature/library/components
 - `AlbumCard.kt` (57)
 - `ArtistCard.kt` (54)
+- `BubbleRules.kt` (67) Una burbuja:
+- `Bubbles.kt` (130) Un borrado en marcha:
 - `GenreCards.kt` (44) Card colours;
 - `GenreSort.kt` (43) The orders of «Géneros»:
 - `HiddenFilesSheet.kt` (70) Ajustes › Archivos ocultos:
 - `HomeNavigationRail.kt` (75) Landscape rail, as clean as the portrait header:
 - `LandscapeLibraryHeading.kt` (35)
 - `LayoutSelector.kt` (68) Order of the single layout button:
-- `LibraryContent.kt` (246) Callbacks used by long-press selection in the library lists.
+- `LibraryContent.kt` (245) Callbacks used by long-press selection in the library lists.
 - `LibraryEmptyState.kt` (28) Nothing in the library yet:
 - `LibraryHeader.kt` (55) On top:
 - `LibraryLayoutFrame.kt` (27) One content call site keeps the library alive when its surrounding layout changes.
 - `LibrarySearch.kt` (44)
-- `LibrarySelection.kt` (114) "N seleccionado" header with back and select-all, shown after a long press.
+- `LibrarySelection.kt` (112) "N seleccionado" header with back and select-all, shown after a long press.
 - `LibrarySheets.kt` (64)
-- `LibrarySongRow.kt` (135) Songs sit straight on the background;
+- `LibrarySongRow.kt` (108) Songs sit straight on the background;
 - `LibraryTabs.kt` (86) Videos holds every video;
 - `PlaylistCards.kt` (93) Icon and tint in front of a smart playlist title.
 - `PlaylistDetail.kt` (226) How the songs of one playlist are listed (the order they were added in is the default).
@@ -152,14 +154,12 @@ si es grande, busca con grep la función antes de leerlo entero.
 - `SelectionBadge.kt` (120) Medidas de un check de selección:
 - `SelectionIcons.kt` (54) "Compartir":
 - `SongGridCard.kt` (34) Song card of the "Grande" layout:
-- `TrashCascade.kt` (220) Dónde está la papelera en pantalla.
-- `TrashCascadeRules.kt` (50) Reglas puras de la animación de borrado:
 
 ## app/feature/library/video
-- `VideoGridCard.kt` (208)
+- `VideoGridCard.kt` (209)
 - `VideoLibraryContent.kt` (133)
 - `VideoLibraryLayout.kt` (16) Presentation used by the portrait video library.
-- `VideoSelection.kt` (54) Long-press selection for video grids/lists (Videos, Shorts, Movies).
+- `VideoSelection.kt` (52) Long-press selection for video grids/lists (Videos, Shorts, Movies).
 
 ## app/feature/motor
 - `MotorSettings.kt` (116) Ajustes › Convertidor:

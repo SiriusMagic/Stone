@@ -4,12 +4,6 @@ package com.zirakusa.stone.nativeapp.feature.library.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
-import androidx.compose.runtime.DisposableEffect
-import androidx.compose.runtime.remember
-import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.layout.boundsInRoot
-import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -40,12 +34,8 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
     compact: Boolean = false, onLongClick: (() -> Unit)? = null,
     trailing: (@Composable () -> Unit)? = null, checked: Boolean? = null, play: () -> Unit) {
     val hasLyrics = com.zirakusa.stone.nativeapp.data.library.lyrics.LyricsIndex.has(song)
-    val cascade = LocalTrashCascade.current
-    val spots = remember(song.id) { RowSpots() }
-    DisposableEffect(song.id) { onDispose { cascade?.report(song.id, null) } }
     val subtitle = if (song.isVideo) "${song.folder} · ${stringResource(R.string.video_media)}"
         else if (compact) song.artist else "${song.artist} - ${song.album}"
-    fun report() = cascade?.report(song.id, spots.anchor(song.title, song.artist, subtitle))
     val rowShape = RoundedCornerShape(16.dp)
     // Al seleccionar, la fila marcada se vuelve tarjeta (la que suena conserva su color).
     val card = when {
@@ -53,28 +43,24 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
         checked == true -> Modifier.clip(rowShape).background(StonePalette.Surface)
         else -> Modifier.clip(rowShape)
     }
-    Row(Modifier.fillMaxWidth().padding(vertical = 1.dp).then(card)
-        // Con la animación de borrado en marcha, la fila se oculta: sus letras son las que vuelan.
-        .graphicsLayer { alpha = if (cascade?.isHidden(song.id) == true) 0f else 1f }
+    Row(Modifier.fillMaxWidth().padding(vertical = 1.dp).bubbles(song.id).then(card)
         .combinedClickable(enabled = enabled || onLongClick != null, onLongClick = onLongClick,
             onClick = { if (enabled) play() })
         .padding(horizontal = 8.dp, vertical = if (compact) 6.dp else 8.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(if (compact) 10.dp else 12.dp)) {
-        Box(Modifier.onGloballyPositioned { spots.cover = it.boundsInRoot(); report() }) {
-            if (song.isVideo) LibraryCover(glyph = StoneGlyph.Video, compact = compact, checked = checked)
-            else LibraryCover(song = song, compact = compact, checked = checked)
-        }
+        if (song.isVideo) LibraryCover(glyph = StoneGlyph.Video, compact = compact, checked = checked)
+        else LibraryCover(song = song, compact = compact, checked = checked)
         Column(Modifier.weight(1f)) {
             // The badge follows the title, so every subtitle starts at the same place.
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(song.title, Modifier.weight(1f, fill = false).onGloballyPositioned { spots.title = it.boundsInRoot(); report() },
+                Text(song.title, Modifier.weight(1f, fill = false),
                     color = Color.White,
                     fontSize = if (compact) 14.sp else 15.sp, fontWeight = FontWeight.Bold,
                     maxLines = 1, overflow = TextOverflow.Ellipsis, letterSpacing = 0.sp)
                 if (hasLyrics) LyricsBadge(Modifier.padding(start = 8.dp))
             }
             Text(subtitle,
-                Modifier.padding(top = 2.dp).onGloballyPositioned { spots.artist = it.boundsInRoot(); report() },
+                Modifier.padding(top = 2.dp),
                 color = StonePalette.SongSubtitle, fontSize = 12.sp, maxLines = 1,
                 overflow = TextOverflow.Ellipsis, letterSpacing = 0.sp)
         }
@@ -118,17 +104,4 @@ import com.zirakusa.stone.nativeapp.ui.theme.StonePalette
 @Composable private fun CoverArt(song: Song?, glyph: StoneGlyph, modifier: Modifier) {
     if (song != null) StoneArtwork(song.artworkSource, song.modifiedMs, modifier, seed = song.title.ifBlank { song.id })
     else ArtworkPlaceholder(glyph.name, modifier, glyph)
-}
-
-/** Posiciones medidas de una fila: título, línea de subtítulo y portada. No recomponen: solo se guardan. */
-private class RowSpots {
-    var title: Rect? = null
-    var artist: Rect? = null
-    var cover: Rect? = null
-    fun anchor(title: String, artist: String, subtitle: String): RowAnchor? {
-        val t = this.title ?: return null
-        val a = this.artist ?: return null
-        val c = cover ?: return null
-        return RowAnchor(t, title.length, a, subtitle.length, c)
-    }
 }

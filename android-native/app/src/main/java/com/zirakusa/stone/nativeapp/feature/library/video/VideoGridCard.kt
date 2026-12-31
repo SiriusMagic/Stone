@@ -2,6 +2,7 @@
 
 package com.zirakusa.stone.nativeapp.feature.library.video
 
+import com.zirakusa.stone.nativeapp.feature.library.components.bubbles
 import com.zirakusa.stone.nativeapp.feature.library.components.HugSize
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectableCard
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectionHug
@@ -134,7 +135,7 @@ internal fun VideoThumbnail(song: Song, selected: Boolean, modifier: Modifier = 
 fun VideoGridCard(song: Song, selected: Boolean = false, play: () -> Unit,
     onOptions: () -> Unit = {}, checked: Boolean? = null, onLongClick: (() -> Unit)? = null,
     onEdit: (() -> Unit)? = null) {
-    Column(Modifier.fillMaxWidth().combinedClickable(onLongClick = onLongClick, onClick = play)) {
+    Column(Modifier.fillMaxWidth().bubbles(song.id).combinedClickable(onLongClick = onLongClick, onClick = play)) {
         VideoThumbnail(
             song = song,
             selected = selected,
@@ -169,7 +170,7 @@ fun VideoListRow(song: Song, selected: Boolean = false, play: () -> Unit,
     onOptions: () -> Unit = {}, checked: Boolean? = null, onLongClick: (() -> Unit)? = null,
     onEdit: (() -> Unit)? = null, dense: Boolean = false) {
     Row(
-        Modifier.fillMaxWidth().combinedClickable(onLongClick = onLongClick, onClick = play)
+        Modifier.fillMaxWidth().bubbles(song.id).combinedClickable(onLongClick = onLongClick, onClick = play)
             .padding(vertical = if (dense) 3.dp else 6.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {

@@ -6,8 +6,7 @@ import androidx.compose.ui.platform.LocalContext
 import com.zirakusa.stone.core.Song
 import com.zirakusa.stone.nativeapp.data.library.user.SongActions
 import com.zirakusa.stone.nativeapp.feature.player.sheets.TagEditorSheet
-import com.zirakusa.stone.nativeapp.feature.library.components.BinAnchor
-import com.zirakusa.stone.nativeapp.feature.library.components.LocalTrashCascade
+import com.zirakusa.stone.nativeapp.feature.library.components.LocalBubbles
 import com.zirakusa.stone.nativeapp.feature.library.components.SelectionActionBar
 
 /** Long-press selection for video grids/lists (Videos, Shorts, Movies). */
@@ -15,7 +14,6 @@ import com.zirakusa.stone.nativeapp.feature.library.components.SelectionActionBa
     var active by mutableStateOf(false)
     var ids by mutableStateOf(emptySet<String>())
     var editing by mutableStateOf<Song?>(null)
-    val bin = BinAnchor()
 
     fun start(song: Song) { active = true; ids = setOf(song.id) }
     fun toggle(song: Song) { ids = if (song.id in ids) ids - song.id else ids + song.id }
@@ -39,15 +37,15 @@ internal fun VideoSelectionState.click(song: Song, play: () -> Unit) = if (activ
 
 @Composable internal fun VideoSelectionBar(selection: VideoSelectionState, videos: List<Song>, onDelete: (Song) -> Unit) {
     val context = LocalContext.current
-    val cascade = LocalTrashCascade.current
+    val bubbles = LocalBubbles.current
     if (selection.active) SelectionActionBar(videos = true, enabled = selection.ids.isNotEmpty(),
         onAddTo = {}, onPlayNext = {},
         onShare = { runCatching { SongActions.shareMany(context, videos.filter { it.id in selection.ids }) } },
         onDelete = {
-            // Igual que en canciones: la animación sale sobre la app y el borrado se completa al terminar.
+            // Igual que en canciones: se deshace en burbujas y se borra.
             val chosen = videos.filter { it.id in selection.ids }
             selection.exit()
             val remove = { chosen.forEach(onDelete) }
-            if (cascade != null) cascade.start(chosen, selection.bin, remove) else remove()
-        }, bin = selection.bin)
+            if (bubbles != null) bubbles.start(chosen, remove) else remove()
+        })
 }
